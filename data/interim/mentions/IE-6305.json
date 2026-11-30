@@ -1,0 +1,665 @@
+{
+  "doc_id": "IE-6305",
+  "model_version": "gemini-3.7-flash",
+  "entities": [
+    {
+      "name": "Limerick Junction",
+      "surfaces": [
+        "Limerick Junction"
+      ],
+      "category": "station",
+      "relation": "site",
+      "relation_detail": "location of locomotive failure",
+      "confidence": 1.0,
+      "mentions": [
+        {
+          "surface": "Limerick Junction",
+          "char_start": 1054,
+          "char_end": 1071,
+          "heading": "Summary",
+          "page": 4,
+          "evidence": "ocomotive 224 experienced a coolant leak and electrical fault that caused the locomotive to shut down while approaching Limerick Junction. The train was deemed a failure and hauled to Heuston Station, Dublin. On the 7 th July 2020, while Locomotive 22"
+        },
+        {
+          "surface": "Limerick Junction",
+          "char_start": 9004,
+          "char_end": 9021,
+          "heading": "Synopsis of the incident",
+          "page": 12,
+          "evidence": "in A219), Locomotive 224 developed a coolant leak and electrical fault that shut down the locomotive on the approach to Limerick Junction. Train A219 was deemed a failure and taken from service before being hauled to Heuston Station, Dublin. - 12 On 7 th J"
+        },
+        {
+          "surface": "Limerick Junction",
+          "char_start": 11686,
+          "char_end": 11703,
+          "heading": "Infrastructure",
+          "page": 17,
+          "evidence": "tes. ## Infrastructure - 30 The failure (coolant leak and electrical fault) of Locomotive 224 occurred at Limerick Junction, see Figure 6, at the 107 Mile Post (MP) on the Dublin Heuston (0 MP) to Kent Station Cork (165 ¼ MP). The mile post da"
+        },
+        {
+          "surface": "Limerick Junction",
+          "char_start": 23056,
+          "char_end": 23073,
+          "heading": "Events during the incident",
+          "page": 32,
+          "evidence": "he locomotive in Mallow and observed smoke which was believed to be from the exhaust. Prior to the train's arrival into Limerick Junction, the locomotive lost power and the train coasted into Limerick Junction. - 101 While in service on the 6 th July 2020,"
+        },
+        {
+          "surface": "Limerick Junction",
+          "char_start": 23128,
+          "char_end": 23145,
+          "heading": "Events during the incident",
+          "page": 32,
+          "evidence": "the exhaust. Prior to the train's arrival into Limerick Junction, the locomotive lost power and the train coasted into Limerick Junction. - 101 While in service on the 6 th July 2020, the Chassis Plate at the location of failure would have been under the a"
+        },
+        {
+          "surface": "Limerick Junction",
+          "char_start": 23951,
+          "char_end": 23968,
+          "heading": "Events during the incident",
+          "page": 32,
+          "evidence": "ausing it to leak and the misalignment of the generator, resulting in a shutdown fault on Locomotive 224 on approach to Limerick Junction (paragraph 100). - 104 It should be noted that during the services on the 6 th July 2020, axle load data from the acou"
+        },
+        {
+          "surface": "Limerick Junction",
+          "char_start": 24420,
+          "char_end": 24437,
+          "heading": "Events after the incident",
+          "page": 32,
+          "evidence": "ecorded as 20.45 Ton axle load (dynamic)). ## Events after the incident - 105 Locomotive 224 was declared a failure at Limerick Junction and on the 6 th July 2020, arrangements were made to have the locomotive hauled to Inchicore Works via Heuston Station"
+        }
+      ]
+    },
+    {
+      "name": "107 MP",
+      "surfaces": [
+        "107 Mile Post (MP)",
+        "107 MP"
+      ],
+      "category": "kilometre post",
+      "relation": "site",
+      "relation_detail": "milepost of locomotive failure",
+      "confidence": 1.0,
+      "mentions": [
+        {
+          "surface": "107 Mile Post (MP)",
+          "char_start": 11726,
+          "char_end": 11744,
+          "heading": "Infrastructure",
+          "page": 17,
+          "evidence": "re (coolant leak and electrical fault) of Locomotive 224 occurred at Limerick Junction, see Figure 6, at the 107 Mile Post (MP) on the Dublin Heuston (0 MP) to Kent Station Cork (165 ¼ MP). The mile post datum is Heuston Station Dublin (0 MP). - 3"
+        }
+      ]
+    },
+    {
+      "name": "Dublin Heuston - Kent Station Cork",
+      "surfaces": [
+        "Dublin Heuston (0 MP) to Kent Station Cork (165 ¼ MP)",
+        "Dublin to Cork route",
+        "Cork to Dublin line"
+      ],
+      "category": "line",
+      "relation": "site",
+      "relation_detail": "railway line of occurrence",
+      "confidence": 0.95,
+      "mentions": [
+        {
+          "surface": "Dublin Heuston (0 MP) to Kent Station Cork (165 ¼ MP)",
+          "char_start": 11752,
+          "char_end": 11805,
+          "heading": "Infrastructure",
+          "page": 17,
+          "evidence": "lectrical fault) of Locomotive 224 occurred at Limerick Junction, see Figure 6, at the 107 Mile Post (MP) on the Dublin Heuston (0 MP) to Kent Station Cork (165 ¼ MP). The mile post datum is Heuston Station Dublin (0 MP). - 31 The track is a double line throughout comprising of plain"
+        },
+        {
+          "surface": "Dublin to Cork route",
+          "char_start": 13000,
+          "char_end": 13020,
+          "heading": "Rolling Stock",
+          "page": 18,
+          "evidence": "ion of the eight carriage Mk4 and 201 Locomotive configurations - 34 Locomotive hauled Mk4 train sets operating on the Dublin to Cork route are configurated in Push-Pull mode with the locomotive leading when travelling to Cork and the generator car leading wh"
+        },
+        {
+          "surface": "Cork to Dublin line",
+          "char_start": 24165,
+          "char_end": 24184,
+          "heading": "Events during the incident",
+          "page": 32,
+          "evidence": "th July 2020, axle load data from the acoustic bearing monitoring site 7 located on the Up road near Inchicore on the Cork to Dublin line showed that the 17.9 Ton axle load (static) was exceeded for Locomotive 224 8,9 (with the highest axle load being recor"
+        }
+      ]
+    },
+    {
+      "name": "Cork Kent",
+      "surfaces": [
+        "Cork Kent",
+        "Kent Station Cork",
+        "Kent Station, Cork",
+        "Cork",
+        "Cork Station"
+      ],
+      "category": "station",
+      "relation": "route_point",
+      "relation_detail": "origin of train A219",
+      "confidence": 1.0,
+      "mentions": [
+        {
+          "surface": "Cork Kent",
+          "char_start": 845,
+          "char_end": 854,
+          "heading": "Summary",
+          "page": 4,
+          "evidence": "weld repair was unnecessarily continued from the Bed Plate into the Chassis Plate. On 6 th July 2020, the 14:25 hrs Cork Kent to Dublin Heuston passenger service operated with Locomotive 224 at the rear. Locomotive 224 experienced a coolant leak"
+        },
+        {
+          "surface": "Cork",
+          "char_start": 845,
+          "char_end": 849,
+          "heading": "Summary",
+          "page": 4,
+          "evidence": "weld repair was unnecessarily continued from the Bed Plate into the Chassis Plate. On 6 th July 2020, the 14:25 hrs Cork Kent to Dublin Heuston passenger service operated with Locomotive 224 at the rear. Locomotive 224 experienced a coolant"
+        },
+        {
+          "surface": "Cork Kent",
+          "char_start": 8834,
+          "char_end": 8843,
+          "heading": "Synopsis of the incident",
+          "page": 12,
+          "evidence": "commendation shall be explained. ## Synopsis of the incident - 11 On the 6 th July 2020, while working the 14:25 hrs Cork Kent to Dublin Heuston passenger service (Train A219), Locomotive 224 developed a coolant leak and electrical fault that shu"
+        },
+        {
+          "surface": "Cork",
+          "char_start": 8834,
+          "char_end": 8838,
+          "heading": "Synopsis of the incident",
+          "page": 12,
+          "evidence": "commendation shall be explained. ## Synopsis of the incident - 11 On the 6 th July 2020, while working the 14:25 hrs Cork Kent to Dublin Heuston passenger service (Train A219), Locomotive 224 developed a coolant leak and electrical fault tha"
+        },
+        {
+          "surface": "Kent Station Cork",
+          "char_start": 11777,
+          "char_end": 11794,
+          "heading": "Infrastructure",
+          "page": 17,
+          "evidence": "comotive 224 occurred at Limerick Junction, see Figure 6, at the 107 Mile Post (MP) on the Dublin Heuston (0 MP) to Kent Station Cork (165 ¼ MP). The mile post datum is Heuston Station Dublin (0 MP). - 31 The track is a double line throughout comprisin"
+        },
+        {
+          "surface": "Cork",
+          "char_start": 11790,
+          "char_end": 11794,
+          "heading": "Infrastructure",
+          "page": 17,
+          "evidence": "occurred at Limerick Junction, see Figure 6, at the 107 Mile Post (MP) on the Dublin Heuston (0 MP) to Kent Station Cork (165 ¼ MP). The mile post datum is Heuston Station Dublin (0 MP). - 31 The track is a double line throughout comprisin"
+        },
+        {
+          "surface": "Kent Station Cork",
+          "char_start": 12329,
+          "char_end": 12346,
+          "heading": "Rolling Stock",
+          "page": 18,
+          "evidence": "ocation of incident ## Rolling Stock - 33 The train involved in the incident was the 14:25 hrs passenger service from Kent Station Cork to Heuston Station Dublin, Train ID A219. This service was operated by 4008 Generator Car (leading unit),"
+        },
+        {
+          "surface": "Cork",
+          "char_start": 12342,
+          "char_end": 12346,
+          "heading": "Rolling Stock",
+          "page": 18,
+          "evidence": "cident ## Rolling Stock - 33 The train involved in the incident was the 14:25 hrs passenger service from Kent Station Cork to Heuston Station Dublin, Train ID A219. This service was operated by 4008 Generator Car (leading unit),"
+        },
+        {
+          "surface": "Cork",
+          "char_start": 13010,
+          "char_end": 13014,
+          "heading": "Rolling Stock",
+          "page": 18,
+          "evidence": "eight carriage Mk4 and 201 Locomotive configurations - 34 Locomotive hauled Mk4 train sets operating on the Dublin to Cork route are configurated in Push-Pull mode with the locomotive leading when travelling to Cork and the generator car lead"
+        },
+        {
+          "surface": "Cork",
+          "char_start": 13103,
+          "char_end": 13107,
+          "heading": "Rolling Stock",
+          "page": 18,
+          "evidence": "operating on the Dublin to Cork route are configurated in Push-Pull mode with the locomotive leading when travelling to Cork and the generator car leading while travelling to Dublin. ## Signalling and communications - 35 The line is signalled"
+        },
+        {
+          "surface": "Cork",
+          "char_start": 14007,
+          "char_end": 14011,
+          "heading": "Operations",
+          "page": 18,
+          "evidence": "ent. ## Operations - 38 Trains travelling to Dublin are travelling in the Up direction, and trains travelling towards Cork are travelling in the Down direction. - 39 The maximum permissible line speed on the route is 100 mph (160 (km/h). - 4"
+        },
+        {
+          "surface": "Kent Station, Cork",
+          "char_start": 21855,
+          "char_end": 21873,
+          "heading": "Events during the incident",
+          "page": 31,
+          "evidence": "# Events during the incident - 97 On the 6 th July 2020, Locomotive 224 operated the 07:00 hrs passenger service from Kent Station, Cork to Heuston Station, Dublin (Train ID A205); CCTV footage from Cork Station did not identify any issue with the locomoti"
+        },
+        {
+          "surface": "Cork",
+          "char_start": 21869,
+          "char_end": 21873,
+          "heading": "Events during the incident",
+          "page": 31,
+          "evidence": "g the incident - 97 On the 6 th July 2020, Locomotive 224 operated the 07:00 hrs passenger service from Kent Station, Cork to Heuston Station, Dublin (Train ID A205); CCTV footage from Cork Station did not identify any issue with the locomoti"
+        },
+        {
+          "surface": "Cork",
+          "char_start": 21936,
+          "char_end": 21940,
+          "heading": "Events during the incident",
+          "page": 31,
+          "evidence": "d the 07:00 hrs passenger service from Kent Station, Cork to Heuston Station, Dublin (Train ID A205); CCTV footage from Cork Station did not identify any issue with the locomotive. The driver who prepared the train did not identify any cracks j"
+        },
+        {
+          "surface": "Cork Station",
+          "char_start": 21936,
+          "char_end": 21948,
+          "heading": "Events during the incident",
+          "page": 31,
+          "evidence": "d the 07:00 hrs passenger service from Kent Station, Cork to Heuston Station, Dublin (Train ID A205); CCTV footage from Cork Station did not identify any issue with the locomotive. The driver who prepared the train did not identify any cracks just a sm"
+        },
+        {
+          "surface": "Kent Station, Cork",
+          "char_start": 22292,
+          "char_end": 22310,
+          "heading": "Events during the incident",
+          "page": 31,
+          "evidence": "and no faults were observed with Locomotive 224. The train then departed, operating the 11:00 hrs passenger service to Kent Station, Cork (Train ID A210). The train arrived at Cork without any issues being reported. - 99 CCTV from stations along the route"
+        },
+        {
+          "surface": "Cork",
+          "char_start": 22306,
+          "char_end": 22310,
+          "heading": "Events during the incident",
+          "page": 31,
+          "evidence": "were observed with Locomotive 224. The train then departed, operating the 11:00 hrs passenger service to Kent Station, Cork (Train ID A210). The train arrived at Cork without any issues being reported. - 99 CCTV from stations along the route"
+        },
+        {
+          "surface": "Cork",
+          "char_start": 22349,
+          "char_end": 22353,
+          "heading": "Events during the incident",
+          "page": 31,
+          "evidence": "in then departed, operating the 11:00 hrs passenger service to Kent Station, Cork (Train ID A210). The train arrived at Cork without any issues being reported. - 99 CCTV from stations along the route from these journeys was reviewed and a slig"
+        },
+        {
+          "surface": "Kent Station, Cork",
+          "char_start": 22783,
+          "char_end": 22801,
+          "heading": "Events during the incident",
+          "page": 31,
+          "evidence": "e and distance the cameras were from the locomotive. - 100 The train then operated the 14:25 hrs passenger service from Kent Station, Cork to Heuston Station, Dublin (Train ID A219). Prior to arrival at its first stop Mallow, the fire alarm activated. The dr"
+        },
+        {
+          "surface": "Cork",
+          "char_start": 22797,
+          "char_end": 22801,
+          "heading": "Events during the incident",
+          "page": 31,
+          "evidence": "the cameras were from the locomotive. - 100 The train then operated the 14:25 hrs passenger service from Kent Station, Cork to Heuston Station, Dublin (Train ID A219). Prior to arrival at its first stop Mallow, the fire alarm activated. The dr"
+        },
+        {
+          "surface": "Cork",
+          "char_start": 24165,
+          "char_end": 24169,
+          "heading": "Events during the incident",
+          "page": 32,
+          "evidence": "th July 2020, axle load data from the acoustic bearing monitoring site 7 located on the Up road near Inchicore on the Cork to Dublin line showed that the 17.9 Ton axle load (static) was exceeded for Locomotive 224 8,9 (with the highest axle l"
+        },
+        {
+          "surface": "Cork",
+          "char_start": 30665,
+          "char_end": 30669,
+          "heading": "Glossary of terms",
+          "page": 47,
+          "evidence": "f a defective area and welded around the plate's perimeter.. Down Direction, 1 = In this incident, trains travelling to Cork are travelling in the Down direction.. Finite Element Analysis, 1 = Finite Element Analysis is the process of simulatin"
+        },
+        {
+          "surface": "Cork",
+          "char_start": 34781,
+          "char_end": 34785,
+          "heading": "Glossary of terms",
+          "page": 49,
+          "evidence": "evelops in the base metal near the toe or root of the weld.. Up Direction, 1 = In this incident, trains travelling from Cork are travelling in the Up direction.. Weldment, 1 = An assembly of parts welded together.. Work arising, 1 = A maintenan"
+        }
+      ]
+    },
+    {
+      "name": "Mallow",
+      "surfaces": [
+        "Mallow"
+      ],
+      "category": "station",
+      "relation": "route_point",
+      "relation_detail": "scheduled stop of train A219",
+      "confidence": 1.0,
+      "mentions": [
+        {
+          "surface": "Mallow",
+          "char_start": 22881,
+          "char_end": 22887,
+          "heading": "Events during the incident",
+          "page": 31,
+          "evidence": "assenger service from Kent Station, Cork to Heuston Station, Dublin (Train ID A219). Prior to arrival at its first stop Mallow, the fire alarm activated. The driver examined the locomotive in Mallow and observed smoke which was believed to be fro"
+        },
+        {
+          "surface": "Mallow",
+          "char_start": 22953,
+          "char_end": 22959,
+          "heading": "Events during the incident",
+          "page": 32,
+          "evidence": "in ID A219). Prior to arrival at its first stop Mallow, the fire alarm activated. The driver examined the locomotive in Mallow and observed smoke which was believed to be from the exhaust. Prior to the train's arrival into Limerick Junction, the"
+        }
+      ]
+    },
+    {
+      "name": "Dublin Heuston",
+      "surfaces": [
+        "Dublin Heuston",
+        "Heuston Station, Dublin",
+        "Heuston Station Dublin",
+        "Heuston Station",
+        "Heuston"
+      ],
+      "category": "station",
+      "relation": "route_point",
+      "relation_detail": "destination of train A219",
+      "confidence": 1.0,
+      "mentions": [
+        {
+          "surface": "Dublin Heuston",
+          "char_start": 858,
+          "char_end": 872,
+          "heading": "Summary",
+          "page": 4,
+          "evidence": "was unnecessarily continued from the Bed Plate into the Chassis Plate. On 6 th July 2020, the 14:25 hrs Cork Kent to Dublin Heuston passenger service operated with Locomotive 224 at the rear. Locomotive 224 experienced a coolant leak and electrical fa"
+        },
+        {
+          "surface": "Heuston",
+          "char_start": 865,
+          "char_end": 872,
+          "heading": "Summary",
+          "page": 4,
+          "evidence": "nnecessarily continued from the Bed Plate into the Chassis Plate. On 6 th July 2020, the 14:25 hrs Cork Kent to Dublin Heuston passenger service operated with Locomotive 224 at the rear. Locomotive 224 experienced a coolant leak and electrical fa"
+        },
+        {
+          "surface": "Heuston Station, Dublin",
+          "char_start": 1118,
+          "char_end": 1141,
+          "heading": "Summary",
+          "page": 4,
+          "evidence": "at caused the locomotive to shut down while approaching Limerick Junction. The train was deemed a failure and hauled to Heuston Station, Dublin. On the 7 th July 2020, while Locomotive 224 was at Heuston Station awaiting transfer to Inchicore Works,"
+        },
+        {
+          "surface": "Heuston Station",
+          "char_start": 1118,
+          "char_end": 1133,
+          "heading": "Summary",
+          "page": 4,
+          "evidence": "at caused the locomotive to shut down while approaching Limerick Junction. The train was deemed a failure and hauled to Heuston Station, Dublin. On the 7 th July 2020, while Locomotive 224 was at Heuston Station awaiting transfer to Inchicore"
+        },
+        {
+          "surface": "Heuston",
+          "char_start": 1118,
+          "char_end": 1125,
+          "heading": "Summary",
+          "page": 4,
+          "evidence": "at caused the locomotive to shut down while approaching Limerick Junction. The train was deemed a failure and hauled to Heuston Station, Dublin. On the 7 th July 2020, while Locomotive 224 was at Heuston Station awaiting transfer to I"
+        },
+        {
+          "surface": "Heuston Station",
+          "char_start": 1203,
+          "char_end": 1219,
+          "heading": "Summary",
+          "page": 4,
+          "evidence": "was deemed a failure and hauled to Heuston Station, Dublin. On the 7 th July 2020, while Locomotive 224 was at Heuston Station awaiting transfer to Inchicore Works, a driver observed the body of Locomotive 224 was sagging near the centre point"
+        },
+        {
+          "surface": "Heuston",
+          "char_start": 1203,
+          "char_end": 1210,
+          "heading": "Summary",
+          "page": 4,
+          "evidence": "was deemed a failure and hauled to Heuston Station, Dublin. On the 7 th July 2020, while Locomotive 224 was at Heuston Station awaiting transfer to Inchicore Works, a driver observed the body of Locomotive 224 was sagging near the cen"
+        },
+        {
+          "surface": "Dublin Heuston",
+          "char_start": 8847,
+          "char_end": 8861,
+          "heading": "Synopsis of the incident",
+          "page": 12,
+          "evidence": "shall be explained. ## Synopsis of the incident - 11 On the 6 th July 2020, while working the 14:25 hrs Cork Kent to Dublin Heuston passenger service (Train A219), Locomotive 224 developed a coolant leak and electrical fault that shut down the locomot"
+        },
+        {
+          "surface": "Heuston",
+          "char_start": 8854,
+          "char_end": 8861,
+          "heading": "Synopsis of the incident",
+          "page": 12,
+          "evidence": "e explained. ## Synopsis of the incident - 11 On the 6 th July 2020, while working the 14:25 hrs Cork Kent to Dublin Heuston passenger service (Train A219), Locomotive 224 developed a coolant leak and electrical fault that shut down the locomot"
+        },
+        {
+          "surface": "Heuston Station, Dublin",
+          "char_start": 9101,
+          "char_end": 9124,
+          "heading": "Synopsis of the incident",
+          "page": 12,
+          "evidence": "ive on the approach to Limerick Junction. Train A219 was deemed a failure and taken from service before being hauled to Heuston Station, Dublin. - 12 On 7 th July 2020, while waiting a transfer to Inchicore Works a train driver noticed the body of Locomotive 224"
+        },
+        {
+          "surface": "Heuston Station",
+          "char_start": 9101,
+          "char_end": 9116,
+          "heading": "Synopsis of the incident",
+          "page": 12,
+          "evidence": "ive on the approach to Limerick Junction. Train A219 was deemed a failure and taken from service before being hauled to Heuston Station, Dublin. - 12 On 7 th July 2020, while waiting a transfer to Inchicore Works a train driver noticed the body of Locomo"
+        },
+        {
+          "surface": "Heuston",
+          "char_start": 9101,
+          "char_end": 9108,
+          "heading": "Synopsis of the incident",
+          "page": 12,
+          "evidence": "ive on the approach to Limerick Junction. Train A219 was deemed a failure and taken from service before being hauled to Heuston Station, Dublin. - 12 On 7 th July 2020, while waiting a transfer to Inchicore Works a train driver noticed the body o"
+        },
+        {
+          "surface": "Dublin Heuston",
+          "char_start": 10012,
+          "char_end": 10026,
+          "heading": "Synopsis of the incident",
+          "page": 12,
+          "evidence": "Number 1 Cab, Figure 2) and the subsequent tear of the Chassis Plate on the opposite side. Figure 1 - Locomotive 224 at Dublin Heuston prior to transfer to Inchicore Works Figure 2 - Locomotive 224 with engine and generator removed - 14 Also identified"
+        },
+        {
+          "surface": "Heuston",
+          "char_start": 10019,
+          "char_end": 10026,
+          "heading": "Synopsis of the incident",
+          "page": 12,
+          "evidence": "1 Cab, Figure 2) and the subsequent tear of the Chassis Plate on the opposite side. Figure 1 - Locomotive 224 at Dublin Heuston prior to transfer to Inchicore Works Figure 2 - Locomotive 224 with engine and generator removed - 14 Also identified"
+        },
+        {
+          "surface": "Dublin Heuston",
+          "char_start": 11752,
+          "char_end": 11766,
+          "heading": "Infrastructure",
+          "page": 17,
+          "evidence": "lectrical fault) of Locomotive 224 occurred at Limerick Junction, see Figure 6, at the 107 Mile Post (MP) on the Dublin Heuston (0 MP) to Kent Station Cork (165 ¼ MP). The mile post datum is Heuston Station Dublin (0 MP). - 31 The track is a doub"
+        },
+        {
+          "surface": "Heuston",
+          "char_start": 11759,
+          "char_end": 11766,
+          "heading": "Infrastructure",
+          "page": 17,
+          "evidence": "al fault) of Locomotive 224 occurred at Limerick Junction, see Figure 6, at the 107 Mile Post (MP) on the Dublin Heuston (0 MP) to Kent Station Cork (165 ¼ MP). The mile post datum is Heuston Station Dublin (0 MP). - 31 The track is a doub"
+        },
+        {
+          "surface": "Heuston Station Dublin",
+          "char_start": 11830,
+          "char_end": 11852,
+          "heading": "Infrastructure",
+          "page": 17,
+          "evidence": "igure 6, at the 107 Mile Post (MP) on the Dublin Heuston (0 MP) to Kent Station Cork (165 ¼ MP). The mile post datum is Heuston Station Dublin (0 MP). - 31 The track is a double line throughout comprising of plain line with flat bottom continuously welded rail"
+        },
+        {
+          "surface": "Heuston Station",
+          "char_start": 11830,
+          "char_end": 11845,
+          "heading": "Infrastructure",
+          "page": 17,
+          "evidence": "igure 6, at the 107 Mile Post (MP) on the Dublin Heuston (0 MP) to Kent Station Cork (165 ¼ MP). The mile post datum is Heuston Station Dublin (0 MP). - 31 The track is a double line throughout comprising of plain line with flat bottom continuously welde"
+        },
+        {
+          "surface": "Heuston",
+          "char_start": 11830,
+          "char_end": 11837,
+          "heading": "Infrastructure",
+          "page": 17,
+          "evidence": "igure 6, at the 107 Mile Post (MP) on the Dublin Heuston (0 MP) to Kent Station Cork (165 ¼ MP). The mile post datum is Heuston Station Dublin (0 MP). - 31 The track is a double line throughout comprising of plain line with flat bottom continuous"
+        },
+        {
+          "surface": "Heuston Station Dublin",
+          "char_start": 12352,
+          "char_end": 12376,
+          "heading": "Rolling Stock",
+          "page": 18,
+          "evidence": "Rolling Stock - 33 The train involved in the incident was the 14:25 hrs passenger service from Kent Station Cork to Heuston Station Dublin, Train ID A219. This service was operated by 4008 Generator Car (leading unit), seven Mk4 carriages and a 201"
+        },
+        {
+          "surface": "Heuston Station",
+          "char_start": 12352,
+          "char_end": 12368,
+          "heading": "Rolling Stock",
+          "page": 18,
+          "evidence": "Rolling Stock - 33 The train involved in the incident was the 14:25 hrs passenger service from Kent Station Cork to Heuston Station Dublin, Train ID A219. This service was operated by 4008 Generator Car (leading unit), seven Mk4 carriages an"
+        },
+        {
+          "surface": "Heuston",
+          "char_start": 12352,
+          "char_end": 12359,
+          "heading": "Rolling Stock",
+          "page": 18,
+          "evidence": "Rolling Stock - 33 The train involved in the incident was the 14:25 hrs passenger service from Kent Station Cork to Heuston Station Dublin, Train ID A219. This service was operated by 4008 Generator Car (leading unit), seven Mk4 car"
+        },
+        {
+          "surface": "Heuston Station",
+          "char_start": 13415,
+          "char_end": 13430,
+          "heading": "Signalling and communications",
+          "page": 18,
+          "evidence": "e Mainline Signalman, located at Centralised Traffic Control (CTC) Connolly Station, and the Signalling Equipment Room, Heuston Station. Track Circuit Block regulations apply to this route and train detection is achieved by a combination of track circuits"
+        },
+        {
+          "surface": "Heuston",
+          "char_start": 13415,
+          "char_end": 13422,
+          "heading": "Signalling and communications",
+          "page": 18,
+          "evidence": "e Mainline Signalman, located at Centralised Traffic Control (CTC) Connolly Station, and the Signalling Equipment Room, Heuston Station. Track Circuit Block regulations apply to this route and train detection is achieved by a combination of track"
+        },
+        {
+          "surface": "Heuston Station, Dublin",
+          "char_start": 21877,
+          "char_end": 21900,
+          "heading": "Events during the incident",
+          "page": 31,
+          "evidence": "cident - 97 On the 6 th July 2020, Locomotive 224 operated the 07:00 hrs passenger service from Kent Station, Cork to Heuston Station, Dublin (Train ID A205); CCTV footage from Cork Station did not identify any issue with the locomotive. The driver who prepared"
+        },
+        {
+          "surface": "Heuston Station",
+          "char_start": 21877,
+          "char_end": 21892,
+          "heading": "Events during the incident",
+          "page": 31,
+          "evidence": "cident - 97 On the 6 th July 2020, Locomotive 224 operated the 07:00 hrs passenger service from Kent Station, Cork to Heuston Station, Dublin (Train ID A205); CCTV footage from Cork Station did not identify any issue with the locomotive. The driver who"
+        },
+        {
+          "surface": "Heuston",
+          "char_start": 21877,
+          "char_end": 21884,
+          "heading": "Events during the incident",
+          "page": 31,
+          "evidence": "cident - 97 On the 6 th July 2020, Locomotive 224 operated the 07:00 hrs passenger service from Kent Station, Cork to Heuston Station, Dublin (Train ID A205); CCTV footage from Cork Station did not identify any issue with the locomotive. The dri"
+        },
+        {
+          "surface": "Heuston Station",
+          "char_start": 22157,
+          "char_end": 22172,
+          "heading": "Events during the incident",
+          "page": 31,
+          "evidence": "t identify any cracks just a smell of diesel which was more than would normally be expected. - 98 The train arrived at Heuston Station and no faults were observed with Locomotive 224. The train then departed, operating the 11:00 hrs passenger service to"
+        },
+        {
+          "surface": "Heuston",
+          "char_start": 22157,
+          "char_end": 22164,
+          "heading": "Events during the incident",
+          "page": 31,
+          "evidence": "t identify any cracks just a smell of diesel which was more than would normally be expected. - 98 The train arrived at Heuston Station and no faults were observed with Locomotive 224. The train then departed, operating the 11:00 hrs passenger ser"
+        },
+        {
+          "surface": "Heuston Station, Dublin",
+          "char_start": 22805,
+          "char_end": 22828,
+          "heading": "Events during the incident",
+          "page": 31,
+          "evidence": "eras were from the locomotive. - 100 The train then operated the 14:25 hrs passenger service from Kent Station, Cork to Heuston Station, Dublin (Train ID A219). Prior to arrival at its first stop Mallow, the fire alarm activated. The driver examined the locomotiv"
+        },
+        {
+          "surface": "Heuston Station",
+          "char_start": 22805,
+          "char_end": 22820,
+          "heading": "Events during the incident",
+          "page": 31,
+          "evidence": "eras were from the locomotive. - 100 The train then operated the 14:25 hrs passenger service from Kent Station, Cork to Heuston Station, Dublin (Train ID A219). Prior to arrival at its first stop Mallow, the fire alarm activated. The driver examined the l"
+        },
+        {
+          "surface": "Heuston",
+          "char_start": 22805,
+          "char_end": 22812,
+          "heading": "Events during the incident",
+          "page": 31,
+          "evidence": "eras were from the locomotive. - 100 The train then operated the 14:25 hrs passenger service from Kent Station, Cork to Heuston Station, Dublin (Train ID A219). Prior to arrival at its first stop Mallow, the fire alarm activated. The driver examin"
+        },
+        {
+          "surface": "Heuston Station",
+          "char_start": 24542,
+          "char_end": 24557,
+          "heading": "Events after the incident",
+          "page": 32,
+          "evidence": "merick Junction and on the 6 th July 2020, arrangements were made to have the locomotive hauled to Inchicore Works via Heuston Station. - 106 On the 7 th July 2020, while awaiting transfer at Heuston Station, a train driver noticed that Locomotive 224 w"
+        },
+        {
+          "surface": "Heuston",
+          "char_start": 24542,
+          "char_end": 24549,
+          "heading": "Events after the incident",
+          "page": 32,
+          "evidence": "merick Junction and on the 6 th July 2020, arrangements were made to have the locomotive hauled to Inchicore Works via Heuston Station. - 106 On the 7 th July 2020, while awaiting transfer at Heuston Station, a train driver noticed that Locomoti"
+        },
+        {
+          "surface": "Heuston Station",
+          "char_start": 24616,
+          "char_end": 24631,
+          "heading": "Events after the incident",
+          "page": 32,
+          "evidence": "the locomotive hauled to Inchicore Works via Heuston Station. - 106 On the 7 th July 2020, while awaiting transfer at Heuston Station, a train driver noticed that Locomotive 224 was sagging near the centre point and notified his supervisor who in turn a"
+        },
+        {
+          "surface": "Heuston",
+          "char_start": 24616,
+          "char_end": 24623,
+          "heading": "Events after the incident",
+          "page": 32,
+          "evidence": "the locomotive hauled to Inchicore Works via Heuston Station. - 106 On the 7 th July 2020, while awaiting transfer at Heuston Station, a train driver noticed that Locomotive 224 was sagging near the centre point and notified his supervisor who i"
+        }
+      ]
+    }
+  ]
+}

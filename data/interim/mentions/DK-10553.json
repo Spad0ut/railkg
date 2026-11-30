@@ -1,0 +1,196 @@
+{
+  "doc_id": "DK-10553",
+  "model_version": "gemini-3.7-flash",
+  "entities": [
+    {
+      "name": "Nr. Asmindrup",
+      "surfaces": [
+        "Nr. Asmindrup",
+        "Nr. Asmindrup Station",
+        "No. Asmindrup Station"
+      ],
+      "category": "station",
+      "relation": "site",
+      "relation_detail": "near miss location",
+      "confidence": 0.98,
+      "mentions": [
+        {
+          "surface": "Nr. Asmindrup",
+          "char_start": 20,
+          "char_end": 33,
+          "heading": "Summary 2024-199",
+          "page": 1,
+          "evidence": "## Summary 2024-199 Nr. Asmindrup, Trains near miss (27-03-2024) ## SUMMARY On Wednesday 27-03-2024 at 18:45, two regional trains were at risk of collid"
+        },
+        {
+          "surface": "Nr. Asmindrup",
+          "char_start": 176,
+          "char_end": 189,
+          "heading": "SUMMARY",
+          "page": 2,
+          "evidence": "03-2024) ## SUMMARY On Wednesday 27-03-2024 at 18:45, two regional trains were at risk of colliding with each other at Nr. Asmindrup Station (Odsherredsbanen). Train 190074 departed from Nr. Asmindrup Station, track 1 without signal/permission and drov"
+        },
+        {
+          "surface": "Nr. Asmindrup Station",
+          "char_start": 176,
+          "char_end": 197,
+          "heading": "SUMMARY",
+          "page": 2,
+          "evidence": "03-2024) ## SUMMARY On Wednesday 27-03-2024 at 18:45, two regional trains were at risk of colliding with each other at Nr. Asmindrup Station (Odsherredsbanen). Train 190074 departed from Nr. Asmindrup Station, track 1 without signal/permission and drove out to"
+        },
+        {
+          "surface": "Nr. Asmindrup",
+          "char_start": 244,
+          "char_end": 257,
+          "heading": "SUMMARY",
+          "page": 2,
+          "evidence": "trains were at risk of colliding with each other at Nr. Asmindrup Station (Odsherredsbanen). Train 190074 departed from Nr. Asmindrup Station, track 1 without signal/permission and drove out towards the free track, where Train 190075 was simultaneously"
+        },
+        {
+          "surface": "Nr. Asmindrup Station",
+          "char_start": 244,
+          "char_end": 265,
+          "heading": "SUMMARY",
+          "page": 2,
+          "evidence": "trains were at risk of colliding with each other at Nr. Asmindrup Station (Odsherredsbanen). Train 190074 departed from Nr. Asmindrup Station, track 1 without signal/permission and drove out towards the free track, where Train 190075 was simultaneously on its w"
+        },
+        {
+          "surface": "Nr. Asmindrup",
+          "char_start": 501,
+          "char_end": 514,
+          "heading": "SUMMARY",
+          "page": 2,
+          "evidence": "ts way to the platform on track 2. The route was single-track, and the two trains were scheduled to cross each other at Nr. Asmindrup Station at 18:45. ## CONCLUSION Based on the investigations carried out, the Accident Investigation Board assessed tha"
+        },
+        {
+          "surface": "Nr. Asmindrup Station",
+          "char_start": 501,
+          "char_end": 522,
+          "heading": "SUMMARY",
+          "page": 2,
+          "evidence": "ts way to the platform on track 2. The route was single-track, and the two trains were scheduled to cross each other at Nr. Asmindrup Station at 18:45. ## CONCLUSION Based on the investigations carried out, the Accident Investigation Board assessed that the ti"
+        },
+        {
+          "surface": "No. Asmindrup Station",
+          "char_start": 1173,
+          "char_end": 1194,
+          "heading": "CONCLUSION",
+          "page": 2,
+          "evidence": "verruns in the past five years; of these, initiations without a signal accounted for 20. Several of these took place on No. Asmindrup Station, where previous attempts had also been made to stop oncoming trains. On lines without train control systems, passing si"
+        },
+        {
+          "surface": "Nr. Asmindrup",
+          "char_start": 3111,
+          "char_end": 3124,
+          "heading": "RECOMMENDATIONS",
+          "page": 2,
+          "evidence": "he Accident Investigation Board's assessment, influenced the train driver in connection with the train's departure from Nr. Asmindrup Station. ## DK-2025 R 1 of 27-03-2025. The Accident Investigation Board recommends that the Danish Transport Authority"
+        },
+        {
+          "surface": "Nr. Asmindrup Station",
+          "char_start": 3111,
+          "char_end": 3132,
+          "heading": "RECOMMENDATIONS",
+          "page": 2,
+          "evidence": "he Accident Investigation Board's assessment, influenced the train driver in connection with the train's departure from Nr. Asmindrup Station. ## DK-2025 R 1 of 27-03-2025. The Accident Investigation Board recommends that the Danish Transport Authority ensure"
+        }
+      ]
+    },
+    {
+      "name": "Odsherredsbanen",
+      "surfaces": [
+        "Odsherredsbanen"
+      ],
+      "category": "line",
+      "relation": "site",
+      "relation_detail": "line of occurrence",
+      "confidence": 0.98,
+      "mentions": [
+        {
+          "surface": "Odsherredsbanen",
+          "char_start": 199,
+          "char_end": 214,
+          "heading": "SUMMARY",
+          "page": 2,
+          "evidence": "Wednesday 27-03-2024 at 18:45, two regional trains were at risk of colliding with each other at Nr. Asmindrup Station (Odsherredsbanen). Train 190074 departed from Nr. Asmindrup Station, track 1 without signal/permission and drove out towards the free tr"
+        },
+        {
+          "surface": "Odsherredsbanen",
+          "char_start": 965,
+          "char_end": 980,
+          "heading": "CONCLUSION",
+          "page": 2,
+          "evidence": "could have been strengthened by the initiation of crossing 55, which reflected a normal departure without crossing. The Odsherredsbanen, which was not equipped with a train control system, had had 39 signal overruns in the past five years; of these, initi"
+        },
+        {
+          "surface": "Odsherredsbanen",
+          "char_start": 2503,
+          "char_end": 2518,
+          "heading": "RECOMMENDATIONS",
+          "page": 2,
+          "evidence": "lights. However, this barrier was not described anywhere as a possible risk control measure. ## RECOMMENDATIONS On the Odsherredsbanen, several starts without a driving permit were identified. This single-track section did not have a train control system"
+        }
+      ]
+    },
+    {
+      "name": "track 1",
+      "surfaces": [
+        "track 1"
+      ],
+      "category": "track",
+      "relation": "site",
+      "relation_detail": "train departure track",
+      "confidence": 0.95,
+      "mentions": [
+        {
+          "surface": "track 1",
+          "char_start": 267,
+          "char_end": 274,
+          "heading": "SUMMARY",
+          "page": 2,
+          "evidence": "colliding with each other at Nr. Asmindrup Station (Odsherredsbanen). Train 190074 departed from Nr. Asmindrup Station, track 1 without signal/permission and drove out towards the free track, where Train 190075 was simultaneously on its way to the"
+        }
+      ]
+    },
+    {
+      "name": "track 2",
+      "surfaces": [
+        "track 2"
+      ],
+      "category": "track",
+      "relation": "site",
+      "relation_detail": "approaching train track",
+      "confidence": 0.95,
+      "mentions": [
+        {
+          "surface": "track 2",
+          "char_start": 407,
+          "char_end": 414,
+          "heading": "SUMMARY",
+          "page": 2,
+          "evidence": "al/permission and drove out towards the free track, where Train 190075 was simultaneously on its way to the platform on track 2. The route was single-track, and the two trains were scheduled to cross each other at Nr. Asmindrup Station at 18:45."
+        }
+      ]
+    },
+    {
+      "name": "crossing 55",
+      "surfaces": [
+        "crossing 55"
+      ],
+      "category": "level crossing",
+      "relation": "site",
+      "relation_detail": "level crossing activated on departure",
+      "confidence": 0.9,
+      "mentions": [
+        {
+          "surface": "crossing 55",
+          "char_start": 895,
+          "char_end": 906,
+          "heading": "CONCLUSION",
+          "page": 2,
+          "evidence": "1 starting the train without permission. In addition, this perception could have been strengthened by the initiation of crossing 55, which reflected a normal departure without crossing. The Odsherredsbanen, which was not equipped with a train control"
+        }
+      ]
+    }
+  ]
+}

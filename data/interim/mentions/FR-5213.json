@@ -1,0 +1,1898 @@
+{
+  "doc_id": "FR-5213",
+  "model_version": "gemini-3.7-flash",
+  "entities": [
+    {
+      "name": "500 000",
+      "surfaces": [
+        "500 000",
+        "ligne n° 500 000",
+        "ligne Chartres - Bordeaux"
+      ],
+      "category": "line",
+      "relation": "site",
+      "relation_detail": "line where rail breaks occurred",
+      "confidence": 0.98,
+      "mentions": [
+        {
+          "surface": "ligne n° 500 000",
+          "char_start": 6090,
+          "char_end": 6106,
+          "heading": "2.1 Les lignes ferroviaires concernées",
+          "page": 15,
+          "evidence": "es lignes ferroviaires concernées L'ensemble du parcours Mazières-en-Gâtine - Bassens du train n° 72049 se situe sur la ligne n° 500 000 du RFN, ancienne ligne Chartres - Bordeaux des Chemins de Fer de l'État. Figure 2 : Carte des sections de lignes emprun"
+        },
+        {
+          "surface": "500 000",
+          "char_start": 6099,
+          "char_end": 6106,
+          "heading": "2.1 Les lignes ferroviaires concernées",
+          "page": 15,
+          "evidence": "ferroviaires concernées L'ensemble du parcours Mazières-en-Gâtine - Bassens du train n° 72049 se situe sur la ligne n° 500 000 du RFN, ancienne ligne Chartres - Bordeaux des Chemins de Fer de l'État. Figure 2 : Carte des sections de lignes emprun"
+        },
+        {
+          "surface": "ligne Chartres - Bordeaux",
+          "char_start": 6124,
+          "char_end": 6149,
+          "heading": "2.1 Les lignes ferroviaires concernées",
+          "page": 15,
+          "evidence": "L'ensemble du parcours Mazières-en-Gâtine - Bassens du train n° 72049 se situe sur la ligne n° 500 000 du RFN, ancienne ligne Chartres - Bordeaux des Chemins de Fer de l'État. Figure 2 : Carte des sections de lignes empruntées par le train n° 72049 En pratique,"
+        }
+      ]
+    },
+    {
+      "name": "carrière Kléber Moreau",
+      "surfaces": [
+        "embranchement ferroviaire de la carrière Kléber Moreau",
+        "embranchement Kléber Moreau",
+        "embranchement des carrières Kléber Moreau",
+        "carrière Kléber Moreau",
+        "carrières Kléber Moreau"
+      ],
+      "category": "private siding",
+      "relation": "route_point",
+      "relation_detail": "origin siding of freight train",
+      "confidence": 0.97,
+      "mentions": [
+        {
+          "surface": "embranchement ferroviaire de la carrière Kléber Moreau",
+          "char_start": 8217,
+          "char_end": 8271,
+          "heading": "2.5 Le train n° 72049",
+          "page": 18,
+          "evidence": "tion en cause dans l'événement est un train de fret de l'entreprise ferroviaire (EF) SNCF Mobilités qui circule entre l'embranchement ferroviaire de la carrière Kléber Moreau à Mazières-en-Gâtine (79) et le terminal de Bassens (33). Stricto sensu , elle ne porte le numéro 72049"
+        },
+        {
+          "surface": "carrière Kléber Moreau",
+          "char_start": 8249,
+          "char_end": 8271,
+          "heading": "2.5 Le train n° 72049",
+          "page": 18,
+          "evidence": "st un train de fret de l'entreprise ferroviaire (EF) SNCF Mobilités qui circule entre l'embranchement ferroviaire de la carrière Kléber Moreau à Mazières-en-Gâtine (79) et le terminal de Bassens (33). Stricto sensu , elle ne porte le numéro 72049"
+        },
+        {
+          "surface": "embranchement Kléber Moreau",
+          "char_start": 19219,
+          "char_end": 19246,
+          "heading": "4.3.2 Les opérations au départ du train à Mazières-en-Gâtine",
+          "page": 42,
+          "evidence": "rt du train à Mazières-en-Gâtine La reconnaissance de l'aptitude au transport (RAT) 12 de la rame a été effectuée sur l'embranchement Kléber Moreau par les agents sol après la mise en tête des engins moteurs. La RAT ne prévoit pas la recherche des défauts des tables"
+        },
+        {
+          "surface": "embranchement des carrières Kléber Moreau",
+          "char_start": 24158,
+          "char_end": 24199,
+          "heading": "5 Restitution du déroulement de l'événement",
+          "page": 49,
+          "evidence": "ement de l'événement Le 13 décembre 2016 matin une rame de 18 wagons de type EX 90 chargés de granulats se trouve sur l'embranchement des carrières Kléber Moreau à Mazières-en-Gâtine (79), en attente d'expédition vers le terminal de Bordeaux-Bassens par le train n° 72049. En deuxi"
+        },
+        {
+          "surface": "carrières Kléber Moreau",
+          "char_start": 24176,
+          "char_end": 24199,
+          "heading": "5 Restitution du déroulement de l'événement",
+          "page": 49,
+          "evidence": "nt Le 13 décembre 2016 matin une rame de 18 wagons de type EX 90 chargés de granulats se trouve sur l'embranchement des carrières Kléber Moreau à Mazières-en-Gâtine (79), en attente d'expédition vers le terminal de Bordeaux-Bassens par le train n° 72049. En deuxi"
+        }
+      ]
+    },
+    {
+      "name": "Mazières-en-Gâtine",
+      "surfaces": [
+        "Mazières-en-Gâtine",
+        "Mazièresen-Gâtine",
+        "Mazières",
+        "gare de Mazières-en-Gâtine"
+      ],
+      "category": "small station",
+      "relation": "route_point",
+      "relation_detail": "departure station of freight train",
+      "confidence": 0.98,
+      "mentions": [
+        {
+          "surface": "gare de Mazières-en-Gâtine",
+          "char_start": 1833,
+          "char_end": 1859,
+          "heading": "Résumé",
+          "page": 11,
+          "evidence": "ulation à vide, et ont été aggravés par un nouvel enrayage initié dans une zone de faible adhérence située peu après la gare de Mazières-en-Gâtine, origine du train. L'essieu a ensuite glissé sans tourner jusqu'au premier arrêt situé à Niort. Il s'est remis en rotat"
+        },
+        {
+          "surface": "Mazières-en-Gâtine",
+          "char_start": 1841,
+          "char_end": 1859,
+          "heading": "Résumé",
+          "page": 11,
+          "evidence": "à vide, et ont été aggravés par un nouvel enrayage initié dans une zone de faible adhérence située peu après la gare de Mazières-en-Gâtine, origine du train. L'essieu a ensuite glissé sans tourner jusqu'au premier arrêt situé à Niort. Il s'est remis en rotat"
+        },
+        {
+          "surface": "Mazières",
+          "char_start": 1841,
+          "char_end": 1849,
+          "heading": "Résumé",
+          "page": 11,
+          "evidence": "à vide, et ont été aggravés par un nouvel enrayage initié dans une zone de faible adhérence située peu après la gare de Mazières-en-Gâtine, origine du train. L'essieu a ensuite glissé sans tourner jusqu'au premier arrêt situé à Niort. Il s'est remi"
+        },
+        {
+          "surface": "Mazièresen-Gâtine",
+          "char_start": 3590,
+          "char_end": 3607,
+          "heading": "1.1 L'événement",
+          "page": 13,
+          "evidence": "is, à 11 h 40, un troisième au PK 532,820. Pendant ce temps, le train de fret n° 72049 chargé de granulats au départ de Mazièresen-Gâtine (entre Niort et Parthenay) et à destination de Bassens (Bordeaux) est arrêté à 9 h 08 à l'initiative de l'agent circula"
+        },
+        {
+          "surface": "Mazières-en-Gâtine",
+          "char_start": 6027,
+          "char_end": 6045,
+          "heading": "2.1 Les lignes ferroviaires concernées",
+          "page": 15,
+          "evidence": "é est localisé sur la voie unique de Niort à Saintes. ## 2.1 Les lignes ferroviaires concernées L'ensemble du parcours Mazières-en-Gâtine - Bassens du train n° 72049 se situe sur la ligne n° 500 000 du RFN, ancienne ligne Chartres - Bordeaux des Chemins de"
+        },
+        {
+          "surface": "Mazières",
+          "char_start": 6027,
+          "char_end": 6035,
+          "heading": "2.1 Les lignes ferroviaires concernées",
+          "page": 15,
+          "evidence": "é est localisé sur la voie unique de Niort à Saintes. ## 2.1 Les lignes ferroviaires concernées L'ensemble du parcours Mazières-en-Gâtine - Bassens du train n° 72049 se situe sur la ligne n° 500 000 du RFN, ancienne ligne Chartres - Bordeaux des C"
+        },
+        {
+          "surface": "Mazières-en-Gâtine",
+          "char_start": 8274,
+          "char_end": 8292,
+          "heading": "2.5 Le train n° 72049",
+          "page": 18,
+          "evidence": "entreprise ferroviaire (EF) SNCF Mobilités qui circule entre l'embranchement ferroviaire de la carrière Kléber Moreau à Mazières-en-Gâtine (79) et le terminal de Bassens (33). Stricto sensu , elle ne porte le numéro 72049 que sur le par"
+        },
+        {
+          "surface": "Mazières",
+          "char_start": 8274,
+          "char_end": 8282,
+          "heading": "2.5 Le train n° 72049",
+          "page": 18,
+          "evidence": "entreprise ferroviaire (EF) SNCF Mobilités qui circule entre l'embranchement ferroviaire de la carrière Kléber Moreau à Mazières-en-Gâtine (79) et le terminal de Bassens (33). Stricto sensu , elle ne porte le numéro 72049 que sur"
+        },
+        {
+          "surface": "Mazières",
+          "char_start": 10577,
+          "char_end": 10585,
+          "heading": "3.1.2 Les déclarations du conducteur en formation",
+          "page": 23,
+          "evidence": "qu'à Hourcade sans dépasser 20 km/h. » ## 3.1.2 Les déclarations du conducteur en formation « …/… En ligne entre Mazières et Niort, lors d'un freinage, le conducteur et moi-même constatons un enrayage sur l'indicateur de vi"
+        },
+        {
+          "surface": "Mazières-en-Gâtine",
+          "char_start": 19113,
+          "char_end": 19131,
+          "heading": "4.3.2 Les opérations au départ du train à Mazières-en-Gâtine",
+          "page": 42,
+          "evidence": "cours du train n° 72049 mais plutôt pendant un parcours précédent à vide. ## 4.3.2 Les opérations au départ du train à Mazières-en-Gâtine La reconnaissance de l'aptitude au transport (RAT) 12 de la rame a été effectuée sur l'embranchement Kléber Moreau par"
+        },
+        {
+          "surface": "Mazières",
+          "char_start": 19113,
+          "char_end": 19121,
+          "heading": "4.3.2 Les opérations au départ du train à Mazières-en-Gâtine",
+          "page": 42,
+          "evidence": "cours du train n° 72049 mais plutôt pendant un parcours précédent à vide. ## 4.3.2 Les opérations au départ du train à Mazières-en-Gâtine La reconnaissance de l'aptitude au transport (RAT) 12 de la rame a été effectuée sur l'embranchement Kléber M"
+        },
+        {
+          "surface": "Mazières-en-Gâtine",
+          "char_start": 24202,
+          "char_end": 24220,
+          "heading": "5 Restitution du déroulement de l'événement",
+          "page": 49,
+          "evidence": "in une rame de 18 wagons de type EX 90 chargés de granulats se trouve sur l'embranchement des carrières Kléber Moreau à Mazières-en-Gâtine (79), en attente d'expédition vers le terminal de Bordeaux-Bassens par le train n° 72049. En deuxième position de cette"
+        },
+        {
+          "surface": "Mazières",
+          "char_start": 24202,
+          "char_end": 24210,
+          "heading": "5 Restitution du déroulement de l'événement",
+          "page": 49,
+          "evidence": "in une rame de 18 wagons de type EX 90 chargés de granulats se trouve sur l'embranchement des carrières Kléber Moreau à Mazières-en-Gâtine (79), en attente d'expédition vers le terminal de Bordeaux-Bassens par le train n° 72049. En deuxième positio"
+        },
+        {
+          "surface": "gare de Mazières-en-Gâtine",
+          "char_start": 29289,
+          "char_end": 29315,
+          "heading": "6.1 Les causes de l'événement",
+          "page": 51,
+          "evidence": "ulation à vide, et ont été aggravés par un nouvel enrayage initié dans une zone de faible adhérence située peu après la gare de Mazières-en-Gâtine, origine du train. L'essieu a ensuite glissé sans tourner jusqu'au premier arrêt situé à Niort. Il s'est remis en rotat"
+        },
+        {
+          "surface": "Mazières-en-Gâtine",
+          "char_start": 29297,
+          "char_end": 29315,
+          "heading": "6.1 Les causes de l'événement",
+          "page": 51,
+          "evidence": "à vide, et ont été aggravés par un nouvel enrayage initié dans une zone de faible adhérence située peu après la gare de Mazières-en-Gâtine, origine du train. L'essieu a ensuite glissé sans tourner jusqu'au premier arrêt situé à Niort. Il s'est remis en rotat"
+        },
+        {
+          "surface": "Mazières",
+          "char_start": 29297,
+          "char_end": 29305,
+          "heading": "6.1 Les causes de l'événement",
+          "page": 51,
+          "evidence": "à vide, et ont été aggravés par un nouvel enrayage initié dans une zone de faible adhérence située peu après la gare de Mazières-en-Gâtine, origine du train. L'essieu a ensuite glissé sans tourner jusqu'au premier arrêt situé à Niort. Il s'est remi"
+        }
+      ]
+    },
+    {
+      "name": "Niort",
+      "surfaces": [
+        "Niort",
+        "gare de Niort"
+      ],
+      "category": "station",
+      "relation": "route_point",
+      "relation_detail": "intermediate stop of freight train",
+      "confidence": 0.99,
+      "mentions": [
+        {
+          "surface": "Niort",
+          "char_start": 1404,
+          "char_end": 1409,
+          "heading": "Résumé",
+          "page": 11,
+          "evidence": "dans un secteur de 50 km de la ligne Saintes - Bordeaux. Un cas isolé est localisé sur la voie unique de Niort à Saintes. Ces ruptures ont été causées par les chocs violents occasionnés par la circulation d'un wagon du train n° 72"
+        },
+        {
+          "surface": "Niort",
+          "char_start": 1949,
+          "char_end": 1954,
+          "heading": "Résumé",
+          "page": 11,
+          "evidence": "la gare de Mazières-en-Gâtine, origine du train. L'essieu a ensuite glissé sans tourner jusqu'au premier arrêt situé à Niort. Il s'est remis en rotation au départ de cette gare. Malgré le bruit et les trépidations produites par le roulement de"
+        },
+        {
+          "surface": "Niort",
+          "char_start": 3615,
+          "char_end": 3620,
+          "heading": "1.1 L'événement",
+          "page": 13,
+          "evidence": "me au PK 532,820. Pendant ce temps, le train de fret n° 72049 chargé de granulats au départ de Mazièresen-Gâtine (entre Niort et Parthenay) et à destination de Bassens (Bordeaux) est arrêté à 9 h 08 à l'initiative de l'agent circulation de Saint"
+        },
+        {
+          "surface": "Niort",
+          "char_start": 5247,
+          "char_end": 5252,
+          "heading": "1.1 L'événement",
+          "page": 14,
+          "evidence": "Des tournées à pied sont effectuées sur la totalité du parcours du train ; une rupture est détectée au PK 427,030 entre Niort et Saintes et une autre au PK 567 vers Saint-Mariens. Entre le 15 et le 18 décembre, un planning de tournées est mis en"
+        },
+        {
+          "surface": "Niort",
+          "char_start": 5418,
+          "char_end": 5423,
+          "heading": "1.1 L'événement",
+          "page": 14,
+          "evidence": "Mariens. Entre le 15 et le 18 décembre, un planning de tournées est mis en œuvre par l'unité de production (UP) Voie de Niort. Une rupture est détectée le 15 matin au PK 548,980, lors d'une tournée en train. Une auscultation par train de contrôl"
+        },
+        {
+          "surface": "Niort",
+          "char_start": 5944,
+          "char_end": 5949,
+          "heading": "1.1 L'événement",
+          "page": 14,
+          "evidence": "ze se trouvent dans un secteur de 50 km de la ligne Saintes - Bordeaux. Un cas isolé est localisé sur la voie unique de Niort à Saintes. ## 2.1 Les lignes ferroviaires concernées L'ensemble du parcours Mazières-en-Gâtine - Bassens du train n° 7"
+        },
+        {
+          "surface": "Niort",
+          "char_start": 6501,
+          "char_end": 6506,
+          "heading": "2.1 Les lignes ferroviaires concernées",
+          "page": 15,
+          "evidence": "érents mais qui admettent toutes trois la circulation des wagons en charge D 1 : - la section à voie unique Parthenay - Niort, qui relève du groupe UIC 9 SV ; - la section à une voie banalisée Niort - Saintes, qui relève du groupe UIC 8 AV ; - l"
+        },
+        {
+          "surface": "Niort",
+          "char_start": 6574,
+          "char_end": 6579,
+          "heading": "2.1 Les lignes ferroviaires concernées",
+          "page": 15,
+          "evidence": "e D 1 : - la section à voie unique Parthenay - Niort, qui relève du groupe UIC 9 SV ; - la section à une voie banalisée Niort - Saintes, qui relève du groupe UIC 8 AV ; - la section à double voie Saintes- Bordeaux qui relève du groupe UIC 7 AV 2"
+        },
+        {
+          "surface": "Niort",
+          "char_start": 7019,
+          "char_end": 7024,
+          "heading": "2.2 La section de ligne Saintes - Bordeaux",
+          "page": 16,
+          "evidence": "cette section à double voie supporte un trafic relativement important car elle constitue le tronc commun de la relation Niort - Bordeaux et de la relation Nantes - La Rochelle - Bordeaux. La vitesse maximale des trains est variable selon les sec"
+        },
+        {
+          "surface": "Niort",
+          "char_start": 8420,
+          "char_end": 8425,
+          "heading": "2.5 Le train n° 72049",
+          "page": 18,
+          "evidence": "le terminal de Bassens (33). Stricto sensu , elle ne porte le numéro 72049 que sur le parcours Niort - Bassens. Toutefois, dans un but de simplification, dans ce rapport, le terme « train n° 72049 » désigne l'ensembl"
+        },
+        {
+          "surface": "Niort",
+          "char_start": 10593,
+          "char_end": 10598,
+          "heading": "3.1.2 Les déclarations du conducteur en formation",
+          "page": 23,
+          "evidence": "ns dépasser 20 km/h. » ## 3.1.2 Les déclarations du conducteur en formation « …/… En ligne entre Mazières et Niort, lors d'un freinage, le conducteur et moi-même constatons un enrayage sur l'indicateur de vitesse. Le con"
+        },
+        {
+          "surface": "Niort",
+          "char_start": 10836,
+          "char_end": 10841,
+          "heading": "3.1.2 Les déclarations du conducteur en formation",
+          "page": 23,
+          "evidence": "onducteur desserre aussitôt. Ce genre d'enrayage est fréquent sur cette ligne à cette période de l'année. À l'arrivée à Niort nous tirons jusqu'au signal de sortie [fermé]. Je ne vois pas d'AC sur le quai pour vérifier le train au défilé. À l'ou"
+        },
+        {
+          "surface": "Niort",
+          "char_start": 20550,
+          "char_end": 20555,
+          "heading": "4.3.3 La surveillance des trains en marche (STEM)",
+          "page": 42,
+          "evidence": "a surveillance systématique des trains. Sur le parcours du train n° 72049, ces postes de surveillance systématique sont Niort, Saintes, Beillant et Saint-Mariens. Les autres postes et gares, comme Saint-Jean-d'Angély et Jonzac, concourent à la s"
+        },
+        {
+          "surface": "Niort",
+          "char_start": 20758,
+          "char_end": 20763,
+          "heading": "Niort (PK 415)",
+          "page": 42,
+          "evidence": "d'Angély et Jonzac, concourent à la surveillance « Toutes les fois que l'exécution normale du service le permet » . ## Niort (PK 415) La première rupture se situe au PK 427,030 soit 12 km après la gare de Niort. Il est donc très probable qu"
+        },
+        {
+          "surface": "gare de Niort",
+          "char_start": 20836,
+          "char_end": 20849,
+          "heading": "Niort (PK 415)",
+          "page": 42,
+          "evidence": "tion normale du service le permet » . ## Niort (PK 415) La première rupture se situe au PK 427,030 soit 12 km après la gare de Niort. Il est donc très probable que les méplats du wagon en cause avaient déjà atteint une taille"
+        },
+        {
+          "surface": "Niort",
+          "char_start": 20844,
+          "char_end": 20849,
+          "heading": "Niort (PK 415)",
+          "page": 42,
+          "evidence": "male du service le permet » . ## Niort (PK 415) La première rupture se situe au PK 427,030 soit 12 km après la gare de Niort. Il est donc très probable que les méplats du wagon en cause avaient déjà atteint une taille"
+        },
+        {
+          "surface": "Niort",
+          "char_start": 26290,
+          "char_end": 26295,
+          "heading": "5 Restitution du déroulement de l'événement",
+          "page": 49,
+          "evidence": ". En général, après un arrêt, un tel essieu se remet à tourner. Lors du redémarrage après l'arrêt au signal d'entrée de Niort, il est donc très probable que l'essieu se soit remis en rotation mais sans certitude. Il est possible qu'il se soit bl"
+        },
+        {
+          "surface": "Niort",
+          "char_start": 26596,
+          "char_end": 26601,
+          "heading": "5 Restitution du déroulement de l'événement",
+          "page": 49,
+          "evidence": "rtie fermé. Quoi qu'il en soit, lors du passage à faible vitesse du train devant son poste, l'agent circulation (AC) de Niort présent sur le quai ne constate rien d'anormal. À 5 h 47, le train part de Niort, il prend sa vitesse maximale autorisé"
+        },
+        {
+          "surface": "Niort",
+          "char_start": 26677,
+          "char_end": 26682,
+          "heading": "5 Restitution du déroulement de l'événement",
+          "page": 49,
+          "evidence": "son poste, l'agent circulation (AC) de Niort présent sur le quai ne constate rien d'anormal. À 5 h 47, le train part de Niort, il prend sa vitesse maximale autorisée qui est de 80 km/h. À ce moment l'essieu avarié est en rotation et environ 12 k"
+        },
+        {
+          "surface": "Niort",
+          "char_start": 26810,
+          "char_end": 26815,
+          "heading": "5 Restitution du déroulement de l'événement",
+          "page": 49,
+          "evidence": "nd sa vitesse maximale autorisée qui est de 80 km/h. À ce moment l'essieu avarié est en rotation et environ 12 km après Niort, il provoque une première rupture de rail. Celle-ci n'est pas immédiatement détectée car n'étant pas dans une zone de c"
+        },
+        {
+          "surface": "Niort",
+          "char_start": 29405,
+          "char_end": 29410,
+          "heading": "6.1 Les causes de l'événement",
+          "page": 51,
+          "evidence": "la gare de Mazières-en-Gâtine, origine du train. L'essieu a ensuite glissé sans tourner jusqu'au premier arrêt situé à Niort. Il s'est remis en rotation au départ de cette gare. Malgré le bruit et les trépidations produites par le roulement de"
+        }
+      ]
+    },
+    {
+      "name": "PK 415",
+      "surfaces": [
+        "PK 415",
+        "415"
+      ],
+      "category": "kilometre post",
+      "relation": "route_point",
+      "relation_detail": "kilometre post of Niort station",
+      "confidence": 0.95,
+      "mentions": [
+        {
+          "surface": "PK 415",
+          "char_start": 20765,
+          "char_end": 20771,
+          "heading": "Niort (PK 415)",
+          "page": 42,
+          "evidence": "y et Jonzac, concourent à la surveillance « Toutes les fois que l'exécution normale du service le permet » . ## Niort (PK 415) La première rupture se situe au PK 427,030 soit 12 km après la gare de Niort. Il est donc très probable que les"
+        },
+        {
+          "surface": "415",
+          "char_start": 20768,
+          "char_end": 20771,
+          "heading": "Niort (PK 415)",
+          "page": 42,
+          "evidence": "t Jonzac, concourent à la surveillance « Toutes les fois que l'exécution normale du service le permet » . ## Niort (PK 415) La première rupture se situe au PK 427,030 soit 12 km après la gare de Niort. Il est donc très probable que les"
+        }
+      ]
+    },
+    {
+      "name": "PK 427,030",
+      "surfaces": [
+        "PK 427,030",
+        "427,030"
+      ],
+      "category": "kilometre post",
+      "relation": "site",
+      "relation_detail": "broken rail site",
+      "confidence": 0.99,
+      "mentions": [
+        {
+          "surface": "PK 427,030",
+          "char_start": 5230,
+          "char_end": 5240,
+          "heading": "1.1 L'événement",
+          "page": 14,
+          "evidence": "Pons et Jonzac. Des tournées à pied sont effectuées sur la totalité du parcours du train ; une rupture est détectée au PK 427,030 entre Niort et Saintes et une autre au PK 567 vers Saint-Mariens. Entre le 15 et le 18 décembre, un planning de tournée"
+        },
+        {
+          "surface": "427,030",
+          "char_start": 5233,
+          "char_end": 5240,
+          "heading": "1.1 L'événement",
+          "page": 14,
+          "evidence": "ns et Jonzac. Des tournées à pied sont effectuées sur la totalité du parcours du train ; une rupture est détectée au PK 427,030 entre Niort et Saintes et une autre au PK 567 vers Saint-Mariens. Entre le 15 et le 18 décembre, un planning de tournée"
+        },
+        {
+          "surface": "PK 427,030",
+          "char_start": 20805,
+          "char_end": 20815,
+          "heading": "Niort (PK 415)",
+          "page": 42,
+          "evidence": "e « Toutes les fois que l'exécution normale du service le permet » . ## Niort (PK 415) La première rupture se situe au PK 427,030 soit 12 km après la gare de Niort. Il est donc très probable que les méplats du wagon en cause avaien"
+        },
+        {
+          "surface": "427,030",
+          "char_start": 20808,
+          "char_end": 20815,
+          "heading": "Niort (PK 415)",
+          "page": 42,
+          "evidence": "Toutes les fois que l'exécution normale du service le permet » . ## Niort (PK 415) La première rupture se situe au PK 427,030 soit 12 km après la gare de Niort. Il est donc très probable que les méplats du wagon en cause avaien"
+        }
+      ]
+    },
+    {
+      "name": "Saint-Jean-d'Angély",
+      "surfaces": [
+        "Saint-Jean-d'Angély",
+        "gare de Saint-Jean-d'Angély"
+      ],
+      "category": "small station",
+      "relation": "route_point",
+      "relation_detail": "station passed by train",
+      "confidence": 0.97,
+      "mentions": [
+        {
+          "surface": "Saint-Jean-d'Angély",
+          "char_start": 11032,
+          "char_end": 11051,
+          "heading": "3.1.2 Les déclarations du conducteur en formation",
+          "page": 23,
+          "evidence": "le quai pour vérifier le train au défilé. À l'ouverture du signal nous repartons en direction de Saintes. Au passage à Saint-Jean-d'Angély, l'AC est sur le quai et regarde le train au défilé. Arrivés à Saintes, arrêt en bout de quai. Pendant l'arrêt nous eff"
+        },
+        {
+          "surface": "Saint-Jean-d'Angély",
+          "char_start": 20627,
+          "char_end": 20646,
+          "heading": "4.3.3 La surveillance des trains en marche (STEM)",
+          "page": 42,
+          "evidence": "s postes de surveillance systématique sont Niort, Saintes, Beillant et Saint-Mariens. Les autres postes et gares, comme Saint-Jean-d'Angély et Jonzac, concourent à la surveillance « Toutes les fois que l'exécution normale du service le permet » . ## Niort (P"
+        },
+        {
+          "surface": "gare de Saint-Jean-d'Angély",
+          "char_start": 27007,
+          "char_end": 27034,
+          "heading": "5 Restitution du déroulement de l'événement",
+          "page": 50,
+          "evidence": "ment détectée car n'étant pas dans une zone de circuit de voie. Le train poursuit sa route, et à 6 h 35, il franchit la gare de Saint-Jean-d'Angély à 50 km/h. L'agent circulation assurant la STEM sur le quai entend le bruit d'un méplat mais ne le considère pas comme"
+        },
+        {
+          "surface": "Saint-Jean-d'Angély",
+          "char_start": 27015,
+          "char_end": 27034,
+          "heading": "5 Restitution du déroulement de l'événement",
+          "page": 50,
+          "evidence": "ectée car n'étant pas dans une zone de circuit de voie. Le train poursuit sa route, et à 6 h 35, il franchit la gare de Saint-Jean-d'Angély à 50 km/h. L'agent circulation assurant la STEM sur le quai entend le bruit d'un méplat mais ne le considère pas comme"
+        }
+      ]
+    },
+    {
+      "name": "Saintes",
+      "surfaces": [
+        "Saintes",
+        "gare de Saintes"
+      ],
+      "category": "station",
+      "relation": "route_point",
+      "relation_detail": "intermediate stop of freight train",
+      "confidence": 0.99,
+      "mentions": [
+        {
+          "surface": "Saintes",
+          "char_start": 146,
+          "char_end": 153,
+          "heading": "Résumé",
+          "page": 11,
+          "evidence": "016 vers 8 h 30, les passages à niveau (PN) 447 et 462 situés respectivement à Pons et à Jonzac sur la section de ligne Saintes - Bordeaux sont signalés en « raté d'ouverture ». L'agent du service électrique (SES) appelé pour remédier au dérangeme"
+        },
+        {
+          "surface": "Saintes",
+          "char_start": 947,
+          "char_end": 954,
+          "heading": "Résumé",
+          "page": 11,
+          "evidence": "s entre Pons et Jonzac, trois nouvelles ruptures de rails sont détectées. La journée du 14, une tournée en cabine entre Saintes et Saint-Mariens permet de détecter deux nouvelles ruptures de rails entre Pons et Jonzac. Les jours suivants, des tour"
+        },
+        {
+          "surface": "Saintes",
+          "char_start": 1336,
+          "char_end": 1343,
+          "heading": "Résumé",
+          "page": 11,
+          "evidence": "i sont constatées sur le parcours du train. Douze se trouvent dans un secteur de 50 km de la ligne Saintes - Bordeaux. Un cas isolé est localisé sur la voie unique de Niort à Saintes. Ces ruptures ont été causées par les chocs"
+        },
+        {
+          "surface": "Saintes",
+          "char_start": 1412,
+          "char_end": 1419,
+          "heading": "Résumé",
+          "page": 11,
+          "evidence": "un secteur de 50 km de la ligne Saintes - Bordeaux. Un cas isolé est localisé sur la voie unique de Niort à Saintes. Ces ruptures ont été causées par les chocs violents occasionnés par la circulation d'un wagon du train n° 72049 dont l"
+        },
+        {
+          "surface": "Saintes",
+          "char_start": 3161,
+          "char_end": 3168,
+          "heading": "1.1 L'événement",
+          "page": 13,
+          "evidence": "ent Le 13 décembre 2016 vers 8 h 30, les PN 447 et 462 situés respectivement à Pons et à Jonzac sur la section de ligne Saintes - Bordeaux sont signalés en « raté d'ouverture ». L'agent du service électrique (SES) appelé pour remédier au dérangeme"
+        },
+        {
+          "surface": "Saintes",
+          "char_start": 5028,
+          "char_end": 5035,
+          "heading": "1.1 L'événement",
+          "page": 14,
+          "evidence": "écide de limiter la vitesse des trains à 40 km/h entre les PK 516 et 534. La journée du 14, une tournée en cabine entre Saintes et Saint-Mariens permet de détecter deux nouvelles ruptures de rails entre Pons et Jonzac. Des tournées à pied sont eff"
+        },
+        {
+          "surface": "Saintes",
+          "char_start": 5256,
+          "char_end": 5263,
+          "heading": "1.1 L'événement",
+          "page": 14,
+          "evidence": "ées à pied sont effectuées sur la totalité du parcours du train ; une rupture est détectée au PK 427,030 entre Niort et Saintes et une autre au PK 567 vers Saint-Mariens. Entre le 15 et le 18 décembre, un planning de tournées est mis en œuvre par"
+        },
+        {
+          "surface": "Saintes",
+          "char_start": 5876,
+          "char_end": 5883,
+          "heading": "1.1 L'événement",
+          "page": 14,
+          "evidence": "790. Au total, ce sont 13 ruptures de rails qui sont constatées. Douze se trouvent dans un secteur de 50 km de la ligne Saintes - Bordeaux. Un cas isolé est localisé sur la voie unique de Niort à Saintes. ## 2.1 Les lignes ferroviaires concernées"
+        },
+        {
+          "surface": "Saintes",
+          "char_start": 5952,
+          "char_end": 5959,
+          "heading": "1.1 L'événement",
+          "page": 14,
+          "evidence": "ouvent dans un secteur de 50 km de la ligne Saintes - Bordeaux. Un cas isolé est localisé sur la voie unique de Niort à Saintes. ## 2.1 Les lignes ferroviaires concernées L'ensemble du parcours Mazières-en-Gâtine - Bassens du train n° 72049 se si"
+        },
+        {
+          "surface": "Saintes",
+          "char_start": 6582,
+          "char_end": 6589,
+          "heading": "2.1 Les lignes ferroviaires concernées",
+          "page": 15,
+          "evidence": "- la section à voie unique Parthenay - Niort, qui relève du groupe UIC 9 SV ; - la section à une voie banalisée Niort - Saintes, qui relève du groupe UIC 8 AV ; - la section à double voie Saintes- Bordeaux qui relève du groupe UIC 7 AV 2 . C'est s"
+        },
+        {
+          "surface": "Saintes",
+          "char_start": 6650,
+          "char_end": 6657,
+          "heading": "2.1 Les lignes ferroviaires concernées",
+          "page": 15,
+          "evidence": "IC 9 SV ; - la section à une voie banalisée Niort - Saintes, qui relève du groupe UIC 8 AV ; - la section à double voie Saintes- Bordeaux qui relève du groupe UIC 7 AV 2 . C'est sur cette dernière section que se sont produites 12 des 13 ruptures d"
+        },
+        {
+          "surface": "Saintes",
+          "char_start": 6854,
+          "char_end": 6861,
+          "heading": "2.2 La section de ligne Saintes - Bordeaux",
+          "page": 16,
+          "evidence": "que se sont produites 12 des 13 ruptures de rails qui font l'objet de la présente enquête. ## 2.2 La section de ligne Saintes - Bordeaux Bien que non électrifiée, cette section à double voie supporte un trafic relativement important car elle con"
+        },
+        {
+          "surface": "Saintes",
+          "char_start": 7515,
+          "char_end": 7522,
+          "heading": "2.2 La section de ligne Saintes - Bordeaux",
+          "page": 16,
+          "evidence": "éral de la voie . Figure 3 : Vitesse maximale des trains Voie 1 Elle est équipée du block automatique lumineux (BAL) de Saintes à Beillant puis du block automatique à permissivité restreinte (BAPR) à compteur d'essieux au-delà de Beillant. Avec ce"
+        },
+        {
+          "surface": "Saintes",
+          "char_start": 11010,
+          "char_end": 11017,
+          "heading": "3.1.2 Les déclarations du conducteur en formation",
+          "page": 23,
+          "evidence": "e ne vois pas d'AC sur le quai pour vérifier le train au défilé. À l'ouverture du signal nous repartons en direction de Saintes. Au passage à Saint-Jean-d'Angély, l'AC est sur le quai et regarde le train au défilé. Arrivés à Saintes, arrêt en bout"
+        },
+        {
+          "surface": "Saintes",
+          "char_start": 11115,
+          "char_end": 11122,
+          "heading": "3.1.2 Les déclarations du conducteur en formation",
+          "page": 23,
+          "evidence": "n direction de Saintes. Au passage à Saint-Jean-d'Angély, l'AC est sur le quai et regarde le train au défilé. Arrivés à Saintes, arrêt en bout de quai. Pendant l'arrêt nous effectuons l'inspection visuelle des deux engins et du 1 er attelage. Le c"
+        },
+        {
+          "surface": "Saintes",
+          "char_start": 12180,
+          "char_end": 12187,
+          "heading": "3.1.2 Les déclarations du conducteur en formation",
+          "page": 24,
+          "evidence": "en partie caché par la semelle de frein, puis sur l'autre roue de l'essieu en question. …/… Le lendemain, de passage à Saintes avec un autre train, nous sommes garés et nous revoyons le chef de quai. [Nous parlons de l'incident de la veille et] i"
+        },
+        {
+          "surface": "Saintes",
+          "char_start": 15693,
+          "char_end": 15700,
+          "heading": "4.1.3 Les caractéristiques et l'état de l'infrastructure",
+          "page": 39,
+          "evidence": "riori l'influence des caractéristiques de l'infrastructure. À l'examen des caractéristiques globales de la voie 1 entre Saintes et Saint-Mariens on peut mettre en évidence trois parties dont les caractéristiques sont sensibleme"
+        },
+        {
+          "surface": "Saintes",
+          "char_start": 15847,
+          "char_end": 15854,
+          "heading": "4.1.3 Les caractéristiques et l'état de l'infrastructure",
+          "page": 39,
+          "evidence": "mettre en évidence trois parties dont les caractéristiques sont sensiblement différentes : - entre Saintes et le PK 516, une partie homogène équipée de rails et traverses modernes datant de 2010/2011 ;"
+        },
+        {
+          "surface": "Saintes",
+          "char_start": 16420,
+          "char_end": 16427,
+          "heading": "4.1.3 Les caractéristiques et l'état de l'infrastructure",
+          "page": 39,
+          "evidence": "Saint-Mariens, un équipement assez homogène avec, pour l'essentiel, des rails et des traverses de 1981. De Saintes au PK 516, Longueur approximative de la section = 25 km. De Saintes au PK 516, Nombre de ruptures au passage du train n"
+        },
+        {
+          "surface": "Saintes",
+          "char_start": 16488,
+          "char_end": 16495,
+          "heading": "4.1.3 Les caractéristiques et l'état de l'infrastructure",
+          "page": 39,
+          "evidence": "l'essentiel, des rails et des traverses de 1981. De Saintes au PK 516, Longueur approximative de la section = 25 km. De Saintes au PK 516, Nombre de ruptures au passage du train n° 72049 = 0. Du PK 516 au PK 546, Longueur approximative de la secti"
+        },
+        {
+          "surface": "Saintes",
+          "char_start": 20557,
+          "char_end": 20564,
+          "heading": "4.3.3 La surveillance des trains en marche (STEM)",
+          "page": 42,
+          "evidence": "illance systématique des trains. Sur le parcours du train n° 72049, ces postes de surveillance systématique sont Niort, Saintes, Beillant et Saint-Mariens. Les autres postes et gares, comme Saint-Jean-d'Angély et Jonzac, concourent à la surveillan"
+        },
+        {
+          "surface": "gare de Saintes",
+          "char_start": 27184,
+          "char_end": 27199,
+          "heading": "5 Restitution du déroulement de l'événement",
+          "page": 50,
+          "evidence": "n assurant la STEM sur le quai entend le bruit d'un méplat mais ne le considère pas comme anormal. Le train s'arrête en gare de Saintes à 7 h 08 et repart à 7 h 14. L'agent d'escale qui assure la STEM au départ du train détecte la présence d'un méplat. Il"
+        },
+        {
+          "surface": "Saintes",
+          "char_start": 27192,
+          "char_end": 27199,
+          "heading": "5 Restitution du déroulement de l'événement",
+          "page": 50,
+          "evidence": "nt la STEM sur le quai entend le bruit d'un méplat mais ne le considère pas comme anormal. Le train s'arrête en gare de Saintes à 7 h 08 et repart à 7 h 14. L'agent d'escale qui assure la STEM au départ du train détecte la présence d'un méplat. Il"
+        },
+        {
+          "surface": "Saintes",
+          "char_start": 32549,
+          "char_end": 32556,
+          "heading": "6.5 La régénération de l'infrastructure",
+          "page": 54,
+          "evidence": "n de l'ancienneté des rails, le BEA-TT préfère évoquer la problématique plus générale de l'état de l'infrastructure. De Saintes au PK 516, Longueur = 25 km. De Saintes au PK 516, Ruptures = 0. De Saintes au PK 516, Caractéristiques de la voie = Ho"
+        },
+        {
+          "surface": "Saintes",
+          "char_start": 32589,
+          "char_end": 32596,
+          "heading": "6.5 La régénération de l'infrastructure",
+          "page": 54,
+          "evidence": "réfère évoquer la problématique plus générale de l'état de l'infrastructure. De Saintes au PK 516, Longueur = 25 km. De Saintes au PK 516, Ruptures = 0. De Saintes au PK 516, Caractéristiques de la voie = Homogène ; rails et traverses de 2010/2011"
+        },
+        {
+          "surface": "Saintes",
+          "char_start": 32625,
+          "char_end": 32632,
+          "heading": "6.5 La régénération de l'infrastructure",
+          "page": 54,
+          "evidence": "générale de l'état de l'infrastructure. De Saintes au PK 516, Longueur = 25 km. De Saintes au PK 516, Ruptures = 0. De Saintes au PK 516, Caractéristiques de la voie = Homogène ; rails et traverses de 2010/2011. Du PK 516 au PK 546, Longueur = 30"
+        }
+      ]
+    },
+    {
+      "name": "Beillant",
+      "surfaces": [
+        "Beillant",
+        "gare de Beillant"
+      ],
+      "category": "junction",
+      "relation": "route_point",
+      "relation_detail": "station passed by train",
+      "confidence": 0.97,
+      "mentions": [
+        {
+          "surface": "Beillant",
+          "char_start": 4484,
+          "char_end": 4492,
+          "heading": "1.1 L'événement",
+          "page": 13,
+          "evidence": "e rails détectées le matin, une tournée de vérification en draisine est effectuée sur le parcours Beillant - Saint-Mariens qui couvre le secteur où les ruptures ont été constatées. Aucune anomalie n'est détectée et, à 17 h 18,"
+        },
+        {
+          "surface": "Beillant",
+          "char_start": 7525,
+          "char_end": 7533,
+          "heading": "2.2 La section de ligne Saintes - Bordeaux",
+          "page": 16,
+          "evidence": "voie . Figure 3 : Vitesse maximale des trains Voie 1 Elle est équipée du block automatique lumineux (BAL) de Saintes à Beillant puis du block automatique à permissivité restreinte (BAPR) à compteur d'essieux au-delà de Beillant. Avec ce type de BA"
+        },
+        {
+          "surface": "Beillant",
+          "char_start": 7625,
+          "char_end": 7633,
+          "heading": "2.2 La section de ligne Saintes - Bordeaux",
+          "page": 16,
+          "evidence": "(BAL) de Saintes à Beillant puis du block automatique à permissivité restreinte (BAPR) à compteur d'essieux au-delà de Beillant. Avec ce type de BAPR, les circuits de voie ne couvrent que les zones de gares et de passages à niveau. 1 En fonction d"
+        },
+        {
+          "surface": "gare de Beillant",
+          "char_start": 9619,
+          "char_end": 9635,
+          "heading": "3.1.1 Les déclarations du conducteur du train",
+          "page": 23,
+          "evidence": "r passer le TER de 8 h 43. Après quelques minutes, je reçois un appel de l'AC * de Saint-Mariens qui m'informe que la gare de Beillant signale des problèmes sur deux PN après le passage de mon train et me demande de le visiter pour s'assurer que celui-ci"
+        },
+        {
+          "surface": "Beillant",
+          "char_start": 9627,
+          "char_end": 9635,
+          "heading": "3.1.1 Les déclarations du conducteur du train",
+          "page": 23,
+          "evidence": "le TER de 8 h 43. Après quelques minutes, je reçois un appel de l'AC * de Saint-Mariens qui m'informe que la gare de Beillant signale des problèmes sur deux PN après le passage de mon train et me demande de le visiter pour s'assurer que celui-ci"
+        },
+        {
+          "surface": "Beillant",
+          "char_start": 11478,
+          "char_end": 11486,
+          "heading": "3.1.2 Les déclarations du conducteur en formation",
+          "page": 23,
+          "evidence": "AVIS d'une ANOMALIE sur la CIRCULATION (autre qu'incendie ou anomalie de chauffage ou de climatisation) » Au passage à Beillant, l'AC est sur le quai. À l'approche de Saint-Mariens, nous sommes arrêtés au signal C11. Le conducteur est avisé que de"
+        },
+        {
+          "surface": "Beillant",
+          "char_start": 20566,
+          "char_end": 20574,
+          "heading": "4.3.3 La surveillance des trains en marche (STEM)",
+          "page": 42,
+          "evidence": "ystématique des trains. Sur le parcours du train n° 72049, ces postes de surveillance systématique sont Niort, Saintes, Beillant et Saint-Mariens. Les autres postes et gares, comme Saint-Jean-d'Angély et Jonzac, concourent à la surveillance « Toute"
+        },
+        {
+          "surface": "gare de Beillant",
+          "char_start": 27435,
+          "char_end": 27451,
+          "heading": "5 Restitution du déroulement de l'événement",
+          "page": 50,
+          "evidence": ". Il le signale à l'agent circulation du poste, mais ce dernier ne juge pas utile de prendre de mesure particulière. La gare de Beillant est franchie à 7 h 28 à la vitesse de 52 km/h. L'AC sort sur le quai mais ne remarque rien d'anormal, trouvant que le t"
+        },
+        {
+          "surface": "Beillant",
+          "char_start": 27443,
+          "char_end": 27451,
+          "heading": "5 Restitution du déroulement de l'événement",
+          "page": 50,
+          "evidence": "signale à l'agent circulation du poste, mais ce dernier ne juge pas utile de prendre de mesure particulière. La gare de Beillant est franchie à 7 h 28 à la vitesse de 52 km/h. L'AC sort sur le quai mais ne remarque rien d'anormal, trouvant que le t"
+        }
+      ]
+    },
+    {
+      "name": "voie 1",
+      "surfaces": [
+        "Voie 1",
+        "voie 1"
+      ],
+      "category": "track",
+      "relation": "site",
+      "relation_detail": "track where rail breaks occurred",
+      "confidence": 0.95,
+      "mentions": [
+        {
+          "surface": "Voie 1",
+          "char_start": 7452,
+          "char_end": 7458,
+          "heading": "2.2 La section de ligne Saintes - Bordeaux",
+          "page": 16,
+          "evidence": "teur de 6,7 km au nord de Saint-Mariens en raison de l'état général de la voie . Figure 3 : Vitesse maximale des trains Voie 1 Elle est équipée du block automatique lumineux (BAL) de Saintes à Beillant puis du block automatique à permissivité res"
+        },
+        {
+          "surface": "voie 1",
+          "char_start": 15680,
+          "char_end": 15686,
+          "heading": "4.1.3 Les caractéristiques et l'état de l'infrastructure",
+          "page": 39,
+          "evidence": "confirme a priori l'influence des caractéristiques de l'infrastructure. À l'examen des caractéristiques globales de la voie 1 entre Saintes et Saint-Mariens on peut mettre en évidence trois parties dont les caractéristiques son"
+        }
+      ]
+    },
+    {
+      "name": "Pons",
+      "surfaces": [
+        "Pons"
+      ],
+      "category": "small station",
+      "relation": "route_point",
+      "relation_detail": "station passed by train",
+      "confidence": 0.96,
+      "mentions": [
+        {
+          "surface": "Pons",
+          "char_start": 105,
+          "char_end": 109,
+          "heading": "Résumé",
+          "page": 11,
+          "evidence": "## Résumé Le 13 décembre 2016 vers 8 h 30, les passages à niveau (PN) 447 et 462 situés respectivement à Pons et à Jonzac sur la section de ligne Saintes - Bordeaux sont signalés en « raté d'ouverture ». L'agent du service électr"
+        },
+        {
+          "surface": "Pons",
+          "char_start": 835,
+          "char_end": 839,
+          "heading": "Résumé",
+          "page": 11,
+          "evidence": "ectée sur les autres wagons du train. La nuit suivante, à l'occasion d'un chantier de renouvellement de traverses entre Pons et Jonzac, trois nouvelles ruptures de rails sont détectées. La journée du 14, une tournée en cabine entre Saintes et S"
+        },
+        {
+          "surface": "Pons",
+          "char_start": 1030,
+          "char_end": 1034,
+          "heading": "Résumé",
+          "page": 11,
+          "evidence": "e du 14, une tournée en cabine entre Saintes et Saint-Mariens permet de détecter deux nouvelles ruptures de rails entre Pons et Jonzac. Les jours suivants, des tournées à pied, en train et des auscultations sont effectuées sur la totalité du pa"
+        },
+        {
+          "surface": "Pons",
+          "char_start": 3120,
+          "char_end": 3124,
+          "heading": "1.1 L'événement",
+          "page": 13,
+          "evidence": "des rapports précédents. ## 1.1 L'événement Le 13 décembre 2016 vers 8 h 30, les PN 447 et 462 situés respectivement à Pons et à Jonzac sur la section de ligne Saintes - Bordeaux sont signalés en « raté d'ouverture ». L'agent du service électr"
+        },
+        {
+          "surface": "Pons",
+          "char_start": 4785,
+          "char_end": 4789,
+          "heading": "1.1 L'événement",
+          "page": 13,
+          "evidence": "es circulations à vitesse normale. La nuit du 13 au 14, à l'occasion d'un chantier de renouvellement de traverses entre Pons et Jonzac, trois nouvelles ruptures de rails sont détectées. Après réparations provisoires, le dirigeant d'astreinte dé"
+        },
+        {
+          "surface": "Pons",
+          "char_start": 5111,
+          "char_end": 5115,
+          "heading": "1.1 L'événement",
+          "page": 14,
+          "evidence": "e du 14, une tournée en cabine entre Saintes et Saint-Mariens permet de détecter deux nouvelles ruptures de rails entre Pons et Jonzac. Des tournées à pied sont effectuées sur la totalité du parcours du train ; une rupture est détectée au PK 42"
+        }
+      ]
+    },
+    {
+      "name": "PN 447",
+      "surfaces": [
+        "passages à niveau (PN) 447",
+        "PN 447",
+        "passages à niveau 447",
+        "447"
+      ],
+      "category": "level crossing",
+      "relation": "site",
+      "relation_detail": "broken rail on track circuit",
+      "confidence": 0.98,
+      "mentions": [
+        {
+          "surface": "passages à niveau (PN) 447",
+          "char_start": 47,
+          "char_end": 73,
+          "heading": "Résumé",
+          "page": 11,
+          "evidence": "## Résumé Le 13 décembre 2016 vers 8 h 30, les passages à niveau (PN) 447 et 462 situés respectivement à Pons et à Jonzac sur la section de ligne Saintes - Bordeaux sont signalés en « raté d'ou"
+        },
+        {
+          "surface": "447",
+          "char_start": 70,
+          "char_end": 73,
+          "heading": "Résumé",
+          "page": 11,
+          "evidence": "## Résumé Le 13 décembre 2016 vers 8 h 30, les passages à niveau (PN) 447 et 462 situés respectivement à Pons et à Jonzac sur la section de ligne Saintes - Bordeaux sont signalés en « raté d'ou"
+        },
+        {
+          "surface": "PN 447",
+          "char_start": 279,
+          "char_end": 285,
+          "heading": "Résumé",
+          "page": 11,
+          "evidence": "deaux sont signalés en « raté d'ouverture ». L'agent du service électrique (SES) appelé pour remédier au dérangement du PN 447 détecte un rail cassé à 9 h 45. Les investigations sur le PN 462 amènent à découvrir à 10 h 45 un deuxième rail cassé p"
+        },
+        {
+          "surface": "447",
+          "char_start": 282,
+          "char_end": 285,
+          "heading": "Résumé",
+          "page": 11,
+          "evidence": "ux sont signalés en « raté d'ouverture ». L'agent du service électrique (SES) appelé pour remédier au dérangement du PN 447 détecte un rail cassé à 9 h 45. Les investigations sur le PN 462 amènent à découvrir à 10 h 45 un deuxième rail cassé p"
+        },
+        {
+          "surface": "PN 447",
+          "char_start": 3082,
+          "char_end": 3088,
+          "heading": "1.1 L'événement",
+          "page": 13,
+          "evidence": "fait l'objet de recommandations dans des rapports précédents. ## 1.1 L'événement Le 13 décembre 2016 vers 8 h 30, les PN 447 et 462 situés respectivement à Pons et à Jonzac sur la section de ligne Saintes - Bordeaux sont signalés en « raté d'ou"
+        },
+        {
+          "surface": "447",
+          "char_start": 3085,
+          "char_end": 3088,
+          "heading": "1.1 L'événement",
+          "page": 13,
+          "evidence": "it l'objet de recommandations dans des rapports précédents. ## 1.1 L'événement Le 13 décembre 2016 vers 8 h 30, les PN 447 et 462 situés respectivement à Pons et à Jonzac sur la section de ligne Saintes - Bordeaux sont signalés en « raté d'ou"
+        },
+        {
+          "surface": "PN 447",
+          "char_start": 3294,
+          "char_end": 3300,
+          "heading": "1.1 L'événement",
+          "page": 13,
+          "evidence": "deaux sont signalés en « raté d'ouverture ». L'agent du service électrique (SES) appelé pour remédier au dérangement du PN 447 détecte à 9 h 45 un rail cassé au point kilométrique (PK) 516,175. Les investigations sur le PN 462 amènent à découvrir"
+        },
+        {
+          "surface": "447",
+          "char_start": 3297,
+          "char_end": 3300,
+          "heading": "1.1 L'événement",
+          "page": 13,
+          "evidence": "ux sont signalés en « raté d'ouverture ». L'agent du service électrique (SES) appelé pour remédier au dérangement du PN 447 détecte à 9 h 45 un rail cassé au point kilométrique (PK) 516,175. Les investigations sur le PN 462 amènent à découvrir"
+        },
+        {
+          "surface": "passages à niveau 447",
+          "char_start": 12821,
+          "char_end": 12848,
+          "heading": "3.3.1 Le positionnement des ruptures",
+          "page": 26,
+          "evidence": "de ces ruptures, numérotées 2, 8 et 9 se situent dans des zones couvertes par les circuits de voie (CdV) des passages à niveau 447 et 462. Elles ont provoqué immédiatement des dérangements de ces PN et ont été découvertes dans la matinée du"
+        },
+        {
+          "surface": "447",
+          "char_start": 12845,
+          "char_end": 12848,
+          "heading": "3.3.1 Le positionnement des ruptures",
+          "page": 26,
+          "evidence": "tées 2, 8 et 9 se situent dans des zones couvertes par les circuits de voie (CdV) des passages à niveau 447 et 462. Elles ont provoqué immédiatement des dérangements de ces PN et ont été découvertes dans la matinée du"
+        },
+        {
+          "surface": "PN 447",
+          "char_start": 27824,
+          "char_end": 27830,
+          "heading": "5 Restitution du déroulement de l'événement",
+          "page": 50,
+          "evidence": "m/h, le martèlement des deux roues défectueuses provoque 11 ruptures de rails dont une située sur la zone d'annonces du PN 447 et deux sur celle du PN 462 provoquant le dérangement de ceux-ci en « raté d'ouverture ». À 8 h 23, une dernière ruptur"
+        },
+        {
+          "surface": "447",
+          "char_start": 27827,
+          "char_end": 27830,
+          "heading": "5 Restitution du déroulement de l'événement",
+          "page": 50,
+          "evidence": ", le martèlement des deux roues défectueuses provoque 11 ruptures de rails dont une située sur la zone d'annonces du PN 447 et deux sur celle du PN 462 provoquant le dérangement de ceux-ci en « raté d'ouverture ». À 8 h 23, une dernière ruptur"
+        }
+      ]
+    },
+    {
+      "name": "PK 516,175",
+      "surfaces": [
+        "point kilométrique (PK) 516,175",
+        "PK 516,175",
+        "516,175"
+      ],
+      "category": "kilometre post",
+      "relation": "site",
+      "relation_detail": "broken rail site",
+      "confidence": 0.99,
+      "mentions": [
+        {
+          "surface": "point kilométrique (PK) 516,175",
+          "char_start": 3335,
+          "char_end": 3366,
+          "heading": "1.1 L'événement",
+          "page": 13,
+          "evidence": "». L'agent du service électrique (SES) appelé pour remédier au dérangement du PN 447 détecte à 9 h 45 un rail cassé au point kilométrique (PK) 516,175. Les investigations sur le PN 462 amènent à découvrir à 10 h 45 un deuxième rail cassé au PK 534,320 puis, à 11 h 40, u"
+        },
+        {
+          "surface": "516,175",
+          "char_start": 3359,
+          "char_end": 3366,
+          "heading": "1.1 L'événement",
+          "page": 13,
+          "evidence": "lectrique (SES) appelé pour remédier au dérangement du PN 447 détecte à 9 h 45 un rail cassé au point kilométrique (PK) 516,175. Les investigations sur le PN 462 amènent à découvrir à 10 h 45 un deuxième rail cassé au PK 534,320 puis, à 11 h 40, u"
+        }
+      ]
+    },
+    {
+      "name": "Jonzac",
+      "surfaces": [
+        "Jonzac"
+      ],
+      "category": "small station",
+      "relation": "route_point",
+      "relation_detail": "station passed by train",
+      "confidence": 0.96,
+      "mentions": [
+        {
+          "surface": "Jonzac",
+          "char_start": 115,
+          "char_end": 121,
+          "heading": "Résumé",
+          "page": 11,
+          "evidence": "## Résumé Le 13 décembre 2016 vers 8 h 30, les passages à niveau (PN) 447 et 462 situés respectivement à Pons et à Jonzac sur la section de ligne Saintes - Bordeaux sont signalés en « raté d'ouverture ». L'agent du service électrique (SES) a"
+        },
+        {
+          "surface": "Jonzac",
+          "char_start": 843,
+          "char_end": 849,
+          "heading": "Résumé",
+          "page": 11,
+          "evidence": "r les autres wagons du train. La nuit suivante, à l'occasion d'un chantier de renouvellement de traverses entre Pons et Jonzac, trois nouvelles ruptures de rails sont détectées. La journée du 14, une tournée en cabine entre Saintes et Saint-Marie"
+        },
+        {
+          "surface": "Jonzac",
+          "char_start": 1038,
+          "char_end": 1044,
+          "heading": "Résumé",
+          "page": 11,
+          "evidence": "une tournée en cabine entre Saintes et Saint-Mariens permet de détecter deux nouvelles ruptures de rails entre Pons et Jonzac. Les jours suivants, des tournées à pied, en train et des auscultations sont effectuées sur la totalité du parcours du"
+        },
+        {
+          "surface": "Jonzac",
+          "char_start": 3130,
+          "char_end": 3136,
+          "heading": "1.1 L'événement",
+          "page": 13,
+          "evidence": "ts précédents. ## 1.1 L'événement Le 13 décembre 2016 vers 8 h 30, les PN 447 et 462 situés respectivement à Pons et à Jonzac sur la section de ligne Saintes - Bordeaux sont signalés en « raté d'ouverture ». L'agent du service électrique (SES) a"
+        },
+        {
+          "surface": "Jonzac",
+          "char_start": 4793,
+          "char_end": 4799,
+          "heading": "1.1 L'événement",
+          "page": 13,
+          "evidence": "lations à vitesse normale. La nuit du 13 au 14, à l'occasion d'un chantier de renouvellement de traverses entre Pons et Jonzac, trois nouvelles ruptures de rails sont détectées. Après réparations provisoires, le dirigeant d'astreinte décide de li"
+        },
+        {
+          "surface": "Jonzac",
+          "char_start": 5119,
+          "char_end": 5125,
+          "heading": "1.1 L'événement",
+          "page": 14,
+          "evidence": "une tournée en cabine entre Saintes et Saint-Mariens permet de détecter deux nouvelles ruptures de rails entre Pons et Jonzac. Des tournées à pied sont effectuées sur la totalité du parcours du train ; une rupture est détectée au PK 427,030 entr"
+        },
+        {
+          "surface": "Jonzac",
+          "char_start": 14734,
+          "char_end": 14740,
+          "heading": "4.1.1 Lien avec la vitesse du train",
+          "page": 37,
+          "evidence": "Il est donc normal de rechercher un lien entre la vitesse du train n° 72049 et la concentration des ruptures autour de Jonzac. Figure 26 : Positionnement des ruptures dans le graphique des vitesses Le graphique ci-dessus montre que 12 ruptures s"
+        },
+        {
+          "surface": "Jonzac",
+          "char_start": 20650,
+          "char_end": 20656,
+          "heading": "4.3.3 La surveillance des trains en marche (STEM)",
+          "page": 42,
+          "evidence": "e systématique sont Niort, Saintes, Beillant et Saint-Mariens. Les autres postes et gares, comme Saint-Jean-d'Angély et Jonzac, concourent à la surveillance « Toutes les fois que l'exécution normale du service le permet » . ## Niort (PK 415) La"
+        }
+      ]
+    },
+    {
+      "name": "PN 462",
+      "surfaces": [
+        "passages à niveau (PN) 462",
+        "PN 462",
+        "passages à niveau 462",
+        "462"
+      ],
+      "category": "level crossing",
+      "relation": "site",
+      "relation_detail": "broken rail on track circuit",
+      "confidence": 0.98,
+      "mentions": [
+        {
+          "surface": "462",
+          "char_start": 77,
+          "char_end": 80,
+          "heading": "Résumé",
+          "page": 11,
+          "evidence": "## Résumé Le 13 décembre 2016 vers 8 h 30, les passages à niveau (PN) 447 et 462 situés respectivement à Pons et à Jonzac sur la section de ligne Saintes - Bordeaux sont signalés en « raté d'ouverture"
+        },
+        {
+          "surface": "PN 462",
+          "char_start": 344,
+          "char_end": 350,
+          "heading": "Résumé",
+          "page": 11,
+          "evidence": "lectrique (SES) appelé pour remédier au dérangement du PN 447 détecte un rail cassé à 9 h 45. Les investigations sur le PN 462 amènent à découvrir à 10 h 45 un deuxième rail cassé puis, à 11 h 40, un troisième. Ces constats conduisent à arrêter l"
+        },
+        {
+          "surface": "462",
+          "char_start": 347,
+          "char_end": 350,
+          "heading": "Résumé",
+          "page": 11,
+          "evidence": "trique (SES) appelé pour remédier au dérangement du PN 447 détecte un rail cassé à 9 h 45. Les investigations sur le PN 462 amènent à découvrir à 10 h 45 un deuxième rail cassé puis, à 11 h 40, un troisième. Ces constats conduisent à arrêter l"
+        },
+        {
+          "surface": "462",
+          "char_start": 3092,
+          "char_end": 3095,
+          "heading": "1.1 L'événement",
+          "page": 13,
+          "evidence": "jet de recommandations dans des rapports précédents. ## 1.1 L'événement Le 13 décembre 2016 vers 8 h 30, les PN 447 et 462 situés respectivement à Pons et à Jonzac sur la section de ligne Saintes - Bordeaux sont signalés en « raté d'ouverture"
+        },
+        {
+          "surface": "PN 462",
+          "char_start": 3394,
+          "char_end": 3400,
+          "heading": "1.1 L'événement",
+          "page": 13,
+          "evidence": "r au dérangement du PN 447 détecte à 9 h 45 un rail cassé au point kilométrique (PK) 516,175. Les investigations sur le PN 462 amènent à découvrir à 10 h 45 un deuxième rail cassé au PK 534,320 puis, à 11 h 40, un troisième au PK 532,820. Pendant"
+        },
+        {
+          "surface": "462",
+          "char_start": 3397,
+          "char_end": 3400,
+          "heading": "1.1 L'événement",
+          "page": 13,
+          "evidence": "u dérangement du PN 447 détecte à 9 h 45 un rail cassé au point kilométrique (PK) 516,175. Les investigations sur le PN 462 amènent à découvrir à 10 h 45 un deuxième rail cassé au PK 534,320 puis, à 11 h 40, un troisième au PK 532,820. Pendant"
+        },
+        {
+          "surface": "462",
+          "char_start": 12856,
+          "char_end": 12859,
+          "heading": "3.3.1 Le positionnement des ruptures",
+          "page": 26,
+          "evidence": "t 9 se situent dans des zones couvertes par les circuits de voie (CdV) des passages à niveau 447 et 462. Elles ont provoqué immédiatement des dérangements de ces PN et ont été découvertes dans la matinée du 13 décembr"
+        },
+        {
+          "surface": "PN 462",
+          "char_start": 27852,
+          "char_end": 27858,
+          "heading": "5 Restitution du déroulement de l'événement",
+          "page": 50,
+          "evidence": "roues défectueuses provoque 11 ruptures de rails dont une située sur la zone d'annonces du PN 447 et deux sur celle du PN 462 provoquant le dérangement de ceux-ci en « raté d'ouverture ». À 8 h 23, une dernière rupture de rail est provoquée peu"
+        },
+        {
+          "surface": "462",
+          "char_start": 27855,
+          "char_end": 27858,
+          "heading": "5 Restitution du déroulement de l'événement",
+          "page": 50,
+          "evidence": "ues défectueuses provoque 11 ruptures de rails dont une située sur la zone d'annonces du PN 447 et deux sur celle du PN 462 provoquant le dérangement de ceux-ci en « raté d'ouverture ». À 8 h 23, une dernière rupture de rail est provoquée peu"
+        }
+      ]
+    },
+    {
+      "name": "PK 532,820",
+      "surfaces": [
+        "PK 532,820",
+        "532,820"
+      ],
+      "category": "kilometre post",
+      "relation": "site",
+      "relation_detail": "broken rail site",
+      "confidence": 0.99,
+      "mentions": [
+        {
+          "surface": "PK 532,820",
+          "char_start": 3501,
+          "char_end": 3511,
+          "heading": "1.1 L'événement",
+          "page": 13,
+          "evidence": "tions sur le PN 462 amènent à découvrir à 10 h 45 un deuxième rail cassé au PK 534,320 puis, à 11 h 40, un troisième au PK 532,820. Pendant ce temps, le train de fret n° 72049 chargé de granulats au départ de Mazièresen-Gâtine (entre Niort et Parthen"
+        },
+        {
+          "surface": "532,820",
+          "char_start": 3504,
+          "char_end": 3511,
+          "heading": "1.1 L'événement",
+          "page": 13,
+          "evidence": "ns sur le PN 462 amènent à découvrir à 10 h 45 un deuxième rail cassé au PK 534,320 puis, à 11 h 40, un troisième au PK 532,820. Pendant ce temps, le train de fret n° 72049 chargé de granulats au départ de Mazièresen-Gâtine (entre Niort et Parthen"
+        }
+      ]
+    },
+    {
+      "name": "PK 534,320",
+      "surfaces": [
+        "PK 534,320",
+        "534,320"
+      ],
+      "category": "kilometre post",
+      "relation": "site",
+      "relation_detail": "broken rail site",
+      "confidence": 0.99,
+      "mentions": [
+        {
+          "surface": "PK 534,320",
+          "char_start": 3457,
+          "char_end": 3467,
+          "heading": "1.1 L'événement",
+          "page": 13,
+          "evidence": "int kilométrique (PK) 516,175. Les investigations sur le PN 462 amènent à découvrir à 10 h 45 un deuxième rail cassé au PK 534,320 puis, à 11 h 40, un troisième au PK 532,820. Pendant ce temps, le train de fret n° 72049 chargé de granulats au départ"
+        },
+        {
+          "surface": "534,320",
+          "char_start": 3460,
+          "char_end": 3467,
+          "heading": "1.1 L'événement",
+          "page": 13,
+          "evidence": "kilométrique (PK) 516,175. Les investigations sur le PN 462 amènent à découvrir à 10 h 45 un deuxième rail cassé au PK 534,320 puis, à 11 h 40, un troisième au PK 532,820. Pendant ce temps, le train de fret n° 72049 chargé de granulats au départ"
+        }
+      ]
+    },
+    {
+      "name": "PK 545,785",
+      "surfaces": [
+        "PK 545,785",
+        "545,785"
+      ],
+      "category": "kilometre post",
+      "relation": "site",
+      "relation_detail": "broken rail site",
+      "confidence": 0.99,
+      "mentions": [
+        {
+          "surface": "PK 545,785",
+          "char_start": 5738,
+          "char_end": 5748,
+          "heading": "1.1 L'événement",
+          "page": 14,
+          "evidence": "aut est détecté vers le PK 545,790. En fait, ce sont deux ruptures qui sont détectées le lendemain sur le même rail aux PK 545,785 et 545,790. Au total, ce sont 13 ruptures de rails qui sont constatées. Douze se trouvent dans un secteur de 50 km de l"
+        },
+        {
+          "surface": "545,785",
+          "char_start": 5741,
+          "char_end": 5748,
+          "heading": "1.1 L'événement",
+          "page": 14,
+          "evidence": "est détecté vers le PK 545,790. En fait, ce sont deux ruptures qui sont détectées le lendemain sur le même rail aux PK 545,785 et 545,790. Au total, ce sont 13 ruptures de rails qui sont constatées. Douze se trouvent dans un secteur de 50 km de l"
+        }
+      ]
+    },
+    {
+      "name": "PK 545,790",
+      "surfaces": [
+        "PK 545,790",
+        "545,790"
+      ],
+      "category": "kilometre post",
+      "relation": "site",
+      "relation_detail": "broken rail site",
+      "confidence": 0.99,
+      "mentions": [
+        {
+          "surface": "PK 545,790",
+          "char_start": 5642,
+          "char_end": 5652,
+          "heading": "1.1 L'événement",
+          "page": 14,
+          "evidence": "par train de contrôle par ultrasons (US) de l'ensemble de la ligne est réalisée le 16 et un défaut est détecté vers le PK 545,790. En fait, ce sont deux ruptures qui sont détectées le lendemain sur le même rail aux PK 545,785 et 545,790. Au total, c"
+        },
+        {
+          "surface": "545,790",
+          "char_start": 5645,
+          "char_end": 5652,
+          "heading": "1.1 L'événement",
+          "page": 14,
+          "evidence": "r train de contrôle par ultrasons (US) de l'ensemble de la ligne est réalisée le 16 et un défaut est détecté vers le PK 545,790. En fait, ce sont deux ruptures qui sont détectées le lendemain sur le même rail aux PK 545,785 et 545,790. Au total, c"
+        },
+        {
+          "surface": "545,790",
+          "char_start": 5752,
+          "char_end": 5759,
+          "heading": "1.1 L'événement",
+          "page": 14,
+          "evidence": "é vers le PK 545,790. En fait, ce sont deux ruptures qui sont détectées le lendemain sur le même rail aux PK 545,785 et 545,790. Au total, ce sont 13 ruptures de rails qui sont constatées. Douze se trouvent dans un secteur de 50 km de la ligne Sai"
+        }
+      ]
+    },
+    {
+      "name": "PK 548,980",
+      "surfaces": [
+        "PK 548,980",
+        "548,980"
+      ],
+      "category": "kilometre post",
+      "relation": "site",
+      "relation_detail": "broken rail site",
+      "confidence": 0.99,
+      "mentions": [
+        {
+          "surface": "PK 548,980",
+          "char_start": 5465,
+          "char_end": 5475,
+          "heading": "1.1 L'événement",
+          "page": 14,
+          "evidence": "ning de tournées est mis en œuvre par l'unité de production (UP) Voie de Niort. Une rupture est détectée le 15 matin au PK 548,980, lors d'une tournée en train. Une auscultation par train de contrôle par ultrasons (US) de l'ensemble de la ligne est r"
+        },
+        {
+          "surface": "548,980",
+          "char_start": 5468,
+          "char_end": 5475,
+          "heading": "1.1 L'événement",
+          "page": 14,
+          "evidence": "g de tournées est mis en œuvre par l'unité de production (UP) Voie de Niort. Une rupture est détectée le 15 matin au PK 548,980, lors d'une tournée en train. Une auscultation par train de contrôle par ultrasons (US) de l'ensemble de la ligne est r"
+        }
+      ]
+    },
+    {
+      "name": "PK 567",
+      "surfaces": [
+        "PK 567",
+        "567"
+      ],
+      "category": "kilometre post",
+      "relation": "site",
+      "relation_detail": "broken rail site",
+      "confidence": 0.99,
+      "mentions": [
+        {
+          "surface": "PK 567",
+          "char_start": 5280,
+          "char_end": 5286,
+          "heading": "1.1 L'événement",
+          "page": 14,
+          "evidence": "es sur la totalité du parcours du train ; une rupture est détectée au PK 427,030 entre Niort et Saintes et une autre au PK 567 vers Saint-Mariens. Entre le 15 et le 18 décembre, un planning de tournées est mis en œuvre par l'unité de production ("
+        },
+        {
+          "surface": "567",
+          "char_start": 5283,
+          "char_end": 5286,
+          "heading": "1.1 L'événement",
+          "page": 14,
+          "evidence": "sur la totalité du parcours du train ; une rupture est détectée au PK 427,030 entre Niort et Saintes et une autre au PK 567 vers Saint-Mariens. Entre le 15 et le 18 décembre, un planning de tournées est mis en œuvre par l'unité de production ("
+        }
+      ]
+    },
+    {
+      "name": "signal C11",
+      "surfaces": [
+        "signal C11",
+        "C11"
+      ],
+      "category": "signal",
+      "relation": "route_point",
+      "relation_detail": "train stopped before Saint-Mariens",
+      "confidence": 0.96,
+      "mentions": [
+        {
+          "surface": "signal C11",
+          "char_start": 11564,
+          "char_end": 11574,
+          "heading": "3.1.2 Les déclarations du conducteur en formation",
+          "page": 23,
+          "evidence": "de climatisation) » Au passage à Beillant, l'AC est sur le quai. À l'approche de Saint-Mariens, nous sommes arrêtés au signal C11. Le conducteur est avisé que deux PN se sont mis en dérangement après notre passage. Après que le conducteur a pris les"
+        },
+        {
+          "surface": "C11",
+          "char_start": 11571,
+          "char_end": 11574,
+          "heading": "3.1.2 Les déclarations du conducteur en formation",
+          "page": 23,
+          "evidence": "matisation) » Au passage à Beillant, l'AC est sur le quai. À l'approche de Saint-Mariens, nous sommes arrêtés au signal C11. Le conducteur est avisé que deux PN se sont mis en dérangement après notre passage. Après que le conducteur a pris les"
+        },
+        {
+          "surface": "signal C11",
+          "char_start": 28043,
+          "char_end": 28053,
+          "heading": "5 Restitution du déroulement de l'événement",
+          "page": 50,
+          "evidence": "8 h 23, une dernière rupture de rail est provoquée peu avant la gare de Saint-Mariens. À 8 h 32, le train est arrêté au signal C11 à l'entrée de la gare de Saint-Mariens pour laisser passer un TER. Pendant l'arrêt le conducteur est appelé par l'AC af"
+        },
+        {
+          "surface": "C11",
+          "char_start": 28050,
+          "char_end": 28053,
+          "heading": "5 Restitution du déroulement de l'événement",
+          "page": 50,
+          "evidence": "une dernière rupture de rail est provoquée peu avant la gare de Saint-Mariens. À 8 h 32, le train est arrêté au signal C11 à l'entrée de la gare de Saint-Mariens pour laisser passer un TER. Pendant l'arrêt le conducteur est appelé par l'AC af"
+        }
+      ]
+    },
+    {
+      "name": "Saint-Mariens",
+      "surfaces": [
+        "Saint-Mariens",
+        "gare de Saint-Mariens"
+      ],
+      "category": "station",
+      "relation": "route_point",
+      "relation_detail": "station where train was inspected",
+      "confidence": 0.98,
+      "mentions": [
+        {
+          "surface": "Saint-Mariens",
+          "char_start": 958,
+          "char_end": 971,
+          "heading": "Résumé",
+          "page": 11,
+          "evidence": "s et Jonzac, trois nouvelles ruptures de rails sont détectées. La journée du 14, une tournée en cabine entre Saintes et Saint-Mariens permet de détecter deux nouvelles ruptures de rails entre Pons et Jonzac. Les jours suivants, des tournées à pied, en t"
+        },
+        {
+          "surface": "Saint-Mariens",
+          "char_start": 3735,
+          "char_end": 3748,
+          "heading": "1.1 L'événement",
+          "page": 13,
+          "evidence": "Niort et Parthenay) et à destination de Bassens (Bordeaux) est arrêté à 9 h 08 à l'initiative de l'agent circulation de Saint-Mariens pour bruit anormal provenant d'un wagon situé en tête du train. Lors de la visite, un méplat important est dé"
+        },
+        {
+          "surface": "Saint-Mariens",
+          "char_start": 4495,
+          "char_end": 4508,
+          "heading": "1.1 L'événement",
+          "page": 13,
+          "evidence": "ectées le matin, une tournée de vérification en draisine est effectuée sur le parcours Beillant - Saint-Mariens qui couvre le secteur où les ruptures ont été constatées. Aucune anomalie n'est détectée et, à 17 h 18, le dirigeant de"
+        },
+        {
+          "surface": "Saint-Mariens",
+          "char_start": 5039,
+          "char_end": 5052,
+          "heading": "1.1 L'événement",
+          "page": 14,
+          "evidence": "miter la vitesse des trains à 40 km/h entre les PK 516 et 534. La journée du 14, une tournée en cabine entre Saintes et Saint-Mariens permet de détecter deux nouvelles ruptures de rails entre Pons et Jonzac. Des tournées à pied sont effectuées sur la to"
+        },
+        {
+          "surface": "Saint-Mariens",
+          "char_start": 5292,
+          "char_end": 5305,
+          "heading": "1.1 L'événement",
+          "page": 14,
+          "evidence": "talité du parcours du train ; une rupture est détectée au PK 427,030 entre Niort et Saintes et une autre au PK 567 vers Saint-Mariens. Entre le 15 et le 18 décembre, un planning de tournées est mis en œuvre par l'unité de production (UP) Voie de Niort."
+        },
+        {
+          "surface": "Saint-Mariens",
+          "char_start": 7358,
+          "char_end": 7371,
+          "heading": "2.2 La section de ligne Saintes - Bordeaux",
+          "page": 16,
+          "evidence": "ins de marchandises. En outre, la vitesse est limitée de façon permanente à 60 km/h sur un secteur de 6,7 km au nord de Saint-Mariens en raison de l'état général de la voie . Figure 3 : Vitesse maximale des trains Voie 1 Elle est équipée du block automa"
+        },
+        {
+          "surface": "Saint-Mariens",
+          "char_start": 9429,
+          "char_end": 9442,
+          "heading": "3.1.1 Les déclarations du conducteur du train",
+          "page": 23,
+          "evidence": "ur et un agent au sol supplémentaires en formation. ## 3.1.1 Les déclarations du conducteur du train « À [l'entrée de] Saint-Mariens le train est arrêté par les signaux du poste pour laisser passer le TER de 8 h 43. Après quelques minutes, je reçois"
+        },
+        {
+          "surface": "Saint-Mariens",
+          "char_start": 9584,
+          "char_end": 9597,
+          "heading": "3.1.1 Les déclarations du conducteur du train",
+          "page": 23,
+          "evidence": "ar les signaux du poste pour laisser passer le TER de 8 h 43. Après quelques minutes, je reçois un appel de l'AC * de Saint-Mariens qui m'informe que la gare de Beillant signale des problèmes sur deux PN après le passage de mon train et me demande de"
+        },
+        {
+          "surface": "Saint-Mariens",
+          "char_start": 10039,
+          "char_end": 10052,
+          "heading": "3.1.1 Les déclarations du conducteur du train",
+          "page": 23,
+          "evidence": "lie n'a été découverte. Celui-ci m'ouvre le signal et je reprends ma marche. Au signal 47 du PK 581,453 [à la sortie de Saint-Mariens], je suis de nouveau arrêté par les signaux. Au téléphone de voie, l'AC m'informe qu'il a entendu un gros bruit au nive"
+        },
+        {
+          "surface": "Saint-Mariens",
+          "char_start": 11526,
+          "char_end": 11539,
+          "heading": "3.1.2 Les déclarations du conducteur en formation",
+          "page": 23,
+          "evidence": "u'incendie ou anomalie de chauffage ou de climatisation) » Au passage à Beillant, l'AC est sur le quai. À l'approche de Saint-Mariens, nous sommes arrêtés au signal C11. Le conducteur est avisé que deux PN se sont mis en dérangement après notre passage."
+        },
+        {
+          "surface": "Saint-Mariens",
+          "char_start": 11936,
+          "char_end": 11949,
+          "heading": "3.1.2 Les déclarations du conducteur en formation",
+          "page": 24,
+          "evidence": "on d'arrière. Nous ne découvrons rien d'anormal. Après être repartis, nous sommes de nouveau arrêtés au C47 car l'AC de Saint-Mariens a décelé une anomalie sur le 2 e wagon. Cette fois, lors de la visite, l'un de nous voit un plat sur une roue, en parti"
+        },
+        {
+          "surface": "Saint-Mariens",
+          "char_start": 15704,
+          "char_end": 15717,
+          "heading": "4.1.3 Les caractéristiques et l'état de l'infrastructure",
+          "page": 39,
+          "evidence": "luence des caractéristiques de l'infrastructure. À l'examen des caractéristiques globales de la voie 1 entre Saintes et Saint-Mariens on peut mettre en évidence trois parties dont les caractéristiques sont sensiblement différentes :"
+        },
+        {
+          "surface": "Saint-Mariens",
+          "char_start": 16301,
+          "char_end": 16314,
+          "heading": "4.1.3 Les caractéristiques et l'état de l'infrastructure",
+          "page": 39,
+          "evidence": "6 ; la régénération de la voie entre les PK 516,310 et 525,310 était prévue pour 2017 ; - entre les PK 546 et Saint-Mariens, un équipement assez homogène avec, pour l'essentiel, des rails et des traverses de 1981. De Saintes au PK"
+        },
+        {
+          "surface": "Saint-Mariens",
+          "char_start": 16714,
+          "char_end": 16727,
+          "heading": "4.1.3 Les caractéristiques et l'état de l'infrastructure",
+          "page": 39,
+          "evidence": "oximative de la section = 30 km. Du PK 516 au PK 546, Nombre de ruptures au passage du train n° 72049 = 10. Du PK 546 à Saint-Mariens, Longueur approximative de la section = 26 km. Du PK 546 à Saint-Mariens, Nombre de ruptures au passage du train n° 720"
+        },
+        {
+          "surface": "Saint-Mariens",
+          "char_start": 16787,
+          "char_end": 16800,
+          "heading": "4.1.3 Les caractéristiques et l'état de l'infrastructure",
+          "page": 39,
+          "evidence": "au passage du train n° 72049 = 10. Du PK 546 à Saint-Mariens, Longueur approximative de la section = 26 km. Du PK 546 à Saint-Mariens, Nombre de ruptures au passage du train n° 72049 = 2 Sachant que la vitesse du train et la taille du défaut des roues d"
+        },
+        {
+          "surface": "Saint-Mariens",
+          "char_start": 20578,
+          "char_end": 20591,
+          "heading": "4.3.3 La surveillance des trains en marche (STEM)",
+          "page": 42,
+          "evidence": "des trains. Sur le parcours du train n° 72049, ces postes de surveillance systématique sont Niort, Saintes, Beillant et Saint-Mariens. Les autres postes et gares, comme Saint-Jean-d'Angély et Jonzac, concourent à la surveillance « Toutes les fois que l'"
+        },
+        {
+          "surface": "gare de Saint-Mariens",
+          "char_start": 27987,
+          "char_end": 28008,
+          "heading": "5 Restitution du déroulement de l'événement",
+          "page": 50,
+          "evidence": "nt le dérangement de ceux-ci en « raté d'ouverture ». À 8 h 23, une dernière rupture de rail est provoquée peu avant la gare de Saint-Mariens. À 8 h 32, le train est arrêté au signal C11 à l'entrée de la gare de Saint-Mariens pour laisser passer un TER. Pendant"
+        },
+        {
+          "surface": "Saint-Mariens",
+          "char_start": 27995,
+          "char_end": 28008,
+          "heading": "5 Restitution du déroulement de l'événement",
+          "page": 50,
+          "evidence": "rangement de ceux-ci en « raté d'ouverture ». À 8 h 23, une dernière rupture de rail est provoquée peu avant la gare de Saint-Mariens. À 8 h 32, le train est arrêté au signal C11 à l'entrée de la gare de Saint-Mariens pour laisser passer un TER. Pendant"
+        },
+        {
+          "surface": "gare de Saint-Mariens",
+          "char_start": 28071,
+          "char_end": 28092,
+          "heading": "5 Restitution du déroulement de l'événement",
+          "page": 50,
+          "evidence": "de rail est provoquée peu avant la gare de Saint-Mariens. À 8 h 32, le train est arrêté au signal C11 à l'entrée de la gare de Saint-Mariens pour laisser passer un TER. Pendant l'arrêt le conducteur est appelé par l'AC afin qu'il visite son train, suite au dér"
+        },
+        {
+          "surface": "Saint-Mariens",
+          "char_start": 28079,
+          "char_end": 28092,
+          "heading": "5 Restitution du déroulement de l'événement",
+          "page": 50,
+          "evidence": "est provoquée peu avant la gare de Saint-Mariens. À 8 h 32, le train est arrêté au signal C11 à l'entrée de la gare de Saint-Mariens pour laisser passer un TER. Pendant l'arrêt le conducteur est appelé par l'AC afin qu'il visite son train, suite au dér"
+        },
+        {
+          "surface": "Saint-Mariens",
+          "char_start": 28441,
+          "char_end": 28454,
+          "heading": "5 Restitution du déroulement de l'événement",
+          "page": 50,
+          "evidence": "'anormal. Après avoir rendu compte, le conducteur repart à 8 h 54, à l'ouverture du signal. Au passage en gare, l'AC de Saint-Mariens détecte un bruit anormal en tête du train et arrête celui-ci en fermant le signal du PK 581,453. À 9 h 20, effectuant à"
+        },
+        {
+          "surface": "Saint-Mariens",
+          "char_start": 32942,
+          "char_end": 32955,
+          "heading": "6.5 La régénération de l'infrastructure",
+          "page": 54,
+          "evidence": "istiques de la voie = Hétérogène ; rails de 1928-29 et 1960-63 ; plancher mixte de 1970 ou bi-bloc de 1986. Du PK 546 à Saint-Mariens, Longueur = 26 km. Du PK 546 à Saint-Mariens, Ruptures = 2. Du PK 546 à Saint-Mariens, Caractéristiques de la voie = Ho"
+        },
+        {
+          "surface": "Saint-Mariens",
+          "char_start": 32987,
+          "char_end": 33000,
+          "heading": "6.5 La régénération de l'infrastructure",
+          "page": 54,
+          "evidence": "928-29 et 1960-63 ; plancher mixte de 1970 ou bi-bloc de 1986. Du PK 546 à Saint-Mariens, Longueur = 26 km. Du PK 546 à Saint-Mariens, Ruptures = 2. Du PK 546 à Saint-Mariens, Caractéristiques de la voie = Homogène ; rails et traverses de 1981 En effet,"
+        },
+        {
+          "surface": "Saint-Mariens",
+          "char_start": 33028,
+          "char_end": 33041,
+          "heading": "6.5 La régénération de l'infrastructure",
+          "page": 54,
+          "evidence": "0 ou bi-bloc de 1986. Du PK 546 à Saint-Mariens, Longueur = 26 km. Du PK 546 à Saint-Mariens, Ruptures = 2. Du PK 546 à Saint-Mariens, Caractéristiques de la voie = Homogène ; rails et traverses de 1981 En effet, 10 des ruptures du 13 décembre se situen"
+        }
+      ]
+    },
+    {
+      "name": "signal 47",
+      "surfaces": [
+        "signal 47",
+        "signal 47 du PK 581,453",
+        "C47",
+        "signal du PK 581,453"
+      ],
+      "category": "signal",
+      "relation": "site",
+      "relation_detail": "signal closed to stop defective train",
+      "confidence": 0.96,
+      "mentions": [
+        {
+          "surface": "signal 47",
+          "char_start": 9999,
+          "char_end": 10008,
+          "heading": "3.1.1 Les déclarations du conducteur du train",
+          "page": 23,
+          "evidence": "en cabine, j'avise l'AC qu'aucune anomalie n'a été découverte. Celui-ci m'ouvre le signal et je reprends ma marche. Au signal 47 du PK 581,453 [à la sortie de Saint-Mariens], je suis de nouveau arrêté par les signaux. Au téléphone de voie, l'AC m'i"
+        },
+        {
+          "surface": "signal 47 du PK 581,453",
+          "char_start": 9999,
+          "char_end": 10022,
+          "heading": "3.1.1 Les déclarations du conducteur du train",
+          "page": 23,
+          "evidence": "en cabine, j'avise l'AC qu'aucune anomalie n'a été découverte. Celui-ci m'ouvre le signal et je reprends ma marche. Au signal 47 du PK 581,453 [à la sortie de Saint-Mariens], je suis de nouveau arrêté par les signaux. Au téléphone de voie, l'AC m'informe qu'il a"
+        },
+        {
+          "surface": "C47",
+          "char_start": 11920,
+          "char_end": 11923,
+          "heading": "3.1.2 Les déclarations du conducteur en formation",
+          "page": 24,
+          "evidence": "e la signalisation d'arrière. Nous ne découvrons rien d'anormal. Après être repartis, nous sommes de nouveau arrêtés au C47 car l'AC de Saint-Mariens a décelé une anomalie sur le 2 e wagon. Cette fois, lors de la visite, l'un de nous voit un p"
+        },
+        {
+          "surface": "signal du PK 581,453",
+          "char_start": 28530,
+          "char_end": 28550,
+          "heading": "5 Restitution du déroulement de l'événement",
+          "page": 50,
+          "evidence": "l. Au passage en gare, l'AC de Saint-Mariens détecte un bruit anormal en tête du train et arrête celui-ci en fermant le signal du PK 581,453. À 9 h 20, effectuant à nouveau la visite du train, l'équipe constate la présence d'un plat important sur les deux roue"
+        }
+      ]
+    },
+    {
+      "name": "PK 581,453",
+      "surfaces": [
+        "PK 581,453",
+        "581,453"
+      ],
+      "category": "kilometre post",
+      "relation": "site",
+      "relation_detail": "location where train was stopped",
+      "confidence": 0.97,
+      "mentions": [
+        {
+          "surface": "PK 581,453",
+          "char_start": 10012,
+          "char_end": 10022,
+          "heading": "3.1.1 Les déclarations du conducteur du train",
+          "page": 23,
+          "evidence": "'avise l'AC qu'aucune anomalie n'a été découverte. Celui-ci m'ouvre le signal et je reprends ma marche. Au signal 47 du PK 581,453 [à la sortie de Saint-Mariens], je suis de nouveau arrêté par les signaux. Au téléphone de voie, l'AC m'informe qu'il a"
+        },
+        {
+          "surface": "581,453",
+          "char_start": 10015,
+          "char_end": 10022,
+          "heading": "3.1.1 Les déclarations du conducteur du train",
+          "page": 23,
+          "evidence": "ise l'AC qu'aucune anomalie n'a été découverte. Celui-ci m'ouvre le signal et je reprends ma marche. Au signal 47 du PK 581,453 [à la sortie de Saint-Mariens], je suis de nouveau arrêté par les signaux. Au téléphone de voie, l'AC m'informe qu'il a"
+        },
+        {
+          "surface": "PK 581,453",
+          "char_start": 28540,
+          "char_end": 28550,
+          "heading": "5 Restitution du déroulement de l'événement",
+          "page": 50,
+          "evidence": "age en gare, l'AC de Saint-Mariens détecte un bruit anormal en tête du train et arrête celui-ci en fermant le signal du PK 581,453. À 9 h 20, effectuant à nouveau la visite du train, l'équipe constate la présence d'un plat important sur les deux roue"
+        },
+        {
+          "surface": "581,453",
+          "char_start": 28543,
+          "char_end": 28550,
+          "heading": "5 Restitution du déroulement de l'événement",
+          "page": 50,
+          "evidence": "en gare, l'AC de Saint-Mariens détecte un bruit anormal en tête du train et arrête celui-ci en fermant le signal du PK 581,453. À 9 h 20, effectuant à nouveau la visite du train, l'équipe constate la présence d'un plat important sur les deux roue"
+        }
+      ]
+    },
+    {
+      "name": "Bassens",
+      "surfaces": [
+        "Bassens",
+        "terminal de Bassens",
+        "Bordeaux-Bassens",
+        "terminal de Bordeaux-Bassens"
+      ],
+      "category": "freight terminal",
+      "relation": "route_point",
+      "relation_detail": "scheduled destination of freight train",
+      "confidence": 0.98,
+      "mentions": [
+        {
+          "surface": "Bassens",
+          "char_start": 3655,
+          "char_end": 3662,
+          "heading": "1.1 L'événement",
+          "page": 13,
+          "evidence": "rain de fret n° 72049 chargé de granulats au départ de Mazièresen-Gâtine (entre Niort et Parthenay) et à destination de Bassens (Bordeaux) est arrêté à 9 h 08 à l'initiative de l'agent circulation de Saint-Mariens pour bruit anormal provenant d'un"
+        },
+        {
+          "surface": "Bassens",
+          "char_start": 6048,
+          "char_end": 6055,
+          "heading": "2.1 Les lignes ferroviaires concernées",
+          "page": 15,
+          "evidence": "voie unique de Niort à Saintes. ## 2.1 Les lignes ferroviaires concernées L'ensemble du parcours Mazières-en-Gâtine - Bassens du train n° 72049 se situe sur la ligne n° 500 000 du RFN, ancienne ligne Chartres - Bordeaux des Chemins de Fer de l'É"
+        },
+        {
+          "surface": "terminal de Bassens",
+          "char_start": 8304,
+          "char_end": 8323,
+          "heading": "2.5 Le train n° 72049",
+          "page": 18,
+          "evidence": "CF Mobilités qui circule entre l'embranchement ferroviaire de la carrière Kléber Moreau à Mazières-en-Gâtine (79) et le terminal de Bassens (33). Stricto sensu , elle ne porte le numéro 72049 que sur le parcours Niort - Bassens. To"
+        },
+        {
+          "surface": "Bassens",
+          "char_start": 8316,
+          "char_end": 8323,
+          "heading": "2.5 Le train n° 72049",
+          "page": 18,
+          "evidence": "qui circule entre l'embranchement ferroviaire de la carrière Kléber Moreau à Mazières-en-Gâtine (79) et le terminal de Bassens (33). Stricto sensu , elle ne porte le numéro 72049 que sur le parcours Niort - Bassens. To"
+        },
+        {
+          "surface": "Bassens",
+          "char_start": 8432,
+          "char_end": 8439,
+          "heading": "2.5 Le train n° 72049",
+          "page": 18,
+          "evidence": "de Bassens (33). Stricto sensu , elle ne porte le numéro 72049 que sur le parcours Niort - Bassens. Toutefois, dans un but de simplification, dans ce rapport, le terme « train n° 72049 » désigne l'ensemble de la circul"
+        },
+        {
+          "surface": "terminal de Bordeaux-Bassens",
+          "char_start": 24259,
+          "char_end": 24287,
+          "heading": "5 Restitution du déroulement de l'événement",
+          "page": 49,
+          "evidence": "ts se trouve sur l'embranchement des carrières Kléber Moreau à Mazières-en-Gâtine (79), en attente d'expédition vers le terminal de Bordeaux-Bassens par le train n° 72049. En deuxième position de cette rame, se trouve le wagon n° 33 87 6772 698-1 dont les deux roues d"
+        },
+        {
+          "surface": "Bordeaux-Bassens",
+          "char_start": 24271,
+          "char_end": 24287,
+          "heading": "5 Restitution du déroulement de l'événement",
+          "page": 49,
+          "evidence": "sur l'embranchement des carrières Kléber Moreau à Mazières-en-Gâtine (79), en attente d'expédition vers le terminal de Bordeaux-Bassens par le train n° 72049. En deuxième position de cette rame, se trouve le wagon n° 33 87 6772 698-1 dont les deux roues d"
+        },
+        {
+          "surface": "Bassens",
+          "char_start": 24280,
+          "char_end": 24287,
+          "heading": "5 Restitution du déroulement de l'événement",
+          "page": 49,
+          "evidence": "branchement des carrières Kléber Moreau à Mazières-en-Gâtine (79), en attente d'expédition vers le terminal de Bordeaux-Bassens par le train n° 72049. En deuxième position de cette rame, se trouve le wagon n° 33 87 6772 698-1 dont les deux roues d"
+        }
+      ]
+    },
+    {
+      "name": "Hourcade",
+      "surfaces": [
+        "Hourcade",
+        "triage d'Hourcade"
+      ],
+      "category": "shunting yard",
+      "relation": "route_point",
+      "relation_detail": "yard where defective wagon was set out",
+      "confidence": 0.98,
+      "mentions": [
+        {
+          "surface": "triage d'Hourcade",
+          "char_start": 4194,
+          "char_end": 4211,
+          "heading": "1.1 L'événement",
+          "page": 13,
+          "evidence": "ée sur les autres wagons du train. Après isolement du frein du wagon en cause, le train est acheminé à 20 km/h jusqu'au triage d'Hourcade où il arrive à 12 h 30. Le wagon est alors réformé et garé en attente d'expertise. À partir de 15 h 40, après réparatio"
+        },
+        {
+          "surface": "Hourcade",
+          "char_start": 4203,
+          "char_end": 4211,
+          "heading": "1.1 L'événement",
+          "page": 13,
+          "evidence": "s autres wagons du train. Après isolement du frein du wagon en cause, le train est acheminé à 20 km/h jusqu'au triage d'Hourcade où il arrive à 12 h 30. Le wagon est alors réformé et garé en attente d'expertise. À partir de 15 h 40, après réparatio"
+        },
+        {
+          "surface": "Hourcade",
+          "char_start": 10462,
+          "char_end": 10470,
+          "heading": "3.1.1 Les déclarations du conducteur du train",
+          "page": 23,
+          "evidence": "uverte d'un plat important sur la roue 1 puis à la roue 2. Isolement du frein du wagon et acheminement du train jusqu'à Hourcade sans dépasser 20 km/h. » ## 3.1.2 Les déclarations du conducteur en formation « …/… En ligne entre Mazières et"
+        },
+        {
+          "surface": "Hourcade",
+          "char_start": 17244,
+          "char_end": 17252,
+          "heading": "4.2.2 L'origine des méplats du wagon en cause",
+          "page": 40,
+          "evidence": "train n° 72049. ## 4.2.2 L'origine des méplats du wagon en cause L'expertise du wagon, effectuée le 20 décembre 2016 à Hourcade a montré que les seuls défauts constatés sur l'ensemble des roues du wagon sont deux méplats identiques et symétriques"
+        },
+        {
+          "surface": "Hourcade",
+          "char_start": 28755,
+          "char_end": 28763,
+          "heading": "5 Restitution du déroulement de l'événement",
+          "page": 50,
+          "evidence": "un plat important sur les deux roues de l'essieu de tête du 2 e wagon. Le train est ensuite acheminé à 20 km/h jusqu'à Hourcade où le wagon en cause est retiré du convoi. ## 6.1 Les causes de l'événement Les ruptures de rails, objet du présent ra"
+        }
+      ]
+    }
+  ]
+}

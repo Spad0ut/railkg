@@ -1,0 +1,999 @@
+{
+  "doc_id": "SK-10157",
+  "model_version": "gemini-3.7-flash",
+  "entities": [
+    {
+      "name": "Devínska Nová Ves",
+      "surfaces": [
+        "Devínska Nová Ves",
+        "železničnou stanicou Devínska Nová Ves",
+        "ŽST Devínska Nová Ves"
+      ],
+      "category": "station",
+      "relation": "section_endpoint",
+      "relation_detail": "section endpoint",
+      "confidence": 1.0,
+      "mentions": [
+        {
+          "surface": "železničnou stanicou Devínska Nová Ves",
+          "char_start": 138,
+          "char_end": 176,
+          "heading": "Záverečná správa z vyšetrovania",
+          "page": 1,
+          "evidence": "a z vyšetrovania vážnej nehody - smrteľné zranenie civilnej osoby, ku ktorej došlo počas jazdy vlaku Os 3041 ZSSK medzi železničnou stanicou Devínska Nová Ves a nesamostatnou železničnou stanicou Bratislava-Lamač, na 1. traťovej koľaji, v km 45,600, dňa 26.07.2021 o 04:34 h. v"
+        },
+        {
+          "surface": "Devínska Nová Ves",
+          "char_start": 159,
+          "char_end": 176,
+          "heading": "Záverečná správa z vyšetrovania",
+          "page": 1,
+          "evidence": "ej nehody - smrteľné zranenie civilnej osoby, ku ktorej došlo počas jazdy vlaku Os 3041 ZSSK medzi železničnou stanicou Devínska Nová Ves a nesamostatnou železničnou stanicou Bratislava-Lamač, na 1. traťovej koľaji, v km 45,600, dňa 26.07.2021 o 04:34 h. v"
+        },
+        {
+          "surface": "železničnou stanicou Devínska Nová Ves",
+          "char_start": 414,
+          "char_end": 456,
+          "heading": "Záverečná správa z vyšetrovania",
+          "page": 3,
+          "evidence": "vážnej nehody - smrteľné zranenie civilnej osoby, ku ktorej došlo počas jazdy vlaku Os 3041 ZSSK medzi železničnou stanicou Devínska Nová Ves a nesamostatnou železničnou stanicou Bratislava-Lamač, na 1. traťovej koľaji, v km 45,600, dňa 26.07.2021 o 04:34"
+        },
+        {
+          "surface": "Devínska Nová Ves",
+          "char_start": 437,
+          "char_end": 456,
+          "heading": "Záverečná správa z vyšetrovania",
+          "page": 3,
+          "evidence": "teľné zranenie civilnej osoby, ku ktorej došlo počas jazdy vlaku Os 3041 ZSSK medzi železničnou stanicou Devínska Nová Ves a nesamostatnou železničnou stanicou Bratislava-Lamač, na 1. traťovej koľaji, v km 45,600, dňa 26.07.2021 o 04:34"
+        },
+        {
+          "surface": "ŽST Devínska Nová Ves",
+          "char_start": 1673,
+          "char_end": 1694,
+          "heading": "I. Súhrn",
+          "page": 3,
+          "evidence": "h Číslo: 13700/2021/SŽDD/115761 Vec: Záverečná správa z vyšetrovania ## I. Súhrn Dňa 26.07.2021 o 04:34 h došlo, medzi ŽST Devínska Nová Ves - NŽST Bratislava-Lamač, na 1. TK, v km 45,600, k vážnej nehode (ďalej 'nehoda') - zranenie osoby spôsobené pohybom ko"
+        },
+        {
+          "surface": "Devínska Nová Ves",
+          "char_start": 1677,
+          "char_end": 1694,
+          "heading": "I. Súhrn",
+          "page": 3,
+          "evidence": "slo: 13700/2021/SŽDD/115761 Vec: Záverečná správa z vyšetrovania ## I. Súhrn Dňa 26.07.2021 o 04:34 h došlo, medzi ŽST Devínska Nová Ves - NŽST Bratislava-Lamač, na 1. TK, v km 45,600, k vážnej nehode (ďalej 'nehoda') - zranenie osoby spôsobené pohybom ko"
+        },
+        {
+          "surface": "ŽST Devínska Nová Ves",
+          "char_start": 1915,
+          "char_end": 1936,
+          "heading": "I. Súhrn",
+          "page": 3,
+          "evidence": "pôsobené pohybom koľajového vozidla. Následkom nehody došlo k usmrteniu civilnej osoby mužského pohlavia. Doprava medzi ŽST Devínska Nová Ves - NŽST Bratislava-Lamač bola úplne prerušená od 06:10 h do 07:22 h. Čiastočne bola doprava prerušená na 1.TK od 05:40"
+        },
+        {
+          "surface": "Devínska Nová Ves",
+          "char_start": 1919,
+          "char_end": 1936,
+          "heading": "I. Súhrn",
+          "page": 3,
+          "evidence": "bené pohybom koľajového vozidla. Následkom nehody došlo k usmrteniu civilnej osoby mužského pohlavia. Doprava medzi ŽST Devínska Nová Ves - NŽST Bratislava-Lamač bola úplne prerušená od 06:10 h do 07:22 h. Čiastočne bola doprava prerušená na 1.TK od 05:40"
+        },
+        {
+          "surface": "ŽST Devínska Nová Ves",
+          "char_start": 2666,
+          "char_end": 2690,
+          "heading": "1. Nehoda",
+          "page": 3,
+          "evidence": "a miesto nehody Dňa 26.07.2021 o 04:34 h, trať č. 126 A Bratislava hlavná stanica - Kúty - Lanžhot CZ, v úseku medzi ŽST Devínska Nová Ves - NŽST Bratislava-Lamač,1.TK, km 45,600. GPS súradnice: zemepisná šírka 48,2035360°, zemepisná dĺžka 17,0199960° -"
+        },
+        {
+          "surface": "Devínska Nová Ves",
+          "char_start": 2671,
+          "char_end": 2690,
+          "heading": "1. Nehoda",
+          "page": 3,
+          "evidence": "sto nehody Dňa 26.07.2021 o 04:34 h, trať č. 126 A Bratislava hlavná stanica - Kúty - Lanžhot CZ, v úseku medzi ŽST Devínska Nová Ves - NŽST Bratislava-Lamač,1.TK, km 45,600. GPS súradnice: zemepisná šírka 48,2035360°, zemepisná dĺžka 17,0199960° -"
+        },
+        {
+          "surface": "ŽST Devínska Nová Ves",
+          "char_start": 2976,
+          "char_end": 2997,
+          "heading": "1. Nehoda",
+          "page": 3,
+          "evidence": "hranných a havarijných služieb Dňa 26.07.2021 o 05:40 h rušňovodič vlaku Os 1850 (REX) dopravcu ZSSK, počas jazdy medzi ŽST Devínska Nová Ves - NŽST Bratislava-Lamač, ohlásil prostredníctvom mobilného telefónu regionálnemu dispečerovi dopravcu ležiace te"
+        },
+        {
+          "surface": "Devínska Nová Ves",
+          "char_start": 2980,
+          "char_end": 2997,
+          "heading": "1. Nehoda",
+          "page": 3,
+          "evidence": "ných a havarijných služieb Dňa 26.07.2021 o 05:40 h rušňovodič vlaku Os 1850 (REX) dopravcu ZSSK, počas jazdy medzi ŽST Devínska Nová Ves - NŽST Bratislava-Lamač, ohlásil prostredníctvom mobilného telefónu regionálnemu dispečerovi dopravcu ležiace te"
+        },
+        {
+          "surface": "ŽST Devínska Nová Ves",
+          "char_start": 4616,
+          "char_end": 4637,
+          "heading": "1. Nehoda",
+          "page": 3,
+          "evidence": "o zdokumentovaní miesta nehody a súhlase vyšetrovateľa oddelenia ŽP Bratislava bola o 11:00 h obnovená prevádzka medzi ŽST Devínska Nová Ves - NŽST Bratislava-Lamač bez obmedzení. Na odstraňovanie následkov nehody nebolo potrebné použiť nehodové pomocné prostr"
+        },
+        {
+          "surface": "Devínska Nová Ves",
+          "char_start": 4620,
+          "char_end": 4637,
+          "heading": "1. Nehoda",
+          "page": 3,
+          "evidence": "okumentovaní miesta nehody a súhlase vyšetrovateľa oddelenia ŽP Bratislava bola o 11:00 h obnovená prevádzka medzi ŽST Devínska Nová Ves - NŽST Bratislava-Lamač bez obmedzení. Na odstraňovanie následkov nehody nebolo potrebné použiť nehodové pomocné prostr"
+        },
+        {
+          "surface": "ŽST Devínska Nová Ves",
+          "char_start": 6627,
+          "char_end": 6648,
+          "heading": "2. Popis nehody",
+          "page": 4,
+          "evidence": "45,600, na 1. TK dvojkoľajnej elektrifikovanej trate 1. kategórie, Bratislava hlavná stanica - Kúty - Lanžhot CZ medzi ŽST Devínska Nová Ves - NŽST Bratislava-Lamač. V tomto úseku mala trať rozchod 1435 mm a doprava sa vykonávala v zmysle predpisu ŽSR Z 1. Dop"
+        },
+        {
+          "surface": "Devínska Nová Ves",
+          "char_start": 6631,
+          "char_end": 6648,
+          "heading": "2. Popis nehody",
+          "page": 4,
+          "evidence": "00, na 1. TK dvojkoľajnej elektrifikovanej trate 1. kategórie, Bratislava hlavná stanica - Kúty - Lanžhot CZ medzi ŽST Devínska Nová Ves - NŽST Bratislava-Lamač. V tomto úseku mala trať rozchod 1435 mm a doprava sa vykonávala v zmysle predpisu ŽSR Z 1. Dop"
+        },
+        {
+          "surface": "ŽST Devínska Nová Ves",
+          "char_start": 8885,
+          "char_end": 8906,
+          "heading": "3. Mŕtvi, zranení a materiálne škody",
+          "page": 5,
+          "evidence": "a v obvode železničných dráh. Zamestnanci manažéra infraštruktúry ani dopravcu neutrpeli žiadny úraz. Doprava medzi ŽST Devínska Nová Ves - NŽST Bratislava-Lamač bola úplne prerušená od 06:10 h do 07:22 h (celkom na 72 minút). Čiastočne bola doprava preruše"
+        },
+        {
+          "surface": "Devínska Nová Ves",
+          "char_start": 8889,
+          "char_end": 8906,
+          "heading": "3. Mŕtvi, zranení a materiálne škody",
+          "page": 5,
+          "evidence": "obvode železničných dráh. Zamestnanci manažéra infraštruktúry ani dopravcu neutrpeli žiadny úraz. Doprava medzi ŽST Devínska Nová Ves - NŽST Bratislava-Lamač bola úplne prerušená od 06:10 h do 07:22 h (celkom na 72 minút). Čiastočne bola doprava preruše"
+        },
+        {
+          "surface": "ŽST Devínska Nová Ves",
+          "char_start": 10482,
+          "char_end": 10506,
+          "heading": "1. Súhrn výpovedí",
+          "page": 5,
+          "evidence": "ez mimoriadnosti. Vozil vlaky podľa plánovaného obehu. O nehode bol vyrozumený až pri vlaku Os 2011 ZSSK v ŽST Devínska Nová Ves, kde mu bol doručený písomný rozkaz o mimoriadnom zastavení na trati v mieste nehody na žiadosť príslušníkov PZ SR"
+        },
+        {
+          "surface": "Devínska Nová Ves",
+          "char_start": 10487,
+          "char_end": 10506,
+          "heading": "1. Súhrn výpovedí",
+          "page": 5,
+          "evidence": "moriadnosti. Vozil vlaky podľa plánovaného obehu. O nehode bol vyrozumený až pri vlaku Os 2011 ZSSK v ŽST Devínska Nová Ves, kde mu bol doručený písomný rozkaz o mimoriadnom zastavení na trati v mieste nehody na žiadosť príslušníkov PZ SR"
+        },
+        {
+          "surface": "ŽST Devínska Nová Ves",
+          "char_start": 12100,
+          "char_end": 12121,
+          "heading": "4. Funkcie vozidiel a technických zariadení",
+          "page": 6,
+          "evidence": "zariadenia na záznam údajov Rozborom záznamu z PIS-u v sledovanom úseku bolo zistené, že vlak Os 3041 ZSSK odišiel zo ŽST Devínska Nová Ves o 04:31 h, včas. Do NŽST Bratislava-Lamač prišiel o 04:37 h včas a odišiel o 04:38 h včas. Vlak Os 3041 ZSSK svoju jazd"
+        },
+        {
+          "surface": "Devínska Nová Ves",
+          "char_start": 12104,
+          "char_end": 12121,
+          "heading": "4. Funkcie vozidiel a technických zariadení",
+          "page": 6,
+          "evidence": "riadenia na záznam údajov Rozborom záznamu z PIS-u v sledovanom úseku bolo zistené, že vlak Os 3041 ZSSK odišiel zo ŽST Devínska Nová Ves o 04:31 h, včas. Do NŽST Bratislava-Lamač prišiel o 04:37 h včas a odišiel o 04:38 h včas. Vlak Os 3041 ZSSK svoju jazd"
+        },
+        {
+          "surface": "ŽST Devínska Nová Ves",
+          "char_start": 13329,
+          "char_end": 13350,
+          "heading": "b) Infraštruktúra",
+          "page": 7,
+          "evidence": "luhované. Rozborom údajov záznamu rýchlomera bolo zistené, že o 04:31:03 h bol zaznamenaný odchod vlaku Os 3041 ZSSK zo ŽST Devínska Nová Ves. Potom vlak plynule zvýšil rýchlosť na najvyššiu dosiahnutú rýchlosť v sledovanom úseku, 114 km.h -1 . Zastavenie v NŽS"
+        },
+        {
+          "surface": "Devínska Nová Ves",
+          "char_start": 13333,
+          "char_end": 13350,
+          "heading": "b) Infraštruktúra",
+          "page": 7,
+          "evidence": "vané. Rozborom údajov záznamu rýchlomera bolo zistené, že o 04:31:03 h bol zaznamenaný odchod vlaku Os 3041 ZSSK zo ŽST Devínska Nová Ves. Potom vlak plynule zvýšil rýchlosť na najvyššiu dosiahnutú rýchlosť v sledovanom úseku, 114 km.h -1 . Zastavenie v NŽS"
+        },
+        {
+          "surface": "Devínska Nová Ves",
+          "char_start": 15513,
+          "char_end": 15532,
+          "heading": "5. Dokumentácia o systéme prevádzky",
+          "page": 7,
+          "evidence": "i, ktoré by ovplyv- nili udalosť. 7. Predchádzajúce udalosti podobného charakteru V priebehu dvoch mesiacov v úseku Devínska Nová Ves - Bratislava-Lamač došlo na uvedenej trati k nehodám, ktorých následkom bolo usmrtenie viacerých osôb, z toho dvoch"
+        }
+      ]
+    },
+    {
+      "name": "Bratislava-Lamač",
+      "surfaces": [
+        "Bratislava-Lamač",
+        "nesamostatnou železničnou stanicou Bratislava-Lamač",
+        "stanicou Bratislava-Lamač",
+        "NŽST Bratislava-Lamač"
+      ],
+      "category": "small station",
+      "relation": "section_endpoint",
+      "relation_detail": "section endpoint",
+      "confidence": 1.0,
+      "mentions": [
+        {
+          "surface": "nesamostatnou železničnou stanicou Bratislava-Lamač",
+          "char_start": 179,
+          "char_end": 230,
+          "heading": "Záverečná správa z vyšetrovania",
+          "page": 1,
+          "evidence": "zranenie civilnej osoby, ku ktorej došlo počas jazdy vlaku Os 3041 ZSSK medzi železničnou stanicou Devínska Nová Ves a nesamostatnou železničnou stanicou Bratislava-Lamač, na 1. traťovej koľaji, v km 45,600, dňa 26.07.2021 o 04:34 h. vážnej nehody - smrteľné zranenie civilnej osoby,"
+        },
+        {
+          "surface": "stanicou Bratislava-Lamač",
+          "char_start": 205,
+          "char_end": 230,
+          "heading": "Záverečná správa z vyšetrovania",
+          "page": 1,
+          "evidence": "ku ktorej došlo počas jazdy vlaku Os 3041 ZSSK medzi železničnou stanicou Devínska Nová Ves a nesamostatnou železničnou stanicou Bratislava-Lamač, na 1. traťovej koľaji, v km 45,600, dňa 26.07.2021 o 04:34 h. vážnej nehody - smrteľné zranenie civilnej osoby,"
+        },
+        {
+          "surface": "Bratislava-Lamač",
+          "char_start": 214,
+          "char_end": 230,
+          "heading": "Záverečná správa z vyšetrovania",
+          "page": 1,
+          "evidence": "došlo počas jazdy vlaku Os 3041 ZSSK medzi železničnou stanicou Devínska Nová Ves a nesamostatnou železničnou stanicou Bratislava-Lamač, na 1. traťovej koľaji, v km 45,600, dňa 26.07.2021 o 04:34 h. vážnej nehody - smrteľné zranenie civilnej osoby,"
+        },
+        {
+          "surface": "nesamostatnou železničnou stanicou Bratislava-Lamač",
+          "char_start": 461,
+          "char_end": 514,
+          "heading": "Záverečná správa z vyšetrovania",
+          "page": 3,
+          "evidence": "j osoby, ku ktorej došlo počas jazdy vlaku Os 3041 ZSSK medzi železničnou stanicou Devínska Nová Ves a nesamostatnou železničnou stanicou Bratislava-Lamač, na 1. traťovej koľaji, v km 45,600, dňa 26.07.2021 o 04:34 h. ## Súhrn Kategória nehodovej udalosti: Dátum a čas uda"
+        },
+        {
+          "surface": "stanicou Bratislava-Lamač",
+          "char_start": 489,
+          "char_end": 514,
+          "heading": "Záverečná správa z vyšetrovania",
+          "page": 3,
+          "evidence": "počas jazdy vlaku Os 3041 ZSSK medzi železničnou stanicou Devínska Nová Ves a nesamostatnou železničnou stanicou Bratislava-Lamač, na 1. traťovej koľaji, v km 45,600, dňa 26.07.2021 o 04:34 h. ## Súhrn Kategória nehodovej udalosti: Dátum a čas uda"
+        },
+        {
+          "surface": "Bratislava-Lamač",
+          "char_start": 498,
+          "char_end": 514,
+          "heading": "Záverečná správa z vyšetrovania",
+          "page": 3,
+          "evidence": "jazdy vlaku Os 3041 ZSSK medzi železničnou stanicou Devínska Nová Ves a nesamostatnou železničnou stanicou Bratislava-Lamač, na 1. traťovej koľaji, v km 45,600, dňa 26.07.2021 o 04:34 h. ## Súhrn Kategória nehodovej udalosti: Dátum a čas uda"
+        },
+        {
+          "surface": "stanicou Bratislava-Lamač",
+          "char_start": 820,
+          "char_end": 845,
+          "heading": "Súhrn",
+          "page": 2,
+          "evidence": "ľné zranenie osoby spôsobené pohybom železničného vozidla medzi železničnou stanicou Devínska Nová Miesto udalosti: Ves stanicou Bratislava-Lamač, na 1. traťo- vej koľaji, v km 45,600 Zúčastnení: ŽSR (manažér infraštruktúry), dopravca Že- lezničná spoločnosť Sloven"
+        },
+        {
+          "surface": "Bratislava-Lamač",
+          "char_start": 829,
+          "char_end": 845,
+          "heading": "Súhrn",
+          "page": 2,
+          "evidence": "nie osoby spôsobené pohybom železničného vozidla medzi železničnou stanicou Devínska Nová Miesto udalosti: Ves stanicou Bratislava-Lamač, na 1. traťo- vej koľaji, v km 45,600 Zúčastnení: ŽSR (manažér infraštruktúry), dopravca Že- lezničná spoločnosť Sloven"
+        },
+        {
+          "surface": "NŽST Bratislava-Lamač",
+          "char_start": 1697,
+          "char_end": 1718,
+          "heading": "I. Súhrn",
+          "page": 3,
+          "evidence": "/115761 Vec: Záverečná správa z vyšetrovania ## I. Súhrn Dňa 26.07.2021 o 04:34 h došlo, medzi ŽST Devínska Nová Ves - NŽST Bratislava-Lamač, na 1. TK, v km 45,600, k vážnej nehode (ďalej 'nehoda') - zranenie osoby spôsobené pohybom koľajového vozidla. Násled"
+        },
+        {
+          "surface": "Bratislava-Lamač",
+          "char_start": 1702,
+          "char_end": 1718,
+          "heading": "I. Súhrn",
+          "page": 3,
+          "evidence": "61 Vec: Záverečná správa z vyšetrovania ## I. Súhrn Dňa 26.07.2021 o 04:34 h došlo, medzi ŽST Devínska Nová Ves - NŽST Bratislava-Lamač, na 1. TK, v km 45,600, k vážnej nehode (ďalej 'nehoda') - zranenie osoby spôsobené pohybom koľajového vozidla. Násled"
+        },
+        {
+          "surface": "NŽST Bratislava-Lamač",
+          "char_start": 1939,
+          "char_end": 1960,
+          "heading": "I. Súhrn",
+          "page": 3,
+          "evidence": "ého vozidla. Následkom nehody došlo k usmrteniu civilnej osoby mužského pohlavia. Doprava medzi ŽST Devínska Nová Ves - NŽST Bratislava-Lamač bola úplne prerušená od 06:10 h do 07:22 h. Čiastočne bola doprava prerušená na 1.TK od 05:40 h do 06:10 h a od 07:22"
+        },
+        {
+          "surface": "Bratislava-Lamač",
+          "char_start": 1944,
+          "char_end": 1960,
+          "heading": "I. Súhrn",
+          "page": 3,
+          "evidence": "ozidla. Následkom nehody došlo k usmrteniu civilnej osoby mužského pohlavia. Doprava medzi ŽST Devínska Nová Ves - NŽST Bratislava-Lamač bola úplne prerušená od 06:10 h do 07:22 h. Čiastočne bola doprava prerušená na 1.TK od 05:40 h do 06:10 h a od 07:22"
+        },
+        {
+          "surface": "NŽST Bratislava-Lamač",
+          "char_start": 2695,
+          "char_end": 2717,
+          "heading": "1. Nehoda",
+          "page": 3,
+          "evidence": "1 o 04:34 h, trať č. 126 A Bratislava hlavná stanica - Kúty - Lanžhot CZ, v úseku medzi ŽST Devínska Nová Ves - NŽST Bratislava-Lamač,1.TK, km 45,600. GPS súradnice: zemepisná šírka 48,2035360°, zemepisná dĺžka 17,0199960° - b) Popis nehody a miesta vr"
+        },
+        {
+          "surface": "Bratislava-Lamač",
+          "char_start": 2701,
+          "char_end": 2717,
+          "heading": "1. Nehoda",
+          "page": 3,
+          "evidence": ":34 h, trať č. 126 A Bratislava hlavná stanica - Kúty - Lanžhot CZ, v úseku medzi ŽST Devínska Nová Ves - NŽST Bratislava-Lamač,1.TK, km 45,600. GPS súradnice: zemepisná šírka 48,2035360°, zemepisná dĺžka 17,0199960° - b) Popis nehody a miesta vr"
+        },
+        {
+          "surface": "NŽST Bratislava-Lamač",
+          "char_start": 3000,
+          "char_end": 3021,
+          "heading": "1. Nehoda",
+          "page": 3,
+          "evidence": "lužieb Dňa 26.07.2021 o 05:40 h rušňovodič vlaku Os 1850 (REX) dopravcu ZSSK, počas jazdy medzi ŽST Devínska Nová Ves - NŽST Bratislava-Lamač, ohlásil prostredníctvom mobilného telefónu regionálnemu dispečerovi dopravcu ležiace telo na 1. TK v km 45,6"
+        },
+        {
+          "surface": "Bratislava-Lamač",
+          "char_start": 3005,
+          "char_end": 3021,
+          "heading": "1. Nehoda",
+          "page": 3,
+          "evidence": "b Dňa 26.07.2021 o 05:40 h rušňovodič vlaku Os 1850 (REX) dopravcu ZSSK, počas jazdy medzi ŽST Devínska Nová Ves - NŽST Bratislava-Lamač, ohlásil prostredníctvom mobilného telefónu regionálnemu dispečerovi dopravcu ležiace telo na 1. TK v km 45,6"
+        },
+        {
+          "surface": "NŽST Bratislava-Lamač",
+          "char_start": 4640,
+          "char_end": 4661,
+          "heading": "1. Nehoda",
+          "page": 3,
+          "evidence": "nehody a súhlase vyšetrovateľa oddelenia ŽP Bratislava bola o 11:00 h obnovená prevádzka medzi ŽST Devínska Nová Ves - NŽST Bratislava-Lamač bez obmedzení. Na odstraňovanie následkov nehody nebolo potrebné použiť nehodové pomocné prostriedky. - c) Rozhodnutie"
+        },
+        {
+          "surface": "Bratislava-Lamač",
+          "char_start": 4645,
+          "char_end": 4661,
+          "heading": "1. Nehoda",
+          "page": 3,
+          "evidence": "y a súhlase vyšetrovateľa oddelenia ŽP Bratislava bola o 11:00 h obnovená prevádzka medzi ŽST Devínska Nová Ves - NŽST Bratislava-Lamač bez obmedzení. Na odstraňovanie následkov nehody nebolo potrebné použiť nehodové pomocné prostriedky. - c) Rozhodnutie"
+        },
+        {
+          "surface": "NŽST Bratislava-Lamač",
+          "char_start": 6651,
+          "char_end": 6672,
+          "heading": "2. Popis nehody",
+          "page": 4,
+          "evidence": "ajnej elektrifikovanej trate 1. kategórie, Bratislava hlavná stanica - Kúty - Lanžhot CZ medzi ŽST Devínska Nová Ves - NŽST Bratislava-Lamač. V tomto úseku mala trať rozchod 1435 mm a doprava sa vykonávala v zmysle predpisu ŽSR Z 1. Doprava vlakov bola zabezpe"
+        },
+        {
+          "surface": "Bratislava-Lamač",
+          "char_start": 6656,
+          "char_end": 6672,
+          "heading": "2. Popis nehody",
+          "page": 4,
+          "evidence": "elektrifikovanej trate 1. kategórie, Bratislava hlavná stanica - Kúty - Lanžhot CZ medzi ŽST Devínska Nová Ves - NŽST Bratislava-Lamač. V tomto úseku mala trať rozchod 1435 mm a doprava sa vykonávala v zmysle predpisu ŽSR Z 1. Doprava vlakov bola zabezpe"
+        },
+        {
+          "surface": "NŽST Bratislava-Lamač",
+          "char_start": 8909,
+          "char_end": 8930,
+          "heading": "3. Mŕtvi, zranení a materiálne škody",
+          "page": 5,
+          "evidence": "ch dráh. Zamestnanci manažéra infraštruktúry ani dopravcu neutrpeli žiadny úraz. Doprava medzi ŽST Devínska Nová Ves - NŽST Bratislava-Lamač bola úplne prerušená od 06:10 h do 07:22 h (celkom na 72 minút). Čiastočne bola doprava prerušená na 1.TK od 05:40 h do"
+        },
+        {
+          "surface": "Bratislava-Lamač",
+          "char_start": 8914,
+          "char_end": 8930,
+          "heading": "3. Mŕtvi, zranení a materiálne škody",
+          "page": 5,
+          "evidence": "áh. Zamestnanci manažéra infraštruktúry ani dopravcu neutrpeli žiadny úraz. Doprava medzi ŽST Devínska Nová Ves - NŽST Bratislava-Lamač bola úplne prerušená od 06:10 h do 07:22 h (celkom na 72 minút). Čiastočne bola doprava prerušená na 1.TK od 05:40 h do"
+        },
+        {
+          "surface": "NŽST Bratislava-Lamač",
+          "char_start": 12142,
+          "char_end": 12163,
+          "heading": "4. Funkcie vozidiel a technických zariadení",
+          "page": 6,
+          "evidence": "namu z PIS-u v sledovanom úseku bolo zistené, že vlak Os 3041 ZSSK odišiel zo ŽST Devínska Nová Ves o 04:31 h, včas. Do NŽST Bratislava-Lamač prišiel o 04:37 h včas a odišiel o 04:38 h včas. Vlak Os 3041 ZSSK svoju jazdu ukončil v DOD Pezinok o 05:12 h včas. #"
+        },
+        {
+          "surface": "Bratislava-Lamač",
+          "char_start": 12147,
+          "char_end": 12163,
+          "heading": "4. Funkcie vozidiel a technických zariadení",
+          "page": 6,
+          "evidence": "z PIS-u v sledovanom úseku bolo zistené, že vlak Os 3041 ZSSK odišiel zo ŽST Devínska Nová Ves o 04:31 h, včas. Do NŽST Bratislava-Lamač prišiel o 04:37 h včas a odišiel o 04:38 h včas. Vlak Os 3041 ZSSK svoju jazdu ukončil v DOD Pezinok o 05:12 h včas. #"
+        },
+        {
+          "surface": "NŽST Bratislava-Lamač",
+          "char_start": 13467,
+          "char_end": 13488,
+          "heading": "b) Infraštruktúra",
+          "page": 7,
+          "evidence": "Ves. Potom vlak plynule zvýšil rýchlosť na najvyššiu dosiahnutú rýchlosť v sledovanom úseku, 114 km.h -1 . Zastavenie v NŽST Bratislava-Lamač bolo zaznamenané o 04:37:48 h. Počas jazdy vlaku neboli zistené žiadne mimoriadnosti z údajov záznamového zariaden"
+        },
+        {
+          "surface": "Bratislava-Lamač",
+          "char_start": 13472,
+          "char_end": 13488,
+          "heading": "b) Infraštruktúra",
+          "page": 7,
+          "evidence": "Potom vlak plynule zvýšil rýchlosť na najvyššiu dosiahnutú rýchlosť v sledovanom úseku, 114 km.h -1 . Zastavenie v NŽST Bratislava-Lamač bolo zaznamenané o 04:37:48 h. Počas jazdy vlaku neboli zistené žiadne mimoriadnosti z údajov záznamového zariaden"
+        },
+        {
+          "surface": "Bratislava-Lamač",
+          "char_start": 15537,
+          "char_end": 15553,
+          "heading": "5. Dokumentácia o systéme prevádzky",
+          "page": 7,
+          "evidence": "udalosť. 7. Predchádzajúce udalosti podobného charakteru V priebehu dvoch mesiacov v úseku Devínska Nová Ves - Bratislava-Lamač došlo na uvedenej trati k nehodám, ktorých následkom bolo usmrtenie viacerých osôb, z toho dvoch maloletých osôb. (01"
+        }
+      ]
+    },
+    {
+      "name": "1. TK",
+      "surfaces": [
+        "1. traťovej koľaji",
+        "1. traťo- vej koľaji",
+        "1. TK",
+        "1.TK"
+      ],
+      "category": "track",
+      "relation": "site",
+      "relation_detail": "accident track",
+      "confidence": 1.0,
+      "mentions": [
+        {
+          "surface": "1. traťovej koľaji",
+          "char_start": 235,
+          "char_end": 253,
+          "heading": "Záverečná správa z vyšetrovania",
+          "page": 1,
+          "evidence": "aku Os 3041 ZSSK medzi železničnou stanicou Devínska Nová Ves a nesamostatnou železničnou stanicou Bratislava-Lamač, na 1. traťovej koľaji, v km 45,600, dňa 26.07.2021 o 04:34 h. vážnej nehody - smrteľné zranenie civilnej osoby, ku ktorej došlo po"
+        },
+        {
+          "surface": "1. traťovej koľaji",
+          "char_start": 519,
+          "char_end": 537,
+          "heading": "Záverečná správa z vyšetrovania",
+          "page": 3,
+          "evidence": "1 ZSSK medzi železničnou stanicou Devínska Nová Ves a nesamostatnou železničnou stanicou Bratislava-Lamač, na 1. traťovej koľaji, v km 45,600, dňa 26.07.2021 o 04:34 h. ## Súhrn Kategória nehodovej udalosti: Dátum a čas udalosti: Popis udalosti:"
+        },
+        {
+          "surface": "1. traťo- vej koľaji",
+          "char_start": 850,
+          "char_end": 870,
+          "heading": "Súhrn",
+          "page": 2,
+          "evidence": "ohybom železničného vozidla medzi železničnou stanicou Devínska Nová Miesto udalosti: Ves stanicou Bratislava-Lamač, na 1. traťo- vej koľaji, v km 45,600 Zúčastnení: ŽSR (manažér infraštruktúry), dopravca Že- lezničná spoločnosť Slovensko, a. s. smrteľné zrane"
+        },
+        {
+          "surface": "1. TK",
+          "char_start": 1723,
+          "char_end": 1728,
+          "heading": "I. Súhrn",
+          "page": 3,
+          "evidence": "áva z vyšetrovania ## I. Súhrn Dňa 26.07.2021 o 04:34 h došlo, medzi ŽST Devínska Nová Ves - NŽST Bratislava-Lamač, na 1. TK, v km 45,600, k vážnej nehode (ďalej 'nehoda') - zranenie osoby spôsobené pohybom koľajového vozidla. Následkom nehody"
+        },
+        {
+          "surface": "1.TK",
+          "char_start": 2042,
+          "char_end": 2046,
+          "heading": "I. Súhrn",
+          "page": 3,
+          "evidence": "ínska Nová Ves - NŽST Bratislava-Lamač bola úplne prerušená od 06:10 h do 07:22 h. Čiastočne bola doprava prerušená na 1.TK od 05:40 h do 06:10 h a od 07:22 h do 11:00 h. Bolo zmeškaných 26 vlakov osobnej dopravy, z toho 24 vlakov dopravcu ZSS"
+        },
+        {
+          "surface": "1.TK",
+          "char_start": 2718,
+          "char_end": 2722,
+          "heading": "1. Nehoda",
+          "page": 3,
+          "evidence": "6 A Bratislava hlavná stanica - Kúty - Lanžhot CZ, v úseku medzi ŽST Devínska Nová Ves - NŽST Bratislava-Lamač,1.TK, km 45,600. GPS súradnice: zemepisná šírka 48,2035360°, zemepisná dĺžka 17,0199960° - b) Popis nehody a miesta vrátane"
+        },
+        {
+          "surface": "1. TK",
+          "char_start": 3125,
+          "char_end": 3131,
+          "heading": "1. Nehoda",
+          "page": 3,
+          "evidence": "Bratislava-Lamač, ohlásil prostredníctvom mobilného telefónu regionálnemu dispečerovi dopravcu ležiace telo na 1. TK v km 45,600. Regionálny dispečer dopravcu po tejto informácii avizoval IZS a udalosť oznámil kontrolnému dispečerovi ma"
+        },
+        {
+          "surface": "1.TK",
+          "char_start": 3385,
+          "char_end": 3389,
+          "heading": "1. Nehoda",
+          "page": 3,
+          "evidence": "ruktúry. Na miesto nehody sa dostavila RZP spolu s hliadkou Oddelenia ŽP Bratislava. Ošetrujúci lekár RZP zistil, že na 1.TK v km 45,600 medzi koľajnicovými pásmi ležala osoba mužského pohlavia a skonštatoval jej smrť následkom devastač"
+        },
+        {
+          "surface": "1. TK",
+          "char_start": 6518,
+          "char_end": 6523,
+          "heading": "2. Popis nehody",
+          "page": 4,
+          "evidence": "jí, výhybiek, zabezpečovacích a oznamovacích zariadení a spôsob ich obsluhy Miesto nehody sa nachádzalo v km 45,600, na 1. TK dvojkoľajnej elektrifikovanej trate 1. kategórie, Bratislava hlavná stanica - Kúty - Lanžhot CZ medzi ŽST Devínska Nov"
+        },
+        {
+          "surface": "1.TK",
+          "char_start": 9032,
+          "char_end": 9036,
+          "heading": "3. Mŕtvi, zranení a materiálne škody",
+          "page": 5,
+          "evidence": "T Bratislava-Lamač bola úplne prerušená od 06:10 h do 07:22 h (celkom na 72 minút). Čiastočne bola doprava prerušená na 1.TK od 05:40 h do 06:10 h a od 07:22 h do 11:00 h (celkom na 248 minút). Bolo zmeškaných 24 vlakov osobnej dopravy dopravcu"
+        },
+        {
+          "surface": "1. TK",
+          "char_start": 12335,
+          "char_end": 12340,
+          "heading": "b) Infraštruktúra",
+          "page": 6,
+          "evidence": "ak Os 3041 ZSSK svoju jazdu ukončil v DOD Pezinok o 05:12 h včas. ## b) Infraštruktúra Vlak Os 3041 ZSSK prechádzal po 1. TK, na ktorej boli vykonávané pravidelné prehliadky. Po nehode nebola koľaj premeraná, nakoľko zariadenia infraštruktúry n"
+        }
+      ]
+    },
+    {
+      "name": "km 45,600",
+      "surfaces": [
+        "km 45,600",
+        "45,600"
+      ],
+      "category": "kilometre post",
+      "relation": "site",
+      "relation_detail": "accident location",
+      "confidence": 1.0,
+      "mentions": [
+        {
+          "surface": "km 45,600",
+          "char_start": 257,
+          "char_end": 266,
+          "heading": "Záverečná správa z vyšetrovania",
+          "page": 1,
+          "evidence": "železničnou stanicou Devínska Nová Ves a nesamostatnou železničnou stanicou Bratislava-Lamač, na 1. traťovej koľaji, v km 45,600, dňa 26.07.2021 o 04:34 h. vážnej nehody - smrteľné zranenie civilnej osoby, ku ktorej došlo počas jazdy v"
+        },
+        {
+          "surface": "45,600",
+          "char_start": 260,
+          "char_end": 266,
+          "heading": "Záverečná správa z vyšetrovania",
+          "page": 1,
+          "evidence": "lezničnou stanicou Devínska Nová Ves a nesamostatnou železničnou stanicou Bratislava-Lamač, na 1. traťovej koľaji, v km 45,600, dňa 26.07.2021 o 04:34 h. vážnej nehody - smrteľné zranenie civilnej osoby, ku ktorej došlo počas jazdy v"
+        },
+        {
+          "surface": "km 45,600",
+          "char_start": 541,
+          "char_end": 550,
+          "heading": "Záverečná správa z vyšetrovania",
+          "page": 3,
+          "evidence": "čnou stanicou Devínska Nová Ves a nesamostatnou železničnou stanicou Bratislava-Lamač, na 1. traťovej koľaji, v km 45,600, dňa 26.07.2021 o 04:34 h. ## Súhrn Kategória nehodovej udalosti: Dátum a čas udalosti: Popis udalosti: vážna nehoda"
+        },
+        {
+          "surface": "45,600",
+          "char_start": 544,
+          "char_end": 550,
+          "heading": "Záverečná správa z vyšetrovania",
+          "page": 3,
+          "evidence": "u stanicou Devínska Nová Ves a nesamostatnou železničnou stanicou Bratislava-Lamač, na 1. traťovej koľaji, v km 45,600, dňa 26.07.2021 o 04:34 h. ## Súhrn Kategória nehodovej udalosti: Dátum a čas udalosti: Popis udalosti: vážna nehoda"
+        },
+        {
+          "surface": "km 45,600",
+          "char_start": 874,
+          "char_end": 883,
+          "heading": "Súhrn",
+          "page": 2,
+          "evidence": "dla medzi železničnou stanicou Devínska Nová Miesto udalosti: Ves stanicou Bratislava-Lamač, na 1. traťo- vej koľaji, v km 45,600 Zúčastnení: ŽSR (manažér infraštruktúry), dopravca Že- lezničná spoločnosť Slovensko, a. s. smrteľné zranenie osoby neo"
+        },
+        {
+          "surface": "45,600",
+          "char_start": 877,
+          "char_end": 883,
+          "heading": "Súhrn",
+          "page": 2,
+          "evidence": "medzi železničnou stanicou Devínska Nová Miesto udalosti: Ves stanicou Bratislava-Lamač, na 1. traťo- vej koľaji, v km 45,600 Zúčastnení: ŽSR (manažér infraštruktúry), dopravca Že- lezničná spoločnosť Slovensko, a. s. smrteľné zranenie osoby neo"
+        },
+        {
+          "surface": "km 45,600",
+          "char_start": 1732,
+          "char_end": 1741,
+          "heading": "I. Súhrn",
+          "page": 3,
+          "evidence": "etrovania ## I. Súhrn Dňa 26.07.2021 o 04:34 h došlo, medzi ŽST Devínska Nová Ves - NŽST Bratislava-Lamač, na 1. TK, v km 45,600, k vážnej nehode (ďalej 'nehoda') - zranenie osoby spôsobené pohybom koľajového vozidla. Následkom nehody došlo k usmr"
+        },
+        {
+          "surface": "45,600",
+          "char_start": 1735,
+          "char_end": 1741,
+          "heading": "I. Súhrn",
+          "page": 3,
+          "evidence": "ovania ## I. Súhrn Dňa 26.07.2021 o 04:34 h došlo, medzi ŽST Devínska Nová Ves - NŽST Bratislava-Lamač, na 1. TK, v km 45,600, k vážnej nehode (ďalej 'nehoda') - zranenie osoby spôsobené pohybom koľajového vozidla. Následkom nehody došlo k usmr"
+        },
+        {
+          "surface": "km 45,600",
+          "char_start": 2725,
+          "char_end": 2734,
+          "heading": "1. Nehoda",
+          "page": 3,
+          "evidence": "tislava hlavná stanica - Kúty - Lanžhot CZ, v úseku medzi ŽST Devínska Nová Ves - NŽST Bratislava-Lamač,1.TK, km 45,600. GPS súradnice: zemepisná šírka 48,2035360°, zemepisná dĺžka 17,0199960° - b) Popis nehody a miesta vrátane nasadenia z"
+        },
+        {
+          "surface": "45,600",
+          "char_start": 2728,
+          "char_end": 2734,
+          "heading": "1. Nehoda",
+          "page": 3,
+          "evidence": "lava hlavná stanica - Kúty - Lanžhot CZ, v úseku medzi ŽST Devínska Nová Ves - NŽST Bratislava-Lamač,1.TK, km 45,600. GPS súradnice: zemepisná šírka 48,2035360°, zemepisná dĺžka 17,0199960° - b) Popis nehody a miesta vrátane nasadenia z"
+        },
+        {
+          "surface": "km 45,600",
+          "char_start": 3134,
+          "char_end": 3143,
+          "heading": "1. Nehoda",
+          "page": 3,
+          "evidence": "a-Lamač, ohlásil prostredníctvom mobilného telefónu regionálnemu dispečerovi dopravcu ležiace telo na 1. TK v km 45,600. Regionálny dispečer dopravcu po tejto informácii avizoval IZS a udalosť oznámil kontrolnému dispečerovi manažéra infra"
+        },
+        {
+          "surface": "45,600",
+          "char_start": 3137,
+          "char_end": 3143,
+          "heading": "1. Nehoda",
+          "page": 3,
+          "evidence": "amač, ohlásil prostredníctvom mobilného telefónu regionálnemu dispečerovi dopravcu ležiace telo na 1. TK v km 45,600. Regionálny dispečer dopravcu po tejto informácii avizoval IZS a udalosť oznámil kontrolnému dispečerovi manažéra infra"
+        },
+        {
+          "surface": "km 45,600",
+          "char_start": 3393,
+          "char_end": 3403,
+          "heading": "1. Nehoda",
+          "page": 3,
+          "evidence": "Na miesto nehody sa dostavila RZP spolu s hliadkou Oddelenia ŽP Bratislava. Ošetrujúci lekár RZP zistil, že na 1.TK v km 45,600 medzi koľajnicovými pásmi ležala osoba mužského pohlavia a skonštatoval jej smrť následkom devastačných zranení c"
+        },
+        {
+          "surface": "45,600",
+          "char_start": 3397,
+          "char_end": 3403,
+          "heading": "1. Nehoda",
+          "page": 3,
+          "evidence": "miesto nehody sa dostavila RZP spolu s hliadkou Oddelenia ŽP Bratislava. Ošetrujúci lekár RZP zistil, že na 1.TK v km 45,600 medzi koľajnicovými pásmi ležala osoba mužského pohlavia a skonštatoval jej smrť následkom devastačných zranení c"
+        },
+        {
+          "surface": "km 45,600",
+          "char_start": 6504,
+          "char_end": 6513,
+          "heading": "2. Popis nehody",
+          "page": 4,
+          "evidence": "ie - typy koľají, výhybiek, zabezpečovacích a oznamovacích zariadení a spôsob ich obsluhy Miesto nehody sa nachádzalo v km 45,600, na 1. TK dvojkoľajnej elektrifikovanej trate 1. kategórie, Bratislava hlavná stanica - Kúty - Lanžhot CZ medzi ŽST De"
+        },
+        {
+          "surface": "45,600",
+          "char_start": 6507,
+          "char_end": 6513,
+          "heading": "2. Popis nehody",
+          "page": 4,
+          "evidence": "- typy koľají, výhybiek, zabezpečovacích a oznamovacích zariadení a spôsob ich obsluhy Miesto nehody sa nachádzalo v km 45,600, na 1. TK dvojkoľajnej elektrifikovanej trate 1. kategórie, Bratislava hlavná stanica - Kúty - Lanžhot CZ medzi ŽST De"
+        }
+      ]
+    },
+    {
+      "name": "126 A",
+      "surfaces": [
+        "trať č. 126 A Bratislava hlavná stanica - Kúty - Lanžhot CZ",
+        "126 A",
+        "126",
+        "trati Kúty - Bratislava hl. st. - Pezinok"
+      ],
+      "category": "line",
+      "relation": "site",
+      "relation_detail": "accident line",
+      "confidence": 1.0,
+      "mentions": [
+        {
+          "surface": "trať č. 126 A Bratislava hlavná stanica - Kúty - Lanžhot CZ",
+          "char_start": 2588,
+          "char_end": 2647,
+          "heading": "1. Nehoda",
+          "page": 3,
+          "evidence": "chodnom priereze TK prechádzanej vlakom. ## 1. Nehoda - a) Dátum, presný čas a miesto nehody Dňa 26.07.2021 o 04:34 h, trať č. 126 A Bratislava hlavná stanica - Kúty - Lanžhot CZ, v úseku medzi ŽST Devínska Nová Ves - NŽST Bratislava-Lamač,1.TK, km 45,600. GPS súradnice: zemepisná šírka"
+        },
+        {
+          "surface": "126 A",
+          "char_start": 2596,
+          "char_end": 2601,
+          "heading": "1. Nehoda",
+          "page": 3,
+          "evidence": "priereze TK prechádzanej vlakom. ## 1. Nehoda - a) Dátum, presný čas a miesto nehody Dňa 26.07.2021 o 04:34 h, trať č. 126 A Bratislava hlavná stanica - Kúty - Lanžhot CZ, v úseku medzi ŽST Devínska Nová Ves - NŽST Bratislava-Lamač,1.T"
+        },
+        {
+          "surface": "126",
+          "char_start": 2596,
+          "char_end": 2599,
+          "heading": "1. Nehoda",
+          "page": 3,
+          "evidence": "priereze TK prechádzanej vlakom. ## 1. Nehoda - a) Dátum, presný čas a miesto nehody Dňa 26.07.2021 o 04:34 h, trať č. 126 A Bratislava hlavná stanica - Kúty - Lanžhot CZ, v úseku medzi ŽST Devínska Nová Ves - NŽST Bratislava-Lamač,1"
+        },
+        {
+          "surface": "126",
+          "char_start": 5654,
+          "char_end": 5657,
+          "heading": "2. Popis nehody",
+          "page": 4,
+          "evidence": "S.. - b) Vlaky a ich zloženie, vrátane registračných čísel zúčastnených vozidiel Vlak Os 3041 ZSSK bol v zmysle ZCP č. 126 vlak osobnej dopravy, jazdiaci denne na trati Kúty - Bratislava hl. st. - Pezinok. Vlak mal byť v zmysle ZCP 126, stran"
+        },
+        {
+          "surface": "trati Kúty - Bratislava hl. st. - Pezinok",
+          "char_start": 5698,
+          "char_end": 5739,
+          "heading": "2. Popis nehody",
+          "page": 4,
+          "evidence": "stračných čísel zúčastnených vozidiel Vlak Os 3041 ZSSK bol v zmysle ZCP č. 126 vlak osobnej dopravy, jazdiaci denne na trati Kúty - Bratislava hl. st. - Pezinok. Vlak mal byť v zmysle ZCP 126, strana 100 vezený HKV radu 263, normatív hmotnosti mal: R 350 t, brzdiace percentá plat"
+        },
+        {
+          "surface": "126",
+          "char_start": 5767,
+          "char_end": 5770,
+          "heading": "2. Popis nehody",
+          "page": 4,
+          "evidence": "ZCP č. 126 vlak osobnej dopravy, jazdiaci denne na trati Kúty - Bratislava hl. st. - Pezinok. Vlak mal byť v zmysle ZCP 126, strana 100 vezený HKV radu 263, normatív hmotnosti mal: R 350 t, brzdiace percentá platili pre vlaky osobnej dopravy d"
+        }
+      ]
+    },
+    {
+      "name": "Kúty",
+      "surfaces": [
+        "Kúty",
+        "ŽST Kúty"
+      ],
+      "category": "station",
+      "relation": "route_point",
+      "relation_detail": "origin of train Os 3041",
+      "confidence": 1.0,
+      "mentions": [
+        {
+          "surface": "Kúty",
+          "char_start": 2630,
+          "char_end": 2634,
+          "heading": "1. Nehoda",
+          "page": 3,
+          "evidence": "## 1. Nehoda - a) Dátum, presný čas a miesto nehody Dňa 26.07.2021 o 04:34 h, trať č. 126 A Bratislava hlavná stanica - Kúty - Lanžhot CZ, v úseku medzi ŽST Devínska Nová Ves - NŽST Bratislava-Lamač,1.TK, km 45,600. GPS súradnice: zem"
+        },
+        {
+          "surface": "Kúty",
+          "char_start": 5704,
+          "char_end": 5708,
+          "heading": "2. Popis nehody",
+          "page": 4,
+          "evidence": "ých čísel zúčastnených vozidiel Vlak Os 3041 ZSSK bol v zmysle ZCP č. 126 vlak osobnej dopravy, jazdiaci denne na trati Kúty - Bratislava hl. st. - Pezinok. Vlak mal byť v zmysle ZCP 126, strana 100 vezený HKV radu 263, normatív hmotnosti mal:"
+        },
+        {
+          "surface": "Kúty",
+          "char_start": 6602,
+          "char_end": 6606,
+          "heading": "2. Popis nehody",
+          "page": 4,
+          "evidence": "ehody sa nachádzalo v km 45,600, na 1. TK dvojkoľajnej elektrifikovanej trate 1. kategórie, Bratislava hlavná stanica - Kúty - Lanžhot CZ medzi ŽST Devínska Nová Ves - NŽST Bratislava-Lamač. V tomto úseku mala trať rozchod 1435 mm a doprava sa"
+        },
+        {
+          "surface": "ŽST Kúty",
+          "char_start": 10202,
+          "char_end": 10210,
+          "heading": "1. Súhrn výpovedí",
+          "page": 5,
+          "evidence": "1 ZSSK M. O. vo svojom zápise okrem iného uviedol, že dňa 26.07.2021 nastúpil o 03:28 h na druhú časť delenej zmeny v ŽST Kúty. Viezol aj vlak Os 3041 ZSSK zo ŽST Kúty do ŽST Pezinok. V celom úseku zo ŽST Kúty po ŽST Bratislava hlavná stanica a"
+        },
+        {
+          "surface": "Kúty",
+          "char_start": 10206,
+          "char_end": 10210,
+          "heading": "1. Súhrn výpovedí",
+          "page": 5,
+          "evidence": "SK M. O. vo svojom zápise okrem iného uviedol, že dňa 26.07.2021 nastúpil o 03:28 h na druhú časť delenej zmeny v ŽST Kúty. Viezol aj vlak Os 3041 ZSSK zo ŽST Kúty do ŽST Pezinok. V celom úseku zo ŽST Kúty po ŽST Bratislava hlavná stanica a"
+        },
+        {
+          "surface": "ŽST Kúty",
+          "char_start": 10243,
+          "char_end": 10251,
+          "heading": "1. Súhrn výpovedí",
+          "page": 5,
+          "evidence": "uviedol, že dňa 26.07.2021 nastúpil o 03:28 h na druhú časť delenej zmeny v ŽST Kúty. Viezol aj vlak Os 3041 ZSSK zo ŽST Kúty do ŽST Pezinok. V celom úseku zo ŽST Kúty po ŽST Bratislava hlavná stanica a späť prebiehala pracovná zmena bez mimori"
+        },
+        {
+          "surface": "Kúty",
+          "char_start": 10247,
+          "char_end": 10251,
+          "heading": "1. Súhrn výpovedí",
+          "page": 5,
+          "evidence": "edol, že dňa 26.07.2021 nastúpil o 03:28 h na druhú časť delenej zmeny v ŽST Kúty. Viezol aj vlak Os 3041 ZSSK zo ŽST Kúty do ŽST Pezinok. V celom úseku zo ŽST Kúty po ŽST Bratislava hlavná stanica a späť prebiehala pracovná zmena bez mimori"
+        },
+        {
+          "surface": "ŽST Kúty",
+          "char_start": 10285,
+          "char_end": 10293,
+          "heading": "1. Súhrn výpovedí",
+          "page": 5,
+          "evidence": ":28 h na druhú časť delenej zmeny v ŽST Kúty. Viezol aj vlak Os 3041 ZSSK zo ŽST Kúty do ŽST Pezinok. V celom úseku zo ŽST Kúty po ŽST Bratislava hlavná stanica a späť prebiehala pracovná zmena bez mimoriadnosti. Vozil vlaky podľa plánovaného"
+        },
+        {
+          "surface": "Kúty",
+          "char_start": 10289,
+          "char_end": 10293,
+          "heading": "1. Súhrn výpovedí",
+          "page": 5,
+          "evidence": "h na druhú časť delenej zmeny v ŽST Kúty. Viezol aj vlak Os 3041 ZSSK zo ŽST Kúty do ŽST Pezinok. V celom úseku zo ŽST Kúty po ŽST Bratislava hlavná stanica a späť prebiehala pracovná zmena bez mimoriadnosti. Vozil vlaky podľa plánovaného"
+        }
+      ]
+    },
+    {
+      "name": "Pezinok",
+      "surfaces": [
+        "Pezinok",
+        "ŽST Pezinok",
+        "DOD Pezinok"
+      ],
+      "category": "station",
+      "relation": "route_point",
+      "relation_detail": "destination of train Os 3041",
+      "confidence": 1.0,
+      "mentions": [
+        {
+          "surface": "Pezinok",
+          "char_start": 5732,
+          "char_end": 5739,
+          "heading": "2. Popis nehody",
+          "page": 4,
+          "evidence": "iel Vlak Os 3041 ZSSK bol v zmysle ZCP č. 126 vlak osobnej dopravy, jazdiaci denne na trati Kúty - Bratislava hl. st. - Pezinok. Vlak mal byť v zmysle ZCP 126, strana 100 vezený HKV radu 263, normatív hmotnosti mal: R 350 t, brzdiace percentá plat"
+        },
+        {
+          "surface": "ŽST Pezinok",
+          "char_start": 10255,
+          "char_end": 10266,
+          "heading": "1. Súhrn výpovedí",
+          "page": 5,
+          "evidence": "e dňa 26.07.2021 nastúpil o 03:28 h na druhú časť delenej zmeny v ŽST Kúty. Viezol aj vlak Os 3041 ZSSK zo ŽST Kúty do ŽST Pezinok. V celom úseku zo ŽST Kúty po ŽST Bratislava hlavná stanica a späť prebiehala pracovná zmena bez mimoriadnosti. Vozil"
+        },
+        {
+          "surface": "Pezinok",
+          "char_start": 10259,
+          "char_end": 10266,
+          "heading": "1. Súhrn výpovedí",
+          "page": 5,
+          "evidence": "a 26.07.2021 nastúpil o 03:28 h na druhú časť delenej zmeny v ŽST Kúty. Viezol aj vlak Os 3041 ZSSK zo ŽST Kúty do ŽST Pezinok. V celom úseku zo ŽST Kúty po ŽST Bratislava hlavná stanica a späť prebiehala pracovná zmena bez mimoriadnosti. Vozil"
+        },
+        {
+          "surface": "DOD Pezinok",
+          "char_start": 12253,
+          "char_end": 12264,
+          "heading": "4. Funkcie vozidiel a technických zariadení",
+          "page": 6,
+          "evidence": "včas. Do NŽST Bratislava-Lamač prišiel o 04:37 h včas a odišiel o 04:38 h včas. Vlak Os 3041 ZSSK svoju jazdu ukončil v DOD Pezinok o 05:12 h včas. ## b) Infraštruktúra Vlak Os 3041 ZSSK prechádzal po 1. TK, na ktorej boli vykonávané pravidelné prehl"
+        },
+        {
+          "surface": "Pezinok",
+          "char_start": 12257,
+          "char_end": 12264,
+          "heading": "4. Funkcie vozidiel a technických zariadení",
+          "page": 6,
+          "evidence": ". Do NŽST Bratislava-Lamač prišiel o 04:37 h včas a odišiel o 04:38 h včas. Vlak Os 3041 ZSSK svoju jazdu ukončil v DOD Pezinok o 05:12 h včas. ## b) Infraštruktúra Vlak Os 3041 ZSSK prechádzal po 1. TK, na ktorej boli vykonávané pravidelné prehl"
+        }
+      ]
+    },
+    {
+      "name": "Bratislava hlavná stanica",
+      "surfaces": [
+        "Bratislava hl. st.",
+        "ŽST Bratislava hlavná stanica",
+        "Bratislava hlavná stanica"
+      ],
+      "category": "station",
+      "relation": "route_point",
+      "relation_detail": "scheduled stop of train Os 3041",
+      "confidence": 1.0,
+      "mentions": [
+        {
+          "surface": "Bratislava hlavná stanica",
+          "char_start": 2602,
+          "char_end": 2627,
+          "heading": "1. Nehoda",
+          "page": 3,
+          "evidence": "ze TK prechádzanej vlakom. ## 1. Nehoda - a) Dátum, presný čas a miesto nehody Dňa 26.07.2021 o 04:34 h, trať č. 126 A Bratislava hlavná stanica - Kúty - Lanžhot CZ, v úseku medzi ŽST Devínska Nová Ves - NŽST Bratislava-Lamač,1.TK, km 45,600. GPS súradni"
+        },
+        {
+          "surface": "Bratislava hl. st.",
+          "char_start": 5711,
+          "char_end": 5729,
+          "heading": "2. Popis nehody",
+          "page": 4,
+          "evidence": "el zúčastnených vozidiel Vlak Os 3041 ZSSK bol v zmysle ZCP č. 126 vlak osobnej dopravy, jazdiaci denne na trati Kúty - Bratislava hl. st. - Pezinok. Vlak mal byť v zmysle ZCP 126, strana 100 vezený HKV radu 263, normatív hmotnosti mal: R 350 t, brzdiace per"
+        },
+        {
+          "surface": "Bratislava hlavná stanica",
+          "char_start": 6574,
+          "char_end": 6599,
+          "heading": "2. Popis nehody",
+          "page": 4,
+          "evidence": "spôsob ich obsluhy Miesto nehody sa nachádzalo v km 45,600, na 1. TK dvojkoľajnej elektrifikovanej trate 1. kategórie, Bratislava hlavná stanica - Kúty - Lanžhot CZ medzi ŽST Devínska Nová Ves - NŽST Bratislava-Lamač. V tomto úseku mala trať rozchod 1435 mm a dop"
+        },
+        {
+          "surface": "ŽST Bratislava hlavná stanica",
+          "char_start": 8174,
+          "char_end": 8205,
+          "heading": "2. Popis nehody",
+          "page": 5,
+          "evidence": "ohlásil IBŽD SBI Bratislava, o 05:50 h. Prvotným zisťovaním príčin vzniku nehody bol poverený dopravný námestník ŽST Bratislava hlavná stanica. Na mieste nehody boli prítomní príslušníci oddelenia ŽP Bratislava. ## g) Spustenie núdzového plánu verejných záchran"
+        },
+        {
+          "surface": "Bratislava hlavná stanica",
+          "char_start": 8179,
+          "char_end": 8205,
+          "heading": "2. Popis nehody",
+          "page": 5,
+          "evidence": "il IBŽD SBI Bratislava, o 05:50 h. Prvotným zisťovaním príčin vzniku nehody bol poverený dopravný námestník ŽST Bratislava hlavná stanica. Na mieste nehody boli prítomní príslušníci oddelenia ŽP Bratislava. ## g) Spustenie núdzového plánu verejných záchran"
+        },
+        {
+          "surface": "ŽST Bratislava hlavná stanica",
+          "char_start": 10297,
+          "char_end": 10326,
+          "heading": "1. Súhrn výpovedí",
+          "page": 5,
+          "evidence": "uhú časť delenej zmeny v ŽST Kúty. Viezol aj vlak Os 3041 ZSSK zo ŽST Kúty do ŽST Pezinok. V celom úseku zo ŽST Kúty po ŽST Bratislava hlavná stanica a späť prebiehala pracovná zmena bez mimoriadnosti. Vozil vlaky podľa plánovaného obehu. O nehode bol vyrozumen"
+        },
+        {
+          "surface": "Bratislava hlavná stanica",
+          "char_start": 10301,
+          "char_end": 10326,
+          "heading": "1. Súhrn výpovedí",
+          "page": 5,
+          "evidence": "časť delenej zmeny v ŽST Kúty. Viezol aj vlak Os 3041 ZSSK zo ŽST Kúty do ŽST Pezinok. V celom úseku zo ŽST Kúty po ŽST Bratislava hlavná stanica a späť prebiehala pracovná zmena bez mimoriadnosti. Vozil vlaky podľa plánovaného obehu. O nehode bol vyrozumen"
+        },
+        {
+          "surface": "ŽST Bratislava hlavná stanica",
+          "char_start": 10720,
+          "char_end": 10749,
+          "heading": "1. Súhrn výpovedí",
+          "page": 5,
+          "evidence": "žiadosť príslušníkov PZ SR. Zastavil na mieste nehody, kde polícia vykonala obhliadku súpravy vlaku a oznámili mu, že v ŽST Bratislava hlavná stanica bude vypočutý. Potom vlak doviezol do ŽST Bratislava hlavná stanica kde bol aj vystriedaný a spísal záznam s príslušník"
+        },
+        {
+          "surface": "Bratislava hlavná stanica",
+          "char_start": 10724,
+          "char_end": 10749,
+          "heading": "1. Súhrn výpovedí",
+          "page": 5,
+          "evidence": "osť príslušníkov PZ SR. Zastavil na mieste nehody, kde polícia vykonala obhliadku súpravy vlaku a oznámili mu, že v ŽST Bratislava hlavná stanica bude vypočutý. Potom vlak doviezol do ŽST Bratislava hlavná stanica kde bol aj vystriedaný a spísal záznam s príslušník"
+        },
+        {
+          "surface": "ŽST Bratislava hlavná stanica",
+          "char_start": 10788,
+          "char_end": 10817,
+          "heading": "1. Súhrn výpovedí",
+          "page": 5,
+          "evidence": "ykonala obhliadku súpravy vlaku a oznámili mu, že v ŽST Bratislava hlavná stanica bude vypočutý. Potom vlak doviezol do ŽST Bratislava hlavná stanica kde bol aj vystriedaný a spísal záznam s príslušníkmi PZ SR. ## 2. Systém riadenia bezpečnosti - a) Organizačný rámec"
+        },
+        {
+          "surface": "Bratislava hlavná stanica",
+          "char_start": 10792,
+          "char_end": 10817,
+          "heading": "1. Súhrn výpovedí",
+          "page": 5,
+          "evidence": "ala obhliadku súpravy vlaku a oznámili mu, že v ŽST Bratislava hlavná stanica bude vypočutý. Potom vlak doviezol do ŽST Bratislava hlavná stanica kde bol aj vystriedaný a spísal záznam s príslušníkmi PZ SR. ## 2. Systém riadenia bezpečnosti - a) Organizačný rámec"
+        }
+      ]
+    }
+  ]
+}

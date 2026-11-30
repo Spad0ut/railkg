@@ -1,0 +1,492 @@
+{
+  "doc_id": "DK-10374",
+  "model_version": "gemini-3.7-flash",
+  "entities": [
+    {
+      "name": "overkørsel 89",
+      "surfaces": [
+        "overkørsel 89",
+        "Overkørsel 89"
+      ],
+      "category": "level crossing",
+      "relation": "site",
+      "relation_detail": "struck pedestrian",
+      "confidence": 1.0,
+      "mentions": [
+        {
+          "surface": "overkørsel 89",
+          "char_start": 45,
+          "char_end": 58,
+          "heading": "Statement 2023-118",
+          "page": 1,
+          "evidence": "## Statement 2023-118 Stenstrup - Svendborg, overkørsel 89, personpåkørsel d. 06-02-2023. ## FORORD Havarikommissionen undersøger ulykker og hændelser på jernbaneområdet med hen"
+        },
+        {
+          "surface": "overkørsel 89",
+          "char_start": 1492,
+          "char_end": 1505,
+          "heading": "Underretning",
+          "page": 3,
+          "evidence": "avarikommissionen fik d. 06-02-2023 kl. 12:36 meddelelse fra Banedanmark om, at et regionaltog havde påkørt en person i overkørsel 89 ved Stenstrup Syd. ## BESKRIVELSE Regionaltog (RE) 2837 til Svendborg påkørte en person i overkørsel 89. Personen omko"
+        },
+        {
+          "surface": "overkørsel 89",
+          "char_start": 1597,
+          "char_end": 1610,
+          "heading": "BESKRIVELSE",
+          "page": 4,
+          "evidence": "rt en person i overkørsel 89 ved Stenstrup Syd. ## BESKRIVELSE Regionaltog (RE) 2837 til Svendborg påkørte en person i overkørsel 89. Personen omkom som følge af påkørslen. Overkørslen var beliggende på Banedanmarks enkeltsporede strækning mellem Odens"
+        },
+        {
+          "surface": "overkørsel 89",
+          "char_start": 2748,
+          "char_end": 2761,
+          "heading": "BESKRIVELSE",
+          "page": 4,
+          "evidence": "mærke 11.5 'Automatisk sikret overkørsel følger'. I køreretning fra Stenstrup var SR mærke 11.5 placeret 1050 meter før overkørsel 89 og 450 meter før det tilhørende overkørselsignal 'K1'. Anlæggets funktion kunne overvåges fra Banedanmarks fjernstyring"
+        },
+        {
+          "surface": "overkørsel 89",
+          "char_start": 3311,
+          "char_end": 3324,
+          "heading": "BESKRIVELSE",
+          "page": 4,
+          "evidence": "0-80 km/t da påkørsel skete. Inden passage af overkørslen havde lokomotivføreren konstateret, at overkørselsignalet til overkørsel 89 havde vist 'hvidt blik / overkørsel sikret'. Da toget var cirka 20 meter før overkørslen så lokomotivføreren en mørk sk"
+        },
+        {
+          "surface": "Overkørsel 89",
+          "char_start": 4247,
+          "char_end": 4260,
+          "heading": "BESKRIVELSE",
+          "page": 5,
+          "evidence": "og gå uden om bommen igen, og ind til højre på sporet i retning mod perronen, - at de hørte toget tyfonerede. Figur 2: Overkørsel 89 set fra Assensvej i østlig retning. Den blå pil illustrerer togets køreretning og den røde pil påkørtes færden. Kilde:"
+        },
+        {
+          "surface": "overkørsel 89",
+          "char_start": 5831,
+          "char_end": 5844,
+          "heading": "BESKRIVELSE",
+          "page": 6,
+          "evidence": "et. Fra d. 01-09-2017 og frem til ulykken har Banedanmark registreret fem sikkerhedsmæssige hændelser med trafikanter i overkørsel 89: - D. 04-01-2019 passerede en person overkørslen, mens bomme var nede, og tog var på vej. - D. 25-04-2020 zig zaggede e"
+        }
+      ]
+    },
+    {
+      "name": "km 36,9",
+      "surfaces": [
+        "km 36,9"
+      ],
+      "category": "kilometre post",
+      "relation": "site",
+      "relation_detail": "accident location",
+      "confidence": 1.0,
+      "mentions": [
+        {
+          "surface": "km 36,9",
+          "char_start": 1777,
+          "char_end": 1784,
+          "heading": "BESKRIVELSE",
+          "page": 4,
+          "evidence": "rslen var beliggende på Banedanmarks enkeltsporede strækning mellem Odense og Svendborg (TIB 21) i banens kilometrering km 36,9, hvor jernbanen krydses af Assensvej umiddelbart nord for perronen Stenstrup Syd. Strækningshastigheden var op til 120"
+        }
+      ]
+    },
+    {
+      "name": "Stenstrup Syd",
+      "surfaces": [
+        "Stenstrup Syd"
+      ],
+      "category": "passenger stop",
+      "relation": "site",
+      "relation_detail": "halt at accident location",
+      "confidence": 0.95,
+      "mentions": [
+        {
+          "surface": "Stenstrup Syd",
+          "char_start": 1510,
+          "char_end": 1523,
+          "heading": "Underretning",
+          "page": 3,
+          "evidence": "fik d. 06-02-2023 kl. 12:36 meddelelse fra Banedanmark om, at et regionaltog havde påkørt en person i overkørsel 89 ved Stenstrup Syd. ## BESKRIVELSE Regionaltog (RE) 2837 til Svendborg påkørte en person i overkørsel 89. Personen omkom som følge af påk"
+        },
+        {
+          "surface": "Stenstrup Syd",
+          "char_start": 1852,
+          "char_end": 1865,
+          "heading": "BESKRIVELSE",
+          "page": 4,
+          "evidence": "og Svendborg (TIB 21) i banens kilometrering km 36,9, hvor jernbanen krydses af Assensvej umiddelbart nord for perronen Stenstrup Syd. Strækningshastigheden var op til 120 km/t. Adgang til perronen sker fra Assensvej ca. 20 meter øst for overkørslen. Fi"
+        },
+        {
+          "surface": "Stenstrup Syd",
+          "char_start": 3040,
+          "char_end": 3053,
+          "heading": "BESKRIVELSE",
+          "page": 4,
+          "evidence": "oplyste, at toget efter krydsning (RE 2836) var kørt rettidig ud af Stenstrup mod Svendborg. Toget var gennemkørende i Stenstrup Syd, men da det var meget tåget i området, havde lokomotivføreren valgt at nedsætte hastigheden. Lokomotivføreren vurderede"
+        },
+        {
+          "surface": "Stenstrup Syd",
+          "char_start": 3730,
+          "char_end": 3743,
+          "heading": "BESKRIVELSE",
+          "page": 4,
+          "evidence": "uundgåelig. Det var lokomotivførerens vurdering, at personen var kommet fra Assensvej og havde retning mod perronen ved Stenstrup Syd. Vidner har bl.a. til politiet oplyst, at - påkørte var stået af toget fra Svenborg RE 2836 i Stenstrup Syd ca. fem min"
+        },
+        {
+          "surface": "Stenstrup Syd",
+          "char_start": 3838,
+          "char_end": 3851,
+          "heading": "BESKRIVELSE",
+          "page": 5,
+          "evidence": "erronen ved Stenstrup Syd. Vidner har bl.a. til politiet oplyst, at - påkørte var stået af toget fra Svenborg RE 2836 i Stenstrup Syd ca. fem minutter før påkørslen, - påkørte gik på den vestlige side af overkørslen, da denne blev aktiveret af tog RE 28"
+        },
+        {
+          "surface": "Stenstrup Syd",
+          "char_start": 6423,
+          "char_end": 6436,
+          "heading": "BESKRIVELSE",
+          "page": 6,
+          "evidence": "ab til lokalområdet, er det overvejende sandsynligt, at påkørte ved en fejl stod af toget fra Svendborg ved trinbrættet Stenstrup Syd og ikke som nærmest sin bopæl Stenstrup Station. Påkørte kunne som følge deraf være søgt tilbage til perronen for at ta"
+        },
+        {
+          "surface": "Stenstrup Syd",
+          "char_start": 7051,
+          "char_end": 7064,
+          "heading": "KONKLUSSION",
+          "page": 6,
+          "evidence": "toget. Havarikommissionen vurderer, at ulykken sandsynligvis skete som følge af påkørte ville skyde genvej til perronen Stenstrup Syd via banelegemet i overkørslen, hvor der ikke var offentlig adgang. Efter gennemførelse af indledende undersøgelser og e"
+        }
+      ]
+    },
+    {
+      "name": "Assensvej",
+      "surfaces": [
+        "Assensvej"
+      ],
+      "category": "road",
+      "relation": "site",
+      "relation_detail": "road at level crossing",
+      "confidence": 0.95,
+      "mentions": [
+        {
+          "surface": "Assensvej",
+          "char_start": 1812,
+          "char_end": 1821,
+          "heading": "BESKRIVELSE",
+          "page": 4,
+          "evidence": "s enkeltsporede strækning mellem Odense og Svendborg (TIB 21) i banens kilometrering km 36,9, hvor jernbanen krydses af Assensvej umiddelbart nord for perronen Stenstrup Syd. Strækningshastigheden var op til 120 km/t. Adgang til perronen sker fra As"
+        },
+        {
+          "surface": "Assensvej",
+          "char_start": 1939,
+          "char_end": 1948,
+          "heading": "BESKRIVELSE",
+          "page": 4,
+          "evidence": "ej umiddelbart nord for perronen Stenstrup Syd. Strækningshastigheden var op til 120 km/t. Adgang til perronen sker fra Assensvej ca. 20 meter øst for overkørslen. Figur 1: Oversigtskort der med blå pil viser toget køreretning og rødt kryds påkørsel"
+        },
+        {
+          "surface": "Assensvej",
+          "char_start": 3686,
+          "char_end": 3695,
+          "heading": "BESKRIVELSE",
+          "page": 4,
+          "evidence": "n person reagerede ikke, og en påkørsel var uundgåelig. Det var lokomotivførerens vurdering, at personen var kommet fra Assensvej og havde retning mod perronen ved Stenstrup Syd. Vidner har bl.a. til politiet oplyst, at - påkørte var stået af toget"
+        },
+        {
+          "surface": "Assensvej",
+          "char_start": 4269,
+          "char_end": 4278,
+          "heading": "BESKRIVELSE",
+          "page": 5,
+          "evidence": "igen, og ind til højre på sporet i retning mod perronen, - at de hørte toget tyfonerede. Figur 2: Overkørsel 89 set fra Assensvej i østlig retning. Den blå pil illustrerer togets køreretning og den røde pil påkørtes færden. Kilde: Google Earth. På d"
+        },
+        {
+          "surface": "Assensvej",
+          "char_start": 4563,
+          "char_end": 4572,
+          "heading": "BESKRIVELSE",
+          "page": 5,
+          "evidence": "nde opsat skiltet 'adgang forbudt' til venstre for sporet for at tydeligøre, at det ikke er tilladt at skyde genvej fra Assensvej til perron via sporet. Figur 3: I den røde ring ses der til venstre for sporet mellem overkørsel og perron opsat et 'ad"
+        }
+      ]
+    },
+    {
+      "name": "TIB 21",
+      "surfaces": [
+        "TIB 21",
+        "strækning mellem Odense og Svendborg"
+      ],
+      "category": "line",
+      "relation": "site",
+      "relation_detail": "accident line",
+      "confidence": 0.95,
+      "mentions": [
+        {
+          "surface": "strækning mellem Odense og Svendborg",
+          "char_start": 1708,
+          "char_end": 1744,
+          "heading": "BESKRIVELSE",
+          "page": 4,
+          "evidence": "person i overkørsel 89. Personen omkom som følge af påkørslen. Overkørslen var beliggende på Banedanmarks enkeltsporede strækning mellem Odense og Svendborg (TIB 21) i banens kilometrering km 36,9, hvor jernbanen krydses af Assensvej umiddelbart nord for perronen Stenstrup Sy"
+        },
+        {
+          "surface": "TIB 21",
+          "char_start": 1746,
+          "char_end": 1752,
+          "heading": "BESKRIVELSE",
+          "page": 4,
+          "evidence": "som følge af påkørslen. Overkørslen var beliggende på Banedanmarks enkeltsporede strækning mellem Odense og Svendborg (TIB 21) i banens kilometrering km 36,9, hvor jernbanen krydses af Assensvej umiddelbart nord for perronen Stenstrup Syd. Stræk"
+        }
+      ]
+    },
+    {
+      "name": "K1",
+      "surfaces": [
+        "K1",
+        "overkørselsignal 'K1'",
+        "overkørselssignal K1"
+      ],
+      "category": "signal",
+      "relation": "site",
+      "relation_detail": "level crossing signal",
+      "confidence": 0.9,
+      "mentions": [
+        {
+          "surface": "overkørselsignal 'K1'",
+          "char_start": 2794,
+          "char_end": 2815,
+          "heading": "BESKRIVELSE",
+          "page": 4,
+          "evidence": "r'. I køreretning fra Stenstrup var SR mærke 11.5 placeret 1050 meter før overkørsel 89 og 450 meter før det tilhørende overkørselsignal 'K1'. Anlæggets funktion kunne overvåges fra Banedanmarks fjernstyringscentral i Fredericia. Lokomotivføreren oplyste, at to"
+        },
+        {
+          "surface": "K1",
+          "char_start": 2812,
+          "char_end": 2814,
+          "heading": "BESKRIVELSE",
+          "page": 4,
+          "evidence": "fra Stenstrup var SR mærke 11.5 placeret 1050 meter før overkørsel 89 og 450 meter før det tilhørende overkørselsignal 'K1'. Anlæggets funktion kunne overvåges fra Banedanmarks fjernstyringscentral i Fredericia. Lokomotivføreren oplyste, at t"
+        },
+        {
+          "surface": "overkørselssignal K1",
+          "char_start": 6873,
+          "char_end": 6893,
+          "heading": "KONKLUSSION",
+          "page": 6,
+          "evidence": "KLUSSION På det foreliggende grundlag vurderer Havarikommissionen, at overkørselsanlægget har virket efter hensigten og overkørselssignal K1 viste signal 'overkørsel sikret' til toget. Havarikommissionen vurderer, at ulykken sandsynligvis skete som følge af på"
+        },
+        {
+          "surface": "K1",
+          "char_start": 6891,
+          "char_end": 6893,
+          "heading": "KONKLUSSION",
+          "page": 6,
+          "evidence": "religgende grundlag vurderer Havarikommissionen, at overkørselsanlægget har virket efter hensigten og overkørselssignal K1 viste signal 'overkørsel sikret' til toget. Havarikommissionen vurderer, at ulykken sandsynligvis skete som følge af på"
+        }
+      ]
+    },
+    {
+      "name": "Stenstrup",
+      "surfaces": [
+        "Stenstrup",
+        "Stenstrup Station"
+      ],
+      "category": "small station",
+      "relation": "section_endpoint",
+      "relation_detail": "section endpoint",
+      "confidence": 0.95,
+      "mentions": [
+        {
+          "surface": "Stenstrup",
+          "char_start": 22,
+          "char_end": 31,
+          "heading": "Statement 2023-118",
+          "page": 1,
+          "evidence": "## Statement 2023-118 Stenstrup - Svendborg, overkørsel 89, personpåkørsel d. 06-02-2023. ## FORORD Havarikommissionen undersøger ulykker og hændelser"
+        },
+        {
+          "surface": "Stenstrup",
+          "char_start": 915,
+          "char_end": 924,
+          "heading": "GENERELT",
+          "page": 3,
+          "evidence": "drag - er tilladt med tydelig kildeangivelse. ## GENERELT Sagsnummer: 2023-118 Dato: 06-02-2023 Tidspunkt: 12:17 Sted: Stenstrup-Svendborg Uheldstype: Alvorlig ulykke Uheldskategori: Overkørsel Kørselskategori: Togkørsel Infrastrukturforvalter: Ban"
+        },
+        {
+          "surface": "Stenstrup",
+          "char_start": 1510,
+          "char_end": 1519,
+          "heading": "Underretning",
+          "page": 3,
+          "evidence": "fik d. 06-02-2023 kl. 12:36 meddelelse fra Banedanmark om, at et regionaltog havde påkørt en person i overkørsel 89 ved Stenstrup Syd. ## BESKRIVELSE Regionaltog (RE) 2837 til Svendborg påkørte en person i overkørsel 89. Personen omkom som følge af"
+        },
+        {
+          "surface": "Stenstrup",
+          "char_start": 1852,
+          "char_end": 1861,
+          "heading": "BESKRIVELSE",
+          "page": 4,
+          "evidence": "og Svendborg (TIB 21) i banens kilometrering km 36,9, hvor jernbanen krydses af Assensvej umiddelbart nord for perronen Stenstrup Syd. Strækningshastigheden var op til 120 km/t. Adgang til perronen sker fra Assensvej ca. 20 meter øst for overkørslen"
+        },
+        {
+          "surface": "Stenstrup",
+          "char_start": 2696,
+          "char_end": 2705,
+          "heading": "BESKRIVELSE",
+          "page": 4,
+          "evidence": "rslen sikret' mod tog, senest når toget passerer SR mærke 11.5 'Automatisk sikret overkørsel følger'. I køreretning fra Stenstrup var SR mærke 11.5 placeret 1050 meter før overkørsel 89 og 450 meter før det tilhørende overkørselsignal 'K1'. Anlægget"
+        },
+        {
+          "surface": "Stenstrup",
+          "char_start": 2989,
+          "char_end": 2998,
+          "heading": "BESKRIVELSE",
+          "page": 4,
+          "evidence": "fjernstyringscentral i Fredericia. Lokomotivføreren oplyste, at toget efter krydsning (RE 2836) var kørt rettidig ud af Stenstrup mod Svendborg. Toget var gennemkørende i Stenstrup Syd, men da det var meget tåget i området, havde lokomotivføreren va"
+        },
+        {
+          "surface": "Stenstrup",
+          "char_start": 3040,
+          "char_end": 3049,
+          "heading": "BESKRIVELSE",
+          "page": 4,
+          "evidence": "oplyste, at toget efter krydsning (RE 2836) var kørt rettidig ud af Stenstrup mod Svendborg. Toget var gennemkørende i Stenstrup Syd, men da det var meget tåget i området, havde lokomotivføreren valgt at nedsætte hastigheden. Lokomotivføreren vurde"
+        },
+        {
+          "surface": "Stenstrup",
+          "char_start": 3730,
+          "char_end": 3739,
+          "heading": "BESKRIVELSE",
+          "page": 4,
+          "evidence": "uundgåelig. Det var lokomotivførerens vurdering, at personen var kommet fra Assensvej og havde retning mod perronen ved Stenstrup Syd. Vidner har bl.a. til politiet oplyst, at - påkørte var stået af toget fra Svenborg RE 2836 i Stenstrup Syd ca. fem"
+        },
+        {
+          "surface": "Stenstrup",
+          "char_start": 3838,
+          "char_end": 3847,
+          "heading": "BESKRIVELSE",
+          "page": 5,
+          "evidence": "erronen ved Stenstrup Syd. Vidner har bl.a. til politiet oplyst, at - påkørte var stået af toget fra Svenborg RE 2836 i Stenstrup Syd ca. fem minutter før påkørslen, - påkørte gik på den vestlige side af overkørslen, da denne blev aktiveret af tog R"
+        },
+        {
+          "surface": "Stenstrup",
+          "char_start": 4830,
+          "char_end": 4839,
+          "heading": "BESKRIVELSE",
+          "page": 5,
+          "evidence": "t. Kilde: Banedanmark. Havarilog data fra RE 2837 (litra Desiro 4085) viste, at toget siden igangsætning fra perronen i Stenstrup i alt havde kørt i ca. 1 minut og 10 sekunder samt ca. 1200 meter, inden at farebremsning blev iværksat fra en hastighe"
+        },
+        {
+          "surface": "Stenstrup",
+          "char_start": 6423,
+          "char_end": 6432,
+          "heading": "BESKRIVELSE",
+          "page": 6,
+          "evidence": "ab til lokalområdet, er det overvejende sandsynligt, at påkørte ved en fejl stod af toget fra Svendborg ved trinbrættet Stenstrup Syd og ikke som nærmest sin bopæl Stenstrup Station. Påkørte kunne som følge deraf være søgt tilbage til perronen for a"
+        },
+        {
+          "surface": "Stenstrup",
+          "char_start": 6467,
+          "char_end": 6476,
+          "heading": "BESKRIVELSE",
+          "page": 6,
+          "evidence": "synligt, at påkørte ved en fejl stod af toget fra Svendborg ved trinbrættet Stenstrup Syd og ikke som nærmest sin bopæl Stenstrup Station. Påkørte kunne som følge deraf være søgt tilbage til perronen for at tage næste tog til Stenstrup. Den ringe si"
+        },
+        {
+          "surface": "Stenstrup Station",
+          "char_start": 6467,
+          "char_end": 6484,
+          "heading": "BESKRIVELSE",
+          "page": 6,
+          "evidence": "synligt, at påkørte ved en fejl stod af toget fra Svendborg ved trinbrættet Stenstrup Syd og ikke som nærmest sin bopæl Stenstrup Station. Påkørte kunne som følge deraf være søgt tilbage til perronen for at tage næste tog til Stenstrup. Den ringe sigtbarhed"
+        },
+        {
+          "surface": "Stenstrup",
+          "char_start": 6573,
+          "char_end": 6582,
+          "heading": "BESKRIVELSE",
+          "page": 6,
+          "evidence": "est sin bopæl Stenstrup Station. Påkørte kunne som følge deraf være søgt tilbage til perronen for at tage næste tog til Stenstrup. Den ringe sigtbarhed (tåge) kunne havde været medvirkende til påkørtes beslutning om at gå uden om bommen og ud på ban"
+        },
+        {
+          "surface": "Stenstrup",
+          "char_start": 7051,
+          "char_end": 7060,
+          "heading": "KONKLUSSION",
+          "page": 6,
+          "evidence": "toget. Havarikommissionen vurderer, at ulykken sandsynligvis skete som følge af påkørte ville skyde genvej til perronen Stenstrup Syd via banelegemet i overkørslen, hvor der ikke var offentlig adgang. Efter gennemførelse af indledende undersøgelser"
+        }
+      ]
+    },
+    {
+      "name": "Svendborg",
+      "surfaces": [
+        "Svendborg",
+        "Svenborg"
+      ],
+      "category": "station",
+      "relation": "section_endpoint",
+      "relation_detail": "section endpoint",
+      "confidence": 0.95,
+      "mentions": [
+        {
+          "surface": "Svendborg",
+          "char_start": 34,
+          "char_end": 43,
+          "heading": "Statement 2023-118",
+          "page": 1,
+          "evidence": "## Statement 2023-118 Stenstrup - Svendborg, overkørsel 89, personpåkørsel d. 06-02-2023. ## FORORD Havarikommissionen undersøger ulykker og hændelser på jernbane"
+        },
+        {
+          "surface": "Svendborg",
+          "char_start": 925,
+          "char_end": 934,
+          "heading": "GENERELT",
+          "page": 3,
+          "evidence": "tilladt med tydelig kildeangivelse. ## GENERELT Sagsnummer: 2023-118 Dato: 06-02-2023 Tidspunkt: 12:17 Sted: Stenstrup-Svendborg Uheldstype: Alvorlig ulykke Uheldskategori: Overkørsel Kørselskategori: Togkørsel Infrastrukturforvalter: Banedanmark J"
+        },
+        {
+          "surface": "Svendborg",
+          "char_start": 1567,
+          "char_end": 1576,
+          "heading": "BESKRIVELSE",
+          "page": 4,
+          "evidence": ", at et regionaltog havde påkørt en person i overkørsel 89 ved Stenstrup Syd. ## BESKRIVELSE Regionaltog (RE) 2837 til Svendborg påkørte en person i overkørsel 89. Personen omkom som følge af påkørslen. Overkørslen var beliggende på Banedanmarks en"
+        },
+        {
+          "surface": "Svendborg",
+          "char_start": 1735,
+          "char_end": 1744,
+          "heading": "BESKRIVELSE",
+          "page": 4,
+          "evidence": "sonen omkom som følge af påkørslen. Overkørslen var beliggende på Banedanmarks enkeltsporede strækning mellem Odense og Svendborg (TIB 21) i banens kilometrering km 36,9, hvor jernbanen krydses af Assensvej umiddelbart nord for perronen Stenstrup Sy"
+        },
+        {
+          "surface": "Svendborg",
+          "char_start": 3003,
+          "char_end": 3012,
+          "heading": "BESKRIVELSE",
+          "page": 4,
+          "evidence": "entral i Fredericia. Lokomotivføreren oplyste, at toget efter krydsning (RE 2836) var kørt rettidig ud af Stenstrup mod Svendborg. Toget var gennemkørende i Stenstrup Syd, men da det var meget tåget i området, havde lokomotivføreren valgt at nedsætt"
+        },
+        {
+          "surface": "Svenborg",
+          "char_start": 3819,
+          "char_end": 3827,
+          "heading": "BESKRIVELSE",
+          "page": 5,
+          "evidence": "havde retning mod perronen ved Stenstrup Syd. Vidner har bl.a. til politiet oplyst, at - påkørte var stået af toget fra Svenborg RE 2836 i Stenstrup Syd ca. fem minutter før påkørslen, - påkørte gik på den vestlige side af overkørslen, da denne ble"
+        },
+        {
+          "surface": "Svendborg",
+          "char_start": 6397,
+          "char_end": 6406,
+          "heading": "BESKRIVELSE",
+          "page": 6,
+          "evidence": "bopæl og begrænset kendskab til lokalområdet, er det overvejende sandsynligt, at påkørte ved en fejl stod af toget fra Svendborg ved trinbrættet Stenstrup Syd og ikke som nærmest sin bopæl Stenstrup Station. Påkørte kunne som følge deraf være søgt"
+        }
+      ]
+    }
+  ]
+}

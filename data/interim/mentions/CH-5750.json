@@ -1,0 +1,754 @@
+{
+  "doc_id": "CH-5750",
+  "model_version": "gemini-3.7-flash",
+  "entities": [
+    {
+      "name": "Basel SBB RB",
+      "surfaces": [
+        "Basel SBB RB",
+        "Rangierbahnhofs Basel SBB RB"
+      ],
+      "category": "shunting yard",
+      "relation": "site",
+      "relation_detail": "accident location",
+      "confidence": 1.0,
+      "mentions": [
+        {
+          "surface": "Basel SBB RB",
+          "char_start": 550,
+          "char_end": 562,
+          "heading": "Beteiligte Unternehmen",
+          "page": 5,
+          "evidence": "Schweiz GmbH, Steinhausen Beteiligte Fahrzeuge Güterzug 1: Lok mit 20 Güterwagen Güterzug 2: Lok mit 38 Güterwagen Ort Basel SBB RB (BL) Datum und Zeit 16. August 2018, 02:08 Uhr ## Ursache Die Entgleisung eines Güterzuges bei der Durchfahrt in Basel"
+        },
+        {
+          "surface": "Basel SBB RB",
+          "char_start": 677,
+          "char_end": 689,
+          "heading": "Ursache",
+          "page": 6,
+          "evidence": "BB RB (BL) Datum und Zeit 16. August 2018, 02:08 Uhr ## Ursache Die Entgleisung eines Güterzuges bei der Durchfahrt in Basel SBB RB im Gleis D63 in Fahrrichtung Pratteln ist darauf zurückzuführen, dass die Bogenaussenschiene während des Befahrens aufg"
+        },
+        {
+          "surface": "Basel SBB RB",
+          "char_start": 2460,
+          "char_end": 2472,
+          "heading": "1.2.2 Vorgeschichte Güterzug 2",
+          "page": 9,
+          "evidence": "rzug 2 Der Güterzug 2 der SBB Cargo AG (SBB C) mit einer Lokomotive (Re 620) und 38 Wagen wurde für die Fahrt von Basel SBB RB Richtung Rangierbahnhof Limmattal (RBL) vorbereitet und wartete auf dem Gleis D62 auf die Weiterbehandlung. Die Wag"
+        },
+        {
+          "surface": "Basel SBB RB",
+          "char_start": 2778,
+          "char_end": 2790,
+          "heading": "1.3 Ablauf des Ereignisses",
+          "page": 9,
+          "evidence": "ungsbahnhöfe. ## 1.3 Ablauf des Ereignisses Der Güterzug 1 war am 16. August 2018, kurz nach 02:00 Uhr als Zugfahrt in Basel SBB RB über die Gleise B4-B83-D63 Richtung Pratteln unterwegs (Abbildung 3). Die Zugfahrstrasse war bis ins Gleis D63"
+        },
+        {
+          "surface": "Rangierbahnhofs Basel SBB RB",
+          "char_start": 4803,
+          "char_end": 4832,
+          "heading": "1.7.1.1 Beschreibung",
+          "page": 13,
+          "evidence": "1.6.1 Infrastrukturbetreiberin SBB AG, Infrastruktur, Bern ## 1.7.1.1 Beschreibung Die Gleisgruppe D ist Teil des Rangierbahnhofs Basel SBB RB. In der Gleisgruppe D sind 12 Gleise vorhanden mit der Bezeichnung D61 bis D72. Die Mehrheit der Gleise dient dem Be"
+        },
+        {
+          "surface": "Basel SBB RB",
+          "char_start": 4820,
+          "char_end": 4832,
+          "heading": "1.7.1.1 Beschreibung",
+          "page": 13,
+          "evidence": "urbetreiberin SBB AG, Infrastruktur, Bern ## 1.7.1.1 Beschreibung Die Gleisgruppe D ist Teil des Rangierbahnhofs Basel SBB RB. In der Gleisgruppe D sind 12 Gleise vorhanden mit der Bezeichnung D61 bis D72. Die Mehrheit der Gleise dient dem Be"
+        },
+        {
+          "surface": "Basel SBB RB",
+          "char_start": 15166,
+          "char_end": 15178,
+          "heading": "3.2 Ursachen",
+          "page": 30,
+          "evidence": "ie vorgeschriebene Geschwindigkeit ein. ## 3.2 Ursachen Die Entgleisung eines Güterzuges bei der Durchfahrt in Basel SBB RB im Gleis D63 in Fahrrichtung Pratteln ist darauf zurückzuführen, dass die Bogenaussenschiene während des Befahrens auf"
+        },
+        {
+          "surface": "Basel SBB RB",
+          "char_start": 16625,
+          "char_end": 16637,
+          "heading": "4.3 Seit dem Unfall getroffene Massnahmen",
+          "page": 31,
+          "evidence": "nahmen Die der SUST bekannten Massnahmen werden im Folgenden kommentarlos aufgeführt. Als Sofortmassnahme wurden in Basel SBB RB alle Gleise der Gleisgruppe A, D, E und G mit dem Ultraschallverfahren geprüft und gefundene Auffälligkeiten umgehend b"
+        }
+      ]
+    },
+    {
+      "name": "Gleis D63",
+      "surfaces": [
+        "Gleis D63",
+        "Gleises D63",
+        "D63"
+      ],
+      "category": "track",
+      "relation": "site",
+      "relation_detail": "derailment track",
+      "confidence": 1.0,
+      "mentions": [
+        {
+          "surface": "Gleis D63",
+          "char_start": 693,
+          "char_end": 702,
+          "heading": "Ursache",
+          "page": 6,
+          "evidence": "und Zeit 16. August 2018, 02:08 Uhr ## Ursache Die Entgleisung eines Güterzuges bei der Durchfahrt in Basel SBB RB im Gleis D63 in Fahrrichtung Pratteln ist darauf zurückzuführen, dass die Bogenaussenschiene während des Befahrens aufgrund einer Ma"
+        },
+        {
+          "surface": "D63",
+          "char_start": 699,
+          "char_end": 702,
+          "heading": "Ursache",
+          "page": 6,
+          "evidence": "eit 16. August 2018, 02:08 Uhr ## Ursache Die Entgleisung eines Güterzuges bei der Durchfahrt in Basel SBB RB im Gleis D63 in Fahrrichtung Pratteln ist darauf zurückzuführen, dass die Bogenaussenschiene während des Befahrens aufgrund einer Ma"
+        },
+        {
+          "surface": "Gleis D63",
+          "char_start": 1536,
+          "char_end": 1545,
+          "heading": "Ursache",
+          "page": 6,
+          "evidence": "gsmassnahmen wurden mehrfach verschoben. Im Rahmen der Untersuchung konnten folgende Risiken erkannt werden: -  Das im Gleis D63 verwendete Schienenprofil (Form 46 E1) ist nicht geeignet, den entstehenden Belastungen ohne entsprechenden Gleisunterh"
+        },
+        {
+          "surface": "D63",
+          "char_start": 1542,
+          "char_end": 1545,
+          "heading": "Ursache",
+          "page": 6,
+          "evidence": "nahmen wurden mehrfach verschoben. Im Rahmen der Untersuchung konnten folgende Risiken erkannt werden: -  Das im Gleis D63 verwendete Schienenprofil (Form 46 E1) ist nicht geeignet, den entstehenden Belastungen ohne entsprechenden Gleisunterh"
+        },
+        {
+          "surface": "D63",
+          "char_start": 2818,
+          "char_end": 2821,
+          "heading": "1.3 Ablauf des Ereignisses",
+          "page": 9,
+          "evidence": "sses Der Güterzug 1 war am 16. August 2018, kurz nach 02:00 Uhr als Zugfahrt in Basel SBB RB über die Gleise B4-B83-D63 Richtung Pratteln unterwegs (Abbildung 3). Die Zugfahrstrasse war bis ins Gleis D63 eingestellt. Die maximal zuläss"
+        },
+        {
+          "surface": "Gleis D63",
+          "char_start": 2900,
+          "char_end": 2909,
+          "heading": "1.3 Ablauf des Ereignisses",
+          "page": 9,
+          "evidence": "sel SBB RB über die Gleise B4-B83-D63 Richtung Pratteln unterwegs (Abbildung 3). Die Zugfahrstrasse war bis ins Gleis D63 eingestellt. Die maximal zulässige Geschwindigkeit betrug in diesem Abschnitt 40 km/h. Abbildung 3: Situation in der"
+        },
+        {
+          "surface": "D63",
+          "char_start": 2906,
+          "char_end": 2909,
+          "heading": "1.3 Ablauf des Ereignisses",
+          "page": 9,
+          "evidence": "B RB über die Gleise B4-B83-D63 Richtung Pratteln unterwegs (Abbildung 3). Die Zugfahrstrasse war bis ins Gleis D63 eingestellt. Die maximal zulässige Geschwindigkeit betrug in diesem Abschnitt 40 km/h. Abbildung 3: Situation in der"
+        },
+        {
+          "surface": "Gleis D63",
+          "char_start": 3126,
+          "char_end": 3135,
+          "heading": "1.3 Ablauf des Ereignisses",
+          "page": 9,
+          "evidence": "3: Situation in der Gleisgruppe D. Quelle: Übersichtsplan SBB I, bearbeitet durch SUST. Bei der Fahrt durch das Gleis D63 spürte der Lokführer des Güterzuges 1 einen kleinen Ruck und ca. 3 Sekunden später einen deutlichen Ruck im Zug, worauf"
+        },
+        {
+          "surface": "D63",
+          "char_start": 3132,
+          "char_end": 3135,
+          "heading": "1.3 Ablauf des Ereignisses",
+          "page": 9,
+          "evidence": "tuation in der Gleisgruppe D. Quelle: Übersichtsplan SBB I, bearbeitet durch SUST. Bei der Fahrt durch das Gleis D63 spürte der Lokführer des Güterzuges 1 einen kleinen Ruck und ca. 3 Sekunden später einen deutlichen Ruck im Zug, worauf"
+        },
+        {
+          "surface": "Gleises D63",
+          "char_start": 3523,
+          "char_end": 3534,
+          "heading": "1.3 Ablauf des Ereignisses",
+          "page": 9,
+          "evidence": "gleisung des Güterzuges 1 fand rund 27 m nach dem Weichenende der Doppelkreuzungsweiche 536 im Linksbogen zu Beginn des Gleises D63 statt. An dieser Stelle befand sich der erste von mehreren festgestellten Schienenbrüchen bei der in Fahrrichtung recht"
+        },
+        {
+          "surface": "D63",
+          "char_start": 3531,
+          "char_end": 3534,
+          "heading": "1.3 Ablauf des Ereignisses",
+          "page": 9,
+          "evidence": "des Güterzuges 1 fand rund 27 m nach dem Weichenende der Doppelkreuzungsweiche 536 im Linksbogen zu Beginn des Gleises D63 statt. An dieser Stelle befand sich der erste von mehreren festgestellten Schienenbrüchen bei der in Fahrrichtung recht"
+        },
+        {
+          "surface": "Gleis D63",
+          "char_start": 4069,
+          "char_end": 4078,
+          "heading": "1.3 Ablauf des Ereignisses",
+          "page": 10,
+          "evidence": "der Bremsprobe beschäftigt und stellte das Entweichen von Luft aus der Hauptluftleitung fest. Abbildung 4: Unfallstelle Gleis D63 bei Bahn-km 5.9; entgleiste Wagen 3, 4, 5, 6 und 7. Abbildung 5: Unfallstelle Gleis D63 bei Bahn-km 5.9; entgleiste Wag"
+        },
+        {
+          "surface": "D63",
+          "char_start": 4075,
+          "char_end": 4078,
+          "heading": "1.3 Ablauf des Ereignisses",
+          "page": 10,
+          "evidence": "emsprobe beschäftigt und stellte das Entweichen von Luft aus der Hauptluftleitung fest. Abbildung 4: Unfallstelle Gleis D63 bei Bahn-km 5.9; entgleiste Wagen 3, 4, 5, 6 und 7. Abbildung 5: Unfallstelle Gleis D63 bei Bahn-km 5.9; entgleiste Wag"
+        },
+        {
+          "surface": "Gleis D63",
+          "char_start": 4157,
+          "char_end": 4166,
+          "heading": "1.3 Ablauf des Ereignisses",
+          "page": 10,
+          "evidence": "fest. Abbildung 4: Unfallstelle Gleis D63 bei Bahn-km 5.9; entgleiste Wagen 3, 4, 5, 6 und 7. Abbildung 5: Unfallstelle Gleis D63 bei Bahn-km 5.9; entgleiste Wagen 4, 5, 6, 7 und der nicht entgleiste, aber beschädigte Wagen 8. ## 1.4.2 Infrastruktu"
+        },
+        {
+          "surface": "D63",
+          "char_start": 4163,
+          "char_end": 4166,
+          "heading": "1.3 Ablauf des Ereignisses",
+          "page": 10,
+          "evidence": "Abbildung 4: Unfallstelle Gleis D63 bei Bahn-km 5.9; entgleiste Wagen 3, 4, 5, 6 und 7. Abbildung 5: Unfallstelle Gleis D63 bei Bahn-km 5.9; entgleiste Wagen 4, 5, 6, 7 und der nicht entgleiste, aber beschädigte Wagen 8. ## 1.4.2 Infrastruktu"
+        },
+        {
+          "surface": "Gleis D63",
+          "char_start": 4338,
+          "char_end": 4347,
+          "heading": "1.4.2 Infrastruktur",
+          "page": 10,
+          "evidence": "r nicht entgleiste, aber beschädigte Wagen 8. ## 1.4.2 Infrastruktur Die Fahrbahn im Bereich der Entgleisungsstelle im Gleis D63 wurde auf über 40 m teilweise stark beschädigt. Die in Fahrrichtung rechte Schiene ist im Bereich der Entgleisungsstell"
+        },
+        {
+          "surface": "D63",
+          "char_start": 4344,
+          "char_end": 4347,
+          "heading": "1.4.2 Infrastruktur",
+          "page": 10,
+          "evidence": "t entgleiste, aber beschädigte Wagen 8. ## 1.4.2 Infrastruktur Die Fahrbahn im Bereich der Entgleisungsstelle im Gleis D63 wurde auf über 40 m teilweise stark beschädigt. Die in Fahrrichtung rechte Schiene ist im Bereich der Entgleisungsstell"
+        },
+        {
+          "surface": "Gleis D63",
+          "char_start": 5672,
+          "char_end": 5681,
+          "heading": "1.7.3.1 Beschreibung",
+          "page": 13,
+          "evidence": "üher als Nebengleis 2 bezeichnet) zugeteilt. Nach Angaben von SBB I beträgt die Gleisbelastung durch Zugfahrten auf dem Gleis D63 rund 11 800 GBRT/Tag. Nicht eingerechnet sind die Rangierbewegungen. Durch die fast ausschliessliche Nutzung im Güterve"
+        },
+        {
+          "surface": "D63",
+          "char_start": 5678,
+          "char_end": 5681,
+          "heading": "1.7.3.1 Beschreibung",
+          "page": 13,
+          "evidence": "ls Nebengleis 2 bezeichnet) zugeteilt. Nach Angaben von SBB I beträgt die Gleisbelastung durch Zugfahrten auf dem Gleis D63 rund 11 800 GBRT/Tag. Nicht eingerechnet sind die Rangierbewegungen. Durch die fast ausschliessliche Nutzung im Güterve"
+        },
+        {
+          "surface": "Gleis D63",
+          "char_start": 5872,
+          "char_end": 5881,
+          "heading": "1.7.3.1 Beschreibung",
+          "page": 13,
+          "evidence": "urch die fast ausschliessliche Nutzung im Güterverkehr wird die Gleisbelastung durch hohe Einzellasten aufgebracht. Das Gleis D63 darf mit einer maximalen Geschwindigkeit von 40 km/h befahren werden. 1 Stahlgüte VQ 260 mit 46.16 kg/m, Hersteller Th"
+        },
+        {
+          "surface": "D63",
+          "char_start": 5878,
+          "char_end": 5881,
+          "heading": "1.7.3.1 Beschreibung",
+          "page": 13,
+          "evidence": "ie fast ausschliessliche Nutzung im Güterverkehr wird die Gleisbelastung durch hohe Einzellasten aufgebracht. Das Gleis D63 darf mit einer maximalen Geschwindigkeit von 40 km/h befahren werden. 1 Stahlgüte VQ 260 mit 46.16 kg/m, Hersteller Th"
+        },
+        {
+          "surface": "Gleis D63",
+          "char_start": 8758,
+          "char_end": 8767,
+          "heading": "1.11.2.1 Visuelle Kontrolle Gleis D63",
+          "page": 21,
+          "evidence": "lber Pfeil). Abbildung 11: Head Checks (rote Pfeile) oberhalb der Lippe (gelber Pfeil). ## 1.11.2.1 Visuelle Kontrolle Gleis D63 Die entsprechende Vorgabe sieht aufgrund der Gleiskategorie und Gleisbelastung vor, dass das Gleis D63 alle drei Monate"
+        },
+        {
+          "surface": "D63",
+          "char_start": 8764,
+          "char_end": 8767,
+          "heading": "1.11.2.1 Visuelle Kontrolle Gleis D63",
+          "page": 21,
+          "evidence": "feil). Abbildung 11: Head Checks (rote Pfeile) oberhalb der Lippe (gelber Pfeil). ## 1.11.2.1 Visuelle Kontrolle Gleis D63 Die entsprechende Vorgabe sieht aufgrund der Gleiskategorie und Gleisbelastung vor, dass das Gleis D63 alle drei Monate"
+        },
+        {
+          "surface": "Gleis D63",
+          "char_start": 8861,
+          "char_end": 8870,
+          "heading": "1.11.2.1 Visuelle Kontrolle Gleis D63",
+          "page": 21,
+          "evidence": "suelle Kontrolle Gleis D63 Die entsprechende Vorgabe sieht aufgrund der Gleiskategorie und Gleisbelastung vor, dass das Gleis D63 alle drei Monate einer Streckenkontrolle unterzogen wird (R I-50149). Diese hat zum Ziel, die Verfügbarkeit und Sicherh"
+        },
+        {
+          "surface": "D63",
+          "char_start": 8867,
+          "char_end": 8870,
+          "heading": "1.11.2.1 Visuelle Kontrolle Gleis D63",
+          "page": 21,
+          "evidence": "Kontrolle Gleis D63 Die entsprechende Vorgabe sieht aufgrund der Gleiskategorie und Gleisbelastung vor, dass das Gleis D63 alle drei Monate einer Streckenkontrolle unterzogen wird (R I-50149). Diese hat zum Ziel, die Verfügbarkeit und Sicherh"
+        },
+        {
+          "surface": "Gleis D63",
+          "char_start": 9322,
+          "char_end": 9331,
+          "heading": "1.11.2.1 Visuelle Kontrolle Gleis D63",
+          "page": 21,
+          "evidence": "ssen gemeldet und behoben werden. Die letzte visuelle Streckenkontrolle (Regelinspektion zu Fuss im Gleis) von Gleis D63 durch den Streckeninspektor fand am 11. Juli 2018 statt. Abweichungen wurden auf der Basis des Abweichungskatalogs aufg"
+        },
+        {
+          "surface": "D63",
+          "char_start": 9328,
+          "char_end": 9331,
+          "heading": "1.11.2.1 Visuelle Kontrolle Gleis D63",
+          "page": 21,
+          "evidence": "emeldet und behoben werden. Die letzte visuelle Streckenkontrolle (Regelinspektion zu Fuss im Gleis) von Gleis D63 durch den Streckeninspektor fand am 11. Juli 2018 statt. Abweichungen wurden auf der Basis des Abweichungskatalogs aufg"
+        },
+        {
+          "surface": "Gleis D63",
+          "char_start": 9540,
+          "char_end": 9549,
+          "heading": "1.11.2.1 Visuelle Kontrolle Gleis D63",
+          "page": 21,
+          "evidence": "is des Abweichungskatalogs aufgenommen und dokumentiert. Einzelne, von aussen sichtbare Vorschädigungen der Schienen im Gleis D63 wurden vom Streckeninspektor erkannt und festgehalten. Von aussen deutlich sichtbare Überwalzungen (Lippen) wurden nich"
+        },
+        {
+          "surface": "D63",
+          "char_start": 9546,
+          "char_end": 9549,
+          "heading": "1.11.2.1 Visuelle Kontrolle Gleis D63",
+          "page": 21,
+          "evidence": "Abweichungskatalogs aufgenommen und dokumentiert. Einzelne, von aussen sichtbare Vorschädigungen der Schienen im Gleis D63 wurden vom Streckeninspektor erkannt und festgehalten. Von aussen deutlich sichtbare Überwalzungen (Lippen) wurden nich"
+        },
+        {
+          "surface": "Gleis D63",
+          "char_start": 9784,
+          "char_end": 9793,
+          "heading": "1.11.2.1 Visuelle Kontrolle Gleis D63",
+          "page": 21,
+          "evidence": "nicht festgehalten (vgl. Kap. 1.11.1.4). Anlässlich einer Inspektion am 31.01.2012 wurde ein Sprödbruch der Schiene im Gleis D63 festgestellt und im Inspektionsrapport festgehalten. Der Mangel wurde umgehend behoben. Bis 2015 ist im Inspektionsrapp"
+        },
+        {
+          "surface": "D63",
+          "char_start": 9790,
+          "char_end": 9793,
+          "heading": "1.11.2.1 Visuelle Kontrolle Gleis D63",
+          "page": 21,
+          "evidence": "festgehalten (vgl. Kap. 1.11.1.4). Anlässlich einer Inspektion am 31.01.2012 wurde ein Sprödbruch der Schiene im Gleis D63 festgestellt und im Inspektionsrapport festgehalten. Der Mangel wurde umgehend behoben. Bis 2015 ist im Inspektionsrapp"
+        },
+        {
+          "surface": "Gleis D63",
+          "char_start": 10852,
+          "char_end": 10861,
+          "heading": "1.11.2.2 Gleisgeometriemessfahrten",
+          "page": 22,
+          "evidence": "schwindigkeit von weniger oder gleich 80 km/h alle 6 Monate eine Gleisgeometriemessfahrt vorgesehen. Für das betroffene Gleis D63 sind während der ganzen Lebensdauer keine Gleisgeometriemessfahrten dokumentiert. ## 1.11.2.9 Zusammenfassung Instandh"
+        },
+        {
+          "surface": "D63",
+          "char_start": 10858,
+          "char_end": 10861,
+          "heading": "1.11.2.2 Gleisgeometriemessfahrten",
+          "page": 22,
+          "evidence": "digkeit von weniger oder gleich 80 km/h alle 6 Monate eine Gleisgeometriemessfahrt vorgesehen. Für das betroffene Gleis D63 sind während der ganzen Lebensdauer keine Gleisgeometriemessfahrten dokumentiert. ## 1.11.2.9 Zusammenfassung Instandh"
+        },
+        {
+          "surface": "Gleis D63",
+          "char_start": 11675,
+          "char_end": 11684,
+          "heading": "1.11.2.9 Zusammenfassung Instandhaltung",
+          "page": 24,
+          "evidence": "017 geplante Fahrbahnerneuerung wurde mehrfach verschoben und war schliesslich für das Jahr 2021 geplant. -  Neben dem Gleis D63 waren weitere Hauptgleise im Netz von SBB I nicht gemäss den Vorgaben überprüft worden. ## 2.1.2 Einsatz der Schiene D"
+        },
+        {
+          "surface": "D63",
+          "char_start": 11681,
+          "char_end": 11684,
+          "heading": "1.11.2.9 Zusammenfassung Instandhaltung",
+          "page": 24,
+          "evidence": "plante Fahrbahnerneuerung wurde mehrfach verschoben und war schliesslich für das Jahr 2021 geplant. -  Neben dem Gleis D63 waren weitere Hauptgleise im Netz von SBB I nicht gemäss den Vorgaben überprüft worden. ## 2.1.2 Einsatz der Schiene D"
+        },
+        {
+          "surface": "Gleis D63",
+          "char_start": 11810,
+          "char_end": 11819,
+          "heading": "2.1.2 Einsatz der Schiene",
+          "page": 27,
+          "evidence": "weitere Hauptgleise im Netz von SBB I nicht gemäss den Vorgaben überprüft worden. ## 2.1.2 Einsatz der Schiene Das im Gleis D63 eingesetzte Schienenprofil der Form 46 E1 ist das kleinste Standardschienenprofil im Schweizer Normalspurnetz. Das Glei"
+        },
+        {
+          "surface": "D63",
+          "char_start": 11816,
+          "char_end": 11819,
+          "heading": "2.1.2 Einsatz der Schiene",
+          "page": 27,
+          "evidence": "re Hauptgleise im Netz von SBB I nicht gemäss den Vorgaben überprüft worden. ## 2.1.2 Einsatz der Schiene Das im Gleis D63 eingesetzte Schienenprofil der Form 46 E1 ist das kleinste Standardschienenprofil im Schweizer Normalspurnetz. Das Glei"
+        },
+        {
+          "surface": "Gleis D63",
+          "char_start": 12516,
+          "char_end": 12525,
+          "heading": "2.1.2 Einsatz der Schiene",
+          "page": 27,
+          "evidence": "tigt, obschon sie im Rangierbahnhof einen signifikanten Anteil an der Gesamtbelastung darstellen können. Im betroffenen Gleis D63 ist jedoch die Belastung durch Rangierbewegungen im Vergleich mit den Zugfahrten gering. Es liegen somit keine Anhaltsp"
+        },
+        {
+          "surface": "D63",
+          "char_start": 12522,
+          "char_end": 12525,
+          "heading": "2.1.2 Einsatz der Schiene",
+          "page": 27,
+          "evidence": "obschon sie im Rangierbahnhof einen signifikanten Anteil an der Gesamtbelastung darstellen können. Im betroffenen Gleis D63 ist jedoch die Belastung durch Rangierbewegungen im Vergleich mit den Zugfahrten gering. Es liegen somit keine Anhaltsp"
+        },
+        {
+          "surface": "Gleis D63",
+          "char_start": 14258,
+          "char_end": 14267,
+          "heading": "3.1.1 Technische Aspekte",
+          "page": 29,
+          "evidence": "hrte in der Folge zum vorliegenden Trümmerbruch der Schiene. ## 3.1.1 Technische Aspekte -  Die gebrochene Schiene im Gleis D63 war 22 Jahre lang im Einsatz. -  Die ungenügenden Instandhaltungsmassnahmen und die hohen Lastkollektive aus dem Güter"
+        },
+        {
+          "surface": "D63",
+          "char_start": 14264,
+          "char_end": 14267,
+          "heading": "3.1.1 Technische Aspekte",
+          "page": 29,
+          "evidence": "n der Folge zum vorliegenden Trümmerbruch der Schiene. ## 3.1.1 Technische Aspekte -  Die gebrochene Schiene im Gleis D63 war 22 Jahre lang im Einsatz. -  Die ungenügenden Instandhaltungsmassnahmen und die hohen Lastkollektive aus dem Güter"
+        },
+        {
+          "surface": "Gleis D63",
+          "char_start": 15183,
+          "char_end": 15192,
+          "heading": "3.2 Ursachen",
+          "page": 30,
+          "evidence": "e Geschwindigkeit ein. ## 3.2 Ursachen Die Entgleisung eines Güterzuges bei der Durchfahrt in Basel SBB RB im Gleis D63 in Fahrrichtung Pratteln ist darauf zurückzuführen, dass die Bogenaussenschiene während des Befahrens aufgrund einer Ma"
+        },
+        {
+          "surface": "D63",
+          "char_start": 15189,
+          "char_end": 15192,
+          "heading": "3.2 Ursachen",
+          "page": 30,
+          "evidence": "hwindigkeit ein. ## 3.2 Ursachen Die Entgleisung eines Güterzuges bei der Durchfahrt in Basel SBB RB im Gleis D63 in Fahrrichtung Pratteln ist darauf zurückzuführen, dass die Bogenaussenschiene während des Befahrens aufgrund einer Ma"
+        },
+        {
+          "surface": "Gleis D63",
+          "char_start": 16025,
+          "char_end": 16034,
+          "heading": "3.2 Ursachen",
+          "page": 30,
+          "evidence": "gsmassnahmen wurden mehrfach verschoben. Im Rahmen der Untersuchung konnten folgende Risiken erkannt werden: -  Das im Gleis D63 verwendete Schienenprofil (Form 46 E1) ist nicht geeignet, den entstehenden Belastungen ohne entsprechenden Gleisunterh"
+        },
+        {
+          "surface": "D63",
+          "char_start": 16031,
+          "char_end": 16034,
+          "heading": "3.2 Ursachen",
+          "page": 30,
+          "evidence": "nahmen wurden mehrfach verschoben. Im Rahmen der Untersuchung konnten folgende Risiken erkannt werden: -  Das im Gleis D63 verwendete Schienenprofil (Form 46 E1) ist nicht geeignet, den entstehenden Belastungen ohne entsprechenden Gleisunterh"
+        }
+      ]
+    },
+    {
+      "name": "Gleis D62",
+      "surfaces": [
+        "Gleis D62",
+        "D62"
+      ],
+      "category": "track",
+      "relation": "site",
+      "relation_detail": "standing track of involved freight train",
+      "confidence": 1.0,
+      "mentions": [
+        {
+          "surface": "Gleis D62",
+          "char_start": 2547,
+          "char_end": 2556,
+          "heading": "1.2.2 Vorgeschichte Güterzug 2",
+          "page": 9,
+          "evidence": "en wurde für die Fahrt von Basel SBB RB Richtung Rangierbahnhof Limmattal (RBL) vorbereitet und wartete auf dem Gleis D62 auf die Weiterbehandlung. Die Wagen hatten unterschiedliche Ladungen und verschiedene Bestimmungsbahnhöfe. ##"
+        },
+        {
+          "surface": "D62",
+          "char_start": 2553,
+          "char_end": 2556,
+          "heading": "1.2.2 Vorgeschichte Güterzug 2",
+          "page": 9,
+          "evidence": "rde für die Fahrt von Basel SBB RB Richtung Rangierbahnhof Limmattal (RBL) vorbereitet und wartete auf dem Gleis D62 auf die Weiterbehandlung. Die Wagen hatten unterschiedliche Ladungen und verschiedene Bestimmungsbahnhöfe. ##"
+        },
+        {
+          "surface": "Gleis D62",
+          "char_start": 3760,
+          "char_end": 3769,
+          "heading": "1.3 Ablauf des Ereignisses",
+          "page": 9,
+          "evidence": "richtung rechten Schiene. Mehrere Wagen entgleisten und ein Wagen kollidierte mit dem letzten Wagen des im benachbarten Gleis D62 stehenden Güterzuges 2 (Abbildungen 4 und 5). Eine Skizze der Unfallsituation ist der Abbildung 7 zu entnehmen. Der Lok"
+        },
+        {
+          "surface": "D62",
+          "char_start": 3766,
+          "char_end": 3769,
+          "heading": "1.3 Ablauf des Ereignisses",
+          "page": 9,
+          "evidence": "ng rechten Schiene. Mehrere Wagen entgleisten und ein Wagen kollidierte mit dem letzten Wagen des im benachbarten Gleis D62 stehenden Güterzuges 2 (Abbildungen 4 und 5). Eine Skizze der Unfallsituation ist der Abbildung 7 zu entnehmen. Der Lok"
+        }
+      ]
+    },
+    {
+      "name": "Doppelkreuzungsweiche 536",
+      "surfaces": [
+        "Doppelkreuzungsweiche 536"
+      ],
+      "category": "switch",
+      "relation": "site",
+      "relation_detail": "switch before derailment point",
+      "confidence": 1.0,
+      "mentions": [
+        {
+          "surface": "Doppelkreuzungsweiche 536",
+          "char_start": 3469,
+          "char_end": 3494,
+          "heading": "1.3 Ablauf des Ereignisses",
+          "page": 9,
+          "evidence": "te umgehend um 02:08 Uhr den Fahrdienstleiter. Die Entgleisung des Güterzuges 1 fand rund 27 m nach dem Weichenende der Doppelkreuzungsweiche 536 im Linksbogen zu Beginn des Gleises D63 statt. An dieser Stelle befand sich der erste von mehreren festgestellten Schie"
+        }
+      ]
+    },
+    {
+      "name": "5.894",
+      "surfaces": [
+        "Bahn-km 5.894",
+        "Bahnkm 5.894",
+        "Bahn-km 5.9"
+      ],
+      "category": "kilometre post",
+      "relation": "site",
+      "relation_detail": "derailment position",
+      "confidence": 1.0,
+      "mentions": [
+        {
+          "surface": "Bahn-km 5.9",
+          "char_start": 4083,
+          "char_end": 4094,
+          "heading": "1.3 Ablauf des Ereignisses",
+          "page": 10,
+          "evidence": "beschäftigt und stellte das Entweichen von Luft aus der Hauptluftleitung fest. Abbildung 4: Unfallstelle Gleis D63 bei Bahn-km 5.9; entgleiste Wagen 3, 4, 5, 6 und 7. Abbildung 5: Unfallstelle Gleis D63 bei Bahn-km 5.9; entgleiste Wagen 4, 5, 6, 7 un"
+        },
+        {
+          "surface": "Bahn-km 5.9",
+          "char_start": 4171,
+          "char_end": 4182,
+          "heading": "1.3 Ablauf des Ereignisses",
+          "page": 10,
+          "evidence": "g 4: Unfallstelle Gleis D63 bei Bahn-km 5.9; entgleiste Wagen 3, 4, 5, 6 und 7. Abbildung 5: Unfallstelle Gleis D63 bei Bahn-km 5.9; entgleiste Wagen 4, 5, 6, 7 und der nicht entgleiste, aber beschädigte Wagen 8. ## 1.4.2 Infrastruktur Die Fahrbahn i"
+        },
+        {
+          "surface": "Bahn-km 5.894",
+          "char_start": 5121,
+          "char_end": 5134,
+          "heading": "1.7.3.1 Beschreibung",
+          "page": 13,
+          "evidence": "em dient ein Teil der Gleise durchfahrenden Zügen. ## 1.7.3.1 Beschreibung Der Beginn der Entgleisungsstelle liegt bei Bahn-km 5.894 und befindet sich in einem Linksbogen mit einem Radius von 290 m. Das Schienenprofil hat die Form 46 E1 1 . Es handel"
+        },
+        {
+          "surface": "5.894",
+          "char_start": 5129,
+          "char_end": 5134,
+          "heading": "1.7.3.1 Beschreibung",
+          "page": 13,
+          "evidence": "ein Teil der Gleise durchfahrenden Zügen. ## 1.7.3.1 Beschreibung Der Beginn der Entgleisungsstelle liegt bei Bahn-km 5.894 und befindet sich in einem Linksbogen mit einem Radius von 290 m. Das Schienenprofil hat die Form 46 E1 1 . Es handel"
+        },
+        {
+          "surface": "Bahn-km 5.894",
+          "char_start": 6292,
+          "char_end": 6305,
+          "heading": "1.7.3.2 Feststellung",
+          "page": 14,
+          "evidence": "g rechte Schiene (Aussenschiene) ist auf rund 15 m in acht Stücke zerbrochen. Der erste Schienenbruch befindet sich bei Bahn-km 5.894 und liegt auf einer Schwelle am Ende der dazugehörenden Schienenbefestigung. Bei den meisten Schienentrümmerstücken"
+        },
+        {
+          "surface": "5.894",
+          "char_start": 6300,
+          "char_end": 6305,
+          "heading": "1.7.3.2 Feststellung",
+          "page": 14,
+          "evidence": "Schiene (Aussenschiene) ist auf rund 15 m in acht Stücke zerbrochen. Der erste Schienenbruch befindet sich bei Bahn-km 5.894 und liegt auf einer Schwelle am Ende der dazugehörenden Schienenbefestigung. Bei den meisten Schienentrümmerstücken"
+        },
+        {
+          "surface": "Bahnkm 5.894",
+          "char_start": 7000,
+          "char_end": 7012,
+          "heading": "1.11.1.1 Vorgehen",
+          "page": 15,
+          "evidence": "fety Center AG (SSC) mit einer metallurgischen Schadenanalyse der an acht Stellen gebrochenen Aussenschiene bei Bahnkm 5.894. Ziel der Schadensanalyse war, die Ursache des Schienen-Trümmerbruchs zu eruieren. Die von SBB I geborgenen Schienenbru"
+        },
+        {
+          "surface": "5.894",
+          "char_start": 7007,
+          "char_end": 7012,
+          "heading": "1.11.1.1 Vorgehen",
+          "page": 15,
+          "evidence": "nter AG (SSC) mit einer metallurgischen Schadenanalyse der an acht Stellen gebrochenen Aussenschiene bei Bahnkm 5.894. Ziel der Schadensanalyse war, die Ursache des Schienen-Trümmerbruchs zu eruieren. Die von SBB I geborgenen Schienenbru"
+        }
+      ]
+    },
+    {
+      "name": "Gleis B4",
+      "surfaces": [
+        "Gleise B4",
+        "B4"
+      ],
+      "category": "track",
+      "relation": "route_point",
+      "relation_detail": "track traversed before derailment",
+      "confidence": 0.95,
+      "mentions": [
+        {
+          "surface": "Gleise B4",
+          "char_start": 2803,
+          "char_end": 2813,
+          "heading": "1.3 Ablauf des Ereignisses",
+          "page": 9,
+          "evidence": "auf des Ereignisses Der Güterzug 1 war am 16. August 2018, kurz nach 02:00 Uhr als Zugfahrt in Basel SBB RB über die Gleise B4-B83-D63 Richtung Pratteln unterwegs (Abbildung 3). Die Zugfahrstrasse war bis ins Gleis D63 eingestellt. Die maxima"
+        },
+        {
+          "surface": "B4",
+          "char_start": 2811,
+          "char_end": 2813,
+          "heading": "1.3 Ablauf des Ereignisses",
+          "page": 9,
+          "evidence": "Ereignisses Der Güterzug 1 war am 16. August 2018, kurz nach 02:00 Uhr als Zugfahrt in Basel SBB RB über die Gleise B4-B83-D63 Richtung Pratteln unterwegs (Abbildung 3). Die Zugfahrstrasse war bis ins Gleis D63 eingestellt. Die maxima"
+        }
+      ]
+    },
+    {
+      "name": "Gleis B83",
+      "surfaces": [
+        "B83"
+      ],
+      "category": "track",
+      "relation": "route_point",
+      "relation_detail": "track traversed before derailment",
+      "confidence": 0.95,
+      "mentions": [
+        {
+          "surface": "B83",
+          "char_start": 2814,
+          "char_end": 2817,
+          "heading": "1.3 Ablauf des Ereignisses",
+          "page": 9,
+          "evidence": "ignisses Der Güterzug 1 war am 16. August 2018, kurz nach 02:00 Uhr als Zugfahrt in Basel SBB RB über die Gleise B4-B83-D63 Richtung Pratteln unterwegs (Abbildung 3). Die Zugfahrstrasse war bis ins Gleis D63 eingestellt. Die maximal zu"
+        }
+      ]
+    },
+    {
+      "name": "Gellert",
+      "surfaces": [
+        "Zugkontrolleinrichtung Gellert"
+      ],
+      "category": "other element",
+      "relation": "route_point",
+      "relation_detail": "checkpoint passed before accident",
+      "confidence": 0.9,
+      "mentions": [
+        {
+          "surface": "Zugkontrolleinrichtung Gellert",
+          "char_start": 2255,
+          "char_end": 2285,
+          "heading": "1.2.1 Vorgeschichte Güterzug 1",
+          "page": 9,
+          "evidence": "land (Deuna Werkbahnhof) nach Heerbrugg. Der Zug hatte Zement (Schüttgut) in Silowagen geladen. Die Detektion durch die Zugkontrolleinrichtung Gellert war ohne Auffälligkeiten. ## 1.2.2 Vorgeschichte Güterzug 2 Der Güterzug 2 der SBB Cargo AG (SBB C) mit einer Lokomoti"
+        },
+        {
+          "surface": "Gellert",
+          "char_start": 2278,
+          "char_end": 2285,
+          "heading": "1.2.1 Vorgeschichte Güterzug 1",
+          "page": 9,
+          "evidence": ") nach Heerbrugg. Der Zug hatte Zement (Schüttgut) in Silowagen geladen. Die Detektion durch die Zugkontrolleinrichtung Gellert war ohne Auffälligkeiten. ## 1.2.2 Vorgeschichte Güterzug 2 Der Güterzug 2 der SBB Cargo AG (SBB C) mit einer Lokomoti"
+        }
+      ]
+    },
+    {
+      "name": "Deuna Werkbahnhof",
+      "surfaces": [
+        "Deuna Werkbahnhof"
+      ],
+      "category": "freight terminal",
+      "relation": "route_point",
+      "relation_detail": "origin of freight train 1",
+      "confidence": 1.0,
+      "mentions": [
+        {
+          "surface": "Deuna Werkbahnhof",
+          "char_start": 2141,
+          "char_end": 2158,
+          "heading": "1.2.1 Vorgeschichte Güterzug 1",
+          "page": 9,
+          "evidence": "zug 1 der Rheinland Cargo Schweiz GmbH (RCCH) war mit einer Lokomotive (BR 185) und 20 Wagen unterwegs von Deutschland (Deuna Werkbahnhof) nach Heerbrugg. Der Zug hatte Zement (Schüttgut) in Silowagen geladen. Die Detektion durch die Zugkontrolleinrichtung"
+        }
+      ]
+    },
+    {
+      "name": "Heerbrugg",
+      "surfaces": [
+        "Heerbrugg"
+      ],
+      "category": "station",
+      "relation": "route_point",
+      "relation_detail": "destination of freight train 1",
+      "confidence": 1.0,
+      "mentions": [
+        {
+          "surface": "Heerbrugg",
+          "char_start": 2165,
+          "char_end": 2174,
+          "heading": "1.2.1 Vorgeschichte Güterzug 1",
+          "page": 9,
+          "evidence": "o Schweiz GmbH (RCCH) war mit einer Lokomotive (BR 185) und 20 Wagen unterwegs von Deutschland (Deuna Werkbahnhof) nach Heerbrugg. Der Zug hatte Zement (Schüttgut) in Silowagen geladen. Die Detektion durch die Zugkontrolleinrichtung Gellert war ohne"
+        }
+      ]
+    },
+    {
+      "name": "Limmattal",
+      "surfaces": [
+        "Rangierbahnhof Limmattal",
+        "RBL"
+      ],
+      "category": "shunting yard",
+      "relation": "route_point",
+      "relation_detail": "destination of freight train 2",
+      "confidence": 1.0,
+      "mentions": [
+        {
+          "surface": "Rangierbahnhof Limmattal",
+          "char_start": 2484,
+          "char_end": 2508,
+          "heading": "1.2.2 Vorgeschichte Güterzug 2",
+          "page": 9,
+          "evidence": "r SBB Cargo AG (SBB C) mit einer Lokomotive (Re 620) und 38 Wagen wurde für die Fahrt von Basel SBB RB Richtung Rangierbahnhof Limmattal (RBL) vorbereitet und wartete auf dem Gleis D62 auf die Weiterbehandlung. Die Wagen hatten unterschiedliche Ladung"
+        },
+        {
+          "surface": "Limmattal",
+          "char_start": 2499,
+          "char_end": 2508,
+          "heading": "1.2.2 Vorgeschichte Güterzug 2",
+          "page": 9,
+          "evidence": "(SBB C) mit einer Lokomotive (Re 620) und 38 Wagen wurde für die Fahrt von Basel SBB RB Richtung Rangierbahnhof Limmattal (RBL) vorbereitet und wartete auf dem Gleis D62 auf die Weiterbehandlung. Die Wagen hatten unterschiedliche Ladung"
+        },
+        {
+          "surface": "RBL",
+          "char_start": 2510,
+          "char_end": 2513,
+          "heading": "1.2.2 Vorgeschichte Güterzug 2",
+          "page": 9,
+          "evidence": "einer Lokomotive (Re 620) und 38 Wagen wurde für die Fahrt von Basel SBB RB Richtung Rangierbahnhof Limmattal (RBL) vorbereitet und wartete auf dem Gleis D62 auf die Weiterbehandlung. Die Wagen hatten unterschiedliche Ladungen u"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,1151 @@
+{
+  "doc_id": "DE-10279",
+  "model_version": "gemini-3.7-flash",
+  "entities": [
+    {
+      "name": "5504",
+      "surfaces": [
+        "5504",
+        "München Hbf -Mittenwald (DB -Grenze)",
+        "München Hbf -Mi Ʃ enwald (DB -Grenze)"
+      ],
+      "category": "line",
+      "relation": "site",
+      "relation_detail": "line of accident",
+      "confidence": 1.0,
+      "mentions": [
+        {
+          "surface": "5504",
+          "char_start": 241,
+          "char_end": 245,
+          "heading": "Gefährliches Ereignis im Eisenbahnbetrieb",
+          "page": 1,
+          "evidence": "chbarte Betriebsstellen:, Zugentgleisung = Bf Garmisch - Partenkirchen - Bf Farchant. Streckennummer:, Zugentgleisung = 5504. Kilometer:, Zugentgleisung = 97,676 Zugentgleisung, 03.06.2022, Bf Garmisch - Partenkirchen - Bf Farchant Veröffentlic"
+        },
+        {
+          "surface": "München Hbf -Mi Ʃ enwald (DB -Grenze)",
+          "char_start": 85742,
+          "char_end": 85779,
+          "heading": "3.1.1 Lage und Beschreibung des Ereignisortes",
+          "page": 18,
+          "evidence": "e und Beschreibung des Ereignisortes Die Zugentgleisung ereignete sich auf der eingleisigen, elektrifizierten Hauptbahn München Hbf -Mi Ʃ enwald (DB -Grenze) im Streckenabschni Ʃ zwischen den Bf Farchant und Bf Garmisch -Partenkirchen im Streckenkilometer 97,676. Die Strecke w"
+        },
+        {
+          "surface": "5504",
+          "char_start": 85989,
+          "char_end": 85993,
+          "heading": "3.1.1 Lage und Beschreibung des Ereignisortes",
+          "page": 18,
+          "evidence": "ilometer 97,676. Die Strecke wurde im Verzeichnis der örtlich zulässigen Geschwindigkeiten (VzG) mit der Streckennummer 5504 geführt. Die Betriebsdurchführung erfolgte nach den Regeln FV -DB. Die maximal zulässige Geschwindigkeit auf der Streck"
+        }
+      ]
+    },
+    {
+      "name": "Garmisch - Partenkirchen",
+      "surfaces": [
+        "Garmisch - Partenkirchen",
+        "Garmisch -Partenkirchen",
+        "Garmisch - Parten - kirchen",
+        "Garmisch"
+      ],
+      "category": "station",
+      "relation": "section_endpoint",
+      "relation_detail": "section endpoint and train origin",
+      "confidence": 1.0,
+      "mentions": [
+        {
+          "surface": "Garmisch - Partenkirchen",
+          "char_start": 167,
+          "char_end": 191,
+          "heading": "Gefährliches Ereignis im Eisenbahnbetrieb",
+          "page": 1,
+          "evidence": "tum:, Zugentgleisung = 03.06.2022. Zeit:, Zugentgleisung = 12:16 Uhr. Benachbarte Betriebsstellen:, Zugentgleisung = Bf Garmisch - Partenkirchen - Bf Farchant. Streckennummer:, Zugentgleisung = 5504. Kilometer:, Zugentgleisung = 97,676 Zugentgleisung, 03.06.2022,"
+        },
+        {
+          "surface": "Garmisch",
+          "char_start": 167,
+          "char_end": 175,
+          "heading": "Gefährliches Ereignis im Eisenbahnbetrieb",
+          "page": 1,
+          "evidence": "tum:, Zugentgleisung = 03.06.2022. Zeit:, Zugentgleisung = 12:16 Uhr. Benachbarte Betriebsstellen:, Zugentgleisung = Bf Garmisch - Partenkirchen - Bf Farchant. Streckennummer:, Zugentgleisung = 5504. Kilometer:, Zugentgleisung = 97,676 Zugentgleisu"
+        },
+        {
+          "surface": "Garmisch - Partenkirchen",
+          "char_start": 314,
+          "char_end": 338,
+          "heading": "Gefährliches Ereignis im Eisenbahnbetrieb",
+          "page": 1,
+          "evidence": "Bf Farchant. Streckennummer:, Zugentgleisung = 5504. Kilometer:, Zugentgleisung = 97,676 Zugentgleisung, 03.06.2022, Bf Garmisch - Partenkirchen - Bf Farchant Veröffentlicht durch: Bundesstelle für Eisenbahnunfalluntersuchung Heinemannstraße 6 53175 Bonn ## Zugen"
+        },
+        {
+          "surface": "Garmisch",
+          "char_start": 314,
+          "char_end": 322,
+          "heading": "Gefährliches Ereignis im Eisenbahnbetrieb",
+          "page": 1,
+          "evidence": "Bf Farchant. Streckennummer:, Zugentgleisung = 5504. Kilometer:, Zugentgleisung = 97,676 Zugentgleisung, 03.06.2022, Bf Garmisch - Partenkirchen - Bf Farchant Veröffentlicht durch: Bundesstelle für Eisenbahnunfalluntersuchung Heinemannstraße 6 5317"
+        },
+        {
+          "surface": "Garmisch -Partenkirchen",
+          "char_start": 484,
+          "char_end": 507,
+          "heading": "Zugentgleisung, 03.06.2022, Bf Garmisch -Partenkirchen -Bf Farchant",
+          "page": 10,
+          "evidence": "cht durch: Bundesstelle für Eisenbahnunfalluntersuchung Heinemannstraße 6 53175 Bonn ## Zugentgleisung, 03.06.2022, Bf Garmisch -Partenkirchen -Bf Farchant M Fb, Langsamfahrstelle = Meister Fahrbahn. MBrh, Langsamfahrstelle = Mindestbremshundertstel. PZB, Langs"
+        },
+        {
+          "surface": "Garmisch",
+          "char_start": 484,
+          "char_end": 492,
+          "heading": "Zugentgleisung, 03.06.2022, Bf Garmisch -Partenkirchen -Bf Farchant",
+          "page": 10,
+          "evidence": "cht durch: Bundesstelle für Eisenbahnunfalluntersuchung Heinemannstraße 6 53175 Bonn ## Zugentgleisung, 03.06.2022, Bf Garmisch -Partenkirchen -Bf Farchant M Fb, Langsamfahrstelle = Meister Fahrbahn. MBrh, Langsamfahrstelle = Mindestbremshunderts"
+        },
+        {
+          "surface": "Garmisch",
+          "char_start": 20067,
+          "char_end": 20075,
+          "heading": "Zugentgleisung, 03.06.2022, Bf Garmisch -Partenkirchen -Bf Farchant",
+          "page": 42,
+          "evidence": "hrt wurde oder es nicht zweckmäßig war, das Fernsprechbuch zu verwenden. Ferner machte das Betriebsstellenbuch 'Bahnhof Garmisch özF MGP 1' folgende ergänzende Vorgaben zum Modul Ril 408.0581 Abschni Ʃ 1 'Maßnahmen bei Gefahr': ' Bei Eingang einer"
+        },
+        {
+          "surface": "Garmisch -Partenkirchen",
+          "char_start": 21773,
+          "char_end": 21796,
+          "heading": "Zugentgleisung, 03.06.2022, Bf Garmisch -Partenkirchen -Bf Farchant",
+          "page": 42,
+          "evidence": "g der entsprechenden Unterlagen konnte kein schri Ō licher Nachweis der Meldung des Tf des Zuges RB -D 59462 an den Fdl Garmisch -Partenkirchen 1 vorgefunden werden. Des Weiteren ist der BEU keine Weitergabe der Meldung an die EVZS oder an andere Stellen bekannt."
+        },
+        {
+          "surface": "Garmisch",
+          "char_start": 21773,
+          "char_end": 21781,
+          "heading": "Zugentgleisung, 03.06.2022, Bf Garmisch -Partenkirchen -Bf Farchant",
+          "page": 42,
+          "evidence": "g der entsprechenden Unterlagen konnte kein schri Ō licher Nachweis der Meldung des Tf des Zuges RB -D 59462 an den Fdl Garmisch -Partenkirchen 1 vorgefunden werden. Des Weiteren ist der BEU keine Weitergabe der Meldung an die EVZS oder an andere S"
+        },
+        {
+          "surface": "Garmisch",
+          "char_start": 22055,
+          "char_end": 22063,
+          "heading": "Zugentgleisung, 03.06.2022, Bf Garmisch -Partenkirchen -Bf Farchant",
+          "page": 42,
+          "evidence": "rsuchungen und Feststellungen zu dieser Thema Ɵ k erfolgen im Kapitel 4.3.1. 11 DB Netz AG, Betriebsstellenbuch Bahnhof Garmisch özF MGP 1, gültig ab 13.12.2015 Ob es bei einer Weitergabe der Meldung an die EVZS und einer Überprüfung der Stelle dur"
+        },
+        {
+          "surface": "Garmisch -Partenkirchen",
+          "char_start": 23398,
+          "char_end": 23421,
+          "heading": "Zugentgleisung, 03.06.2022, Bf Garmisch -Partenkirchen -Bf Farchant",
+          "page": 43,
+          "evidence": "enden Faktor für das Ereignis, auch wenn es sich hierbei um ein nicht regelwerkskonformes Verhalten des zuständigen Fdl Garmisch -Partenkirchen 1 handelte. Als mi Ʃ leren Grad der Schädigungen definierte die Ril Schwellen der FS 2. Die Liegedauer dieser Schwellen"
+        },
+        {
+          "surface": "Garmisch",
+          "char_start": 23398,
+          "char_end": 23406,
+          "heading": "Zugentgleisung, 03.06.2022, Bf Garmisch -Partenkirchen -Bf Farchant",
+          "page": 43,
+          "evidence": "enden Faktor für das Ereignis, auch wenn es sich hierbei um ein nicht regelwerkskonformes Verhalten des zuständigen Fdl Garmisch -Partenkirchen 1 handelte. Als mi Ʃ leren Grad der Schädigungen definierte die Ril Schwellen der FS 2. Die Liegedauer d"
+        },
+        {
+          "surface": "Garmisch -Partenkirchen",
+          "char_start": 34962,
+          "char_end": 34985,
+          "heading": "Zugentgleisung, 03.06.2022, Bf Garmisch -Partenkirchen -Bf Farchant",
+          "page": 68,
+          "evidence": "Ungenauigkeit und ha Ʃ e im weitergehenden Verlauf keinerlei Einfluss auf das Ereignis. Nachdem die Zuggarnitur den Bf Garmisch -Partenkirchen gegen 12:06 Uhr erreicht ha Ʃ e, verließ sie den Bf bereits nach einer Wendezeit von ca. acht Minuten gegen 12:14 Uhr a"
+        },
+        {
+          "surface": "Garmisch",
+          "char_start": 34962,
+          "char_end": 34970,
+          "heading": "Zugentgleisung, 03.06.2022, Bf Garmisch -Partenkirchen -Bf Farchant",
+          "page": 68,
+          "evidence": "Ungenauigkeit und ha Ʃ e im weitergehenden Verlauf keinerlei Einfluss auf das Ereignis. Nachdem die Zuggarnitur den Bf Garmisch -Partenkirchen gegen 12:06 Uhr erreicht ha Ʃ e, verließ sie den Bf bereits nach einer Wendezeit von ca. acht Minuten ge"
+        },
+        {
+          "surface": "Garmisch -Partenkirchen",
+          "char_start": 35177,
+          "char_end": 35200,
+          "heading": "Zugentgleisung, 03.06.2022, Bf Garmisch -Partenkirchen -Bf Farchant",
+          "page": 68,
+          "evidence": "Wendezeit von ca. acht Minuten gegen 12:14 Uhr als Personenzug RB -D 59458. Diese kurze Wendezeit war möglich, da im Bf Garmisch -Partenkirchen ein Personalwechsel sta ƪ and. Der ankommende Tf verblieb auf dem Führerstand des Tfz und ein zuges Ɵ egener Tf übernah"
+        },
+        {
+          "surface": "Garmisch",
+          "char_start": 35177,
+          "char_end": 35185,
+          "heading": "Zugentgleisung, 03.06.2022, Bf Garmisch -Partenkirchen -Bf Farchant",
+          "page": 68,
+          "evidence": "Wendezeit von ca. acht Minuten gegen 12:14 Uhr als Personenzug RB -D 59458. Diese kurze Wendezeit war möglich, da im Bf Garmisch -Partenkirchen ein Personalwechsel sta ƪ and. Der ankommende Tf verblieb auf dem Führerstand des Tfz und ein zuges Ɵ eg"
+        },
+        {
+          "surface": "Garmisch -Partenkirchen",
+          "char_start": 37104,
+          "char_end": 37127,
+          "heading": "Zugentgleisung, 03.06.2022, Bf Garmisch -Partenkirchen -Bf Farchant",
+          "page": 68,
+          "evidence": "rch den Tf verzeichnet. Die folgende Abbildung beinhaltet den aufgezeichneten Geschwindigkeitsverlauf ab der Abfahrt in Garmisch -Partenkirchen bis zur Entgleisung. Die auf der x -Ache dargestellte Wegstrecke wurde dabei auf die Streckenkilometrierung der Örtlich"
+        },
+        {
+          "surface": "Garmisch",
+          "char_start": 37104,
+          "char_end": 37112,
+          "heading": "Zugentgleisung, 03.06.2022, Bf Garmisch -Partenkirchen -Bf Farchant",
+          "page": 68,
+          "evidence": "rch den Tf verzeichnet. Die folgende Abbildung beinhaltet den aufgezeichneten Geschwindigkeitsverlauf ab der Abfahrt in Garmisch -Partenkirchen bis zur Entgleisung. Die auf der x -Ache dargestellte Wegstrecke wurde dabei auf die Streckenkilometrier"
+        },
+        {
+          "surface": "Garmisch",
+          "char_start": 58793,
+          "char_end": 58801,
+          "heading": "Zugentgleisung, 03.06.2022, Bf Garmisch -Partenkirchen -Bf Farchant",
+          "page": 88,
+          "evidence": "erfahrensweise für den Fdl, wenn ein 'Mangel am Oberbau' gemeldet wurde. Ferner machte das Betriebsstellenbuch 'Bahnhof Garmisch özF MGP 1' konkretere Vorgaben bezüglich des Wortlautes. In diesem war eine explizite Verfahrensweise festgelegt, wenn"
+        },
+        {
+          "surface": "Garmisch -Partenkirchen",
+          "char_start": 61250,
+          "char_end": 61273,
+          "heading": "Zugentgleisung, 03.06.2022, Bf Garmisch -Partenkirchen -Bf Farchant",
+          "page": 90,
+          "evidence": "ung und fi nanziellen Zwängen ausgesetzt. Zum Ereigniszeitpunkt war der G7 -Gipfel vom 26. bis 28. Juni in der Nähe von Garmisch -Partenkirchen geplant. Außerdem kam es aufgrund des Datums kurz vor Pfingsten zu einem hohen Reisendenau Ņ ommen aufgrund des Freizei"
+        },
+        {
+          "surface": "Garmisch",
+          "char_start": 61250,
+          "char_end": 61258,
+          "heading": "Zugentgleisung, 03.06.2022, Bf Garmisch -Partenkirchen -Bf Farchant",
+          "page": 90,
+          "evidence": "ung und fi nanziellen Zwängen ausgesetzt. Zum Ereigniszeitpunkt war der G7 -Gipfel vom 26. bis 28. Juni in der Nähe von Garmisch -Partenkirchen geplant. Außerdem kam es aufgrund des Datums kurz vor Pfingsten zu einem hohen Reisendenau Ņ ommen aufgr"
+        },
+        {
+          "surface": "Garmisch -Partenkirchen",
+          "char_start": 80043,
+          "char_end": 80066,
+          "heading": "1.1 Kurzbeschreibung des Ereignisses",
+          "page": 12,
+          "evidence": "Kurzbeschreibung des Ereignisses Am 03.06.2022 gegen 12:16 Uhr entgleiste der Personenzug RB -D 59458 auf der Fahrt von Garmisch -Partenkirchen nach München Hbf zwischen den Bahnhöfen (Bf) Garmisch -Partenkirchen und Farchant in km 97,676. ## 1.4 Sicherheitsempf"
+        },
+        {
+          "surface": "Garmisch",
+          "char_start": 80043,
+          "char_end": 80051,
+          "heading": "1.1 Kurzbeschreibung des Ereignisses",
+          "page": 12,
+          "evidence": "Kurzbeschreibung des Ereignisses Am 03.06.2022 gegen 12:16 Uhr entgleiste der Personenzug RB -D 59458 auf der Fahrt von Garmisch -Partenkirchen nach München Hbf zwischen den Bahnhöfen (Bf) Garmisch -Partenkirchen und Farchant in km 97,676. ## 1.4"
+        },
+        {
+          "surface": "Garmisch -Partenkirchen",
+          "char_start": 80112,
+          "char_end": 80135,
+          "heading": "1.1 Kurzbeschreibung des Ereignisses",
+          "page": 12,
+          "evidence": "iste der Personenzug RB -D 59458 auf der Fahrt von Garmisch -Partenkirchen nach München Hbf zwischen den Bahnhöfen (Bf) Garmisch -Partenkirchen und Farchant in km 97,676. ## 1.4 Sicherheitsempfehlungen Gemäß § 6 Eisenbahn -Unfalluntersuchungsverordnung (EUV) und"
+        },
+        {
+          "surface": "Garmisch",
+          "char_start": 80112,
+          "char_end": 80120,
+          "heading": "1.1 Kurzbeschreibung des Ereignisses",
+          "page": 12,
+          "evidence": "iste der Personenzug RB -D 59458 auf der Fahrt von Garmisch -Partenkirchen nach München Hbf zwischen den Bahnhöfen (Bf) Garmisch -Partenkirchen und Farchant in km 97,676. ## 1.4 Sicherheitsempfehlungen Gemäß § 6 Eisenbahn -Unfalluntersuchungsveror"
+        },
+        {
+          "surface": "Garmisch -Partenkirchen",
+          "char_start": 85833,
+          "char_end": 85856,
+          "heading": "3.1.1 Lage und Beschreibung des Ereignisortes",
+          "page": 18,
+          "evidence": ", elektrifizierten Hauptbahn München Hbf -Mi Ʃ enwald (DB -Grenze) im Streckenabschni Ʃ zwischen den Bf Farchant und Bf Garmisch -Partenkirchen im Streckenkilometer 97,676. Die Strecke wurde im Verzeichnis der örtlich zulässigen Geschwindigkeiten (VzG) mit der St"
+        },
+        {
+          "surface": "Garmisch",
+          "char_start": 85833,
+          "char_end": 85841,
+          "heading": "3.1.1 Lage und Beschreibung des Ereignisortes",
+          "page": 18,
+          "evidence": ", elektrifizierten Hauptbahn München Hbf -Mi Ʃ enwald (DB -Grenze) im Streckenabschni Ʃ zwischen den Bf Farchant und Bf Garmisch -Partenkirchen im Streckenkilometer 97,676. Die Strecke wurde im Verzeichnis der örtlich zulässigen Geschwindigkeiten ("
+        },
+        {
+          "surface": "Garmisch - Parten - kirchen",
+          "char_start": 87390,
+          "char_end": 87417,
+          "heading": "3.1.8 Fahrzeuge",
+          "page": 25,
+          "evidence": "Zugnummer, 1 = 59458. Zugnummer, 2 = 59458. Zugga Ʃ ung, 1 = RB - D. Zugga Ʃ ung, 2 = RB - D. Laufweg (von / nach), 1 = Garmisch - Parten - kirchen. Laufweg (von / nach), 2 = München Hbf. Masse Wagenzug (tatsächlich / max. zulässig), 1 = 315 t. Masse Wagenzug (tatsäc"
+        },
+        {
+          "surface": "Garmisch",
+          "char_start": 87390,
+          "char_end": 87398,
+          "heading": "3.1.8 Fahrzeuge",
+          "page": 25,
+          "evidence": "Zugnummer, 1 = 59458. Zugnummer, 2 = 59458. Zugga Ʃ ung, 1 = RB - D. Zugga Ʃ ung, 2 = RB - D. Laufweg (von / nach), 1 = Garmisch - Parten - kirchen. Laufweg (von / nach), 2 = München Hbf. Masse Wagenzug (tatsächlich / max. zulässig), 1 = 315 t. Mas"
+        },
+        {
+          "surface": "Garmisch -Partenkirchen",
+          "char_start": 90011,
+          "char_end": 90034,
+          "heading": "3.1.11 Todesopfer, Verletzte und Sachschäden",
+          "page": 36,
+          "evidence": "usnotverkehren und Schienenersatzverkehren sowie in Form von Bestellerentgeltausfällen. Die Bahnstrecke zwischen dem Bf Garmisch -Partenkirchen und dem Bf Farchant war, bedingt durch die Untersuchungen der Strafverfolgungsbehörde sowie der Instandsetzung der Infr"
+        },
+        {
+          "surface": "Garmisch",
+          "char_start": 90011,
+          "char_end": 90019,
+          "heading": "3.1.11 Todesopfer, Verletzte und Sachschäden",
+          "page": 36,
+          "evidence": "usnotverkehren und Schienenersatzverkehren sowie in Form von Bestellerentgeltausfällen. Die Bahnstrecke zwischen dem Bf Garmisch -Partenkirchen und dem Bf Farchant war, bedingt durch die Untersuchungen der Strafverfolgungsbehörde sowie der Instands"
+        },
+        {
+          "surface": "Garmisch -Partenkirchen",
+          "char_start": 90630,
+          "char_end": 90653,
+          "heading": "3.2.1 Hergangsbeschreibung",
+          "page": 36,
+          "evidence": "ung Am 03.06.2022 verließ der Personenzug RB -D 59458 um 12:14 Uhr, mit einer Verspätung von ca. sieben Minuten, den Bf Garmisch -Partenkirchen in Richtung München Hbf. Der lokbespannte Wendezug RB -D 59458 war aus fünf Doppelstockwagen sowie einer elektrischen L"
+        },
+        {
+          "surface": "Garmisch",
+          "char_start": 90630,
+          "char_end": 90638,
+          "heading": "3.2.1 Hergangsbeschreibung",
+          "page": 36,
+          "evidence": "ung Am 03.06.2022 verließ der Personenzug RB -D 59458 um 12:14 Uhr, mit einer Verspätung von ca. sieben Minuten, den Bf Garmisch -Partenkirchen in Richtung München Hbf. Der lokbespannte Wendezug RB -D 59458 war aus fünf Doppelstockwagen sowie einer"
+        },
+        {
+          "surface": "Garmisch -Partenkirchen",
+          "char_start": 93313,
+          "char_end": 93336,
+          "heading": "Betriebliche Abläufe am 02.06.2022",
+          "page": 40,
+          "evidence": "am 02.06.2022 Im Jahr 2022 fanden, hauptsächlich nachts, Baumaßnahmen auf den Streckenbereichen sta Ʃ , für den die Fdl Garmisch -Partenkirchen 1 und Fdl Garmisch -Partenkirchen 2 verantwortlich waren. Am 02.06.2022 um 20:00 Uhr erfolgte die Umschaltung des Bedie"
+        },
+        {
+          "surface": "Garmisch",
+          "char_start": 93313,
+          "char_end": 93321,
+          "heading": "Betriebliche Abläufe am 02.06.2022",
+          "page": 40,
+          "evidence": "am 02.06.2022 Im Jahr 2022 fanden, hauptsächlich nachts, Baumaßnahmen auf den Streckenbereichen sta Ʃ , für den die Fdl Garmisch -Partenkirchen 1 und Fdl Garmisch -Partenkirchen 2 verantwortlich waren. Am 02.06.2022 um 20:00 Uhr erfolgte die Umscha"
+        },
+        {
+          "surface": "Garmisch -Partenkirchen",
+          "char_start": 93347,
+          "char_end": 93370,
+          "heading": "Betriebliche Abläufe am 02.06.2022",
+          "page": 40,
+          "evidence": "hauptsächlich nachts, Baumaßnahmen auf den Streckenbereichen sta Ʃ , für den die Fdl Garmisch -Partenkirchen 1 und Fdl Garmisch -Partenkirchen 2 verantwortlich waren. Am 02.06.2022 um 20:00 Uhr erfolgte die Umschaltung des Bedienplatzes Fdl Garmisch -Partenkirch"
+        },
+        {
+          "surface": "Garmisch",
+          "char_start": 93347,
+          "char_end": 93355,
+          "heading": "Betriebliche Abläufe am 02.06.2022",
+          "page": 40,
+          "evidence": "hauptsächlich nachts, Baumaßnahmen auf den Streckenbereichen sta Ʃ , für den die Fdl Garmisch -Partenkirchen 1 und Fdl Garmisch -Partenkirchen 2 verantwortlich waren. Am 02.06.2022 um 20:00 Uhr erfolgte die Umschaltung des Bedienplatzes Fdl Garmis"
+        },
+        {
+          "surface": "Garmisch -Partenkirchen",
+          "char_start": 93469,
+          "char_end": 93492,
+          "heading": "Betriebliche Abläufe am 02.06.2022",
+          "page": 40,
+          "evidence": "rmisch -Partenkirchen 2 verantwortlich waren. Am 02.06.2022 um 20:00 Uhr erfolgte die Umschaltung des Bedienplatzes Fdl Garmisch -Partenkirchen 2 auf den Fdl Garmisch -Partenkirchen 1. Der Fdl Garmisch -Parten -kirchen 1 war somit ab diesem Zeitpunkt alleine vera"
+        },
+        {
+          "surface": "Garmisch",
+          "char_start": 93469,
+          "char_end": 93477,
+          "heading": "Betriebliche Abläufe am 02.06.2022",
+          "page": 40,
+          "evidence": "rmisch -Partenkirchen 2 verantwortlich waren. Am 02.06.2022 um 20:00 Uhr erfolgte die Umschaltung des Bedienplatzes Fdl Garmisch -Partenkirchen 2 auf den Fdl Garmisch -Partenkirchen 1. Der Fdl Garmisch -Parten -kirchen 1 war somit ab diesem Zeitpun"
+        },
+        {
+          "surface": "Garmisch -Partenkirchen",
+          "char_start": 93507,
+          "char_end": 93530,
+          "heading": "Betriebliche Abläufe am 02.06.2022",
+          "page": 40,
+          "evidence": "waren. Am 02.06.2022 um 20:00 Uhr erfolgte die Umschaltung des Bedienplatzes Fdl Garmisch -Partenkirchen 2 auf den Fdl Garmisch -Partenkirchen 1. Der Fdl Garmisch -Parten -kirchen 1 war somit ab diesem Zeitpunkt alleine verantwortlich für zwei Stellbereiche. Im"
+        },
+        {
+          "surface": "Garmisch",
+          "char_start": 93507,
+          "char_end": 93515,
+          "heading": "Betriebliche Abläufe am 02.06.2022",
+          "page": 40,
+          "evidence": "waren. Am 02.06.2022 um 20:00 Uhr erfolgte die Umschaltung des Bedienplatzes Fdl Garmisch -Partenkirchen 2 auf den Fdl Garmisch -Partenkirchen 1. Der Fdl Garmisch -Parten -kirchen 1 war somit ab diesem Zeitpunkt alleine verantwortlich für zwei Ste"
+        },
+        {
+          "surface": "Garmisch",
+          "char_start": 93542,
+          "char_end": 93550,
+          "heading": "Betriebliche Abläufe am 02.06.2022",
+          "page": 40,
+          "evidence": "erfolgte die Umschaltung des Bedienplatzes Fdl Garmisch -Partenkirchen 2 auf den Fdl Garmisch -Partenkirchen 1. Der Fdl Garmisch -Parten -kirchen 1 war somit ab diesem Zeitpunkt alleine verantwortlich für zwei Stellbereiche. Im Zeitraum von 20:00 U"
+        },
+        {
+          "surface": "Garmisch - Partenkirchen",
+          "char_start": 94233,
+          "char_end": 94257,
+          "heading": "Betriebliche Abläufe am 02.06.2022",
+          "page": 41,
+          "evidence": "pt des genauen Wortlautes ist der folgenden Tabelle zu entnehmen. Tabelle 15: Transkript Funkgespräch 02.06.2022 , Fdl Garmisch - Partenkirchen 1 = Ähhh, Fahrdienst Garmisch. Griaß di, der 59462, du pass auf, Fdl Garmisch - Partenkirchen 1 = . , Fdl Garmisch - Pa"
+        },
+        {
+          "surface": "Garmisch",
+          "char_start": 94233,
+          "char_end": 94241,
+          "heading": "Betriebliche Abläufe am 02.06.2022",
+          "page": 41,
+          "evidence": "pt des genauen Wortlautes ist der folgenden Tabelle zu entnehmen. Tabelle 15: Transkript Funkgespräch 02.06.2022 , Fdl Garmisch - Partenkirchen 1 = Ähhh, Fahrdienst Garmisch. Griaß di, der 59462, du pass auf, Fdl Garmisch - Partenkirchen 1 = . , F"
+        },
+        {
+          "surface": "Garmisch",
+          "char_start": 94279,
+          "char_end": 94287,
+          "heading": "Betriebliche Abläufe am 02.06.2022",
+          "page": 41,
+          "evidence": "belle zu entnehmen. Tabelle 15: Transkript Funkgespräch 02.06.2022 , Fdl Garmisch - Partenkirchen 1 = Ähhh, Fahrdienst Garmisch. Griaß di, der 59462, du pass auf, Fdl Garmisch - Partenkirchen 1 = . , Fdl Garmisch - Partenkirchen 1 = Griaß di. Äh,"
+        },
+        {
+          "surface": "Garmisch - Partenkirchen",
+          "char_start": 94327,
+          "char_end": 94351,
+          "heading": "Betriebliche Abläufe am 02.06.2022",
+          "page": 41,
+          "evidence": "gespräch 02.06.2022 , Fdl Garmisch - Partenkirchen 1 = Ähhh, Fahrdienst Garmisch. Griaß di, der 59462, du pass auf, Fdl Garmisch - Partenkirchen 1 = . , Fdl Garmisch - Partenkirchen 1 = Griaß di. Äh, zwischen Farchant und Garmisch Kilometer 97,7 bis 97,6, des is a"
+        },
+        {
+          "surface": "Garmisch",
+          "char_start": 94327,
+          "char_end": 94335,
+          "heading": "Betriebliche Abläufe am 02.06.2022",
+          "page": 41,
+          "evidence": "gespräch 02.06.2022 , Fdl Garmisch - Partenkirchen 1 = Ähhh, Fahrdienst Garmisch. Griaß di, der 59462, du pass auf, Fdl Garmisch - Partenkirchen 1 = . , Fdl Garmisch - Partenkirchen 1 = Griaß di. Äh, zwischen Farchant und Garmisch Kilometer 97,7 bi"
+        },
+        {
+          "surface": "Garmisch - Partenkirchen",
+          "char_start": 94364,
+          "char_end": 94388,
+          "heading": "Betriebliche Abläufe am 02.06.2022",
+          "page": 41,
+          "evidence": "Partenkirchen 1 = Ähhh, Fahrdienst Garmisch. Griaß di, der 59462, du pass auf, Fdl Garmisch - Partenkirchen 1 = . , Fdl Garmisch - Partenkirchen 1 = Griaß di. Äh, zwischen Farchant und Garmisch Kilometer 97,7 bis 97,6, des is a Kurvenüberhöhung, da is a ma irgendw"
+        },
+        {
+          "surface": "Garmisch",
+          "char_start": 94364,
+          "char_end": 94372,
+          "heading": "Betriebliche Abläufe am 02.06.2022",
+          "page": 41,
+          "evidence": "Partenkirchen 1 = Ähhh, Fahrdienst Garmisch. Griaß di, der 59462, du pass auf, Fdl Garmisch - Partenkirchen 1 = . , Fdl Garmisch - Partenkirchen 1 = Griaß di. Äh, zwischen Farchant und Garmisch Kilometer 97,7 bis 97,6, des is a Kurvenüberhöhung, da"
+        },
+        {
+          "surface": "Garmisch",
+          "char_start": 94429,
+          "char_end": 94437,
+          "heading": "Betriebliche Abläufe am 02.06.2022",
+          "page": 41,
+          "evidence": "du pass auf, Fdl Garmisch - Partenkirchen 1 = . , Fdl Garmisch - Partenkirchen 1 = Griaß di. Äh, zwischen Farchant und Garmisch Kilometer 97,7 bis 97,6, des is a Kurvenüberhöhung, da is a ma irgendwo a so a Schlenker da drin, asso da macht der Zug"
+        },
+        {
+          "surface": "Garmisch - Partenkirchen",
+          "char_start": 94700,
+          "char_end": 94724,
+          "heading": "Betriebliche Abläufe am 02.06.2022",
+          "page": 41,
+          "evidence": "Ɵ g also irgendwie müssa da ma einer schaun ob da vielleicht a Gleislagefehler is oder nicht g'scheit gstop Ō is., Fdl Garmisch - Partenkirchen 1 = . , Fdl Garmisch - Partenkirchen 1 = Garmisch und Farchant, oder?. Zwischen Garmisch und Farchant, Kilometer 97,7 b"
+        },
+        {
+          "surface": "Garmisch",
+          "char_start": 94700,
+          "char_end": 94708,
+          "heading": "Betriebliche Abläufe am 02.06.2022",
+          "page": 41,
+          "evidence": "Ɵ g also irgendwie müssa da ma einer schaun ob da vielleicht a Gleislagefehler is oder nicht g'scheit gstop Ō is., Fdl Garmisch - Partenkirchen 1 = . , Fdl Garmisch - Partenkirchen 1 = Garmisch und Farchant, oder?. Zwischen Garmisch und Farchant,"
+        },
+        {
+          "surface": "Garmisch - Partenkirchen",
+          "char_start": 94737,
+          "char_end": 94761,
+          "heading": "Betriebliche Abläufe am 02.06.2022",
+          "page": 41,
+          "evidence": "schaun ob da vielleicht a Gleislagefehler is oder nicht g'scheit gstop Ō is., Fdl Garmisch - Partenkirchen 1 = . , Fdl Garmisch - Partenkirchen 1 = Garmisch und Farchant, oder?. Zwischen Garmisch und Farchant, Kilometer 97,7 bis 97,6 irgendwo in dem Bereich., Fd"
+        },
+        {
+          "surface": "Garmisch",
+          "char_start": 94737,
+          "char_end": 94745,
+          "heading": "Betriebliche Abläufe am 02.06.2022",
+          "page": 41,
+          "evidence": "schaun ob da vielleicht a Gleislagefehler is oder nicht g'scheit gstop Ō is., Fdl Garmisch - Partenkirchen 1 = . , Fdl Garmisch - Partenkirchen 1 = Garmisch und Farchant, oder?. Zwischen Garmisch und Farchant, Kilometer 97,7 bis 97,6 irgendwo in"
+        },
+        {
+          "surface": "Garmisch",
+          "char_start": 94766,
+          "char_end": 94774,
+          "heading": "Betriebliche Abläufe am 02.06.2022",
+          "page": 41,
+          "evidence": "eislagefehler is oder nicht g'scheit gstop Ō is., Fdl Garmisch - Partenkirchen 1 = . , Fdl Garmisch - Partenkirchen 1 = Garmisch und Farchant, oder?. Zwischen Garmisch und Farchant, Kilometer 97,7 bis 97,6 irgendwo in dem Bereich., Fdl Garmisch -"
+        },
+        {
+          "surface": "Garmisch",
+          "char_start": 94805,
+          "char_end": 94813,
+          "heading": "Betriebliche Abläufe am 02.06.2022",
+          "page": 41,
+          "evidence": "top Ō is., Fdl Garmisch - Partenkirchen 1 = . , Fdl Garmisch - Partenkirchen 1 = Garmisch und Farchant, oder?. Zwischen Garmisch und Farchant, Kilometer 97,7 bis 97,6 irgendwo in dem Bereich., Fdl Garmisch - Partenkirchen 1 = . , Fdl Garmisch - Pa"
+        },
+        {
+          "surface": "Garmisch - Partenkirchen",
+          "char_start": 94883,
+          "char_end": 94907,
+          "heading": "Betriebliche Abläufe am 02.06.2022",
+          "page": 41,
+          "evidence": "= Garmisch und Farchant, oder?. Zwischen Garmisch und Farchant, Kilometer 97,7 bis 97,6 irgendwo in dem Bereich., Fdl Garmisch - Partenkirchen 1 = . , Fdl Garmisch - Partenkirchen 1 = Ah ja, mhm, ja okay, i geb des weiter, gel. Alles klar, danke, Fdl Garmisch -"
+        },
+        {
+          "surface": "Garmisch",
+          "char_start": 94883,
+          "char_end": 94891,
+          "heading": "Betriebliche Abläufe am 02.06.2022",
+          "page": 41,
+          "evidence": "= Garmisch und Farchant, oder?. Zwischen Garmisch und Farchant, Kilometer 97,7 bis 97,6 irgendwo in dem Bereich., Fdl Garmisch - Partenkirchen 1 = . , Fdl Garmisch - Partenkirchen 1 = Ah ja, mhm, ja okay, i geb des weiter, gel. Alles klar, danke,"
+        },
+        {
+          "surface": "Garmisch - Partenkirchen",
+          "char_start": 94920,
+          "char_end": 94944,
+          "heading": "Betriebliche Abläufe am 02.06.2022",
+          "page": 41,
+          "evidence": "chen Garmisch und Farchant, Kilometer 97,7 bis 97,6 irgendwo in dem Bereich., Fdl Garmisch - Partenkirchen 1 = . , Fdl Garmisch - Partenkirchen 1 = Ah ja, mhm, ja okay, i geb des weiter, gel. Alles klar, danke, Fdl Garmisch - Partenkirchen 1 = Garmisch, Farchant"
+        },
+        {
+          "surface": "Garmisch",
+          "char_start": 94920,
+          "char_end": 94928,
+          "heading": "Betriebliche Abläufe am 02.06.2022",
+          "page": 41,
+          "evidence": "chen Garmisch und Farchant, Kilometer 97,7 bis 97,6 irgendwo in dem Bereich., Fdl Garmisch - Partenkirchen 1 = . , Fdl Garmisch - Partenkirchen 1 = Ah ja, mhm, ja okay, i geb des weiter, gel. Alles klar, danke, Fdl Garmisch - Partenkirchen 1 = Gar"
+        },
+        {
+          "surface": "Garmisch - Partenkirchen",
+          "char_start": 95016,
+          "char_end": 95040,
+          "heading": "Betriebliche Abläufe am 02.06.2022",
+          "page": 41,
+          "evidence": "rtenkirchen 1 = . , Fdl Garmisch - Partenkirchen 1 = Ah ja, mhm, ja okay, i geb des weiter, gel. Alles klar, danke, Fdl Garmisch - Partenkirchen 1 = Garmisch, Farchant [Hintergund]: Ja soag (unverständlich) a mal, …. Gemäß Ril 408.0641 Abschni Ʃ 2 Absatz 1 galt di"
+        },
+        {
+          "surface": "Garmisch",
+          "char_start": 95016,
+          "char_end": 95024,
+          "heading": "Betriebliche Abläufe am 02.06.2022",
+          "page": 41,
+          "evidence": "rtenkirchen 1 = . , Fdl Garmisch - Partenkirchen 1 = Ah ja, mhm, ja okay, i geb des weiter, gel. Alles klar, danke, Fdl Garmisch - Partenkirchen 1 = Garmisch, Farchant [Hintergund]: Ja soag (unverständlich) a mal, …. Gemäß Ril 408.0641 Abschni Ʃ 2"
+        },
+        {
+          "surface": "Garmisch",
+          "char_start": 95045,
+          "char_end": 95053,
+          "heading": "Betriebliche Abläufe am 02.06.2022",
+          "page": 41,
+          "evidence": "sch - Partenkirchen 1 = Ah ja, mhm, ja okay, i geb des weiter, gel. Alles klar, danke, Fdl Garmisch - Partenkirchen 1 = Garmisch, Farchant [Hintergund]: Ja soag (unverständlich) a mal, …. Gemäß Ril 408.0641 Abschni Ʃ 2 Absatz 1 galt die Vorgabe, da"
+        },
+        {
+          "surface": "Garmisch -Partenkirchen",
+          "char_start": 102564,
+          "char_end": 102587,
+          "heading": "4.1.3 Untersuchung der betrieblichen Abläufe des EVU",
+          "page": 64,
+          "evidence": "chri Ō ' Aktualisierung 9, gül Ɵ g ab 15.12.2019, zur An -wendung. Der Personenzug RB -D 59458 sollte am 03.06.2022 von Garmisch -Partenkirchen nach München Hbf verkehren. Der Zug verließ den Zuganfangsbahnhof Garmisch -Partenkirchen um 12:14 Uhr mit einer Verspä"
+        },
+        {
+          "surface": "Garmisch",
+          "char_start": 102564,
+          "char_end": 102572,
+          "heading": "4.1.3 Untersuchung der betrieblichen Abläufe des EVU",
+          "page": 64,
+          "evidence": "chri Ō ' Aktualisierung 9, gül Ɵ g ab 15.12.2019, zur An -wendung. Der Personenzug RB -D 59458 sollte am 03.06.2022 von Garmisch -Partenkirchen nach München Hbf verkehren. Der Zug verließ den Zuganfangsbahnhof Garmisch -Partenkirchen um 12:14 Uhr m"
+        },
+        {
+          "surface": "Garmisch -Partenkirchen",
+          "char_start": 102654,
+          "char_end": 102677,
+          "heading": "4.1.3 Untersuchung der betrieblichen Abläufe des EVU",
+          "page": 64,
+          "evidence": "9458 sollte am 03.06.2022 von Garmisch -Partenkirchen nach München Hbf verkehren. Der Zug verließ den Zuganfangsbahnhof Garmisch -Partenkirchen um 12:14 Uhr mit einer Verspätung von ca. sieben Minuten. Die Zuggarnitur ha Ʃ e den Bf Garmisch -Partenkirchen erst ku"
+        },
+        {
+          "surface": "Garmisch",
+          "char_start": 102654,
+          "char_end": 102662,
+          "heading": "4.1.3 Untersuchung der betrieblichen Abläufe des EVU",
+          "page": 64,
+          "evidence": "9458 sollte am 03.06.2022 von Garmisch -Partenkirchen nach München Hbf verkehren. Der Zug verließ den Zuganfangsbahnhof Garmisch -Partenkirchen um 12:14 Uhr mit einer Verspätung von ca. sieben Minuten. Die Zuggarnitur ha Ʃ e den Bf Garmisch -Parten"
+        },
+        {
+          "surface": "Garmisch -Partenkirchen",
+          "char_start": 102766,
+          "char_end": 102789,
+          "heading": "4.1.3 Untersuchung der betrieblichen Abläufe des EVU",
+          "page": 64,
+          "evidence": "bahnhof Garmisch -Partenkirchen um 12:14 Uhr mit einer Verspätung von ca. sieben Minuten. Die Zuggarnitur ha Ʃ e den Bf Garmisch -Partenkirchen erst kurz zuvor um 12:06 Uhr mit einer Verspätung von ca. zwölf Minuten als RB -D 59449 aus Richtung München Hbf erreic"
+        },
+        {
+          "surface": "Garmisch",
+          "char_start": 102766,
+          "char_end": 102774,
+          "heading": "4.1.3 Untersuchung der betrieblichen Abläufe des EVU",
+          "page": 64,
+          "evidence": "bahnhof Garmisch -Partenkirchen um 12:14 Uhr mit einer Verspätung von ca. sieben Minuten. Die Zuggarnitur ha Ʃ e den Bf Garmisch -Partenkirchen erst kurz zuvor um 12:06 Uhr mit einer Verspätung von ca. zwölf Minuten als RB -D 59449 aus Richtung Mün"
+        },
+        {
+          "surface": "Garmisch -Partenkirchen",
+          "char_start": 102945,
+          "char_end": 102968,
+          "heading": "4.1.3 Untersuchung der betrieblichen Abläufe des EVU",
+          "page": 64,
+          "evidence": "ner Verspätung von ca. zwölf Minuten als RB -D 59449 aus Richtung München Hbf erreicht. Die Zugzusammensetzung wurde in Garmisch -Partenkirchen nicht verändert. Der letzte Zug, der die Ereignisstelle in km 97,676 vor der Entgleisung gegen 12:04 Uhr passierte, war"
+        },
+        {
+          "surface": "Garmisch",
+          "char_start": 102945,
+          "char_end": 102953,
+          "heading": "4.1.3 Untersuchung der betrieblichen Abläufe des EVU",
+          "page": 64,
+          "evidence": "ner Verspätung von ca. zwölf Minuten als RB -D 59449 aus Richtung München Hbf erreicht. Die Zugzusammensetzung wurde in Garmisch -Partenkirchen nicht verändert. Der letzte Zug, der die Ereignisstelle in km 97,676 vor der Entgleisung gegen 12:04 Uhr"
+        },
+        {
+          "surface": "Garmisch",
+          "char_start": 116485,
+          "char_end": 116493,
+          "heading": "Vorbereitung der Zuggarnitur",
+          "page": 65,
+          "evidence": "In dieser wurde angeordnet, dass bei lokbespannten Zügen mit Doppelstockwagen auf der Rela Ɵ on München Hbf -Weilheim -Garmisch -Parten -kirchen -Mi Ʃ enwald entgegen der vorgenannten Ril 915 die Bremsstellung R einzustellen war. Als Grund wurde i"
+        },
+        {
+          "surface": "Garmisch -Partenkirchen",
+          "char_start": 117017,
+          "char_end": 117040,
+          "heading": "Zugfahrt RB -D 59449 (München Hbf -Garmisch -Partenkirchen)",
+          "page": 66,
+          "evidence": "Dauerbremsze Ʃ el mit weniger vorhandenen Bremshundertstel (Brh) zur Anwendung. ## Zugfahrt RB -D 59449 (München Hbf -Garmisch -Partenkirchen) Für die Zugfahrt RB -D 59449 galten die gleichen betrieblichen Unterlagen, wie bei der späteren vom Ereignis betroffen"
+        },
+        {
+          "surface": "Garmisch",
+          "char_start": 117017,
+          "char_end": 117025,
+          "heading": "Zugfahrt RB -D 59449 (München Hbf -Garmisch -Partenkirchen)",
+          "page": 66,
+          "evidence": "Dauerbremsze Ʃ el mit weniger vorhandenen Bremshundertstel (Brh) zur Anwendung. ## Zugfahrt RB -D 59449 (München Hbf -Garmisch -Partenkirchen) Für die Zugfahrt RB -D 59449 galten die gleichen betrieblichen Unterlagen, wie bei der späteren vom Ere"
+        },
+        {
+          "surface": "Garmisch -Partenkirchen",
+          "char_start": 117462,
+          "char_end": 117485,
+          "heading": "Zugfahrt RB -D 59449 (München Hbf -Garmisch -Partenkirchen)",
+          "page": 66,
+          "evidence": "Ʃ 147 MBrh gefordert waren und sich das Tfz an der Spitze des Zuges befand. Der Grund für die verspätete Ankun Ō im Bf Garmisch -Partenkirchen war eine Verspätung eines vorausfahrenden Zuges und stand in keinem Zusammenhang mit dem späteren Ereignis. Die Auswert"
+        },
+        {
+          "surface": "Garmisch",
+          "char_start": 117462,
+          "char_end": 117470,
+          "heading": "Zugfahrt RB -D 59449 (München Hbf -Garmisch -Partenkirchen)",
+          "page": 66,
+          "evidence": "Ʃ 147 MBrh gefordert waren und sich das Tfz an der Spitze des Zuges befand. Der Grund für die verspätete Ankun Ō im Bf Garmisch -Partenkirchen war eine Verspätung eines vorausfahrenden Zuges und stand in keinem Zusammenhang mit dem späteren Ereign"
+        },
+        {
+          "surface": "Garmisch -Partenkirchen",
+          "char_start": 118238,
+          "char_end": 118261,
+          "heading": "Zugfahrt RB -D 59458 (Garmisch -Partenkirchen -München Hbf)",
+          "page": 67,
+          "evidence": "n, stellten keine Besonderheiten abseits einer 'normalen', etwas unruhigeren Gleislage, fest. ## Zugfahrt RB -D 59458 (Garmisch -Partenkirchen -München Hbf) Die nachfolgende Abbildung stellt einen Auszug des am 03.06.2022 gül Ɵ gen betrieblichen Fahrplans für de"
+        },
+        {
+          "surface": "Garmisch",
+          "char_start": 118238,
+          "char_end": 118246,
+          "heading": "Zugfahrt RB -D 59458 (Garmisch -Partenkirchen -München Hbf)",
+          "page": 67,
+          "evidence": "n, stellten keine Besonderheiten abseits einer 'normalen', etwas unruhigeren Gleislage, fest. ## Zugfahrt RB -D 59458 (Garmisch -Partenkirchen -München Hbf) Die nachfolgende Abbildung stellt einen Auszug des am 03.06.2022 gül Ɵ gen betrieblichen F"
+        },
+        {
+          "surface": "Garmisch -Partenkirchen",
+          "char_start": 120729,
+          "char_end": 120752,
+          "heading": "Zugkonfigura Ɵ on Gesamtzug",
+          "page": 70,
+          "evidence": "um einen aus fünf Doppelstockwagen und einem elektrischen Tfz der BR 111 gebildeten Wendezug. In der Fahrtrichtung von Garmisch -Partenkirchen nach München Hbf wurde das am Schluss des Zuges laufende Tfz vom führenden Stwg aus bedient. ## 4.2.2 Untersuchung der"
+        },
+        {
+          "surface": "Garmisch",
+          "char_start": 120729,
+          "char_end": 120737,
+          "heading": "Zugkonfigura Ɵ on Gesamtzug",
+          "page": 70,
+          "evidence": "um einen aus fünf Doppelstockwagen und einem elektrischen Tfz der BR 111 gebildeten Wendezug. In der Fahrtrichtung von Garmisch -Partenkirchen nach München Hbf wurde das am Schluss des Zuges laufende Tfz vom führenden Stwg aus bedient. ## 4.2.2 U"
+        }
+      ]
+    },
+    {
+      "name": "Farchant",
+      "surfaces": [
+        "Farchant"
+      ],
+      "category": "station",
+      "relation": "section_endpoint",
+      "relation_detail": "section endpoint",
+      "confidence": 1.0,
+      "mentions": [
+        {
+          "surface": "Farchant",
+          "char_start": 197,
+          "char_end": 205,
+          "heading": "Gefährliches Ereignis im Eisenbahnbetrieb",
+          "page": 1,
+          "evidence": "022. Zeit:, Zugentgleisung = 12:16 Uhr. Benachbarte Betriebsstellen:, Zugentgleisung = Bf Garmisch - Partenkirchen - Bf Farchant. Streckennummer:, Zugentgleisung = 5504. Kilometer:, Zugentgleisung = 97,676 Zugentgleisung, 03.06.2022, Bf Garmisch -"
+        },
+        {
+          "surface": "Farchant",
+          "char_start": 344,
+          "char_end": 352,
+          "heading": "Gefährliches Ereignis im Eisenbahnbetrieb",
+          "page": 1,
+          "evidence": "Zugentgleisung = 5504. Kilometer:, Zugentgleisung = 97,676 Zugentgleisung, 03.06.2022, Bf Garmisch - Partenkirchen - Bf Farchant Veröffentlicht durch: Bundesstelle für Eisenbahnunfalluntersuchung Heinemannstraße 6 53175 Bonn ## Zugentgleisung, 03."
+        },
+        {
+          "surface": "Farchant",
+          "char_start": 512,
+          "char_end": 520,
+          "heading": "Zugentgleisung, 03.06.2022, Bf Garmisch -Partenkirchen -Bf Farchant",
+          "page": 10,
+          "evidence": "Eisenbahnunfalluntersuchung Heinemannstraße 6 53175 Bonn ## Zugentgleisung, 03.06.2022, Bf Garmisch -Partenkirchen -Bf Farchant M Fb, Langsamfahrstelle = Meister Fahrbahn. MBrh, Langsamfahrstelle = Mindestbremshundertstel. PZB, Langsamfahrstelle"
+        },
+        {
+          "surface": "Farchant",
+          "char_start": 80140,
+          "char_end": 80148,
+          "heading": "1.1 Kurzbeschreibung des Ereignisses",
+          "page": 12,
+          "evidence": "9458 auf der Fahrt von Garmisch -Partenkirchen nach München Hbf zwischen den Bahnhöfen (Bf) Garmisch -Partenkirchen und Farchant in km 97,676. ## 1.4 Sicherheitsempfehlungen Gemäß § 6 Eisenbahn -Unfalluntersuchungsverordnung (EUV) und Art. 26 Abs."
+        },
+        {
+          "surface": "Farchant",
+          "char_start": 85817,
+          "char_end": 85825,
+          "heading": "3.1.1 Lage und Beschreibung des Ereignisortes",
+          "page": 18,
+          "evidence": "der eingleisigen, elektrifizierten Hauptbahn München Hbf -Mi Ʃ enwald (DB -Grenze) im Streckenabschni Ʃ zwischen den Bf Farchant und Bf Garmisch -Partenkirchen im Streckenkilometer 97,676. Die Strecke wurde im Verzeichnis der örtlich zulässigen Ges"
+        },
+        {
+          "surface": "Farchant",
+          "char_start": 90046,
+          "char_end": 90054,
+          "heading": "3.1.11 Todesopfer, Verletzte und Sachschäden",
+          "page": 36,
+          "evidence": "rkehren sowie in Form von Bestellerentgeltausfällen. Die Bahnstrecke zwischen dem Bf Garmisch -Partenkirchen und dem Bf Farchant war, bedingt durch die Untersuchungen der Strafverfolgungsbehörde sowie der Instandsetzung der Infrastruktur, nach dem"
+        },
+        {
+          "surface": "Farchant",
+          "char_start": 94416,
+          "char_end": 94424,
+          "heading": "Betriebliche Abläufe am 02.06.2022",
+          "page": 41,
+          "evidence": "i, der 59462, du pass auf, Fdl Garmisch - Partenkirchen 1 = . , Fdl Garmisch - Partenkirchen 1 = Griaß di. Äh, zwischen Farchant und Garmisch Kilometer 97,7 bis 97,6, des is a Kurvenüberhöhung, da is a ma irgendwo a so a Schlenker da drin, asso da"
+        },
+        {
+          "surface": "Farchant",
+          "char_start": 94779,
+          "char_end": 94787,
+          "heading": "Betriebliche Abläufe am 02.06.2022",
+          "page": 41,
+          "evidence": "is oder nicht g'scheit gstop Ō is., Fdl Garmisch - Partenkirchen 1 = . , Fdl Garmisch - Partenkirchen 1 = Garmisch und Farchant, oder?. Zwischen Garmisch und Farchant, Kilometer 97,7 bis 97,6 irgendwo in dem Bereich., Fdl Garmisch - Partenkirchen"
+        },
+        {
+          "surface": "Farchant",
+          "char_start": 94818,
+          "char_end": 94826,
+          "heading": "Betriebliche Abläufe am 02.06.2022",
+          "page": 41,
+          "evidence": "l Garmisch - Partenkirchen 1 = . , Fdl Garmisch - Partenkirchen 1 = Garmisch und Farchant, oder?. Zwischen Garmisch und Farchant, Kilometer 97,7 bis 97,6 irgendwo in dem Bereich., Fdl Garmisch - Partenkirchen 1 = . , Fdl Garmisch - Partenkirchen 1"
+        },
+        {
+          "surface": "Farchant",
+          "char_start": 95055,
+          "char_end": 95063,
+          "heading": "Betriebliche Abläufe am 02.06.2022",
+          "page": 41,
+          "evidence": "enkirchen 1 = Ah ja, mhm, ja okay, i geb des weiter, gel. Alles klar, danke, Fdl Garmisch - Partenkirchen 1 = Garmisch, Farchant [Hintergund]: Ja soag (unverständlich) a mal, …. Gemäß Ril 408.0641 Abschni Ʃ 2 Absatz 1 galt die Vorgabe, dass bei ein"
+        }
+      ]
+    },
+    {
+      "name": "München Hbf",
+      "surfaces": [
+        "München Hbf"
+      ],
+      "category": "passenger terminal",
+      "relation": "route_point",
+      "relation_detail": "destination of train",
+      "confidence": 1.0,
+      "mentions": [
+        {
+          "surface": "München Hbf",
+          "char_start": 16523,
+          "char_end": 16534,
+          "heading": "Zugentgleisung, 03.06.2022, Bf Garmisch -Partenkirchen -Bf Farchant",
+          "page": 31,
+          "evidence": "on Bayern, München. Halter, 2 = DB Regio AG, Region Bayern, München. Für die Instandhaltung zuständige Stelle, 1 = Werk München Hbf (DB Fernverkehr AG). Für die Instandhaltung zuständige Stelle, 2 = Werk München Hbf (DB Fernverkehr AG). Werk / Datum l"
+        },
+        {
+          "surface": "München Hbf",
+          "char_start": 16607,
+          "char_end": 16618,
+          "heading": "Zugentgleisung, 03.06.2022, Bf Garmisch -Partenkirchen -Bf Farchant",
+          "page": 31,
+          "evidence": "haltung zuständige Stelle, 1 = Werk München Hbf (DB Fernverkehr AG). Für die Instandhaltung zuständige Stelle, 2 = Werk München Hbf (DB Fernverkehr AG). Werk / Datum letzte Revision (IS 930), 1 = MH (München Hbf). Werk / Datum letzte Revision (IS 93"
+        },
+        {
+          "surface": "München Hbf",
+          "char_start": 16689,
+          "char_end": 16700,
+          "heading": "Zugentgleisung, 03.06.2022, Bf Garmisch -Partenkirchen -Bf Farchant",
+          "page": 31,
+          "evidence": "ndhaltung zuständige Stelle, 2 = Werk München Hbf (DB Fernverkehr AG). Werk / Datum letzte Revision (IS 930), 1 = MH (München Hbf). Werk / Datum letzte Revision (IS 930), 2 = 17.11.2018. Antriebsart, 1 = Elektrisch, AC 1~ 15 kV 16,7 Hz. Antriebsart,"
+        },
+        {
+          "surface": "München Hbf",
+          "char_start": 80072,
+          "char_end": 80083,
+          "heading": "1.1 Kurzbeschreibung des Ereignisses",
+          "page": 12,
+          "evidence": "ses Am 03.06.2022 gegen 12:16 Uhr entgleiste der Personenzug RB -D 59458 auf der Fahrt von Garmisch -Partenkirchen nach München Hbf zwischen den Bahnhöfen (Bf) Garmisch -Partenkirchen und Farchant in km 97,676. ## 1.4 Sicherheitsempfehlungen Gemäß §"
+        },
+        {
+          "surface": "München Hbf",
+          "char_start": 85742,
+          "char_end": 85753,
+          "heading": "3.1.1 Lage und Beschreibung des Ereignisortes",
+          "page": 18,
+          "evidence": "e und Beschreibung des Ereignisortes Die Zugentgleisung ereignete sich auf der eingleisigen, elektrifizierten Hauptbahn München Hbf -Mi Ʃ enwald (DB -Grenze) im Streckenabschni Ʃ zwischen den Bf Farchant und Bf Garmisch -Partenkirchen im Streckenkilom"
+        },
+        {
+          "surface": "München Hbf",
+          "char_start": 86357,
+          "char_end": 86368,
+          "heading": "3.1.1 Lage und Beschreibung des Ereignisortes",
+          "page": 18,
+          "evidence": "System for Mobile Communica Ɵ ons Rail (GSM -R) und punk ƞ örmiger Zugbeeinflussung (PZB) ausgerüstet. Zwischen dem Bf München Hbf und Bf Tutzing war die Strecke in der Streckenklasse D4 eingestu Ō . Zwischen dem Bf Tutzing und dem Grenzpunkt Mi Ʃ en"
+        },
+        {
+          "surface": "München Hbf",
+          "char_start": 87445,
+          "char_end": 87456,
+          "heading": "3.1.8 Fahrzeuge",
+          "page": 25,
+          "evidence": ", 1 = RB - D. Zugga Ʃ ung, 2 = RB - D. Laufweg (von / nach), 1 = Garmisch - Parten - kirchen. Laufweg (von / nach), 2 = München Hbf. Masse Wagenzug (tatsächlich / max. zulässig), 1 = 315 t. Masse Wagenzug (tatsächlich / max. zulässig), 2 = 300 t. Läng"
+        },
+        {
+          "surface": "München Hbf",
+          "char_start": 90666,
+          "char_end": 90677,
+          "heading": "3.2.1 Hergangsbeschreibung",
+          "page": 36,
+          "evidence": "enzug RB -D 59458 um 12:14 Uhr, mit einer Verspätung von ca. sieben Minuten, den Bf Garmisch -Partenkirchen in Richtung München Hbf. Der lokbespannte Wendezug RB -D 59458 war aus fünf Doppelstockwagen sowie einer elektrischen Lokomo Ɵ ve der BR 111 am"
+        },
+        {
+          "surface": "München Hbf",
+          "char_start": 102593,
+          "char_end": 102604,
+          "heading": "4.1.3 Untersuchung der betrieblichen Abläufe des EVU",
+          "page": 64,
+          "evidence": "l Ɵ g ab 15.12.2019, zur An -wendung. Der Personenzug RB -D 59458 sollte am 03.06.2022 von Garmisch -Partenkirchen nach München Hbf verkehren. Der Zug verließ den Zuganfangsbahnhof Garmisch -Partenkirchen um 12:14 Uhr mit einer Verspätung von ca. sieb"
+        },
+        {
+          "surface": "München Hbf",
+          "char_start": 102891,
+          "char_end": 102902,
+          "heading": "4.1.3 Untersuchung der betrieblichen Abläufe des EVU",
+          "page": 64,
+          "evidence": "sch -Partenkirchen erst kurz zuvor um 12:06 Uhr mit einer Verspätung von ca. zwölf Minuten als RB -D 59449 aus Richtung München Hbf erreicht. Die Zugzusammensetzung wurde in Garmisch -Partenkirchen nicht verändert. Der letzte Zug, der die Ereignisstel"
+        },
+        {
+          "surface": "München Hbf",
+          "char_start": 103121,
+          "char_end": 103132,
+          "heading": "4.1.3 Untersuchung der betrieblichen Abläufe des EVU",
+          "page": 64,
+          "evidence": "der die Ereignisstelle in km 97,676 vor der Entgleisung gegen 12:04 Uhr passierte, war der Personenzug RB -D 59449 aus München Hbf. Somit befuhr dieselbe Zuggarnitur ca. zwölf Minuten vor dem Ereignis die Entgleisungsstelle. ## Vorbereitung der Zugg"
+        },
+        {
+          "surface": "München Hbf",
+          "char_start": 116462,
+          "char_end": 116473,
+          "heading": "Vorbereitung der Zuggarnitur",
+          "page": 65,
+          "evidence": "ugführer herausgegeben. In dieser wurde angeordnet, dass bei lokbespannten Zügen mit Doppelstockwagen auf der Rela Ɵ on München Hbf -Weilheim -Garmisch -Parten -kirchen -Mi Ʃ enwald entgegen der vorgenannten Ril 915 die Bremsstellung R einzustellen wa"
+        },
+        {
+          "surface": "München Hbf",
+          "char_start": 117004,
+          "char_end": 117015,
+          "heading": "Zugfahrt RB -D 59449 (München Hbf -Garmisch -Partenkirchen)",
+          "page": 66,
+          "evidence": "entsprechende Dauerbremsze Ʃ el mit weniger vorhandenen Bremshundertstel (Brh) zur Anwendung. ## Zugfahrt RB -D 59449 (München Hbf -Garmisch -Partenkirchen) Für die Zugfahrt RB -D 59449 galten die gleichen betrieblichen Unterlagen, wie bei der später"
+        },
+        {
+          "surface": "München Hbf",
+          "char_start": 118263,
+          "char_end": 118274,
+          "heading": "Zugfahrt RB -D 59458 (Garmisch -Partenkirchen -München Hbf)",
+          "page": 67,
+          "evidence": "rheiten abseits einer 'normalen', etwas unruhigeren Gleislage, fest. ## Zugfahrt RB -D 59458 (Garmisch -Partenkirchen -München Hbf) Die nachfolgende Abbildung stellt einen Auszug des am 03.06.2022 gül Ɵ gen betrieblichen Fahrplans für den Personenzug"
+        },
+        {
+          "surface": "München Hbf",
+          "char_start": 120758,
+          "char_end": 120769,
+          "heading": "Zugkonfigura Ɵ on Gesamtzug",
+          "page": 70,
+          "evidence": "kwagen und einem elektrischen Tfz der BR 111 gebildeten Wendezug. In der Fahrtrichtung von Garmisch -Partenkirchen nach München Hbf wurde das am Schluss des Zuges laufende Tfz vom führenden Stwg aus bedient. ## 4.2.2 Untersuchung der bautechnischen I"
+        }
+      ]
+    },
+    {
+      "name": "97,676",
+      "surfaces": [
+        "97,676",
+        "km 97,676",
+        "Streckenkilometer 97,676"
+      ],
+      "category": "kilometre post",
+      "relation": "site",
+      "relation_detail": "derailment location",
+      "confidence": 1.0,
+      "mentions": [
+        {
+          "surface": "97,676",
+          "char_start": 276,
+          "char_end": 282,
+          "heading": "Gefährliches Ereignis im Eisenbahnbetrieb",
+          "page": 1,
+          "evidence": "isung = Bf Garmisch - Partenkirchen - Bf Farchant. Streckennummer:, Zugentgleisung = 5504. Kilometer:, Zugentgleisung = 97,676 Zugentgleisung, 03.06.2022, Bf Garmisch - Partenkirchen - Bf Farchant Veröffentlicht durch: Bundesstelle für Eisenbahnu"
+        },
+        {
+          "surface": "km 97,676",
+          "char_start": 80152,
+          "char_end": 80161,
+          "heading": "1.1 Kurzbeschreibung des Ereignisses",
+          "page": 12,
+          "evidence": "Fahrt von Garmisch -Partenkirchen nach München Hbf zwischen den Bahnhöfen (Bf) Garmisch -Partenkirchen und Farchant in km 97,676. ## 1.4 Sicherheitsempfehlungen Gemäß § 6 Eisenbahn -Unfalluntersuchungsverordnung (EUV) und Art. 26 Abs. 2 der Richtl"
+        },
+        {
+          "surface": "97,676",
+          "char_start": 80155,
+          "char_end": 80161,
+          "heading": "1.1 Kurzbeschreibung des Ereignisses",
+          "page": 12,
+          "evidence": "hrt von Garmisch -Partenkirchen nach München Hbf zwischen den Bahnhöfen (Bf) Garmisch -Partenkirchen und Farchant in km 97,676. ## 1.4 Sicherheitsempfehlungen Gemäß § 6 Eisenbahn -Unfalluntersuchungsverordnung (EUV) und Art. 26 Abs. 2 der Richtl"
+        },
+        {
+          "surface": "Streckenkilometer 97,676",
+          "char_start": 85860,
+          "char_end": 85884,
+          "heading": "3.1.1 Lage und Beschreibung des Ereignisortes",
+          "page": 18,
+          "evidence": "n München Hbf -Mi Ʃ enwald (DB -Grenze) im Streckenabschni Ʃ zwischen den Bf Farchant und Bf Garmisch -Partenkirchen im Streckenkilometer 97,676. Die Strecke wurde im Verzeichnis der örtlich zulässigen Geschwindigkeiten (VzG) mit der Streckennummer 5504 geführt. D"
+        },
+        {
+          "surface": "97,676",
+          "char_start": 85878,
+          "char_end": 85884,
+          "heading": "3.1.1 Lage und Beschreibung des Ereignisortes",
+          "page": 18,
+          "evidence": "Ʃ enwald (DB -Grenze) im Streckenabschni Ʃ zwischen den Bf Farchant und Bf Garmisch -Partenkirchen im Streckenkilometer 97,676. Die Strecke wurde im Verzeichnis der örtlich zulässigen Geschwindigkeiten (VzG) mit der Streckennummer 5504 geführt. D"
+        },
+        {
+          "surface": "km 97,676",
+          "char_start": 91259,
+          "char_end": 91268,
+          "heading": "3.2.1 Hergangsbeschreibung",
+          "page": 37,
+          "evidence": "mit dieser Geschwindigkeit einen Linksbogen. 10 DB Regio AG Innerhalb dieses Bogens mit dem Radius 407 m entgleiste in km 97,676 gegen 12:16 Uhr der Zug mit allen Fahrzeugen. Aufgrund der vorhandenen Trassierung mit maximaler Ausnutzung des zulässi"
+        },
+        {
+          "surface": "97,676",
+          "char_start": 91262,
+          "char_end": 91268,
+          "heading": "3.2.1 Hergangsbeschreibung",
+          "page": 37,
+          "evidence": "t dieser Geschwindigkeit einen Linksbogen. 10 DB Regio AG Innerhalb dieses Bogens mit dem Radius 407 m entgleiste in km 97,676 gegen 12:16 Uhr der Zug mit allen Fahrzeugen. Aufgrund der vorhandenen Trassierung mit maximaler Ausnutzung des zulässi"
+        },
+        {
+          "surface": "km 97,676",
+          "char_start": 92930,
+          "char_end": 92939,
+          "heading": "3.2.1 Hergangsbeschreibung",
+          "page": 37,
+          "evidence": "hwellen mit Schienenauflager / Sicken sind in der folgenden Abbildung dargestellt. Abbildung 12: Spannbetonschwellen in km 97,676 Spannbetonschwellen, die zur Bogenaußenseite verschoben waren, befanden sich im Bereich mit der Bezeichnung I. Die Span"
+        },
+        {
+          "surface": "97,676",
+          "char_start": 92933,
+          "char_end": 92939,
+          "heading": "3.2.1 Hergangsbeschreibung",
+          "page": 37,
+          "evidence": "llen mit Schienenauflager / Sicken sind in der folgenden Abbildung dargestellt. Abbildung 12: Spannbetonschwellen in km 97,676 Spannbetonschwellen, die zur Bogenaußenseite verschoben waren, befanden sich im Bereich mit der Bezeichnung I. Die Span"
+        },
+        {
+          "surface": "km 97,676",
+          "char_start": 103028,
+          "char_end": 103037,
+          "heading": "4.1.3 Untersuchung der betrieblichen Abläufe des EVU",
+          "page": 64,
+          "evidence": "cht. Die Zugzusammensetzung wurde in Garmisch -Partenkirchen nicht verändert. Der letzte Zug, der die Ereignisstelle in km 97,676 vor der Entgleisung gegen 12:04 Uhr passierte, war der Personenzug RB -D 59449 aus München Hbf. Somit befuhr dieselbe Z"
+        },
+        {
+          "surface": "97,676",
+          "char_start": 103031,
+          "char_end": 103037,
+          "heading": "4.1.3 Untersuchung der betrieblichen Abläufe des EVU",
+          "page": 64,
+          "evidence": ". Die Zugzusammensetzung wurde in Garmisch -Partenkirchen nicht verändert. Der letzte Zug, der die Ereignisstelle in km 97,676 vor der Entgleisung gegen 12:04 Uhr passierte, war der Personenzug RB -D 59449 aus München Hbf. Somit befuhr dieselbe Z"
+        },
+        {
+          "surface": "km 97,676",
+          "char_start": 117724,
+          "char_end": 117733,
+          "heading": "Zugfahrt RB -D 59449 (München Hbf -Garmisch -Partenkirchen)",
+          "page": 66,
+          "evidence": "tung der elektronischen Fahrtenregistrierung (EFR) für diese Zugfahrt ergab, dass der Zug die spätere Ereignisstelle in km 97,676 gegen 12:03 Uhr mit einer Geschwindigkeit von ca. 95 km/h befuhr. Zu diesem Zeitpunkt befand sich neben dem Tf eine wei"
+        },
+        {
+          "surface": "97,676",
+          "char_start": 117727,
+          "char_end": 117733,
+          "heading": "Zugfahrt RB -D 59449 (München Hbf -Garmisch -Partenkirchen)",
+          "page": 66,
+          "evidence": "g der elektronischen Fahrtenregistrierung (EFR) für diese Zugfahrt ergab, dass der Zug die spätere Ereignisstelle in km 97,676 gegen 12:03 Uhr mit einer Geschwindigkeit von ca. 95 km/h befuhr. Zu diesem Zeitpunkt befand sich neben dem Tf eine wei"
+        },
+        {
+          "surface": "km 97,676",
+          "char_start": 122504,
+          "char_end": 122513,
+          "heading": "4.2.2.1 Trassierung und Gleisgeometrie",
+          "page": 74,
+          "evidence": "sta Ʃ . Dieser wurde von der selben BR gezogen, die später am Ereignis beteiligt war. Im Bereich der Ereignisstelle in km 97,676 wurden keine relevanten Auffälligkeiten bei der Gleislage dokumen Ɵ ert. Auch die vorangegangenen Messungen der Jahre 2"
+        },
+        {
+          "surface": "97,676",
+          "char_start": 122507,
+          "char_end": 122513,
+          "heading": "4.2.2.1 Trassierung und Gleisgeometrie",
+          "page": 74,
+          "evidence": "a Ʃ . Dieser wurde von der selben BR gezogen, die später am Ereignis beteiligt war. Im Bereich der Ereignisstelle in km 97,676 wurden keine relevanten Auffälligkeiten bei der Gleislage dokumen Ɵ ert. Auch die vorangegangenen Messungen der Jahre 2"
+        }
+      ]
+    },
+    {
+      "name": "Burgrain",
+      "surfaces": [
+        "Burgrain"
+      ],
+      "category": "settlement",
+      "relation": "site",
+      "relation_detail": "location of derailment curve",
+      "confidence": 0.95,
+      "mentions": [
+        {
+          "surface": "Burgrain",
+          "char_start": 91109,
+          "char_end": 91117,
+          "heading": "3.2.1 Hergangsbeschreibung",
+          "page": 36,
+          "evidence": "rn Fahrt erreichte der Zug die im Streckenabschni Ʃ zugelassene Geschwindigkeit von 100 km/h. In Höhe des Gemeindeteils Burgrain befuhr der Zug nahezu mit dieser Geschwindigkeit einen Linksbogen. 10 DB Regio AG Innerhalb dieses Bogens mit dem Radiu"
+        }
+      ]
+    },
+    {
+      "name": "98,5",
+      "surfaces": [
+        "km 98,5",
+        "98,5"
+      ],
+      "category": "kilometre post",
+      "relation": "route_point",
+      "relation_detail": "train acceleration position",
+      "confidence": 0.9,
+      "mentions": [
+        {
+          "surface": "km 98,5",
+          "char_start": 37393,
+          "char_end": 37400,
+          "heading": "Zugentgleisung, 03.06.2022, Bf Garmisch -Partenkirchen -Bf Farchant",
+          "page": 69,
+          "evidence": "7: Weg -Geschwindigkeitsdiagramm RB -D 59458 Aus dem vorstehenden Diagramm ist ersichtlich, dass der Tf den Zug bis ca. km 98,5 auf eine Geschwindigkeit von 100 km/h beschleunigte. Die erlaubte Höchstgeschwindigkeit von 100 km/h in diesem Strecken"
+        },
+        {
+          "surface": "98,5",
+          "char_start": 37396,
+          "char_end": 37400,
+          "heading": "Zugentgleisung, 03.06.2022, Bf Garmisch -Partenkirchen -Bf Farchant",
+          "page": 69,
+          "evidence": "Weg -Geschwindigkeitsdiagramm RB -D 59458 Aus dem vorstehenden Diagramm ist ersichtlich, dass der Tf den Zug bis ca. km 98,5 auf eine Geschwindigkeit von 100 km/h beschleunigte. Die erlaubte Höchstgeschwindigkeit von 100 km/h in diesem Strecken"
+        },
+        {
+          "surface": "km 98,5",
+          "char_start": 37635,
+          "char_end": 37642,
+          "heading": "Zugentgleisung, 03.06.2022, Bf Garmisch -Partenkirchen -Bf Farchant",
+          "page": 69,
+          "evidence": "eckenabschni Ʃ wurde somit eingehalten. Die kurzzei Ɵ gen Spitzen auf 101 km/h lagen innerhalb der Messtoleranz. Ab dem km 98,5 blieb die Geschwindigkeit gleich bzw. fi el wieder leicht ab. Im Zusammenhang mit der Streckentopographie spricht dies"
+        },
+        {
+          "surface": "98,5",
+          "char_start": 37638,
+          "char_end": 37642,
+          "heading": "Zugentgleisung, 03.06.2022, Bf Garmisch -Partenkirchen -Bf Farchant",
+          "page": 69,
+          "evidence": "enabschni Ʃ wurde somit eingehalten. Die kurzzei Ɵ gen Spitzen auf 101 km/h lagen innerhalb der Messtoleranz. Ab dem km 98,5 blieb die Geschwindigkeit gleich bzw. fi el wieder leicht ab. Im Zusammenhang mit der Streckentopographie spricht dies"
+        }
+      ]
+    },
+    {
+      "name": "97,5",
+      "surfaces": [
+        "km 97,5",
+        "97,5"
+      ],
+      "category": "kilometre post",
+      "relation": "site",
+      "relation_detail": "emergency brake drop location",
+      "confidence": 0.85,
+      "mentions": [
+        {
+          "surface": "km 97,5",
+          "char_start": 38325,
+          "char_end": 38332,
+          "heading": "Zugentgleisung, 03.06.2022, Bf Garmisch -Partenkirchen -Bf Farchant",
+          "page": 69,
+          "evidence": "tpunkt zu einer Entgleisung des führenden Stwg gekommen war. Bei einer registrierten Geschwindigkeit von 36 km/h ist in km 97,5 ein En ƞ all der Spur 'L' verzeichnet. Dies bedeutet, dass der Druck in der Hauptlu Ō leitung zu diesem Zeitpunkt auf e"
+        },
+        {
+          "surface": "97,5",
+          "char_start": 38328,
+          "char_end": 38332,
+          "heading": "Zugentgleisung, 03.06.2022, Bf Garmisch -Partenkirchen -Bf Farchant",
+          "page": 69,
+          "evidence": "nkt zu einer Entgleisung des führenden Stwg gekommen war. Bei einer registrierten Geschwindigkeit von 36 km/h ist in km 97,5 ein En ƞ all der Spur 'L' verzeichnet. Dies bedeutet, dass der Druck in der Hauptlu Ō leitung zu diesem Zeitpunkt auf e"
+        }
+      ]
+    }
+  ]
+}

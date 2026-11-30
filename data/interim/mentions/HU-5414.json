@@ -1,0 +1,659 @@
+{
+  "doc_id": "HU-5414",
+  "model_version": "gemini-3.7-flash",
+  "entities": [
+    {
+      "name": "Abony",
+      "surfaces": [
+        "Abony"
+      ],
+      "category": "station",
+      "relation": "site",
+      "relation_detail": "occurrence site",
+      "confidence": 1.0,
+      "mentions": [
+        {
+          "surface": "Abony",
+          "char_start": 923,
+          "char_end": 928,
+          "heading": "AZ ESET ÖSSZEFOGLALÁSA",
+          "page": 5,
+          "evidence": "vasúti esemény. Az eset jellege, 1 = egyéb. Az eset időpontja, 1 = 2017. augusztus 3. 12 óra25 perc. Az eset helye, 1 = Abony állomás. Vasúti rendszer típusa, 1 = országos. Mozgás típusa, 1 = távolsági/személyszállító vonat. Az eset kapcsán elhu"
+        },
+        {
+          "surface": "Abony",
+          "char_start": 1409,
+          "char_end": 1414,
+          "heading": "1.1 Az esemény leírása",
+          "page": 8,
+          "evidence": "nem történt. Vizsgálat jogi alapja, 1 = 2004/49/EK 19. cikk (2) a. ## 1.1 Az esemény leírása 2017. augusztus 03-án, Abony állomáson a IV. vágány feloszlatott tehervonattal, a II. vágány szolgálatképtelen gépmenettel volt elfoglalva."
+        },
+        {
+          "surface": "Abony",
+          "char_start": 4139,
+          "char_end": 4144,
+          "heading": "1.4.3 A vasúti pálya",
+          "page": 10,
+          "evidence": "ottkő. Aljak:, 1 = betonalj. Sínek:, 1 = 54 kg/fm. Illesztések:, 1 = hézag nélküli. Megengedett sebesség:, 1 = 120 km/h Abony állomáson a vasúti pálya 54-es rendszerű, hézagnélküli felépítmény, mely zúzottkő ágyazatba van fektetve. Az 1. és a 3."
+        },
+        {
+          "surface": "Abony",
+          "char_start": 5661,
+          "char_end": 5666,
+          "heading": "1.7 Forgalmi körülmények",
+          "page": 14,
+          "evidence": ".1 A vonat járművei A vonat járműveivel nem függ össze az esemény. ## 1.7 Forgalmi körülmények Az esemény időpontjában Abony állomás 2., 3., és 4. sz. vágányai foglaltak voltak. Az állomási vágányok foglaltsága az alábbiak szerint alak"
+        },
+        {
+          "surface": "Abony",
+          "char_start": 11063,
+          "char_end": 11068,
+          "heading": "1.12.1 A mozdonyvezető",
+          "page": 18,
+          "evidence": ", - d.) vonat vágányútjának beállításakor, ## 1.12.1 A mozdonyvezető A 2017. augusztus 03-án 14 óra 36 perckor Abony állomás páratlan végén, a váltó körzetben az 560-1 sz. vonat mozdonyának vezetőállásán történt meghallgatá"
+        },
+        {
+          "surface": "Abony",
+          "char_start": 11304,
+          "char_end": 11309,
+          "heading": "1.12.1 A mozdonyvezető",
+          "page": 18,
+          "evidence": "gatása során a mozdonyvezető elmondta, hogy: -  Szolnok állomásról menetrend szerint indult a vonattal, majd Abony állomás továbbhaladást tiltó 'C' bejárati jelzője előtt megállította a vonatot. -  Kb. 2-3 perc állás után látta, hog"
+        },
+        {
+          "surface": "Abony",
+          "char_start": 11983,
+          "char_end": 11988,
+          "heading": "1.12.1 A mozdonyvezető",
+          "page": 18,
+          "evidence": "natot. -  Telefonszám hiányában a váltókörzetben található utasítást adó térhangos berendezésen felvette a kapcsolatot Abony állomás forgalmi szolgálattevőjével. ## 2.1 Az 560-1 sz. vonat közlekedése Az eset napján a Nyíregyháza - Budapest-Nyu"
+        },
+        {
+          "surface": "Abony",
+          "char_start": 12274,
+          "char_end": 12279,
+          "heading": "2.1 Az 560-1 sz. vonat közlekedése",
+          "page": 21,
+          "evidence": "MFB adatai szerint a menetrendjének megfelelően, 12 óra 22 perc 09 másodperckor indult Szolnok állomásról. Abony állomás 'C' jelű bejárati jelzőjéhez érkezve a jelzőn a tovább haladást megtiltó (vörös) jelzés volt. A vonat a jelző e"
+        },
+        {
+          "surface": "Abony",
+          "char_start": 13451,
+          "char_end": 13456,
+          "heading": "2.1.1 Az esemény előtti történések",
+          "page": 21,
+          "evidence": "apcsolatosan: - -12 óra 01 perckor engedélyt kért Szolnok állomás forgalmi szolgálattevője a 14799 sz. gépmenet részére Abony állomás forgalmi szolgálattevőjétől, aki az engedélyt megadta. - -12 óra 10 perckor engedélyt kért Abony állomás forgal"
+        },
+        {
+          "surface": "Abony",
+          "char_start": 13556,
+          "char_end": 13561,
+          "heading": "2.1.1 Az esemény előtti történések",
+          "page": 21,
+          "evidence": "pmenet részére Abony állomás forgalmi szolgálattevőjétől, aki az engedélyt megadta. - -12 óra 10 perckor engedélyt kért Abony állomás forgalmi szolgálattevője Cegléd állomás forgalmi szolgálattevőjétől a 14799 sz. gépmenet részére, mert"
+        },
+        {
+          "surface": "Abony",
+          "char_start": 14029,
+          "char_end": 14034,
+          "heading": "2.1.1 Az esemény előtti történések",
+          "page": 22,
+          "evidence": "et. - -12 óra 20 perckor Szolnok állomás az 560-1 és a 41188-1 sz. vonatok részére egyszerre engedélyt kér Abony állomástól. - -A Szolnok állomás felé adott engedély után Abony állomás forgalmi szolgálattevője közölte Cegléd állomás"
+        },
+        {
+          "surface": "Abony",
+          "char_start": 14093,
+          "char_end": 14098,
+          "heading": "2.1.1 Az esemény előtti történések",
+          "page": 22,
+          "evidence": "41188-1 sz. vonatok részére egyszerre engedélyt kér Abony állomástól. - -A Szolnok állomás felé adott engedély után Abony állomás forgalmi szolgálattevője közölte Cegléd állomás forgalmi szolgálattevőjével, hogy a 14799 sz. gépmenet. nem köz"
+        },
+        {
+          "surface": "Abony",
+          "char_start": 14688,
+          "char_end": 14693,
+          "heading": "2.1.1 Az esemény előtti történések",
+          "page": 22,
+          "evidence": "ladást engedélyező jelzés, külső beavatkozás nélkül, 'Megállj!'-állásba került ('visszaesett'). - -12 óra 25 perckor Abony állomás forgalmi szolgálattevője engedélyt kért Szolnok állomás forgalmi szolgálattevőjétől a 614 sz. és a 6244"
+        },
+        {
+          "surface": "Abony",
+          "char_start": 19105,
+          "char_end": 19110,
+          "heading": "2.1.3 Az eseményt követő történések",
+          "page": 23,
+          "evidence": "vezetővel folytatott beszélgetés folyamán értesült. - -A vonat utasait értesítették, hogy saját felelősségre bemehetnek Abony állomásra, ahonnan vonatpótló autóbusz fogja őket tovább szállítani. A vezető jegyvizsgáló elmondása szerint kb."
+        },
+        {
+          "surface": "Abony",
+          "char_start": 20317,
+          "char_end": 20322,
+          "heading": "2.2 Az esemény okozati összefüggéseinek elemzése",
+          "page": 24,
+          "evidence": "adott napon szolgálatában rendkívüli esemény nem történt, egészen a szolgálatképtelenséget jelentő mozdony megállásáig. Abony állomás fekvésének köszönhetően a forgalmi szolgálattevők forgalomszervezési feladatot ritkán látnak el. Legink"
+        },
+        {
+          "surface": "Abony",
+          "char_start": 20611,
+          "char_end": 20616,
+          "heading": "2.2 Az esemény okozati összefüggéseinek elemzése",
+          "page": 24,
+          "evidence": "szolgálattevői döntik el, hogy a vonatok milyen sorrendben közlekednek, mi az, amit indítanak és mi az, amit fogadnak. Abony állomás forgalmi szolgálattevőjének ennek megfelelően kell a forgalmat lebonyolítania. 2017. augusztus 03-án a mele"
+        }
+      ]
+    },
+    {
+      "name": "'C' bejárati jelző",
+      "surfaces": [
+        "'C' bejárati jelző",
+        "'C' jelű bejárati jelző",
+        "'C' jelző"
+      ],
+      "category": "signal",
+      "relation": "site",
+      "relation_detail": "calling aspect displayed",
+      "confidence": 1.0,
+      "mentions": [
+        {
+          "surface": "'C' bejárati jelző",
+          "char_start": 16938,
+          "char_end": 16956,
+          "heading": "2.1.1 Az esemény előtti történések",
+          "page": 22,
+          "evidence": "a harmadik vágányon, ekkor már csak az első vágány volt szabad az állomáson. - -Az 560-1 sz. vonat 12 óra 31 perckor a 'C' bejárati jelző előtt megállt. ## 2.1.2 Az esemény lefolyása - -A forgalmi szolgálattevő, a 614 sz. vonat 12 óra 29 perces"
+        }
+      ]
+    },
+    {
+      "name": "1. sz. váltó",
+      "surfaces": [
+        "1. sz. váltó",
+        "1. számú kitérő",
+        "1. sz. kitérő"
+      ],
+      "category": "switch",
+      "relation": "site",
+      "relation_detail": "traversed switch without end position",
+      "confidence": 1.0,
+      "mentions": [
+        {
+          "surface": "1. sz. váltó",
+          "char_start": 3317,
+          "char_end": 3331,
+          "heading": "1.3 A baleseti helyszín",
+          "page": 9,
+          "evidence": "nyel kapcsolatos kezelést nem végeztek az esemény követően. A forgalmi irodában lévő kezelőberendezésen az 1. sz. váltó kitérő irányú visszajelentő szárcsíkja sötét volt, bár a vonat rajta állt az 1. sz. váltó kitérő irányá"
+        },
+        {
+          "surface": "1. sz. váltó",
+          "char_start": 3421,
+          "char_end": 3435,
+          "heading": "1.3 A baleseti helyszín",
+          "page": 9,
+          "evidence": "rendezésen az 1. sz. váltó kitérő irányú visszajelentő szárcsíkja sötét volt, bár a vonat rajta állt az 1. sz. váltó kitérő irányán. A biztosítóberendezésen a számlálóval ellátott nyomógombokhoz tartozó számlálók állása megegye"
+        },
+        {
+          "surface": "1. számú kitérő",
+          "char_start": 11434,
+          "char_end": 11449,
+          "heading": "1.12.1 A mozdonyvezető",
+          "page": 18,
+          "evidence": "omás továbbhaladást tiltó 'C' bejárati jelzője előtt megállította a vonatot. -  Kb. 2-3 perc állás után látta, hogy az 1. számú kitérő átáll egyenes állásból kitérő állásba, majd megjelent a 'Hívójelzés' a 'C' bejárati jelzőn. Az 1. sz. váltó"
+        },
+        {
+          "surface": "1. sz. váltó",
+          "char_start": 11555,
+          "char_end": 11569,
+          "heading": "1.12.1 A mozdonyvezető",
+          "page": 18,
+          "evidence": ". számú kitérő átáll egyenes állásból kitérő állásba, majd megjelent a 'Hívójelzés' a 'C' bejárati jelzőn. Az 1. sz. váltó átállítása és a 'Hívójelzés' megjelenése között kb. 15-20 másodperc telt el. -  Más váltónak a mozgását nem látta. - "
+        },
+        {
+          "surface": "1. sz. váltó",
+          "char_start": 12512,
+          "char_end": 12526,
+          "heading": "2.1 Az 560-1 sz. vonat közlekedése",
+          "page": 21,
+          "evidence": "jelző előtt megállt 12 óra 31 perc 56 másodperckor. A mozdonyvezető kb. 2 perc várakozás után látta, hogy az 1. sz. váltó egyenes irányból kitérő irányba átáll, és ezt követően kb. 20 másodperc elteltével a 'Hívójelzés' is megj"
+        },
+        {
+          "surface": "1. sz. váltó",
+          "char_start": 16041,
+          "char_end": 16055,
+          "heading": "2.1.1 Az esemény előtti történések",
+          "page": 22,
+          "evidence": ". Ezt követően a 3. sz. váltót kezelte, azonban annak kezelése sikertelen volt a biztosítóberendezési függőségek (1. sz. váltó végállásának hiánya) miatt. A 3. sz. váltó kezelése után közvetlenül megszólalt a zavarra figyelmeztető hangj"
+        },
+        {
+          "surface": "1. sz. váltó",
+          "char_start": 18029,
+          "char_end": 18041,
+          "heading": "2.1.2 Az esemény lefolyása",
+          "page": 23,
+          "evidence": "natot megindította (12 óra 34 perc 28 másodperc) és behaladt a váltókörzetbe kb. 13-14 km/h-s sebességgel. A mozdony az 1. sz. váltó nem tökéletesen simuló csúcssínét megütötte, és kitérő irányban ráhaladt a váltóra. A mozdonyvezető észrevette, hogy a"
+        },
+        {
+          "surface": "1. sz. váltó",
+          "char_start": 18334,
+          "char_end": 18346,
+          "heading": "2.1.2 Az esemény lefolyása",
+          "page": 23,
+          "evidence": "áll, ezért még a 3. sz. váltó előtt megállította a vonatot. 9. ábra: az 560-1 sz. vonat által okozott sérülés az 1. sz. váltó végállás nélküli csúcssínjén ## 2.1.3 Az eseményt követő történések - -Az 560-1 sz. vonat mozdonyvezetője a hely"
+        },
+        {
+          "surface": "1. sz. váltó",
+          "char_start": 18854,
+          "char_end": 18866,
+          "heading": "2.1.3 Az eseményt követő történések",
+          "page": 23,
+          "evidence": "ta bejelenteni. A forgalmi szolgálattevő a mozdonyvezetőtől értesült az eseményről, mert a berendezés hibája miatt (az 1. sz. váltó visszajelentésének foglalt izzója hiányzott) a vonat tényleges helyzetéről nem volt információja, arról csak a mozdonyv"
+        },
+        {
+          "surface": "1. sz. váltó",
+          "char_start": 19459,
+          "char_end": 19473,
+          "heading": "2.1.3 Az eseményt követő történések",
+          "page": 23,
+          "evidence": "- -A baleset után a forgalmi szolgálattevő a berendezés visszajelentő fényeinek hibája miatt nem láthatta, hogy az 1. sz. váltó kitérő irányban áll (végállás nélkül) és foglalt, ezért megpróbált a III. vágányon álló 6244. sz. vonat"
+        },
+        {
+          "surface": "1. sz. váltó",
+          "char_start": 19755,
+          "char_end": 19767,
+          "heading": "2.1.3 Az eseményt követő történések",
+          "page": 23,
+          "evidence": "ngfelvételen is halható, amint a diszpécsernek és az 560-1 sz. vonat mozdonyvezetőjének is mondja), ami nem sikerült az 1. sz. váltó kitérő irányú állása, illetve a végállás hiánya miatt. Az 560-1 sz. vonat jelentősen érintette a kijárati vágányút űrsz"
+        },
+        {
+          "surface": "1. sz. váltó",
+          "char_start": 20008,
+          "char_end": 20020,
+          "heading": "2.1.3 Az eseményt követő történések",
+          "page": 23,
+          "evidence": "lvényét, ugyanis majdnem egy teljes mozdony hosszával meghaladta a biztonsági határjelzőt. 10. ábra: a végállás nélküli 1. sz. váltó állása a baleset idején ## 2.2 Az esemény okozati összefüggéseinek elemzése A forgalmi szolgálattevő a szükséges vizsg"
+        },
+        {
+          "surface": "1. sz. váltó",
+          "char_start": 23985,
+          "char_end": 23999,
+          "heading": "2.2 Az esemény okozati összefüggéseinek elemzése",
+          "page": 24,
+          "evidence": "okozta a 3. sz. váltó kitérő irányba történő állításának sikertelenségét is. A Vb megítélése szerint az 1. sz. váltó egyenes állásba történő visszaállítása, majd ismételt kitérő állásba történő vezérlése esetén a váltó már végállásba ke"
+        },
+        {
+          "surface": "1. sz. váltó",
+          "char_start": 24608,
+          "char_end": 24620,
+          "heading": "2.2 Az esemény okozati összefüggéseinek elemzése",
+          "page": 25,
+          "evidence": "hanem folyamatosan a 3. sz. váltó meghibásodására hivatkozott. A Vb a helyszíni szemle során megállapította, hogy az 1. sz. váltó végállásának hiányát visszajelentő villogó fehér fény megfelelően működött (a próba során a váltóról letolt a szere"
+        },
+        {
+          "surface": "1. sz. váltó",
+          "char_start": 24897,
+          "char_end": 24911,
+          "heading": "2.2 Az esemény okozati összefüggéseinek elemzése",
+          "page": 25,
+          "evidence": "or minden beavatkozás nélkül villogni kezdett a végállás hiányát jelző fény). Tévedésében megerősítette, hogy az 1. sz. váltó működési zavarára utaló hangjelzés, a biztosítóberendezésen közvetlenül a 3. sz. váltó kezelésének megkísérlésekor"
+        },
+        {
+          "surface": "1. sz. váltó",
+          "char_start": 25704,
+          "char_end": 25718,
+          "heading": "2.2 Az esemény okozati összefüggéseinek elemzése",
+          "page": 25,
+          "evidence": "lőző tervezeten változtat: mégis a 6297 sz. vonat után közlekedteti le az 560-1 sz. vonatot az I. vágányon. Az 1. sz. váltó végállásának hiánya miatt, azonban az I. sz. vágányra sem sikerült vágányutat állítania. A vágányút beállítás sike"
+        }
+      ]
+    },
+    {
+      "name": "3. sz. váltó",
+      "surfaces": [
+        "3. sz. váltó"
+      ],
+      "category": "switch",
+      "relation": "site",
+      "relation_detail": "train stopped before switch",
+      "confidence": 1.0,
+      "mentions": [
+        {
+          "surface": "3. sz. váltó",
+          "char_start": 2809,
+          "char_end": 2821,
+          "heading": "1.1 Az esemény leírása",
+          "page": 8,
+          "evidence": "i a 'C' jelű bejárati jelzőre. A 'Hívójelzés' -sel bejáró 560-1 sz. vonat, a részére helytelenül, egyenes irányban álló 3. sz. váltó előtt megállt. ## 1.3 A baleseti helyszín A baleset helyszínén a Vb kiérkezéséig minden változatlan maradt a vonat a v"
+        },
+        {
+          "surface": "3. sz. váltó",
+          "char_start": 2988,
+          "char_end": 3000,
+          "heading": "1.3 A baleseti helyszín",
+          "page": 9,
+          "evidence": "aleset helyszínén a Vb kiérkezéséig minden változatlan maradt a vonat a váltókörzetben az 1. sz. váltón állva, de még a 3. sz. váltó előtt a megállás utáni helyén maradt. A helyszín biztosítására nem volt szükség. 3. ábra: a helytelen állásban álló 3."
+        },
+        {
+          "surface": "3. sz. váltó",
+          "char_start": 3117,
+          "char_end": 3129,
+          "heading": "1.3 A baleseti helyszín",
+          "page": 9,
+          "evidence": "ltó előtt a megállás utáni helyén maradt. A helyszín biztosítására nem volt szükség. 3. ábra: a helytelen állásban álló 3. sz. váltó előtt megállt IC 560 sz. vonat A biztosítóberendezésen az eseménnyel kapcsolatos kezelést nem végeztek az esem"
+        },
+        {
+          "surface": "3. sz. váltó",
+          "char_start": 6364,
+          "char_end": 6376,
+          "heading": "1.7 Forgalmi körülmények",
+          "page": 15,
+          "evidence": ". vágányon megállt a 6244 sz. vonat. -  12 óra 36 perckor az 560-1 sz. vonat megállt a részére helytelen irányban álló 3. sz. váltó előtt. ## Váltók egyéni állítása: Kezelendő nyomógombok: az állítani kívánt váltó egyéni nyomógombja és a 'Közös állít"
+        },
+        {
+          "surface": "3. sz. váltó",
+          "char_start": 11791,
+          "char_end": 11803,
+          "heading": "1.12.1 A mozdonyvezető",
+          "page": 18,
+          "evidence": "sát nem látta. -  A 'Hívójelzés' megjelenése után elindította a vonatot, és behaladás közben észlelte, hogy a 3. sz. váltó egyenes irányban áll, ezért a váltó előtt megállította a vonatot. -  Telefonszám hiányában a váltókörzetben található"
+        },
+        {
+          "surface": "3. sz. váltó",
+          "char_start": 13043,
+          "char_end": 13057,
+          "heading": "2.1 Az 560-1 sz. vonat közlekedése",
+          "page": 21,
+          "evidence": "a menetíró regisztrumából készült táblázatot), majd az általa gyök felől megközelített és részére helytelenül álló 3. sz. váltó előtt megállt 12 óra 35 perc 39 másodperckor. 7. sz. ábra Az IC560-1 sz. vonat sebesség görbéje ## 2.1.1 Az ese"
+        },
+        {
+          "surface": "3. sz. váltó",
+          "char_start": 16091,
+          "char_end": 16105,
+          "heading": "2.1.1 Az esemény előtti történések",
+          "page": 22,
+          "evidence": "ban annak kezelése sikertelen volt a biztosítóberendezési függőségek (1. sz. váltó végállásának hiánya) miatt. A 3. sz. váltó kezelése után közvetlenül megszólalt a zavarra figyelmeztető hangjelzés. A forgalmi szolgálattevő e hangjelzést -"
+        },
+        {
+          "surface": "3. sz. váltó",
+          "char_start": 18162,
+          "char_end": 18175,
+          "heading": "2.1.2 Az esemény lefolyása",
+          "page": 23,
+          "evidence": "nem tökéletesen simuló csúcssínét megütötte, és kitérő irányban ráhaladt a váltóra. A mozdonyvezető észrevette, hogy a 3. sz. váltó az ő részére helytelen állásban áll, ezért még a 3. sz. váltó előtt megállította a vonatot. 9. ábra: az 56"
+        },
+        {
+          "surface": "3. sz. váltó",
+          "char_start": 18235,
+          "char_end": 18249,
+          "heading": "2.1.2 Az esemény lefolyása",
+          "page": 23,
+          "evidence": "a váltóra. A mozdonyvezető észrevette, hogy a 3. sz. váltó az ő részére helytelen állásban áll, ezért még a 3. sz. váltó előtt megállította a vonatot. 9. ábra: az 560-1 sz. vonat által okozott sérülés az 1. sz. váltó végállás nélküli csúcs"
+        },
+        {
+          "surface": "3. sz. váltó",
+          "char_start": 18697,
+          "char_end": 18711,
+          "heading": "2.1.3 Az eseményt követő történések",
+          "page": 23,
+          "evidence": "kapcsolatot a forgalmi szolgálattevővel, aki a biztosítóberendezési diszpécserrel beszélt telefonon, mert a 3. sz. váltó meghibásodását kívánta bejelenteni. A forgalmi szolgálattevő a mozdonyvezetőtől értesült az eseményről, mert a beren"
+        },
+        {
+          "surface": "3. sz. váltó",
+          "char_start": 23442,
+          "char_end": 23454,
+          "heading": "2.2 Az esemény okozati összefüggéseinek elemzése",
+          "page": 24,
+          "evidence": ". sz. és a 3. sz váltókat egyenesből kitérő irányba, majd vágányutas beállítással is, de sem az 1. sz., sem a 3. sz. váltó nem állt át, így a vágányút beállítása sikertelen lett. Ekkor újabb gond súlyosbította tovább a forgalmi szolgálattevő"
+        },
+        {
+          "surface": "3. sz. váltó",
+          "char_start": 23877,
+          "char_end": 23891,
+          "heading": "2.2 Az esemény okozati összefüggéseinek elemzése",
+          "page": 24,
+          "evidence": "te a vágányútbeállítást, mert az 1. sz. váltónak ekkor már nem volt végállása, és e végállás hiánya okozta a 3. sz. váltó kitérő irányba történő állításának sikertelenségét is. A Vb megítélése szerint az 1. sz. váltó egyenes áll"
+        },
+        {
+          "surface": "3. sz. váltó",
+          "char_start": 24509,
+          "char_end": 24521,
+          "heading": "2.2 Az esemény okozati összefüggéseinek elemzése",
+          "page": 25,
+          "evidence": "tható, hogy a forgalmi szolgálattevő nem ismerte fel, hogy az 1. sz. váltóval van probléma, hanem folyamatosan a 3. sz. váltó meghibásodására hivatkozott. A Vb a helyszíni szemle során megállapította, hogy az 1. sz. váltó végállásának hiányát"
+        },
+        {
+          "surface": "3. sz. váltó",
+          "char_start": 24991,
+          "char_end": 25003,
+          "heading": "2.2 Az esemény okozati összefüggéseinek elemzése",
+          "page": 25,
+          "evidence": "megerősítette, hogy az 1. sz. váltó működési zavarára utaló hangjelzés, a biztosítóberendezésen közvetlenül a 3. sz. váltó kezelésének megkísérlésekor jelentkezett, valamint az, hogy a vörös sáv alatti visszajelentő izzó hiányzott, ezért a vo"
+        }
+      ]
+    },
+    {
+      "name": "I. vágány",
+      "surfaces": [
+        "I. vágány",
+        "első vágány",
+        "1. vágány",
+        "I. sz. vágány"
+      ],
+      "category": "track",
+      "relation": "site",
+      "relation_detail": "track train was routed to",
+      "confidence": 0.95,
+      "mentions": [
+        {
+          "surface": "első vágány",
+          "char_start": 16858,
+          "char_end": 16869,
+          "heading": "2.1.1 Az esemény előtti történések",
+          "page": 22,
+          "evidence": "bejárati vágányút lett kezelve és a vonat 12 óra 33 perc 57 másodperckor megállt a harmadik vágányon, ekkor már csak az első vágány volt szabad az állomáson. - -Az 560-1 sz. vonat 12 óra 31 perckor a 'C' bejárati jelző előtt megállt. ## 2.1.2 Az esem"
+        }
+      ]
+    },
+    {
+      "name": "II. vágány",
+      "surfaces": [
+        "II. vágány",
+        "2. bal átmenő fővágány",
+        "2. sz. vágány",
+        "II. sz. átmenő fővágány",
+        "II. átmenő fővágány"
+      ],
+      "category": "track",
+      "relation": "site",
+      "relation_detail": "occupied by disabled engine",
+      "confidence": 0.95,
+      "mentions": [
+        {
+          "surface": "II. vágány",
+          "char_start": 1476,
+          "char_end": 1486,
+          "heading": "1.1 Az esemény leírása",
+          "page": 8,
+          "evidence": "## 1.1 Az esemény leírása 2017. augusztus 03-án, Abony állomáson a IV. vágány feloszlatott tehervonattal, a II. vágány szolgálatképtelen gépmenettel volt elfoglalva. Az így kialakult állomási átbocsátó képesség csökkenés miatt a forga"
+        },
+        {
+          "surface": "II. vágány",
+          "char_start": 3749,
+          "char_end": 3759,
+          "heading": "1.4.2 Állomási adatok",
+          "page": 10,
+          "evidence": "ényben az ólomzárak épek voltak ## 1.4.2 Állomási adatok Az állomás négy vonatfogadó fővágánnyal rendelkezik, ebből a II. vágány a bal átmenő fővágány, a III. vágány pedig a jobb átmenő fővágány. Valamennyi vonatfogadó fővágány mellett utasperon ta"
+        },
+        {
+          "surface": "II. vágány",
+          "char_start": 21894,
+          "char_end": 21904,
+          "heading": "2.2 Az esemény okozati összefüggéseinek elemzése",
+          "page": 24,
+          "evidence": "kisebb gyakorlata volt, és ebből adódóan stressz alakult ki a forgalmi szolgálattevőnél. A forgalmi szolgálattevő a II. vágány foglaltsága miatt, az eredeti tervét megváltoztatva, az I. vágányon tervezte leközlekedtetni a páratlan vonatokat. A 62"
+        }
+      ]
+    },
+    {
+      "name": "III. vágány",
+      "surfaces": [
+        "III. vágány",
+        "3. jobb átmenő fővágány",
+        "3. vágány",
+        "3. sz. vágány",
+        "harmadik vágány"
+      ],
+      "category": "track",
+      "relation": "site",
+      "relation_detail": "initially planned track",
+      "confidence": 0.95,
+      "mentions": [
+        {
+          "surface": "III. vágány",
+          "char_start": 3785,
+          "char_end": 3796,
+          "heading": "1.4.2 Állomási adatok",
+          "page": 10,
+          "evidence": "1.4.2 Állomási adatok Az állomás négy vonatfogadó fővágánnyal rendelkezik, ebből a II. vágány a bal átmenő fővágány, a III. vágány pedig a jobb átmenő fővágány. Valamennyi vonatfogadó fővágány mellett utasperon található. 5. sz. ábra: az állomás vágá"
+        }
+      ]
+    },
+    {
+      "name": "IV. vágány",
+      "surfaces": [
+        "IV. vágány",
+        "negyedik vágány",
+        "4. sz. vágány"
+      ],
+      "category": "track",
+      "relation": "site",
+      "relation_detail": "occupied by freight train",
+      "confidence": 0.95,
+      "mentions": [
+        {
+          "surface": "IV. vágány",
+          "char_start": 1430,
+          "char_end": 1441,
+          "heading": "1.1 Az esemény leírása",
+          "page": 8,
+          "evidence": "t jogi alapja, 1 = 2004/49/EK 19. cikk (2) a. ## 1.1 Az esemény leírása 2017. augusztus 03-án, Abony állomáson a IV. vágány feloszlatott tehervonattal, a II. vágány szolgálatképtelen gépmenettel volt elfoglalva. Az így kialakult állomási á"
+        },
+        {
+          "surface": "IV. vágány",
+          "char_start": 22644,
+          "char_end": 22655,
+          "heading": "2.2 Az esemény okozati összefüggéseinek elemzése",
+          "page": 24,
+          "evidence": "lom lebonyolítását: úgy döntött, hogy az 560-1 sz. vonattal a III. vágányon megelőzteti a 6297 sz. vonatot. A II. és IV. vágány foglaltsága által lecsökkent állomási átbocsátó képesség, a vonatok sűrűsége, illetve az előzőleg előfordul"
+        }
+      ]
+    },
+    {
+      "name": "Nyíregyháza",
+      "surfaces": [
+        "Nyíregyháza"
+      ],
+      "category": "station",
+      "relation": "route_point",
+      "relation_detail": "origin of train 560-1",
+      "confidence": 1.0,
+      "mentions": [
+        {
+          "surface": "Nyíregyháza",
+          "char_start": 12082,
+          "char_end": 12093,
+          "heading": "2.1 Az 560-1 sz. vonat közlekedése",
+          "page": 21,
+          "evidence": "lvette a kapcsolatot Abony állomás forgalmi szolgálattevőjével. ## 2.1 Az 560-1 sz. vonat közlekedése Az eset napján a Nyíregyháza - Budapest-Nyugati viszonylaton közlekedő 560-1 sz. vonat az MFB adatai szerint a menetrendjének megfelelően, 12"
+        }
+      ]
+    },
+    {
+      "name": "Budapest-Nyugati",
+      "surfaces": [
+        "Budapest-Nyugati"
+      ],
+      "category": "passenger terminal",
+      "relation": "route_point",
+      "relation_detail": "destination of train 560-1",
+      "confidence": 1.0,
+      "mentions": [
+        {
+          "surface": "Budapest-Nyugati",
+          "char_start": 12096,
+          "char_end": 12112,
+          "heading": "2.1 Az 560-1 sz. vonat közlekedése",
+          "page": 21,
+          "evidence": "olatot Abony állomás forgalmi szolgálattevőjével. ## 2.1 Az 560-1 sz. vonat közlekedése Az eset napján a Nyíregyháza - Budapest-Nyugati viszonylaton közlekedő 560-1 sz. vonat az MFB adatai szerint a menetrendjének megfelelően, 12 óra 22 perc 09"
+        }
+      ]
+    },
+    {
+      "name": "Szolnok",
+      "surfaces": [
+        "Szolnok"
+      ],
+      "category": "station",
+      "relation": "route_point",
+      "relation_detail": "departure station of train 560-1",
+      "confidence": 1.0,
+      "mentions": [
+        {
+          "surface": "Szolnok",
+          "char_start": 11235,
+          "char_end": 11242,
+          "heading": "1.12.1 A mozdonyvezető",
+          "page": 18,
+          "evidence": "az 560-1 sz. vonat mozdonyának vezetőállásán történt meghallgatása során a mozdonyvezető elmondta, hogy: -  Szolnok állomásról menetrend szerint indult a vonattal, majd Abony állomás továbbhaladást tiltó 'C' bejárati jelzője e"
+        },
+        {
+          "surface": "Szolnok",
+          "char_start": 12254,
+          "char_end": 12261,
+          "heading": "2.1 Az 560-1 sz. vonat közlekedése",
+          "page": 21,
+          "evidence": "ő 560-1 sz. vonat az MFB adatai szerint a menetrendjének megfelelően, 12 óra 22 perc 09 másodperckor indult Szolnok állomásról. Abony állomás 'C' jelű bejárati jelzőjéhez érkezve a jelzőn a tovább haladást megtiltó (vörös) jelzés volt."
+        },
+        {
+          "surface": "Szolnok",
+          "char_start": 13381,
+          "char_end": 13388,
+          "heading": "2.1.1 Az esemény előtti történések",
+          "page": 21,
+          "evidence": "alapján az alábbiakat állapította meg a Vb az esemény lefolyásával kapcsolatosan: - -12 óra 01 perckor engedélyt kért Szolnok állomás forgalmi szolgálattevője a 14799 sz. gépmenet részére Abony állomás forgalmi szolgálattevőjétől, aki az engedél"
+        },
+        {
+          "surface": "Szolnok",
+          "char_start": 13938,
+          "char_end": 13945,
+          "heading": "2.1.1 Az esemény előtti történések",
+          "page": 22,
+          "evidence": "básodás miatt megállt és állva maradt az állomáson áthaladtatni tervezett 14799 sz. gépmenet. - -12 óra 20 perckor Szolnok állomás az 560-1 és a 41188-1 sz. vonatok részére egyszerre engedélyt kér Abony állomástól. - -A Szolnok állom"
+        },
+        {
+          "surface": "Szolnok",
+          "char_start": 14052,
+          "char_end": 14059,
+          "heading": "2.1.1 Az esemény előtti történések",
+          "page": 22,
+          "evidence": "ckor Szolnok állomás az 560-1 és a 41188-1 sz. vonatok részére egyszerre engedélyt kér Abony állomástól. - -A Szolnok állomás felé adott engedély után Abony állomás forgalmi szolgálattevője közölte Cegléd állomás forgalmi szolgálattevőjé"
+        },
+        {
+          "surface": "Szolnok",
+          "char_start": 14742,
+          "char_end": 14749,
+          "heading": "2.1.1 Az esemény előtti történések",
+          "page": 22,
+          "evidence": ", 'Megállj!'-állásba került ('visszaesett'). - -12 óra 25 perckor Abony állomás forgalmi szolgálattevője engedélyt kért Szolnok állomás forgalmi szolgálattevőjétől a 614 sz. és a 6244 sz. vonatok részére egyszerre. - -12 óra 27 perckor"
+        },
+        {
+          "surface": "Szolnok",
+          "char_start": 20446,
+          "char_end": 20453,
+          "heading": "2.2 Az esemény okozati összefüggéseinek elemzése",
+          "page": 24,
+          "evidence": "omás fekvésének köszönhetően a forgalmi szolgálattevők forgalomszervezési feladatot ritkán látnak el. Leginkább Szolnok és Cegléd állomás rendelkező forgalmi szolgálattevői döntik el, hogy a vonatok milyen sorrendben közlekednek, mi az, am"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,2674 @@
+{
+  "doc_id": "LU-5259",
+  "model_version": "gemini-3.8-flash",
+  "entities": [
+    {
+      "name": "Dudelange",
+      "surfaces": [
+        "Dudelange"
+      ],
+      "category": "settlement",
+      "relation": "site",
+      "relation_detail": "municipality of accident site",
+      "confidence": 0.95,
+      "mentions": [
+        {
+          "surface": "Dudelange",
+          "char_start": 11251,
+          "char_end": 11260,
+          "heading": "1.3 Lieu de l'accident",
+          "page": 13,
+          "evidence": "d'éviter qu'un tel accident ne se reproduise. ## 1.3 Lieu de l'accident La collision a eu lieu au Sud du Luxembourg, à Dudelange, à hauteur de l'aiguille 3 du secteur « Bettembourg - Daereboesch », environ 1,5 km en amont de la frontière française."
+        }
+      ]
+    },
+    {
+      "name": "Bettembourg - Daereboesch",
+      "surfaces": [
+        "Bettembourg Daereboesch",
+        "Bettembourg - Daereboesch"
+      ],
+      "category": "junction",
+      "relation": "site",
+      "relation_detail": "junction at collision site",
+      "confidence": 0.95,
+      "mentions": [
+        {
+          "surface": "Bettembourg Daereboesch",
+          "char_start": 3878,
+          "char_end": 3902,
+          "heading": "RÉSUMÉ",
+          "page": 11,
+          "evidence": "un train de marchandises entrent en collision frontale à hauteur d'une aiguille au p.k. 1,481 du secteur « Bettembourg Daereboesch ». Le conducteur du TER est tué sur le coup et l'accompagnateur de train est légèrement blessé. Le conduc"
+        },
+        {
+          "surface": "Bettembourg - Daereboesch",
+          "char_start": 11301,
+          "char_end": 11326,
+          "heading": "1.3 Lieu de l'accident",
+          "page": 13,
+          "evidence": "1.3 Lieu de l'accident La collision a eu lieu au Sud du Luxembourg, à Dudelange, à hauteur de l'aiguille 3 du secteur « Bettembourg - Daereboesch », environ 1,5 km en amont de la frontière française. Le trafic journalier sur cette partie du réseau en janvier 2017 é"
+        }
+      ]
+    },
+    {
+      "name": "aiguille 3",
+      "surfaces": [
+        "aiguille 3",
+        "aiguille n°3",
+        "aiguille au p.k. 1,481",
+        "deuxième aiguille"
+      ],
+      "category": "switch",
+      "relation": "site",
+      "relation_detail": "switch at collision site",
+      "confidence": 0.95,
+      "mentions": [
+        {
+          "surface": "aiguille au p.k. 1,481",
+          "char_start": 3836,
+          "char_end": 3861,
+          "heading": "RÉSUMÉ",
+          "page": 11,
+          "evidence": "tinée, un train express régional (TER) et un train de marchandises entrent en collision frontale à hauteur d'une aiguille au p.k. 1,481 du secteur « Bettembourg Daereboesch ». Le conducteur du TER est tué sur le coup et l'accompagnateur de"
+        },
+        {
+          "surface": "aiguille au p.k. 1,481",
+          "char_start": 7907,
+          "char_end": 7929,
+          "heading": "1.1 Déroulement de l'accident",
+          "page": 12,
+          "evidence": "mettre à l'abri. Quelques secondes plus tard à 08h45m35s, les deux trains entrent en collision frontale à hauteur d'une aiguille au p.k. 1,481. L'impact est violent, le conducteur du TER est tué sur le coup. Le conducteur du train de marchandises"
+        },
+        {
+          "surface": "aiguille 3",
+          "char_start": 11277,
+          "char_end": 11287,
+          "heading": "1.3 Lieu de l'accident",
+          "page": 13,
+          "evidence": "t ne se reproduise. ## 1.3 Lieu de l'accident La collision a eu lieu au Sud du Luxembourg, à Dudelange, à hauteur de l'aiguille 3 du secteur « Bettembourg - Daereboesch », environ 1,5 km en amont de la frontière française. Le trafic journalier sur c"
+        },
+        {
+          "surface": "deuxième aiguille",
+          "char_start": 14468,
+          "char_end": 14485,
+          "heading": "2.1.1 Le conducteur du train de marchandises 49800",
+          "page": 17,
+          "evidence": "de pantographe. Par reflexe il quitte la cabine et est secoué lors du passage de la première aiguille. A hauteur de la deuxième aiguille, il y a collision. Il tombe au milieu du couloir. Blessé il arrive à se lever et est secouru rapidement par des personn"
+        },
+        {
+          "surface": "aiguille n°3",
+          "char_start": 49146,
+          "char_end": 49159,
+          "heading": "3.1 Compte rendu final de la chaîne des évènements",
+          "page": 72,
+          "evidence": "et court vers l'arrière de la locomotive pour se mettre à l'abri. À 08h45m35s, il y a collision à hauteur de l'aiguille n°3. La première locomotive du train de marchandises 49800 s'encastre dans la première caisse de l'automotric"
+        }
+      ]
+    },
+    {
+      "name": "p.k. 1,481",
+      "surfaces": [
+        "p.k. 1,481",
+        "1,481"
+      ],
+      "category": "kilometre post",
+      "relation": "site",
+      "relation_detail": "kilometre position of collision",
+      "confidence": 0.95,
+      "mentions": [
+        {
+          "surface": "p.k. 1,481",
+          "char_start": 3850,
+          "char_end": 3861,
+          "heading": "RÉSUMÉ",
+          "page": 11,
+          "evidence": "n express régional (TER) et un train de marchandises entrent en collision frontale à hauteur d'une aiguille au p.k. 1,481 du secteur « Bettembourg Daereboesch ». Le conducteur du TER est tué sur le coup et l'accompagnateur de"
+        },
+        {
+          "surface": "1,481",
+          "char_start": 3856,
+          "char_end": 3861,
+          "heading": "RÉSUMÉ",
+          "page": 11,
+          "evidence": "ess régional (TER) et un train de marchandises entrent en collision frontale à hauteur d'une aiguille au p.k. 1,481 du secteur « Bettembourg Daereboesch ». Le conducteur du TER est tué sur le coup et l'accompagnateur de"
+        },
+        {
+          "surface": "p.k. 1,481",
+          "char_start": 7919,
+          "char_end": 7929,
+          "heading": "1.1 Déroulement de l'accident",
+          "page": 12,
+          "evidence": "bri. Quelques secondes plus tard à 08h45m35s, les deux trains entrent en collision frontale à hauteur d'une aiguille au p.k. 1,481. L'impact est violent, le conducteur du TER est tué sur le coup. Le conducteur du train de marchandises"
+        },
+        {
+          "surface": "1,481",
+          "char_start": 7924,
+          "char_end": 7929,
+          "heading": "1.1 Déroulement de l'accident",
+          "page": 12,
+          "evidence": "Quelques secondes plus tard à 08h45m35s, les deux trains entrent en collision frontale à hauteur d'une aiguille au p.k. 1,481. L'impact est violent, le conducteur du TER est tué sur le coup. Le conducteur du train de marchandises"
+        },
+        {
+          "surface": "1,481",
+          "char_start": 35517,
+          "char_end": 35522,
+          "heading": "Chronologie",
+          "page": 48,
+          "evidence": "ie libre avec limitation de la vitesse. 08:43:48, vitesse = 77 km/h. 08:43:48, remarque = . 08:43:55 9, distance [km] = 1,481. 08:43:55 9, lieu/signal = frontière. 08:43:55 9, vitesse = 72 km/h 9. 08:43:55 9, remarque = . 08:45:15 9, distance [k"
+        },
+        {
+          "surface": "1,481",
+          "char_start": 53670,
+          "char_end": 53675,
+          "heading": "4.5 Annexe V - Résumé de la chronologie de l'accident",
+          "page": 100,
+          "evidence": "nce à distance de voie libre avec limitation de la vitesse. 08h43m48s, vitesse [km/h] = 77. 08h43m55s, distance [km] = -1,481. 08h43m55s, TER 88807 = . 08h43m55s, TM 49800 = passage frontière. 08h43m55s, vitesse [km/h] = 72. 08h44m18s, distance"
+        }
+      ]
+    },
+    {
+      "name": "SFP Dm",
+      "surfaces": [
+        "SFP Dm",
+        "SFAv Dm"
+      ],
+      "category": "signal",
+      "relation": "site",
+      "relation_detail": "passed at danger",
+      "confidence": 0.95,
+      "mentions": [
+        {
+          "surface": "SFP Dm",
+          "char_start": 7260,
+          "char_end": 7266,
+          "heading": "1.1 Déroulement de l'accident",
+          "page": 12,
+          "evidence": "ont du dernier signal fixe principal (SFP) Dm (p.k. 1,849), le conducteur de train engage un freinage. Le TER, passe le SFP Dm en position d'arrêt avec une vitesse de 131 km/h. Le train de marchandises franchit en amont de la frontière, le SFAv A"
+        },
+        {
+          "surface": "SFP Dm",
+          "char_start": 18082,
+          "char_end": 18088,
+          "heading": "2.5 Derniers signaux rencontrés par les deux trains avant la collision",
+          "page": 23,
+          "evidence": "asse d'abord le SFAv Adm en position d'avertissement, précédé de 3 mirlitons, 1590 m en amont du lieu d'impact, puis le SFP Dm en position d'arrêt, 368 m en amont du lieu d'impact. Le train de marchandises 49800 passe d'abord le SFAv Aam en posit"
+        },
+        {
+          "surface": "SFP Dm",
+          "char_start": 19491,
+          "char_end": 19497,
+          "heading": "2.7 Extrait du logiciel d'information du trafic ferroviaire ARAMIS",
+          "page": 25,
+          "evidence": "éraires établis (lignes jaunes) des deux trains. On peut voir que l'itinéraire du TER est tracé jusqu'au SFP Dm et celui du TM 49800 prévoit l'entrée dans la zone de triage. Il est à noter que le logiciel ne sert pas à gérer le tra"
+        },
+        {
+          "surface": "SFP Dm",
+          "char_start": 33120,
+          "char_end": 33126,
+          "heading": "Données tachygraphiques - Trajet à partir de la Gare de Bettembourg (vitesse [km/h] / distance [km])",
+          "page": 46,
+          "evidence": "aissant supposer que l'information n'a pas été transmise en cabine. Le train atteint 133 km/h environ 100 m en amont du SFP Dm. À ce moment, le conducteur de train enlève la traction et engage la commande de freinage pneumatique. La mise à l'atmo"
+        },
+        {
+          "surface": "SFP Dm",
+          "char_start": 33359,
+          "char_end": 33365,
+          "heading": "Données tachygraphiques - Trajet à partir de la Gare de Bettembourg (vitesse [km/h] / distance [km])",
+          "page": 46,
+          "evidence": "l'atmosphère de la conduite générale de frein (CG < 2,5 bar) devient effective à hauteur des « crocodiles » en aval du SFP Dm. Deux secondes plus tard le train franchit ce même signal, le conducteur de train appuie 2 fois sur le bouton poussoir"
+        },
+        {
+          "surface": "SFP Dm",
+          "char_start": 34631,
+          "char_end": 34637,
+          "heading": "Chronologie",
+          "page": 46,
+          "evidence": "133 km/h. 08:45:22, remarque = . 08:45:24, distance [km] = 0,330. 08:45:24, lieu/signal = franchissement « crocodile » (SFP Dm) - position d'arrêt. 08:45:24, vitesse = 131 km/h. 08:45:24, remarque = . 08:45:35 8, distance [km] = 0. 08:45:35 8, li"
+        },
+        {
+          "surface": "SFP Dm",
+          "char_start": 46775,
+          "char_end": 46781,
+          "heading": "3.1 Compte rendu final de la chaîne des évènements",
+          "page": 71,
+          "evidence": "ennent la décision de donner la priorité au train de marchandises 49800, obligeant le TER 88807 à s'arrêter en amont du SFP Dm. Les itinéraires sont enclenchés en conséquence au PDC de Bettembourg. La position du SFP Dm exige l'arrêt du TER 88807"
+        },
+        {
+          "surface": "SFP Dm",
+          "char_start": 46868,
+          "char_end": 46874,
+          "heading": "3.1 Compte rendu final de la chaîne des évènements",
+          "page": 71,
+          "evidence": "07 à s'arrêter en amont du SFP Dm. Les itinéraires sont enclenchés en conséquence au PDC de Bettembourg. La position du SFP Dm exige l'arrêt du TER 88807. Peu avant la frontière, le train de marchandises 49800 franchit le SFAv Aam à"
+        },
+        {
+          "surface": "SFP Dm",
+          "char_start": 48444,
+          "char_end": 48450,
+          "heading": "3.1 Compte rendu final de la chaîne des évènements",
+          "page": 72,
+          "evidence": "0 continue de réduire la vitesse, il franchit le signal à 08h45m15s avec une vitesse de 47 km/h. À 08h45m17s, le SFP Dm devient visible pour le TER 88807. Cinq secondes plus tard la commande de freinage pneumatique est activée par le condu"
+        },
+        {
+          "surface": "SFP Dm",
+          "char_start": 48628,
+          "char_end": 48635,
+          "heading": "3.1 Compte rendu final de la chaîne des évènements",
+          "page": 72,
+          "evidence": "d la commande de freinage pneumatique est activée par le conducteur du TER. À 08h45m24s le TER 88807 franchit le SFP Dm avec une vitesse de 131 km/h. L'impulsion Memor II+ atteint correctement le dispositif embarqué en cabine. Au mê"
+        },
+        {
+          "surface": "SFAv Dm",
+          "char_start": 54518,
+          "char_end": 54526,
+          "heading": "4.5 Annexe V - Résumé de la chronologie de l'accident",
+          "page": 100,
+          "evidence": "de la vitesse. 08h45m15s, vitesse [km/h] = 47. 08h45m17s, distance [km] = . 08h45m17s, TER 88807 = début contact visuel SFAv Dm. 08h45m17s, TM 49800 = . 08h45m17s, vitesse [km/h] = . 08h45m22s, distance [km] = 0,430. 08h45m22s, TER 88807 = command"
+        },
+        {
+          "surface": "SFP Dm",
+          "char_start": 54817,
+          "char_end": 54823,
+          "heading": "4.5 Annexe V - Résumé de la chronologie de l'accident",
+          "page": 100,
+          "evidence": "08h45m22s, vitesse [km/h] = 133. 08h45m24s, distance [km] = 0,330. 08h45m24s, TER 88807 = franchissement « crocodile » (SFP Dm) - position d'arrêt. 08h45m24s, TM 49800 = . 08h45m24s, vitesse [km/h] = 131. 08h45m35s, distance [km] = 0. 08h45m35s,"
+        }
+      ]
+    },
+    {
+      "name": "p.k. 1,849",
+      "surfaces": [
+        "p.k. 1,849",
+        "1,849"
+      ],
+      "category": "kilometre post",
+      "relation": "site",
+      "relation_detail": "position of signal Dm",
+      "confidence": 0.95,
+      "mentions": [
+        {
+          "surface": "p.k. 1,849",
+          "char_start": 7187,
+          "char_end": 7197,
+          "heading": "1.1 Déroulement de l'accident",
+          "page": 12,
+          "evidence": "signal à 60 km/h conformément à la réglementation. Environ 100 m en amont du dernier signal fixe principal (SFP) Dm (p.k. 1,849), le conducteur de train engage un freinage. Le TER, passe le SFP Dm en position d'arrêt avec une vitesse de 131 km/h."
+        },
+        {
+          "surface": "1,849",
+          "char_start": 7192,
+          "char_end": 7197,
+          "heading": "1.1 Déroulement de l'accident",
+          "page": 12,
+          "evidence": "l à 60 km/h conformément à la réglementation. Environ 100 m en amont du dernier signal fixe principal (SFP) Dm (p.k. 1,849), le conducteur de train engage un freinage. Le TER, passe le SFP Dm en position d'arrêt avec une vitesse de 131 km/h."
+        }
+      ]
+    },
+    {
+      "name": "voie 1 SNCF",
+      "surfaces": [
+        "1 SNCF",
+        "voie 1 SNCF",
+        "voie de pleine ligne appelée « 1 SNCF »"
+      ],
+      "category": "track",
+      "relation": "site",
+      "relation_detail": "track of collision",
+      "confidence": 0.9,
+      "mentions": [
+        {
+          "surface": "voie de pleine ligne appelée « 1 SNCF »",
+          "char_start": 15351,
+          "char_end": 15390,
+          "heading": "2.3 Les itinéraires",
+          "page": 20,
+          "evidence": "prévu qu'il emprunte la voie 02 pour ensuite, après son arrêt et le passage du train de marchandises 49800, utiliser la voie de pleine ligne appelée « 1 SNCF » en direction de la frontière. Aucune irrégularité à l'infrastructure (voies, aiguilles, circuits de voie, signaux, etc."
+        },
+        {
+          "surface": "1 SNCF",
+          "char_start": 15382,
+          "char_end": 15388,
+          "heading": "2.3 Les itinéraires",
+          "page": 20,
+          "evidence": "pour ensuite, après son arrêt et le passage du train de marchandises 49800, utiliser la voie de pleine ligne appelée « 1 SNCF » en direction de la frontière. Aucune irrégularité à l'infrastructure (voies, aiguilles, circuits de voie, signaux, et"
+        },
+        {
+          "surface": "voie 1 SNCF",
+          "char_start": 20557,
+          "char_end": 20568,
+          "heading": "2.7 Extrait du logiciel d'information du trafic ferroviaire ARAMIS",
+          "page": 25,
+          "evidence": "quelques secondes avant la collision l'occupation des voies ainsi que la position des signaux. source : CFL voie 2 SNCF voie 1 SNCF Extrait du logiciel 13 minutes après la collision. ## 2.8.1 Train de marchandises 49800 Le train de marchandises était"
+        },
+        {
+          "surface": "1 SNCF",
+          "char_start": 20562,
+          "char_end": 20568,
+          "heading": "2.7 Extrait du logiciel d'information du trafic ferroviaire ARAMIS",
+          "page": 25,
+          "evidence": "ues secondes avant la collision l'occupation des voies ainsi que la position des signaux. source : CFL voie 2 SNCF voie 1 SNCF Extrait du logiciel 13 minutes après la collision. ## 2.8.1 Train de marchandises 49800 Le train de marchandises était"
+        }
+      ]
+    },
+    {
+      "name": "Luxembourg - Bettembourg - frontière",
+      "surfaces": [
+        "Luxembourg - Bettembourg - frontière",
+        "Luxembourg-Bettembourg-frontière",
+        "Luxembourg - Bettembourg-frontière"
+      ],
+      "category": "line",
+      "relation": "site",
+      "relation_detail": "line of accident site",
+      "confidence": 0.85,
+      "mentions": [
+        {
+          "surface": "Luxembourg - Bettembourg - frontière",
+          "char_start": 24261,
+          "char_end": 24297,
+          "heading": "2.11.1 Données de l'infrastructure ferroviaire",
+          "page": 28,
+          "evidence": "insi que de la régulation du trafic. ## 2.11.1 Données de l'infrastructure ferroviaire distance, données, valeurs = . Luxembourg - Bettembourg - frontière, données, valeurs = 16,6 km. tracé, données, valeurs = . nombre de voies en pleine ligne, données, valeurs = double voi"
+        },
+        {
+          "surface": "Luxembourg - Bettembourg-frontière",
+          "char_start": 36496,
+          "char_end": 36530,
+          "heading": "2.17.4 Analyse des données des enregistreurs d'évènements de tous les trains CFL ayant empruntés l'itinéraire du TER 88807 (Luxembourg - Bettembourg-frontière) en 2017",
+          "page": 49,
+          "evidence": ".4 Analyse des données des enregistreurs d'évènements de tous les trains CFL ayant empruntés l'itinéraire du TER 88807 (Luxembourg - Bettembourg-frontière) en 2017 Suite au constat de l'absence d'impulsion Memor II+ pour le TER 88807 à hauteur du SFAv Adm, une analyse des d"
+        },
+        {
+          "surface": "Luxembourg-Bettembourg-frontière",
+          "char_start": 42010,
+          "char_end": 42042,
+          "heading": "2.17.5.2 Analyse d'un échantillon de données des enregistreurs d'évènements de trains CFL ayant empruntés le même itinéraire (Luxembourg-Bettembourg-frontière) entre septembre et décembre 2016",
+          "page": 51,
+          "evidence": ".2 Analyse d'un échantillon de données des enregistreurs d'évènements de trains CFL ayant empruntés le même itinéraire (Luxembourg-Bettembourg-frontière) entre septembre et décembre 2016 Une analyse des données des enregistreurs d'évènements d'un échantillon de trains CFL"
+        },
+        {
+          "surface": "Luxembourg-Bettembourg-frontière",
+          "char_start": 42577,
+          "char_end": 42609,
+          "heading": "2.17.5.2 Analyse d'un échantillon de données des enregistreurs d'évènements de trains CFL ayant empruntés le même itinéraire (Luxembourg-Bettembourg-frontière) entre septembre et décembre 2016",
+          "page": 51,
+          "evidence": "e 2016. Toutes les impulsions du système Memor II+ enregistrées par les engins moteurs ont été analysées pour le trajet Luxembourg-Bettembourg-frontière. Les trains analysés sont les suivants : lundi au vendredi, train = 88701. lundi au vendredi, départ prévu à Lux. = 05"
+        }
+      ]
+    },
+    {
+      "name": "aiguille n°2",
+      "surfaces": [
+        "aiguille n°2",
+        "aiguilles n°2",
+        "aiguillage n°2",
+        "première aiguille"
+      ],
+      "category": "switch",
+      "relation": "route_point",
+      "relation_detail": "switch passed before collision",
+      "confidence": 0.9,
+      "mentions": [
+        {
+          "surface": "première aiguille",
+          "char_start": 14433,
+          "char_end": 14450,
+          "heading": "2.1.1 Le conducteur du train de marchandises 49800",
+          "page": 17,
+          "evidence": "tion et l'autre sur le manipulateur de pantographe. Par reflexe il quitte la cabine et est secoué lors du passage de la première aiguille. A hauteur de la deuxième aiguille, il y a collision. Il tombe au milieu du couloir. Blessé il arrive à se lever et est"
+        },
+        {
+          "surface": "aiguilles n°2",
+          "char_start": 46552,
+          "char_end": 46565,
+          "heading": "3.1 Compte rendu final de la chaîne des évènements",
+          "page": 71,
+          "evidence": "t donné que les itinéraires des 2 trains se coupent à hauteur de l'entrée de la Gare de triage de Bettembourg entre les aiguilles n°2 et n°3 sur une distance d'environ 80 m, les chefs de circulation du PDC de Bettembourg prennent la décision de donner l"
+        },
+        {
+          "surface": "aiguillage n°2",
+          "char_start": 48828,
+          "char_end": 48842,
+          "heading": "3.1 Compte rendu final de la chaîne des évènements",
+          "page": 72,
+          "evidence": "ctement le dispositif embarqué en cabine. Au même moment le conducteur du train de marchandises aperçoit les lames de l'aiguillage n°2 en position de voie déviée. En relevant le regard il voit le TER se diriger vers lui. Il regarde à nouveau les aiguille"
+        }
+      ]
+    },
+    {
+      "name": "aiguille 1",
+      "surfaces": [
+        "aiguille 1"
+      ],
+      "category": "switch",
+      "relation": "route_point",
+      "relation_detail": "switch passed by freight train",
+      "confidence": 0.85,
+      "mentions": [
+        {
+          "surface": "aiguille 1",
+          "char_start": 26602,
+          "char_end": 26612,
+          "heading": "2.11.2 Section Bettembourg - frontière",
+          "page": 29,
+          "evidence": "ère est de 140 km/h. Pour l'itinéraire du train de marchandises la vitesse maximale autorisée est de 140 km/h jusqu'à l'aiguille 1 pour ensuite passer à 60 km/h. Les deux voies sont « banalisées », c'est-à-dire qu'elles sont équipées : - -d'installat"
+        }
+      ]
+    },
+    {
+      "name": "voie 2 SNCF",
+      "surfaces": [
+        "2 SNCF",
+        "voie 2 SNCF",
+        "voie appelée « 2 SNCF »"
+      ],
+      "category": "track",
+      "relation": "route_point",
+      "relation_detail": "track traversed by freight train",
+      "confidence": 0.9,
+      "mentions": [
+        {
+          "surface": "voie appelée « 2 SNCF »",
+          "char_start": 14939,
+          "char_end": 14964,
+          "heading": "2.3 Les itinéraires",
+          "page": 20,
+          "evidence": "prise par le chef de circulation de donner la priorité au train de marchandises. Il devait emprunter la voie appelée « 2 SNCF », puis la voie 100 et la voie 300 pour entrer dans la Gare de triage de Bettembourg. L'itinéraire du TER"
+        },
+        {
+          "surface": "2 SNCF",
+          "char_start": 14955,
+          "char_end": 14962,
+          "heading": "2.3 Les itinéraires",
+          "page": 20,
+          "evidence": "hef de circulation de donner la priorité au train de marchandises. Il devait emprunter la voie appelée « 2 SNCF », puis la voie 100 et la voie 300 pour entrer dans la Gare de triage de Bettembourg. L'itinéraire du T"
+        },
+        {
+          "surface": "voie 2 SNCF",
+          "char_start": 20545,
+          "char_end": 20556,
+          "heading": "2.7 Extrait du logiciel d'information du trafic ferroviaire ARAMIS",
+          "page": 25,
+          "evidence": "ssus montre quelques secondes avant la collision l'occupation des voies ainsi que la position des signaux. source : CFL voie 2 SNCF voie 1 SNCF Extrait du logiciel 13 minutes après la collision. ## 2.8.1 Train de marchandises 49800 Le train de marcha"
+        },
+        {
+          "surface": "2 SNCF",
+          "char_start": 20550,
+          "char_end": 20556,
+          "heading": "2.7 Extrait du logiciel d'information du trafic ferroviaire ARAMIS",
+          "page": 25,
+          "evidence": "montre quelques secondes avant la collision l'occupation des voies ainsi que la position des signaux. source : CFL voie 2 SNCF voie 1 SNCF Extrait du logiciel 13 minutes après la collision. ## 2.8.1 Train de marchandises 49800 Le train de marcha"
+        }
+      ]
+    },
+    {
+      "name": "SFAv Adm",
+      "surfaces": [
+        "SFAv Adm"
+      ],
+      "category": "signal",
+      "relation": "route_point",
+      "relation_detail": "passed at warning",
+      "confidence": 0.95,
+      "mentions": [
+        {
+          "surface": "SFAv Adm",
+          "char_start": 17978,
+          "char_end": 17986,
+          "heading": "2.5 Derniers signaux rencontrés par les deux trains avant la collision",
+          "page": 23,
+          "evidence": "r les 2 trains avant la collision ont été déterminants pour le déroulement de l'accident. Le TER 88807 passe d'abord le SFAv Adm en position d'avertissement, précédé de 3 mirlitons, 1590 m en amont du lieu d'impact, puis le SFP Dm en position d'arr"
+        },
+        {
+          "surface": "SFAv Adm",
+          "char_start": 32852,
+          "char_end": 32860,
+          "heading": "Données tachygraphiques - Trajet à partir de la Gare de Bettembourg (vitesse [km/h] / distance [km])",
+          "page": 45,
+          "evidence": "e de Bettembourg, pour ensuite repartir en direction de la frontière. Environ une minute et demie plus tard il passe le SFAv Adm. L'impulsion du système Memor II+ à hauteur du SFAv Adm n'est pas contenue dans les données de l'enregist"
+        },
+        {
+          "surface": "SFAv Adm",
+          "char_start": 32915,
+          "char_end": 32924,
+          "heading": "Données tachygraphiques - Trajet à partir de la Gare de Bettembourg (vitesse [km/h] / distance [km])",
+          "page": 45,
+          "evidence": "tière. Environ une minute et demie plus tard il passe le SFAv Adm. L'impulsion du système Memor II+ à hauteur du SFAv Adm n'est pas contenue dans les données de l'enregistreur d'évènements, laissant supposer que l'information n'a pas é"
+        },
+        {
+          "surface": "SFAv Adm",
+          "char_start": 34303,
+          "char_end": 34311,
+          "heading": "Chronologie",
+          "page": 46,
+          "evidence": "sse = -. 08:43:22, remarque = 2 min retard. 08:44:50 8, distance [km] = 1,590. 08:44:50 8, lieu/signal = franchissement SFAv Adm - position d'avertissement. 08:44:50 8, vitesse = 123 km/h 8. 08:44:50 8, remarque = . 08:45:22, distance [km] = 0,430"
+        },
+        {
+          "surface": "SFAv Adm",
+          "char_start": 36623,
+          "char_end": 36631,
+          "heading": "2.17.4 Analyse des données des enregistreurs d'évènements de tous les trains CFL ayant empruntés l'itinéraire du TER 88807 (Luxembourg - Bettembourg-frontière) en 2017",
+          "page": 49,
+          "evidence": "urg - Bettembourg-frontière) en 2017 Suite au constat de l'absence d'impulsion Memor II+ pour le TER 88807 à hauteur du SFAv Adm, une analyse des données des enregistreurs d'évènements d'une grande partie du matériel roulant ayant emprunté cette"
+        },
+        {
+          "surface": "SFAv Adm",
+          "char_start": 37266,
+          "char_end": 37274,
+          "heading": "2.17.4 Analyse des données des enregistreurs d'évènements de tous les trains CFL ayant empruntés l'itinéraire du TER 88807 (Luxembourg - Bettembourg-frontière) en 2017",
+          "page": 49,
+          "evidence": "locomotives de type 3000. Pour 15 trajets l'enregistreur d'évènements ne contient pas l'impulsion Memor II+ au SFAv Adm. 1, date = 03.01.2017. 1, train = 88713. 1, engin = 2210-Z1. 1, position SFAv Adm = voie libre. 1, départ prévu à Lux."
+        },
+        {
+          "surface": "SFAv Adm",
+          "char_start": 37349,
+          "char_end": 37357,
+          "heading": "2.17.4 Analyse des données des enregistreurs d'évènements de tous les trains CFL ayant empruntés l'itinéraire du TER 88807 (Luxembourg - Bettembourg-frontière) en 2017",
+          "page": 49,
+          "evidence": "ontient pas l'impulsion Memor II+ au SFAv Adm. 1, date = 03.01.2017. 1, train = 88713. 1, engin = 2210-Z1. 1, position SFAv Adm = voie libre. 1, départ prévu à Lux. = 07h38. 1, température 10 = -1°C. 2, date = 03.01.2017. 2, train = 88807. 2, engi"
+        },
+        {
+          "surface": "SFAv Adm",
+          "char_start": 37502,
+          "char_end": 37510,
+          "heading": "2.17.4 Analyse des données des enregistreurs d'évènements de tous les trains CFL ayant empruntés l'itinéraire du TER 88807 (Luxembourg - Bettembourg-frontière) en 2017",
+          "page": 49,
+          "evidence": "prévu à Lux. = 07h38. 1, température 10 = -1°C. 2, date = 03.01.2017. 2, train = 88807. 2, engin = 2204-Z5. 2, position SFAv Adm = voie libre. 2, départ prévu à Lux. = 08h27. 2, température 10 = -1°C. 3, date = 06.01.2017. 3, train = 88713. 3, engi"
+        },
+        {
+          "surface": "SFAv Adm",
+          "char_start": 37655,
+          "char_end": 37663,
+          "heading": "2.17.4 Analyse des données des enregistreurs d'évènements de tous les trains CFL ayant empruntés l'itinéraire du TER 88807 (Luxembourg - Bettembourg-frontière) en 2017",
+          "page": 49,
+          "evidence": "prévu à Lux. = 08h27. 2, température 10 = -1°C. 3, date = 06.01.2017. 3, train = 88713. 3, engin = 2217-Z5. 3, position SFAv Adm = voie libre. 3, départ prévu à Lux. = 07h38. 3, température 10 = -8°C. 4, date = 06.01.2017. 4, train = 88533. 4, engi"
+        },
+        {
+          "surface": "SFAv Adm",
+          "char_start": 37808,
+          "char_end": 37816,
+          "heading": "2.17.4 Analyse des données des enregistreurs d'évènements de tous les trains CFL ayant empruntés l'itinéraire du TER 88807 (Luxembourg - Bettembourg-frontière) en 2017",
+          "page": 49,
+          "evidence": "prévu à Lux. = 07h38. 3, température 10 = -8°C. 4, date = 06.01.2017. 4, train = 88533. 4, engin = 2217-Z5. 4, position SFAv Adm = voie libre. 4, départ prévu à Lux. = 17h38. 4, température 10 = -7°C. 5, date = 07.01.2017. 5, train = 88521. 5, en"
+        },
+        {
+          "surface": "SFAv Adm",
+          "char_start": 37963,
+          "char_end": 37971,
+          "heading": "2.17.4 Analyse des données des enregistreurs d'évènements de tous les trains CFL ayant empruntés l'itinéraire du TER 88807 (Luxembourg - Bettembourg-frontière) en 2017",
+          "page": 49,
+          "evidence": "évu à Lux. = 17h38. 4, température 10 = -7°C. 5, date = 07.01.2017. 5, train = 88521. 5, engin = 2217-Z5. 5, position SFAv Adm = voie libre. 5, départ prévu à Lux. = 09h38. 5, température 10 = -7°C. 6, date = 07.01.2017. 6, train = 88533. 6, engi"
+        },
+        {
+          "surface": "SFAv Adm",
+          "char_start": 38116,
+          "char_end": 38124,
+          "heading": "2.17.4 Analyse des données des enregistreurs d'évènements de tous les trains CFL ayant empruntés l'itinéraire du TER 88807 (Luxembourg - Bettembourg-frontière) en 2017",
+          "page": 49,
+          "evidence": "prévu à Lux. = 09h38. 5, température 10 = -7°C. 6, date = 07.01.2017. 6, train = 88533. 6, engin = 2217-Z5. 6, position SFAv Adm = voie libre. 6, départ prévu à Lux. = 17h38. 6, température 10 = -4°C. 7, date = 18.01.2017. 7, train = 88713. 7, engi"
+        },
+        {
+          "surface": "SFAv Adm",
+          "char_start": 38269,
+          "char_end": 38277,
+          "heading": "2.17.4 Analyse des données des enregistreurs d'évènements de tous les trains CFL ayant empruntés l'itinéraire du TER 88807 (Luxembourg - Bettembourg-frontière) en 2017",
+          "page": 49,
+          "evidence": "prévu à Lux. = 17h38. 6, température 10 = -4°C. 7, date = 18.01.2017. 7, train = 88713. 7, engin = 2210-Z1. 7, position SFAv Adm = voie libre. 7, départ prévu à Lux. = 07h38. 7, température 10 = -7°C. 8, date = 18.01.2017. 8, train = 88807. 8, engi"
+        },
+        {
+          "surface": "SFAv Adm",
+          "char_start": 38422,
+          "char_end": 38430,
+          "heading": "2.17.4 Analyse des données des enregistreurs d'évènements de tous les trains CFL ayant empruntés l'itinéraire du TER 88807 (Luxembourg - Bettembourg-frontière) en 2017",
+          "page": 49,
+          "evidence": "prévu à Lux. = 07h38. 7, température 10 = -7°C. 8, date = 18.01.2017. 8, train = 88807. 8, engin = 2219-Z5. 8, position SFAv Adm = voie libre. 8, départ prévu à Lux. = 08h27. 8, température 10 = -7°C. 9, date = 19.01.2017. 9, train = 88807. 9, en"
+        },
+        {
+          "surface": "SFAv Adm",
+          "char_start": 38577,
+          "char_end": 38585,
+          "heading": "2.17.4 Analyse des données des enregistreurs d'évènements de tous les trains CFL ayant empruntés l'itinéraire du TER 88807 (Luxembourg - Bettembourg-frontière) en 2017",
+          "page": 49,
+          "evidence": "évu à Lux. = 08h27. 8, température 10 = -7°C. 9, date = 19.01.2017. 9, train = 88807. 9, engin = 2210-Z5. 9, position SFAv Adm = avertissement. 9, départ prévu à Lux. = 08h27. 9, température 10 = -7°C. 10, date = 19.01.2017. 10, train = 88521. 10"
+        },
+        {
+          "surface": "SFAv Adm",
+          "char_start": 38737,
+          "char_end": 38745,
+          "heading": "2.17.4 Analyse des données des enregistreurs d'évènements de tous les trains CFL ayant empruntés l'itinéraire du TER 88807 (Luxembourg - Bettembourg-frontière) en 2017",
+          "page": 49,
+          "evidence": "u à Lux. = 08h27. 9, température 10 = -7°C. 10, date = 19.01.2017. 10, train = 88521. 10, engin = 2219-Z1. 10, position SFAv Adm = voie libre. 10, départ prévu à Lux. = 09h38. 10, température 10 = -6°C. 11, date = 20.01.2017. 11, train = 88807. 11,"
+        },
+        {
+          "surface": "SFAv Adm",
+          "char_start": 38896,
+          "char_end": 38904,
+          "heading": "2.17.4 Analyse des données des enregistreurs d'évènements de tous les trains CFL ayant empruntés l'itinéraire du TER 88807 (Luxembourg - Bettembourg-frontière) en 2017",
+          "page": 49,
+          "evidence": "à Lux. = 09h38. 10, température 10 = -6°C. 11, date = 20.01.2017. 11, train = 88807. 11, engin = 2204-Z5. 11, position SFAv Adm = voie libre. 11, départ prévu à Lux. = 08h27. 11, température 10 = -5°C. 12, date = 23.01.2017. 12, train = 88779. 12,"
+        },
+        {
+          "surface": "SFAv Adm",
+          "char_start": 39055,
+          "char_end": 39063,
+          "heading": "2.17.4 Analyse des données des enregistreurs d'évènements de tous les trains CFL ayant empruntés l'itinéraire du TER 88807 (Luxembourg - Bettembourg-frontière) en 2017",
+          "page": 49,
+          "evidence": "à Lux. = 08h27. 11, température 10 = -5°C. 12, date = 23.01.2017. 12, train = 88779. 12, engin = 2222-Z1. 12, position SFAv Adm = voie libre. 12, départ prévu à Lux. = 21h38. 12, température 10 = -4°C. 13, date = 13.02.2017. 13, train = 88807. 1"
+        },
+        {
+          "surface": "SFAv Adm",
+          "char_start": 39216,
+          "char_end": 39224,
+          "heading": "2.17.4 Analyse des données des enregistreurs d'évènements de tous les trains CFL ayant empruntés l'itinéraire du TER 88807 (Luxembourg - Bettembourg-frontière) en 2017",
+          "page": 49,
+          "evidence": "Lux. = 21h38. 12, température 10 = -4°C. 13, date = 13.02.2017. 13, train = 88807. 13, engin = 2205-Z1. 13, position SFAv Adm = voie libre. 13, départ prévu à Lux. = 08h27. 13, température 10 = 0°C. 14, date = 13.02.2017. 14, train = 88521. 14,"
+        },
+        {
+          "surface": "SFAv Adm",
+          "char_start": 39374,
+          "char_end": 39382,
+          "heading": "2.17.4 Analyse des données des enregistreurs d'évènements de tous les trains CFL ayant empruntés l'itinéraire du TER 88807 (Luxembourg - Bettembourg-frontière) en 2017",
+          "page": 49,
+          "evidence": "u à Lux. = 08h27. 13, température 10 = 0°C. 14, date = 13.02.2017. 14, train = 88521. 14, engin = 2217-Z1. 14, position SFAv Adm = voie libre. 14, départ prévu à Lux. = 09h38. 14, température 10 = 0°C. 15, date = 14.02.2017. 15, train = 88719. 15,"
+        },
+        {
+          "surface": "SFAv Adm",
+          "char_start": 39535,
+          "char_end": 39543,
+          "heading": "2.17.4 Analyse des données des enregistreurs d'évènements de tous les trains CFL ayant empruntés l'itinéraire du TER 88807 (Luxembourg - Bettembourg-frontière) en 2017",
+          "page": 49,
+          "evidence": "Lux. = 09h38. 14, température 10 = 0°C. 15, date = 14.02.2017. 15, train = 88719. 15, engin = 24525 SNCF. 15, position SFAv Adm = voie libre. 15, départ prévu à Lux. = 08h13. 15, température 10 = -1°C. acc. 11, date = 14.02.2017. acc. 11, train ="
+        },
+        {
+          "surface": "SFAv Adm",
+          "char_start": 39714,
+          "char_end": 39722,
+          "heading": "2.17.4 Analyse des données des enregistreurs d'évènements de tous les trains CFL ayant empruntés l'itinéraire du TER 88807 (Luxembourg - Bettembourg-frontière) en 2017",
+          "page": 49,
+          "evidence": "température 10 = -1°C. acc. 11, date = 14.02.2017. acc. 11, train = 88807. acc. 11, engin = 2211-Z5. acc. 11, position SFAv Adm = avertissement. acc. 11, départ prévu à Lux. = 08h27. acc. 11, température 10 = -1°C Le tableau ci-dessus résume les"
+        },
+        {
+          "surface": "SFAv Adm",
+          "char_start": 40706,
+          "char_end": 40714,
+          "heading": "2.17.4 Analyse des données des enregistreurs d'évènements de tous les trains CFL ayant empruntés l'itinéraire du TER 88807 (Luxembourg - Bettembourg-frontière) en 2017",
+          "page": 50,
+          "evidence": "tre indicatif. - -le TER qui a précédé celui impliqué dans l'accident, n'a également pas reçu d'impulsion Memor II+ au SFAv Adm ; - -le jour précédant l'accident le même TER 88807, composé d'un matériel roulant différent, n'a également pas reçu d'"
+        },
+        {
+          "surface": "SFAv Adm",
+          "char_start": 40857,
+          "char_end": 40865,
+          "heading": "2.17.4 Analyse des données des enregistreurs d'évènements de tous les trains CFL ayant empruntés l'itinéraire du TER 88807 (Luxembourg - Bettembourg-frontière) en 2017",
+          "page": 50,
+          "evidence": "l'accident le même TER 88807, composé d'un matériel roulant différent, n'a également pas reçu d'impulsion Memor II+ au SFAv Adm ; - -la position du SFAv Adm était dans 14 des 15 cas en position d'annonce à distance de voie libre. Lors d'un passage"
+        },
+        {
+          "surface": "SFAv Adm",
+          "char_start": 40886,
+          "char_end": 40894,
+          "heading": "2.17.4 Analyse des données des enregistreurs d'évènements de tous les trains CFL ayant empruntés l'itinéraire du TER 88807 (Luxembourg - Bettembourg-frontière) en 2017",
+          "page": 50,
+          "evidence": ", composé d'un matériel roulant différent, n'a également pas reçu d'impulsion Memor II+ au SFAv Adm ; - -la position du SFAv Adm était dans 14 des 15 cas en position d'annonce à distance de voie libre. Lors d'un passage, le SFAv Adm était en positi"
+        },
+        {
+          "surface": "SFAv Adm",
+          "char_start": 40990,
+          "char_end": 40998,
+          "heading": "2.17.4 Analyse des données des enregistreurs d'évènements de tous les trains CFL ayant empruntés l'itinéraire du TER 88807 (Luxembourg - Bettembourg-frontière) en 2017",
+          "page": 50,
+          "evidence": "-la position du SFAv Adm était dans 14 des 15 cas en position d'annonce à distance de voie libre. Lors d'un passage, le SFAv Adm était en position d'avertissement, comme le jour de l'accident, obligeant le train à s'arrêter devant un SFP en positio"
+        },
+        {
+          "surface": "SFAv Adm",
+          "char_start": 41710,
+          "char_end": 41718,
+          "heading": "2.17.4 Analyse des données des enregistreurs d'évènements de tous les trains CFL ayant empruntés l'itinéraire du TER 88807 (Luxembourg - Bettembourg-frontière) en 2017",
+          "page": 50,
+          "evidence": "matériels roulants ont reçu toutes les impulsions Memor II+ sur leur trajet, à l'exception de l'impulsion à hauteur du SFAv Adm. Au vu du caractère aléatoire des 15 cas de non - réception du signal Memor II+, une détection ultérieure de la cause d"
+        },
+        {
+          "surface": "SFAv Adm",
+          "char_start": 42204,
+          "char_end": 42213,
+          "heading": "2.17.5.2 Analyse d'un échantillon de données des enregistreurs d'évènements de trains CFL ayant empruntés le même itinéraire (Luxembourg-Bettembourg-frontière) entre septembre et décembre 2016",
+          "page": 51,
+          "evidence": "lyse des données des enregistreurs d'évènements d'un échantillon de trains CFL (série engin 2200) ayant franchi le SFAv Adm a été effectuée pour le période du 1 er septembre au 15 septembre 2016 et du 1 er octobre 2016 au 15 d"
+        },
+        {
+          "surface": "SFAv Adm",
+          "char_start": 43407,
+          "char_end": 43415,
+          "heading": "2.17.5.2 Analyse d'un échantillon de données des enregistreurs d'évènements de trains CFL ayant empruntés le même itinéraire (Luxembourg-Bettembourg-frontière) entre septembre et décembre 2016",
+          "page": 51,
+          "evidence": "Lux. = 10h13. , train = 88525. , départ prévu à Lux. = 11h38 Dans 2 cas l'impulsion du système Memor II+ à hauteur du SFAv Adm n'a pas été enregistrée par le matériel roulant, sachant que toutes les autres impulsions sur le parcours ont été corre"
+        },
+        {
+          "surface": "SFAv Adm",
+          "char_start": 47529,
+          "char_end": 47537,
+          "heading": "3.1 Compte rendu final de la chaîne des évènements",
+          "page": 71,
+          "evidence": "8s, la position du soleil est telle que le conducteur du TER 88807 a pu être fortement ébloui. À partir de 08h44m43s le SFAv Adm est visible, lequel est franchi 7 secondes plus tard par le TER avec une vitesse de 123 km/h. Le conducteur du TER, qui"
+        },
+        {
+          "surface": "SFAv Adm",
+          "char_start": 47714,
+          "char_end": 47722,
+          "heading": "3.1 Compte rendu final de la chaîne des évènements",
+          "page": 71,
+          "evidence": "le TER avec une vitesse de 123 km/h. Le conducteur du TER, qui ne se rend pas compte de la position d'avertissement du SFAv Adm, continue d'accélérer alors qu'il aurait dû engager un freinage pour atteindre 800 m plus loin 60 km/h. En raison d'un"
+        },
+        {
+          "surface": "SFAv Adm",
+          "char_start": 47873,
+          "char_end": 47881,
+          "heading": "3.1 Compte rendu final de la chaîne des évènements",
+          "page": 71,
+          "evidence": "'il aurait dû engager un freinage pour atteindre 800 m plus loin 60 km/h. En raison d'un dysfonctionnement à hauteur du SFAv Adm, il n'y a pas de tension à la partie au sol du système Memor II+. L'absence de transmission d'impulsion a comme"
+        },
+        {
+          "surface": "SFAv Adm",
+          "char_start": 53994,
+          "char_end": 54002,
+          "heading": "4.5 Annexe V - Résumé de la chronologie de l'accident",
+          "page": 100,
+          "evidence": "49800 = . 08h44m18s, vitesse [km/h] = . 08h44m43s, distance [km] = 1,840. 08h44m43s, TER 88807 = début contact visuel SFAv Adm. 08h44m43s, TM 49800 = . 08h44m43s, vitesse [km/h] = . 08h44m50s, distance [km] = 1,590. 08h44m50s, TER 88807 = franchi"
+        },
+        {
+          "surface": "SFAv Adm",
+          "char_start": 54130,
+          "char_end": 54138,
+          "heading": "4.5 Annexe V - Résumé de la chronologie de l'accident",
+          "page": 100,
+          "evidence": "43s, TM 49800 = . 08h44m43s, vitesse [km/h] = . 08h44m50s, distance [km] = 1,590. 08h44m50s, TER 88807 = franchissement SFAv Adm - position d'avertissement (absence impulsion Memor II+). 08h44m50s, TM 49800 = . 08h44m50s, vitesse [km/h] = 123. 08h4"
+        }
+      ]
+    },
+    {
+      "name": "p.k. 3,071",
+      "surfaces": [
+        "p.k. 3,071",
+        "3,071"
+      ],
+      "category": "kilometre post",
+      "relation": "route_point",
+      "relation_detail": "position of signal Adm",
+      "confidence": 0.95,
+      "mentions": [
+        {
+          "surface": "p.k. 3,071",
+          "char_start": 6938,
+          "char_end": 6948,
+          "heading": "1.1 Déroulement de l'accident",
+          "page": 12,
+          "evidence": "eures avant de repartir le lendemain en direction du Luxembourg. À 08h44 le TER passe le signal fixe avancé (SFAv) Adm (p.k. 3,071) en position d'avertissement avec une vitesse d'environ 123 km/h, sans réduire sa vitesse en aval de ce s"
+        },
+        {
+          "surface": "3,071",
+          "char_start": 6943,
+          "char_end": 6948,
+          "heading": "1.1 Déroulement de l'accident",
+          "page": 12,
+          "evidence": "avant de repartir le lendemain en direction du Luxembourg. À 08h44 le TER passe le signal fixe avancé (SFAv) Adm (p.k. 3,071) en position d'avertissement avec une vitesse d'environ 123 km/h, sans réduire sa vitesse en aval de ce s"
+        }
+      ]
+    },
+    {
+      "name": "SFAv Aam",
+      "surfaces": [
+        "SFAv Aam"
+      ],
+      "category": "signal",
+      "relation": "route_point",
+      "relation_detail": "passed by freight train",
+      "confidence": 0.95,
+      "mentions": [
+        {
+          "surface": "SFAv Aam",
+          "char_start": 7380,
+          "char_end": 7388,
+          "heading": "1.1 Déroulement de l'accident",
+          "page": 12,
+          "evidence": "SFP Dm en position d'arrêt avec une vitesse de 131 km/h. Le train de marchandises franchit en amont de la frontière, le SFAv Aam au p.k. 203,596 en position d'annonce à distance de voie libre avec limitation de la vitesse (60 km/h). Il passe le SFP"
+        },
+        {
+          "surface": "SFAv Aam",
+          "char_start": 13174,
+          "char_end": 13182,
+          "heading": "2.1.1 Le conducteur du train de marchandises 49800",
+          "page": 17,
+          "evidence": "de retard. Il est parti à vitesse modérée en direction de la frontière. La visibilité était très bonne. Il aperçoit le SFAv Aam situé en amont de la frontière en position d'annonce à distance de voie libre avec limitation de la vitesse 60 (60 km/h"
+        },
+        {
+          "surface": "SFAv Aam",
+          "char_start": 18191,
+          "char_end": 18199,
+          "heading": "2.5 Derniers signaux rencontrés par les deux trains avant la collision",
+          "page": 23,
+          "evidence": "t, puis le SFP Dm en position d'arrêt, 368 m en amont du lieu d'impact. Le train de marchandises 49800 passe d'abord le SFAv Aam en position d'annonce à distance de voie libre avec limitation de la vitesse (60km/h), situé sur le réseau"
+        },
+        {
+          "surface": "SFAv Aam",
+          "char_start": 35350,
+          "char_end": 35358,
+          "heading": "Chronologie",
+          "page": 48,
+          "evidence": "31:45, remarque = 52 min retard. 08:43:48, distance [km] = 1,628. 08:43:48, lieu/signal = franchissement « crocodile » (SFAv Aam) - position d'annonce à distance de voie libre avec limitation de la vitesse. 08:43:48, vitesse = 77 km/h. 08:43:48, re"
+        },
+        {
+          "surface": "SFAv Aam",
+          "char_start": 46980,
+          "char_end": 46989,
+          "heading": "3.1 Compte rendu final de la chaîne des évènements",
+          "page": 71,
+          "evidence": "tion du SFP Dm exige l'arrêt du TER 88807. Peu avant la frontière, le train de marchandises 49800 franchit le SFAv Aam à 08h43m48s en position d'annonce à distance de voie libre avec limitation de la vitesse (60 km/h) et passe la front"
+        },
+        {
+          "surface": "SFAv Aam",
+          "char_start": 53523,
+          "char_end": 53531,
+          "heading": "4.5 Annexe V - Résumé de la chronologie de l'accident",
+          "page": 100,
+          "evidence": "re PDC. 08h43m48s, distance [km] = -1,628. 08h43m48s, TER 88807 = . 08h43m48s, TM 49800 = franchissement « crocodile » (SFAv Aam) - position d'annonce à distance de voie libre avec limitation de la vitesse. 08h43m48s, vitesse [km/h] = 77. 08h43m55s"
+        }
+      ]
+    },
+    {
+      "name": "p.k. 203,596",
+      "surfaces": [
+        "p.k. 203,596",
+        "203,596"
+      ],
+      "category": "kilometre post",
+      "relation": "route_point",
+      "relation_detail": "position of signal Aam",
+      "confidence": 0.95,
+      "mentions": [
+        {
+          "surface": "p.k. 203,596",
+          "char_start": 7392,
+          "char_end": 7404,
+          "heading": "1.1 Déroulement de l'accident",
+          "page": 12,
+          "evidence": "sition d'arrêt avec une vitesse de 131 km/h. Le train de marchandises franchit en amont de la frontière, le SFAv Aam au p.k. 203,596 en position d'annonce à distance de voie libre avec limitation de la vitesse (60 km/h). Il passe le SFP Am (p.k. 1,169)"
+        },
+        {
+          "surface": "203,596",
+          "char_start": 7397,
+          "char_end": 7404,
+          "heading": "1.1 Déroulement de l'accident",
+          "page": 12,
+          "evidence": "n d'arrêt avec une vitesse de 131 km/h. Le train de marchandises franchit en amont de la frontière, le SFAv Aam au p.k. 203,596 en position d'annonce à distance de voie libre avec limitation de la vitesse (60 km/h). Il passe le SFP Am (p.k. 1,169)"
+        }
+      ]
+    },
+    {
+      "name": "SFP Am",
+      "surfaces": [
+        "SFP Am"
+      ],
+      "category": "signal",
+      "relation": "route_point",
+      "relation_detail": "passed by freight train",
+      "confidence": 0.95,
+      "mentions": [
+        {
+          "surface": "SFP Am",
+          "char_start": 7505,
+          "char_end": 7511,
+          "heading": "1.1 Déroulement de l'accident",
+          "page": 12,
+          "evidence": "Aam au p.k. 203,596 en position d'annonce à distance de voie libre avec limitation de la vitesse (60 km/h). Il passe le SFP Am (p.k. 1,169) en position de voie libre avec limitation de la vitesse (60 km/h) avec une vitesse adaptée. Le conducteur"
+        },
+        {
+          "surface": "SFP Am",
+          "char_start": 13773,
+          "char_end": 13780,
+          "heading": "2.1.1 Le conducteur du train de marchandises 49800",
+          "page": 17,
+          "evidence": "par balises) et le système Memor II+ se faisant automatiquement. Il respecte la limitation de vitesse. Il aperçoit le SFP Am toujours avec indication de limitation de vitesse 60. Peu avant le premier aiguillage, il aperçoit les lames d'"
+        },
+        {
+          "surface": "SFP Am",
+          "char_start": 18404,
+          "char_end": 18410,
+          "heading": "2.5 Derniers signaux rencontrés par les deux trains avant la collision",
+          "page": 23,
+          "evidence": "(60km/h), situé sur le réseau ferré français, précédé de 3 mirlitons, 1605 m en amont du lieu d'impact, puis le SFP Am en position de voie libre avec limitation de la vitesse (60 km/h), 312 m en amont du lieu d'impact. Il est à noter que"
+        },
+        {
+          "surface": "SFP Am",
+          "char_start": 35695,
+          "char_end": 35701,
+          "heading": "Chronologie",
+          "page": 48,
+          "evidence": "tesse = 72 km/h 9. 08:43:55 9, remarque = . 08:45:15 9, distance [km] = 0,312. 08:45:15 9, lieu/signal = franchissement SFP Am - position de voie libre avec limitation de la vitesse. 08:45:15 9, vitesse = 47 km/h 9. 08:45:15 9, remarque = . 08:4"
+        },
+        {
+          "surface": "SFP Am",
+          "char_start": 48220,
+          "char_end": 48226,
+          "heading": "3.1 Compte rendu final de la chaîne des évènements",
+          "page": 72,
+          "evidence": "mor II+, lequel aurait dû activer un freinage automatique du train. Les deux trains continuent leur trajet. En amont du SFP Am en position de voie libre avec limitation de vitesse, le conducteur du train de marchandises 49800 continue de réduire"
+        },
+        {
+          "surface": "SFP Am",
+          "char_start": 54351,
+          "char_end": 54357,
+          "heading": "4.5 Annexe V - Résumé de la chronologie de l'accident",
+          "page": 100,
+          "evidence": "vitesse [km/h] = 123. 08h45m15s, distance [km] = -0,312. 08h45m15s, TER 88807 = . 08h45m15s, TM 49800 = franchissement SFP Am- position de voie libre avec limitation de la vitesse. 08h45m15s, vitesse [km/h] = 47. 08h45m17s, distance [km] = . 08h"
+        }
+      ]
+    },
+    {
+      "name": "p.k. 1,169",
+      "surfaces": [
+        "p.k. 1,169",
+        "1,169"
+      ],
+      "category": "kilometre post",
+      "relation": "route_point",
+      "relation_detail": "position of signal Am",
+      "confidence": 0.95,
+      "mentions": [
+        {
+          "surface": "p.k. 1,169",
+          "char_start": 7513,
+          "char_end": 7523,
+          "heading": "1.1 Déroulement de l'accident",
+          "page": 12,
+          "evidence": ".k. 203,596 en position d'annonce à distance de voie libre avec limitation de la vitesse (60 km/h). Il passe le SFP Am (p.k. 1,169) en position de voie libre avec limitation de la vitesse (60 km/h) avec une vitesse adaptée. Le conducteur de train voi"
+        },
+        {
+          "surface": "1,169",
+          "char_start": 7518,
+          "char_end": 7523,
+          "heading": "1.1 Déroulement de l'accident",
+          "page": 12,
+          "evidence": "03,596 en position d'annonce à distance de voie libre avec limitation de la vitesse (60 km/h). Il passe le SFP Am (p.k. 1,169) en position de voie libre avec limitation de la vitesse (60 km/h) avec une vitesse adaptée. Le conducteur de train voi"
+        }
+      ]
+    },
+    {
+      "name": "Luxembourg",
+      "surfaces": [
+        "Luxembourg",
+        "Luxembourg-Ville",
+        "Gare de Luxembourg"
+      ],
+      "category": "station",
+      "relation": "route_point",
+      "relation_detail": "departure station of TER",
+      "confidence": 0.95,
+      "mentions": [
+        {
+          "surface": "Luxembourg",
+          "char_start": 3515,
+          "char_end": 3525,
+          "heading": "GLOSSAIRE",
+          "page": 10,
+          "evidence": "veaux de nouvelle génération (série 2200 CFL). TM, 1 = Train de marchandises. UM, 1 = Unité multiple. VdL, 1 = Ville de Luxembourg. WhatsApp, 1 = Application mobile de système de messagerie en ligne instantanée. Z-Memor, 1 = Commutateur d'inhibition"
+        },
+        {
+          "surface": "Luxembourg",
+          "char_start": 6158,
+          "char_end": 6168,
+          "heading": "1.1 Déroulement de l'accident",
+          "page": 12,
+          "evidence": "t. ## 1.1 Déroulement de l'accident Le mardi 14 février 2017 à 08h29, le TER 88807 reliant quotidiennement Luxembourg-Ville à Thionville (France) quitte la Gare de Luxembourg avec un retard de 2 minutes. Il effectue vers 8h42, conformém"
+        },
+        {
+          "surface": "Luxembourg-Ville",
+          "char_start": 6158,
+          "char_end": 6174,
+          "heading": "1.1 Déroulement de l'accident",
+          "page": 12,
+          "evidence": "t. ## 1.1 Déroulement de l'accident Le mardi 14 février 2017 à 08h29, le TER 88807 reliant quotidiennement Luxembourg-Ville à Thionville (France) quitte la Gare de Luxembourg avec un retard de 2 minutes. Il effectue vers 8h42, conformément à"
+        },
+        {
+          "surface": "Gare de Luxembourg",
+          "char_start": 6208,
+          "char_end": 6226,
+          "heading": "1.1 Déroulement de l'accident",
+          "page": 12,
+          "evidence": "février 2017 à 08h29, le TER 88807 reliant quotidiennement Luxembourg-Ville à Thionville (France) quitte la Gare de Luxembourg avec un retard de 2 minutes. Il effectue vers 8h42, conformément à son horaire, un arrêt commercial à Bettembourg pour"
+        },
+        {
+          "surface": "Luxembourg",
+          "char_start": 6216,
+          "char_end": 6226,
+          "heading": "1.1 Déroulement de l'accident",
+          "page": 12,
+          "evidence": "r 2017 à 08h29, le TER 88807 reliant quotidiennement Luxembourg-Ville à Thionville (France) quitte la Gare de Luxembourg avec un retard de 2 minutes. Il effectue vers 8h42, conformément à son horaire, un arrêt commercial à Bettembourg pour"
+        },
+        {
+          "surface": "Luxembourg",
+          "char_start": 6871,
+          "char_end": 6881,
+          "heading": "1.1 Déroulement de l'accident",
+          "page": 12,
+          "evidence": "arriva la veille à Thionville où il effectua un arrêt de quelques heures avant de repartir le lendemain en direction du Luxembourg. À 08h44 le TER passe le signal fixe avancé (SFAv) Adm (p.k. 3,071) en position d'avertissement avec une vitesse d'e"
+        },
+        {
+          "surface": "Luxembourg",
+          "char_start": 11237,
+          "char_end": 11247,
+          "heading": "1.3 Lieu de l'accident",
+          "page": 13,
+          "evidence": "s le seul but d'éviter qu'un tel accident ne se reproduise. ## 1.3 Lieu de l'accident La collision a eu lieu au Sud du Luxembourg, à Dudelange, à hauteur de l'aiguille 3 du secteur « Bettembourg - Daereboesch », environ 1,5 km en amont de la frontiè"
+        },
+        {
+          "surface": "Luxembourg",
+          "char_start": 15117,
+          "char_end": 15127,
+          "heading": "2.3 Les itinéraires",
+          "page": 20,
+          "evidence": "oie 300 pour entrer dans la Gare de triage de Bettembourg. L'itinéraire du TER 88807 prévoyait le trajet entre Luxembourg-Ville et Thionville en passant par Bettembourg. A hauteur du centre de triage de Bettembourg, il était prévu qu'il empr"
+        },
+        {
+          "surface": "Luxembourg-Ville",
+          "char_start": 15117,
+          "char_end": 15133,
+          "heading": "2.3 Les itinéraires",
+          "page": 20,
+          "evidence": "oie 300 pour entrer dans la Gare de triage de Bettembourg. L'itinéraire du TER 88807 prévoyait le trajet entre Luxembourg-Ville et Thionville en passant par Bettembourg. A hauteur du centre de triage de Bettembourg, il était prévu qu'il emprunte l"
+        },
+        {
+          "surface": "Luxembourg",
+          "char_start": 19226,
+          "char_end": 19236,
+          "heading": "2.7 Extrait du logiciel d'information du trafic ferroviaire ARAMIS",
+          "page": 25,
+          "evidence": "ses ferroviaires ainsi que les usagers sont ainsi informés des retards éventuels des trains. Il a été mis en service au Luxembourg en décembre 2015. source : CFL L'extrait ci-dessus montre la section de voie occupée par le TER 88807 (ligne rouge) ain"
+        },
+        {
+          "surface": "Luxembourg",
+          "char_start": 21224,
+          "char_end": 21234,
+          "heading": "2.8.1 Train de marchandises 49800",
+          "page": 26,
+          "evidence": "S.A.). Le jour de l'accident, il était prévu que le convoi parte à 7h39 de Thionville en direction de Bettembourg puis Luxembourg et Pétange. Le convoi circulait sous le certificat de sécurité 6 de CFL Cargo pour le parcours sur le réseau ferré na"
+        },
+        {
+          "surface": "Luxembourg",
+          "char_start": 21671,
+          "char_end": 21681,
+          "heading": "2.8.2 Train express régional 88807",
+          "page": 26,
+          "evidence": "omotrice électrique tri-caisses de série 2200 (type TER2N-ng). L'itinéraire du train prévoyait le départ à Luxembourg (08h27) suivi d'un arrêt commercial à Bettembourg et à Hettange-Grande avec une arrivée finale à Thionville (08h55)"
+        },
+        {
+          "surface": "Luxembourg",
+          "char_start": 21831,
+          "char_end": 21841,
+          "heading": "2.8.2 Train express régional 88807",
+          "page": 26,
+          "evidence": "commercial à Bettembourg et à Hettange-Grande avec une arrivée finale à Thionville (08h55). Ce train circulait entre le Luxembourg et la France du lundi au vendredi et était utilisé principalement par les travailleurs transfrontaliers. Au moment de l"
+        },
+        {
+          "surface": "Luxembourg",
+          "char_start": 24261,
+          "char_end": 24271,
+          "heading": "2.11.1 Données de l'infrastructure ferroviaire",
+          "page": 28,
+          "evidence": "insi que de la régulation du trafic. ## 2.11.1 Données de l'infrastructure ferroviaire distance, données, valeurs = . Luxembourg - Bettembourg - frontière, données, valeurs = 16,6 km. tracé, données, valeurs = . nombre de voies en pleine ligne, don"
+        },
+        {
+          "surface": "Luxembourg",
+          "char_start": 24664,
+          "char_end": 24674,
+          "heading": "2.11.1 Données de l'infrastructure ferroviaire",
+          "page": 28,
+          "evidence": "= 21 ‰. écartement voie, données, valeurs = 1435 mm (écartement standard). rayon de courbe minimal, données, valeurs = Luxembourg - Bettembourg : 491,000 m. , données, valeurs = Bettembourg - Bettembourg-front. : 764,900 m. exploitation, données, va"
+        },
+        {
+          "surface": "Luxembourg",
+          "char_start": 27095,
+          "char_end": 27105,
+          "heading": "2.11.2 Section Bettembourg - frontière",
+          "page": 29,
+          "evidence": "principe d'espacement par la distance consistant à n'admettre dans un tronçon de ligne qu'un seul train est appliqué au Luxembourg. Ces tronçons de ligne sont appelés « sections de block ». L'entrée des trains dans les sections de block ainsi que leu"
+        },
+        {
+          "surface": "Luxembourg",
+          "char_start": 28247,
+          "char_end": 28257,
+          "heading": "2.11.2 Section Bettembourg - frontière",
+          "page": 29,
+          "evidence": "par l'aménagement de jeux d'assentiment. Le système de sécurité ETCS est installé sur le réseau ferré entre Luxembourg et Uckange. Cependant le matériel roulant des CFL malgré qu'il soit équipé de ce système, n'était pas encore autorisé"
+        },
+        {
+          "surface": "Gare de Luxembourg",
+          "char_start": 32671,
+          "char_end": 32690,
+          "heading": "Données tachygraphiques - Trajet à partir de la Gare de Bettembourg (vitesse [km/h] / distance [km])",
+          "page": 45,
+          "evidence": "ènements ATESS - TER 88807 Selon les données de l'enregistreur d'évènements, le TER part à 08h28m58s de la Gare de Luxembourg. À 08h42m48s, il effectue un arrêt en Gare de Bettembourg, pour ensuite repartir en direction de la frontière. Environ"
+        },
+        {
+          "surface": "Luxembourg",
+          "char_start": 32680,
+          "char_end": 32690,
+          "heading": "Données tachygraphiques - Trajet à partir de la Gare de Bettembourg (vitesse [km/h] / distance [km])",
+          "page": 45,
+          "evidence": "ATESS - TER 88807 Selon les données de l'enregistreur d'évènements, le TER part à 08h28m58s de la Gare de Luxembourg. À 08h42m48s, il effectue un arrêt en Gare de Bettembourg, pour ensuite repartir en direction de la frontière. Environ"
+        },
+        {
+          "surface": "Gare de Luxembourg",
+          "char_start": 33864,
+          "char_end": 33882,
+          "heading": "Chronologie",
+          "page": 46,
+          "evidence": "ablir la chronologie des derniers instants du trajet : 08:28:58, distance [km] = 15,04. 08:28:58, lieu/signal = départ Gare de Luxembourg. 08:28:58, vitesse = -. 08:28:58, remarque = 2 min retard. 08:42:48, distance [km] = 3,630. 08:42:48, lieu/signal = arr"
+        },
+        {
+          "surface": "Luxembourg",
+          "char_start": 33872,
+          "char_end": 33882,
+          "heading": "Chronologie",
+          "page": 46,
+          "evidence": "chronologie des derniers instants du trajet : 08:28:58, distance [km] = 15,04. 08:28:58, lieu/signal = départ Gare de Luxembourg. 08:28:58, vitesse = -. 08:28:58, remarque = 2 min retard. 08:42:48, distance [km] = 3,630. 08:42:48, lieu/signal = arr"
+        },
+        {
+          "surface": "Luxembourg",
+          "char_start": 36496,
+          "char_end": 36506,
+          "heading": "2.17.4 Analyse des données des enregistreurs d'évènements de tous les trains CFL ayant empruntés l'itinéraire du TER 88807 (Luxembourg - Bettembourg-frontière) en 2017",
+          "page": 49,
+          "evidence": ".4 Analyse des données des enregistreurs d'évènements de tous les trains CFL ayant empruntés l'itinéraire du TER 88807 (Luxembourg - Bettembourg-frontière) en 2017 Suite au constat de l'absence d'impulsion Memor II+ pour le TER 88807 à hauteur du SFA"
+        },
+        {
+          "surface": "Luxembourg",
+          "char_start": 42010,
+          "char_end": 42020,
+          "heading": "2.17.5.2 Analyse d'un échantillon de données des enregistreurs d'évènements de trains CFL ayant empruntés le même itinéraire (Luxembourg-Bettembourg-frontière) entre septembre et décembre 2016",
+          "page": 51,
+          "evidence": ".2 Analyse d'un échantillon de données des enregistreurs d'évènements de trains CFL ayant empruntés le même itinéraire (Luxembourg-Bettembourg-frontière) entre septembre et décembre 2016 Une analyse des données des enregistreurs d'évènements d'un éch"
+        },
+        {
+          "surface": "Luxembourg",
+          "char_start": 42577,
+          "char_end": 42587,
+          "heading": "2.17.5.2 Analyse d'un échantillon de données des enregistreurs d'évènements de trains CFL ayant empruntés le même itinéraire (Luxembourg-Bettembourg-frontière) entre septembre et décembre 2016",
+          "page": 51,
+          "evidence": "e 2016. Toutes les impulsions du système Memor II+ enregistrées par les engins moteurs ont été analysées pour le trajet Luxembourg-Bettembourg-frontière. Les trains analysés sont les suivants : lundi au vendredi, train = 88701. lundi au vendredi, dé"
+        },
+        {
+          "surface": "Luxembourg",
+          "char_start": 45405,
+          "char_end": 45415,
+          "heading": "3.1 Compte rendu final de la chaîne des évènements",
+          "page": 71,
+          "evidence": "duite du train 49800 composé de deux locomotives de type T13/3000 et de 27 wagons vides de Thionville en passant par le Luxembourg jusqu'à Monceau. A sa prise de service on lui notifie qu'une mise en tête doit être effectuée avant son dépar"
+        },
+        {
+          "surface": "Gare de Luxembourg",
+          "char_start": 45804,
+          "char_end": 45822,
+          "heading": "3.1 Compte rendu final de la chaîne des évènements",
+          "page": 71,
+          "evidence": "de Thionville. Au même moment le deuxième conducteur de train impliqué dans l'accident commence son service à 7h59 à la Gare de Luxembourg. Il a comme première mission de la journée d'assurer la conduite du TER 88807 de Luxembourg-Ville jusqu'à Thionville. L"
+        },
+        {
+          "surface": "Luxembourg",
+          "char_start": 45812,
+          "char_end": 45822,
+          "heading": "3.1 Compte rendu final de la chaîne des évènements",
+          "page": 71,
+          "evidence": "ville. Au même moment le deuxième conducteur de train impliqué dans l'accident commence son service à 7h59 à la Gare de Luxembourg. Il a comme première mission de la journée d'assurer la conduite du TER 88807 de Luxembourg-Ville jusqu'à Thionville. L"
+        },
+        {
+          "surface": "Luxembourg",
+          "char_start": 45904,
+          "char_end": 45914,
+          "heading": "3.1 Compte rendu final de la chaîne des évènements",
+          "page": 71,
+          "evidence": "service à 7h59 à la Gare de Luxembourg. Il a comme première mission de la journée d'assurer la conduite du TER 88807 de Luxembourg-Ville jusqu'à Thionville. Le TER 88807 quitte la Gare de Luxembourg à 08h28m58s en direction de Bettembourg avec deux m"
+        },
+        {
+          "surface": "Luxembourg-Ville",
+          "char_start": 45904,
+          "char_end": 45920,
+          "heading": "3.1 Compte rendu final de la chaîne des évènements",
+          "page": 71,
+          "evidence": "service à 7h59 à la Gare de Luxembourg. Il a comme première mission de la journée d'assurer la conduite du TER 88807 de Luxembourg-Ville jusqu'à Thionville. Le TER 88807 quitte la Gare de Luxembourg à 08h28m58s en direction de Bettembourg avec deux minutes"
+        },
+        {
+          "surface": "Gare de Luxembourg",
+          "char_start": 45964,
+          "char_end": 45982,
+          "heading": "3.1 Compte rendu final de la chaîne des évènements",
+          "page": 71,
+          "evidence": "mission de la journée d'assurer la conduite du TER 88807 de Luxembourg-Ville jusqu'à Thionville. Le TER 88807 quitte la Gare de Luxembourg à 08h28m58s en direction de Bettembourg avec deux minutes de retard. À 08h31m45s le train de marchandises 49800 se met"
+        },
+        {
+          "surface": "Luxembourg",
+          "char_start": 45972,
+          "char_end": 45982,
+          "heading": "3.1 Compte rendu final de la chaîne des évènements",
+          "page": 71,
+          "evidence": "de la journée d'assurer la conduite du TER 88807 de Luxembourg-Ville jusqu'à Thionville. Le TER 88807 quitte la Gare de Luxembourg à 08h28m58s en direction de Bettembourg avec deux minutes de retard. À 08h31m45s le train de marchandises 49800 se met"
+        },
+        {
+          "surface": "Gare de Luxembourg",
+          "char_start": 52630,
+          "char_end": 52648,
+          "heading": "4.5 Annexe V - Résumé de la chronologie de l'accident",
+          "page": 100,
+          "evidence": "807 = . , TM 49800 = mise en tête. , vitesse [km/h] = . 08h28m58s, distance [km] = 15,04. 08h28m58s, TER 88807 = départ Gare de Luxembourg. 08h28m58s, TM 49800 = . 08h28m58s, vitesse [km/h] = . 08h31m45s, distance [km] = -16,295. 08h31m45s, TER 88807 = . 08h"
+        },
+        {
+          "surface": "Luxembourg",
+          "char_start": 52638,
+          "char_end": 52648,
+          "heading": "4.5 Annexe V - Résumé de la chronologie de l'accident",
+          "page": 100,
+          "evidence": ", TM 49800 = mise en tête. , vitesse [km/h] = . 08h28m58s, distance [km] = 15,04. 08h28m58s, TER 88807 = départ Gare de Luxembourg. 08h28m58s, TM 49800 = . 08h28m58s, vitesse [km/h] = . 08h31m45s, distance [km] = -16,295. 08h31m45s, TER 88807 = . 08h"
+        }
+      ]
+    },
+    {
+      "name": "Bettembourg",
+      "surfaces": [
+        "Bettembourg",
+        "Gare de Bettembourg"
+      ],
+      "category": "station",
+      "relation": "route_point",
+      "relation_detail": "stop of TER",
+      "confidence": 0.95,
+      "mentions": [
+        {
+          "surface": "Bettembourg",
+          "char_start": 1381,
+          "char_end": 1392,
+          "heading": "GLOSSAIRE",
+          "page": 9,
+          "evidence": "raires sur le réseau ferré national. PAT, 1 = Personnel d'accompagnement des trains. PDC, 1 = Poste Directeur Centre de Bettembourg. PDCA, 1 = Méthode itérative de gestion de la qualité pour l'amélioration continue des processus, produits ou services"
+        },
+        {
+          "surface": "Bettembourg",
+          "char_start": 1574,
+          "char_end": 1585,
+          "heading": "GLOSSAIRE",
+          "page": 9,
+          "evidence": "amélioration continue des processus, produits ou services (plan, do, check, act). PDT, 1 = Poste Directeur du Triage de Bettembourg. p.k., 1 = Point kilométrique. QSE, 1 = Qualité Sécurité et Environnement. RGE, 1 = Règlement générale d'exploitation."
+        },
+        {
+          "surface": "Bettembourg",
+          "char_start": 3878,
+          "char_end": 3889,
+          "heading": "RÉSUMÉ",
+          "page": 11,
+          "evidence": "un train de marchandises entrent en collision frontale à hauteur d'une aiguille au p.k. 1,481 du secteur « Bettembourg Daereboesch ». Le conducteur du TER est tué sur le coup et l'accompagnateur de train est légèrement bles"
+        },
+        {
+          "surface": "Bettembourg",
+          "char_start": 6329,
+          "char_end": 6340,
+          "heading": "1.1 Déroulement de l'accident",
+          "page": 12,
+          "evidence": "are de Luxembourg avec un retard de 2 minutes. Il effectue vers 8h42, conformément à son horaire, un arrêt commercial à Bettembourg pour ensuite continuer son trajet vers la frontière française. Ce jour-là, tous les voyageurs descendent du"
+        },
+        {
+          "surface": "Gare de Bettembourg",
+          "char_start": 6471,
+          "char_end": 6491,
+          "heading": "1.1 Déroulement de l'accident",
+          "page": 12,
+          "evidence": "te continuer son trajet vers la frontière française. Ce jour-là, tous les voyageurs descendent du train en Gare de Bettembourg. Le train de marchandises 49800 part à 08h31 de Thionville en direction de Bettembourg avec un retard de 52 minutes."
+        },
+        {
+          "surface": "Bettembourg",
+          "char_start": 6480,
+          "char_end": 6491,
+          "heading": "1.1 Déroulement de l'accident",
+          "page": 12,
+          "evidence": "uer son trajet vers la frontière française. Ce jour-là, tous les voyageurs descendent du train en Gare de Bettembourg. Le train de marchandises 49800 part à 08h31 de Thionville en direction de Bettembourg avec un retard de 52 minutes."
+        },
+        {
+          "surface": "Bettembourg",
+          "char_start": 6567,
+          "char_end": 6578,
+          "heading": "1.1 Déroulement de l'accident",
+          "page": 12,
+          "evidence": "cendent du train en Gare de Bettembourg. Le train de marchandises 49800 part à 08h31 de Thionville en direction de Bettembourg avec un retard de 52 minutes. L'itinéraire du convoi prévoyait l'acheminement de 27 wagons vides de Strasb"
+        },
+        {
+          "surface": "Bettembourg",
+          "char_start": 8727,
+          "char_end": 8738,
+          "heading": "1.1 Déroulement de l'accident",
+          "page": 12,
+          "evidence": "extérieure des deux dernières caisses de l'automotrice est déformée sur toute sa longueur. Au poste directeur centre de Bettembourg (PDC) les agents se rendent compte immédiatement après l'impact qu'un incident s'est produit. Le tableau de commande op"
+        },
+        {
+          "surface": "Bettembourg",
+          "char_start": 11301,
+          "char_end": 11312,
+          "heading": "1.3 Lieu de l'accident",
+          "page": 13,
+          "evidence": "1.3 Lieu de l'accident La collision a eu lieu au Sud du Luxembourg, à Dudelange, à hauteur de l'aiguille 3 du secteur « Bettembourg - Daereboesch », environ 1,5 km en amont de la frontière française. Le trafic journalier sur cette partie du réseau en"
+        },
+        {
+          "surface": "Bettembourg",
+          "char_start": 15052,
+          "char_end": 15063,
+          "heading": "2.3 Les itinéraires",
+          "page": 20,
+          "evidence": "r la voie appelée « 2 SNCF », puis la voie 100 et la voie 300 pour entrer dans la Gare de triage de Bettembourg. L'itinéraire du TER 88807 prévoyait le trajet entre Luxembourg-Ville et Thionville en passant par Bettembourg. A haute"
+        },
+        {
+          "surface": "Bettembourg",
+          "char_start": 15163,
+          "char_end": 15174,
+          "heading": "2.3 Les itinéraires",
+          "page": 20,
+          "evidence": "iage de Bettembourg. L'itinéraire du TER 88807 prévoyait le trajet entre Luxembourg-Ville et Thionville en passant par Bettembourg. A hauteur du centre de triage de Bettembourg, il était prévu qu'il emprunte la voie 02 pour ensuite, après son arrêt e"
+        },
+        {
+          "surface": "Bettembourg",
+          "char_start": 15209,
+          "char_end": 15220,
+          "heading": "2.3 Les itinéraires",
+          "page": 20,
+          "evidence": "7 prévoyait le trajet entre Luxembourg-Ville et Thionville en passant par Bettembourg. A hauteur du centre de triage de Bettembourg, il était prévu qu'il emprunte la voie 02 pour ensuite, après son arrêt et le passage du train de marchandises 49800, u"
+        },
+        {
+          "surface": "Bettembourg",
+          "char_start": 21207,
+          "char_end": 21218,
+          "heading": "2.8.1 Train de marchandises 49800",
+          "page": 26,
+          "evidence": "x-Lorraine-Italie S.A.). Le jour de l'accident, il était prévu que le convoi parte à 7h39 de Thionville en direction de Bettembourg puis Luxembourg et Pétange. Le convoi circulait sous le certificat de sécurité 6 de CFL Cargo pour le parcours sur le"
+        },
+        {
+          "surface": "Bettembourg",
+          "char_start": 21724,
+          "char_end": 21735,
+          "heading": "2.8.2 Train express régional 88807",
+          "page": 26,
+          "evidence": "ype TER2N-ng). L'itinéraire du train prévoyait le départ à Luxembourg (08h27) suivi d'un arrêt commercial à Bettembourg et à Hettange-Grande avec une arrivée finale à Thionville (08h55). Ce train circulait entre le Luxembourg et la France"
+        },
+        {
+          "surface": "Bettembourg",
+          "char_start": 24274,
+          "char_end": 24285,
+          "heading": "2.11.1 Données de l'infrastructure ferroviaire",
+          "page": 28,
+          "evidence": "a régulation du trafic. ## 2.11.1 Données de l'infrastructure ferroviaire distance, données, valeurs = . Luxembourg - Bettembourg - frontière, données, valeurs = 16,6 km. tracé, données, valeurs = . nombre de voies en pleine ligne, données, valeurs"
+        },
+        {
+          "surface": "Bettembourg",
+          "char_start": 24677,
+          "char_end": 24688,
+          "heading": "2.11.1 Données de l'infrastructure ferroviaire",
+          "page": 28,
+          "evidence": "tement voie, données, valeurs = 1435 mm (écartement standard). rayon de courbe minimal, données, valeurs = Luxembourg - Bettembourg : 491,000 m. , données, valeurs = Bettembourg - Bettembourg-front. : 764,900 m. exploitation, données, valeurs = . gest"
+        },
+        {
+          "surface": "Bettembourg",
+          "char_start": 24723,
+          "char_end": 24734,
+          "heading": "2.11.1 Données de l'infrastructure ferroviaire",
+          "page": 28,
+          "evidence": "ement standard). rayon de courbe minimal, données, valeurs = Luxembourg - Bettembourg : 491,000 m. , données, valeurs = Bettembourg - Bettembourg-front. : 764,900 m. exploitation, données, valeurs = . gestionnaire d'infrastructure, données, valeurs ="
+        },
+        {
+          "surface": "Bettembourg",
+          "char_start": 24737,
+          "char_end": 24748,
+          "heading": "2.11.1 Données de l'infrastructure ferroviaire",
+          "page": 28,
+          "evidence": "). rayon de courbe minimal, données, valeurs = Luxembourg - Bettembourg : 491,000 m. , données, valeurs = Bettembourg - Bettembourg-front. : 764,900 m. exploitation, données, valeurs = . gestionnaire d'infrastructure, données, valeurs = CFL. périodes"
+        },
+        {
+          "surface": "Bettembourg",
+          "char_start": 26357,
+          "char_end": 26368,
+          "heading": "2.11.2 Section Bettembourg - frontière",
+          "page": 29,
+          "evidence": "ence du réseau 2017-ACF 7 Cette date limite a été prolongée au 31.12.2019 au cours de l'année 2017. ## 2.11.2 Section Bettembourg - frontière En ce qui concerne l'itinéraire du TER, la vitesse maximale autorisée dans le sens Bettembourg frontière es"
+        },
+        {
+          "surface": "Bettembourg",
+          "char_start": 26464,
+          "char_end": 26475,
+          "heading": "2.11.2 Section Bettembourg - frontière",
+          "page": 29,
+          "evidence": "11.2 Section Bettembourg - frontière En ce qui concerne l'itinéraire du TER, la vitesse maximale autorisée dans le sens Bettembourg frontière est de 140 km/h. Pour l'itinéraire du train de marchandises la vitesse maximale autorisée est de 140 km/h jus"
+        },
+        {
+          "surface": "Bettembourg",
+          "char_start": 27506,
+          "char_end": 27517,
+          "heading": "2.11.2 Section Bettembourg - frontière",
+          "page": 29,
+          "evidence": "soit la voie libre (avec ou sans réduction de la vitesse). Le contrôle de l'occupation des voies de pleine ligne entre Bettembourg et Thionville est réalisé par des circuits de voie. L'espacement des trains en Gare de Bettembourg sur la voie 01 et 02"
+        },
+        {
+          "surface": "Gare de Bettembourg",
+          "char_start": 27597,
+          "char_end": 27616,
+          "heading": "2.11.2 Section Bettembourg - frontière",
+          "page": 29,
+          "evidence": "voies de pleine ligne entre Bettembourg et Thionville est réalisé par des circuits de voie. L'espacement des trains en Gare de Bettembourg sur la voie 01 et 02 est réalisé par le système de block automatique à voie unique. Pour les voies de la pleine ligne d"
+        },
+        {
+          "surface": "Bettembourg",
+          "char_start": 27605,
+          "char_end": 27616,
+          "heading": "2.11.2 Section Bettembourg - frontière",
+          "page": 29,
+          "evidence": "e pleine ligne entre Bettembourg et Thionville est réalisé par des circuits de voie. L'espacement des trains en Gare de Bettembourg sur la voie 01 et 02 est réalisé par le système de block automatique à voie unique. Pour les voies de la pleine ligne d"
+        },
+        {
+          "surface": "Bettembourg",
+          "char_start": 27767,
+          "char_end": 27778,
+          "heading": "2.11.2 Section Bettembourg - frontière",
+          "page": 29,
+          "evidence": "sé par le système de block automatique à voie unique. Pour les voies de la pleine ligne de la section frontalière entre Bettembourg et Thionville, l'espacement est réalisé par le système SNCF du block automatique lumineux ordinaire (BAL) équipé d'inst"
+        },
+        {
+          "surface": "Gare de Bettembourg",
+          "char_start": 32436,
+          "char_end": 32455,
+          "heading": "Données tachygraphiques - Trajet à partir de la Gare de Bettembourg (vitesse [km/h] / distance [km])",
+          "page": 45,
+          "evidence": "rme le conducteur de train sur la position de voie libre d'un SFAv. ## Données tachygraphiques - Trajet à partir de la Gare de Bettembourg (vitesse [km/h] / distance [km]) Représentation graphique de l'extrait de l'enregistrement d'évènements ATESS - TER 888"
+        },
+        {
+          "surface": "Bettembourg",
+          "char_start": 32444,
+          "char_end": 32455,
+          "heading": "Données tachygraphiques - Trajet à partir de la Gare de Bettembourg (vitesse [km/h] / distance [km])",
+          "page": 45,
+          "evidence": "onducteur de train sur la position de voie libre d'un SFAv. ## Données tachygraphiques - Trajet à partir de la Gare de Bettembourg (vitesse [km/h] / distance [km]) Représentation graphique de l'extrait de l'enregistrement d'évènements ATESS - TER 888"
+        },
+        {
+          "surface": "Gare de Bettembourg",
+          "char_start": 32729,
+          "char_end": 32748,
+          "heading": "Données tachygraphiques - Trajet à partir de la Gare de Bettembourg (vitesse [km/h] / distance [km])",
+          "page": 45,
+          "evidence": "gistreur d'évènements, le TER part à 08h28m58s de la Gare de Luxembourg. À 08h42m48s, il effectue un arrêt en Gare de Bettembourg, pour ensuite repartir en direction de la frontière. Environ une minute et demie plus tard il passe le SFAv Adm. L'impu"
+        },
+        {
+          "surface": "Bettembourg",
+          "char_start": 32737,
+          "char_end": 32748,
+          "heading": "Données tachygraphiques - Trajet à partir de la Gare de Bettembourg (vitesse [km/h] / distance [km])",
+          "page": 45,
+          "evidence": "d'évènements, le TER part à 08h28m58s de la Gare de Luxembourg. À 08h42m48s, il effectue un arrêt en Gare de Bettembourg, pour ensuite repartir en direction de la frontière. Environ une minute et demie plus tard il passe le SFAv Adm. L'impu"
+        },
+        {
+          "surface": "Gare de Bettembourg",
+          "char_start": 34005,
+          "char_end": 34024,
+          "heading": "Chronologie",
+          "page": 46,
+          "evidence": "8:28:58, vitesse = -. 08:28:58, remarque = 2 min retard. 08:42:48, distance [km] = 3,630. 08:42:48, lieu/signal = arrêt Gare de Bettembourg. 08:42:48, vitesse = -. 08:42:48, remarque = 2 min retard. 08:43:22, distance [km] = 3,630. 08:43:22, lieu/signal = dép"
+        },
+        {
+          "surface": "Bettembourg",
+          "char_start": 34013,
+          "char_end": 34024,
+          "heading": "Chronologie",
+          "page": 46,
+          "evidence": "vitesse = -. 08:28:58, remarque = 2 min retard. 08:42:48, distance [km] = 3,630. 08:42:48, lieu/signal = arrêt Gare de Bettembourg. 08:42:48, vitesse = -. 08:42:48, remarque = 2 min retard. 08:43:22, distance [km] = 3,630. 08:43:22, lieu/signal = dép"
+        },
+        {
+          "surface": "Gare de Bettembourg",
+          "char_start": 34148,
+          "char_end": 34167,
+          "heading": "Chronologie",
+          "page": 46,
+          "evidence": ":42:48, vitesse = -. 08:42:48, remarque = 2 min retard. 08:43:22, distance [km] = 3,630. 08:43:22, lieu/signal = départ Gare de Bettembourg. 08:43:22, vitesse = -. 08:43:22, remarque = 2 min retard. 08:44:50 8, distance [km] = 1,590. 08:44:50 8, lieu/signal ="
+        },
+        {
+          "surface": "Bettembourg",
+          "char_start": 34156,
+          "char_end": 34167,
+          "heading": "Chronologie",
+          "page": 46,
+          "evidence": "vitesse = -. 08:42:48, remarque = 2 min retard. 08:43:22, distance [km] = 3,630. 08:43:22, lieu/signal = départ Gare de Bettembourg. 08:43:22, vitesse = -. 08:43:22, remarque = 2 min retard. 08:44:50 8, distance [km] = 1,590. 08:44:50 8, lieu/signal ="
+        },
+        {
+          "surface": "Bettembourg",
+          "char_start": 36509,
+          "char_end": 36520,
+          "heading": "2.17.4 Analyse des données des enregistreurs d'évènements de tous les trains CFL ayant empruntés l'itinéraire du TER 88807 (Luxembourg - Bettembourg-frontière) en 2017",
+          "page": 49,
+          "evidence": "s données des enregistreurs d'évènements de tous les trains CFL ayant empruntés l'itinéraire du TER 88807 (Luxembourg - Bettembourg-frontière) en 2017 Suite au constat de l'absence d'impulsion Memor II+ pour le TER 88807 à hauteur du SFAv Adm, une ana"
+        },
+        {
+          "surface": "Bettembourg",
+          "char_start": 42021,
+          "char_end": 42032,
+          "heading": "2.17.5.2 Analyse d'un échantillon de données des enregistreurs d'évènements de trains CFL ayant empruntés le même itinéraire (Luxembourg-Bettembourg-frontière) entre septembre et décembre 2016",
+          "page": 51,
+          "evidence": "d'un échantillon de données des enregistreurs d'évènements de trains CFL ayant empruntés le même itinéraire (Luxembourg-Bettembourg-frontière) entre septembre et décembre 2016 Une analyse des données des enregistreurs d'évènements d'un échantillon de"
+        },
+        {
+          "surface": "Bettembourg",
+          "char_start": 42588,
+          "char_end": 42599,
+          "heading": "2.17.5.2 Analyse d'un échantillon de données des enregistreurs d'évènements de trains CFL ayant empruntés le même itinéraire (Luxembourg-Bettembourg-frontière) entre septembre et décembre 2016",
+          "page": 51,
+          "evidence": "tes les impulsions du système Memor II+ enregistrées par les engins moteurs ont été analysées pour le trajet Luxembourg-Bettembourg-frontière. Les trains analysés sont les suivants : lundi au vendredi, train = 88701. lundi au vendredi, départ prévu à"
+        },
+        {
+          "surface": "Bettembourg",
+          "char_start": 46011,
+          "char_end": 46022,
+          "heading": "3.1 Compte rendu final de la chaîne des évènements",
+          "page": 71,
+          "evidence": "TER 88807 de Luxembourg-Ville jusqu'à Thionville. Le TER 88807 quitte la Gare de Luxembourg à 08h28m58s en direction de Bettembourg avec deux minutes de retard. À 08h31m45s le train de marchandises 49800 se met en mouvement en direction de la frontièr"
+        },
+        {
+          "surface": "Gare de Bettembourg",
+          "char_start": 46323,
+          "char_end": 46342,
+          "heading": "3.1 Compte rendu final de la chaîne des évènements",
+          "page": 71,
+          "evidence": "environ 100km/h. Tous les signaux qu'il rencontre sont en position de voie libre. À 08h42m48s le TER 88807 s'arrête en Gare de Bettembourg où tous les passagers descendent du train. Le TER repart vers la France à 08h43m22s. Etant donné que les itinéraires de"
+        },
+        {
+          "surface": "Bettembourg",
+          "char_start": 46331,
+          "char_end": 46342,
+          "heading": "3.1 Compte rendu final de la chaîne des évènements",
+          "page": 71,
+          "evidence": "100km/h. Tous les signaux qu'il rencontre sont en position de voie libre. À 08h42m48s le TER 88807 s'arrête en Gare de Bettembourg où tous les passagers descendent du train. Le TER repart vers la France à 08h43m22s. Etant donné que les itinéraires de"
+        },
+        {
+          "surface": "Bettembourg",
+          "char_start": 46530,
+          "char_end": 46541,
+          "heading": "3.1 Compte rendu final de la chaîne des évènements",
+          "page": 71,
+          "evidence": "ance à 08h43m22s. Etant donné que les itinéraires des 2 trains se coupent à hauteur de l'entrée de la Gare de triage de Bettembourg entre les aiguilles n°2 et n°3 sur une distance d'environ 80 m, les chefs de circulation du PDC de Bettembourg prennent"
+        },
+        {
+          "surface": "Bettembourg",
+          "char_start": 46641,
+          "char_end": 46652,
+          "heading": "3.1 Compte rendu final de la chaîne des évènements",
+          "page": 71,
+          "evidence": "riage de Bettembourg entre les aiguilles n°2 et n°3 sur une distance d'environ 80 m, les chefs de circulation du PDC de Bettembourg prennent la décision de donner la priorité au train de marchandises 49800, obligeant le TER 88807 à s'arrêter en amont"
+        },
+        {
+          "surface": "Bettembourg",
+          "char_start": 46840,
+          "char_end": 46851,
+          "heading": "3.1 Compte rendu final de la chaîne des évènements",
+          "page": 71,
+          "evidence": "49800, obligeant le TER 88807 à s'arrêter en amont du SFP Dm. Les itinéraires sont enclenchés en conséquence au PDC de Bettembourg. La position du SFP Dm exige l'arrêt du TER 88807. Peu avant la frontière, le train de marchandises 49800 franc"
+        },
+        {
+          "surface": "Gare de Bettembourg",
+          "char_start": 52901,
+          "char_end": 52920,
+          "heading": "4.5 Annexe V - Résumé de la chronologie de l'accident",
+          "page": 100,
+          "evidence": "800 = mise en mouvement. 08h31m45s, vitesse [km/h] = . 08h42m48s, distance [km] = 3,630. 08h42m48s, TER 88807 = arrêt Gare de Bettembourg. 08h42m48s, TM 49800 = . 08h42m48s, vitesse [km/h] = . , distance [km] = . , TER 88807 = tous les voyageurs descendent"
+        },
+        {
+          "surface": "Bettembourg",
+          "char_start": 52909,
+          "char_end": 52920,
+          "heading": "4.5 Annexe V - Résumé de la chronologie de l'accident",
+          "page": 100,
+          "evidence": "se en mouvement. 08h31m45s, vitesse [km/h] = . 08h42m48s, distance [km] = 3,630. 08h42m48s, TER 88807 = arrêt Gare de Bettembourg. 08h42m48s, TM 49800 = . 08h42m48s, vitesse [km/h] = . , distance [km] = . , TER 88807 = tous les voyageurs descendent"
+        },
+        {
+          "surface": "Gare de Bettembourg",
+          "char_start": 53150,
+          "char_end": 53169,
+          "heading": "4.5 Annexe V - Résumé de la chronologie de l'accident",
+          "page": 100,
+          "evidence": "escendent du train. , TM 49800 = . , vitesse [km/h] = . 08h43m22s, distance [km] = 3,630. 08h43m22s, TER 88807 = départ Gare de Bettembourg. 08h43m22s, TM 49800 = . 08h43m22s, vitesse [km/h] = . , distance [km] = enclenchement itinéraire PDC. , TER 88807 = en"
+        },
+        {
+          "surface": "Bettembourg",
+          "char_start": 53158,
+          "char_end": 53169,
+          "heading": "4.5 Annexe V - Résumé de la chronologie de l'accident",
+          "page": 100,
+          "evidence": "t du train. , TM 49800 = . , vitesse [km/h] = . 08h43m22s, distance [km] = 3,630. 08h43m22s, TER 88807 = départ Gare de Bettembourg. 08h43m22s, TM 49800 = . 08h43m22s, vitesse [km/h] = . , distance [km] = enclenchement itinéraire PDC. , TER 88807 = en"
+        }
+      ]
+    },
+    {
+      "name": "voie 02",
+      "surfaces": [
+        "voie 02"
+      ],
+      "category": "track",
+      "relation": "route_point",
+      "relation_detail": "track at Bettembourg",
+      "confidence": 0.85,
+      "mentions": [
+        {
+          "surface": "voie 02",
+          "char_start": 15255,
+          "char_end": 15262,
+          "heading": "2.3 Les itinéraires",
+          "page": 20,
+          "evidence": "t Thionville en passant par Bettembourg. A hauteur du centre de triage de Bettembourg, il était prévu qu'il emprunte la voie 02 pour ensuite, après son arrêt et le passage du train de marchandises 49800, utiliser la voie de pleine ligne appelée «"
+        }
+      ]
+    },
+    {
+      "name": "Bettembourg",
+      "surfaces": [
+        "Bettembourg",
+        "Gare de triage de Bettembourg",
+        "Triage de Bettembourg",
+        "centre de triage de Bettembourg",
+        "zone de triage"
+      ],
+      "category": "shunting yard",
+      "relation": "route_point",
+      "relation_detail": "destination yard of freight train",
+      "confidence": 0.95,
+      "mentions": [
+        {
+          "surface": "Bettembourg",
+          "char_start": 1381,
+          "char_end": 1392,
+          "heading": "GLOSSAIRE",
+          "page": 9,
+          "evidence": "raires sur le réseau ferré national. PAT, 1 = Personnel d'accompagnement des trains. PDC, 1 = Poste Directeur Centre de Bettembourg. PDCA, 1 = Méthode itérative de gestion de la qualité pour l'amélioration continue des processus, produits ou services"
+        },
+        {
+          "surface": "Triage de Bettembourg",
+          "char_start": 1564,
+          "char_end": 1585,
+          "heading": "GLOSSAIRE",
+          "page": 9,
+          "evidence": "té pour l'amélioration continue des processus, produits ou services (plan, do, check, act). PDT, 1 = Poste Directeur du Triage de Bettembourg. p.k., 1 = Point kilométrique. QSE, 1 = Qualité Sécurité et Environnement. RGE, 1 = Règlement générale d'exploitation."
+        },
+        {
+          "surface": "Bettembourg",
+          "char_start": 1574,
+          "char_end": 1585,
+          "heading": "GLOSSAIRE",
+          "page": 9,
+          "evidence": "amélioration continue des processus, produits ou services (plan, do, check, act). PDT, 1 = Poste Directeur du Triage de Bettembourg. p.k., 1 = Point kilométrique. QSE, 1 = Qualité Sécurité et Environnement. RGE, 1 = Règlement générale d'exploitation."
+        },
+        {
+          "surface": "Bettembourg",
+          "char_start": 3878,
+          "char_end": 3889,
+          "heading": "RÉSUMÉ",
+          "page": 11,
+          "evidence": "un train de marchandises entrent en collision frontale à hauteur d'une aiguille au p.k. 1,481 du secteur « Bettembourg Daereboesch ». Le conducteur du TER est tué sur le coup et l'accompagnateur de train est légèrement bles"
+        },
+        {
+          "surface": "Bettembourg",
+          "char_start": 6329,
+          "char_end": 6340,
+          "heading": "1.1 Déroulement de l'accident",
+          "page": 12,
+          "evidence": "are de Luxembourg avec un retard de 2 minutes. Il effectue vers 8h42, conformément à son horaire, un arrêt commercial à Bettembourg pour ensuite continuer son trajet vers la frontière française. Ce jour-là, tous les voyageurs descendent du"
+        },
+        {
+          "surface": "Bettembourg",
+          "char_start": 6480,
+          "char_end": 6491,
+          "heading": "1.1 Déroulement de l'accident",
+          "page": 12,
+          "evidence": "uer son trajet vers la frontière française. Ce jour-là, tous les voyageurs descendent du train en Gare de Bettembourg. Le train de marchandises 49800 part à 08h31 de Thionville en direction de Bettembourg avec un retard de 52 minutes."
+        },
+        {
+          "surface": "Bettembourg",
+          "char_start": 6567,
+          "char_end": 6578,
+          "heading": "1.1 Déroulement de l'accident",
+          "page": 12,
+          "evidence": "cendent du train en Gare de Bettembourg. Le train de marchandises 49800 part à 08h31 de Thionville en direction de Bettembourg avec un retard de 52 minutes. L'itinéraire du convoi prévoyait l'acheminement de 27 wagons vides de Strasb"
+        },
+        {
+          "surface": "Bettembourg",
+          "char_start": 8727,
+          "char_end": 8738,
+          "heading": "1.1 Déroulement de l'accident",
+          "page": 12,
+          "evidence": "extérieure des deux dernières caisses de l'automotrice est déformée sur toute sa longueur. Au poste directeur centre de Bettembourg (PDC) les agents se rendent compte immédiatement après l'impact qu'un incident s'est produit. Le tableau de commande op"
+        },
+        {
+          "surface": "Bettembourg",
+          "char_start": 11301,
+          "char_end": 11312,
+          "heading": "1.3 Lieu de l'accident",
+          "page": 13,
+          "evidence": "1.3 Lieu de l'accident La collision a eu lieu au Sud du Luxembourg, à Dudelange, à hauteur de l'aiguille 3 du secteur « Bettembourg - Daereboesch », environ 1,5 km en amont de la frontière française. Le trafic journalier sur cette partie du réseau en"
+        },
+        {
+          "surface": "Gare de triage de Bettembourg",
+          "char_start": 15031,
+          "char_end": 15063,
+          "heading": "2.3 Les itinéraires",
+          "page": 20,
+          "evidence": "Il devait emprunter la voie appelée « 2 SNCF », puis la voie 100 et la voie 300 pour entrer dans la Gare de triage de Bettembourg. L'itinéraire du TER 88807 prévoyait le trajet entre Luxembourg-Ville et Thionville en passant par Bettembourg. A haute"
+        },
+        {
+          "surface": "Bettembourg",
+          "char_start": 15052,
+          "char_end": 15063,
+          "heading": "2.3 Les itinéraires",
+          "page": 20,
+          "evidence": "r la voie appelée « 2 SNCF », puis la voie 100 et la voie 300 pour entrer dans la Gare de triage de Bettembourg. L'itinéraire du TER 88807 prévoyait le trajet entre Luxembourg-Ville et Thionville en passant par Bettembourg. A haute"
+        },
+        {
+          "surface": "Bettembourg",
+          "char_start": 15163,
+          "char_end": 15174,
+          "heading": "2.3 Les itinéraires",
+          "page": 20,
+          "evidence": "iage de Bettembourg. L'itinéraire du TER 88807 prévoyait le trajet entre Luxembourg-Ville et Thionville en passant par Bettembourg. A hauteur du centre de triage de Bettembourg, il était prévu qu'il emprunte la voie 02 pour ensuite, après son arrêt e"
+        },
+        {
+          "surface": "centre de triage de Bettembourg",
+          "char_start": 15189,
+          "char_end": 15220,
+          "heading": "2.3 Les itinéraires",
+          "page": 20,
+          "evidence": "inéraire du TER 88807 prévoyait le trajet entre Luxembourg-Ville et Thionville en passant par Bettembourg. A hauteur du centre de triage de Bettembourg, il était prévu qu'il emprunte la voie 02 pour ensuite, après son arrêt et le passage du train de marchandises 49800, u"
+        },
+        {
+          "surface": "Bettembourg",
+          "char_start": 15209,
+          "char_end": 15220,
+          "heading": "2.3 Les itinéraires",
+          "page": 20,
+          "evidence": "7 prévoyait le trajet entre Luxembourg-Ville et Thionville en passant par Bettembourg. A hauteur du centre de triage de Bettembourg, il était prévu qu'il emprunte la voie 02 pour ensuite, après son arrêt et le passage du train de marchandises 49800, u"
+        },
+        {
+          "surface": "zone de triage",
+          "char_start": 19544,
+          "char_end": 19558,
+          "heading": "2.7 Extrait du logiciel d'information du trafic ferroviaire ARAMIS",
+          "page": 25,
+          "evidence": ". On peut voir que l'itinéraire du TER est tracé jusqu'au SFP Dm et celui du TM 49800 prévoit l'entrée dans la zone de triage. Il est à noter que le logiciel ne sert pas à gérer le trafic, il représente uniquement l'état actuel de la partie du r"
+        },
+        {
+          "surface": "Bettembourg",
+          "char_start": 21207,
+          "char_end": 21218,
+          "heading": "2.8.1 Train de marchandises 49800",
+          "page": 26,
+          "evidence": "x-Lorraine-Italie S.A.). Le jour de l'accident, il était prévu que le convoi parte à 7h39 de Thionville en direction de Bettembourg puis Luxembourg et Pétange. Le convoi circulait sous le certificat de sécurité 6 de CFL Cargo pour le parcours sur le"
+        },
+        {
+          "surface": "Bettembourg",
+          "char_start": 21724,
+          "char_end": 21735,
+          "heading": "2.8.2 Train express régional 88807",
+          "page": 26,
+          "evidence": "ype TER2N-ng). L'itinéraire du train prévoyait le départ à Luxembourg (08h27) suivi d'un arrêt commercial à Bettembourg et à Hettange-Grande avec une arrivée finale à Thionville (08h55). Ce train circulait entre le Luxembourg et la France"
+        },
+        {
+          "surface": "Bettembourg",
+          "char_start": 24274,
+          "char_end": 24285,
+          "heading": "2.11.1 Données de l'infrastructure ferroviaire",
+          "page": 28,
+          "evidence": "a régulation du trafic. ## 2.11.1 Données de l'infrastructure ferroviaire distance, données, valeurs = . Luxembourg - Bettembourg - frontière, données, valeurs = 16,6 km. tracé, données, valeurs = . nombre de voies en pleine ligne, données, valeurs"
+        },
+        {
+          "surface": "Bettembourg",
+          "char_start": 24677,
+          "char_end": 24688,
+          "heading": "2.11.1 Données de l'infrastructure ferroviaire",
+          "page": 28,
+          "evidence": "tement voie, données, valeurs = 1435 mm (écartement standard). rayon de courbe minimal, données, valeurs = Luxembourg - Bettembourg : 491,000 m. , données, valeurs = Bettembourg - Bettembourg-front. : 764,900 m. exploitation, données, valeurs = . gest"
+        },
+        {
+          "surface": "Bettembourg",
+          "char_start": 24723,
+          "char_end": 24734,
+          "heading": "2.11.1 Données de l'infrastructure ferroviaire",
+          "page": 28,
+          "evidence": "ement standard). rayon de courbe minimal, données, valeurs = Luxembourg - Bettembourg : 491,000 m. , données, valeurs = Bettembourg - Bettembourg-front. : 764,900 m. exploitation, données, valeurs = . gestionnaire d'infrastructure, données, valeurs ="
+        },
+        {
+          "surface": "Bettembourg",
+          "char_start": 24737,
+          "char_end": 24748,
+          "heading": "2.11.1 Données de l'infrastructure ferroviaire",
+          "page": 28,
+          "evidence": "). rayon de courbe minimal, données, valeurs = Luxembourg - Bettembourg : 491,000 m. , données, valeurs = Bettembourg - Bettembourg-front. : 764,900 m. exploitation, données, valeurs = . gestionnaire d'infrastructure, données, valeurs = CFL. périodes"
+        },
+        {
+          "surface": "Bettembourg",
+          "char_start": 26357,
+          "char_end": 26368,
+          "heading": "2.11.2 Section Bettembourg - frontière",
+          "page": 29,
+          "evidence": "ence du réseau 2017-ACF 7 Cette date limite a été prolongée au 31.12.2019 au cours de l'année 2017. ## 2.11.2 Section Bettembourg - frontière En ce qui concerne l'itinéraire du TER, la vitesse maximale autorisée dans le sens Bettembourg frontière es"
+        },
+        {
+          "surface": "Bettembourg",
+          "char_start": 26464,
+          "char_end": 26475,
+          "heading": "2.11.2 Section Bettembourg - frontière",
+          "page": 29,
+          "evidence": "11.2 Section Bettembourg - frontière En ce qui concerne l'itinéraire du TER, la vitesse maximale autorisée dans le sens Bettembourg frontière est de 140 km/h. Pour l'itinéraire du train de marchandises la vitesse maximale autorisée est de 140 km/h jus"
+        },
+        {
+          "surface": "Bettembourg",
+          "char_start": 27506,
+          "char_end": 27517,
+          "heading": "2.11.2 Section Bettembourg - frontière",
+          "page": 29,
+          "evidence": "soit la voie libre (avec ou sans réduction de la vitesse). Le contrôle de l'occupation des voies de pleine ligne entre Bettembourg et Thionville est réalisé par des circuits de voie. L'espacement des trains en Gare de Bettembourg sur la voie 01 et 02"
+        },
+        {
+          "surface": "Bettembourg",
+          "char_start": 27605,
+          "char_end": 27616,
+          "heading": "2.11.2 Section Bettembourg - frontière",
+          "page": 29,
+          "evidence": "e pleine ligne entre Bettembourg et Thionville est réalisé par des circuits de voie. L'espacement des trains en Gare de Bettembourg sur la voie 01 et 02 est réalisé par le système de block automatique à voie unique. Pour les voies de la pleine ligne d"
+        },
+        {
+          "surface": "Bettembourg",
+          "char_start": 27767,
+          "char_end": 27778,
+          "heading": "2.11.2 Section Bettembourg - frontière",
+          "page": 29,
+          "evidence": "sé par le système de block automatique à voie unique. Pour les voies de la pleine ligne de la section frontalière entre Bettembourg et Thionville, l'espacement est réalisé par le système SNCF du block automatique lumineux ordinaire (BAL) équipé d'inst"
+        },
+        {
+          "surface": "Bettembourg",
+          "char_start": 32444,
+          "char_end": 32455,
+          "heading": "Données tachygraphiques - Trajet à partir de la Gare de Bettembourg (vitesse [km/h] / distance [km])",
+          "page": 45,
+          "evidence": "onducteur de train sur la position de voie libre d'un SFAv. ## Données tachygraphiques - Trajet à partir de la Gare de Bettembourg (vitesse [km/h] / distance [km]) Représentation graphique de l'extrait de l'enregistrement d'évènements ATESS - TER 888"
+        },
+        {
+          "surface": "Bettembourg",
+          "char_start": 32737,
+          "char_end": 32748,
+          "heading": "Données tachygraphiques - Trajet à partir de la Gare de Bettembourg (vitesse [km/h] / distance [km])",
+          "page": 45,
+          "evidence": "d'évènements, le TER part à 08h28m58s de la Gare de Luxembourg. À 08h42m48s, il effectue un arrêt en Gare de Bettembourg, pour ensuite repartir en direction de la frontière. Environ une minute et demie plus tard il passe le SFAv Adm. L'impu"
+        },
+        {
+          "surface": "Bettembourg",
+          "char_start": 34013,
+          "char_end": 34024,
+          "heading": "Chronologie",
+          "page": 46,
+          "evidence": "vitesse = -. 08:28:58, remarque = 2 min retard. 08:42:48, distance [km] = 3,630. 08:42:48, lieu/signal = arrêt Gare de Bettembourg. 08:42:48, vitesse = -. 08:42:48, remarque = 2 min retard. 08:43:22, distance [km] = 3,630. 08:43:22, lieu/signal = dép"
+        },
+        {
+          "surface": "Bettembourg",
+          "char_start": 34156,
+          "char_end": 34167,
+          "heading": "Chronologie",
+          "page": 46,
+          "evidence": "vitesse = -. 08:42:48, remarque = 2 min retard. 08:43:22, distance [km] = 3,630. 08:43:22, lieu/signal = départ Gare de Bettembourg. 08:43:22, vitesse = -. 08:43:22, remarque = 2 min retard. 08:44:50 8, distance [km] = 1,590. 08:44:50 8, lieu/signal ="
+        },
+        {
+          "surface": "Bettembourg",
+          "char_start": 36509,
+          "char_end": 36520,
+          "heading": "2.17.4 Analyse des données des enregistreurs d'évènements de tous les trains CFL ayant empruntés l'itinéraire du TER 88807 (Luxembourg - Bettembourg-frontière) en 2017",
+          "page": 49,
+          "evidence": "s données des enregistreurs d'évènements de tous les trains CFL ayant empruntés l'itinéraire du TER 88807 (Luxembourg - Bettembourg-frontière) en 2017 Suite au constat de l'absence d'impulsion Memor II+ pour le TER 88807 à hauteur du SFAv Adm, une ana"
+        },
+        {
+          "surface": "Bettembourg",
+          "char_start": 42021,
+          "char_end": 42032,
+          "heading": "2.17.5.2 Analyse d'un échantillon de données des enregistreurs d'évènements de trains CFL ayant empruntés le même itinéraire (Luxembourg-Bettembourg-frontière) entre septembre et décembre 2016",
+          "page": 51,
+          "evidence": "d'un échantillon de données des enregistreurs d'évènements de trains CFL ayant empruntés le même itinéraire (Luxembourg-Bettembourg-frontière) entre septembre et décembre 2016 Une analyse des données des enregistreurs d'évènements d'un échantillon de"
+        },
+        {
+          "surface": "Bettembourg",
+          "char_start": 42588,
+          "char_end": 42599,
+          "heading": "2.17.5.2 Analyse d'un échantillon de données des enregistreurs d'évènements de trains CFL ayant empruntés le même itinéraire (Luxembourg-Bettembourg-frontière) entre septembre et décembre 2016",
+          "page": 51,
+          "evidence": "tes les impulsions du système Memor II+ enregistrées par les engins moteurs ont été analysées pour le trajet Luxembourg-Bettembourg-frontière. Les trains analysés sont les suivants : lundi au vendredi, train = 88701. lundi au vendredi, départ prévu à"
+        },
+        {
+          "surface": "Bettembourg",
+          "char_start": 46011,
+          "char_end": 46022,
+          "heading": "3.1 Compte rendu final de la chaîne des évènements",
+          "page": 71,
+          "evidence": "TER 88807 de Luxembourg-Ville jusqu'à Thionville. Le TER 88807 quitte la Gare de Luxembourg à 08h28m58s en direction de Bettembourg avec deux minutes de retard. À 08h31m45s le train de marchandises 49800 se met en mouvement en direction de la frontièr"
+        },
+        {
+          "surface": "Bettembourg",
+          "char_start": 46331,
+          "char_end": 46342,
+          "heading": "3.1 Compte rendu final de la chaîne des évènements",
+          "page": 71,
+          "evidence": "100km/h. Tous les signaux qu'il rencontre sont en position de voie libre. À 08h42m48s le TER 88807 s'arrête en Gare de Bettembourg où tous les passagers descendent du train. Le TER repart vers la France à 08h43m22s. Etant donné que les itinéraires de"
+        },
+        {
+          "surface": "Gare de triage de Bettembourg",
+          "char_start": 46512,
+          "char_end": 46541,
+          "heading": "3.1 Compte rendu final de la chaîne des évènements",
+          "page": 71,
+          "evidence": "repart vers la France à 08h43m22s. Etant donné que les itinéraires des 2 trains se coupent à hauteur de l'entrée de la Gare de triage de Bettembourg entre les aiguilles n°2 et n°3 sur une distance d'environ 80 m, les chefs de circulation du PDC de Bettembourg prennent"
+        },
+        {
+          "surface": "Bettembourg",
+          "char_start": 46530,
+          "char_end": 46541,
+          "heading": "3.1 Compte rendu final de la chaîne des évènements",
+          "page": 71,
+          "evidence": "ance à 08h43m22s. Etant donné que les itinéraires des 2 trains se coupent à hauteur de l'entrée de la Gare de triage de Bettembourg entre les aiguilles n°2 et n°3 sur une distance d'environ 80 m, les chefs de circulation du PDC de Bettembourg prennent"
+        },
+        {
+          "surface": "Bettembourg",
+          "char_start": 46641,
+          "char_end": 46652,
+          "heading": "3.1 Compte rendu final de la chaîne des évènements",
+          "page": 71,
+          "evidence": "riage de Bettembourg entre les aiguilles n°2 et n°3 sur une distance d'environ 80 m, les chefs de circulation du PDC de Bettembourg prennent la décision de donner la priorité au train de marchandises 49800, obligeant le TER 88807 à s'arrêter en amont"
+        },
+        {
+          "surface": "Bettembourg",
+          "char_start": 46840,
+          "char_end": 46851,
+          "heading": "3.1 Compte rendu final de la chaîne des évènements",
+          "page": 71,
+          "evidence": "49800, obligeant le TER 88807 à s'arrêter en amont du SFP Dm. Les itinéraires sont enclenchés en conséquence au PDC de Bettembourg. La position du SFP Dm exige l'arrêt du TER 88807. Peu avant la frontière, le train de marchandises 49800 franc"
+        },
+        {
+          "surface": "Bettembourg",
+          "char_start": 52909,
+          "char_end": 52920,
+          "heading": "4.5 Annexe V - Résumé de la chronologie de l'accident",
+          "page": 100,
+          "evidence": "se en mouvement. 08h31m45s, vitesse [km/h] = . 08h42m48s, distance [km] = 3,630. 08h42m48s, TER 88807 = arrêt Gare de Bettembourg. 08h42m48s, TM 49800 = . 08h42m48s, vitesse [km/h] = . , distance [km] = . , TER 88807 = tous les voyageurs descendent"
+        },
+        {
+          "surface": "Bettembourg",
+          "char_start": 53158,
+          "char_end": 53169,
+          "heading": "4.5 Annexe V - Résumé de la chronologie de l'accident",
+          "page": 100,
+          "evidence": "t du train. , TM 49800 = . , vitesse [km/h] = . 08h43m22s, distance [km] = 3,630. 08h43m22s, TER 88807 = départ Gare de Bettembourg. 08h43m22s, TM 49800 = . 08h43m22s, vitesse [km/h] = . , distance [km] = enclenchement itinéraire PDC. , TER 88807 = en"
+        }
+      ]
+    },
+    {
+      "name": "Bettembourg-frontière",
+      "surfaces": [
+        "frontière",
+        "frontière française",
+        "Bettembourg-frontière",
+        "Bettembourg-front.",
+        "passage frontière"
+      ],
+      "category": "border point",
+      "relation": "route_point",
+      "relation_detail": "border crossed by freight train",
+      "confidence": 0.9,
+      "mentions": [
+        {
+          "surface": "frontière",
+          "char_start": 6385,
+          "char_end": 6394,
+          "heading": "1.1 Déroulement de l'accident",
+          "page": 12,
+          "evidence": "ue vers 8h42, conformément à son horaire, un arrêt commercial à Bettembourg pour ensuite continuer son trajet vers la frontière française. Ce jour-là, tous les voyageurs descendent du train en Gare de Bettembourg. Le train de marchandi"
+        },
+        {
+          "surface": "frontière française",
+          "char_start": 6385,
+          "char_end": 6405,
+          "heading": "1.1 Déroulement de l'accident",
+          "page": 12,
+          "evidence": "ue vers 8h42, conformément à son horaire, un arrêt commercial à Bettembourg pour ensuite continuer son trajet vers la frontière française. Ce jour-là, tous les voyageurs descendent du train en Gare de Bettembourg. Le train de marchandises 49800 p"
+        },
+        {
+          "surface": "frontière",
+          "char_start": 7366,
+          "char_end": 7375,
+          "heading": "1.1 Déroulement de l'accident",
+          "page": 12,
+          "evidence": "TER, passe le SFP Dm en position d'arrêt avec une vitesse de 131 km/h. Le train de marchandises franchit en amont de la frontière, le SFAv Aam au p.k. 203,596 en position d'annonce à distance de voie libre avec limitation de la vitesse (60 km/h). Il"
+        },
+        {
+          "surface": "frontière",
+          "char_start": 11360,
+          "char_end": 11369,
+          "heading": "1.3 Lieu de l'accident",
+          "page": 13,
+          "evidence": "embourg, à Dudelange, à hauteur de l'aiguille 3 du secteur « Bettembourg - Daereboesch », environ 1,5 km en amont de la frontière française. Le trafic journalier sur cette partie du réseau en janvier 2017 était d'environ 160 trains pendant la semain"
+        },
+        {
+          "surface": "frontière française",
+          "char_start": 11360,
+          "char_end": 11379,
+          "heading": "1.3 Lieu de l'accident",
+          "page": 13,
+          "evidence": "embourg, à Dudelange, à hauteur de l'aiguille 3 du secteur « Bettembourg - Daereboesch », environ 1,5 km en amont de la frontière française. Le trafic journalier sur cette partie du réseau en janvier 2017 était d'environ 160 trains pendant la semaine et d'env"
+        },
+        {
+          "surface": "frontière",
+          "char_start": 13116,
+          "char_end": 13125,
+          "heading": "2.1.1 Le conducteur du train de marchandises 49800",
+          "page": 17,
+          "evidence": "n retard. Il estime être parti avec environ une demi-heure de retard. Il est parti à vitesse modérée en direction de la frontière. La visibilité était très bonne. Il aperçoit le SFAv Aam situé en amont de la frontière en position d'annonce à distanc"
+        },
+        {
+          "surface": "frontière",
+          "char_start": 13204,
+          "char_end": 13213,
+          "heading": "2.1.1 Le conducteur du train de marchandises 49800",
+          "page": 17,
+          "evidence": "esse modérée en direction de la frontière. La visibilité était très bonne. Il aperçoit le SFAv Aam situé en amont de la frontière en position d'annonce à distance de voie libre avec limitation de la vitesse 60 (60 km/h) et adapte en conséquence la v"
+        },
+        {
+          "surface": "frontière",
+          "char_start": 13360,
+          "char_end": 13369,
+          "heading": "2.1.1 Le conducteur du train de marchandises 49800",
+          "page": 17,
+          "evidence": "stance de voie libre avec limitation de la vitesse 60 (60 km/h) et adapte en conséquence la vitesse du convoi. Avant la frontière, en raison du sectionnement, il abaisse le pantographe et roule sur l'erre 4 pendant un bref instant pour ensuite, aprè"
+        },
+        {
+          "surface": "frontière",
+          "char_start": 13506,
+          "char_end": 13515,
+          "heading": "2.1.1 Le conducteur du train de marchandises 49800",
+          "page": 17,
+          "evidence": "ctionnement, il abaisse le pantographe et roule sur l'erre 4 pendant un bref instant pour ensuite, après avoir passé la frontière, remonter le pantographe. Le système Memor II+ est activé, le basculement entre le système de sécurité français KVB (co"
+        },
+        {
+          "surface": "frontière",
+          "char_start": 15410,
+          "char_end": 15419,
+          "heading": "2.3 Les itinéraires",
+          "page": 20,
+          "evidence": "êt et le passage du train de marchandises 49800, utiliser la voie de pleine ligne appelée « 1 SNCF » en direction de la frontière. Aucune irrégularité à l'infrastructure (voies, aiguilles, circuits de voie, signaux, etc.) n'a été reportée au chef"
+        },
+        {
+          "surface": "frontière",
+          "char_start": 24288,
+          "char_end": 24297,
+          "heading": "2.11.1 Données de l'infrastructure ferroviaire",
+          "page": 28,
+          "evidence": "u trafic. ## 2.11.1 Données de l'infrastructure ferroviaire distance, données, valeurs = . Luxembourg - Bettembourg - frontière, données, valeurs = 16,6 km. tracé, données, valeurs = . nombre de voies en pleine ligne, données, valeurs = double voi"
+        },
+        {
+          "surface": "Bettembourg-front.",
+          "char_start": 24737,
+          "char_end": 24755,
+          "heading": "2.11.1 Données de l'infrastructure ferroviaire",
+          "page": 28,
+          "evidence": "). rayon de courbe minimal, données, valeurs = Luxembourg - Bettembourg : 491,000 m. , données, valeurs = Bettembourg - Bettembourg-front. : 764,900 m. exploitation, données, valeurs = . gestionnaire d'infrastructure, données, valeurs = CFL. périodes d'ouver"
+        },
+        {
+          "surface": "frontière",
+          "char_start": 26371,
+          "char_end": 26380,
+          "heading": "2.11.2 Section Bettembourg - frontière",
+          "page": 29,
+          "evidence": "2017-ACF 7 Cette date limite a été prolongée au 31.12.2019 au cours de l'année 2017. ## 2.11.2 Section Bettembourg - frontière En ce qui concerne l'itinéraire du TER, la vitesse maximale autorisée dans le sens Bettembourg frontière est de 140 km/"
+        },
+        {
+          "surface": "frontière",
+          "char_start": 26476,
+          "char_end": 26485,
+          "heading": "2.11.2 Section Bettembourg - frontière",
+          "page": 29,
+          "evidence": "Bettembourg - frontière En ce qui concerne l'itinéraire du TER, la vitesse maximale autorisée dans le sens Bettembourg frontière est de 140 km/h. Pour l'itinéraire du train de marchandises la vitesse maximale autorisée est de 140 km/h jusqu'à l'aig"
+        },
+        {
+          "surface": "frontière",
+          "char_start": 28534,
+          "char_end": 28543,
+          "heading": "2.11.2 Section Bettembourg - frontière",
+          "page": 29,
+          "evidence": "ferré français. Pour cette raison, l'automotrice circulait avec le système Memor II+ en service sur le parcours vers la frontière française. Le système de sécurité ETCS est un système unifié de contrôle automatique des trains qui, à l'aide de balise"
+        },
+        {
+          "surface": "frontière française",
+          "char_start": 28534,
+          "char_end": 28553,
+          "heading": "2.11.2 Section Bettembourg - frontière",
+          "page": 29,
+          "evidence": "ferré français. Pour cette raison, l'automotrice circulait avec le système Memor II+ en service sur le parcours vers la frontière française. Le système de sécurité ETCS est un système unifié de contrôle automatique des trains qui, à l'aide de balises fixées"
+        },
+        {
+          "surface": "frontière",
+          "char_start": 32791,
+          "char_end": 32800,
+          "heading": "Données tachygraphiques - Trajet à partir de la Gare de Bettembourg (vitesse [km/h] / distance [km])",
+          "page": 45,
+          "evidence": "Gare de Luxembourg. À 08h42m48s, il effectue un arrêt en Gare de Bettembourg, pour ensuite repartir en direction de la frontière. Environ une minute et demie plus tard il passe le SFAv Adm. L'impulsion du système Memor II+ à hauteur du SFAv"
+        },
+        {
+          "surface": "frontière",
+          "char_start": 35550,
+          "char_end": 35559,
+          "heading": "Chronologie",
+          "page": 48,
+          "evidence": "tesse. 08:43:48, vitesse = 77 km/h. 08:43:48, remarque = . 08:43:55 9, distance [km] = 1,481. 08:43:55 9, lieu/signal = frontière. 08:43:55 9, vitesse = 72 km/h 9. 08:43:55 9, remarque = . 08:45:15 9, distance [km] = 0,312. 08:45:15 9, lieu/signal ="
+        },
+        {
+          "surface": "Bettembourg-frontière",
+          "char_start": 36509,
+          "char_end": 36530,
+          "heading": "2.17.4 Analyse des données des enregistreurs d'évènements de tous les trains CFL ayant empruntés l'itinéraire du TER 88807 (Luxembourg - Bettembourg-frontière) en 2017",
+          "page": 49,
+          "evidence": "s données des enregistreurs d'évènements de tous les trains CFL ayant empruntés l'itinéraire du TER 88807 (Luxembourg - Bettembourg-frontière) en 2017 Suite au constat de l'absence d'impulsion Memor II+ pour le TER 88807 à hauteur du SFAv Adm, une analyse des d"
+        },
+        {
+          "surface": "frontière",
+          "char_start": 36521,
+          "char_end": 36530,
+          "heading": "2.17.4 Analyse des données des enregistreurs d'évènements de tous les trains CFL ayant empruntés l'itinéraire du TER 88807 (Luxembourg - Bettembourg-frontière) en 2017",
+          "page": 49,
+          "evidence": "s enregistreurs d'évènements de tous les trains CFL ayant empruntés l'itinéraire du TER 88807 (Luxembourg - Bettembourg-frontière) en 2017 Suite au constat de l'absence d'impulsion Memor II+ pour le TER 88807 à hauteur du SFAv Adm, une analyse des d"
+        },
+        {
+          "surface": "Bettembourg-frontière",
+          "char_start": 42021,
+          "char_end": 42042,
+          "heading": "2.17.5.2 Analyse d'un échantillon de données des enregistreurs d'évènements de trains CFL ayant empruntés le même itinéraire (Luxembourg-Bettembourg-frontière) entre septembre et décembre 2016",
+          "page": 51,
+          "evidence": "d'un échantillon de données des enregistreurs d'évènements de trains CFL ayant empruntés le même itinéraire (Luxembourg-Bettembourg-frontière) entre septembre et décembre 2016 Une analyse des données des enregistreurs d'évènements d'un échantillon de trains CFL"
+        },
+        {
+          "surface": "frontière",
+          "char_start": 42033,
+          "char_end": 42042,
+          "heading": "2.17.5.2 Analyse d'un échantillon de données des enregistreurs d'évènements de trains CFL ayant empruntés le même itinéraire (Luxembourg-Bettembourg-frontière) entre septembre et décembre 2016",
+          "page": 51,
+          "evidence": "llon de données des enregistreurs d'évènements de trains CFL ayant empruntés le même itinéraire (Luxembourg-Bettembourg-frontière) entre septembre et décembre 2016 Une analyse des données des enregistreurs d'évènements d'un échantillon de trains CFL"
+        },
+        {
+          "surface": "Bettembourg-frontière",
+          "char_start": 42588,
+          "char_end": 42609,
+          "heading": "2.17.5.2 Analyse d'un échantillon de données des enregistreurs d'évènements de trains CFL ayant empruntés le même itinéraire (Luxembourg-Bettembourg-frontière) entre septembre et décembre 2016",
+          "page": 51,
+          "evidence": "tes les impulsions du système Memor II+ enregistrées par les engins moteurs ont été analysées pour le trajet Luxembourg-Bettembourg-frontière. Les trains analysés sont les suivants : lundi au vendredi, train = 88701. lundi au vendredi, départ prévu à Lux. = 05"
+        },
+        {
+          "surface": "frontière",
+          "char_start": 42600,
+          "char_end": 42609,
+          "heading": "2.17.5.2 Analyse d'un échantillon de données des enregistreurs d'évènements de trains CFL ayant empruntés le même itinéraire (Luxembourg-Bettembourg-frontière) entre septembre et décembre 2016",
+          "page": 51,
+          "evidence": "lsions du système Memor II+ enregistrées par les engins moteurs ont été analysées pour le trajet Luxembourg-Bettembourg-frontière. Les trains analysés sont les suivants : lundi au vendredi, train = 88701. lundi au vendredi, départ prévu à Lux. = 05"
+        },
+        {
+          "surface": "frontière",
+          "char_start": 46134,
+          "char_end": 46143,
+          "heading": "3.1 Compte rendu final de la chaîne des évènements",
+          "page": 71,
+          "evidence": "tembourg avec deux minutes de retard. À 08h31m45s le train de marchandises 49800 se met en mouvement en direction de la frontière avec un retard de 52 minutes. Il accélère jusqu'à atteindre environ 100km/h. Tous les signaux qu'il rencontre sont en p"
+        },
+        {
+          "surface": "frontière",
+          "char_start": 46918,
+          "char_end": 46927,
+          "heading": "3.1 Compte rendu final de la chaîne des évènements",
+          "page": 71,
+          "evidence": "sont enclenchés en conséquence au PDC de Bettembourg. La position du SFP Dm exige l'arrêt du TER 88807. Peu avant la frontière, le train de marchandises 49800 franchit le SFAv Aam à 08h43m48s en position d'annonce à distance de voie l"
+        },
+        {
+          "surface": "frontière",
+          "char_start": 47104,
+          "char_end": 47113,
+          "heading": "3.1 Compte rendu final de la chaîne des évènements",
+          "page": 71,
+          "evidence": "Aam à 08h43m48s en position d'annonce à distance de voie libre avec limitation de la vitesse (60 km/h) et passe la frontière à 08h43m55s avec une vitesse de 72 km/h. Le conducteur adapte la vitesse en conséquence pour atteindre 800 m plus loin"
+        },
+        {
+          "surface": "frontière",
+          "char_start": 47259,
+          "char_end": 47268,
+          "heading": "3.1 Compte rendu final de la chaîne des évènements",
+          "page": 71,
+          "evidence": "sse de 72 km/h. Le conducteur adapte la vitesse en conséquence pour atteindre 800 m plus loin 55,5 km/h. En amont de la frontière, il effectue les opérations liées au sectionnement. Au même moment le TER 88807 continue à accélérer en direction de la"
+        },
+        {
+          "surface": "frontière",
+          "char_start": 47389,
+          "char_end": 47398,
+          "heading": "3.1 Compte rendu final de la chaîne des évènements",
+          "page": 71,
+          "evidence": "il effectue les opérations liées au sectionnement. Au même moment le TER 88807 continue à accélérer en direction de la frontière. À 08h44m18s, la position du soleil est telle que le conducteur du TER 88807 a pu être fortement ébloui. À partir de 08"
+        },
+        {
+          "surface": "passage frontière",
+          "char_start": 53724,
+          "char_end": 53741,
+          "heading": "4.5 Annexe V - Résumé de la chronologie de l'accident",
+          "page": 100,
+          "evidence": "esse. 08h43m48s, vitesse [km/h] = 77. 08h43m55s, distance [km] = -1,481. 08h43m55s, TER 88807 = . 08h43m55s, TM 49800 = passage frontière. 08h43m55s, vitesse [km/h] = 72. 08h44m18s, distance [km] = 2,619. 08h44m18s, TER 88807 = début éblouissement soleil. 0"
+        },
+        {
+          "surface": "frontière",
+          "char_start": 53732,
+          "char_end": 53741,
+          "heading": "4.5 Annexe V - Résumé de la chronologie de l'accident",
+          "page": 100,
+          "evidence": "h43m48s, vitesse [km/h] = 77. 08h43m55s, distance [km] = -1,481. 08h43m55s, TER 88807 = . 08h43m55s, TM 49800 = passage frontière. 08h43m55s, vitesse [km/h] = 72. 08h44m18s, distance [km] = 2,619. 08h44m18s, TER 88807 = début éblouissement soleil. 0"
+        }
+      ]
+    },
+    {
+      "name": "Thionville",
+      "surfaces": [
+        "Thionville",
+        "Gare de Thionville"
+      ],
+      "category": "station",
+      "relation": "route_point",
+      "relation_detail": "origin of freight train and destination of TER",
+      "confidence": 0.95,
+      "mentions": [
+        {
+          "surface": "Thionville",
+          "char_start": 6178,
+          "char_end": 6188,
+          "heading": "1.1 Déroulement de l'accident",
+          "page": 12,
+          "evidence": "nt de l'accident Le mardi 14 février 2017 à 08h29, le TER 88807 reliant quotidiennement Luxembourg-Ville à Thionville (France) quitte la Gare de Luxembourg avec un retard de 2 minutes. Il effectue vers 8h42, conformément à son horaire, u"
+        },
+        {
+          "surface": "Thionville",
+          "char_start": 6540,
+          "char_end": 6550,
+          "heading": "1.1 Déroulement de l'accident",
+          "page": 12,
+          "evidence": "tous les voyageurs descendent du train en Gare de Bettembourg. Le train de marchandises 49800 part à 08h31 de Thionville en direction de Bettembourg avec un retard de 52 minutes. L'itinéraire du convoi prévoyait l'acheminement de"
+        },
+        {
+          "surface": "Thionville",
+          "char_start": 6770,
+          "char_end": 6780,
+          "heading": "1.1 Déroulement de l'accident",
+          "page": 12,
+          "evidence": "l'acheminement de 27 wagons vides de Strasbourg (France) vers La Louvière (Belgique). Le convoi arriva la veille à Thionville où il effectua un arrêt de quelques heures avant de repartir le lendemain en direction du Luxembourg. À 08h44 le TER pa"
+        },
+        {
+          "surface": "Thionville",
+          "char_start": 12426,
+          "char_end": 12436,
+          "heading": "2.1.1 Le conducteur du train de marchandises 49800",
+          "page": 17,
+          "evidence": "d'un responsable SNCF. Le conducteur nous informe que le jour de l'accident il prend son service vers 06h55 au dépôt de Thionville, où il commence par accoupler les 2 locomotives pour ensuite faire la mise en tête afin de pouvoir rouler en unité mult"
+        },
+        {
+          "surface": "Thionville",
+          "char_start": 15137,
+          "char_end": 15147,
+          "heading": "2.3 Les itinéraires",
+          "page": 20,
+          "evidence": "er dans la Gare de triage de Bettembourg. L'itinéraire du TER 88807 prévoyait le trajet entre Luxembourg-Ville et Thionville en passant par Bettembourg. A hauteur du centre de triage de Bettembourg, il était prévu qu'il emprunte la voie 02 pour"
+        },
+        {
+          "surface": "Thionville",
+          "char_start": 21180,
+          "char_end": 21190,
+          "heading": "2.8.1 Train de marchandises 49800",
+          "page": 26,
+          "evidence": "iété de l'Itinéraire Benelux-Lorraine-Italie S.A.). Le jour de l'accident, il était prévu que le convoi parte à 7h39 de Thionville en direction de Bettembourg puis Luxembourg et Pétange. Le convoi circulait sous le certificat de sécurité 6 de CFL C"
+        },
+        {
+          "surface": "Thionville",
+          "char_start": 21783,
+          "char_end": 21793,
+          "heading": "2.8.2 Train express régional 88807",
+          "page": 26,
+          "evidence": "art à Luxembourg (08h27) suivi d'un arrêt commercial à Bettembourg et à Hettange-Grande avec une arrivée finale à Thionville (08h55). Ce train circulait entre le Luxembourg et la France du lundi au vendredi et était utilisé principalement par l"
+        },
+        {
+          "surface": "Thionville",
+          "char_start": 27521,
+          "char_end": 27531,
+          "heading": "2.11.2 Section Bettembourg - frontière",
+          "page": 29,
+          "evidence": "ibre (avec ou sans réduction de la vitesse). Le contrôle de l'occupation des voies de pleine ligne entre Bettembourg et Thionville est réalisé par des circuits de voie. L'espacement des trains en Gare de Bettembourg sur la voie 01 et 02 est réalisé p"
+        },
+        {
+          "surface": "Thionville",
+          "char_start": 27782,
+          "char_end": 27792,
+          "heading": "2.11.2 Section Bettembourg - frontière",
+          "page": 29,
+          "evidence": "me de block automatique à voie unique. Pour les voies de la pleine ligne de la section frontalière entre Bettembourg et Thionville, l'espacement est réalisé par le système SNCF du block automatique lumineux ordinaire (BAL) équipé d'installations perm"
+        },
+        {
+          "surface": "Thionville",
+          "char_start": 45201,
+          "char_end": 45211,
+          "heading": "3.1 Compte rendu final de la chaîne des évènements",
+          "page": 71,
+          "evidence": "mardi 14 février 2017 à 6h55, le premier conducteur du train impliqué dans l'accident commence son service au dépôt de Thionville après plus d'une semaine de repos. Sa mission consistait à assurer la conduite du train 49800 composé de deux locomotiv"
+        },
+        {
+          "surface": "Thionville",
+          "char_start": 45376,
+          "char_end": 45386,
+          "heading": "3.1 Compte rendu final de la chaîne des évènements",
+          "page": 71,
+          "evidence": "n consistait à assurer la conduite du train 49800 composé de deux locomotives de type T13/3000 et de 27 wagons vides de Thionville en passant par le Luxembourg jusqu'à Monceau. A sa prise de service on lui notifie qu'une mise en tête doit être"
+        },
+        {
+          "surface": "Gare de Thionville",
+          "char_start": 45678,
+          "char_end": 45697,
+          "heading": "3.1 Compte rendu final de la chaîne des évènements",
+          "page": 71,
+          "evidence": "e d'environ 10 minutes. S'agissant de l'heure de pointe, il doit attendre que plusieurs TER quittent la Gare de Thionville. Au même moment le deuxième conducteur de train impliqué dans l'accident commence son service à 7h59 à la Gare de Luxem"
+        },
+        {
+          "surface": "Thionville",
+          "char_start": 45687,
+          "char_end": 45697,
+          "heading": "3.1 Compte rendu final de la chaîne des évènements",
+          "page": 71,
+          "evidence": "ron 10 minutes. S'agissant de l'heure de pointe, il doit attendre que plusieurs TER quittent la Gare de Thionville. Au même moment le deuxième conducteur de train impliqué dans l'accident commence son service à 7h59 à la Gare de Luxem"
+        },
+        {
+          "surface": "Thionville",
+          "char_start": 45929,
+          "char_end": 45939,
+          "heading": "3.1 Compte rendu final de la chaîne des évènements",
+          "page": 71,
+          "evidence": "de Luxembourg. Il a comme première mission de la journée d'assurer la conduite du TER 88807 de Luxembourg-Ville jusqu'à Thionville. Le TER 88807 quitte la Gare de Luxembourg à 08h28m58s en direction de Bettembourg avec deux minutes de retard. À 08h31"
+        },
+        {
+          "surface": "Thionville",
+          "char_start": 49734,
+          "char_end": 49744,
+          "heading": "3.1 Compte rendu final de la chaîne des évènements",
+          "page": 72,
+          "evidence": "du TER 88807 a utilisé l'application de messagerie « Whatsapp » sur son téléphone portable au cours de son trajet vers Thionville, sans pouvoir déterminer avec précision à quel(s) moment(s) cela a eu lieu. ## 4.1 Annexe I - Composition des trains 4"
+        }
+      ]
+    },
+    {
+      "name": "Thionville",
+      "surfaces": [
+        "Thionville",
+        "dépôt de Thionville"
+      ],
+      "category": "depot or workshop",
+      "relation": "route_point",
+      "relation_detail": "departure depot of freight train",
+      "confidence": 0.9,
+      "mentions": [
+        {
+          "surface": "Thionville",
+          "char_start": 6178,
+          "char_end": 6188,
+          "heading": "1.1 Déroulement de l'accident",
+          "page": 12,
+          "evidence": "nt de l'accident Le mardi 14 février 2017 à 08h29, le TER 88807 reliant quotidiennement Luxembourg-Ville à Thionville (France) quitte la Gare de Luxembourg avec un retard de 2 minutes. Il effectue vers 8h42, conformément à son horaire, u"
+        },
+        {
+          "surface": "Thionville",
+          "char_start": 6540,
+          "char_end": 6550,
+          "heading": "1.1 Déroulement de l'accident",
+          "page": 12,
+          "evidence": "tous les voyageurs descendent du train en Gare de Bettembourg. Le train de marchandises 49800 part à 08h31 de Thionville en direction de Bettembourg avec un retard de 52 minutes. L'itinéraire du convoi prévoyait l'acheminement de"
+        },
+        {
+          "surface": "Thionville",
+          "char_start": 6770,
+          "char_end": 6780,
+          "heading": "1.1 Déroulement de l'accident",
+          "page": 12,
+          "evidence": "l'acheminement de 27 wagons vides de Strasbourg (France) vers La Louvière (Belgique). Le convoi arriva la veille à Thionville où il effectua un arrêt de quelques heures avant de repartir le lendemain en direction du Luxembourg. À 08h44 le TER pa"
+        },
+        {
+          "surface": "dépôt de Thionville",
+          "char_start": 12417,
+          "char_end": 12436,
+          "heading": "2.1.1 Le conducteur du train de marchandises 49800",
+          "page": 17,
+          "evidence": "présence d'un responsable SNCF. Le conducteur nous informe que le jour de l'accident il prend son service vers 06h55 au dépôt de Thionville, où il commence par accoupler les 2 locomotives pour ensuite faire la mise en tête afin de pouvoir rouler en unité mult"
+        },
+        {
+          "surface": "Thionville",
+          "char_start": 12426,
+          "char_end": 12436,
+          "heading": "2.1.1 Le conducteur du train de marchandises 49800",
+          "page": 17,
+          "evidence": "d'un responsable SNCF. Le conducteur nous informe que le jour de l'accident il prend son service vers 06h55 au dépôt de Thionville, où il commence par accoupler les 2 locomotives pour ensuite faire la mise en tête afin de pouvoir rouler en unité mult"
+        },
+        {
+          "surface": "Thionville",
+          "char_start": 15137,
+          "char_end": 15147,
+          "heading": "2.3 Les itinéraires",
+          "page": 20,
+          "evidence": "er dans la Gare de triage de Bettembourg. L'itinéraire du TER 88807 prévoyait le trajet entre Luxembourg-Ville et Thionville en passant par Bettembourg. A hauteur du centre de triage de Bettembourg, il était prévu qu'il emprunte la voie 02 pour"
+        },
+        {
+          "surface": "Thionville",
+          "char_start": 21180,
+          "char_end": 21190,
+          "heading": "2.8.1 Train de marchandises 49800",
+          "page": 26,
+          "evidence": "iété de l'Itinéraire Benelux-Lorraine-Italie S.A.). Le jour de l'accident, il était prévu que le convoi parte à 7h39 de Thionville en direction de Bettembourg puis Luxembourg et Pétange. Le convoi circulait sous le certificat de sécurité 6 de CFL C"
+        },
+        {
+          "surface": "Thionville",
+          "char_start": 21783,
+          "char_end": 21793,
+          "heading": "2.8.2 Train express régional 88807",
+          "page": 26,
+          "evidence": "art à Luxembourg (08h27) suivi d'un arrêt commercial à Bettembourg et à Hettange-Grande avec une arrivée finale à Thionville (08h55). Ce train circulait entre le Luxembourg et la France du lundi au vendredi et était utilisé principalement par l"
+        },
+        {
+          "surface": "Thionville",
+          "char_start": 27521,
+          "char_end": 27531,
+          "heading": "2.11.2 Section Bettembourg - frontière",
+          "page": 29,
+          "evidence": "ibre (avec ou sans réduction de la vitesse). Le contrôle de l'occupation des voies de pleine ligne entre Bettembourg et Thionville est réalisé par des circuits de voie. L'espacement des trains en Gare de Bettembourg sur la voie 01 et 02 est réalisé p"
+        },
+        {
+          "surface": "Thionville",
+          "char_start": 27782,
+          "char_end": 27792,
+          "heading": "2.11.2 Section Bettembourg - frontière",
+          "page": 29,
+          "evidence": "me de block automatique à voie unique. Pour les voies de la pleine ligne de la section frontalière entre Bettembourg et Thionville, l'espacement est réalisé par le système SNCF du block automatique lumineux ordinaire (BAL) équipé d'installations perm"
+        },
+        {
+          "surface": "dépôt de Thionville",
+          "char_start": 45192,
+          "char_end": 45211,
+          "heading": "3.1 Compte rendu final de la chaîne des évènements",
+          "page": 71,
+          "evidence": "ident. Le mardi 14 février 2017 à 6h55, le premier conducteur du train impliqué dans l'accident commence son service au dépôt de Thionville après plus d'une semaine de repos. Sa mission consistait à assurer la conduite du train 49800 composé de deux locomotiv"
+        },
+        {
+          "surface": "Thionville",
+          "char_start": 45201,
+          "char_end": 45211,
+          "heading": "3.1 Compte rendu final de la chaîne des évènements",
+          "page": 71,
+          "evidence": "mardi 14 février 2017 à 6h55, le premier conducteur du train impliqué dans l'accident commence son service au dépôt de Thionville après plus d'une semaine de repos. Sa mission consistait à assurer la conduite du train 49800 composé de deux locomotiv"
+        },
+        {
+          "surface": "Thionville",
+          "char_start": 45376,
+          "char_end": 45386,
+          "heading": "3.1 Compte rendu final de la chaîne des évènements",
+          "page": 71,
+          "evidence": "n consistait à assurer la conduite du train 49800 composé de deux locomotives de type T13/3000 et de 27 wagons vides de Thionville en passant par le Luxembourg jusqu'à Monceau. A sa prise de service on lui notifie qu'une mise en tête doit être"
+        },
+        {
+          "surface": "Thionville",
+          "char_start": 45687,
+          "char_end": 45697,
+          "heading": "3.1 Compte rendu final de la chaîne des évènements",
+          "page": 71,
+          "evidence": "ron 10 minutes. S'agissant de l'heure de pointe, il doit attendre que plusieurs TER quittent la Gare de Thionville. Au même moment le deuxième conducteur de train impliqué dans l'accident commence son service à 7h59 à la Gare de Luxem"
+        },
+        {
+          "surface": "Thionville",
+          "char_start": 45929,
+          "char_end": 45939,
+          "heading": "3.1 Compte rendu final de la chaîne des évènements",
+          "page": 71,
+          "evidence": "de Luxembourg. Il a comme première mission de la journée d'assurer la conduite du TER 88807 de Luxembourg-Ville jusqu'à Thionville. Le TER 88807 quitte la Gare de Luxembourg à 08h28m58s en direction de Bettembourg avec deux minutes de retard. À 08h31"
+        },
+        {
+          "surface": "Thionville",
+          "char_start": 49734,
+          "char_end": 49744,
+          "heading": "3.1 Compte rendu final de la chaîne des évènements",
+          "page": 72,
+          "evidence": "du TER 88807 a utilisé l'application de messagerie « Whatsapp » sur son téléphone portable au cours de son trajet vers Thionville, sans pouvoir déterminer avec précision à quel(s) moment(s) cela a eu lieu. ## 4.1 Annexe I - Composition des trains 4"
+        }
+      ]
+    },
+    {
+      "name": "Hettange-Grande",
+      "surfaces": [
+        "Hettange-Grande"
+      ],
+      "category": "passenger stop",
+      "relation": "route_point",
+      "relation_detail": "scheduled stop of TER",
+      "confidence": 0.9,
+      "mentions": [
+        {
+          "surface": "Hettange-Grande",
+          "char_start": 21741,
+          "char_end": 21756,
+          "heading": "2.8.2 Train express régional 88807",
+          "page": 26,
+          "evidence": "'itinéraire du train prévoyait le départ à Luxembourg (08h27) suivi d'un arrêt commercial à Bettembourg et à Hettange-Grande avec une arrivée finale à Thionville (08h55). Ce train circulait entre le Luxembourg et la France du lundi au vendredi"
+        }
+      ]
+    },
+    {
+      "name": "Strasbourg",
+      "surfaces": [
+        "Strasbourg"
+      ],
+      "category": "station",
+      "relation": "route_point",
+      "relation_detail": "initial origin of freight train",
+      "confidence": 0.85,
+      "mentions": [
+        {
+          "surface": "Strasbourg",
+          "char_start": 6692,
+          "char_end": 6702,
+          "heading": "1.1 Déroulement de l'accident",
+          "page": 12,
+          "evidence": "mbourg avec un retard de 52 minutes. L'itinéraire du convoi prévoyait l'acheminement de 27 wagons vides de Strasbourg (France) vers La Louvière (Belgique). Le convoi arriva la veille à Thionville où il effectua un arrêt de quelques heure"
+        },
+        {
+          "surface": "Strasbourg",
+          "char_start": 20986,
+          "char_end": 20996,
+          "heading": "2.8.1 Train de marchandises 49800",
+          "page": 26,
+          "evidence": "roulant impliqué dans l'accident peut être consultée à l'Annexe I. L'itinéraire prévoyait l'acheminement des wagons de Strasbourg vers La Louvière pour le compte de la société Sibelit S.A. (Société de l'Itinéraire Benelux-Lorraine-Italie S.A.). Le j"
+        }
+      ]
+    },
+    {
+      "name": "La Louvière",
+      "surfaces": [
+        "La Louvière"
+      ],
+      "category": "station",
+      "relation": "route_point",
+      "relation_detail": "final destination of freight train",
+      "confidence": 0.85,
+      "mentions": [
+        {
+          "surface": "La Louvière",
+          "char_start": 6717,
+          "char_end": 6728,
+          "heading": "1.1 Déroulement de l'accident",
+          "page": 12,
+          "evidence": "52 minutes. L'itinéraire du convoi prévoyait l'acheminement de 27 wagons vides de Strasbourg (France) vers La Louvière (Belgique). Le convoi arriva la veille à Thionville où il effectua un arrêt de quelques heures avant de repartir le len"
+        },
+        {
+          "surface": "La Louvière",
+          "char_start": 21002,
+          "char_end": 21013,
+          "heading": "2.8.1 Train de marchandises 49800",
+          "page": 26,
+          "evidence": "é dans l'accident peut être consultée à l'Annexe I. L'itinéraire prévoyait l'acheminement des wagons de Strasbourg vers La Louvière pour le compte de la société Sibelit S.A. (Société de l'Itinéraire Benelux-Lorraine-Italie S.A.). Le jour de l'accident"
+        }
+      ]
+    },
+    {
+      "name": "Monceau",
+      "surfaces": [
+        "Monceau"
+      ],
+      "category": "station",
+      "relation": "route_point",
+      "relation_detail": "driver destination of freight train",
+      "confidence": 0.85,
+      "mentions": [
+        {
+          "surface": "Monceau",
+          "char_start": 12687,
+          "char_end": 12694,
+          "heading": "2.1.1 Le conducteur du train de marchandises 49800",
+          "page": 17,
+          "evidence": "connait bien l'itinéraire, étant donné qu'il l'effectue régulièrement. Il était prévu qu'il conduise le convoi jusqu'à Monceau en Belgique. Il déclare avoir pris un peu de retard ne sachant pas à la prise de service que la mise en unité multiple"
+        },
+        {
+          "surface": "Monceau",
+          "char_start": 45424,
+          "char_end": 45431,
+          "heading": "3.1 Compte rendu final de la chaîne des évènements",
+          "page": 71,
+          "evidence": "0 composé de deux locomotives de type T13/3000 et de 27 wagons vides de Thionville en passant par le Luxembourg jusqu'à Monceau. A sa prise de service on lui notifie qu'une mise en tête doit être effectuée avant son départ, ce qui le"
+        }
+      ]
+    },
+    {
+      "name": "Pétange",
+      "surfaces": [
+        "Pétange"
+      ],
+      "category": "station",
+      "relation": "route_point",
+      "relation_detail": "route point of freight train",
+      "confidence": 0.85,
+      "mentions": [
+        {
+          "surface": "Pétange",
+          "char_start": 21238,
+          "char_end": 21245,
+          "heading": "2.8.1 Train de marchandises 49800",
+          "page": 26,
+          "evidence": "r de l'accident, il était prévu que le convoi parte à 7h39 de Thionville en direction de Bettembourg puis Luxembourg et Pétange. Le convoi circulait sous le certificat de sécurité 6 de CFL Cargo pour le parcours sur le réseau ferré national. ##"
+        }
+      ]
+    }
+  ]
+}

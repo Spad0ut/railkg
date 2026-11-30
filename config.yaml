@@ -1,0 +1,19 @@
+graphdb: # local GraphDB repository
+  repository_url: http://localhost:7200/repositories/rinf
+
+corpus:
+  countries: ["NO", "AT", "DE", "FR", "CZ", "HR", "BE", "BG", "CH", "DK", "EE", "EL",
+              "ES", "FI", "HU", "IE", "IT", "LT", "LU", "LV", "NL", "PL", "PT", "RO", "SE", "SK"]
+  per_country: 20
+  extra_documents: ["NO-10536"]   # acquired beyond the quota
+
+llm:
+  model: gemini-3.7-flash
+  thinking_level: high # null = model default
+
+linking:
+  tau_candidate: 60     # similarity floor for the candidate list
+  tau_link: 95          # similarity floor for a link
+  tau_link_on_line: 80  # the floor when the entry lies on a line the report names
+  tau_margin: 5         # lead over the next candidate, below is NIL
+  top_k: 10             # candidates kept in the record

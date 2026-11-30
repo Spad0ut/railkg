@@ -1,0 +1,438 @@
+{
+  "doc_id": "SE-5107",
+  "model_version": "gemini-3.7-flash",
+  "entities": [
+    {
+      "name": "Markaryd",
+      "surfaces": [
+        "Markaryd",
+        "Driftplatsen Markaryd",
+        "driftsplatsen Markaryd"
+      ],
+      "category": "station",
+      "relation": "site",
+      "relation_detail": "accident site",
+      "confidence": 1.0,
+      "mentions": [
+        {
+          "surface": "Markaryd",
+          "char_start": 54,
+          "char_end": 62,
+          "heading": "Slutrapport RJ 2017:01",
+          "page": 1,
+          "evidence": "## Slutrapport RJ 2017:01 Påkörning av två tekniker i Markaryd, Kronobergs län, den 25 maj 2016 Diarienr J-22/16 2017-03-20 SHK utreder olyckor och tillbud från säkerhetssynpunk"
+        },
+        {
+          "surface": "Driftplatsen Markaryd",
+          "char_start": 1658,
+          "char_end": 1679,
+          "heading": "Slutrapport RJ 2017:01",
+          "page": 6,
+          "evidence": "tuell annan verksamhetsutövare:, 1 = Infranord AB, enligt avtal med Trafikver- ket om drift och underhåll.. Plats:, 1 = Driftplatsen Markaryd, Kronobergs län. Trafikeringsform:, 1 = System H. Hastighet vid händelsen:, 1 = 80 km/tim. Största tillåtna hastighet:,"
+        },
+        {
+          "surface": "Markaryd",
+          "char_start": 1671,
+          "char_end": 1679,
+          "heading": "Slutrapport RJ 2017:01",
+          "page": 6,
+          "evidence": "erksamhetsutövare:, 1 = Infranord AB, enligt avtal med Trafikver- ket om drift och underhåll.. Plats:, 1 = Driftplatsen Markaryd, Kronobergs län. Trafikeringsform:, 1 = System H. Hastighet vid händelsen:, 1 = 80 km/tim. Största tillåtna hastighet:,"
+        },
+        {
+          "surface": "driftsplatsen Markaryd",
+          "char_start": 2141,
+          "char_end": 2163,
+          "heading": "Utredningen",
+          "page": 4,
+          "evidence": "ej ## Utredningen Statens haverikommission (SHK) underrättades den 25 maj 2016 om att en olycka inträffat på driftsplatsen Markaryd, Kronobergs län, samma dag klockan 00.25. Olyckan har utretts av SHK som företrätts av Mikael Karanikas, ordförande, Ri"
+        },
+        {
+          "surface": "Markaryd",
+          "char_start": 2155,
+          "char_end": 2163,
+          "heading": "Utredningen",
+          "page": 4,
+          "evidence": "ngen Statens haverikommission (SHK) underrättades den 25 maj 2016 om att en olycka inträffat på driftsplatsen Markaryd, Kronobergs län, samma dag klockan 00.25. Olyckan har utretts av SHK som företrätts av Mikael Karanikas, ordförande, Ri"
+        },
+        {
+          "surface": "Markaryd",
+          "char_start": 2552,
+          "char_end": 2560,
+          "heading": "SAMMANFATTNING",
+          "page": 7,
+          "evidence": "# SAMMANFATTNING Två bantekniker påkördes av ett tåg (80849) när de utförde reparationsarbeten i en växel i huvudspår i Markaryd. Arbetet var inte känt av trafikledningen och några åtgärder hade inte vidtagits för att skydda verksamheten. Tåget fra"
+        },
+        {
+          "surface": "Markaryd",
+          "char_start": 3562,
+          "char_end": 3570,
+          "heading": "EXTENDED SUMMARY IN ENGLISH",
+          "page": 8,
+          "evidence": "ig rollfördelning i arbetslaget. ## EXTENDED SUMMARY IN ENGLISH Two technicians were hit by a passing train (80849) in Markaryd, as they were performing maintenance work in a switch. One of them (B) suffered severe injuries, the other ("
+        },
+        {
+          "surface": "Markaryd",
+          "char_start": 4018,
+          "char_end": 4026,
+          "heading": "EXTENDED SUMMARY IN ENGLISH",
+          "page": 8,
+          "evidence": "there had already been finished the night before. The foreman had found an inspection note about switch 22 in Markaryd, which had happened to be left unattended for several weeks. The note concerned a wearrelated deformation of one of"
+        },
+        {
+          "surface": "Markaryd",
+          "char_start": 4363,
+          "char_end": 4371,
+          "heading": "EXTENDED SUMMARY IN ENGLISH",
+          "page": 8,
+          "evidence": "l was to be re-shaped with a grinder, pending more comprehensive overhaul of the switch. The technicians went to Markaryd by car and once there, they began preparations for the work at hand, such as starting the power generator and arranging"
+        },
+        {
+          "surface": "Markaryd",
+          "char_start": 5543,
+          "char_end": 5551,
+          "heading": "EXTENDED SUMMARY IN ENGLISH",
+          "page": 8,
+          "evidence": "X55 consist, which was scheduled to run from Gothenburg to Malmö via Helsingborg. The vehicles were rerouted through Markaryd, due to track works in Helsingborg. The accident occurred at 00.25 hrs on 25 May. Evidence suggests, that no pr"
+        },
+        {
+          "surface": "Markaryd",
+          "char_start": 8787,
+          "char_end": 8795,
+          "heading": "1.1.1 Olyckan",
+          "page": 10,
+          "evidence": "antekniker, som arbetade med att åtgärda en besiktningsanmärkning i växel 22 på spåranläggningen i driftplatsen Markaryd, blev påkörda av tåg 80849 strax efter midnatt den 25 maj 2016. Tåget framfördes över en låst tågväg och med signaleri"
+        },
+        {
+          "surface": "Markaryd",
+          "char_start": 9076,
+          "char_end": 9084,
+          "heading": "1.1.1 Olyckan",
+          "page": 10,
+          "evidence": "r den fart tåget höll. Någon begäran om skydd hade inte inkommit till fjärrtågklareraren, som var ovetande om arbetet i Markaryd. Inga skyddsåtgärder var vidtagna på platsen. När föraren såg personerna i spåret, ansattes nödbroms och hastigheten ha"
+        },
+        {
+          "surface": "Markaryd",
+          "char_start": 9321,
+          "char_end": 9329,
+          "heading": "1.1.1 Olyckan",
+          "page": 10,
+          "evidence": "hade gått ned till ca 80 km/tim vid påkörningen. Den ene banteknikern blev allvarligt skadad. Figur 1. Vy söderut över Markaryd. Växel 22 syns närmast fotografen. ## 1.1.2 Bakgrund De två teknikerna, A och B, hade natten innan olyckan arbetat med"
+        },
+        {
+          "surface": "Markaryd",
+          "char_start": 10038,
+          "char_end": 10046,
+          "heading": "1.1.2 Bakgrund",
+          "page": 10,
+          "evidence": "ngsanmärkningar hade visat att det fanns en så kallad månadsanmärkning avseende en övervalsad stödräl i växel 22 i Markaryd. Åtgärdsperioden för en månadsanmärkning är 90 dagar och perioden för denna anmärkning var på väg att gå ut, redan näst"
+        },
+        {
+          "surface": "Markaryd",
+          "char_start": 10376,
+          "char_end": 10384,
+          "heading": "1.1.2 Bakgrund",
+          "page": 11,
+          "evidence": "för att arbeta i Helsingborg. Stödrälen avsåg man forma till genom slipning. A och B åkte från Helsingborg till Markaryd i arbetsbilen, som är utrustad med för vanliga arbeten erforderliga verktyg, ett elverk och utöver detta kontakt"
+        },
+        {
+          "surface": "Markaryd",
+          "char_start": 10597,
+          "char_end": 10605,
+          "heading": "1.1.2 Bakgrund",
+          "page": 11,
+          "evidence": "och utöver detta kontaktdon och hindertavlor. Under resan samtalade de om andra saker än arbetet. Väl framme i Markaryd körde de in bilen på bangårdsområdet, alldeles intill växel 22 och började därefter förbereda insatsen. Bland annat stä"
+        },
+        {
+          "surface": "Driftplatsen Markaryd",
+          "char_start": 13002,
+          "char_end": 13024,
+          "heading": "1.4.3 Infrastruktur och signalsystem",
+          "page": 13,
+          "evidence": "9 har framförts i enlighet med sin körplan och aktuella signalbesked. ## 1.4.3 Infrastruktur och signalsystem Driftplatsen Markaryd ligger på ett banavsnitt som trafikeras enligt system H 1 . Spår- och signalanläggningen har inte detaljgranskat"
+        },
+        {
+          "surface": "Markaryd",
+          "char_start": 13016,
+          "char_end": 13024,
+          "heading": "1.4.3 Infrastruktur och signalsystem",
+          "page": 13,
+          "evidence": "rts i enlighet med sin körplan och aktuella signalbesked. ## 1.4.3 Infrastruktur och signalsystem Driftplatsen Markaryd ligger på ett banavsnitt som trafikeras enligt system H 1 . Spår- och signalanläggningen har inte detaljgranskat"
+        },
+        {
+          "surface": "Markaryd",
+          "char_start": 13212,
+          "char_end": 13220,
+          "heading": "1.4.3 Infrastruktur och signalsystem",
+          "page": 13,
+          "evidence": "Spår- och signalanläggningen har inte detaljgranskats inom ramen för denna utredning. Figur 2. Instruktionsritning över Markaryd. Händelsen inträffade i växel 22 och tåget stannade över plankorsningen bortom växeln (mot Bjärnum). 1 Benämndes tidiga"
+        },
+        {
+          "surface": "Markaryd",
+          "char_start": 21956,
+          "char_end": 21964,
+          "heading": "2.2.5 Det aktuella arbetet",
+          "page": 18,
+          "evidence": "rbetet Tekniker A i det aktuella fallet har uppgett att de inte fick någon förberedd SoS-plan för arbetet i Markaryd. Inte heller utsågs någon av dem till SoS-ledare för det aktuella arbetet. De tilldelades arbetet av den från RWS inhyr"
+        },
+        {
+          "surface": "Markaryd",
+          "char_start": 22532,
+          "char_end": 22540,
+          "heading": "2.2.5 Det aktuella arbetet",
+          "page": 18,
+          "evidence": "normalt skötte de åligganden som tillsyningsmannen har. A har uppgett att han inte har lokalkännedom i Markaryd, eftersom han inte har arbetat på den driftplatsen tidigare. Tekniker B minns inget av den del av arbetspasset när själ"
+        },
+        {
+          "surface": "Markaryd",
+          "char_start": 22759,
+          "char_end": 22767,
+          "heading": "2.2.5 Det aktuella arbetet",
+          "page": 18,
+          "evidence": "arbetspasset när själva händelsen inträffade; det är känt att han arbetat flera år i Helsingborg och är även bekant med Markaryd. Anmärkningen i Markaryd, som de båda teknikerna arbetade med vid händelsen, bestod i påpekande om en övervalsad stödrä"
+        },
+        {
+          "surface": "Markaryd",
+          "char_start": 22784,
+          "char_end": 22792,
+          "heading": "2.2.5 Det aktuella arbetet",
+          "page": 18,
+          "evidence": "ändelsen inträffade; det är känt att han arbetat flera år i Helsingborg och är även bekant med Markaryd. Anmärkningen i Markaryd, som de båda teknikerna arbetade med vid händelsen, bestod i påpekande om en övervalsad stödräl. Denna typ av brist kan"
+        },
+        {
+          "surface": "Markaryd",
+          "char_start": 24286,
+          "char_end": 24294,
+          "heading": "2.2.5 Det aktuella arbetet",
+          "page": 19,
+          "evidence": "skyddsåtgärden \"tågvarning\" inte kan användas utan tilläggsåtgärder. Största tillåtna hastighet (sth) genom Markaryd är 100 km/tim. Sikten åt ena hållet är ca 200 meter (fri sikt) och åt det andra närmare 600 meter, men åt det hållet ä"
+        },
+        {
+          "surface": "Markaryd",
+          "char_start": 27612,
+          "char_end": 27620,
+          "heading": "3.1 Grundläggande aspekter på händelseförloppet",
+          "page": 21,
+          "evidence": "ängs den ordinarie transportvägen mellan Göteborg och Malmö. Nattetid är det normalt sett inte mycket trafik i Markaryd efter kl 23:10, när ett lokaltåg ska avgå mot Hässleholm. Tekniker A var inte bekant alls med förhållandena"
+        },
+        {
+          "surface": "Markaryd",
+          "char_start": 27743,
+          "char_end": 27751,
+          "heading": "3.1 Grundläggande aspekter på händelseförloppet",
+          "page": 21,
+          "evidence": "fter kl 23:10, när ett lokaltåg ska avgå mot Hässleholm. Tekniker A var inte bekant alls med förhållandena i Markaryd. Tekniker B hade däremot enligt uppgift arbetat i Helsingborg i närmare 10 år och torde möjligen känna för"
+        },
+        {
+          "surface": "Markaryd",
+          "char_start": 27886,
+          "char_end": 27894,
+          "heading": "3.1 Grundläggande aspekter på händelseförloppet",
+          "page": 21,
+          "evidence": "de däremot enligt uppgift arbetat i Helsingborg i närmare 10 år och torde möjligen känna förhållandena i Markaryd bättre. Huruvida detta lett till att det, exempelvis, gjorts antaganden om att det vid tidpunkten i fråga rådde uppe"
+        },
+        {
+          "surface": "Markaryd",
+          "char_start": 28393,
+          "char_end": 28401,
+          "heading": "3.1 Grundläggande aspekter på händelseförloppet",
+          "page": 22,
+          "evidence": "etet, avvecklat trafiken i enlighet med de befintliga behoven. Det extra tåget 80849 har när det nalkades Markaryd fått tågväg rakt igenom driftplatsen, förbi arbetsstället. Detta helt enligt gängse arbetssätt och gällande regler"
+        },
+        {
+          "surface": "Markaryd",
+          "char_start": 32214,
+          "char_end": 32222,
+          "heading": "3.2 Något om planering av arbete i spårområdet",
+          "page": 23,
+          "evidence": "rda teknikerna, från kontorsmiljön, eller av den som inte körde bilen, under resan mellan Helsingborg och Markaryd. Då hade både fjärrtågklareraren och arbetslaget varit förberedda när man väl kom fram till arbetsplatsen (Markaryd) oc"
+        },
+        {
+          "surface": "Markaryd",
+          "char_start": 32330,
+          "char_end": 32338,
+          "heading": "3.2 Något om planering av arbete i spårområdet",
+          "page": 23,
+          "evidence": "och Markaryd. Då hade både fjärrtågklareraren och arbetslaget varit förberedda när man väl kom fram till arbetsplatsen (Markaryd) och arbetet skulle påbörjas."
+        }
+      ]
+    },
+    {
+      "name": "växel 22",
+      "surfaces": [
+        "växel 22",
+        "switch 22"
+      ],
+      "category": "switch",
+      "relation": "site",
+      "relation_detail": "switch where technicians were hit",
+      "confidence": 1.0,
+      "mentions": [
+        {
+          "surface": "switch 22",
+          "char_start": 4005,
+          "char_end": 4014,
+          "heading": "EXTENDED SUMMARY IN ENGLISH",
+          "page": 8,
+          "evidence": "cessary work there had already been finished the night before. The foreman had found an inspection note about switch 22 in Markaryd, which had happened to be left unattended for several weeks. The note concerned a wearrelated deformation"
+        },
+        {
+          "surface": "växel 22",
+          "char_start": 8737,
+          "char_end": 8746,
+          "heading": "1.1.1 Olyckan",
+          "page": 10,
+          "evidence": "ut on the job in question. ## 1.1.1 Olyckan Två bantekniker, som arbetade med att åtgärda en besiktningsanmärkning i växel 22 på spåranläggningen i driftplatsen Markaryd, blev påkörda av tåg 80849 strax efter midnatt den 25 maj 2016. Tåget"
+        },
+        {
+          "surface": "växel 22",
+          "char_start": 10027,
+          "char_end": 10035,
+          "heading": "1.1.2 Bakgrund",
+          "page": 10,
+          "evidence": "a besiktningsanmärkningar hade visat att det fanns en så kallad månadsanmärkning avseende en övervalsad stödräl i växel 22 i Markaryd. Åtgärdsperioden för en månadsanmärkning är 90 dagar och perioden för denna anmärkning var på väg att gå ut,"
+        },
+        {
+          "surface": "växel 22",
+          "char_start": 10660,
+          "char_end": 10668,
+          "heading": "1.1.2 Bakgrund",
+          "page": 11,
+          "evidence": "n samtalade de om andra saker än arbetet. Väl framme i Markaryd körde de in bilen på bangårdsområdet, alldeles intill växel 22 och började därefter förbereda insatsen. Bland annat ställde de i ordning en vinkelslip, tog fram kraftkablar och start"
+        },
+        {
+          "surface": "växel 22",
+          "char_start": 13245,
+          "char_end": 13253,
+          "heading": "1.4.3 Infrastruktur och signalsystem",
+          "page": 13,
+          "evidence": "inte detaljgranskats inom ramen för denna utredning. Figur 2. Instruktionsritning över Markaryd. Händelsen inträffade i växel 22 och tåget stannade över plankorsningen bortom växeln (mot Bjärnum). 1 Benämndes tidigare \"fjärrblockering\" och innebär"
+        },
+        {
+          "surface": "växel 22",
+          "char_start": 25298,
+          "char_end": 25307,
+          "heading": "3.1 Grundläggande aspekter på händelseförloppet",
+          "page": 21,
+          "evidence": "nn sig på platsen för att utföra en reparation kopplad till en besiktningsanmärkning om en övervalsad stödräl i växel 22. Skydd för arbetet var inte förplanerat och någon SoS-plan hade inte upprättats i förväg för aktiviteten. Det finns hel"
+        }
+      ]
+    },
+    {
+      "name": "Markarydsbanan",
+      "surfaces": [
+        "Markarydsbanan"
+      ],
+      "category": "line",
+      "relation": "site",
+      "relation_detail": "line where the accident occurred",
+      "confidence": 0.95,
+      "mentions": [
+        {
+          "surface": "Markarydsbanan",
+          "char_start": 17151,
+          "char_end": 17165,
+          "heading": "2.1.2 Trafikledningsaspekter",
+          "page": 15,
+          "evidence": "a förändringar behöver trafikledningen inte stämma av med någon annan aktör. I det aktuella fallet kan konstateras, att Markarydsbanan vid tiden var lågt utnyttjad nattetid. Extratåget 80849 var inplanerat i ett läge efter ett lokaltåg (1945) som avg"
+        },
+        {
+          "surface": "Markarydsbanan",
+          "char_start": 27421,
+          "char_end": 27435,
+          "heading": "3.1 Grundläggande aspekter på händelseförloppet",
+          "page": 21,
+          "evidence": "ända tågvarning som metod att skydda personalen. Tåg 80849 var anordnat som extratåg för att hantera en omledning till Markarydsbanan av en fordonstransport, på grund av en spåravstängning längs den ordinarie transportvägen mellan Göteborg och Malmö. Na"
+        }
+      ]
+    },
+    {
+      "name": "Göteborg",
+      "surfaces": [
+        "Göteborg",
+        "Gothenburg"
+      ],
+      "category": "station",
+      "relation": "route_point",
+      "relation_detail": "origin of train 80849",
+      "confidence": 0.95,
+      "mentions": [
+        {
+          "surface": "Gothenburg",
+          "char_start": 5469,
+          "char_end": 5479,
+          "heading": "EXTENDED SUMMARY IN ENGLISH",
+          "page": 8,
+          "evidence": "that the train hit something. Train 80849 was an empty train made up by an X55 consist, which was scheduled to run from Gothenburg to Malmö via Helsingborg. The vehicles were rerouted through Markaryd, due to track works in Helsingborg. The"
+        },
+        {
+          "surface": "Göteborg",
+          "char_start": 12687,
+          "char_end": 12695,
+          "heading": "1.4.2 Tåget och dess sammansättning",
+          "page": 12,
+          "evidence": "vsnitt 1.3. ## 1.4.2 Tåget och dess sammansättning Tåg 80849, framfört av SJ AB. Tåget var ett extratåg, som skulle gå Göteborg - Malmö. Fordonen hade omletts från den från början planerade färdvägen på grund av banarbeten i Helsingborg. Tåget bes"
+        },
+        {
+          "surface": "Göteborg",
+          "char_start": 27533,
+          "char_end": 27541,
+          "heading": "3.1 Grundläggande aspekter på händelseförloppet",
+          "page": 21,
+          "evidence": "ng till Markarydsbanan av en fordonstransport, på grund av en spåravstängning längs den ordinarie transportvägen mellan Göteborg och Malmö. Nattetid är det normalt sett inte mycket trafik i Markaryd efter kl 23:10, när ett lokaltåg s"
+        }
+      ]
+    },
+    {
+      "name": "Malmö",
+      "surfaces": [
+        "Malmö"
+      ],
+      "category": "station",
+      "relation": "route_point",
+      "relation_detail": "destination of train 80849",
+      "confidence": 0.95,
+      "mentions": [
+        {
+          "surface": "Malmö",
+          "char_start": 5483,
+          "char_end": 5488,
+          "heading": "EXTENDED SUMMARY IN ENGLISH",
+          "page": 8,
+          "evidence": "hit something. Train 80849 was an empty train made up by an X55 consist, which was scheduled to run from Gothenburg to Malmö via Helsingborg. The vehicles were rerouted through Markaryd, due to track works in Helsingborg. The accident"
+        },
+        {
+          "surface": "Malmö",
+          "char_start": 5841,
+          "char_end": 5846,
+          "heading": "EXTENDED SUMMARY IN ENGLISH",
+          "page": 8,
+          "evidence": "\" or \"B\", prior to embarking on the job at hand and that there had been no conversation with the traffic controller (at Malmö traffic control center) about establishing a track possession, and no proper arrangements were made to provide warning"
+        },
+        {
+          "surface": "Malmö",
+          "char_start": 12033,
+          "char_end": 12038,
+          "heading": "1.1.2 Bakgrund",
+          "page": 11,
+          "evidence": "ankorsningen i Markaryds södra ände. Han hörde att tåget träffade något. När tåget stannat, larmade föraren TLC i Malmö, enligt gällande rutiner, varifrån kontakt togs med SOS Alarm. A och B blev påkörda av tåget, som då höll ungefär 8"
+        },
+        {
+          "surface": "Malmö",
+          "char_start": 12698,
+          "char_end": 12703,
+          "heading": "1.4.2 Tåget och dess sammansättning",
+          "page": 12,
+          "evidence": "## 1.4.2 Tåget och dess sammansättning Tåg 80849, framfört av SJ AB. Tåget var ett extratåg, som skulle gå Göteborg - Malmö. Fordonen hade omletts från den från början planerade färdvägen på grund av banarbeten i Helsingborg. Tåget bestod av f"
+        },
+        {
+          "surface": "Malmö",
+          "char_start": 27546,
+          "char_end": 27551,
+          "heading": "3.1 Grundläggande aspekter på händelseförloppet",
+          "page": 21,
+          "evidence": "rydsbanan av en fordonstransport, på grund av en spåravstängning längs den ordinarie transportvägen mellan Göteborg och Malmö. Nattetid är det normalt sett inte mycket trafik i Markaryd efter kl 23:10, när ett lokaltåg ska avgå"
+        }
+      ]
+    }
+  ]
+}

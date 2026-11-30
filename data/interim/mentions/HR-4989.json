@@ -1,0 +1,153 @@
+{
+  "doc_id": "HR-4989",
+  "model_version": "gemini-3.7-flash",
+  "entities": [
+    {
+      "name": "Rijeka Brajdica",
+      "surfaces": [
+        "Rijeka Brajdica"
+      ],
+      "category": "station",
+      "relation": "site",
+      "relation_detail": "discovery of broken wheel",
+      "confidence": 1.0,
+      "mentions": [
+        {
+          "surface": "Rijeka Brajdica",
+          "char_start": 2152,
+          "char_end": 2167,
+          "heading": "2. SAŽETAK",
+          "page": 6,
+          "evidence": "om prometu. ## 2. SAŽETAK Dana 20. siječnja 2016. godine u 22:45 sati pri dolasku strojnog vlaka broj 69047 u kolodvor Rijeka Brajdica utvrđen je prijelom lijevog monoblok kotača na prvom vratilu lokomotive 1141-012. Zbog ovog incidenta nije došlo do pre"
+        },
+        {
+          "surface": "Rijeka Brajdica",
+          "char_start": 3087,
+          "char_end": 3102,
+          "heading": "6.1. Opis događaja",
+          "page": 8,
+          "evidence": "3. ## 6.1. Opis događaja Dana 20. siječnja 2016. godine u 22:45 sati pri dolasku strojnog vlaka broj 69047 u kolodvor Rijeka Brajdica utvrđen je prijelom lijevog monoblok kotača na prvom vratilu lokomotive serije 1141-012. Strojni vlak broj 69047 bio je"
+        },
+        {
+          "surface": "Rijeka Brajdica",
+          "char_start": 5637,
+          "char_end": 5652,
+          "heading": "7.2. Sažetak izjava svjedoka i sudionika",
+          "page": 10,
+          "evidence": "ojovođa vlaka 62075 od 20.01.2016. kada je ustanovljen lom kotača je izjavio : prilikom dolaska vlaka 69047 u kolodvor Rijeka Brajdica u 22:46 i čekanja sastavljanja vlaka 62075 pri obilasku oko lokomotive uočio sam puknuće kotača na prvoj osovini strana"
+        },
+        {
+          "surface": "Rijeka Brajdica",
+          "char_start": 17257,
+          "char_end": 17272,
+          "heading": "8.1. Završni prikaz slijeda događaja",
+          "page": 29,
+          "evidence": "## 8.1. Završni prikaz slijeda događaja Dana 20. siječnja 2016. godine pri dolasku strojnog vlaka broj 69047 u kolodvor Rijeka Brajdica u 22:45 sati utvrđen je prijelom lijevog monoblok kotača na prvom vratilu lokomotive 1141-012. Strojni vlak broj 69047"
+        }
+      ]
+    },
+    {
+      "name": "M202",
+      "surfaces": [
+        "M 202",
+        "M202",
+        "Zagreb Glavni kolodvor - Rijeka",
+        "Zagreb Glavni kolodvor - Karlovac - Rijeka"
+      ],
+      "category": "line",
+      "relation": "site",
+      "relation_detail": "line where incident occurred",
+      "confidence": 1.0,
+      "mentions": [
+        {
+          "surface": "M 202",
+          "char_start": 3387,
+          "char_end": 3392,
+          "heading": "6.1. Opis događaja",
+          "page": 8,
+          "evidence": "1-012 i vozne lokomotive oznake 1141-108. U periodu od 16.01 - 20.01. 2016. navedene lokomotive prometovale su na pruzi M 202 na relaciji Moravice Rijeka. Zbog ovog incidenta nije došlo do prekida željezničkog prometa. ## 6.1.1. Strane i sudion"
+        },
+        {
+          "surface": "M202",
+          "char_start": 4544,
+          "char_end": 4548,
+          "heading": "6.1.3. Opis infrastrukture i signalno-sigurnosnog sustava",
+          "page": 8,
+          "evidence": "e niška tvornica 'MIN'. ## 6.1.3. Opis infrastrukture i signalno-sigurnosnog sustava Incident se dogodio na pruzi M202, pruga Zagreb Glavni kolodvor - Rijeka. Navedena pruga je glavna međunarodna, jednokolosiječna, elektrificira"
+        },
+        {
+          "surface": "Zagreb Glavni kolodvor - Rijeka",
+          "char_start": 4558,
+          "char_end": 4593,
+          "heading": "6.1.3. Opis infrastrukture i signalno-sigurnosnog sustava",
+          "page": 8,
+          "evidence": "ca 'MIN'. ## 6.1.3. Opis infrastrukture i signalno-sigurnosnog sustava Incident se dogodio na pruzi M202, pruga Zagreb Glavni kolodvor - Rijeka. Navedena pruga je glavna međunarodna, jednokolosiječna, elektrificirana pruga (sistema 25kV, 50Hz). Lokomotiva je"
+        },
+        {
+          "surface": "M202",
+          "char_start": 6966,
+          "char_end": 6970,
+          "heading": "7.5.5. Željeznička infrastruktura",
+          "page": 20,
+          "evidence": "kW. Slika 12. Lokomotiva serije 1061 ( Izvor Wikipedia ) ## 7.5.5. Željeznička infrastruktura Željeznička pruga oznake M202 je dionica pruge Zagreb Glavni kolodvor - Karlovac - Rijeka ukupne duljine 227,847 km, a nalazi se na V.b ogranku paneu"
+        },
+        {
+          "surface": "Zagreb Glavni kolodvor - Karlovac - Rijeka",
+          "char_start": 6988,
+          "char_end": 7030,
+          "heading": "7.5.5. Željeznička infrastruktura",
+          "page": 20,
+          "evidence": "va serije 1061 ( Izvor Wikipedia ) ## 7.5.5. Željeznička infrastruktura Željeznička pruga oznake M202 je dionica pruge Zagreb Glavni kolodvor - Karlovac - Rijeka ukupne duljine 227,847 km, a nalazi se na V.b ogranku paneuropskog koridora DG - Botovo - Koprivnica - Zagreb - Rijeka."
+        },
+        {
+          "surface": "M202",
+          "char_start": 8088,
+          "char_end": 8092,
+          "heading": "7.5.5.2. Tip tračnica na dionici pruge od kolodvora Moravice do kolodvora Rijeka",
+          "page": 22,
+          "evidence": "i i interoperabilnosti željezničkog sustava. Iz materijala dostavljenoga s terena vidljivo je da na tračnicama na pruzi M202 između kolodvora Moravice i Rijeka postoje različite vrste oštećenja tračnica i to: oštećenja boka tračnica, oštećenja"
+        },
+        {
+          "surface": "M202",
+          "char_start": 10961,
+          "char_end": 10965,
+          "heading": "7.13. Karakteristike pruge M202 u zavisnosti od brzine vožnje, nadvišenja, radijusa luka i bočnog ubrzanja",
+          "page": 27,
+          "evidence": "- -normalno p ≤ 0,65 m/s 2 , - -minimalno p = 0,75 m/s 2 , - -izuzetno p = 0,85 m/s 2 . ## 7.13. Karakteristike pruge M202 u zavisnosti od brzine vožnje, nadvišenja, radijusa luka i bočnog ubrzanja Obzirom da su na dionici pruge M202 o"
+        },
+        {
+          "surface": "M202",
+          "char_start": 11078,
+          "char_end": 11082,
+          "heading": "7.13. Karakteristike pruge M202 u zavisnosti od brzine vožnje, nadvišenja, radijusa luka i bočnog ubrzanja",
+          "page": 27,
+          "evidence": "ge M202 u zavisnosti od brzine vožnje, nadvišenja, radijusa luka i bočnog ubrzanja Obzirom da su na dionici pruge M202 od kolodvora Moravice do kolodvora Rijeka najmanji lukovi polumjera R=250 m ( poglavlje 7.3.4.1.), te da su u P"
+        },
+        {
+          "surface": "M 202",
+          "char_start": 17564,
+          "char_end": 17569,
+          "heading": "8.1. Završni prikaz slijeda događaja",
+          "page": 29,
+          "evidence": "- 012 i vozne lokomotive oznake 1141-108. U periodu od 16.01 - 20.01. 2016. navedene lokomotive prometovale su na pruzi M 202 na relaciji Moravice - Rijeka. Zbog ovog incidenta nije došlo do prekida željezničkog prometa. ## 8.5. Karakteristike"
+        },
+        {
+          "surface": "M202",
+          "char_start": 17709,
+          "char_end": 17713,
+          "heading": "8.5. Karakteristike pruge",
+          "page": 29,
+          "evidence": "e - Rijeka. Zbog ovog incidenta nije došlo do prekida željezničkog prometa. ## 8.5. Karakteristike pruge Dionica pruge M202 od kolodvora Moravice do kolodvora Rijeka ima ukupno 277 horizontalnih lukova, od toga 131 luk radijusa manjeg od 300m."
+        },
+        {
+          "surface": "M202",
+          "char_start": 19370,
+          "char_end": 19374,
+          "heading": "10. DODATNA ZAPAŽANJA",
+          "page": 31,
+          "evidence": "ustroja pruge moglo je doprinijeti da dođe do loma zagrijanoga monoblok kotača. ## 10. DODATNA ZAPAŽANJA Dionica pruge M202 Moravice - Rijeka izvedena je s velikim brojem horizontalnih lukova s nadvišenjima. Trebalo bi napraviti analizu utjeca"
+        }
+      ]
+    }
+  ]
+}

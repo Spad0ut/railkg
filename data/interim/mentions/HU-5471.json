@@ -1,0 +1,1004 @@
+{
+  "doc_id": "HU-5471",
+  "model_version": "gemini-3.7-flash",
+  "entities": [
+    {
+      "name": "Cece",
+      "surfaces": [
+        "Cece",
+        "Cecéről",
+        "Cece állomás",
+        "Cece állomáson",
+        "Cecén",
+        "Cece állomásnak",
+        "Cecére"
+      ],
+      "category": "station",
+      "relation": "section_endpoint",
+      "relation_detail": "endpoint of line section where incident occurred",
+      "confidence": 1.0,
+      "mentions": [
+        {
+          "surface": "Cece",
+          "char_start": 33,
+          "char_end": 37,
+          "heading": "MEGHATÁROZÁSOK ÉS RÖVIDÍTÉSEK",
+          "page": 4,
+          "evidence": "## MEGHATÁROZÁSOK ÉS RÖVIDÍTÉSEK Cece, Vajta, stb. (az állomásnevek megszemélyesítve) az állomás forgalmi szolgálattevőjét jelentik KBSZ Közlekedésbiztonsági"
+        },
+        {
+          "surface": "Cece",
+          "char_start": 738,
+          "char_end": 742,
+          "heading": "AZ ESET ÖSSZEFOGLALÁSA",
+          "page": 6,
+          "evidence": "úti esemény. Az eset jellege, 1 = Szembeközlekedés. Az eset időpontja, 1 = 2017. október 29.; 19:20. Az eset helye, 1 = Cece - Vajta. Vasúti rendszer típusa, 1 = országos. Mozgás típusa, 1 = regionális személyszállító vonat, távolsági személysz"
+        },
+        {
+          "surface": "Cece",
+          "char_start": 1375,
+          "char_end": 1379,
+          "heading": "1.1 Az esemény leírása",
+          "page": 9,
+          "evidence": "2017. október 29-én viharos időjárással terhelt napon jelentős késéses keletkeztek a déldunántúli vasúti hálózaton. Cece és Vajta állomások között az állomásközi ellenmenetkizáró biztosítóberendezés azon a napon két alkalommal"
+        },
+        {
+          "surface": "Cecéről",
+          "char_start": 1589,
+          "char_end": 1596,
+          "heading": "1.1 Az esemény leírása",
+          "page": 9,
+          "evidence": "on a napon két alkalommal is meghibásodott, látszólagos foglaltságot jelzett. A második hamis foglaltság idején Cecéről a késett 838 sz. expresszvonatot, Vajtáról pedig a 8303 sz. személyvonatot a forgalmi szolgálattevők Megállj!"
+        },
+        {
+          "surface": "Cece",
+          "char_start": 2174,
+          "char_end": 2178,
+          "heading": "1.4.4.1 A hibajelenség",
+          "page": 10,
+          "evidence": "es biztosítóberendezési szakember tájékoztatása szerint az eset napján két esetben volt hamis foglaltság: 1. 12:20-kor Cece állomás forgalmi szolgálattevője jelentette, hogy vonatmentes időben Cece-Vajta állomásköz hamis foglaltságot jel"
+        },
+        {
+          "surface": "Cece állomás",
+          "char_start": 2174,
+          "char_end": 2187,
+          "heading": "1.4.4.1 A hibajelenség",
+          "page": 10,
+          "evidence": "es biztosítóberendezési szakember tájékoztatása szerint az eset napján két esetben volt hamis foglaltság: 1. 12:20-kor Cece állomás forgalmi szolgálattevője jelentette, hogy vonatmentes időben Cece-Vajta állomásköz hamis foglaltságot jelez. A fog"
+        },
+        {
+          "surface": "Cece",
+          "char_start": 2254,
+          "char_end": 2258,
+          "heading": "1.4.4.1 A hibajelenség",
+          "page": 10,
+          "evidence": "en volt hamis foglaltság: 1. 12:20-kor Cece állomás forgalmi szolgálattevője jelentette, hogy vonatmentes időben Cece-Vajta állomásköz hamis foglaltságot jelez. A foglaltságot a kényszeroldó nyomógomb kezelése után a 8305. sz. vonat törö"
+        },
+        {
+          "surface": "Cece",
+          "char_start": 2486,
+          "char_end": 2490,
+          "heading": "1.4.4.1 A hibajelenség",
+          "page": 10,
+          "evidence": ". vonat törölte. 2. 18:05-kor Vajta állomás jelentette, hogy a berendezés hamis foglaltságot jelez, ekkor volt Cece állomáson áramszolgáltatói hálózatkimaradás. Ezt a foglaltságot a kényszeroldó kezelése után a 8303. sz. vonat t"
+        },
+        {
+          "surface": "Cece állomáson",
+          "char_start": 2486,
+          "char_end": 2500,
+          "heading": "1.4.4.1 A hibajelenség",
+          "page": 10,
+          "evidence": ". vonat törölte. 2. 18:05-kor Vajta állomás jelentette, hogy a berendezés hamis foglaltságot jelez, ekkor volt Cece állomáson áramszolgáltatói hálózatkimaradás. Ezt a foglaltságot a kényszeroldó kezelése után a 8303. sz. vonat törölte (e"
+        },
+        {
+          "surface": "Cece",
+          "char_start": 10236,
+          "char_end": 10240,
+          "heading": "1.12.1 Mozdonyvezető838",
+          "page": 18,
+          "evidence": "lított Írásbeli rendelkezést kapott arról, hogy a 8308 sz. vonat menetrendje szerint közlekedik tovább. - b) Cece állomáson kézbesített számára a forgalmi szolgálattevő egy írásbeli rendelkezést, amely szerint a kijárati jelző haszná"
+        },
+        {
+          "surface": "Cece állomáson",
+          "char_start": 10236,
+          "char_end": 10250,
+          "heading": "1.12.1 Mozdonyvezető838",
+          "page": 18,
+          "evidence": "lított Írásbeli rendelkezést kapott arról, hogy a 8308 sz. vonat menetrendje szerint közlekedik tovább. - b) Cece állomáson kézbesített számára a forgalmi szolgálattevő egy írásbeli rendelkezést, amely szerint a kijárati jelző használhatatlan."
+        },
+        {
+          "surface": "Cece",
+          "char_start": 10916,
+          "char_end": 10920,
+          "heading": "1.12.1 Mozdonyvezető838",
+          "page": 19,
+          "evidence": "d megállt a vonatbefolyásoló vörös jelét törölni. Utána újra elindult és felgyorsított. - e) Kb. 19 óra 17 perckor Cece állomás forgalmi szolgálattevője felhívta, hogy azonnal álljon meg, mert Vajta állomásról szembe küldték a 8303 sz"
+        },
+        {
+          "surface": "Cece állomás",
+          "char_start": 10916,
+          "char_end": 10929,
+          "heading": "1.12.1 Mozdonyvezető838",
+          "page": 19,
+          "evidence": "d megállt a vonatbefolyásoló vörös jelét törölni. Utána újra elindult és felgyorsított. - e) Kb. 19 óra 17 perckor Cece állomás forgalmi szolgálattevője felhívta, hogy azonnal álljon meg, mert Vajta állomásról szembe küldték a 8303 sz. vonatot"
+        },
+        {
+          "surface": "Cece",
+          "char_start": 11277,
+          "char_end": 11281,
+          "heading": "1.12.1 Mozdonyvezető838",
+          "page": 19,
+          "evidence": "lltak. - g) Kb. 42 perc várakozást követően a vonalirányító engedélyével tovább indult, melynek tényét jelezte Cece állomásnak telefonon. ## 1.12.3 Cece forgalmi szolgálattevő Cece forgalmi szolgálattevője a következőket mondta el: -"
+        },
+        {
+          "surface": "Cece állomásnak",
+          "char_start": 11277,
+          "char_end": 11292,
+          "heading": "1.12.1 Mozdonyvezető838",
+          "page": 19,
+          "evidence": "lltak. - g) Kb. 42 perc várakozást követően a vonalirányító engedélyével tovább indult, melynek tényét jelezte Cece állomásnak telefonon. ## 1.12.3 Cece forgalmi szolgálattevő Cece forgalmi szolgálattevője a következőket mondta el: - a) A 838-as"
+        },
+        {
+          "surface": "Cece",
+          "char_start": 11315,
+          "char_end": 11319,
+          "heading": "1.12.3 Cece forgalmi szolgálattevő",
+          "page": 19,
+          "evidence": "követően a vonalirányító engedélyével tovább indult, melynek tényét jelezte Cece állomásnak telefonon. ## 1.12.3 Cece forgalmi szolgálattevő Cece forgalmi szolgálattevője a következőket mondta el: - a) A 838-as egy expresszvonat, ami Cec"
+        },
+        {
+          "surface": "Cece",
+          "char_start": 11343,
+          "char_end": 11347,
+          "heading": "1.12.3 Cece forgalmi szolgálattevő",
+          "page": 19,
+          "evidence": "engedélyével tovább indult, melynek tényét jelezte Cece állomásnak telefonon. ## 1.12.3 Cece forgalmi szolgálattevő Cece forgalmi szolgálattevője a következőket mondta el: - a) A 838-as egy expresszvonat, ami Cecén menetrend szerint csak fo"
+        },
+        {
+          "surface": "Cecén",
+          "char_start": 11436,
+          "char_end": 11441,
+          "heading": "1.12.3 Cece forgalmi szolgálattevő",
+          "page": 19,
+          "evidence": "ece forgalmi szolgálattevő Cece forgalmi szolgálattevője a következőket mondta el: - a) A 838-as egy expresszvonat, ami Cecén menetrend szerint csak forgalmi okból áll meg, mert keresztezik a 8303-mal. A forgalmi vonalirányító rendelkezett, hogy"
+        },
+        {
+          "surface": "Cece",
+          "char_start": 12672,
+          "char_end": 12676,
+          "heading": "1.12.3 Cece forgalmi szolgálattevő",
+          "page": 20,
+          "evidence": "tt tartózkodott. Ezt odakint megvárta, azalatt nem is jött be az irodába. - f) Vajta kért engedélyt a 8303-asnak, amire Cece azt mondta, hogy 'ha ott a 838'-as. Valószínű, hogy itt történt félreértés. - g) Felhívta a 838-as mozdonyvezetőjét mob"
+        },
+        {
+          "surface": "Cece",
+          "char_start": 15938,
+          "char_end": 15942,
+          "heading": "2.1 Az esemény tényleges lefolyása",
+          "page": 23,
+          "evidence": "semény lefolyása a következő fejezetben írtak szerint állítható össze. A továbbiakban a bal hasábban írt események Cece vagy északabbi állomásokhoz, és a 838 sz. vonathoz kötődnek, a jobb hasábban írt események pedig Vajta vagy a délebb"
+        },
+        {
+          "surface": "Cece",
+          "char_start": 17120,
+          "char_end": 17124,
+          "heading": "2.1.1 Az esemény előtti történések",
+          "page": 23,
+          "evidence": "6-os vonali forgalmi döntésekben részt vegyen (1.4.5.5) Vajta segítségkérését is elutasította (1.4.5.3). kb. 18:00-tól Cece és Vajta között a biztosítóberendezés hamis foglaltságot jelzett az állomásközi vágányra (1.12.3, 1.6.2, 1.4.5.1)"
+        },
+        {
+          "surface": "Cecén",
+          "char_start": 17310,
+          "char_end": 17315,
+          "heading": "2.1.1 Az esemény előtti történések",
+          "page": 23,
+          "evidence": "zett az állomásközi vágányra (1.12.3, 1.6.2, 1.4.5.1) kb. 18:49-kor a z irányító közölte Cecével, hogy a 838 sz. vonat Cecén áthalad, várhatóan Nagydorogon keresztezik a 8303 sz. vonattal (1.4.5.2). A MÁV-Start - a forgalmi vonalirányító b"
+        },
+        {
+          "surface": "Cece",
+          "char_start": 18109,
+          "char_end": 18113,
+          "heading": "2.1.2 Az esemény lefolyása",
+          "page": 24,
+          "evidence": "1.4.5.1). 19:07-kor a 838 sz. vonat áthaladt Rétszilason (1.4.5.1, 1.5.1). ## 2.1.2 Az esemény lefolyása kb. 19:08-kor Cece engedélyt kért és kapott Vajtától a 838 sz. vonat indításához 19:1112 időponttal. Tisztázzák, hogy Vajta sem tudott az"
+        },
+        {
+          "surface": "Cecére",
+          "char_start": 18539,
+          "char_end": 18545,
+          "heading": "2.1.2 Az esemény lefolyása",
+          "page": 24,
+          "evidence": "rról, hogy ez a vonat a 8308-as menetrendjében közlekedik (1.4.5.3). 19:12:05-kor a 838 sz. vonat megérkezett Cecére, ahol írásbeli rendelkezést kapott (1.5.1, 1.12.1). A vonat azonban eleinte nem indult el a forgalmi szolgá"
+        },
+        {
+          "surface": "Cecéről",
+          "char_start": 19025,
+          "char_end": 19032,
+          "heading": "2.1.2 Az esemény lefolyása",
+          "page": 24,
+          "evidence": "empontjából lényeges dolgokban összhangban vannak (1.12.1, 1.6.2, 1.4.5.1). 19:14:11-kor a 838 sz. vonat végül elindult Cecéről (1.5.1). kb. 19:14-kor Cece közölte Vajtával, hogy a 838 sz. vonat a 8308-as menetrendje miatt csak 14-kor indul(t) el."
+        },
+        {
+          "surface": "Cece",
+          "char_start": 19056,
+          "char_end": 19060,
+          "heading": "2.1.2 Az esemény lefolyása",
+          "page": 24,
+          "evidence": "összhangban vannak (1.12.1, 1.6.2, 1.4.5.1). 19:14:11-kor a 838 sz. vonat végül elindult Cecéről (1.5.1). kb. 19:14-kor Cece közölte Vajtával, hogy a 838 sz. vonat a 8308-as menetrendje miatt csak 14-kor indul(t) el. A múlt idő jele azonban ali"
+        },
+        {
+          "surface": "Cecére",
+          "char_start": 19266,
+          "char_end": 19272,
+          "heading": "2.1.2 Az esemény lefolyása",
+          "page": 24,
+          "evidence": "t) el. A múlt idő jele azonban alig volt hallható a mondatában. Vajta kezdeményezte, hogy elindítaná a 8303 sz. vonatot Cecére, amire Cece bizonytalanul válaszolt, válasza alapján nem vált világossá, hogy a 838-as már elindult Vajta felé (1.4.5.1"
+        },
+        {
+          "surface": "Cece",
+          "char_start": 19280,
+          "char_end": 19284,
+          "heading": "2.1.2 Az esemény lefolyása",
+          "page": 24,
+          "evidence": "idő jele azonban alig volt hallható a mondatában. Vajta kezdeményezte, hogy elindítaná a 8303 sz. vonatot Cecére, amire Cece bizonytalanul válaszolt, válasza alapján nem vált világossá, hogy a 838-as már elindult Vajta felé (1.4.5.1, 1.6.2). 19"
+        },
+        {
+          "surface": "Cece",
+          "char_start": 20234,
+          "char_end": 20238,
+          "heading": "2.1.2 Az esemény lefolyása",
+          "page": 25,
+          "evidence": "at indulását Cecével. Ekkor kiderült, hogy mindketten elindították a vonatukat (1.6.2, 1.4.5.1). 19:19 :16 -kor miután Cece felhívta a 838 sz. vonatot, hogy azonnal álljon meg, az megállt (1.5.1, 1.12.1, 1.12.3)., 1 = Vajta hívta a forgalmi vo"
+        },
+        {
+          "surface": "Cece",
+          "char_start": 20472,
+          "char_end": 20476,
+          "heading": "2.1.2 Az esemény lefolyása",
+          "page": 25,
+          "evidence": "lmi vonalirányítót a vonatok megállítása miatt, és maga is kiment a térre Megállj! jelzést adni (1.6.2).. kb. 19:19-kor Cece hívta a forgalmi vonalirányítót is, kérte a 8303 sz. vonat megállítására (1.4.5.2, 1.12.5)., 1 = 19:19 :59 -kor a forga"
+        },
+        {
+          "surface": "Cecén",
+          "char_start": 21751,
+          "char_end": 21756,
+          "heading": "2.1.3 Az eseményt követő történések",
+          "page": 25,
+          "evidence": "jelző mellett közlekedik. A mozdonyvezető8303 rákérdezett, hogy a 838 sz. vonat merre jár, megerősítést kapott, hogy az Cecén várakozik (1.12.2, 1.6.2, 1.5.1). 19:17:31-kor a 8303 sz. vonat -felhatalmazás után - elindult Cece felé (1.12.2,"
+        },
+        {
+          "surface": "Cece",
+          "char_start": 21856,
+          "char_end": 21860,
+          "heading": "2.1.3 Az eseményt követő történések",
+          "page": 25,
+          "evidence": "apott, hogy az Cecén várakozik (1.12.2, 1.6.2, 1.5.1). 19:17:31-kor a 8303 sz. vonat -felhatalmazás után - elindult Cece felé (1.12.2, 1.5.2.2). 19:59-kor a forgalmi vonalirányító rendelkezésére a 8303 sz. vonat Vajtára visszatolt (1."
+        },
+        {
+          "surface": "Cece",
+          "char_start": 22134,
+          "char_end": 22138,
+          "heading": "2.1.3 Az eseményt követő történések",
+          "page": 25,
+          "evidence": "etően csaknem pontos, szabályos szöveggel Vajta engedélyt kért és kapott Cecétől a 8303 sz. vonat indítására (1.4.5.1). Cece engedélyt kért Rétszilastól a 8303 sz. vonat közlekedtetésére. A kérés megfelelt az előírtaknak, a válasz nem.(1.4."
+        },
+        {
+          "surface": "Cece",
+          "char_start": 22305,
+          "char_end": 22309,
+          "heading": "2.1.3 Az eseményt követő történések",
+          "page": 26,
+          "evidence": "közlekedtetésére. A kérés megfelelt az előírtaknak, a válasz nem.(1.4.5.1). A 8303 sz. vonat elindult Vajtáról Cece felé. A korábban alkalmazottnál sokkal pontosabb szöveggel Vajta közölte, Cece pedig fogadta a 8303-as indulás"
+        },
+        {
+          "surface": "Cece",
+          "char_start": 22392,
+          "char_end": 22396,
+          "heading": "2.1.3 Az eseményt követő történések",
+          "page": 26,
+          "evidence": "sz. vonat elindult Vajtáról Cece felé. A korábban alkalmazottnál sokkal pontosabb szöveggel Vajta közölte, Cece pedig fogadta a 8303-as indulási idejét (1.4.5.1). ## A biztosítóberendezés Az állomásközi ellenmenet biztosítás"
+        }
+      ]
+    },
+    {
+      "name": "Vajta",
+      "surfaces": [
+        "Vajta",
+        "Vajtáról",
+        "Vajta állomás",
+        "Vajtán",
+        "Vajta állomásról",
+        "Vajtára"
+      ],
+      "category": "station",
+      "relation": "section_endpoint",
+      "relation_detail": "endpoint of line section where incident occurred",
+      "confidence": 1.0,
+      "mentions": [
+        {
+          "surface": "Vajta",
+          "char_start": 39,
+          "char_end": 44,
+          "heading": "MEGHATÁROZÁSOK ÉS RÖVIDÍTÉSEK",
+          "page": 4,
+          "evidence": "## MEGHATÁROZÁSOK ÉS RÖVIDÍTÉSEK Cece, Vajta, stb. (az állomásnevek megszemélyesítve) az állomás forgalmi szolgálattevőjét jelentik KBSZ Közlekedésbiztonsági Szerve"
+        },
+        {
+          "surface": "Vajta",
+          "char_start": 745,
+          "char_end": 750,
+          "heading": "AZ ESET ÖSSZEFOGLALÁSA",
+          "page": 6,
+          "evidence": "mény. Az eset jellege, 1 = Szembeközlekedés. Az eset időpontja, 1 = 2017. október 29.; 19:20. Az eset helye, 1 = Cece - Vajta. Vasúti rendszer típusa, 1 = országos. Mozgás típusa, 1 = regionális személyszállító vonat, távolsági személyszállító v"
+        },
+        {
+          "surface": "Vajta",
+          "char_start": 1385,
+          "char_end": 1390,
+          "heading": "1.1 Az esemény leírása",
+          "page": 9,
+          "evidence": "óber 29-én viharos időjárással terhelt napon jelentős késéses keletkeztek a déldunántúli vasúti hálózaton. Cece és Vajta állomások között az állomásközi ellenmenetkizáró biztosítóberendezés azon a napon két alkalommal is meghib"
+        },
+        {
+          "surface": "Vajtáról",
+          "char_start": 1632,
+          "char_end": 1640,
+          "heading": "1.1 Az esemény leírása",
+          "page": 9,
+          "evidence": "odott, látszólagos foglaltságot jelzett. A második hamis foglaltság idején Cecéről a késett 838 sz. expresszvonatot, Vajtáról pedig a 8303 sz. személyvonatot a forgalmi szolgálattevők Megállj! állású kijárati jelző mellett (a szüks"
+        },
+        {
+          "surface": "Vajta",
+          "char_start": 2259,
+          "char_end": 2264,
+          "heading": "1.4.4.1 A hibajelenség",
+          "page": 10,
+          "evidence": "lt hamis foglaltság: 1. 12:20-kor Cece állomás forgalmi szolgálattevője jelentette, hogy vonatmentes időben Cece-Vajta állomásköz hamis foglaltságot jelez. A foglaltságot a kényszeroldó nyomógomb kezelése után a 8305. sz. vonat törölte. 2"
+        },
+        {
+          "surface": "Vajta",
+          "char_start": 2397,
+          "char_end": 2402,
+          "heading": "1.4.4.1 A hibajelenség",
+          "page": 10,
+          "evidence": "amis foglaltságot jelez. A foglaltságot a kényszeroldó nyomógomb kezelése után a 8305. sz. vonat törölte. 2. 18:05-kor Vajta állomás jelentette, hogy a berendezés hamis foglaltságot jelez, ekkor volt Cece állomáson áramszolgáltatói háló"
+        },
+        {
+          "surface": "Vajta állomás",
+          "char_start": 2397,
+          "char_end": 2411,
+          "heading": "1.4.4.1 A hibajelenség",
+          "page": 10,
+          "evidence": "amis foglaltságot jelez. A foglaltságot a kényszeroldó nyomógomb kezelése után a 8305. sz. vonat törölte. 2. 18:05-kor Vajta állomás jelentette, hogy a berendezés hamis foglaltságot jelez, ekkor volt Cece állomáson áramszolgáltatói hálózatkimara"
+        },
+        {
+          "surface": "Vajta",
+          "char_start": 10765,
+          "char_end": 10770,
+          "heading": "1.12.1 Mozdonyvezető838",
+          "page": 19,
+          "evidence": "szerinti indulási időt. Szóban nem beszélt vele semmit. - d) A vonattal elindult, 15 km/h sebességgel haladt a Vajta felőli előjelzőig, majd megállt a vonatbefolyásoló vörös jelét törölni. Utána újra elindult és felgyorsított. - e) K"
+        },
+        {
+          "surface": "Vajta",
+          "char_start": 10999,
+          "char_end": 11004,
+          "heading": "1.12.1 Mozdonyvezető838",
+          "page": 19,
+          "evidence": "ott. - e) Kb. 19 óra 17 perckor Cece állomás forgalmi szolgálattevője felhívta, hogy azonnal álljon meg, mert Vajta állomásról szembe küldték a 8303 sz. vonatot. - f) Ezután felhívta a 8303 sz. vonat mozdonyvezetőjét, akivel me"
+        },
+        {
+          "surface": "Vajta állomásról",
+          "char_start": 10999,
+          "char_end": 11015,
+          "heading": "1.12.1 Mozdonyvezető838",
+          "page": 19,
+          "evidence": "ott. - e) Kb. 19 óra 17 perckor Cece állomás forgalmi szolgálattevője felhívta, hogy azonnal álljon meg, mert Vajta állomásról szembe küldték a 8303 sz. vonatot. - f) Ezután felhívta a 8303 sz. vonat mozdonyvezetőjét, akivel megbeszélték,"
+        },
+        {
+          "surface": "Vajta",
+          "char_start": 12631,
+          "char_end": 12636,
+          "heading": "1.12.3 Cece forgalmi szolgálattevő",
+          "page": 20,
+          "evidence": "ása a 8308-nak. 3 percet ezért még itt tartózkodott. Ezt odakint megvárta, azalatt nem is jött be az irodába. - f) Vajta kért engedélyt a 8303-asnak, amire Cece azt mondta, hogy 'ha ott a 838'-as. Valószínű, hogy itt történt félreértés. - g"
+        },
+        {
+          "surface": "Vajta",
+          "char_start": 16041,
+          "char_end": 16046,
+          "heading": "2.1 Az esemény tényleges lefolyása",
+          "page": 23,
+          "evidence": "írt események Cece vagy északabbi állomásokhoz, és a 838 sz. vonathoz kötődnek, a jobb hasábban írt események pedig Vajta vagy a délebbi állomásokhoz és a 8303 sz. vonathoz. Közös bekezdésekben szerepelnek a két állomás közti történések"
+        },
+        {
+          "surface": "Vajta",
+          "char_start": 17056,
+          "char_end": 17061,
+          "heading": "2.1.1 Az esemény előtti történések",
+          "page": 23,
+          "evidence": "szélgetésben - a 40-es vonalra hivatkozva -elhárította, hogy a 46-os vonali forgalmi döntésekben részt vegyen (1.4.5.5) Vajta segítségkérését is elutasította (1.4.5.3). kb. 18:00-tól Cece és Vajta között a biztosítóberendezés hamis foglalts"
+        },
+        {
+          "surface": "Vajta",
+          "char_start": 17128,
+          "char_end": 17133,
+          "heading": "2.1.1 Az esemény előtti történések",
+          "page": 23,
+          "evidence": "ali forgalmi döntésekben részt vegyen (1.4.5.5) Vajta segítségkérését is elutasította (1.4.5.3). kb. 18:00-tól Cece és Vajta között a biztosítóberendezés hamis foglaltságot jelzett az állomásközi vágányra (1.12.3, 1.6.2, 1.4.5.1) kb. 18:4"
+        },
+        {
+          "surface": "Vajta",
+          "char_start": 18213,
+          "char_end": 18218,
+          "heading": "2.1.2 Az esemény lefolyása",
+          "page": 24,
+          "evidence": "a kb. 19:08-kor Cece engedélyt kért és kapott Vajtától a 838 sz. vonat indításához 19:1112 időponttal. Tisztázzák, hogy Vajta sem tudott az eltérő menetrend szerinti közlekedésről (1.12.3, 1.4.5.1). kb. 19:11-kor Vajta engedélyt kért Nagydorogtó"
+        },
+        {
+          "surface": "Vajta",
+          "char_start": 18306,
+          "char_end": 18311,
+          "heading": "2.1.2 Az esemény lefolyása",
+          "page": 24,
+          "evidence": "őponttal. Tisztázzák, hogy Vajta sem tudott az eltérő menetrend szerinti közlekedésről (1.12.3, 1.4.5.1). kb. 19:11-kor Vajta engedélyt kért Nagydorogtól a 838 sz. vonat indítására. Egyúttal megbeszélik, hogy Nagydorog sem tud arról, hogy"
+        },
+        {
+          "surface": "Vajta",
+          "char_start": 19210,
+          "char_end": 19215,
+          "heading": "2.1.2 Az esemény lefolyása",
+          "page": 24,
+          "evidence": "sz. vonat a 8308-as menetrendje miatt csak 14-kor indul(t) el. A múlt idő jele azonban alig volt hallható a mondatában. Vajta kezdeményezte, hogy elindítaná a 8303 sz. vonatot Cecére, amire Cece bizonytalanul válaszolt, válasza alapján nem vált"
+        },
+        {
+          "surface": "Vajta",
+          "char_start": 19373,
+          "char_end": 19378,
+          "heading": "2.1.2 Az esemény lefolyása",
+          "page": 24,
+          "evidence": "sz. vonatot Cecére, amire Cece bizonytalanul válaszolt, válasza alapján nem vált világossá, hogy a 838-as már elindult Vajta felé (1.4.5.1, 1.6.2). 19:16:21-kor a 8303 sz. vonat megérkezett kb. 19:01-kor Nagydorog kitérő irányban készült fogad"
+        },
+        {
+          "surface": "Vajta",
+          "char_start": 19607,
+          "char_end": 19612,
+          "heading": "2.1.2 Az esemény lefolyása",
+          "page": 24,
+          "evidence": "zült fogadni a 8303 sz. vonatot, a 838 sz. vonattal való keresztezés miatt (1.4.5.3). kb. 19:02-kor Nagydorog és Vajta hosszas közös időadat-számolás után megállapodott a vonattalálkozás áthelyezéséről Vajtára (1.4.5.3). 19:06-kor a 8303"
+        },
+        {
+          "surface": "Vajtára",
+          "char_start": 19696,
+          "char_end": 19703,
+          "heading": "2.1.2 Az esemény lefolyása",
+          "page": 24,
+          "evidence": "3). kb. 19:02-kor Nagydorog és Vajta hosszas közös időadat-számolás után megállapodott a vonattalálkozás áthelyezéséről Vajtára (1.4.5.3). 19:06-kor a 8303 sz. vonat megérkezett Nagydorogra, majd 19:07-kor továbbindult (1.12.2, 1.4.5.3, 1.5.2."
+        },
+        {
+          "surface": "Vajta",
+          "char_start": 20082,
+          "char_end": 20087,
+          "heading": "2.1.2 Az esemény lefolyása",
+          "page": 25,
+          "evidence": "'vörös' jelét. 19:18:00kor a vonat újra elindult, felgyorsított 67 km/h sebességre (1.5.1, 1.12.1). kb. 19:18-kor Vajta közölte a 8303 sz. vonat indulását Cecével. Ekkor kiderült, hogy mindketten elindították a vonatukat (1.6.2, 1.4.5."
+        },
+        {
+          "surface": "Vajta",
+          "char_start": 20333,
+          "char_end": 20338,
+          "heading": "2.1.2 Az esemény lefolyása",
+          "page": 25,
+          "evidence": "9:19 :16 -kor miután Cece felhívta a 838 sz. vonatot, hogy azonnal álljon meg, az megállt (1.5.1, 1.12.1, 1.12.3)., 1 = Vajta hívta a forgalmi vonalirányítót a vonatok megállítása miatt, és maga is kiment a térre Megállj! jelzést adni (1.6.2).."
+        },
+        {
+          "surface": "Vajta",
+          "char_start": 20835,
+          "char_end": 20840,
+          "heading": "2.1.2 Az esemény lefolyása",
+          "page": 25,
+          "evidence": ".5.2.2, 1.12.2, 1.12.5), majd telefonon is beszélt vele (1.4.5.5). 19:20:16-kor a 8303 sz. vonat is megállt, még Vajta bejárati jelzőn belül. A két vonat (GPS antennáik) megállás után 4720 méterre volt egymástól. A vonatok távolsága a"
+        },
+        {
+          "surface": "Vajtára",
+          "char_start": 21425,
+          "char_end": 21432,
+          "heading": "2.1.3 Az eseményt követő történések",
+          "page": 25,
+          "evidence": "eseményt követő történések 20:00-20:05 között a forgalmi vonalirányító rendelkezésére a 838 sz. vonat tovább haladt Vajtára. Eközben a legnagyobb sebessége 91 km/h volt (1.4.5.2, 1.5.1, 1.12.1). Vajtára (1.12.2, 1.5.2.2). Vajta Írásbeli rend"
+        },
+        {
+          "surface": "Vajtára",
+          "char_start": 21506,
+          "char_end": 21513,
+          "heading": "2.1.3 Az eseményt követő történések",
+          "page": 25,
+          "evidence": "ésére a 838 sz. vonat tovább haladt Vajtára. Eközben a legnagyobb sebessége 91 km/h volt (1.4.5.2, 1.5.1, 1.12.1). Vajtára (1.12.2, 1.5.2.2). Vajta Írásbeli rendelkezést adott át mozdonyvezető8303-nak, mely szerint használhatatlan kijárati je"
+        },
+        {
+          "surface": "Vajta",
+          "char_start": 21533,
+          "char_end": 21538,
+          "heading": "2.1.3 Az eseményt követő történések",
+          "page": 25,
+          "evidence": "bb haladt Vajtára. Eközben a legnagyobb sebessége 91 km/h volt (1.4.5.2, 1.5.1, 1.12.1). Vajtára (1.12.2, 1.5.2.2). Vajta Írásbeli rendelkezést adott át mozdonyvezető8303-nak, mely szerint használhatatlan kijárati jelző mellett közlekedik. A"
+        },
+        {
+          "surface": "Vajtára",
+          "char_start": 21958,
+          "char_end": 21965,
+          "heading": "2.1.3 Az eseményt követő történések",
+          "page": 25,
+          "evidence": "tán - elindult Cece felé (1.12.2, 1.5.2.2). 19:59-kor a forgalmi vonalirányító rendelkezésére a 8303 sz. vonat Vajtára visszatolt (1.12.2). A vészhelyzet kezelését követően csaknem pontos, szabályos szöveggel Vajta engedélyt kért és kapot"
+        },
+        {
+          "surface": "Vajta",
+          "char_start": 22056,
+          "char_end": 22061,
+          "heading": "2.1.3 Az eseményt követő történések",
+          "page": 25,
+          "evidence": "a 8303 sz. vonat Vajtára visszatolt (1.12.2). A vészhelyzet kezelését követően csaknem pontos, szabályos szöveggel Vajta engedélyt kért és kapott Cecétől a 8303 sz. vonat indítására (1.4.5.1). Cece engedélyt kért Rétszilastól a 8303 sz. von"
+        },
+        {
+          "surface": "Vajtáról",
+          "char_start": 22295,
+          "char_end": 22303,
+          "heading": "2.1.3 Az eseményt követő történések",
+          "page": 26,
+          "evidence": "z. vonat közlekedtetésére. A kérés megfelelt az előírtaknak, a válasz nem.(1.4.5.1). A 8303 sz. vonat elindult Vajtáról Cece felé. A korábban alkalmazottnál sokkal pontosabb szöveggel Vajta közölte, Cece pedig fogadta a 8303-as i"
+        },
+        {
+          "surface": "Vajta",
+          "char_start": 22375,
+          "char_end": 22380,
+          "heading": "2.1.3 Az eseményt követő történések",
+          "page": 26,
+          "evidence": ".4.5.1). A 8303 sz. vonat elindult Vajtáról Cece felé. A korábban alkalmazottnál sokkal pontosabb szöveggel Vajta közölte, Cece pedig fogadta a 8303-as indulási idejét (1.4.5.1). ## A biztosítóberendezés Az állomásközi ellenmen"
+        }
+      ]
+    },
+    {
+      "name": "46",
+      "surfaces": [
+        "46-os",
+        "46-os vonali"
+      ],
+      "category": "line",
+      "relation": "site",
+      "relation_detail": "line where incident occurred",
+      "confidence": 0.95,
+      "mentions": [
+        {
+          "surface": "46",
+          "char_start": 13415,
+          "char_end": 13417,
+          "heading": "1.12.5 Forgalmi vonalirányító",
+          "page": 20,
+          "evidence": "st részben a 1.9 fejezet tartalmazta. További információk: - a) Általában folyamatos figyelmet igényel a 40-es vonal, a 46-os külön figyelmet nem igényel, ha csak a vonali személyzet külön nem jelzi. A vonatkeresztek áthelyezése nem tekinthe"
+        },
+        {
+          "surface": "46-os",
+          "char_start": 13415,
+          "char_end": 13420,
+          "heading": "1.12.5 Forgalmi vonalirányító",
+          "page": 20,
+          "evidence": "st részben a 1.9 fejezet tartalmazta. További információk: - a) Általában folyamatos figyelmet igényel a 40-es vonal, a 46-os külön figyelmet nem igényel, ha csak a vonali személyzet külön nem jelzi. A vonatkeresztek áthelyezése nem tekinthető"
+        },
+        {
+          "surface": "46",
+          "char_start": 16999,
+          "char_end": 17001,
+          "heading": "2.1.1 Az esemény előtti történések",
+          "page": 23,
+          "evidence": "forgalmi vonalirányító egy Nagydoroggal folytatott beszélgetésben - a 40-es vonalra hivatkozva -elhárította, hogy a 46-os vonali forgalmi döntésekben részt vegyen (1.4.5.5) Vajta segítségkérését is elutasította (1.4.5.3). kb. 18:00-tól C"
+        },
+        {
+          "surface": "46-os",
+          "char_start": 16999,
+          "char_end": 17004,
+          "heading": "2.1.1 Az esemény előtti történések",
+          "page": 23,
+          "evidence": "forgalmi vonalirányító egy Nagydoroggal folytatott beszélgetésben - a 40-es vonalra hivatkozva -elhárította, hogy a 46-os vonali forgalmi döntésekben részt vegyen (1.4.5.5) Vajta segítségkérését is elutasította (1.4.5.3). kb. 18:00-tól Cece"
+        },
+        {
+          "surface": "46-os vonali",
+          "char_start": 16999,
+          "char_end": 17011,
+          "heading": "2.1.1 Az esemény előtti történések",
+          "page": 23,
+          "evidence": "forgalmi vonalirányító egy Nagydoroggal folytatott beszélgetésben - a 40-es vonalra hivatkozva -elhárította, hogy a 46-os vonali forgalmi döntésekben részt vegyen (1.4.5.5) Vajta segítségkérését is elutasította (1.4.5.3). kb. 18:00-tól Cece és Vaj"
+        }
+      ]
+    },
+    {
+      "name": "Budapest-Keleti",
+      "surfaces": [
+        "Budapest-Keleti"
+      ],
+      "category": "passenger terminal",
+      "relation": "route_point",
+      "relation_detail": "origin of train 838",
+      "confidence": 0.9,
+      "mentions": [
+        {
+          "surface": "Budapest-Keleti",
+          "char_start": 3588,
+          "char_end": 3603,
+          "heading": "1.5 A járművek jellemzői",
+          "page": 13,
+          "evidence": "2 = regionális személyszállító vonat. Mozdony: 95 55 1426 018-6, 1 = 95 55. Mozdony: 95 55 1426 018-6, 2 = 1416 013-9. Budapest-Keleti, 1 = Baja - Sárbogárd. Budapest-Keleti, 2 = Útvonal: - Baja. 1, 1 = 1. 1, 2 = Kocsik:. Hossz:, 1 = 42 m. Hossz:, 2 = 42"
+        },
+        {
+          "surface": "Budapest-Keleti",
+          "char_start": 3627,
+          "char_end": 3642,
+          "heading": "1.5 A járművek jellemzői",
+          "page": 13,
+          "evidence": "Mozdony: 95 55 1426 018-6, 1 = 95 55. Mozdony: 95 55 1426 018-6, 2 = 1416 013-9. Budapest-Keleti, 1 = Baja - Sárbogárd. Budapest-Keleti, 2 = Útvonal: - Baja. 1, 1 = 1. 1, 2 = Kocsik:. Hossz:, 1 = 42 m. Hossz:, 2 = 42 m ## 1.5.1 Írásbeli rendelkezés A von"
+        }
+      ]
+    },
+    {
+      "name": "Baja",
+      "surfaces": [
+        "Baja"
+      ],
+      "category": "station",
+      "relation": "route_point",
+      "relation_detail": "origin or destination of involved trains",
+      "confidence": 0.9,
+      "mentions": [
+        {
+          "surface": "Baja",
+          "char_start": 3609,
+          "char_end": 3613,
+          "heading": "1.5 A járművek jellemzői",
+          "page": 13,
+          "evidence": "lyszállító vonat. Mozdony: 95 55 1426 018-6, 1 = 95 55. Mozdony: 95 55 1426 018-6, 2 = 1416 013-9. Budapest-Keleti, 1 = Baja - Sárbogárd. Budapest-Keleti, 2 = Útvonal: - Baja. 1, 1 = 1. 1, 2 = Kocsik:. Hossz:, 1 = 42 m. Hossz:, 2 = 42 m ## 1.5"
+        },
+        {
+          "surface": "Baja",
+          "char_start": 3659,
+          "char_end": 3663,
+          "heading": "1.5 A járművek jellemzői",
+          "page": 13,
+          "evidence": "5 55. Mozdony: 95 55 1426 018-6, 2 = 1416 013-9. Budapest-Keleti, 1 = Baja - Sárbogárd. Budapest-Keleti, 2 = Útvonal: - Baja. 1, 1 = 1. 1, 2 = Kocsik:. Hossz:, 1 = 42 m. Hossz:, 2 = 42 m ## 1.5.1 Írásbeli rendelkezés A vonatok mindkét állomáso"
+        }
+      ]
+    },
+    {
+      "name": "Sárbogárd",
+      "surfaces": [
+        "Sárbogárd",
+        "Sárbogárdra",
+        "Sárbogárd állomáson",
+        "Sábogárdon",
+        "Sárbogárdról",
+        "Sárbogárd állomást"
+      ],
+      "category": "station",
+      "relation": "route_point",
+      "relation_detail": "scheduled stop of train 838",
+      "confidence": 0.95,
+      "mentions": [
+        {
+          "surface": "Sárbogárd",
+          "char_start": 3616,
+          "char_end": 3625,
+          "heading": "1.5 A járművek jellemzői",
+          "page": 13,
+          "evidence": "ító vonat. Mozdony: 95 55 1426 018-6, 1 = 95 55. Mozdony: 95 55 1426 018-6, 2 = 1416 013-9. Budapest-Keleti, 1 = Baja - Sárbogárd. Budapest-Keleti, 2 = Útvonal: - Baja. 1, 1 = 1. 1, 2 = Kocsik:. Hossz:, 1 = 42 m. Hossz:, 2 = 42 m ## 1.5.1 Írásbeli"
+        },
+        {
+          "surface": "Sárbogárdra",
+          "char_start": 9905,
+          "char_end": 9916,
+          "heading": "1.12.1 Mozdonyvezető838",
+          "page": 18,
+          "evidence": "38 Mozdonyvezető838 a vasúti társaság balesetvizsgálói számára a következőket mondta el: - a) Amikor a 838 sz. vonattal Sárbogárdra érkezett, kb. 28 perc késésben volt a vonat az időjárási és az emiatt keletkező vonatforgalmi helyzet következtében. Sá"
+        },
+        {
+          "surface": "Sárbogárd",
+          "char_start": 10034,
+          "char_end": 10043,
+          "heading": "1.12.1 Mozdonyvezető838",
+          "page": 18,
+          "evidence": "ra érkezett, kb. 28 perc késésben volt a vonat az időjárási és az emiatt keletkező vonatforgalmi helyzet következtében. Sárbogárd állomáson a vonat érkezésekor nem volt áram, emiatt kézzel kiállított Írásbeli rendelkezést kapott arról,"
+        },
+        {
+          "surface": "Sárbogárd állomáson",
+          "char_start": 10034,
+          "char_end": 10053,
+          "heading": "1.12.1 Mozdonyvezető838",
+          "page": 18,
+          "evidence": "ra érkezett, kb. 28 perc késésben volt a vonat az időjárási és az emiatt keletkező vonatforgalmi helyzet következtében. Sárbogárd állomáson a vonat érkezésekor nem volt áram, emiatt kézzel kiállított Írásbeli rendelkezést kapott arról, hogy a 8"
+        },
+        {
+          "surface": "Sábogárdon",
+          "char_start": 12033,
+          "char_end": 12043,
+          "heading": "1.12.3 Cece forgalmi szolgálattevő",
+          "page": 19,
+          "evidence": "meg a mozdonyvezetőtől, hogy azért is megáll, mert a 8308 sz. vonat menetrendjében közlekedik. - c) Kiderült, hogy Sábogárdon kapott a vonat egy írásbeli rendelkezést, hogy 8308-as számban mindenütt álljon meg. Erről a forgalmi szolgálattevőket"
+        },
+        {
+          "surface": "Sárbogárd",
+          "char_start": 14001,
+          "char_end": 14010,
+          "heading": "1.12.5 Forgalmi vonalirányító",
+          "page": 20,
+          "evidence": "ie - a Vb) a forgalmi vonalirányítót kihagyták (a vonat nem lett átszámozva). A vasúti társaság közvetlenül Sárbogárd állomást kérte fel a rendelkezésre, majd később az irányítóval közölte ezt a tényt. Ekkor a vonat már eljött Sárbogárdr"
+        },
+        {
+          "surface": "Sárbogárd állomást",
+          "char_start": 14001,
+          "char_end": 14019,
+          "heading": "1.12.5 Forgalmi vonalirányító",
+          "page": 20,
+          "evidence": "ie - a Vb) a forgalmi vonalirányítót kihagyták (a vonat nem lett átszámozva). A vasúti társaság közvetlenül Sárbogárd állomást kérte fel a rendelkezésre, majd később az irányítóval közölte ezt a tényt. Ekkor a vonat már eljött Sárbogárdról, vagy"
+        },
+        {
+          "surface": "Sárbogárdról",
+          "char_start": 14120,
+          "char_end": 14132,
+          "heading": "1.12.5 Forgalmi vonalirányító",
+          "page": 20,
+          "evidence": "Sárbogárd állomást kérte fel a rendelkezésre, majd később az irányítóval közölte ezt a tényt. Ekkor a vonat már eljött Sárbogárdról, vagy éppen indulás idején volt. - d) Az előző folyamatot üzemszerűen az irányítón keresztül kellene intézni: formanyom"
+        },
+        {
+          "surface": "Sárbogárd",
+          "char_start": 14535,
+          "char_end": 14544,
+          "heading": "1.12.5 Forgalmi vonalirányító",
+          "page": 20,
+          "evidence": "ési lehetősége, hogy ezt elfogadja-e, de az esetek többségében így tesz. Utána értesíti ebben a konkrét példában - Sárbogárd állomást. Ilyen esetben rendes esetben menetrendet nem kap a vonat, csak felsorolást az új megállási kötelezettség"
+        },
+        {
+          "surface": "Sárbogárd állomást",
+          "char_start": 14535,
+          "char_end": 14554,
+          "heading": "1.12.5 Forgalmi vonalirányító",
+          "page": 20,
+          "evidence": "ési lehetősége, hogy ezt elfogadja-e, de az esetek többségében így tesz. Utána értesíti ebben a konkrét példában - Sárbogárd állomást. Ilyen esetben rendes esetben menetrendet nem kap a vonat, csak felsorolást az új megállási kötelezettségekről. Sár"
+        },
+        {
+          "surface": "Sárbogárd",
+          "char_start": 14671,
+          "char_end": 14680,
+          "heading": "1.12.5 Forgalmi vonalirányító",
+          "page": 20,
+          "evidence": "ást. Ilyen esetben rendes esetben menetrendet nem kap a vonat, csak felsorolást az új megállási kötelezettségekről. Sárbogárd feladata a vonali állomások további értesítése. - e) A forgalmi fennakadás az átlagos üzemmenethez képest leterhelőbb v"
+        },
+        {
+          "surface": "Sárbogárd",
+          "char_start": 17522,
+          "char_end": 17531,
+          "heading": "2.1.1 Az esemény előtti történések",
+          "page": 23,
+          "evidence": "- a forgalmi vonalirányító bevonása nélkül -írásbeli rendelkezést adatott a 838 sz. vonat számára, hogy az Sárbogárd után mindenütt megáll, a 8308as menetrendjében közlekedik (1.12.5). Erről utólagosan értesült az irányító (1.12.5, 1.4."
+        },
+        {
+          "surface": "Sárbogárdról",
+          "char_start": 17687,
+          "char_end": 17699,
+          "heading": "2.1.1 Az esemény előtti történések",
+          "page": 23,
+          "evidence": "etrendjében közlekedik (1.12.5). Erről utólagosan értesült az irányító (1.12.5, 1.4.5.5). 19:00-kor a 838 sz. vonat Sárbogárdról elindult, az előző írásbeli rendelkezéssel (1.12.3, 1.5.1, 1.12.1). kb. 19:00-kor Rétszilas engedélyt kért Cecétől"
+        }
+      ]
+    },
+    {
+      "name": "Rétszilas",
+      "surfaces": [
+        "Rétszilasról",
+        "Rétszilas",
+        "Rétszilason",
+        "Rétszilastól"
+      ],
+      "category": "station",
+      "relation": "route_point",
+      "relation_detail": "passed station of train 838",
+      "confidence": 0.95,
+      "mentions": [
+        {
+          "surface": "Rétszilasról",
+          "char_start": 11807,
+          "char_end": 11819,
+          "heading": "1.12.3 Cece forgalmi szolgálattevő",
+          "page": 19,
+          "evidence": "rt tisztázták, hogy mindenképpen megáll az írásbeli rendelkezés kézbesítése miatt. - b) Amikor a 838-as eljött Rétszilasról, felhívta mobil telefonon, hogy megáll az írásbeli rendelkezés miatt. Ekkor tudta meg a mozdonyvezetőtől,"
+        },
+        {
+          "surface": "Rétszilas",
+          "char_start": 17787,
+          "char_end": 17796,
+          "heading": "2.1.1 Az esemény előtti történések",
+          "page": 23,
+          "evidence": "a 838 sz. vonat Sárbogárdról elindult, az előző írásbeli rendelkezéssel (1.12.3, 1.5.1, 1.12.1). kb. 19:00-kor Rétszilas engedélyt kért Cecétől a 838 sz. vonatnak, kb. 19:07 indulási idővel. A forgalmi szolgálattevők bizonytalanok v"
+        },
+        {
+          "surface": "Rétszilason",
+          "char_start": 18034,
+          "char_end": 18045,
+          "heading": "2.1.1 Az esemény előtti történések",
+          "page": 23,
+          "evidence": "voltak abban a kérdésben, hogy a vonat milyen menetrendben közlekedik (1.4.5.1). 19:07-kor a 838 sz. vonat áthaladt Rétszilason (1.4.5.1, 1.5.1). ## 2.1.2 Az esemény lefolyása kb. 19:08-kor Cece engedélyt kért és kapott Vajtától a 838 sz. vonat i"
+        },
+        {
+          "surface": "Rétszilastól",
+          "char_start": 22154,
+          "char_end": 22166,
+          "heading": "2.1.3 Az eseményt követő történések",
+          "page": 25,
+          "evidence": ", szabályos szöveggel Vajta engedélyt kért és kapott Cecétől a 8303 sz. vonat indítására (1.4.5.1). Cece engedélyt kért Rétszilastól a 8303 sz. vonat közlekedtetésére. A kérés megfelelt az előírtaknak, a válasz nem.(1.4.5.1). A 8303 sz. vonat e"
+        }
+      ]
+    },
+    {
+      "name": "Nagydorog",
+      "surfaces": [
+        "Nagydoroggal",
+        "Nagydorogon",
+        "Nagydorogtól",
+        "Nagydorog",
+        "Nagydorogra"
+      ],
+      "category": "station",
+      "relation": "route_point",
+      "relation_detail": "scheduled stop of train 8303",
+      "confidence": 0.95,
+      "mentions": [
+        {
+          "surface": "Nagydoroggal",
+          "char_start": 16910,
+          "char_end": 16922,
+          "heading": "2.1.1 Az esemény előtti történések",
+          "page": 23,
+          "evidence": "indítok, jöhet.' Indulási idő közlésére jellemző válasz: 'Vettem.' (1.4.5.1) 16:12-kor a forgalmi vonalirányító egy Nagydoroggal folytatott beszélgetésben - a 40-es vonalra hivatkozva -elhárította, hogy a 46-os vonali forgalmi döntésekben részt veg"
+        },
+        {
+          "surface": "Nagydorogon",
+          "char_start": 17335,
+          "char_end": 17346,
+          "heading": "2.1.1 Az esemény előtti történések",
+          "page": 23,
+          "evidence": "nyra (1.12.3, 1.6.2, 1.4.5.1) kb. 18:49-kor a z irányító közölte Cecével, hogy a 838 sz. vonat Cecén áthalad, várhatóan Nagydorogon keresztezik a 8303 sz. vonattal (1.4.5.2). A MÁV-Start - a forgalmi vonalirányító bevonása nélkül -írásbeli rende"
+        },
+        {
+          "surface": "Nagydorogtól",
+          "char_start": 18327,
+          "char_end": 18339,
+          "heading": "2.1.2 Az esemény lefolyása",
+          "page": 24,
+          "evidence": "hogy Vajta sem tudott az eltérő menetrend szerinti közlekedésről (1.12.3, 1.4.5.1). kb. 19:11-kor Vajta engedélyt kért Nagydorogtól a 838 sz. vonat indítására. Egyúttal megbeszélik, hogy Nagydorog sem tud arról, hogy ez a vonat a 8308-as me"
+        },
+        {
+          "surface": "Nagydorog",
+          "char_start": 18400,
+          "char_end": 18409,
+          "heading": "2.1.2 Az esemény lefolyása",
+          "page": 24,
+          "evidence": ", 1.4.5.1). kb. 19:11-kor Vajta engedélyt kért Nagydorogtól a 838 sz. vonat indítására. Egyúttal megbeszélik, hogy Nagydorog sem tud arról, hogy ez a vonat a 8308-as menetrendjében közlekedik (1.4.5.3). 19:12:05-kor a 838 sz. vonat me"
+        },
+        {
+          "surface": "Nagydorog",
+          "char_start": 19458,
+          "char_end": 19467,
+          "heading": "2.1.2 Az esemény lefolyása",
+          "page": 24,
+          "evidence": "ágossá, hogy a 838-as már elindult Vajta felé (1.4.5.1, 1.6.2). 19:16:21-kor a 8303 sz. vonat megérkezett kb. 19:01-kor Nagydorog kitérő irányban készült fogadni a 8303 sz. vonatot, a 838 sz. vonattal való keresztezés miatt (1.4.5.3). kb. 19:"
+        },
+        {
+          "surface": "Nagydorog",
+          "char_start": 19594,
+          "char_end": 19603,
+          "heading": "2.1.2 Az esemény lefolyása",
+          "page": 24,
+          "evidence": "irányban készült fogadni a 8303 sz. vonatot, a 838 sz. vonattal való keresztezés miatt (1.4.5.3). kb. 19:02-kor Nagydorog és Vajta hosszas közös időadat-számolás után megállapodott a vonattalálkozás áthelyezéséről Vajtára (1.4.5.3). 19:06-ko"
+        },
+        {
+          "surface": "Nagydorogra",
+          "char_start": 19758,
+          "char_end": 19769,
+          "heading": "2.1.2 Az esemény lefolyása",
+          "page": 24,
+          "evidence": "molás után megállapodott a vonattalálkozás áthelyezéséről Vajtára (1.4.5.3). 19:06-kor a 8303 sz. vonat megérkezett Nagydorogra, majd 19:07-kor továbbindult (1.12.2, 1.4.5.3, 1.5.2.2). 19:17:32-kor a 838 sz. vonat a nyílt vonalon, az ellenkező"
+        }
+      ]
+    },
+    {
+      "name": "40",
+      "surfaces": [
+        "40-es vonal",
+        "40-es fővonalon",
+        "40-es"
+      ],
+      "category": "line",
+      "relation": "route_point",
+      "relation_detail": "line section traversed by train 838",
+      "confidence": 0.85,
+      "mentions": [
+        {
+          "surface": "40",
+          "char_start": 13400,
+          "char_end": 13402,
+          "heading": "1.12.5 Forgalmi vonalirányító",
+          "page": 20,
+          "evidence": "ott tájékoztatást részben a 1.9 fejezet tartalmazta. További információk: - a) Általában folyamatos figyelmet igényel a 40-es vonal, a 46-os külön figyelmet nem igényel, ha csak a vonali személyzet külön nem jelzi. A vonatkeresztek áthelyezés"
+        },
+        {
+          "surface": "40-es vonal",
+          "char_start": 13400,
+          "char_end": 13411,
+          "heading": "1.12.5 Forgalmi vonalirányító",
+          "page": 20,
+          "evidence": "ott tájékoztatást részben a 1.9 fejezet tartalmazta. További információk: - a) Általában folyamatos figyelmet igényel a 40-es vonal, a 46-os külön figyelmet nem igényel, ha csak a vonali személyzet külön nem jelzi. A vonatkeresztek áthelyezése nem te"
+        },
+        {
+          "surface": "40-es",
+          "char_start": 13400,
+          "char_end": 13405,
+          "heading": "1.12.5 Forgalmi vonalirányító",
+          "page": 20,
+          "evidence": "ott tájékoztatást részben a 1.9 fejezet tartalmazta. További információk: - a) Általában folyamatos figyelmet igényel a 40-es vonal, a 46-os külön figyelmet nem igényel, ha csak a vonali személyzet külön nem jelzi. A vonatkeresztek áthelyezése n"
+        },
+        {
+          "surface": "40",
+          "char_start": 16350,
+          "char_end": 16352,
+          "heading": "2.1.1 Az esemény előtti történések",
+          "page": 23,
+          "evidence": "## 2.1.1 Az esemény előtti történések A környéken napközben viharos szél, villámlás volt. Ez felsővezetéket szakított a 40-es fővonalon, jelentős késéseket okozva (1.11). A tervezett és tényleges közlekedést a 3. melléklet mutatja be menetre"
+        },
+        {
+          "surface": "40-es fővonalon",
+          "char_start": 16350,
+          "char_end": 16365,
+          "heading": "2.1.1 Az esemény előtti történések",
+          "page": 23,
+          "evidence": "## 2.1.1 Az esemény előtti történések A környéken napközben viharos szél, villámlás volt. Ez felsővezetéket szakított a 40-es fővonalon, jelentős késéseket okozva (1.11). A tervezett és tényleges közlekedést a 3. melléklet mutatja be menetrendábrán. A v"
+        },
+        {
+          "surface": "40-es",
+          "char_start": 16350,
+          "char_end": 16355,
+          "heading": "2.1.1 Az esemény előtti történések",
+          "page": 23,
+          "evidence": "## 2.1.1 Az esemény előtti történések A környéken napközben viharos szél, villámlás volt. Ez felsővezetéket szakított a 40-es fővonalon, jelentős késéseket okozva (1.11). A tervezett és tényleges közlekedést a 3. melléklet mutatja be menetrendá"
+        },
+        {
+          "surface": "40",
+          "char_start": 16953,
+          "char_end": 16955,
+          "heading": "2.1.1 Az esemény előtti történések",
+          "page": 23,
+          "evidence": "llemző válasz: 'Vettem.' (1.4.5.1) 16:12-kor a forgalmi vonalirányító egy Nagydoroggal folytatott beszélgetésben - a 40-es vonalra hivatkozva -elhárította, hogy a 46-os vonali forgalmi döntésekben részt vegyen (1.4.5.5) Vajta segítségkérés"
+        },
+        {
+          "surface": "40-es",
+          "char_start": 16953,
+          "char_end": 16958,
+          "heading": "2.1.1 Az esemény előtti történések",
+          "page": 23,
+          "evidence": "llemző válasz: 'Vettem.' (1.4.5.1) 16:12-kor a forgalmi vonalirányító egy Nagydoroggal folytatott beszélgetésben - a 40-es vonalra hivatkozva -elhárította, hogy a 46-os vonali forgalmi döntésekben részt vegyen (1.4.5.5) Vajta segítségkérését"
+        },
+        {
+          "surface": "40",
+          "char_start": 22535,
+          "char_end": 22537,
+          "heading": "A biztosítóberendezés",
+          "page": 26,
+          "evidence": "303-as indulási idejét (1.4.5.1). ## A biztosítóberendezés Az állomásközi ellenmenet biztosítás aznap először 12:40-től, másodszor 18:00-tól nem működött, nyíltvonali hamis foglaltság miatt. Ennek pontos okát a biztosítóber"
+        },
+        {
+          "surface": "40",
+          "char_start": 22994,
+          "char_end": 22996,
+          "heading": "A biztosítóberendezés",
+          "page": 26,
+          "evidence": "figyelembe vesszük, hogy az időjárási szakvélemény alapján az állomások térségét a villámcsapások, zivatarok 12:40-körül érték el. Az előírások szerint az áramellátásnak a biztosítóberendezés biztonságos és üzemszerű működésé"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,150 @@
+{
+  "doc_id": "DK-10578",
+  "model_version": "gemini-3.7-flash",
+  "entities": [
+    {
+      "name": "Give",
+      "surfaces": [
+        "Give"
+      ],
+      "category": "station",
+      "relation": "section_endpoint",
+      "relation_detail": "section endpoint of occurrence",
+      "confidence": 1.0,
+      "mentions": [
+        {
+          "surface": "Give",
+          "char_start": 937,
+          "char_end": 941,
+          "heading": "GENERELT",
+          "page": 3,
+          "evidence": "er tilladt med tydelig kildeangivelse. ## GENERELT Sagsnummer: 2024-300 Dato: 01-06-2024 Tidspunkt: 17:32 Sted: Mellem Give og Thyregod Uheldstype: Ulykke Uheldskategori: Personulykke Kørselskategori: Togkørsel Infrastrukturforvalter: Banedanm"
+        },
+        {
+          "surface": "Give",
+          "char_start": 1917,
+          "char_end": 1921,
+          "heading": "BESKRIVELSE",
+          "page": 4,
+          "evidence": ". ## BESKRIVELSE Hændelsen skete i tog 5953, som kørte fra Vejle mod Herning. Toget bestod af Lint togsæt 2043. Mellem Give og Thyregod oplevede passagererne, at der pludselig kom 85-90 grader varm væske fra loftet over passagerafdelingen og n"
+        }
+      ]
+    },
+    {
+      "name": "Thyregod",
+      "surfaces": [
+        "Thyregod"
+      ],
+      "category": "station",
+      "relation": "section_endpoint",
+      "relation_detail": "section endpoint of occurrence",
+      "confidence": 1.0,
+      "mentions": [
+        {
+          "surface": "Thyregod",
+          "char_start": 945,
+          "char_end": 953,
+          "heading": "GENERELT",
+          "page": 3,
+          "evidence": "dt med tydelig kildeangivelse. ## GENERELT Sagsnummer: 2024-300 Dato: 01-06-2024 Tidspunkt: 17:32 Sted: Mellem Give og Thyregod Uheldstype: Ulykke Uheldskategori: Personulykke Kørselskategori: Togkørsel Infrastrukturforvalter: Banedanmark Jernbane"
+        },
+        {
+          "surface": "Thyregod",
+          "char_start": 1925,
+          "char_end": 1933,
+          "heading": "BESKRIVELSE",
+          "page": 4,
+          "evidence": "SKRIVELSE Hændelsen skete i tog 5953, som kørte fra Vejle mod Herning. Toget bestod af Lint togsæt 2043. Mellem Give og Thyregod oplevede passagererne, at der pludselig kom 85-90 grader varm væske fra loftet over passagerafdelingen og ned over 18 p"
+        }
+      ]
+    },
+    {
+      "name": "Vejle",
+      "surfaces": [
+        "Vejle"
+      ],
+      "category": "station",
+      "relation": "route_point",
+      "relation_detail": "origin of train 5953",
+      "confidence": 1.0,
+      "mentions": [
+        {
+          "surface": "Vejle",
+          "char_start": 1857,
+          "char_end": 1862,
+          "heading": "BESKRIVELSE",
+          "page": 4,
+          "evidence": "missionen at indlede en undersøgelse jf. Jernbanelovens § 81. ## BESKRIVELSE Hændelsen skete i tog 5953, som kørte fra Vejle mod Herning. Toget bestod af Lint togsæt 2043. Mellem Give og Thyregod oplevede passagererne, at der pludselig kom 85-9"
+        }
+      ]
+    },
+    {
+      "name": "Herning",
+      "surfaces": [
+        "Herning"
+      ],
+      "category": "station",
+      "relation": "route_point",
+      "relation_detail": "destination of train 5953",
+      "confidence": 1.0,
+      "mentions": [
+        {
+          "surface": "Herning",
+          "char_start": 1867,
+          "char_end": 1874,
+          "heading": "BESKRIVELSE",
+          "page": 4,
+          "evidence": "at indlede en undersøgelse jf. Jernbanelovens § 81. ## BESKRIVELSE Hændelsen skete i tog 5953, som kørte fra Vejle mod Herning. Toget bestod af Lint togsæt 2043. Mellem Give og Thyregod oplevede passagererne, at der pludselig kom 85-90 grader var"
+        },
+        {
+          "surface": "Herning",
+          "char_start": 2641,
+          "char_end": 2648,
+          "heading": "BESKRIVELSE",
+          "page": 4,
+          "evidence": "unkt var der allerede en passager, som også havde ringet 112, da passagerne oplevede kløe og ubehag. Da toget ankom til Herning, stod reddere og en læge klar på perronen ved spor 2. Af de 18 berørte personer, blev 3 kørt til Gødstrup hospital, hvo"
+        }
+      ]
+    },
+    {
+      "name": "Brande",
+      "surfaces": [
+        "Brande"
+      ],
+      "category": "station",
+      "relation": "route_point",
+      "relation_detail": "stop after occurrence",
+      "confidence": 1.0,
+      "mentions": [
+        {
+          "surface": "Brande",
+          "char_start": 2290,
+          "char_end": 2296,
+          "heading": "BESKRIVELSE",
+          "page": 4,
+          "evidence": "en (lkf), som standsede toget og gik ind til passagererne. Lkf fik dem flyttet væk fra området og fortsatte kørslen til Brande. Her blev lkf opmærksom på, at passagererne var bekymrede for eventuelle konsekvenser af at have været i berøring med v"
+        }
+      ]
+    },
+    {
+      "name": "spor 2",
+      "surfaces": [
+        "spor 2"
+      ],
+      "category": "track",
+      "relation": "route_point",
+      "relation_detail": "arrival track at Herning",
+      "confidence": 0.95,
+      "mentions": [
+        {
+          "surface": "spor 2",
+          "char_start": 2695,
+          "char_end": 2701,
+          "heading": "BESKRIVELSE",
+          "page": 4,
+          "evidence": "et 112, da passagerne oplevede kløe og ubehag. Da toget ankom til Herning, stod reddere og en læge klar på perronen ved spor 2. Af de 18 berørte personer, blev 3 kørt til Gødstrup hospital, hvor der i akutmodtagelsen var oprettet et rensepunkt fo"
+        }
+      ]
+    }
+  ]
+}

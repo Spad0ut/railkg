@@ -1,0 +1,649 @@
+{
+  "doc_id": "LT-5187",
+  "model_version": "gemini-3.7-flash",
+  "entities": [
+    {
+      "name": "Kaunas",
+      "surfaces": [
+        "Kauno geležinkelio stoties",
+        "Kauno geležinkelio stotis",
+        "Kauno"
+      ],
+      "category": "station",
+      "relation": "site",
+      "relation_detail": "station of the siding network",
+      "confidence": 0.95,
+      "mentions": [
+        {
+          "surface": "Kauno geležinkelio stoties",
+          "char_start": 152,
+          "char_end": 178,
+          "heading": "",
+          "page": 1,
+          "evidence": ". birželio 13 d. Lokomotyvų TGK-2, Nr. 7477, ir TEM TMH, Nr. 982400000260, eismo įvykio, įvykusio 2016 m. spalio 18 d., Kauno geležinkelio stoties Palemono kelyno Petrašiūnų privažiuojamajame kelyje, FAKTINĖ ATASKAITA Transporto avarijų ir incidentų tyrimo skyrius S"
+        },
+        {
+          "surface": "Kauno",
+          "char_start": 152,
+          "char_end": 157,
+          "heading": "",
+          "page": 1,
+          "evidence": ". birželio 13 d. Lokomotyvų TGK-2, Nr. 7477, ir TEM TMH, Nr. 982400000260, eismo įvykio, įvykusio 2016 m. spalio 18 d., Kauno geležinkelio stoties Palemono kelyno Petrašiūnų privažiuojamajame kelyje, FAKTINĖ ATASKAITA Transporto avarijų ir incid"
+        },
+        {
+          "surface": "Kauno geležinkelio stoties",
+          "char_start": 2545,
+          "char_end": 2571,
+          "heading": "Santrauka",
+          "page": 3,
+          "evidence": ".. Įvykio vietos laikas, 1 = 10:00. Įvykio vietos laikas, 2 = 10:00. Įvykio vietos laikas, 3 = 10:00. Įvykio vieta, 1 = Kauno geležinkelio stoties Palemono kelyno Petrašiūnų privažiuojamojo kelio Nr. 14 iešmas Nr. 19. Įvykio vieta, 2 = Kauno geležinkelio stoties Pal"
+        },
+        {
+          "surface": "Kauno",
+          "char_start": 2545,
+          "char_end": 2550,
+          "heading": "Santrauka",
+          "page": 3,
+          "evidence": ".. Įvykio vietos laikas, 1 = 10:00. Įvykio vietos laikas, 2 = 10:00. Įvykio vietos laikas, 3 = 10:00. Įvykio vieta, 1 = Kauno geležinkelio stoties Palemono kelyno Petrašiūnų privažiuojamojo kelio Nr. 14 iešmas Nr. 19. Įvykio vieta, 2 = Kauno gel"
+        },
+        {
+          "surface": "Kauno geležinkelio stoties",
+          "char_start": 2661,
+          "char_end": 2687,
+          "heading": "Santrauka",
+          "page": 3,
+          "evidence": "1 = Kauno geležinkelio stoties Palemono kelyno Petrašiūnų privažiuojamojo kelio Nr. 14 iešmas Nr. 19. Įvykio vieta, 2 = Kauno geležinkelio stoties Palemono kelyno Petrašiūnų privažiuojamojo kelio Nr. 14 iešmas Nr. 19. Įvykio vieta, 3 = Kauno geležinkelio stoties Pal"
+        },
+        {
+          "surface": "Kauno",
+          "char_start": 2661,
+          "char_end": 2666,
+          "heading": "Santrauka",
+          "page": 3,
+          "evidence": "1 = Kauno geležinkelio stoties Palemono kelyno Petrašiūnų privažiuojamojo kelio Nr. 14 iešmas Nr. 19. Įvykio vieta, 2 = Kauno geležinkelio stoties Palemono kelyno Petrašiūnų privažiuojamojo kelio Nr. 14 iešmas Nr. 19. Įvykio vieta, 3 = Kauno gel"
+        },
+        {
+          "surface": "Kauno geležinkelio stoties",
+          "char_start": 2777,
+          "char_end": 2803,
+          "heading": "Santrauka",
+          "page": 3,
+          "evidence": "2 = Kauno geležinkelio stoties Palemono kelyno Petrašiūnų privažiuojamojo kelio Nr. 14 iešmas Nr. 19. Įvykio vieta, 3 = Kauno geležinkelio stoties Palemono kelyno Petrašiūnų privažiuojamojo kelio Nr. 14 iešmas Nr. 19. Riedmens tipas, 1 = Manevrinis lokomotyvas TGK"
+        },
+        {
+          "surface": "Kauno",
+          "char_start": 2777,
+          "char_end": 2782,
+          "heading": "Santrauka",
+          "page": 3,
+          "evidence": "2 = Kauno geležinkelio stoties Palemono kelyno Petrašiūnų privažiuojamojo kelio Nr. 14 iešmas Nr. 19. Įvykio vieta, 3 = Kauno geležinkelio stoties Palemono kelyno Petrašiūnų privažiuojamojo kelio Nr. 14 iešmas Nr. 19. Riedmens tipas, 1 = Manev"
+        },
+        {
+          "surface": "Kauno",
+          "char_start": 9439,
+          "char_end": 9444,
+          "heading": "1 lentelė. Lokomotyvo TGK-2 duomenys",
+          "page": 7,
+          "evidence": "s. Riedmens pagaminimo metai, 1 = 1986 m.. Įregistravimo data, 1 = 1998 m. gruodžio 7 d.. Riedmens savininkas, 1 = UAB 'Kauno keliai'. Riedmens naudotojas, 1 = UAB 'R. Baltic' ## 2 lentelė. Lokomotyvo TEM TMH duomenys Riedmens tipas ir numeris,"
+        },
+        {
+          "surface": "Kauno",
+          "char_start": 10291,
+          "char_end": 10296,
+          "heading": "1.7. Duomenys apie infrastruktūrą",
+          "page": 8,
+          "evidence": "rukcijų keliamus reikalavimus.' ## 1.7. Duomenys apie infrastruktūrą Privažiuojamojo kelio Nr. 14 savininkas yra UAB 'Kauno keliai', tačiau keliais ir lokomotyvu TGK-2 naudojasi UAB 'R. Baltic' pagal 2015 m. gegužės 19 d. pasirašytą Privažiuoj"
+        },
+        {
+          "surface": "Kauno geležinkelio stoties",
+          "char_start": 10481,
+          "char_end": 10507,
+          "heading": "1.7. Duomenys apie infrastruktūrą",
+          "page": 8,
+          "evidence": "ltic' pagal 2015 m. gegužės 19 d. pasirašytą Privažiuojamojo (geležinkelio iešmo) kelio naudojimo sutartį. Riedmenis iš Kauno geležinkelio stoties į UAB 'R. Baltic' privažiuojamąjį kelią Nr. 15 atveža AB 'Lietuvos geležinkeliai'. UAB 'R. Baltic' naudojamoje geležink"
+        },
+        {
+          "surface": "Kauno",
+          "char_start": 10481,
+          "char_end": 10486,
+          "heading": "1.7. Duomenys apie infrastruktūrą",
+          "page": 8,
+          "evidence": "ltic' pagal 2015 m. gegužės 19 d. pasirašytą Privažiuojamojo (geležinkelio iešmo) kelio naudojimo sutartį. Riedmenis iš Kauno geležinkelio stoties į UAB 'R. Baltic' privažiuojamąjį kelią Nr. 15 atveža AB 'Lietuvos geležinkeliai'. UAB 'R. Baltic'"
+        },
+        {
+          "surface": "Kauno",
+          "char_start": 10951,
+          "char_end": 10956,
+          "heading": "1.7. Duomenys apie infrastruktūrą",
+          "page": 8,
+          "evidence": ". Įvykio metu UAB 'R. Baltic' neturėjo įgaliojimų geležinkelių transporto eismo saugos srityje. Įvykio metu UAB 'Kauno keliai' turėjo įgaliojimus geležinkelių transporto eismo saugos srityje privažiuojamiesiems keliams Nr. 13, Nr. 14 ir N"
+        },
+        {
+          "surface": "Kauno",
+          "char_start": 11156,
+          "char_end": 11161,
+          "heading": "1.8.1. Eismo organizavimas",
+          "page": 8,
+          "evidence": "uojamiesiems keliams Nr. 13, Nr. 14 ir Nr. 15. ## 1.8.1. Eismo organizavimas Riedmenų eismas vyksta vadovaujantis UAB 'Kauno keliai' generalinio direktoriaus 2012 m. gegužės 25 d. patvirtinta Kauno geležinkelio stoties ir uždarosios"
+        },
+        {
+          "surface": "Kauno geležinkelio stoties",
+          "char_start": 11236,
+          "char_end": 11264,
+          "heading": "1.8.1. Eismo organizavimas",
+          "page": 8,
+          "evidence": "edmenų eismas vyksta vadovaujantis UAB 'Kauno keliai' generalinio direktoriaus 2012 m. gegužės 25 d. patvirtinta Kauno geležinkelio stoties ir uždarosios akcinės bendrovės 'Kauno keliai' privažiuojamojo kelio eismo organizavimo instrukcija, kurioje nu"
+        },
+        {
+          "surface": "Kauno",
+          "char_start": 11236,
+          "char_end": 11241,
+          "heading": "1.8.1. Eismo organizavimas",
+          "page": 8,
+          "evidence": "edmenų eismas vyksta vadovaujantis UAB 'Kauno keliai' generalinio direktoriaus 2012 m. gegužės 25 d. patvirtinta Kauno geležinkelio stoties ir uždarosios akcinės bendrovės 'Kauno keliai' privažiuojamojo kelio eismo organizavimo"
+        },
+        {
+          "surface": "Kauno",
+          "char_start": 11302,
+          "char_end": 11307,
+          "heading": "1.8.1. Eismo organizavimas",
+          "page": 8,
+          "evidence": "direktoriaus 2012 m. gegužės 25 d. patvirtinta Kauno geležinkelio stoties ir uždarosios akcinės bendrovės 'Kauno keliai' privažiuojamojo kelio eismo organizavimo instrukcija, kurioje nurodyta: - '1.10. Kliento manevrų brigado"
+        }
+      ]
+    },
+    {
+      "name": "Palemonas",
+      "surfaces": [
+        "Palemono kelyno",
+        "Palemono geležinkelio stoties",
+        "Palemono"
+      ],
+      "category": "station",
+      "relation": "site",
+      "relation_detail": "yard of the siding network",
+      "confidence": 0.95,
+      "mentions": [
+        {
+          "surface": "Palemono kelyno",
+          "char_start": 179,
+          "char_end": 194,
+          "heading": "",
+          "page": 1,
+          "evidence": "TGK-2, Nr. 7477, ir TEM TMH, Nr. 982400000260, eismo įvykio, įvykusio 2016 m. spalio 18 d., Kauno geležinkelio stoties Palemono kelyno Petrašiūnų privažiuojamajame kelyje, FAKTINĖ ATASKAITA Transporto avarijų ir incidentų tyrimo skyrius Saugos tyrimas at"
+        },
+        {
+          "surface": "Palemono",
+          "char_start": 179,
+          "char_end": 187,
+          "heading": "",
+          "page": 1,
+          "evidence": "TGK-2, Nr. 7477, ir TEM TMH, Nr. 982400000260, eismo įvykio, įvykusio 2016 m. spalio 18 d., Kauno geležinkelio stoties Palemono kelyno Petrašiūnų privažiuojamajame kelyje, FAKTINĖ ATASKAITA Transporto avarijų ir incidentų tyrimo skyrius Saugos tyr"
+        },
+        {
+          "surface": "Palemono kelyno",
+          "char_start": 2572,
+          "char_end": 2587,
+          "heading": "Santrauka",
+          "page": 3,
+          "evidence": "= 10:00. Įvykio vietos laikas, 2 = 10:00. Įvykio vietos laikas, 3 = 10:00. Įvykio vieta, 1 = Kauno geležinkelio stoties Palemono kelyno Petrašiūnų privažiuojamojo kelio Nr. 14 iešmas Nr. 19. Įvykio vieta, 2 = Kauno geležinkelio stoties Palemono kelyno Pet"
+        },
+        {
+          "surface": "Palemono",
+          "char_start": 2572,
+          "char_end": 2580,
+          "heading": "Santrauka",
+          "page": 3,
+          "evidence": "= 10:00. Įvykio vietos laikas, 2 = 10:00. Įvykio vietos laikas, 3 = 10:00. Įvykio vieta, 1 = Kauno geležinkelio stoties Palemono kelyno Petrašiūnų privažiuojamojo kelio Nr. 14 iešmas Nr. 19. Įvykio vieta, 2 = Kauno geležinkelio stoties Palemono kel"
+        },
+        {
+          "surface": "Palemono kelyno",
+          "char_start": 2688,
+          "char_end": 2703,
+          "heading": "Santrauka",
+          "page": 3,
+          "evidence": "ies Palemono kelyno Petrašiūnų privažiuojamojo kelio Nr. 14 iešmas Nr. 19. Įvykio vieta, 2 = Kauno geležinkelio stoties Palemono kelyno Petrašiūnų privažiuojamojo kelio Nr. 14 iešmas Nr. 19. Įvykio vieta, 3 = Kauno geležinkelio stoties Palemono kelyno Pet"
+        },
+        {
+          "surface": "Palemono",
+          "char_start": 2688,
+          "char_end": 2696,
+          "heading": "Santrauka",
+          "page": 3,
+          "evidence": "ies Palemono kelyno Petrašiūnų privažiuojamojo kelio Nr. 14 iešmas Nr. 19. Įvykio vieta, 2 = Kauno geležinkelio stoties Palemono kelyno Petrašiūnų privažiuojamojo kelio Nr. 14 iešmas Nr. 19. Įvykio vieta, 3 = Kauno geležinkelio stoties Palemono kel"
+        },
+        {
+          "surface": "Palemono kelyno",
+          "char_start": 2804,
+          "char_end": 2819,
+          "heading": "Santrauka",
+          "page": 3,
+          "evidence": "ies Palemono kelyno Petrašiūnų privažiuojamojo kelio Nr. 14 iešmas Nr. 19. Įvykio vieta, 3 = Kauno geležinkelio stoties Palemono kelyno Petrašiūnų privažiuojamojo kelio Nr. 14 iešmas Nr. 19. Riedmens tipas, 1 = Manevrinis lokomotyvas TGK-2 Manevrinis lo"
+        },
+        {
+          "surface": "Palemono",
+          "char_start": 2804,
+          "char_end": 2812,
+          "heading": "Santrauka",
+          "page": 3,
+          "evidence": "ies Palemono kelyno Petrašiūnų privažiuojamojo kelio Nr. 14 iešmas Nr. 19. Įvykio vieta, 3 = Kauno geležinkelio stoties Palemono kelyno Petrašiūnų privažiuojamojo kelio Nr. 14 iešmas Nr. 19. Riedmens tipas, 1 = Manevrinis lokomotyvas TGK-2 Manevr"
+        },
+        {
+          "surface": "Palemono geležinkelio stoties",
+          "char_start": 6612,
+          "char_end": 6641,
+          "heading": "1.1. Įvykio eiga",
+          "page": 5,
+          "evidence": "## 1.1. Įvykio eiga Antradienį, 2016 m. spalio 18 d., 9 val. 24 min. AB 'Lietuvos geležinkeliai' darbuotojai išvyko iš Palemono geležinkelio stoties su lokomotyvu TEM TMH, Nr. 982400000260 (toliau - TEM TMH), ir 12 vagonų. Atvykus į Petrašiūnus, traukinių d"
+        },
+        {
+          "surface": "Palemono",
+          "char_start": 6612,
+          "char_end": 6620,
+          "heading": "1.1. Įvykio eiga",
+          "page": 5,
+          "evidence": "## 1.1. Įvykio eiga Antradienį, 2016 m. spalio 18 d., 9 val. 24 min. AB 'Lietuvos geležinkeliai' darbuotojai išvyko iš Palemono geležinkelio stoties su lokomotyvu TEM TMH, Nr. 982400000260 (toliau - TEM TMH), ir 12 vagonų. Atvykus į Pet"
+        }
+      ]
+    },
+    {
+      "name": "Petrašiūnai",
+      "surfaces": [
+        "Petrašiūnų privažiuojamajame kelyje",
+        "Petrašiūnų privažiuojamojo kelio",
+        "Petrašiūnus",
+        "Petrašiūnų"
+      ],
+      "category": "private siding",
+      "relation": "site",
+      "relation_detail": "accident site siding",
+      "confidence": 0.95,
+      "mentions": [
+        {
+          "surface": "Petrašiūnų privažiuojamajame kelyje",
+          "char_start": 195,
+          "char_end": 230,
+          "heading": "",
+          "page": 1,
+          "evidence": ", ir TEM TMH, Nr. 982400000260, eismo įvykio, įvykusio 2016 m. spalio 18 d., Kauno geležinkelio stoties Palemono kelyno Petrašiūnų privažiuojamajame kelyje, FAKTINĖ ATASKAITA Transporto avarijų ir incidentų tyrimo skyrius Saugos tyrimas atliekamas vadovaujantis Lietuvos Resp"
+        },
+        {
+          "surface": "Petrašiūnų",
+          "char_start": 195,
+          "char_end": 205,
+          "heading": "",
+          "page": 1,
+          "evidence": ", ir TEM TMH, Nr. 982400000260, eismo įvykio, įvykusio 2016 m. spalio 18 d., Kauno geležinkelio stoties Palemono kelyno Petrašiūnų privažiuojamajame kelyje, FAKTINĖ ATASKAITA Transporto avarijų ir incidentų tyrimo skyrius Saugos tyrimas atliekamas va"
+        },
+        {
+          "surface": "Petrašiūnų privažiuojamojo kelio",
+          "char_start": 2588,
+          "char_end": 2620,
+          "heading": "Santrauka",
+          "page": 3,
+          "evidence": "vietos laikas, 2 = 10:00. Įvykio vietos laikas, 3 = 10:00. Įvykio vieta, 1 = Kauno geležinkelio stoties Palemono kelyno Petrašiūnų privažiuojamojo kelio Nr. 14 iešmas Nr. 19. Įvykio vieta, 2 = Kauno geležinkelio stoties Palemono kelyno Petrašiūnų privažiuojamojo kelio Nr."
+        },
+        {
+          "surface": "Petrašiūnų",
+          "char_start": 2588,
+          "char_end": 2598,
+          "heading": "Santrauka",
+          "page": 3,
+          "evidence": "vietos laikas, 2 = 10:00. Įvykio vietos laikas, 3 = 10:00. Įvykio vieta, 1 = Kauno geležinkelio stoties Palemono kelyno Petrašiūnų privažiuojamojo kelio Nr. 14 iešmas Nr. 19. Įvykio vieta, 2 = Kauno geležinkelio stoties Palemono kelyno Petrašiūnų pri"
+        },
+        {
+          "surface": "Petrašiūnų privažiuojamojo kelio",
+          "char_start": 2704,
+          "char_end": 2736,
+          "heading": "Santrauka",
+          "page": 3,
+          "evidence": "yno Petrašiūnų privažiuojamojo kelio Nr. 14 iešmas Nr. 19. Įvykio vieta, 2 = Kauno geležinkelio stoties Palemono kelyno Petrašiūnų privažiuojamojo kelio Nr. 14 iešmas Nr. 19. Įvykio vieta, 3 = Kauno geležinkelio stoties Palemono kelyno Petrašiūnų privažiuojamojo kelio N"
+        },
+        {
+          "surface": "Petrašiūnų",
+          "char_start": 2704,
+          "char_end": 2714,
+          "heading": "Santrauka",
+          "page": 3,
+          "evidence": "yno Petrašiūnų privažiuojamojo kelio Nr. 14 iešmas Nr. 19. Įvykio vieta, 2 = Kauno geležinkelio stoties Palemono kelyno Petrašiūnų privažiuojamojo kelio Nr. 14 iešmas Nr. 19. Įvykio vieta, 3 = Kauno geležinkelio stoties Palemono kelyno Petrašiūnų pri"
+        },
+        {
+          "surface": "Petrašiūnų privažiuojamojo kelio",
+          "char_start": 2820,
+          "char_end": 2852,
+          "heading": "Santrauka",
+          "page": 3,
+          "evidence": "yno Petrašiūnų privažiuojamojo kelio Nr. 14 iešmas Nr. 19. Įvykio vieta, 3 = Kauno geležinkelio stoties Palemono kelyno Petrašiūnų privažiuojamojo kelio Nr. 14 iešmas Nr. 19. Riedmens tipas, 1 = Manevrinis lokomotyvas TGK-2 Manevrinis lokomotyvas TEM TMH. Riedmens tipas"
+        },
+        {
+          "surface": "Petrašiūnų",
+          "char_start": 2820,
+          "char_end": 2830,
+          "heading": "Santrauka",
+          "page": 3,
+          "evidence": "yno Petrašiūnų privažiuojamojo kelio Nr. 14 iešmas Nr. 19. Įvykio vieta, 3 = Kauno geležinkelio stoties Palemono kelyno Petrašiūnų privažiuojamojo kelio Nr. 14 iešmas Nr. 19. Riedmens tipas, 1 = Manevrinis lokomotyvas TGK-2 Manevrinis lokomotyvas T"
+        },
+        {
+          "surface": "Petrašiūnus",
+          "char_start": 6737,
+          "char_end": 6748,
+          "heading": "1.1. Įvykio eiga",
+          "page": 5,
+          "evidence": "ono geležinkelio stoties su lokomotyvu TEM TMH, Nr. 982400000260 (toliau - TEM TMH), ir 12 vagonų. Atvykus į Petrašiūnus, traukinių derintojas perjungė iešmus į kelią Nr. 15 (1 pav.). Tada, kaip teigė TEM TMH mašinistas, būdamas už R."
+        }
+      ]
+    },
+    {
+      "name": "kelias Nr. 14",
+      "surfaces": [
+        "privažiuojamojo kelio Nr. 14",
+        "kelio Nr. 14",
+        "kelyje Nr. 14",
+        "privažiuojamajame kelyje Nr. 14",
+        "privažiuojamąjį kelią Nr. 14",
+        "track No. 14"
+      ],
+      "category": "track",
+      "relation": "site",
+      "relation_detail": "track of runaway and collision",
+      "confidence": 0.95,
+      "mentions": [
+        {
+          "surface": "privažiuojamojo kelio Nr. 14",
+          "char_start": 2599,
+          "char_end": 2627,
+          "heading": "Santrauka",
+          "page": 3,
+          "evidence": "as, 2 = 10:00. Įvykio vietos laikas, 3 = 10:00. Įvykio vieta, 1 = Kauno geležinkelio stoties Palemono kelyno Petrašiūnų privažiuojamojo kelio Nr. 14 iešmas Nr. 19. Įvykio vieta, 2 = Kauno geležinkelio stoties Palemono kelyno Petrašiūnų privažiuojamojo kelio Nr. 14 ieš"
+        },
+        {
+          "surface": "kelio Nr. 14",
+          "char_start": 2615,
+          "char_end": 2627,
+          "heading": "Santrauka",
+          "page": 3,
+          "evidence": "vykio vietos laikas, 3 = 10:00. Įvykio vieta, 1 = Kauno geležinkelio stoties Palemono kelyno Petrašiūnų privažiuojamojo kelio Nr. 14 iešmas Nr. 19. Įvykio vieta, 2 = Kauno geležinkelio stoties Palemono kelyno Petrašiūnų privažiuojamojo kelio Nr. 14 ieš"
+        },
+        {
+          "surface": "privažiuojamojo kelio Nr. 14",
+          "char_start": 2715,
+          "char_end": 2743,
+          "heading": "Santrauka",
+          "page": 3,
+          "evidence": "ūnų privažiuojamojo kelio Nr. 14 iešmas Nr. 19. Įvykio vieta, 2 = Kauno geležinkelio stoties Palemono kelyno Petrašiūnų privažiuojamojo kelio Nr. 14 iešmas Nr. 19. Įvykio vieta, 3 = Kauno geležinkelio stoties Palemono kelyno Petrašiūnų privažiuojamojo kelio Nr. 14 i"
+        },
+        {
+          "surface": "kelio Nr. 14",
+          "char_start": 2731,
+          "char_end": 2743,
+          "heading": "Santrauka",
+          "page": 3,
+          "evidence": "ojo kelio Nr. 14 iešmas Nr. 19. Įvykio vieta, 2 = Kauno geležinkelio stoties Palemono kelyno Petrašiūnų privažiuojamojo kelio Nr. 14 iešmas Nr. 19. Įvykio vieta, 3 = Kauno geležinkelio stoties Palemono kelyno Petrašiūnų privažiuojamojo kelio Nr. 14 i"
+        },
+        {
+          "surface": "privažiuojamojo kelio Nr. 14",
+          "char_start": 2831,
+          "char_end": 2861,
+          "heading": "Santrauka",
+          "page": 3,
+          "evidence": "ūnų privažiuojamojo kelio Nr. 14 iešmas Nr. 19. Įvykio vieta, 3 = Kauno geležinkelio stoties Palemono kelyno Petrašiūnų privažiuojamojo kelio Nr. 14 iešmas Nr. 19. Riedmens tipas, 1 = Manevrinis lokomotyvas TGK-2 Manevrinis lokomotyvas TEM TMH. Riedmens tipas, 2 = Man"
+        },
+        {
+          "surface": "kelio Nr. 14",
+          "char_start": 2847,
+          "char_end": 2861,
+          "heading": "Santrauka",
+          "page": 3,
+          "evidence": "ojo kelio Nr. 14 iešmas Nr. 19. Įvykio vieta, 3 = Kauno geležinkelio stoties Palemono kelyno Petrašiūnų privažiuojamojo kelio Nr. 14 iešmas Nr. 19. Riedmens tipas, 1 = Manevrinis lokomotyvas TGK-2 Manevrinis lokomotyvas TEM TMH. Riedmens tipas, 2 = Man"
+        },
+        {
+          "surface": "track No. 14",
+          "char_start": 6347,
+          "char_end": 6359,
+          "heading": "English Summary",
+          "page": 4,
+          "evidence": "e locomotive's TGK-2 steps before he was pressed against stationary locomotive TEM TMH, No. 982400000264 on the track No. 14. The movement of an unattended locomotive TGK-2 could not be determined due to lack of information about locomotive's b"
+        },
+        {
+          "surface": "kelio Nr. 14",
+          "char_start": 7325,
+          "char_end": 7337,
+          "heading": "1.1. Įvykio eiga",
+          "page": 5,
+          "evidence": "odymą iš UAB 'R. Baltic' darbų vadovo sutvarkyti iešmus Nr. 20 ir Nr. 19 ir prie jų padėti ratstabdžius, nuvažiavo prie kelio Nr. 14 iešmo Nr. 20. TGK-2 mašinistas dirbo vienas, be manevrų vadovo. Išlipo iš užvesto ir neįtvirtinto lokomotyvo"
+        },
+        {
+          "surface": "kelio Nr. 14",
+          "char_start": 7647,
+          "char_end": 7659,
+          "heading": "1.1. Įvykio eiga",
+          "page": 5,
+          "evidence": "žinkeliai' sąstatas, ir toliau tęsė darbus ties iešmu Nr. 20. Apie 10 val. pradėjo riedėti nevaldomas lokomotyvas TGK-2 kelio Nr. 14 5,5 ‰ nuokalne. TGK-2 mašinistas, norėdamas sustabdyti lokomotyvą TGK-2, bėgo iki jo ir nespėjęs užlipti dešinės pusės"
+        },
+        {
+          "surface": "kelio Nr. 14",
+          "char_start": 10257,
+          "char_end": 10269,
+          "heading": "1.7. Duomenys apie infrastruktūrą",
+          "page": 8,
+          "evidence": "inka) TNN ir kitų galiojančių instrukcijų keliamus reikalavimus.' ## 1.7. Duomenys apie infrastruktūrą Privažiuojamojo kelio Nr. 14 savininkas yra UAB 'Kauno keliai', tačiau keliais ir lokomotyvu TGK-2 naudojasi UAB 'R. Baltic' pagal 2015 m. gegužės"
+        },
+        {
+          "surface": "privažiuojamajame kelyje Nr. 14",
+          "char_start": 11652,
+          "char_end": 11683,
+          "heading": "1.8.1. Eismo organizavimas",
+          "page": 8,
+          "evidence": "ojant Bendrovės lokomotyvui (sąstatui) į Kliento privažiuojamąjį kelią Nr. 15, Kliento lokomotyvas turi stovėti Kliento privažiuojamajame kelyje Nr. 14, tarp iešmo Nr. 22 ir atramos.' UAB 'R. Baltic' nebuvo įsteigusi manevrų vadovo pareigybės. ## 1.8.2. Eismo sauga Liet"
+        },
+        {
+          "surface": "kelyje Nr. 14",
+          "char_start": 11670,
+          "char_end": 11683,
+          "heading": "1.8.1. Eismo organizavimas",
+          "page": 8,
+          "evidence": "komotyvui (sąstatui) į Kliento privažiuojamąjį kelią Nr. 15, Kliento lokomotyvas turi stovėti Kliento privažiuojamajame kelyje Nr. 14, tarp iešmo Nr. 22 ir atramos.' UAB 'R. Baltic' nebuvo įsteigusi manevrų vadovo pareigybės. ## 1.8.2. Eismo sauga Liet"
+        }
+      ]
+    },
+    {
+      "name": "kelias Nr. 15",
+      "surfaces": [
+        "kelią Nr. 15",
+        "kelyje Nr. 15",
+        "kelio Nr. 15",
+        "privažiuojamąjį kelią Nr. 15"
+      ],
+      "category": "track",
+      "relation": "site",
+      "relation_detail": "track where wagons were pushed",
+      "confidence": 0.95,
+      "mentions": [
+        {
+          "surface": "kelią Nr. 15",
+          "char_start": 6789,
+          "char_end": 6801,
+          "heading": "1.1. Įvykio eiga",
+          "page": 5,
+          "evidence": "982400000260 (toliau - TEM TMH), ir 12 vagonų. Atvykus į Petrašiūnus, traukinių derintojas perjungė iešmus į kelią Nr. 15 (1 pav.). Tada, kaip teigė TEM TMH mašinistas, būdamas už R. Kalantos g. pervažos, pradėjo stumti 12 vagonų."
+        },
+        {
+          "surface": "kelyje Nr. 15",
+          "char_start": 6982,
+          "char_end": 6995,
+          "heading": "1.1. Įvykio eiga",
+          "page": 5,
+          "evidence": "ž R. Kalantos g. pervažos, pradėjo stumti 12 vagonų. Įstūmus vagonus, TEM TMH mašinistas sustabdė sąstatą kelyje Nr. 15 ir laukė traukinių derintojo nurodymų. Lokomotyvas TEM TMH stovėjo ant iešmo Nr. 19. 1 pav. Privažiuojamųjų kelių schem"
+        },
+        {
+          "surface": "kelią Nr. 15",
+          "char_start": 8501,
+          "char_end": 8515,
+          "heading": "1.2.1. TGK-2 mašinisto parodymai",
+          "page": 6,
+          "evidence": "nurodymą padėti ir sutepti ratstabdžius prie iešmų, su lokomotyvu TGK-2 nuvažiavo prie jų. Apie vagonų atvežimą į kelią Nr. 15 nebuvo informuotas. Apie 10 val. važiuojant link iešmo Nr. 19 buvo įjungti stabdžiai, tačiau jie nesuveikė. Norint"
+        },
+        {
+          "surface": "privažiuojamąjį kelią Nr. 15",
+          "char_start": 10526,
+          "char_end": 10554,
+          "heading": "1.7. Duomenys apie infrastruktūrą",
+          "page": 8,
+          "evidence": "Privažiuojamojo (geležinkelio iešmo) kelio naudojimo sutartį. Riedmenis iš Kauno geležinkelio stoties į UAB 'R. Baltic' privažiuojamąjį kelią Nr. 15 atveža AB 'Lietuvos geležinkeliai'. UAB 'R. Baltic' naudojamoje geležinkelių infrastruktūroje signalizacijos įrengin"
+        },
+        {
+          "surface": "kelią Nr. 15",
+          "char_start": 10542,
+          "char_end": 10554,
+          "heading": "1.7. Duomenys apie infrastruktūrą",
+          "page": 8,
+          "evidence": "(geležinkelio iešmo) kelio naudojimo sutartį. Riedmenis iš Kauno geležinkelio stoties į UAB 'R. Baltic' privažiuojamąjį kelią Nr. 15 atveža AB 'Lietuvos geležinkeliai'. UAB 'R. Baltic' naudojamoje geležinkelių infrastruktūroje signalizacijos įrengin"
+        },
+        {
+          "surface": "privažiuojamąjį kelią Nr. 15",
+          "char_start": 11581,
+          "char_end": 11609,
+          "heading": "1.8.1. Eismo organizavimas",
+          "page": 8,
+          "evidence": "s ir traukinių derintojas (manevrų vadovas). <...> - 3.3. Prieš įvažiuojant Bendrovės lokomotyvui (sąstatui) į Kliento privažiuojamąjį kelią Nr. 15, Kliento lokomotyvas turi stovėti Kliento privažiuojamajame kelyje Nr. 14, tarp iešmo Nr. 22 ir atramos.' UAB 'R. Balti"
+        },
+        {
+          "surface": "kelią Nr. 15",
+          "char_start": 11597,
+          "char_end": 11609,
+          "heading": "1.8.1. Eismo organizavimas",
+          "page": 8,
+          "evidence": "derintojas (manevrų vadovas). <...> - 3.3. Prieš įvažiuojant Bendrovės lokomotyvui (sąstatui) į Kliento privažiuojamąjį kelią Nr. 15, Kliento lokomotyvas turi stovėti Kliento privažiuojamajame kelyje Nr. 14, tarp iešmo Nr. 22 ir atramos.' UAB 'R. Balti"
+        }
+      ]
+    },
+    {
+      "name": "iešmas Nr. 19",
+      "surfaces": [
+        "iešmas Nr. 19",
+        "iešmo Nr. 19"
+      ],
+      "category": "switch",
+      "relation": "site",
+      "relation_detail": "switch at collision site",
+      "confidence": 0.98,
+      "mentions": [
+        {
+          "surface": "iešmas Nr. 19",
+          "char_start": 2628,
+          "char_end": 2641,
+          "heading": "Santrauka",
+          "page": 3,
+          "evidence": "laikas, 3 = 10:00. Įvykio vieta, 1 = Kauno geležinkelio stoties Palemono kelyno Petrašiūnų privažiuojamojo kelio Nr. 14 iešmas Nr. 19. Įvykio vieta, 2 = Kauno geležinkelio stoties Palemono kelyno Petrašiūnų privažiuojamojo kelio Nr. 14 iešmas Nr. 19. Įv"
+        },
+        {
+          "surface": "iešmas Nr. 19",
+          "char_start": 2744,
+          "char_end": 2757,
+          "heading": "Santrauka",
+          "page": 3,
+          "evidence": "14 iešmas Nr. 19. Įvykio vieta, 2 = Kauno geležinkelio stoties Palemono kelyno Petrašiūnų privažiuojamojo kelio Nr. 14 iešmas Nr. 19. Įvykio vieta, 3 = Kauno geležinkelio stoties Palemono kelyno Petrašiūnų privažiuojamojo kelio Nr. 14 iešmas Nr. 19."
+        },
+        {
+          "surface": "iešmas Nr. 19",
+          "char_start": 2862,
+          "char_end": 2875,
+          "heading": "Santrauka",
+          "page": 3,
+          "evidence": "4 iešmas Nr. 19. Įvykio vieta, 3 = Kauno geležinkelio stoties Palemono kelyno Petrašiūnų privažiuojamojo kelio Nr. 14 iešmas Nr. 19. Riedmens tipas, 1 = Manevrinis lokomotyvas TGK-2 Manevrinis lokomotyvas TEM TMH. Riedmens tipas, 2 = Manevrinis lokomo"
+        },
+        {
+          "surface": "iešmo Nr. 19",
+          "char_start": 7067,
+          "char_end": 7079,
+          "heading": "1.1. Įvykio eiga",
+          "page": 5,
+          "evidence": "MH mašinistas sustabdė sąstatą kelyje Nr. 15 ir laukė traukinių derintojo nurodymų. Lokomotyvas TEM TMH stovėjo ant iešmo Nr. 19. 1 pav. Privažiuojamųjų kelių schema Lokomotyvo TGK-2, Nr. 7477 (toliau - TGK-2), mašinistas, apie 9 val. gav"
+        },
+        {
+          "surface": "iešmo Nr. 19",
+          "char_start": 8570,
+          "char_end": 8582,
+          "heading": "1.2.1. TGK-2 mašinisto parodymai",
+          "page": 6,
+          "evidence": "K-2 nuvažiavo prie jų. Apie vagonų atvežimą į kelią Nr. 15 nebuvo informuotas. Apie 10 val. važiuojant link iešmo Nr. 19 buvo įjungti stabdžiai, tačiau jie nesuveikė. Norint sustabdyti lokomotyvą TGK-2 buvo įjungta atbulinė eiga (reversas),"
+        }
+      ]
+    },
+    {
+      "name": "iešmas Nr. 20",
+      "surfaces": [
+        "iešmus Nr. 20",
+        "iešmo Nr. 20",
+        "iešmu Nr. 20"
+      ],
+      "category": "switch",
+      "relation": "site",
+      "relation_detail": "switch where runaway began",
+      "confidence": 0.98,
+      "mentions": [
+        {
+          "surface": "iešmus Nr. 20",
+          "char_start": 7254,
+          "char_end": 7267,
+          "heading": "1.1. Įvykio eiga",
+          "page": 5,
+          "evidence": ", Nr. 7477 (toliau - TGK-2), mašinistas, apie 9 val. gavęs nurodymą iš UAB 'R. Baltic' darbų vadovo sutvarkyti iešmus Nr. 20 ir Nr. 19 ir prie jų padėti ratstabdžius, nuvažiavo prie kelio Nr. 14 iešmo Nr. 20. TGK-2 mašinistas dirbo vienas,"
+        },
+        {
+          "surface": "iešmo Nr. 20",
+          "char_start": 7338,
+          "char_end": 7350,
+          "heading": "1.1. Įvykio eiga",
+          "page": 5,
+          "evidence": "'R. Baltic' darbų vadovo sutvarkyti iešmus Nr. 20 ir Nr. 19 ir prie jų padėti ratstabdžius, nuvažiavo prie kelio Nr. 14 iešmo Nr. 20. TGK-2 mašinistas dirbo vienas, be manevrų vadovo. Išlipo iš užvesto ir neįtvirtinto lokomotyvo TGK-2 prie"
+        },
+        {
+          "surface": "iešmo Nr. 20",
+          "char_start": 7472,
+          "char_end": 7486,
+          "heading": "1.1. Įvykio eiga",
+          "page": 5,
+          "evidence": "TGK-2 mašinistas dirbo vienas, be manevrų vadovo. Išlipo iš užvesto ir neįtvirtinto lokomotyvo TGK-2 prie iešmo Nr. 20, pamatė, kad atvyko AB 'Lietuvos geležinkeliai' sąstatas, ir toliau tęsė darbus ties iešmu Nr. 20. Apie 10 val. prad"
+        },
+        {
+          "surface": "iešmu Nr. 20",
+          "char_start": 7575,
+          "char_end": 7587,
+          "heading": "1.1. Įvykio eiga",
+          "page": 5,
+          "evidence": "vo TGK-2 prie iešmo Nr. 20, pamatė, kad atvyko AB 'Lietuvos geležinkeliai' sąstatas, ir toliau tęsė darbus ties iešmu Nr. 20. Apie 10 val. pradėjo riedėti nevaldomas lokomotyvas TGK-2 kelio Nr. 14 5,5 ‰ nuokalne. TGK-2 mašinistas, norėdamas sus"
+        }
+      ]
+    },
+    {
+      "name": "R. Kalantos g.",
+      "surfaces": [
+        "R. Kalantos g. pervažos",
+        "R. Kalantos g."
+      ],
+      "category": "level crossing",
+      "relation": "route_point",
+      "relation_detail": "level crossing passed before collision",
+      "confidence": 0.9,
+      "mentions": [
+        {
+          "surface": "R. Kalantos g.",
+          "char_start": 6865,
+          "char_end": 6881,
+          "heading": "1.1. Įvykio eiga",
+          "page": 5,
+          "evidence": "nus, traukinių derintojas perjungė iešmus į kelią Nr. 15 (1 pav.). Tada, kaip teigė TEM TMH mašinistas, būdamas už R. Kalantos g. pervažos, pradėjo stumti 12 vagonų. Įstūmus vagonus, TEM TMH mašinistas sustabdė sąstatą kelyje Nr. 15 ir la"
+        },
+        {
+          "surface": "R. Kalantos g. pervažos",
+          "char_start": 6865,
+          "char_end": 6891,
+          "heading": "1.1. Įvykio eiga",
+          "page": 5,
+          "evidence": "nus, traukinių derintojas perjungė iešmus į kelią Nr. 15 (1 pav.). Tada, kaip teigė TEM TMH mašinistas, būdamas už R. Kalantos g. pervažos, pradėjo stumti 12 vagonų. Įstūmus vagonus, TEM TMH mašinistas sustabdė sąstatą kelyje Nr. 15 ir laukė trauki"
+        }
+      ]
+    }
+  ]
+}

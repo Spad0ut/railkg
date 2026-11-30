@@ -1,0 +1,395 @@
+{
+  "doc_id": "PT-5954",
+  "model_version": "gemini-3.7-flash",
+  "entities": [
+    {
+      "name": "Linha do Minho",
+      "surfaces": [
+        "Linha do Minho"
+      ],
+      "category": "line",
+      "relation": "site",
+      "relation_detail": "line of the accident",
+      "confidence": 1.0,
+      "mentions": [
+        {
+          "surface": "Linha do Minho",
+          "char_start": 1670,
+          "char_end": 1684,
+          "heading": "1.1. Breve descrição da ocorrência || Short description of the occurrence",
+          "page": 9,
+          "evidence": "aestrutura, verificando-se apenas estragos no veículo ferroviário. Houve uma paragem total da exploração ferroviária na Linha do Minho entre as estações de Viana do Castelo e Valença, desde a hora da ocorrência até às 06:01 do dia seguinte, ou seja, dura"
+        },
+        {
+          "surface": "Linha do Minho",
+          "char_start": 3558,
+          "char_end": 3572,
+          "heading": "1.1. Breve descrição da ocorrência || Short description of the occurrence",
+          "page": 9,
+          "evidence": "amage to the infrastructure, only damage to the rail vehicle. There was a complete stop of railway operation on the Linha do Minho between the stations of Viana do Castelo and Valença, from the time of the occurrence until 6:01 am of the follo"
+        },
+        {
+          "surface": "Linha do Minho",
+          "char_start": 5119,
+          "char_end": 5133,
+          "heading": "2.1. Ocorrência",
+          "page": 13,
+          "evidence": "-regional de passageiros n.º 859 efetuou uma paragem motivada por uma frenagem automática de emergência ao PK 92,500 da Linha do Minho, pouco depois de ter passado pelo apeadeiro de Afife. Este comboio era operado pela empresa de transporte ferrov"
+        },
+        {
+          "surface": "Linha do Minho",
+          "char_start": 5816,
+          "char_end": 5830,
+          "heading": "2.1. Ocorrência",
+          "page": 13,
+          "evidence": "rutura, verificando-se apenas estragos no veículo ferroviário. Houve uma paragem total da exploração ferroviária na Linha do Minho entre as estações de Viana do Castelo e Valença, desde a hora da ocorrência até às 06:01 do dia seguinte,"
+        },
+        {
+          "surface": "Linha do Minho",
+          "char_start": 18850,
+          "char_end": 18866,
+          "heading": "3.7.2. Ocorrência posterior",
+          "page": 40,
+          "evidence": "foi avisado pelas 11:26 de que o comboio n.º 3107 se encontrava imobilizado no apeadeiro de Midões, na Linha do Minho, porque um motor se encontrava avariado em virtude da queda de diversos componentes à linha. O maquinista dete"
+        }
+      ]
+    },
+    {
+      "name": "PK 92,500",
+      "surfaces": [
+        "PK 92,500"
+      ],
+      "category": "kilometre post",
+      "relation": "site",
+      "relation_detail": "emergency stop location",
+      "confidence": 1.0,
+      "mentions": [
+        {
+          "surface": "PK 92,500",
+          "char_start": 5106,
+          "char_end": 5115,
+          "heading": "2.1. Ocorrência",
+          "page": 13,
+          "evidence": "comboio inter-regional de passageiros n.º 859 efetuou uma paragem motivada por uma frenagem automática de emergência ao PK 92,500 da Linha do Minho, pouco depois de ter passado pelo apeadeiro de Afife. Este comboio era operado pela empresa de"
+        }
+      ]
+    },
+    {
+      "name": "Viana do Castelo",
+      "surfaces": [
+        "Viana do Castelo"
+      ],
+      "category": "station",
+      "relation": "section_endpoint",
+      "relation_detail": "section endpoint",
+      "confidence": 1.0,
+      "mentions": [
+        {
+          "surface": "Viana do Castelo",
+          "char_start": 419,
+          "char_end": 437,
+          "heading": "1.1. Breve descrição da ocorrência || Short description of the occurrence",
+          "page": 9,
+          "evidence": "CP), com origem em Porto-Campanhã e tendo Valença como destino. Poucos minutos após a partida da estação de Viana do Castelo, ouviu-se um momentâneo barulho anormal no veículo da cauda, o qual começou a oscilar verticalmente. Face"
+        },
+        {
+          "surface": "Viana do Castelo",
+          "char_start": 1706,
+          "char_end": 1722,
+          "heading": "1.1. Breve descrição da ocorrência || Short description of the occurrence",
+          "page": 9,
+          "evidence": "tragos no veículo ferroviário. Houve uma paragem total da exploração ferroviária na Linha do Minho entre as estações de Viana do Castelo e Valença, desde a hora da ocorrência até às 06:01 do dia seguinte, ou seja, durante sensivelmente oito horas, para"
+        },
+        {
+          "surface": "Viana do Castelo",
+          "char_start": 2403,
+          "char_end": 2420,
+          "heading": "1.1. Breve descrição da ocorrência || Short description of the occurrence",
+          "page": 9,
+          "evidence": "ed in Porto-Campanhã and with Valença station as its final destination. A few minutes after the departure from Viana do Castelo station, there was a momentary abnormal noise in the rear vehicle, which began to oscillate vertically. In view of"
+        },
+        {
+          "surface": "Viana do Castelo",
+          "char_start": 3597,
+          "char_end": 3613,
+          "heading": "1.1. Breve descrição da ocorrência || Short description of the occurrence",
+          "page": 9,
+          "evidence": "amage to the rail vehicle. There was a complete stop of railway operation on the Linha do Minho between the stations of Viana do Castelo and Valença, from the time of the occurrence until 6:01 am of the following day, that is, for approximately"
+        },
+        {
+          "surface": "Viana do Castelo",
+          "char_start": 5852,
+          "char_end": 5868,
+          "heading": "2.1. Ocorrência",
+          "page": 13,
+          "evidence": "ragos no veículo ferroviário. Houve uma paragem total da exploração ferroviária na Linha do Minho entre as estações de Viana do Castelo e Valença, desde a hora da ocorrência até às 06:01 do dia seguinte, ou seja, durante sensivelmente oito"
+        },
+        {
+          "surface": "Viana do Castelo",
+          "char_start": 11157,
+          "char_end": 11175,
+          "heading": "Tripulação do comboio:",
+          "page": 21,
+          "evidence": "o: O comboio teve origem na estação de Porto-Campanhã, tendo efetuado diversas paragens comerciais até à estação de Viana do Castelo, não sendo percebida qualquer anormalidade pela tripulação ou pessoal em serviço nas estações. Após a partida d"
+        },
+        {
+          "surface": "Viana do Castelo",
+          "char_start": 11308,
+          "char_end": 11324,
+          "heading": "Tripulação do comboio:",
+          "page": 21,
+          "evidence": "percebida qualquer anormalidade pela tripulação ou pessoal em serviço nas estações. Após a partida da estação de Viana do Castelo, o ORV iniciou o seu serviço comercial neste comboio. Sensivelmente a 300 metros do apeadeiro de Afife, e encontrando-s"
+        },
+        {
+          "surface": "Viana do Castelo",
+          "char_start": 13607,
+          "char_end": 13623,
+          "heading": "Tripulação do comboio:",
+          "page": 21,
+          "evidence": "omar a marcha, a situação foi comunicada ao CCO a fim de pedir socorro e a suspensão da circulação entre as estações de Viana do Castelo e Valença. ## 3.2.2.2. Disposições sobre as verificações das condições do material circulante pela tripulação O docume"
+        },
+        {
+          "surface": "Viana do Castelo",
+          "char_start": 15938,
+          "char_end": 15954,
+          "heading": "3.4.1.1. Dados dos aparelhos de registo",
+          "page": 25,
+          "evidence": ":mm:ss] = 21:41:34. -, Distância percorrida [m] = 0. -, Velocidade [km/h] = 0,0. -, Observações = Paragem na estação de Viana do Castelo. 15, Hora da U.R. [hh:mm:ss] = 21:50:44. 15, Distância percorrida [m] = 10503. 15, Velocidade [km/h] = 75,0. 15, Observ"
+        },
+        {
+          "surface": "Viana do Castelo",
+          "char_start": 18013,
+          "char_end": 18029,
+          "heading": "3.5.1. Circulação do comboio",
+          "page": 39,
+          "evidence": "de 'Aviso de Acidente' 18 com o n.º 18506, pedindo socorro e a suspensão da circulação entre as estações de Viana do Castelo e Valença. O socorro foi prestado em comboio n.º 92215, que partiu de Contumil às 00:47 do dia 01-02-2019,"
+        },
+        {
+          "surface": "Viana do Castelo",
+          "char_start": 18452,
+          "char_end": 18468,
+          "heading": "3.5.1. Circulação do comboio",
+          "page": 39,
+          "evidence": "do comboio n.º 859 foi rebocada pelo comboio de socorro, tendo partido do local às 05:40 e chegado à estação de Viana do Castelo às 06:01. A circulação foi restabelecida pelo CCO às 06:01. ## 3.7.2. Ocorrência posterior Após o acidente ocorrido e"
+        },
+        {
+          "surface": "Viana do Castelo",
+          "char_start": 21414,
+          "char_end": 21432,
+          "heading": "4.1. Relatório final da cadeia de acontecimentos",
+          "page": 43,
+          "evidence": "preparações habituais, não tendo constatado nenhuma anormalidade. 110 km/h, o veio cardan Momentos após a partida de Viana do Castelo, durante ou pouco depois de um período em que o motor diesel desenvolveu plena potência para aumentar"
+        }
+      ]
+    },
+    {
+      "name": "Valença",
+      "surfaces": [
+        "Valença"
+      ],
+      "category": "station",
+      "relation": "section_endpoint",
+      "relation_detail": "section endpoint",
+      "confidence": 1.0,
+      "mentions": [
+        {
+          "surface": "Valença",
+          "char_start": 345,
+          "char_end": 352,
+          "heading": "1.1. Breve descrição da ocorrência || Short description of the occurrence",
+          "page": 9,
+          "evidence": "iros n.º 859, operado pela empresa Comboios de Portugal, E.P.E. (CP), com origem em Porto-Campanhã e tendo Valença como destino. Poucos minutos após a partida da estação de Viana do Castelo, ouviu-se um momentâneo barulho"
+        },
+        {
+          "surface": "Valença",
+          "char_start": 1725,
+          "char_end": 1732,
+          "heading": "1.1. Breve descrição da ocorrência || Short description of the occurrence",
+          "page": 9,
+          "evidence": "erroviário. Houve uma paragem total da exploração ferroviária na Linha do Minho entre as estações de Viana do Castelo e Valença, desde a hora da ocorrência até às 06:01 do dia seguinte, ou seja, durante sensivelmente oito horas, para efeitos"
+        },
+        {
+          "surface": "Valença",
+          "char_start": 2315,
+          "char_end": 2322,
+          "heading": "1.1. Breve descrição da ocorrência || Short description of the occurrence",
+          "page": 9,
+          "evidence": "was operated by the railway undertaking Comboios de Portugal, E.P.E., having originated in Porto-Campanhã and with Valença station as its final destination. A few minutes after the departure from Viana do Castelo station, there was"
+        },
+        {
+          "surface": "Valença",
+          "char_start": 3618,
+          "char_end": 3625,
+          "heading": "1.1. Breve descrição da ocorrência || Short description of the occurrence",
+          "page": 9,
+          "evidence": "icle. There was a complete stop of railway operation on the Linha do Minho between the stations of Viana do Castelo and Valença, from the time of the occurrence until 6:01 am of the following day, that is, for approximately eight hour"
+        },
+        {
+          "surface": "Valença",
+          "char_start": 5360,
+          "char_end": 5367,
+          "heading": "2.1. Ocorrência",
+          "page": 13,
+          "evidence": "porte ferroviário CP, constituído pela automotora UTD 592.060 e procedia da estação de Porto-Campanhã com destino a Valença. Figura 1: Local da ocorrência Após a paragem, a tripulação procurou as causas que terão originado a frenagem de emergê"
+        },
+        {
+          "surface": "Valença",
+          "char_start": 5873,
+          "char_end": 5880,
+          "heading": "2.1. Ocorrência",
+          "page": 13,
+          "evidence": "roviário. Houve uma paragem total da exploração ferroviária na Linha do Minho entre as estações de Viana do Castelo e Valença, desde a hora da ocorrência até às 06:01 do dia seguinte, ou seja, durante sensivelmente oito horas. A o"
+        },
+        {
+          "surface": "Valença",
+          "char_start": 13626,
+          "char_end": 13633,
+          "heading": "Tripulação do comboio:",
+          "page": 21,
+          "evidence": "tuação foi comunicada ao CCO a fim de pedir socorro e a suspensão da circulação entre as estações de Viana do Castelo e Valença. ## 3.2.2.2. Disposições sobre as verificações das condições do material circulante pela tripulação O documento intern"
+        },
+        {
+          "surface": "Valença",
+          "char_start": 18032,
+          "char_end": 18039,
+          "heading": "3.5.1. Circulação do comboio",
+          "page": 39,
+          "evidence": "cidente' 18 com o n.º 18506, pedindo socorro e a suspensão da circulação entre as estações de Viana do Castelo e Valença. O socorro foi prestado em comboio n.º 92215, que partiu de Contumil às 00:47 do dia 01-02-2019, tendo che"
+        },
+        {
+          "surface": "Valença",
+          "char_start": 21206,
+          "char_end": 21213,
+          "heading": "4.1. Relatório final da cadeia de acontecimentos",
+          "page": 43,
+          "evidence": "ro de 2019, a UTD 592.060 efetuava o comboio n.º 859 desde a estação de PortoCampanhã e tendo como destino a estação de Valença. Ao preparar a unidade motora na sua origem, o maquinista efetuou as vistorias e preparações habituais, não tendo const"
+        }
+      ]
+    },
+    {
+      "name": "Porto-Campanhã",
+      "surfaces": [
+        "Porto-Campanhã",
+        "PortoCampanhã"
+      ],
+      "category": "station",
+      "relation": "route_point",
+      "relation_detail": "train origin",
+      "confidence": 1.0,
+      "mentions": [
+        {
+          "surface": "Porto-Campanhã",
+          "char_start": 321,
+          "char_end": 335,
+          "heading": "1.1. Breve descrição da ocorrência || Short description of the occurrence",
+          "page": 9,
+          "evidence": "ter-regional de passageiros n.º 859, operado pela empresa Comboios de Portugal, E.P.E. (CP), com origem em Porto-Campanhã e tendo Valença como destino. Poucos minutos após a partida da estação de Viana do Castelo, ouviu-se um m"
+        },
+        {
+          "surface": "Porto-Campanhã",
+          "char_start": 2291,
+          "char_end": 2305,
+          "heading": "1.1. Breve descrição da ocorrência || Short description of the occurrence",
+          "page": 9,
+          "evidence": "conditions. The train was operated by the railway undertaking Comboios de Portugal, E.P.E., having originated in Porto-Campanhã and with Valença station as its final destination. A few minutes after the departure from Viana do Castelo sta"
+        },
+        {
+          "surface": "Porto-Campanhã",
+          "char_start": 5331,
+          "char_end": 5345,
+          "heading": "2.1. Ocorrência",
+          "page": 13,
+          "evidence": "rado pela empresa de transporte ferroviário CP, constituído pela automotora UTD 592.060 e procedia da estação de Porto-Campanhã com destino a Valença. Figura 1: Local da ocorrência Após a paragem, a tripulação procurou as causas que terão originad"
+        },
+        {
+          "surface": "Porto-Campanhã",
+          "char_start": 11076,
+          "char_end": 11090,
+          "heading": "Tripulação do comboio:",
+          "page": 21,
+          "evidence": "conteceu o acidente que tenham contribuído para o mesmo. ## Tripulação do comboio: O comboio teve origem na estação de Porto-Campanhã, tendo efetuado diversas paragens comerciais até à estação de Viana do Castelo, não sendo percebida qualquer"
+        },
+        {
+          "surface": "Porto-Campanhã",
+          "char_start": 17652,
+          "char_end": 17666,
+          "heading": "3.5.1. Circulação do comboio",
+          "page": 38,
+          "evidence": "s 20:56:30 com dois minutos de atraso em relação à hora prevista no seu horário. Este comboio teve origem na estação de Porto-Campanhã, de onde partiu às 20:15. A imobilização do comboio na sequência do acidente ocorreu às 21:58. Após o maquinista ter"
+        },
+        {
+          "surface": "PortoCampanhã",
+          "char_start": 21158,
+          "char_end": 21171,
+          "heading": "4.1. Relatório final da cadeia de acontecimentos",
+          "page": 43,
+          "evidence": "l da cadeia de acontecimentos No dia 31 de janeiro de 2019, a UTD 592.060 efetuava o comboio n.º 859 desde a estação de PortoCampanhã e tendo como destino a estação de Valença. Ao preparar a unidade motora na sua origem, o maquinista efetuou as vistoria"
+        }
+      ]
+    },
+    {
+      "name": "Afife",
+      "surfaces": [
+        "Afife"
+      ],
+      "category": "passenger stop",
+      "relation": "route_point",
+      "relation_detail": "stop passed before accident",
+      "confidence": 1.0,
+      "mentions": [
+        {
+          "surface": "Afife",
+          "char_start": 5181,
+          "char_end": 5186,
+          "heading": "2.1. Ocorrência",
+          "page": 13,
+          "evidence": "por uma frenagem automática de emergência ao PK 92,500 da Linha do Minho, pouco depois de ter passado pelo apeadeiro de Afife. Este comboio era operado pela empresa de transporte ferroviário CP, constituído pela automotora UTD 592.060"
+        },
+        {
+          "surface": "Afife",
+          "char_start": 11422,
+          "char_end": 11427,
+          "heading": "Tripulação do comboio:",
+          "page": 21,
+          "evidence": "ão de Viana do Castelo, o ORV iniciou o seu serviço comercial neste comboio. Sensivelmente a 300 metros do apeadeiro de Afife, e encontrando-se no veículo intermédio, ouviu um barulho no veículo da cauda, tendo-se dirigido para lá de modo a perc"
+        },
+        {
+          "surface": "Afife",
+          "char_start": 13094,
+          "char_end": 13099,
+          "heading": "Tripulação do comboio:",
+          "page": 21,
+          "evidence": "teria devido a algum passageiro ter atuado o sinal de alarme , eventualmente para poder sair no apeadeiro de Afife. O maquinista apenas teve conhecimento do que tinha acabado de suceder quando o ORV se dirigiu à cabine de condução e o"
+        }
+      ]
+    },
+    {
+      "name": "Nine",
+      "surfaces": [
+        "Nine"
+      ],
+      "category": "station",
+      "relation": "route_point",
+      "relation_detail": "station passed before accident",
+      "confidence": 1.0,
+      "mentions": [
+        {
+          "surface": "Nine",
+          "char_start": 17436,
+          "char_end": 17440,
+          "heading": "3.5.1. Circulação do comboio",
+          "page": 38,
+          "evidence": "rculação dos comboios), anexo 4, ponto 7.3. Figura 25: Extrato do gráfico regulado do dia 31-01-2018 referente ao troço Nine - Tuy Na figura anterior está assinalado o comboio n.º 859, que partiu da estação de Nine às 20:56:30 com dois minutos"
+        },
+        {
+          "surface": "Nine",
+          "char_start": 17526,
+          "char_end": 17530,
+          "heading": "3.5.1. Circulação do comboio",
+          "page": 38,
+          "evidence": "31-01-2018 referente ao troço Nine - Tuy Na figura anterior está assinalado o comboio n.º 859, que partiu da estação de Nine às 20:56:30 com dois minutos de atraso em relação à hora prevista no seu horário. Este comboio teve origem na estação d"
+        }
+      ]
+    }
+  ]
+}

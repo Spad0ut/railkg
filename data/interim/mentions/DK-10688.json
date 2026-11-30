@@ -1,0 +1,1265 @@
+{
+  "doc_id": "DK-10688",
+  "model_version": "gemini-3.7-flash",
+  "entities": [
+    {
+      "name": "Københavns Hovedbanegård",
+      "surfaces": [
+        "Københavns Hovedbanegård",
+        "KH",
+        "København H (fjern)",
+        "København H"
+      ],
+      "category": "station",
+      "relation": "site",
+      "relation_detail": "accident station",
+      "confidence": 1.0,
+      "mentions": [
+        {
+          "surface": "Københavns Hovedbanegård",
+          "char_start": 905,
+          "char_end": 929,
+          "heading": "Generelt",
+          "page": 2,
+          "evidence": "1. Bilag 1 2. Bilag 2 ## Generelt Sagsnummer:, 1 = 2025-265. Dato:, 1 = 20-05-2025. Tidspunkt:, 1 = 08:01 Ulykke Sted: Københavns Hovedbanegård Uheldstype: Uheldskategori: Kollision Kørselskategori: Rangering Infrastrukturforvalter: Banedanmark Jernbanevirksomhed"
+        },
+        {
+          "surface": "Københavns Hovedbanegård",
+          "char_start": 1195,
+          "char_end": 1219,
+          "heading": "Underretning",
+          "page": 4,
+          "evidence": "derretning Havarikommissionen fik d. 20-05-2025 kl. 08:28 meddelelse fra Banedanmarks (BDK) Togleder om en kollision på Københavns Hovedbanegård (KH). Et EB-lokomotiv med tilkoblede dobbeltdækkervogne, uden passagerer, var under rangering kollideret med et passage"
+        },
+        {
+          "surface": "KH",
+          "char_start": 1221,
+          "char_end": 1223,
+          "heading": "Underretning",
+          "page": 4,
+          "evidence": "nen fik d. 20-05-2025 kl. 08:28 meddelelse fra Banedanmarks (BDK) Togleder om en kollision på Københavns Hovedbanegård (KH). Et EB-lokomotiv med tilkoblede dobbeltdækkervogne, uden passagerer, var under rangering kollideret med et passagerfør"
+        },
+        {
+          "surface": "KH",
+          "char_start": 1773,
+          "char_end": 1775,
+          "heading": "Resumé",
+          "page": 4,
+          "evidence": "de ulykkesstedet d. 20-05-2025 og d. 22-05-2025. ## Resumé Under rangering fra et perronspor til forsyningsanlægget på KH passerede materiellet fra tog 2408 (herefter blot kaldet 2408 under denne rangerbevægelse) først et signal i stilling '"
+        },
+        {
+          "surface": "KH",
+          "char_start": 2633,
+          "char_end": 2635,
+          "heading": "Beskrivelse af uheldet",
+          "page": 5,
+          "evidence": "onen gav anledning til to anbefalinger. ## Beskrivelse af uheldet Under rangering, fra Perronudkørselssignal (PU) H2b, KH spor 2, til forsyningsanlægget i spor 63, passerede 2408, fremført fra EB 3218 og med fire tilkoblede dobbeltdækkervogn"
+        },
+        {
+          "surface": "KH",
+          "char_start": 3752,
+          "char_end": 3754,
+          "heading": "Omstændigheder",
+          "page": 5,
+          "evidence": "ndigheder Tog 1030 holdt for signal 'stop' ved SU-O51 og ventede på signal for videre kørsel. Tog 2408 var ankommet til KH og skulle, efter at være blevet tømt for passagerer, rangeres ud i forsyningsanlægget i spor 62 eller 63 på klargørings"
+        },
+        {
+          "surface": "KH",
+          "char_start": 4151,
+          "char_end": 4153,
+          "heading": "Omstændigheder",
+          "page": 5,
+          "evidence": "elbart foran SU-O51, set i forhold til køreretningen for både tog 1030 og 2408. Figur 2: Oversigtsbillede med spor 2 på KH, DV-signal 202.4, kollisionsstedet, forsyningsanlægget i spor 62 og 63 samt området benævnt Belvedere indtegnet af Hava"
+        },
+        {
+          "surface": "KH",
+          "char_start": 4580,
+          "char_end": 4582,
+          "heading": "Omstændigheder",
+          "page": 5,
+          "evidence": "ægget. Stationsbestyrerene (Stbst) for hhv. tog- og rangerbevægelser befandt sig ved tableauet for sikringsanlægget for KH i kommandoposten (Kmp). Her bestod arbejdsopgaverne bl.a. i at sætte hovedtogveje for tog og rangertogveje for rangeren"
+        },
+        {
+          "surface": "KH",
+          "char_start": 4881,
+          "char_end": 4883,
+          "heading": "Rangerleder på 2408 (Rgl)",
+          "page": 6,
+          "evidence": "07:00 og havde fået tildelt opgaven med at hente 2408, som Rgl havde gjort mange gange før. Rgl begav sig til fods mod KH, havde undervejs konstateret at toget stod til at ankomme i spor 1, men så, da Rgl var ankommet til perronen, at ankoms"
+        },
+        {
+          "surface": "KH",
+          "char_start": 5298,
+          "char_end": 5300,
+          "heading": "Rangerleder på 2408 (Rgl)",
+          "page": 6,
+          "evidence": "og aftalte samtidigt at vedkommende afsluttede førerrummet på togets styrevogn, som havde været anvendt ved kørslen til KH. Rgl gik derefter til bagenden af tog 2408, for at klargøre lokomotivet til kørsel mod spor 62/63. Ved ankomst til loko"
+        },
+        {
+          "surface": "KH",
+          "char_start": 5766,
+          "char_end": 5768,
+          "heading": "Rangerleder på 2408 (Rgl)",
+          "page": 7,
+          "evidence": "på et tidspunkt havde valgt, ikke at føre videre ved udfærdigelse af ny bremseseddel. Rgl ringede til en Stbst i Kmp på KH fra sin mobiltelefon og bad om at komme en tur i forsyningen. Stbst spurgte om Rgl ønskede at komme til et bestemt spor"
+        },
+        {
+          "surface": "KH",
+          "char_start": 8592,
+          "char_end": 8594,
+          "heading": "Rangerleder på 2408 (Rgl)",
+          "page": 7,
+          "evidence": "kunne have været på ET togsættene. 'morgensol, der kom skråt ind fra siden', Rgl var uddannet Lkf-A, havde rangeret på KH i flere år og havde gyldig helbredsgodkendelse. ## Lokomotivførerne på tog 1030 Lokomotivførerkørelærer (Lkf-K) og Lok"
+        },
+        {
+          "surface": "KH",
+          "char_start": 8850,
+          "char_end": 8852,
+          "heading": "Lokomotivførerne på tog 1030",
+          "page": 8,
+          "evidence": "(Lkf-E) havde overtaget toget på Malmö Centralstation, kørt til Østerport Station og var nu igen på vej mod Sverige. På KH standsede de toget ved 160 m mærket i spor 7 for at udveksle passagerer. Toget var lidt forsinket, så de havde ikke hol"
+        },
+        {
+          "surface": "KH",
+          "char_start": 10635,
+          "char_end": 10637,
+          "heading": "Ledende Stationsbestyrer (Stbst-L)",
+          "page": 8,
+          "evidence": "at der kunne sættes rangertogvej for hele den tiltænkte kørsel. Dette var nødvendigt for at kunne afvikle trafikken på KH. [Afventning af mulighed for at sætte rangertogveje for hele den tiltænkte kørsel, ville kræve mere tid, end der var ti"
+        },
+        {
+          "surface": "KH",
+          "char_start": 10794,
+          "char_end": 10796,
+          "heading": "Ledende Stationsbestyrer (Stbst-L)",
+          "page": 8,
+          "evidence": "e rangertogveje for hele den tiltænkte kørsel, ville kræve mere tid, end der var til rådighed, grundet trafikmængden på KH.] Medarbejderne i Kmp blev opmærksomme på, at noget var galt, da sporskifteklokken begyndte at ringe [en klokke ringede"
+        },
+        {
+          "surface": "KH",
+          "char_start": 15292,
+          "char_end": 15294,
+          "heading": "Havarilog EB 3218",
+          "page": 16,
+          "evidence": "inger af passage af hhv. PU-signal H2b og H2a i spor 2 i lokomotivets togkontrolanlæg (ATC) samt ATC stationsplanen for KH gav mulighed for at beregne afstanden til DV-signal 202.4. Sammenholdt med afstandsregistreringen i lokomotivets havari"
+        },
+        {
+          "surface": "KH",
+          "char_start": 16396,
+          "char_end": 16398,
+          "heading": "Infrastrukturforhold",
+          "page": 16,
+          "evidence": "ing i afstand eller bremseledningstryk. Førerpladsen på lokomotivet var placeret i højre side. ## Infrastrukturforhold KH var beliggende i kilometer (km) 0,0, var udgangspunkt for flere af BDKs strækninger og gav mulighed for at kunne ranger"
+        },
+        {
+          "surface": "KH",
+          "char_start": 16899,
+          "char_end": 16901,
+          "heading": "Trafiksikkerhedsforhold",
+          "page": 17,
+          "evidence": "æst-bageste og bageste vogn, svarende til ca. 26 m fra togets bagende. ## Trafiksikkerhedsforhold Sikringsanlægget for KH var af typen DSB 1964. De generelle regler for opbygningen af sikringsanlæg var beskrevet i 'Sikringsanlæggene og deres"
+        },
+        {
+          "surface": "København H (fjern)",
+          "char_start": 17115,
+          "char_end": 17134,
+          "heading": "Trafiksikkerhedsforhold",
+          "page": 17,
+          "evidence": "Sikringsanlæggene og deres betjening' (SODB). Særlige forhold var beskrevet i 'Lokalbeskrivelse for sikringsanlægget på København H (fjern)' (lokalbeskrivelse). Generelt for anlæg af denne type var, at en stationsbestyrer kunne markere start- og slutpunktet f"
+        },
+        {
+          "surface": "København H",
+          "char_start": 17115,
+          "char_end": 17126,
+          "heading": "Trafiksikkerhedsforhold",
+          "page": 17,
+          "evidence": "Sikringsanlæggene og deres betjening' (SODB). Særlige forhold var beskrevet i 'Lokalbeskrivelse for sikringsanlægget på København H (fjern)' (lokalbeskrivelse). Generelt for anlæg af denne type var, at en stationsbestyrer kunne markere start- og slutp"
+        },
+        {
+          "surface": "KH",
+          "char_start": 17627,
+          "char_end": 17629,
+          "heading": "Trafiksikkerhedsforhold",
+          "page": 17,
+          "evidence": "l udførsel, når omstændighederne tillod det. Alle hovedsignaler [fællesbetegnelse for signaler, der kan vise 'Stop'] på KH var udstyret med ATC-baliser, som kunne nødbremse materiel udstyret med ATC, hvis et signal i stilling 'Stop' blev pass"
+        },
+        {
+          "surface": "KH",
+          "char_start": 18800,
+          "char_end": 18802,
+          "heading": "Trafiksikkerhedsforhold",
+          "page": 18,
+          "evidence": "4 var derfor markeret ved et rødt, indgraveret 'R' på sportavlen, se figur 4. Figur 4: Foto af udsnit af sportavlen fra KH med spor 40 og 41, sporskifte 208 samt DV-signal 202.4, dette også vist i forstørrelse med rødt, indgraveret R. ## Tid"
+        },
+        {
+          "surface": "KH",
+          "char_start": 19175,
+          "char_end": 19177,
+          "heading": "Tidligere hændelser af lignende art",
+          "page": 19,
+          "evidence": "mmissionen, registret ni signalforbikørsler af DV-signal 202.4. Signalet var derved det andet mest forbikørte signal på KH, overgået af DV-signal 276.1, der var registreret med 18 signalforbikørsler. Derefter kom DV-signal 312.2, registreret"
+        },
+        {
+          "surface": "KH",
+          "char_start": 19797,
+          "char_end": 19799,
+          "heading": "Tidligere hændelser af lignende art",
+          "page": 19,
+          "evidence": "f togvejen først kom til udførelse, når sporet var ledigt. DV-signal 312.2 var placeret, så rangerbevægelser fra GB mod KH kunne afvente, inden det rangeredes til parkeringsspor eller til perron. Signalet var placeret umiddelbart efter nogle"
+        },
+        {
+          "surface": "KH",
+          "char_start": 20354,
+          "char_end": 20356,
+          "heading": "Analyse",
+          "page": 20,
+          "evidence": "illadelse og derfor fortsatte mere end 50 m forbi signalet. ## Analyse Tog 1030 på vej mod Malmö C kørte fra spor 7 på KH mod SU-O51, der viste stop. Lkf-E standsede toget foran signalet og afventede signal for videre kørsel. Det ankomne tog"
+        },
+        {
+          "surface": "KH",
+          "char_start": 20512,
+          "char_end": 20514,
+          "heading": "Analyse",
+          "page": 20,
+          "evidence": "tandsede toget foran signalet og afventede signal for videre kørsel. Det ankomne tog 2408 skulle rangeres fra spor 2 på KH til forsyningsanlægget i Blv. Undervejs passerede det rangerende 2408 DV-signal 202.4 i stilling 'forbikørsel forbudt'."
+        },
+        {
+          "surface": "KH",
+          "char_start": 21433,
+          "char_end": 21435,
+          "heading": "Analyse",
+          "page": 20,
+          "evidence": "olde, så der var plads til, at lokomotivet og vognene kunne komme forbi. På trods af, at Rgl var vant til at rangere på KH, herunder at rangere mellem perronsporene og forsyningen samt videre ud i Blv, lod Rgl sig distrahere af, at tog 1030 h"
+        },
+        {
+          "surface": "KH",
+          "char_start": 22757,
+          "char_end": 22759,
+          "heading": "Analyse",
+          "page": 21,
+          "evidence": "n sandsynlighed, kunne være sammenlignelige med de forhold, som er beskrevet i denne redegørelse. Lokalbeskrivelsen for KH beskrev, at der for 43 DV-signalers vedkommende var etableret spærringer i sikringsanlægget, så de ikke kunne være ende"
+        },
+        {
+          "surface": "KH",
+          "char_start": 24023,
+          "char_end": 24025,
+          "heading": "Analyse",
+          "page": 21,
+          "evidence": "r i overensstemmelse med reglerne og, jævnfør Stbst-L, både nødvendig og normal praksis for at få afviklet trafikken på KH. Trafikken på KH var ofte intensiv, hvor adskillige tog- og rangerbevægelser skulle afvikles imellem hinanden. Lokomoti"
+        },
+        {
+          "surface": "KH",
+          "char_start": 24040,
+          "char_end": 24042,
+          "heading": "Analyse",
+          "page": 21,
+          "evidence": "lse med reglerne og, jævnfør Stbst-L, både nødvendig og normal praksis for at få afviklet trafikken på KH. Trafikken på KH var ofte intensiv, hvor adskillige tog- og rangerbevægelser skulle afvikles imellem hinanden. Lokomotivførere og ranger"
+        },
+        {
+          "surface": "KH",
+          "char_start": 24988,
+          "char_end": 24990,
+          "heading": "Analyse",
+          "page": 21,
+          "evidence": "m endepunkt for rangertogvejen, var i overensstemmelse med reglerne i SODBs anlægsbestemmelser og lokalbeskrivelsen for KH ved de forhold, der var til stede for den aktuelle rangerbevægelse. Handlingerne fra de involverede parter bar præg af,"
+        },
+        {
+          "surface": "KH",
+          "char_start": 25774,
+          "char_end": 25776,
+          "heading": "Konklusion",
+          "page": 22,
+          "evidence": "t nærmede sig tog 1030, og forventede derfor at kunne komme forbi. Det var normalt at køre tæt forbi andre køretøjer på KH. Stbst-R benyttede sig af muligheden i sikringsanlægget for at fastlægge en del af togvejen i sikringsanlægget, som der"
+        }
+      ]
+    },
+    {
+      "name": "0,0",
+      "surfaces": [
+        "0,0"
+      ],
+      "category": "kilometre post",
+      "relation": "site",
+      "relation_detail": "kilometre position of Københavns Hovedbanegård",
+      "confidence": 0.95,
+      "mentions": [
+        {
+          "surface": "0,0",
+          "char_start": 16431,
+          "char_end": 16434,
+          "heading": "Infrastrukturforhold",
+          "page": 16,
+          "evidence": "ryk. Førerpladsen på lokomotivet var placeret i højre side. ## Infrastrukturforhold KH var beliggende i kilometer (km) 0,0, var udgangspunkt for flere af BDKs strækninger og gav mulighed for at kunne rangere til CBTC området (S-togs strækning"
+        }
+      ]
+    },
+    {
+      "name": "PU H2b",
+      "surfaces": [
+        "Perronudkørselssignal (PU) H2b",
+        "PU-signal H2b"
+      ],
+      "category": "signal",
+      "relation": "route_point",
+      "relation_detail": "start signal of shunting route",
+      "confidence": 1.0,
+      "mentions": [
+        {
+          "surface": "Perronudkørselssignal (PU) H2b",
+          "char_start": 2601,
+          "char_end": 2631,
+          "heading": "Beskrivelse af uheldet",
+          "page": 5,
+          "evidence": "g ekstra arbejdsopgaver. Kollisionen gav anledning til to anbefalinger. ## Beskrivelse af uheldet Under rangering, fra Perronudkørselssignal (PU) H2b, KH spor 2, til forsyningsanlægget i spor 63, passerede 2408, fremført fra EB 3218 og med fire tilkoblede dobbeltdækker"
+        },
+        {
+          "surface": "PU-signal H2b",
+          "char_start": 15197,
+          "char_end": 15210,
+          "heading": "Havarilog EB 3218",
+          "page": 16,
+          "evidence": "relevante, derfor var der variable afstande og tidsperioder mellem registreringerne. Registreringer af passage af hhv. PU-signal H2b og H2a i spor 2 i lokomotivets togkontrolanlæg (ATC) samt ATC stationsplanen for KH gav mulighed for at beregne afstand"
+        }
+      ]
+    },
+    {
+      "name": "PU H2a",
+      "surfaces": [
+        "PU-signal H2a",
+        "PU H2a"
+      ],
+      "category": "signal",
+      "relation": "route_point",
+      "relation_detail": "signal passed during shunting",
+      "confidence": 1.0,
+      "mentions": [
+        {
+          "surface": "PU-signal H2a",
+          "char_start": 16611,
+          "char_end": 16624,
+          "heading": "Infrastrukturforhold",
+          "page": 16,
+          "evidence": "ulighed for at kunne rangere til CBTC området (S-togs strækning) samt København G, tidligere godsbanegård, (GB). Mellem PU-signal H2a og DV-signal 202.4 var 324,3 m. DV-signal 260.2 stod placeret sammen med SU-051. ET togsættene holdt, så DV-signal 202."
+        },
+        {
+          "surface": "PU H2a",
+          "char_start": 24760,
+          "char_end": 24766,
+          "heading": "Analyse",
+          "page": 21,
+          "evidence": "rangerbevægelsen til standsning før signalet. Det senest passerede signal med ATCbalise var, for denne rangerbevægelse, PU H2a, placeret for enden af perronen ved spor 2. Anvendelsen af DV-signal 202.4, uden teknisk barriere, som endepunkt for ra"
+        }
+      ]
+    },
+    {
+      "name": "DV-signal 202.4",
+      "surfaces": [
+        "dværgsignal (DV-signal) 202.4",
+        "DV-signal 202.4",
+        "DV. Signal 202.4"
+      ],
+      "category": "signal",
+      "relation": "site",
+      "relation_detail": "passed at danger",
+      "confidence": 1.0,
+      "mentions": [
+        {
+          "surface": "dværgsignal (DV-signal) 202.4",
+          "char_start": 2758,
+          "char_end": 2787,
+          "heading": "Beskrivelse af uheldet",
+          "page": 5,
+          "evidence": "or 2, til forsyningsanlægget i spor 63, passerede 2408, fremført fra EB 3218 og med fire tilkoblede dobbeltdækkervogne, dværgsignal (DV-signal) 202.4 i stilling 'forbikørsel forbudt', og fortsatte frem mod sporskifte 208, markeret som 'Kollisionssted' på figur 1, der l"
+        },
+        {
+          "surface": "DV-signal 202.4",
+          "char_start": 4155,
+          "char_end": 4170,
+          "heading": "Omstændigheder",
+          "page": 5,
+          "evidence": "rt foran SU-O51, set i forhold til køreretningen for både tog 1030 og 2408. Figur 2: Oversigtsbillede med spor 2 på KH, DV-signal 202.4, kollisionsstedet, forsyningsanlægget i spor 62 og 63 samt området benævnt Belvedere indtegnet af Havarikommissionen. F"
+        },
+        {
+          "surface": "DV-signal 202.4",
+          "char_start": 4307,
+          "char_end": 4322,
+          "heading": "Omstændigheder",
+          "page": 5,
+          "evidence": "t, forsyningsanlægget i spor 62 og 63 samt området benævnt Belvedere indtegnet af Havarikommissionen. Figuren viser, at DV-signal 202.4 står ved ca en tredjedel af afstanden mellem Spor 2 og forsyningsanlægget, kollisionsstedet er ca halvvejs mellem spor"
+        },
+        {
+          "surface": "DV-signal 202.4",
+          "char_start": 15337,
+          "char_end": 15352,
+          "heading": "Havarilog EB 3218",
+          "page": 16,
+          "evidence": "i spor 2 i lokomotivets togkontrolanlæg (ATC) samt ATC stationsplanen for KH gav mulighed for at beregne afstanden til DV-signal 202.4. Sammenholdt med afstandsregistreringen i lokomotivets havarilog viste denne, at hastigheden ved passagen af DV-signal"
+        },
+        {
+          "surface": "DV-signal 202.4",
+          "char_start": 15462,
+          "char_end": 15477,
+          "heading": "Havarilog EB 3218",
+          "page": 16,
+          "evidence": "gnal 202.4. Sammenholdt med afstandsregistreringen i lokomotivets havarilog viste denne, at hastigheden ved passagen af DV-signal 202.4 var mellem 26 og 27 km/t. Lokomotivet passerede SU-O51 og DV-signal 260.2 med otte til 10 m. 48 meter inden registreret"
+        },
+        {
+          "surface": "DV-signal 202.4",
+          "char_start": 16628,
+          "char_end": 16643,
+          "heading": "Infrastrukturforhold",
+          "page": 16,
+          "evidence": "nne rangere til CBTC området (S-togs strækning) samt København G, tidligere godsbanegård, (GB). Mellem PU-signal H2a og DV-signal 202.4 var 324,3 m. DV-signal 260.2 stod placeret sammen med SU-051. ET togsættene holdt, så DV-signal 202.4 var ud for kortko"
+        },
+        {
+          "surface": "DV-signal 202.4",
+          "char_start": 16730,
+          "char_end": 16745,
+          "heading": "Infrastrukturforhold",
+          "page": 16,
+          "evidence": "PU-signal H2a og DV-signal 202.4 var 324,3 m. DV-signal 260.2 stod placeret sammen med SU-051. ET togsættene holdt, så DV-signal 202.4 var ud for kortkoblingen mellem næst-bageste og bageste vogn, svarende til ca. 26 m fra togets bagende. ## Trafiksikke"
+        },
+        {
+          "surface": "DV-signal 202.4",
+          "char_start": 18487,
+          "char_end": 18502,
+          "heading": "Trafiksikkerhedsforhold",
+          "page": 17,
+          "evidence": "at sørge for, at de ikke var endepunkt for en rangertogvej, samtidig med at de var dækningsgivende for en hovedtogvej. DV-signal 202.4 dækkede hovedtogevejen til sporkryds-grenen mod spor 22, som gik gennem transversalen i sporskifte 224 a/b, når disse s"
+        },
+        {
+          "surface": "DV-signal 202.4",
+          "char_start": 18666,
+          "char_end": 18681,
+          "heading": "Trafiksikkerhedsforhold",
+          "page": 17,
+          "evidence": "mod spor 22, som gik gennem transversalen i sporskifte 224 a/b, når disse stod til kørsel ad venstre gren, se bilag 2. DV-signal 202.4 var derfor markeret ved et rødt, indgraveret 'R' på sportavlen, se figur 4. Figur 4: Foto af udsnit af sportavlen fra K"
+        },
+        {
+          "surface": "DV-signal 202.4",
+          "char_start": 18842,
+          "char_end": 18857,
+          "heading": "Trafiksikkerhedsforhold",
+          "page": 18,
+          "evidence": "eret 'R' på sportavlen, se figur 4. Figur 4: Foto af udsnit af sportavlen fra KH med spor 40 og 41, sporskifte 208 samt DV-signal 202.4, dette også vist i forstørrelse med rødt, indgraveret R. ## Tidligere hændelser af lignende art I perioden fra 08-05-2"
+        },
+        {
+          "surface": "DV-signal 202.4",
+          "char_start": 19102,
+          "char_end": 19117,
+          "heading": "Tidligere hændelser af lignende art",
+          "page": 19,
+          "evidence": "il og med d. 20-05-2025 blev der, ifølge oplysninger leveret til Havarikommissionen, registret ni signalforbikørsler af DV-signal 202.4. Signalet var derved det andet mest forbikørte signal på KH, overgået af DV-signal 276.1, der var registreret med 18 si"
+        },
+        {
+          "surface": "DV-signal 202.4",
+          "char_start": 20585,
+          "char_end": 20600,
+          "heading": "Analyse",
+          "page": 20,
+          "evidence": "ankomne tog 2408 skulle rangeres fra spor 2 på KH til forsyningsanlægget i Blv. Undervejs passerede det rangerende 2408 DV-signal 202.4 i stilling 'forbikørsel forbudt'. Rgl bemærkede ikke DV-signalet eller dets stilling og fortsatte frem mod SU-O51. Efte"
+        },
+        {
+          "surface": "DV-signal 202.4",
+          "char_start": 21020,
+          "char_end": 21035,
+          "heading": "Analyse",
+          "page": 20,
+          "evidence": "n, hvorved rangerbevægelsen fortsatte mod tog 1030, der ikke var sporfri i sporskifte 208. Rgl var efter forbikørsel af DV-signal 202.4 overbevist om at have tilladelse til at rangere hele vejen ud i forsyningen. Derfor var Rgl også overbevist om, at spor"
+        },
+        {
+          "surface": "DV-signal 202.4",
+          "char_start": 21935,
+          "char_end": 21950,
+          "heading": "Analyse",
+          "page": 20,
+          "evidence": "ionen. Tanker om næste arbejdsopgave, forsyning af toget, kunne også bidrage til at flytte fokus fra rangeringen og fra DV-signal 202.4. Solens position vurderes ikke at have haft væsentlig indflydelse på passagen af DV-signal 202.4, da signalet blev over"
+        },
+        {
+          "surface": "DV-signal 202.4",
+          "char_start": 22032,
+          "char_end": 22047,
+          "heading": "Analyse",
+          "page": 20,
+          "evidence": "fra rangeringen og fra DV-signal 202.4. Solens position vurderes ikke at have haft væsentlig indflydelse på passagen af DV-signal 202.4, da signalet blev overset og ikke fejlaflæst. Havarikommissionen vurderede endvidere under kørsel ved sammenlignelige l"
+        },
+        {
+          "surface": "DV-signal 202.4",
+          "char_start": 22198,
+          "char_end": 22213,
+          "heading": "Analyse",
+          "page": 20,
+          "evidence": "kke fejlaflæst. Havarikommissionen vurderede endvidere under kørsel ved sammenlignelige lys/vejrforhold, at udsynet til DV-signal 202.4 ikke var hindret eller sløret. Det pågældende DV-signal var et signal der, sammenlignet med andre signaler, ofte blev p"
+        },
+        {
+          "surface": "DV. Signal 202.4",
+          "char_start": 23108,
+          "char_end": 23124,
+          "heading": "Analyse",
+          "page": 21,
+          "evidence": "a DV-signalet til frisporsmærket var under 50 m. Disse DV-signaler var markeret med rødt 'R' på sportavlen, se figur 4. DV. Signal 202.4 udgjorde dækning for tog 1030s udkørselstogvej. Derfor var resten af rangertogvejen for 2408 magasineret i sikringsanlæ"
+        },
+        {
+          "surface": "DV-signal 202.4",
+          "char_start": 24490,
+          "char_end": 24505,
+          "heading": "Analyse",
+          "page": 21,
+          "evidence": "jer som kom for tæt på, sammenlignet med andre stationer. Da der ikke var ATC-balise eller andre tekniske barrierer ved DV-signal 202.4, der forhindrede passage af signalet i stilling 'forbikørsel forbudt', var det udelukkende afhængigt af menneskelig yde"
+        },
+        {
+          "surface": "DV-signal 202.4",
+          "char_start": 24826,
+          "char_end": 24841,
+          "heading": "Analyse",
+          "page": 21,
+          "evidence": "signal med ATCbalise var, for denne rangerbevægelse, PU H2a, placeret for enden af perronen ved spor 2. Anvendelsen af DV-signal 202.4, uden teknisk barriere, som endepunkt for rangertogvejen, var i overensstemmelse med reglerne i SODBs anlægsbestemmelse"
+        },
+        {
+          "surface": "DV-signal 202.4",
+          "char_start": 25323,
+          "char_end": 25338,
+          "heading": "Konklusion",
+          "page": 22,
+          "evidence": "aggrunden. Eneste tilbageværende barriere var afhængig af menneskelige faktorer, herunder begrænsninger. ## Konklusion DV-signal 202.4 blev passeret i stilling 'forbikørsel forbudt' af 2408 fordi Rgl, som var distraheret grundet flere faktorer, overså si"
+        },
+        {
+          "surface": "DV-signal 202.4",
+          "char_start": 26035,
+          "char_end": 26050,
+          "heading": "Konklusion",
+          "page": 22,
+          "evidence": "meget som muligt og lagde resten af togvejen i magasin til udførsel, når sporet var frit. Denne magasinering betød, at DV-signal 202.4 blev endepunkt for rangeringen, der efterfølgende skulle fortsætte til spor 62, samt at sporskifte 224a drejede til kør"
+        }
+      ]
+    },
+    {
+      "name": "sporskifte 208",
+      "surfaces": [
+        "sporskifte 208"
+      ],
+      "category": "switch",
+      "relation": "site",
+      "relation_detail": "collision location",
+      "confidence": 1.0,
+      "mentions": [
+        {
+          "surface": "sporskifte 208",
+          "char_start": 2844,
+          "char_end": 2858,
+          "heading": "Beskrivelse af uheldet",
+          "page": 5,
+          "evidence": "re tilkoblede dobbeltdækkervogne, dværgsignal (DV-signal) 202.4 i stilling 'forbikørsel forbudt', og fortsatte frem mod sporskifte 208, markeret som 'Kollisionssted' på figur 1, der lå umiddelbart før stationsbloksignal for udkørsel (SU) O51. Her kollide"
+        },
+        {
+          "surface": "sporskifte 208",
+          "char_start": 3999,
+          "char_end": 4013,
+          "heading": "Omstændigheder",
+          "page": 5,
+          "evidence": "ret kaldet Belvedere (Blv), se figur 2. Undervejs skulle 2408 passere flere sporskifter samt signaler bl.a. SU-O51 samt sporskifte 208, beliggende umiddelbart foran SU-O51, set i forhold til køreretningen for både tog 1030 og 2408. Figur 2: Oversigtsbill"
+        },
+        {
+          "surface": "sporskifte 208",
+          "char_start": 11033,
+          "char_end": 11047,
+          "heading": "Ledende Stationsbestyrer (Stbst-L)",
+          "page": 8,
+          "evidence": "ede, da der opstod en alvorlig fejl på et sporskifte]. Det blev hurtigt konstateret, at der ikke længere var kontrol på sporskifte 208 [sporskiftet var ikke længere i endestilling med sikret tungetilslutning, som følge af at kontrolstrømssikringen var br"
+        },
+        {
+          "surface": "sporskifte 208",
+          "char_start": 11687,
+          "char_end": 11701,
+          "heading": "Stationsbestyrer ansvarlig for hovedtogveje (Stbst-T)",
+          "page": 9,
+          "evidence": "t var galt, da sporskifteklokken begyndte at ringe. En nærmere undersøgelse af lokalbordet [betjeningspulten] viste, at sporskifte 208 viste, at det var ude af kontrol . ## Banedanmarks Sikkerhedsreglement af 1975 BDKs Sikkerhedsreglement af 1975 (SR) b"
+        },
+        {
+          "surface": "sporskifte 208",
+          "char_start": 18822,
+          "char_end": 18836,
+          "heading": "Trafiksikkerhedsforhold",
+          "page": 18,
+          "evidence": "ved et rødt, indgraveret 'R' på sportavlen, se figur 4. Figur 4: Foto af udsnit af sportavlen fra KH med spor 40 og 41, sporskifte 208 samt DV-signal 202.4, dette også vist i forstørrelse med rødt, indgraveret R. ## Tidligere hændelser af lignende art I"
+        },
+        {
+          "surface": "sporskifte 208",
+          "char_start": 20975,
+          "char_end": 20989,
+          "heading": "Analyse",
+          "page": 20,
+          "evidence": "e gren. 233b stod dog til kørsel ad højre gren, hvorved rangerbevægelsen fortsatte mod tog 1030, der ikke var sporfri i sporskifte 208. Rgl var efter forbikørsel af DV-signal 202.4 overbevist om at have tilladelse til at rangere hele vejen ud i forsyning"
+        }
+      ]
+    },
+    {
+      "name": "SU-O51",
+      "surfaces": [
+        "stationsbloksignal for udkørsel (SU) O51",
+        "SU-O51",
+        "SUO51",
+        "SU-051"
+      ],
+      "category": "signal",
+      "relation": "site",
+      "relation_detail": "stop signal for train 1030",
+      "confidence": 1.0,
+      "mentions": [
+        {
+          "surface": "stationsbloksignal for udkørsel (SU) O51",
+          "char_start": 2925,
+          "char_end": 2965,
+          "heading": "Beskrivelse af uheldet",
+          "page": 5,
+          "evidence": "kørsel forbudt', og fortsatte frem mod sporskifte 208, markeret som 'Kollisionssted' på figur 1, der lå umiddelbart før stationsbloksignal for udkørsel (SU) O51. Her kolliderede 2408 med tog 1030, bestående af ET 4411 og ET 4364, begge af typen X31, der holdt og afventede signal"
+        },
+        {
+          "surface": "SU-O51",
+          "char_start": 3679,
+          "char_end": 3685,
+          "heading": "Omstændigheder",
+          "page": 5,
+          "evidence": "m til kollisionsstedet. Desuden stedet, hvor EB 3218 standsede. ## Omstændigheder Tog 1030 holdt for signal 'stop' ved SU-O51 og ventede på signal for videre kørsel. Tog 2408 var ankommet til KH og skulle, efter at være blevet tømt for passagere"
+        },
+        {
+          "surface": "SU-O51",
+          "char_start": 3987,
+          "char_end": 3993,
+          "heading": "Omstændigheder",
+          "page": 5,
+          "evidence": "gøringscenteret kaldet Belvedere (Blv), se figur 2. Undervejs skulle 2408 passere flere sporskifter samt signaler bl.a. SU-O51 samt sporskifte 208, beliggende umiddelbart foran SU-O51, set i forhold til køreretningen for både tog 1030 og 2408. Fi"
+        },
+        {
+          "surface": "SU-O51",
+          "char_start": 4044,
+          "char_end": 4050,
+          "heading": "Omstændigheder",
+          "page": 5,
+          "evidence": "vejs skulle 2408 passere flere sporskifter samt signaler bl.a. SU-O51 samt sporskifte 208, beliggende umiddelbart foran SU-O51, set i forhold til køreretningen for både tog 1030 og 2408. Figur 2: Oversigtsbillede med spor 2 på KH, DV-signal 202.4"
+        },
+        {
+          "surface": "SU-O51",
+          "char_start": 7403,
+          "char_end": 7409,
+          "heading": "Rangerleder på 2408 (Rgl)",
+          "page": 7,
+          "evidence": "ning, efter forenden af EB-lokomotivet havde passeret forenden af ET-togsættet, og Rgl konstaterede, at DV-signalet ved SU-O51 viste 'forbikørsel forbudt'. Rgl havde opfattelsen af, at rangertrækket blokerede bremserne, og kunne bagefter konstate"
+        },
+        {
+          "surface": "SUO51",
+          "char_start": 9159,
+          "char_end": 9164,
+          "heading": "Lokomotivførerne på tog 1030",
+          "page": 8,
+          "evidence": "lev gennemført normal afgangsprocedure og på vej ud af stationen virkede alt normalt. Da toget nærmede sig SU-signalet [SUO51], begyndte ATC førerrumssignalet at vise et løsetilbud, og eftersom SU-signalet stadig viste stop, spurgte Lkf-E hvor t"
+        },
+        {
+          "surface": "SU-051",
+          "char_start": 11398,
+          "char_end": 11404,
+          "heading": "Stationsbestyrer ansvarlig for hovedtogveje (Stbst-T)",
+          "page": 9,
+          "evidence": "hovedtogveje ved manuelt tryk på centralapparatets knapper. Stbst-T havde sat en udkørselstogvej for tog 1030 frem til SU-051, resten af tog 1030s udkørselstogvej lå i magasin, grundet anden trafik. Desuden var der sat en rangertogvej fra spor 2"
+        },
+        {
+          "surface": "SU-O51",
+          "char_start": 15526,
+          "char_end": 15532,
+          "heading": "Havarilog EB 3218",
+          "page": 16,
+          "evidence": "s havarilog viste denne, at hastigheden ved passagen af DV-signal 202.4 var mellem 26 og 27 km/t. Lokomotivet passerede SU-O51 og DV-signal 260.2 med otte til 10 m. 48 meter inden registreret stilstand, blev en hastighed på 25 km/t og et bremsele"
+        },
+        {
+          "surface": "SU-051",
+          "char_start": 16698,
+          "char_end": 16704,
+          "heading": "Infrastrukturforhold",
+          "page": 16,
+          "evidence": "igere godsbanegård, (GB). Mellem PU-signal H2a og DV-signal 202.4 var 324,3 m. DV-signal 260.2 stod placeret sammen med SU-051. ET togsættene holdt, så DV-signal 202.4 var ud for kortkoblingen mellem næst-bageste og bageste vogn, svarende til ca."
+        },
+        {
+          "surface": "SU-O51",
+          "char_start": 20361,
+          "char_end": 20367,
+          "heading": "Analyse",
+          "page": 20,
+          "evidence": "se og derfor fortsatte mere end 50 m forbi signalet. ## Analyse Tog 1030 på vej mod Malmö C kørte fra spor 7 på KH mod SU-O51, der viste stop. Lkf-E standsede toget foran signalet og afventede signal for videre kørsel. Det ankomne tog 2408 skull"
+        },
+        {
+          "surface": "SU-O51",
+          "char_start": 20708,
+          "char_end": 20714,
+          "heading": "Analyse",
+          "page": 20,
+          "evidence": "signal 202.4 i stilling 'forbikørsel forbudt'. Rgl bemærkede ikke DV-signalet eller dets stilling og fortsatte frem mod SU-O51. Eftersom tog 1030 holdt tæt på signalet, forventede Rgl, at rangertogvejen ville være stillet, så sporskifte 233b stod"
+        }
+      ]
+    },
+    {
+      "name": "DV-signal 260.2",
+      "surfaces": [
+        "DV-signal 260.2"
+      ],
+      "category": "signal",
+      "relation": "site",
+      "relation_detail": "passed at danger",
+      "confidence": 1.0,
+      "mentions": [
+        {
+          "surface": "DV-signal 260.2",
+          "char_start": 3137,
+          "char_end": 3152,
+          "heading": "Beskrivelse af uheldet",
+          "page": 5,
+          "evidence": "4411 og ET 4364, begge af typen X31, der holdt og afventede signal for viderekørsel. Efter kollisionen passeredes også DV-signal 260.2 i 'forbikørsel forbudt' med ca. otte til 10 meter(m). Rangerbevægelsen blev bragt til standsning ved punktet markeret s"
+        },
+        {
+          "surface": "DV-signal 260.2",
+          "char_start": 15536,
+          "char_end": 15551,
+          "heading": "Havarilog EB 3218",
+          "page": 16,
+          "evidence": "g viste denne, at hastigheden ved passagen af DV-signal 202.4 var mellem 26 og 27 km/t. Lokomotivet passerede SU-O51 og DV-signal 260.2 med otte til 10 m. 48 meter inden registreret stilstand, blev en hastighed på 25 km/t og et bremseledningstryk på 5,1 b"
+        },
+        {
+          "surface": "DV-signal 260.2",
+          "char_start": 16657,
+          "char_end": 16672,
+          "heading": "Infrastrukturforhold",
+          "page": 16,
+          "evidence": "(S-togs strækning) samt København G, tidligere godsbanegård, (GB). Mellem PU-signal H2a og DV-signal 202.4 var 324,3 m. DV-signal 260.2 stod placeret sammen med SU-051. ET togsættene holdt, så DV-signal 202.4 var ud for kortkoblingen mellem næst-bageste o"
+        }
+      ]
+    },
+    {
+      "name": "spor 2",
+      "surfaces": [
+        "spor 2",
+        "KH spor 2",
+        "Spor 2"
+      ],
+      "category": "track",
+      "relation": "route_point",
+      "relation_detail": "departure track of shunting movement",
+      "confidence": 1.0,
+      "mentions": [
+        {
+          "surface": "KH spor 2",
+          "char_start": 2633,
+          "char_end": 2642,
+          "heading": "Beskrivelse af uheldet",
+          "page": 5,
+          "evidence": "onen gav anledning til to anbefalinger. ## Beskrivelse af uheldet Under rangering, fra Perronudkørselssignal (PU) H2b, KH spor 2, til forsyningsanlægget i spor 63, passerede 2408, fremført fra EB 3218 og med fire tilkoblede dobbeltdækkervogne, dvær"
+        },
+        {
+          "surface": "spor 2",
+          "char_start": 2636,
+          "char_end": 2642,
+          "heading": "Beskrivelse af uheldet",
+          "page": 5,
+          "evidence": "n gav anledning til to anbefalinger. ## Beskrivelse af uheldet Under rangering, fra Perronudkørselssignal (PU) H2b, KH spor 2, til forsyningsanlægget i spor 63, passerede 2408, fremført fra EB 3218 og med fire tilkoblede dobbeltdækkervogne, dvær"
+        },
+        {
+          "surface": "spor 2",
+          "char_start": 4141,
+          "char_end": 4147,
+          "heading": "Omstændigheder",
+          "page": 5,
+          "evidence": "ende umiddelbart foran SU-O51, set i forhold til køreretningen for både tog 1030 og 2408. Figur 2: Oversigtsbillede med spor 2 på KH, DV-signal 202.4, kollisionsstedet, forsyningsanlægget i spor 62 og 63 samt området benævnt Belvedere indtegnet a"
+        },
+        {
+          "surface": "Spor 2",
+          "char_start": 4368,
+          "char_end": 4374,
+          "heading": "Omstændigheder",
+          "page": 5,
+          "evidence": "lvedere indtegnet af Havarikommissionen. Figuren viser, at DV-signal 202.4 står ved ca en tredjedel af afstanden mellem Spor 2 og forsyningsanlægget, kollisionsstedet er ca halvvejs mellem spor 2 og forsyningsanlægget. Stationsbestyrerene (Stbst)"
+        },
+        {
+          "surface": "spor 2",
+          "char_start": 4437,
+          "char_end": 4443,
+          "heading": "Omstændigheder",
+          "page": 5,
+          "evidence": "202.4 står ved ca en tredjedel af afstanden mellem Spor 2 og forsyningsanlægget, kollisionsstedet er ca halvvejs mellem spor 2 og forsyningsanlægget. Stationsbestyrerene (Stbst) for hhv. tog- og rangerbevægelser befandt sig ved tableauet for sikr"
+        },
+        {
+          "surface": "spor 2",
+          "char_start": 5023,
+          "char_end": 5029,
+          "heading": "Rangerleder på 2408 (Rgl)",
+          "page": 6,
+          "evidence": "nstateret at toget stod til at ankomme i spor 1, men så, da Rgl var ankommet til perronen, at ankomsten blev ændret til spor 2. Materiellet fra toget skulle ud til forsyningssporene, spor 62 eller 63. Rgl fik overdraget togets bremseseddel fra de"
+        },
+        {
+          "surface": "spor 2",
+          "char_start": 6276,
+          "char_end": 6282,
+          "heading": "Rangerleder på 2408 (Rgl)",
+          "page": 7,
+          "evidence": "ormanden i Blv på førerbordet og satte sig til at vente på signal. Indenfor ca. fem minutter fik 2408 kørtilladelse fra spor 2. Selvom der ofte var kommunikation via håndradioen mellem kollegerne i Blv, deltog Rgl af princip ikke i denne under ra"
+        },
+        {
+          "surface": "spor 2",
+          "char_start": 10002,
+          "char_end": 10008,
+          "heading": "Ledende Stationsbestyrer (Stbst-L)",
+          "page": 8,
+          "evidence": "opgaver var at modtage radio- og telefonopkald og videregive meldinger til kollegerne. Stbst-L modtog melding fra Rgl i spor 2 om, at materiellet i spor 2 var klar til at rangere til spor 62. Stbst-L videregav denne melding til Stbst-R, der bl.a."
+        },
+        {
+          "surface": "spor 2",
+          "char_start": 10030,
+          "char_end": 10036,
+          "heading": "Ledende Stationsbestyrer (Stbst-L)",
+          "page": 8,
+          "evidence": "- og telefonopkald og videregive meldinger til kollegerne. Stbst-L modtog melding fra Rgl i spor 2 om, at materiellet i spor 2 var klar til at rangere til spor 62. Stbst-L videregav denne melding til Stbst-R, der bl.a. havde opgaven med at stille"
+        },
+        {
+          "surface": "spor 2",
+          "char_start": 11518,
+          "char_end": 11524,
+          "heading": "Stationsbestyrer ansvarlig for hovedtogveje (Stbst-T)",
+          "page": 9,
+          "evidence": "SU-051, resten af tog 1030s udkørselstogvej lå i magasin, grundet anden trafik. Desuden var der sat en rangertogvej fra spor 2 mod Blv. Stbst-T blev opmærksom på at noget var galt, da sporskifteklokken begyndte at ringe. En nærmere undersøgelse a"
+        },
+        {
+          "surface": "spor 2",
+          "char_start": 15220,
+          "char_end": 15226,
+          "heading": "Havarilog EB 3218",
+          "page": 16,
+          "evidence": "der variable afstande og tidsperioder mellem registreringerne. Registreringer af passage af hhv. PU-signal H2b og H2a i spor 2 i lokomotivets togkontrolanlæg (ATC) samt ATC stationsplanen for KH gav mulighed for at beregne afstanden til DV-signal"
+        },
+        {
+          "surface": "spor 2",
+          "char_start": 20502,
+          "char_end": 20508,
+          "heading": "Analyse",
+          "page": 20,
+          "evidence": "p. Lkf-E standsede toget foran signalet og afventede signal for videre kørsel. Det ankomne tog 2408 skulle rangeres fra spor 2 på KH til forsyningsanlægget i Blv. Undervejs passerede det rangerende 2408 DV-signal 202.4 i stilling 'forbikørsel for"
+        },
+        {
+          "surface": "spor 2",
+          "char_start": 24803,
+          "char_end": 24809,
+          "heading": "Analyse",
+          "page": 21,
+          "evidence": "t. Det senest passerede signal med ATCbalise var, for denne rangerbevægelse, PU H2a, placeret for enden af perronen ved spor 2. Anvendelsen af DV-signal 202.4, uden teknisk barriere, som endepunkt for rangertogvejen, var i overensstemmelse med re"
+        }
+      ]
+    },
+    {
+      "name": "spor 40",
+      "surfaces": [
+        "spor 40"
+      ],
+      "category": "track",
+      "relation": "site",
+      "relation_detail": "track traversed during shunting movement",
+      "confidence": 1.0,
+      "mentions": [
+        {
+          "surface": "spor 40",
+          "char_start": 6636,
+          "char_end": 6643,
+          "heading": "Rangerleder på 2408 (Rgl)",
+          "page": 7,
+          "evidence": "eneste på værkstedet, hvilket ville give mere arbejde til de andre, som klargjorde tog. Rgl satte 2408 i gang, kom ud i spor 40 [sporet til venstre for, hvor ET togsættene holdt] og blev opmærksom på, at der på højre side holdt to ET-togsæt. Rgl u"
+        },
+        {
+          "surface": "spor 40",
+          "char_start": 6920,
+          "char_end": 6927,
+          "heading": "Rangerleder på 2408 (Rgl)",
+          "page": 7,
+          "evidence": "ene holdt der. Endvidere mente Rgl, at rangeringen ikke foregik ad den sædvanlige rute, da man ikke plejede at køre via spor 40. 2408 kørte langs togsættet rundt i højre kurven og forventede, eftersom ET togsættene holdt som de gjorde, at komme ad"
+        },
+        {
+          "surface": "spor 40",
+          "char_start": 18807,
+          "char_end": 18814,
+          "heading": "Trafiksikkerhedsforhold",
+          "page": 18,
+          "evidence": "erfor markeret ved et rødt, indgraveret 'R' på sportavlen, se figur 4. Figur 4: Foto af udsnit af sportavlen fra KH med spor 40 og 41, sporskifte 208 samt DV-signal 202.4, dette også vist i forstørrelse med rødt, indgraveret R. ## Tidligere hænde"
+        }
+      ]
+    },
+    {
+      "name": "sporskifte 233b",
+      "surfaces": [
+        "sporskifte 233b",
+        "233b"
+      ],
+      "category": "switch",
+      "relation": "site",
+      "relation_detail": "switch traversed during shunting movement",
+      "confidence": 1.0,
+      "mentions": [
+        {
+          "surface": "sporskifte 233b",
+          "char_start": 7085,
+          "char_end": 7100,
+          "heading": "Rangerleder på 2408 (Rgl)",
+          "page": 7,
+          "evidence": "øjre kurven og forventede, eftersom ET togsættene holdt som de gjorde, at komme ad venstre gren i det næste sporskifte [sporskifte 233b, se bilag 2], men kom i stedet ad højre gren. Kort derefter blev Rgl opmærksom på, at togsættet holdt langt fremme, og"
+        },
+        {
+          "surface": "233b",
+          "char_start": 7096,
+          "char_end": 7100,
+          "heading": "Rangerleder på 2408 (Rgl)",
+          "page": 7,
+          "evidence": "og forventede, eftersom ET togsættene holdt som de gjorde, at komme ad venstre gren i det næste sporskifte [sporskifte 233b, se bilag 2], men kom i stedet ad højre gren. Kort derefter blev Rgl opmærksom på, at togsættet holdt langt fremme, og"
+        },
+        {
+          "surface": "sporskifte 233b",
+          "char_start": 20814,
+          "char_end": 20829,
+          "heading": "Analyse",
+          "page": 20,
+          "evidence": "atte frem mod SU-O51. Eftersom tog 1030 holdt tæt på signalet, forventede Rgl, at rangertogvejen ville være stillet, så sporskifte 233b stod til kørsel ad venstre gren. 233b stod dog til kørsel ad højre gren, hvorved rangerbevægelsen fortsatte mod tog 103"
+        },
+        {
+          "surface": "233b",
+          "char_start": 20825,
+          "char_end": 20829,
+          "heading": "Analyse",
+          "page": 20,
+          "evidence": "od SU-O51. Eftersom tog 1030 holdt tæt på signalet, forventede Rgl, at rangertogvejen ville være stillet, så sporskifte 233b stod til kørsel ad venstre gren. 233b stod dog til kørsel ad højre gren, hvorved rangerbevægelsen fortsatte mod tog 103"
+        },
+        {
+          "surface": "233b",
+          "char_start": 20863,
+          "char_end": 20867,
+          "heading": "Analyse",
+          "page": 20,
+          "evidence": "på signalet, forventede Rgl, at rangertogvejen ville være stillet, så sporskifte 233b stod til kørsel ad venstre gren. 233b stod dog til kørsel ad højre gren, hvorved rangerbevægelsen fortsatte mod tog 1030, der ikke var sporfri i sporskifte 2"
+        },
+        {
+          "surface": "sporskifte 233b",
+          "char_start": 21151,
+          "char_end": 21166,
+          "heading": "Analyse",
+          "page": 20,
+          "evidence": "02.4 overbevist om at have tilladelse til at rangere hele vejen ud i forsyningen. Derfor var Rgl også overbevist om, at sporskifte 233b måtte være stillet til kørsel ad venstre gren, og da dette ikke var tilfældet, var det sandsynligt, at Rgl blev overbev"
+        },
+        {
+          "surface": "233b",
+          "char_start": 21162,
+          "char_end": 21166,
+          "heading": "Analyse",
+          "page": 20,
+          "evidence": "vist om at have tilladelse til at rangere hele vejen ud i forsyningen. Derfor var Rgl også overbevist om, at sporskifte 233b måtte være stillet til kørsel ad venstre gren, og da dette ikke var tilfældet, var det sandsynligt, at Rgl blev overbev"
+        }
+      ]
+    },
+    {
+      "name": "sporskifte 224 a/b",
+      "surfaces": [
+        "sporskifte 224 a/b",
+        "sporskifte 224b",
+        "sporskifte 224a"
+      ],
+      "category": "switch",
+      "relation": "site",
+      "relation_detail": "crossover switch involved in shunting route",
+      "confidence": 0.95,
+      "mentions": [
+        {
+          "surface": "sporskifte 224 a/b",
+          "char_start": 18591,
+          "char_end": 18609,
+          "heading": "Trafiksikkerhedsforhold",
+          "page": 17,
+          "evidence": "en hovedtogvej. DV-signal 202.4 dækkede hovedtogevejen til sporkryds-grenen mod spor 22, som gik gennem transversalen i sporskifte 224 a/b, når disse stod til kørsel ad venstre gren, se bilag 2. DV-signal 202.4 var derfor markeret ved et rødt, indgraveret 'R"
+        },
+        {
+          "surface": "sporskifte 224b",
+          "char_start": 23253,
+          "char_end": 23268,
+          "heading": "Analyse",
+          "page": 21,
+          "evidence": "dækning for tog 1030s udkørselstogvej. Derfor var resten af rangertogvejen for 2408 magasineret i sikringsanlægget, og sporskifte 224b sat til kørsel ad højre gren. Årsagen til dette var, at Stbst-R havde sat en rangertogvej frem til SU-signalet, som sik"
+        },
+        {
+          "surface": "sporskifte 224a",
+          "char_start": 26139,
+          "char_end": 26154,
+          "heading": "Konklusion",
+          "page": 22,
+          "evidence": "ering betød, at DV-signal 202.4 blev endepunkt for rangeringen, der efterfølgende skulle fortsætte til spor 62, samt at sporskifte 224a drejede til kørsel ad højre gren. Eneste tilbageværende barriere var derfor afhængig af menneskelige faktorer, herunder"
+        }
+      ]
+    },
+    {
+      "name": "Belvedere",
+      "surfaces": [
+        "klargøringscenteret kaldet Belvedere (Blv)",
+        "Belvedere (Blv)",
+        "Belvedere",
+        "Blv"
+      ],
+      "category": "train technical services",
+      "relation": "route_point",
+      "relation_detail": "intended destination of shunting movement",
+      "confidence": 1.0,
+      "mentions": [
+        {
+          "surface": "klargøringscenteret kaldet Belvedere (Blv)",
+          "char_start": 3863,
+          "char_end": 3905,
+          "heading": "Omstændigheder",
+          "page": 5,
+          "evidence": "mmet til KH og skulle, efter at være blevet tømt for passagerer, rangeres ud i forsyningsanlægget i spor 62 eller 63 på klargøringscenteret kaldet Belvedere (Blv), se figur 2. Undervejs skulle 2408 passere flere sporskifter samt signaler bl.a. SU-O51 samt sporskifte 208, beliggende"
+        },
+        {
+          "surface": "Belvedere",
+          "char_start": 3890,
+          "char_end": 3899,
+          "heading": "Omstændigheder",
+          "page": 5,
+          "evidence": "r at være blevet tømt for passagerer, rangeres ud i forsyningsanlægget i spor 62 eller 63 på klargøringscenteret kaldet Belvedere (Blv), se figur 2. Undervejs skulle 2408 passere flere sporskifter samt signaler bl.a. SU-O51 samt sporskifte 208, beli"
+        },
+        {
+          "surface": "Belvedere (Blv)",
+          "char_start": 3890,
+          "char_end": 3905,
+          "heading": "Omstændigheder",
+          "page": 5,
+          "evidence": "r at være blevet tømt for passagerer, rangeres ud i forsyningsanlægget i spor 62 eller 63 på klargøringscenteret kaldet Belvedere (Blv), se figur 2. Undervejs skulle 2408 passere flere sporskifter samt signaler bl.a. SU-O51 samt sporskifte 208, beliggende"
+        },
+        {
+          "surface": "Blv",
+          "char_start": 3901,
+          "char_end": 3904,
+          "heading": "Omstændigheder",
+          "page": 5,
+          "evidence": "levet tømt for passagerer, rangeres ud i forsyningsanlægget i spor 62 eller 63 på klargøringscenteret kaldet Belvedere (Blv), se figur 2. Undervejs skulle 2408 passere flere sporskifter samt signaler bl.a. SU-O51 samt sporskifte 208, beliggend"
+        },
+        {
+          "surface": "Belvedere",
+          "char_start": 4246,
+          "char_end": 4255,
+          "heading": "Omstændigheder",
+          "page": 5,
+          "evidence": "gtsbillede med spor 2 på KH, DV-signal 202.4, kollisionsstedet, forsyningsanlægget i spor 62 og 63 samt området benævnt Belvedere indtegnet af Havarikommissionen. Figuren viser, at DV-signal 202.4 står ved ca en tredjedel af afstanden mellem Spor 2"
+        },
+        {
+          "surface": "Blv",
+          "char_start": 5491,
+          "char_end": 5494,
+          "heading": "Rangerleder på 2408 (Rgl)",
+          "page": 6,
+          "evidence": "t til kørsel mod spor 62/63. Ved ankomst til lokomotivet kiggede Rgl på lokomotivets forende [den ende, der var nærmest Blv] og undrede sig over, at den ene frontlygte var folieret, og at det ikke stod på bremsesedlen. Rgl tænkte, at det måtte"
+        },
+        {
+          "surface": "Blv",
+          "char_start": 6167,
+          "char_end": 6170,
+          "heading": "Rangerleder på 2408 (Rgl)",
+          "page": 7,
+          "evidence": "obiltelefonen i en af lommerne på en knage bagest i førerrummet, stillede håndradioen til kontakt med rangerformanden i Blv på førerbordet og satte sig til at vente på signal. Indenfor ca. fem minutter fik 2408 kørtilladelse fra spor 2. Selvom"
+        },
+        {
+          "surface": "Blv",
+          "char_start": 6354,
+          "char_end": 6357,
+          "heading": "Rangerleder på 2408 (Rgl)",
+          "page": 7,
+          "evidence": ". fem minutter fik 2408 kørtilladelse fra spor 2. Selvom der ofte var kommunikation via håndradioen mellem kollegerne i Blv, deltog Rgl af princip ikke i denne under rangering. Den pågældende morgen var der samtale på radioen om, at nogle af k"
+        },
+        {
+          "surface": "Blv",
+          "char_start": 11529,
+          "char_end": 11532,
+          "heading": "Stationsbestyrer ansvarlig for hovedtogveje (Stbst-T)",
+          "page": 9,
+          "evidence": "ten af tog 1030s udkørselstogvej lå i magasin, grundet anden trafik. Desuden var der sat en rangertogvej fra spor 2 mod Blv. Stbst-T blev opmærksom på at noget var galt, da sporskifteklokken begyndte at ringe. En nærmere undersøgelse af lokalb"
+        },
+        {
+          "surface": "Blv",
+          "char_start": 20540,
+          "char_end": 20543,
+          "heading": "Analyse",
+          "page": 20,
+          "evidence": "t og afventede signal for videre kørsel. Det ankomne tog 2408 skulle rangeres fra spor 2 på KH til forsyningsanlægget i Blv. Undervejs passerede det rangerende 2408 DV-signal 202.4 i stilling 'forbikørsel forbudt'. Rgl bemærkede ikke DV-signal"
+        },
+        {
+          "surface": "Blv",
+          "char_start": 21510,
+          "char_end": 21513,
+          "heading": "Analyse",
+          "page": 20,
+          "evidence": "rods af, at Rgl var vant til at rangere på KH, herunder at rangere mellem perronsporene og forsyningen samt videre ud i Blv, lod Rgl sig distrahere af, at tog 1030 holdt og ventede på signal. Det var endvidere muligt, at kommunikationen på hån"
+        }
+      ]
+    },
+    {
+      "name": "spor 62",
+      "surfaces": [
+        "spor 62"
+      ],
+      "category": "track",
+      "relation": "route_point",
+      "relation_detail": "intended destination track",
+      "confidence": 0.95,
+      "mentions": [
+        {
+          "surface": "spor 62",
+          "char_start": 3843,
+          "char_end": 3850,
+          "heading": "Omstændigheder",
+          "page": 5,
+          "evidence": "l. Tog 2408 var ankommet til KH og skulle, efter at være blevet tømt for passagerer, rangeres ud i forsyningsanlægget i spor 62 eller 63 på klargøringscenteret kaldet Belvedere (Blv), se figur 2. Undervejs skulle 2408 passere flere sporskifter sam"
+        },
+        {
+          "surface": "spor 62",
+          "char_start": 4211,
+          "char_end": 4218,
+          "heading": "Omstændigheder",
+          "page": 5,
+          "evidence": "e tog 1030 og 2408. Figur 2: Oversigtsbillede med spor 2 på KH, DV-signal 202.4, kollisionsstedet, forsyningsanlægget i spor 62 og 63 samt området benævnt Belvedere indtegnet af Havarikommissionen. Figuren viser, at DV-signal 202.4 står ved ca en"
+        },
+        {
+          "surface": "spor 62",
+          "char_start": 5086,
+          "char_end": 5093,
+          "heading": "Rangerleder på 2408 (Rgl)",
+          "page": 6,
+          "evidence": "var ankommet til perronen, at ankomsten blev ændret til spor 2. Materiellet fra toget skulle ud til forsyningssporene, spor 62 eller 63. Rgl fik overdraget togets bremseseddel fra den ankommende lokomotivfører, og aftalte samtidigt at vedkommende"
+        },
+        {
+          "surface": "spor 62",
+          "char_start": 5388,
+          "char_end": 5395,
+          "heading": "Rangerleder på 2408 (Rgl)",
+          "page": 6,
+          "evidence": "været anvendt ved kørslen til KH. Rgl gik derefter til bagenden af tog 2408, for at klargøre lokomotivet til kørsel mod spor 62/63. Ved ankomst til lokomotivet kiggede Rgl på lokomotivets forende [den ende, der var nærmest Blv] og undrede sig over"
+        },
+        {
+          "surface": "spor 62",
+          "char_start": 10065,
+          "char_end": 10072,
+          "heading": "Ledende Stationsbestyrer (Stbst-L)",
+          "page": 8,
+          "evidence": "ldinger til kollegerne. Stbst-L modtog melding fra Rgl i spor 2 om, at materiellet i spor 2 var klar til at rangere til spor 62. Stbst-L videregav denne melding til Stbst-R, der bl.a. havde opgaven med at stille rangertogveje. Samtidigt bemærkede"
+        },
+        {
+          "surface": "spor 62",
+          "char_start": 26122,
+          "char_end": 26129,
+          "heading": "Konklusion",
+          "page": 22,
+          "evidence": "it. Denne magasinering betød, at DV-signal 202.4 blev endepunkt for rangeringen, der efterfølgende skulle fortsætte til spor 62, samt at sporskifte 224a drejede til kørsel ad højre gren. Eneste tilbageværende barriere var derfor afhængig af mennes"
+        }
+      ]
+    },
+    {
+      "name": "spor 63",
+      "surfaces": [
+        "spor 63"
+      ],
+      "category": "track",
+      "relation": "route_point",
+      "relation_detail": "intended destination track",
+      "confidence": 0.95,
+      "mentions": [
+        {
+          "surface": "spor 63",
+          "char_start": 2669,
+          "char_end": 2676,
+          "heading": "Beskrivelse af uheldet",
+          "page": 5,
+          "evidence": "er. ## Beskrivelse af uheldet Under rangering, fra Perronudkørselssignal (PU) H2b, KH spor 2, til forsyningsanlægget i spor 63, passerede 2408, fremført fra EB 3218 og med fire tilkoblede dobbeltdækkervogne, dværgsignal (DV-signal) 202.4 i stilli"
+        }
+      ]
+    },
+    {
+      "name": "spor 7",
+      "surfaces": [
+        "spor 7"
+      ],
+      "category": "track",
+      "relation": "route_point",
+      "relation_detail": "departure track of passenger train",
+      "confidence": 1.0,
+      "mentions": [
+        {
+          "surface": "spor 7",
+          "char_start": 8891,
+          "char_end": 8897,
+          "heading": "Lokomotivførerne på tog 1030",
+          "page": 8,
+          "evidence": "ntralstation, kørt til Østerport Station og var nu igen på vej mod Sverige. På KH standsede de toget ved 160 m mærket i spor 7 for at udveksle passagerer. Toget var lidt forsinket, så de havde ikke holdt stille ret længe, før de fik signal 'Kør'"
+        },
+        {
+          "surface": "spor 7",
+          "char_start": 20344,
+          "char_end": 20350,
+          "heading": "Analyse",
+          "page": 20,
+          "evidence": "te en kørtilladelse og derfor fortsatte mere end 50 m forbi signalet. ## Analyse Tog 1030 på vej mod Malmö C kørte fra spor 7 på KH mod SU-O51, der viste stop. Lkf-E standsede toget foran signalet og afventede signal for videre kørsel. Det ankom"
+        }
+      ]
+    },
+    {
+      "name": "Østerport",
+      "surfaces": [
+        "Østerport Station"
+      ],
+      "category": "station",
+      "relation": "route_point",
+      "relation_detail": "intermediate stop of train 1030",
+      "confidence": 1.0,
+      "mentions": [
+        {
+          "surface": "Østerport",
+          "char_start": 8794,
+          "char_end": 8803,
+          "heading": "Lokomotivførerne på tog 1030",
+          "page": 8,
+          "evidence": "0 Lokomotivførerkørelærer (Lkf-K) og Lokomotivførerelev (Lkf-E) havde overtaget toget på Malmö Centralstation, kørt til Østerport Station og var nu igen på vej mod Sverige. På KH standsede de toget ved 160 m mærket i spor 7 for at udveksle passagere"
+        },
+        {
+          "surface": "Østerport Station",
+          "char_start": 8794,
+          "char_end": 8811,
+          "heading": "Lokomotivførerne på tog 1030",
+          "page": 8,
+          "evidence": "0 Lokomotivførerkørelærer (Lkf-K) og Lokomotivførerelev (Lkf-E) havde overtaget toget på Malmö Centralstation, kørt til Østerport Station og var nu igen på vej mod Sverige. På KH standsede de toget ved 160 m mærket i spor 7 for at udveksle passagerer. Toget"
+        }
+      ]
+    },
+    {
+      "name": "Malmö Centralstation",
+      "surfaces": [
+        "Malmö Centralstation",
+        "Malmö C"
+      ],
+      "category": "station",
+      "relation": "route_point",
+      "relation_detail": "origin and destination of train 1030",
+      "confidence": 1.0,
+      "mentions": [
+        {
+          "surface": "Malmö Centralstation",
+          "char_start": 8763,
+          "char_end": 8783,
+          "heading": "Lokomotivførerne på tog 1030",
+          "page": 8,
+          "evidence": "## Lokomotivførerne på tog 1030 Lokomotivførerkørelærer (Lkf-K) og Lokomotivførerelev (Lkf-E) havde overtaget toget på Malmö Centralstation, kørt til Østerport Station og var nu igen på vej mod Sverige. På KH standsede de toget ved 160 m mærket i spor 7 for a"
+        },
+        {
+          "surface": "Malmö C",
+          "char_start": 20326,
+          "char_end": 20333,
+          "heading": "Analyse",
+          "page": 20,
+          "evidence": "et signal, der viste en kørtilladelse og derfor fortsatte mere end 50 m forbi signalet. ## Analyse Tog 1030 på vej mod Malmö C kørte fra spor 7 på KH mod SU-O51, der viste stop. Lkf-E standsede toget foran signalet og afventede signal for videre"
+        }
+      ]
+    }
+  ]
+}

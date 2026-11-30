@@ -1,0 +1,569 @@
+{
+  "doc_id": "DK-10283",
+  "model_version": "gemini-3.7-flash",
+  "entities": [
+    {
+      "name": "Kauslunde",
+      "surfaces": [
+        "Kauslunde"
+      ],
+      "category": "station",
+      "relation": "section_endpoint",
+      "relation_detail": "endpoint of incident section",
+      "confidence": 1.0,
+      "mentions": [
+        {
+          "surface": "Kauslunde",
+          "char_start": 96,
+          "char_end": 105,
+          "heading": "GENERAL",
+          "page": 4,
+          "evidence": "## GENERAL Case number: 2022-34 Date: 13-01-2022 Time: 11:40 Location: Right-hand track between Kauslunde and Ejby, km 195.8 Accident type: Incident Accident category: Other Operation category: Train operation Infrastructure"
+        }
+      ]
+    },
+    {
+      "name": "Ejby",
+      "surfaces": [
+        "Ejby",
+        "Ejby Station"
+      ],
+      "category": "station",
+      "relation": "site",
+      "relation_detail": "site of emergency stop",
+      "confidence": 1.0,
+      "mentions": [
+        {
+          "surface": "Ejby",
+          "char_start": 110,
+          "char_end": 114,
+          "heading": "GENERAL",
+          "page": 4,
+          "evidence": "## GENERAL Case number: 2022-34 Date: 13-01-2022 Time: 11:40 Location: Right-hand track between Kauslunde and Ejby, km 195.8 Accident type: Incident Accident category: Other Operation category: Train operation Infrastructure manager:"
+        },
+        {
+          "surface": "Ejby",
+          "char_start": 784,
+          "char_end": 788,
+          "heading": "Notification",
+          "page": 4,
+          "evidence": "## Notification AIB received notification from Hector Rail at 12:43 on 13-01-2022 of a wheel failure in train 42702 at Ejby. AIB decided to instigate an investigation, as, in slightly different circumstances, the wheel failure could have devel"
+        },
+        {
+          "surface": "Ejby",
+          "char_start": 1004,
+          "char_end": 1008,
+          "heading": "1 RESUMÉ",
+          "page": 5,
+          "evidence": "failure could have developed into a serious accident. ## 1 RESUMÉ Shortly before freight train 42702 was about to pass Ejby Station, part of a wheel on one of the wagons fractured. The train was brought to a stand in Ejby and subsequent invest"
+        },
+        {
+          "surface": "Ejby Station",
+          "char_start": 1004,
+          "char_end": 1016,
+          "heading": "1 RESUMÉ",
+          "page": 5,
+          "evidence": "failure could have developed into a serious accident. ## 1 RESUMÉ Shortly before freight train 42702 was about to pass Ejby Station, part of a wheel on one of the wagons fractured. The train was brought to a stand in Ejby and subsequent investigation"
+        },
+        {
+          "surface": "Ejby",
+          "char_start": 1102,
+          "char_end": 1106,
+          "heading": "1 RESUMÉ",
+          "page": 5,
+          "evidence": "702 was about to pass Ejby Station, part of a wheel on one of the wagons fractured. The train was brought to a stand in Ejby and subsequent investigation revealed that around 40% of the circumference of the wheel in question was missing. The in"
+        },
+        {
+          "surface": "Ejby",
+          "char_start": 2217,
+          "char_end": 2221,
+          "heading": "1 RESUMÉ",
+          "page": 5,
+          "evidence": "which had developed in the wheel before the failure occurred while the train was travelling at a speed of 99 km/h near Ejby. AIB has issued three recommendations: AIB considers that the decision by the entity in charge of maintenance not to co"
+        },
+        {
+          "surface": "Ejby",
+          "char_start": 2695,
+          "char_end": 2699,
+          "heading": "2.1 Description of the incident",
+          "page": 7,
+          "evidence": "minimum diameter for type BA004 wheels. ## 2.1 Description of the incident As freight train 42702 was passing through Ejby, the platform departure signals changed to stop in front of the train. The locomotive driver initiated emergency brakin"
+        },
+        {
+          "surface": "Ejby",
+          "char_start": 2991,
+          "char_end": 2995,
+          "heading": "2.1 Description of the incident",
+          "page": 7,
+          "evidence": "ied the Signalling Centre about the changing signals and was then given permission to proceed again. Track workers near Ejby Station had noticed that the first wagon behind the locomotive was jumping violently as it passed them. They contacted"
+        },
+        {
+          "surface": "Ejby Station",
+          "char_start": 2991,
+          "char_end": 3003,
+          "heading": "2.1 Description of the incident",
+          "page": 7,
+          "evidence": "ied the Signalling Centre about the changing signals and was then given permission to proceed again. Track workers near Ejby Station had noticed that the first wagon behind the locomotive was jumping violently as it passed them. They contacted the loco"
+        },
+        {
+          "surface": "Ejby",
+          "char_start": 5277,
+          "char_end": 5281,
+          "heading": "2.2 Circumstances",
+          "page": 7,
+          "evidence": "train in Kolding, after which the IP brake was not used until the driver initiated emergency braking due to the stop in Ejby. The train's maximum permitted speed was 100 km/h. Shortly before the entry signal to Ejby, the train was travelling at"
+        },
+        {
+          "surface": "Ejby",
+          "char_start": 5368,
+          "char_end": 5372,
+          "heading": "2.2 Circumstances",
+          "page": 7,
+          "evidence": "y braking due to the stop in Ejby. The train's maximum permitted speed was 100 km/h. Shortly before the entry signal to Ejby, the train was travelling at 99 km/h, when the left-hand wheel on the third axle (axle 3) of the first wagon fractured"
+        },
+        {
+          "surface": "Ejby",
+          "char_start": 5640,
+          "char_end": 5644,
+          "heading": "2.2 Circumstances",
+          "page": 7,
+          "evidence": "tread. The train then continued for a further 1,250 metres, whereupon the platform departure signals on track 1 through Ejby changed to stop in front of the train. The locomotive driver initiated emergency braking and the train stopped after a"
+        },
+        {
+          "surface": "Ejby",
+          "char_start": 8980,
+          "char_end": 8984,
+          "heading": "3.1.1 Interview of locomotive driver",
+          "page": 9,
+          "evidence": "ecover some of the late running. The train was now travelling at a speed of approx. 100 km/h, and while passing through Ejby, the driver noticed that both platform departure signals changed from flashing green to red (stop) shortly before the l"
+        },
+        {
+          "surface": "Ejby",
+          "char_start": 10103,
+          "char_end": 10107,
+          "heading": "3.1.2 Interview of track worker",
+          "page": 10,
+          "evidence": "ker was sitting with his colleague and eating lunch in their company vehicle in the old railway yard next to track 1 in Ejby. Before the track worker was able to see the train, he noticed that the approaching train was very loud and thought tha"
+        },
+        {
+          "surface": "Ejby",
+          "char_start": 18028,
+          "char_end": 18032,
+          "heading": "3.4.2 On Train Data Recorder (OTDR)",
+          "page": 22,
+          "evidence": "pplemented with Indirect Pneumatic (IP) braking. From departure from Padborg and through to the time of the incident at Ejby, the locomotive driver appears to have made three IP brake applications: - 11.05 (11.03) - 11.06 (11.04) 44 seconds, pr"
+        }
+      ]
+    },
+    {
+      "name": "km 195.8",
+      "surfaces": [
+        "km 195.8"
+      ],
+      "category": "kilometre post",
+      "relation": "site",
+      "relation_detail": "location of wheel fracture",
+      "confidence": 1.0,
+      "mentions": [
+        {
+          "surface": "km 195.8",
+          "char_start": 116,
+          "char_end": 124,
+          "heading": "GENERAL",
+          "page": 4,
+          "evidence": "## GENERAL Case number: 2022-34 Date: 13-01-2022 Time: 11:40 Location: Right-hand track between Kauslunde and Ejby, km 195.8 Accident type: Incident Accident category: Other Operation category: Train operation Infrastructure manager: Banedanmar"
+        },
+        {
+          "surface": "km 195.8",
+          "char_start": 11417,
+          "char_end": 11425,
+          "heading": "3.1.2 Interview of track worker",
+          "page": 10,
+          "evidence": "marks and damage, and looking for the missing wheel flange. They both looked under and behind the train as far back as km 195.8, where they saw marks on the track indicating that a wheel flange may have fallen off there. A rail fastener had been d"
+        }
+      ]
+    },
+    {
+      "name": "track 1",
+      "surfaces": [
+        "track 1",
+        "tack 1"
+      ],
+      "category": "track",
+      "relation": "site",
+      "relation_detail": "track where train stopped",
+      "confidence": 0.95,
+      "mentions": [
+        {
+          "surface": "track 1",
+          "char_start": 5624,
+          "char_end": 5631,
+          "heading": "2.2 Circumstances",
+          "page": 7,
+          "evidence": "ost half of its tread. The train then continued for a further 1,250 metres, whereupon the platform departure signals on track 1 through Ejby changed to stop in front of the train. The locomotive driver initiated emergency braking and the train sto"
+        },
+        {
+          "surface": "track 1",
+          "char_start": 10092,
+          "char_end": 10099,
+          "heading": "3.1.2 Interview of track worker",
+          "page": 10,
+          "evidence": "e track worker was sitting with his colleague and eating lunch in their company vehicle in the old railway yard next to track 1 in Ejby. Before the track worker was able to see the train, he noticed that the approaching train was very loud and tho"
+        },
+        {
+          "surface": "tack 1",
+          "char_start": 11827,
+          "char_end": 11833,
+          "heading": "3.1.2 Interview of track worker",
+          "page": 10,
+          "evidence": "pposite side of the track. There were impact marks on the left-hand rail all the way to where the wagon was situated on tack 1. The train was in the process of emergency braking when the track worker saw the train the track worker did not see the"
+        }
+      ]
+    },
+    {
+      "name": "Krefeld",
+      "surfaces": [
+        "Krefeld"
+      ],
+      "category": "station",
+      "relation": "route_point",
+      "relation_detail": "departure station of train 42702",
+      "confidence": 1.0,
+      "mentions": [
+        {
+          "surface": "Krefeld",
+          "char_start": 3462,
+          "char_end": 3469,
+          "heading": "2.2 Circumstances",
+          "page": 7,
+          "evidence": "el was missing. ## 2.2 Circumstances During a wagon inspection conducted on 12-01-2022, the train preparation staff in Krefeld, Germany noticed that wagon no. 33 68 4955 387-8 had defective brake blocks (Bremssohlen gebrochen). On the same day, t"
+        },
+        {
+          "surface": "Krefeld",
+          "char_start": 3771,
+          "char_end": 3778,
+          "heading": "2.2 Circumstances",
+          "page": 7,
+          "evidence": "and released the wagon to traffic. The wagon was loaded with two trailers and, on 13-01-2022, train 42702 departed from Krefeld with 21 wagons (714 metres and 1,852 tonnes) destined for Katrineholm in Sweden hauled by locomotive BR 241.005. The tr"
+        },
+        {
+          "surface": "Krefeld",
+          "char_start": 12188,
+          "char_end": 12195,
+          "heading": "3.1.3 Interview of train preparer",
+          "page": 10,
+          "evidence": "train preparer The train preparer (Wagenmeister), which inspected the wagons for train 42702, both when they arrived at Krefeld on 12-01-2021 and prior to departure on 13-01-2021, noticed after arrival that wagon no. 33 68 4955 387-8 had damaged b"
+        },
+        {
+          "surface": "Krefeld",
+          "char_start": 27678,
+          "char_end": 27685,
+          "heading": "4 ANALYSIS",
+          "page": 27,
+          "evidence": "ke blocks not being worn down, it is considered that the brakes on this bogie probably did not drag on the journey from Krefeld. There was no record of dragging brakes on train 42702 on 13-01-2022. During the days leading up to the incident, the w"
+        }
+      ]
+    },
+    {
+      "name": "Katrineholm",
+      "surfaces": [
+        "Katrineholm"
+      ],
+      "category": "station",
+      "relation": "route_point",
+      "relation_detail": "destination of train 42702",
+      "confidence": 1.0,
+      "mentions": [
+        {
+          "surface": "Katrineholm",
+          "char_start": 3837,
+          "char_end": 3848,
+          "heading": "2.2 Circumstances",
+          "page": 7,
+          "evidence": "railers and, on 13-01-2022, train 42702 departed from Krefeld with 21 wagons (714 metres and 1,852 tonnes) destined for Katrineholm in Sweden hauled by locomotive BR 241.005. The train was delayed en route to Padborg, where a change of driver was sche"
+        }
+      ]
+    },
+    {
+      "name": "Padborg",
+      "surfaces": [
+        "Padborg",
+        "Padborg Station"
+      ],
+      "category": "station",
+      "relation": "route_point",
+      "relation_detail": "intermediate stop and driver change",
+      "confidence": 1.0,
+      "mentions": [
+        {
+          "surface": "Padborg",
+          "char_start": 3926,
+          "char_end": 3933,
+          "heading": "2.2 Circumstances",
+          "page": 7,
+          "evidence": "and 1,852 tonnes) destined for Katrineholm in Sweden hauled by locomotive BR 241.005. The train was delayed en route to Padborg, where a change of driver was scheduled to take place. As the train was arriving at Padborg, the locomotive driver who"
+        },
+        {
+          "surface": "Padborg",
+          "char_start": 4018,
+          "char_end": 4025,
+          "heading": "2.2 Circumstances",
+          "page": 7,
+          "evidence": "ain was delayed en route to Padborg, where a change of driver was scheduled to take place. As the train was arriving at Padborg, the locomotive driver who was to take over the train from Padborg walked alongside the train in the direction of the r"
+        },
+        {
+          "surface": "Padborg",
+          "char_start": 4085,
+          "char_end": 4092,
+          "heading": "2.2 Circumstances",
+          "page": 7,
+          "evidence": "cheduled to take place. As the train was arriving at Padborg, the locomotive driver who was to take over the train from Padborg walked alongside the train in the direction of the rear of the train in order to prepare to carry out a brake adjustmen"
+        },
+        {
+          "surface": "Padborg",
+          "char_start": 4662,
+          "char_end": 4669,
+          "heading": "2.2 Circumstances",
+          "page": 7,
+          "evidence": "on all cargo units. The driver did not notice any irregularities during this task/inspection. Train 42702 departed from Padborg at 10:14, 1 hour and 31 minutes late. The driver has stated that there was nothing unusual about the handling of the tr"
+        },
+        {
+          "surface": "Padborg",
+          "char_start": 4903,
+          "char_end": 4910,
+          "heading": "2.2 Circumstances",
+          "page": 7,
+          "evidence": "the train and that the train rolled easily. The train's indirect pneumatic (IP) brake was used for the first time since Padborg as the train approached Lunderskov, where 42702 had caught up another freight train. Through to Kolding, 42702 braked o"
+        },
+        {
+          "surface": "Padborg",
+          "char_start": 6859,
+          "char_end": 6866,
+          "heading": "3.1.1 Interview of locomotive driver",
+          "page": 9,
+          "evidence": "exchange experience. ## 3.1.1 Interview of locomotive driver The locomotive driver explained that he had begun duty in Padborg in order to take over train 42702. He had ascertained the train's punctuality at home and therefore knew that the train"
+        },
+        {
+          "surface": "Padborg",
+          "char_start": 7022,
+          "char_end": 7029,
+          "heading": "3.1.1 Interview of locomotive driver",
+          "page": 9,
+          "evidence": "He had ascertained the train's punctuality at home and therefore knew that the train would arrive later than planned in Padborg. The driver therefore waited before leaving home in his car so that his arrival time would coincide with the arrival of"
+        },
+        {
+          "surface": "Padborg",
+          "char_start": 7163,
+          "char_end": 7170,
+          "heading": "3.1.1 Interview of locomotive driver",
+          "page": 9,
+          "evidence": "herefore waited before leaving home in his car so that his arrival time would coincide with the arrival of the train in Padborg. The driver arrived at Padborg Station shortly before the train was due to arrive, and therefore set off on foot to whe"
+        },
+        {
+          "surface": "Padborg",
+          "char_start": 7194,
+          "char_end": 7201,
+          "heading": "3.1.1 Interview of locomotive driver",
+          "page": 9,
+          "evidence": "home in his car so that his arrival time would coincide with the arrival of the train in Padborg. The driver arrived at Padborg Station shortly before the train was due to arrive, and therefore set off on foot to where the rear of the train would"
+        },
+        {
+          "surface": "Padborg Station",
+          "char_start": 7194,
+          "char_end": 7209,
+          "heading": "3.1.1 Interview of locomotive driver",
+          "page": 9,
+          "evidence": "home in his car so that his arrival time would coincide with the arrival of the train in Padborg. The driver arrived at Padborg Station shortly before the train was due to arrive, and therefore set off on foot to where the rear of the train would stop. On"
+        },
+        {
+          "surface": "Padborg",
+          "char_start": 7357,
+          "char_end": 7364,
+          "heading": "3.1.1 Interview of locomotive driver",
+          "page": 9,
+          "evidence": "s due to arrive, and therefore set off on foot to where the rear of the train would stop. On his way, the train entered Padborg Station, and he greeted the arriving driver as the locomotive passed him. Upon reaching the rear of the train, the loco"
+        },
+        {
+          "surface": "Padborg Station",
+          "char_start": 7357,
+          "char_end": 7372,
+          "heading": "3.1.1 Interview of locomotive driver",
+          "page": 9,
+          "evidence": "s due to arrive, and therefore set off on foot to where the rear of the train would stop. On his way, the train entered Padborg Station, and he greeted the arriving driver as the locomotive passed him. Upon reaching the rear of the train, the locomotive d"
+        },
+        {
+          "surface": "Padborg",
+          "char_start": 8030,
+          "char_end": 8037,
+          "heading": "3.1.1 Interview of locomotive driver",
+          "page": 9,
+          "evidence": "as he inspected the train. The driver then prepared the locomotive for use in Denmark, and reported to the Signaller in Padborg that he was ready to depart. The driver departed with train 42702 approximately 1 hour and 40 minutes late. The train r"
+        },
+        {
+          "surface": "Padborg",
+          "char_start": 17591,
+          "char_end": 17598,
+          "heading": "3.4.2 On Train Data Recorder (OTDR)",
+          "page": 22,
+          "evidence": "llowing, times in parentheses have been corrected in relation to Banedanmark's system time. The OTDR shows stopping [in Padborg] at 09.50 (09.48) and restarting at 10.16 (10.14). The OTDR data supplied to AIB does not include data concerning elect"
+        },
+        {
+          "surface": "Padborg",
+          "char_start": 17977,
+          "char_end": 17984,
+          "heading": "3.4.2 On Train Data Recorder (OTDR)",
+          "page": 22,
+          "evidence": "d that, where this was insufficient, braking was supplemented with Indirect Pneumatic (IP) braking. From departure from Padborg and through to the time of the incident at Ejby, the locomotive driver appears to have made three IP brake applications"
+        }
+      ]
+    },
+    {
+      "name": "Lunderskov",
+      "surfaces": [
+        "Lunderskov"
+      ],
+      "category": "station",
+      "relation": "route_point",
+      "relation_detail": "station passed by train 42702",
+      "confidence": 1.0,
+      "mentions": [
+        {
+          "surface": "Lunderskov",
+          "char_start": 4935,
+          "char_end": 4945,
+          "heading": "2.2 Circumstances",
+          "page": 7,
+          "evidence": "led easily. The train's indirect pneumatic (IP) brake was used for the first time since Padborg as the train approached Lunderskov, where 42702 had caught up another freight train. Through to Kolding, 42702 braked on numerous occasions using the IP b"
+        },
+        {
+          "surface": "Lunderskov",
+          "char_start": 8277,
+          "char_end": 8287,
+          "heading": "3.1.1 Interview of locomotive driver",
+          "page": 9,
+          "evidence": "olled easily, taking into account its weight, and the driver did not detect any signs that the brakes were dragging. At Lunderskov, train 42702 caught up a preceding freight train. This freight train was to be processed on track 3 in Kolding, and the"
+        },
+        {
+          "surface": "Lunderskov",
+          "char_start": 8486,
+          "char_end": 8496,
+          "heading": "3.1.1 Interview of locomotive driver",
+          "page": 9,
+          "evidence": "processed on track 3 in Kolding, and the driver had to slow the train on numerous occasions using the IP brake between Lunderskov and Kolding, so as not to catch up with the preceding freight train. Train 42702 was given the 'pass-through' signal on"
+        }
+      ]
+    },
+    {
+      "name": "Kolding",
+      "surfaces": [
+        "Kolding"
+      ],
+      "category": "station",
+      "relation": "route_point",
+      "relation_detail": "station passed by train 42702",
+      "confidence": 1.0,
+      "mentions": [
+        {
+          "surface": "Kolding",
+          "char_start": 5007,
+          "char_end": 5014,
+          "heading": "2.2 Circumstances",
+          "page": 7,
+          "evidence": "irst time since Padborg as the train approached Lunderskov, where 42702 had caught up another freight train. Through to Kolding, 42702 braked on numerous occasions using the IP brake due to the freight train on the line ahead of it. 42702 overtook"
+        },
+        {
+          "surface": "Kolding",
+          "char_start": 5166,
+          "char_end": 5173,
+          "heading": "2.2 Circumstances",
+          "page": 7,
+          "evidence": "ions using the IP brake due to the freight train on the line ahead of it. 42702 overtook the preceding freight train in Kolding, after which the IP brake was not used until the driver initiated emergency braking due to the stop in Ejby. The train'"
+        },
+        {
+          "surface": "Kolding",
+          "char_start": 8391,
+          "char_end": 8398,
+          "heading": "3.1.1 Interview of locomotive driver",
+          "page": 9,
+          "evidence": "g. At Lunderskov, train 42702 caught up a preceding freight train. This freight train was to be processed on track 3 in Kolding, and the driver had to slow the train on numerous occasions using the IP brake between Lunderskov and Kolding, so as no"
+        },
+        {
+          "surface": "Kolding",
+          "char_start": 8501,
+          "char_end": 8508,
+          "heading": "3.1.1 Interview of locomotive driver",
+          "page": 9,
+          "evidence": "rack 3 in Kolding, and the driver had to slow the train on numerous occasions using the IP brake between Lunderskov and Kolding, so as not to catch up with the preceding freight train. Train 42702 was given the 'pass-through' signal on the entry s"
+        },
+        {
+          "surface": "Kolding",
+          "char_start": 8637,
+          "char_end": 8644,
+          "heading": "3.1.1 Interview of locomotive driver",
+          "page": 9,
+          "evidence": "ot to catch up with the preceding freight train. Train 42702 was given the 'pass-through' signal on the entry signal in Kolding, and the line ahead was then clear. The driver was told by the Signalling Centre that he should keep his speed up so th"
+        }
+      ]
+    },
+    {
+      "name": "Rødekro",
+      "surfaces": [
+        "Rødekro"
+      ],
+      "category": "station",
+      "relation": "route_point",
+      "relation_detail": "station passed by train 42702",
+      "confidence": 0.95,
+      "mentions": [
+        {
+          "surface": "Rødekro",
+          "char_start": 18947,
+          "char_end": 18954,
+          "heading": "3.5 Infrastructure conditions",
+          "page": 23,
+          "evidence": "ation has not revealed any circumstances associated with the infrastructure that has had any effect on the incident. In Rødekro, Bred and Glostrup, Banedanmark have installed Wheel and Axle Load Detectors (WALD). These systems had two purposes. Th"
+        },
+        {
+          "surface": "Rødekro",
+          "char_start": 19921,
+          "char_end": 19928,
+          "heading": "3.5 Infrastructure conditions",
+          "page": 24,
+          "evidence": "rded during the days leading up to the incident. Source: Banedanmark. 10.01.2022, Train = 42702. 10.01.2022, Location = Rødekro. 10.01.2022, Axle load (tonnes) = 15.92. 10.01.2022, PDWF (kN) = 97.48. , Train = . , Location = Bred. , Axle load (ton"
+        },
+        {
+          "surface": "Rødekro",
+          "char_start": 20427,
+          "char_end": 20434,
+          "heading": "3.5 Infrastructure conditions",
+          "page": 24,
+          "evidence": "= 118.13. , Train = . , Location = Bred. , Axle load (tonnes) = 19.21. , PDWF (kN) = 147.97. , Train = . , Location = Rødekro. , Axle load (tonnes) = No recordings. , PDWF (kN) = No recordings. 13.01.2022, Train = 42702. 13.01.2022, Location = R"
+        },
+        {
+          "surface": "Rødekro",
+          "char_start": 20553,
+          "char_end": 20560,
+          "heading": "3.5 Infrastructure conditions",
+          "page": 24,
+          "evidence": "o. , Axle load (tonnes) = No recordings. , PDWF (kN) = No recordings. 13.01.2022, Train = 42702. 13.01.2022, Location = Rødekro. 13.01.2022, Axle load (tonnes) = 17.64. 13.01.2022, PDWF (kN) = 131.72 For comparison, it is noted that the mean PDWF"
+        },
+        {
+          "surface": "Rødekro",
+          "char_start": 20713,
+          "char_end": 20720,
+          "heading": "3.5 Infrastructure conditions",
+          "page": 24,
+          "evidence": "= 17.64. 13.01.2022, PDWF (kN) = 131.72 For comparison, it is noted that the mean PDWF for train 42702 on 13.01.2022 at Rødekro was 20.40 kN. AIB is only aware of one vehicle owner which receives wheel quality data from these systems for use in ma"
+        },
+        {
+          "surface": "Rødekro",
+          "char_start": 27915,
+          "char_end": 27922,
+          "heading": "4 ANALYSIS",
+          "page": 27,
+          "evidence": "ent, the wheelset produced results with increasing values for ovality / flat spots when it passed Banedanmark's WALD at Rødekro, Bred and Glostrup. Even though it was not the purpose of the WALD to detect crack propagation in wheels, it is very li"
+        }
+      ]
+    }
+  ]
+}

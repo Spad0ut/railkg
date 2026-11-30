@@ -1,0 +1,1622 @@
+{
+  "doc_id": "IT-5700",
+  "model_version": "gemini-3.7-flash",
+  "entities": [
+    {
+      "name": "Torino Porta Nuova",
+      "surfaces": [
+        "Torino Porta Nuova",
+        "Torino P.N."
+      ],
+      "category": "station",
+      "relation": "route_point",
+      "relation_detail": "origin of train 10027",
+      "confidence": 1.0,
+      "mentions": [
+        {
+          "surface": "Torino Porta Nuova",
+          "char_start": 189,
+          "char_end": 209,
+          "heading": "1.1. Breve descrizione dell'evento",
+          "page": 8,
+          "evidence": "10027 dell'IF Trenitalia S.p.A. (Divisione Trasporto Regionale), partito alle ore 22:30 dalla stazione di Torino Porta Nuova e diretto a Ivrea (arrivo previsto per le ore 23:31), dopo aver effettuato fermata presso la stazione"
+        },
+        {
+          "surface": "Torino P.N.",
+          "char_start": 2616,
+          "char_end": 2627,
+          "heading": "2.1.1.Descrizione degli eventi e del sito dell'incidente, attività dei servizi di soccorso e di emergenza",
+          "page": 11,
+          "evidence": "e un locomotore E464 in spinta, con modulo di condotta ad ' Agente Solo ' e scorta di un Capotreno, parte da Torino P.N. alle ore 22:35 (con circa 5 minuti di ritardo rispetto all'orario programmato) diretto ad Ivrea, con arrivo previsto"
+        }
+      ]
+    },
+    {
+      "name": "Ivrea",
+      "surfaces": [
+        "Ivrea"
+      ],
+      "category": "station",
+      "relation": "route_point",
+      "relation_detail": "destination of train 10027",
+      "confidence": 1.0,
+      "mentions": [
+        {
+          "surface": "Ivrea",
+          "char_start": 226,
+          "char_end": 231,
+          "heading": "1.1. Breve descrizione dell'evento",
+          "page": 8,
+          "evidence": "(Divisione Trasporto Regionale), partito alle ore 22:30 dalla stazione di Torino Porta Nuova e diretto a Ivrea (arrivo previsto per le ore 23:31), dopo aver effettuato fermata presso la stazione di Chivasso, transitav"
+        },
+        {
+          "surface": "Ivrea",
+          "char_start": 2719,
+          "char_end": 2724,
+          "heading": "2.1.1.Descrizione degli eventi e del sito dell'incidente, attività dei servizi di soccorso e di emergenza",
+          "page": 11,
+          "evidence": "otreno, parte da Torino P.N. alle ore 22:35 (con circa 5 minuti di ritardo rispetto all'orario programmato) diretto ad Ivrea, con arrivo previsto alle ore 23:31 ( Figura 1 ). Figura 1 - Linea Chivasso-Prè S. Didier (fonte RFI S.p.A.) Alle ore"
+        },
+        {
+          "surface": "Ivrea",
+          "char_start": 3774,
+          "char_end": 3779,
+          "heading": "2.1.1.Descrizione degli eventi e del sito dell'incidente, attività dei servizi di soccorso e di emergenza",
+          "page": 11,
+          "evidence": "adale. Figura 2 - Scheda treno 10027 (fonte Trenitalia S.p.A.) Figura 3 - Stralcio da Schema Planimetrico SCMT Chivasso-Ivrea (fonte RFI S.p.A.) Ai fini della ricostruzione dell'evento, utili informazioni sono state desunte dalla regis"
+        },
+        {
+          "surface": "Ivrea",
+          "char_start": 9786,
+          "char_end": 9791,
+          "heading": "2.2.3. Infrastruttura e sistema di segnalamento",
+          "page": 20,
+          "evidence": "2.3. Infrastruttura e sistema di segnalamento L'evento è avvenuto in prossimità del PL km 12+413 della linea Chivasso - Ivrea Aosta, nella tratta compresa tra le stazioni di Rodallo e Caluso. La linea Chivasso - Aosta è a semplice binari"
+        },
+        {
+          "surface": "Ivrea",
+          "char_start": 10550,
+          "char_end": 10555,
+          "heading": "2.2.4. Infrastruttura stradale",
+          "page": 27,
+          "evidence": "i di Caluso, Candia Canavese, Mercenasco, Strambino e Romano Canavese, interseca l'autostrada A4/A5 (diramazione Ivrea-Santhià) e arriva poi ad Ivrea. Le Norme funzionali e geometriche per la costruzione delle strade attualmente"
+        },
+        {
+          "surface": "Ivrea",
+          "char_start": 10581,
+          "char_end": 10586,
+          "heading": "2.2.4. Infrastruttura stradale",
+          "page": 27,
+          "evidence": "e, Mercenasco, Strambino e Romano Canavese, interseca l'autostrada A4/A5 (diramazione Ivrea-Santhià) e arriva poi ad Ivrea. Le Norme funzionali e geometriche per la costruzione delle strade attualmente in vigore (approvate dal D.M."
+        },
+        {
+          "surface": "Ivrea",
+          "char_start": 24000,
+          "char_end": 24005,
+          "heading": "3.5.2. Scambio di messaggi verbali in relazione all'evento",
+          "page": 79,
+          "evidence": "localizzata presso la sala CCC di Torino): ore 22:33 (CVR 1250/2656): l'AM in servizio presso la stazione di Ivrea richiede al DCO una interruzione tecnica (con occupazione del CbB) per effettuare lavori di manutenzione s"
+        },
+        {
+          "surface": "Ivrea",
+          "char_start": 24563,
+          "char_end": 24568,
+          "heading": "3.5.2. Scambio di messaggi verbali in relazione all'evento",
+          "page": 79,
+          "evidence": "treno 10027 in tratta e che cercherà di contattarlo. ore 23:19 (CVR 1484/2892): l'AM in servizio presso la stazione di Ivrea comunica al DCO il nulla osta alla ripresa della circolazione ambito stazione binario 1. Il DCO informa l'AM di avere t"
+        },
+        {
+          "surface": "Ivrea",
+          "char_start": 25218,
+          "char_end": 25223,
+          "heading": "3.5.2. Scambio di messaggi verbali in relazione all'evento",
+          "page": 80,
+          "evidence": "e la sezione di blocco tra Caluso e Rodallo occupata. ore 23:40 (CVR 1618/3028): l'AM in servizio presso la stazione di Ivrea chiede al DCO un aggiornamento sulla situazione nella tratta tra Caluso e Aosta. Il DCO informa che dovrebbe essere svi"
+        },
+        {
+          "surface": "Ivrea",
+          "char_start": 25997,
+          "char_end": 26002,
+          "heading": "3.5.2. Scambio di messaggi verbali in relazione all'evento",
+          "page": 80,
+          "evidence": "amion e poi sia sviato. ore 23:49 (CVR 3094): il DCO dà conferma all'AM in servizio presso la stazione di Ivrea dell'incidente avvenuto al PLA di Caluso, informando della presenza di feriti e dell'intervento del 118. or"
+        },
+        {
+          "surface": "Ivrea",
+          "char_start": 26768,
+          "char_end": 26773,
+          "heading": "3.5.2. Scambio di messaggi verbali in relazione all'evento",
+          "page": 80,
+          "evidence": "del PL erano state ritrovate a terra. ore 01:24 (CVR 3609): il DCO richiede all'AM in servizio presso la stazione di Ivrea il fonogramma di interruzione della circolazione dalle ore 23:30 fino a nuovo avviso sulla tratta Rodallo-Caluso, causa"
+        },
+        {
+          "surface": "Ivrea",
+          "char_start": 27263,
+          "char_end": 27268,
+          "heading": "3.5.2. Scambio di messaggi verbali in relazione all'evento",
+          "page": 80,
+          "evidence": "nti al treno 4046. ore 03:07 (CVR 2518): il DCO comunica al DM di Aosta la soppressione del treno 4047 da Ivrea ad Aosta. ore 04:54 (CVR 4360): il DCO comunica al DM di Aosta la soppressione per il giorno 24.05.2018 dei seguenti tr"
+        },
+        {
+          "surface": "Ivrea",
+          "char_start": 27417,
+          "char_end": 27422,
+          "heading": "3.5.2. Scambio di messaggi verbali in relazione all'evento",
+          "page": 80,
+          "evidence": "0): il DCO comunica al DM di Aosta la soppressione per il giorno 24.05.2018 dei seguenti treni: 4002 e 4004 da Aosta ad Ivrea, 4001 e 4003 da Ivrea ad Aosta. ## 3.5.3. Provvedimenti adottati a tutela e salvaguardia del sito dell'evento L'area i"
+        },
+        {
+          "surface": "Ivrea",
+          "char_start": 27439,
+          "char_end": 27444,
+          "heading": "3.5.2. Scambio di messaggi verbali in relazione all'evento",
+          "page": 80,
+          "evidence": "DM di Aosta la soppressione per il giorno 24.05.2018 dei seguenti treni: 4002 e 4004 da Aosta ad Ivrea, 4001 e 4003 da Ivrea ad Aosta. ## 3.5.3. Provvedimenti adottati a tutela e salvaguardia del sito dell'evento L'area in cui è avvenuto l'inc"
+        },
+        {
+          "surface": "Ivrea",
+          "char_start": 28387,
+          "char_end": 28392,
+          "heading": "3.5.3. Provvedimenti adottati a tutela e salvaguardia del sito dell'evento",
+          "page": 81,
+          "evidence": "tradale coinvolti nell'incidente sono stati posti sotto sequestro dalla Procura della Repubblica presso il Tribunale di Ivrea. ## ore 23:25 circa: La SOR veniva informata che il treno era sviato, a causa di un urto con un ostacolo al PL km 12+4"
+        }
+      ]
+    },
+    {
+      "name": "Chivasso",
+      "surfaces": [
+        "Chivasso"
+      ],
+      "category": "station",
+      "relation": "route_point",
+      "relation_detail": "scheduled stop of train 10027",
+      "confidence": 1.0,
+      "mentions": [
+        {
+          "surface": "Chivasso",
+          "char_start": 332,
+          "char_end": 340,
+          "heading": "1.1. Breve descrizione dell'evento",
+          "page": 8,
+          "evidence": "diretto a Ivrea (arrivo previsto per le ore 23:31), dopo aver effettuato fermata presso la stazione di Chivasso, transitava in orario (ore 23:16) nella stazione di Rodallo con i segnali disposti a via libera e con il regolare funzi"
+        },
+        {
+          "surface": "Chivasso",
+          "char_start": 2793,
+          "char_end": 2801,
+          "heading": "2.1.1.Descrizione degli eventi e del sito dell'incidente, attività dei servizi di soccorso e di emergenza",
+          "page": 11,
+          "evidence": "rispetto all'orario programmato) diretto ad Ivrea, con arrivo previsto alle ore 23:31 ( Figura 1 ). Figura 1 - Linea Chivasso-Prè S. Didier (fonte RFI S.p.A.) Alle ore 22:53 il treno 10027 giunge nella stazione di Chivasso, ripartendo alle ore 2"
+        },
+        {
+          "surface": "Chivasso",
+          "char_start": 2890,
+          "char_end": 2898,
+          "heading": "2.1.1.Descrizione degli eventi e del sito dell'incidente, attività dei servizi di soccorso e di emergenza",
+          "page": 11,
+          "evidence": "1 ). Figura 1 - Linea Chivasso-Prè S. Didier (fonte RFI S.p.A.) Alle ore 22:53 il treno 10027 giunge nella stazione di Chivasso, ripartendo alle ore 23:10, con circa 5 minuti di ritardo rispetto all'orario programmato ( Figura 2 ). Alle ore 23:1"
+        },
+        {
+          "surface": "Chivasso",
+          "char_start": 3765,
+          "char_end": 3773,
+          "heading": "2.1.1.Descrizione degli eventi e del sito dell'incidente, attività dei servizi di soccorso e di emergenza",
+          "page": 11,
+          "evidence": "icolo stradale. Figura 2 - Scheda treno 10027 (fonte Trenitalia S.p.A.) Figura 3 - Stralcio da Schema Planimetrico SCMT Chivasso-Ivrea (fonte RFI S.p.A.) Ai fini della ricostruzione dell'evento, utili informazioni sono state desunte dalla"
+        },
+        {
+          "surface": "Chivasso",
+          "char_start": 9775,
+          "char_end": 9783,
+          "heading": "2.2.3. Infrastruttura e sistema di segnalamento",
+          "page": 20,
+          "evidence": "21. ## 2.2.3. Infrastruttura e sistema di segnalamento L'evento è avvenuto in prossimità del PL km 12+413 della linea Chivasso - Ivrea Aosta, nella tratta compresa tra le stazioni di Rodallo e Caluso. La linea Chivasso - Aosta è a semplice"
+        },
+        {
+          "surface": "Chivasso",
+          "char_start": 9869,
+          "char_end": 9877,
+          "heading": "2.2.3. Infrastruttura e sistema di segnalamento",
+          "page": 20,
+          "evidence": "PL km 12+413 della linea Chivasso - Ivrea Aosta, nella tratta compresa tra le stazioni di Rodallo e Caluso. La linea Chivasso - Aosta è a semplice binario esercita con Dirigente Centrale Operativo (sede a Torino Lingotto). ## 2.2.4. I"
+        },
+        {
+          "surface": "Chivasso",
+          "char_start": 10271,
+          "char_end": 10279,
+          "heading": "2.2.4. Infrastruttura stradale",
+          "page": 27,
+          "evidence": "ice della Strada: strade ad unica carreggiata con almeno una corsia per senso di marcia e banchine ) che inizia a Chivasso, dalla ex strada statale n. 11 Padana Superiore, e si dirige verso nord su un tracciato pianeggiante e re"
+        },
+        {
+          "surface": "Chivasso",
+          "char_start": 12300,
+          "char_end": 12308,
+          "heading": "2.2.4. Infrastruttura stradale",
+          "page": 27,
+          "evidence": "omaticamente dall'impianto del P.L. '). Figura 15 - Strada statale SS 26 in corrispondenza del PLA Km 12+413, direzione Chivasso Caluso (fonte Relazione Informativa RFI S.p.A. ) Figura 16 - Strada statale SS 26 in corrispondenza PLA Km 12+413, dire"
+        },
+        {
+          "surface": "Chivasso",
+          "char_start": 12434,
+          "char_end": 12442,
+          "heading": "2.2.4. Infrastruttura stradale",
+          "page": 27,
+          "evidence": "o (fonte Relazione Informativa RFI S.p.A. ) Figura 16 - Strada statale SS 26 in corrispondenza PLA Km 12+413, direzione Chivasso-Caluso (fonte Digifema - sopralluogo in data 07.08.2018) ## 2.2.8. Attivazione del piano di emergenza ferroviaria Alle"
+        },
+        {
+          "surface": "Chivasso",
+          "char_start": 13899,
+          "char_end": 13907,
+          "heading": "2.2.8. Attivazione del piano di emergenza ferroviaria",
+          "page": 31,
+          "evidence": "azione e dopo un confronto con i tecnici di RFI e dei VVFF, si decide di far rientrare il carro soccorso (fermo a Chivasso) in IMC TO, in quanto non è possibile il recupero dei rotabili anche perché l'Autorità Giudiziaria, nel fr"
+        },
+        {
+          "surface": "Chivasso",
+          "char_start": 14952,
+          "char_end": 14960,
+          "heading": "2.2.8. Attivazione del piano di emergenza ferroviaria",
+          "page": 31,
+          "evidence": "posto sotto sequestro dalla Polizia Ferroviaria su richiesta dell'Autorità Giudiziaria, veniva custodito da RFI a Chivasso. Il locomotore e le due vetture integre venivano portate a Chivasso trainate da un locomotore D445, mentre"
+        },
+        {
+          "surface": "Chivasso",
+          "char_start": 15030,
+          "char_end": 15038,
+          "heading": "2.2.8. Attivazione del piano di emergenza ferroviaria",
+          "page": 31,
+          "evidence": "tà Giudiziaria, veniva custodito da RFI a Chivasso. Il locomotore e le due vetture integre venivano portate a Chivasso trainate da un locomotore D445, mentre le vetture sviate venivano trasportate sul luogo della custodia attraverso tr"
+        },
+        {
+          "surface": "Chivasso",
+          "char_start": 23864,
+          "char_end": 23872,
+          "heading": "3.5.2. Scambio di messaggi verbali in relazione all'evento",
+          "page": 79,
+          "evidence": "ontenuto delle Comunicazioni Verbali Registrate (CVR) della postazione del Dirigente Centrale Operativo DCO della linea Chivasso-Aosta (localizzata presso la sala CCC di Torino): ore 22:33 (CVR 1250/2656): l'AM in servizio presso la stazio"
+        },
+        {
+          "surface": "Chivasso",
+          "char_start": 24768,
+          "char_end": 24776,
+          "heading": "3.5.2. Scambio di messaggi verbali in relazione all'evento",
+          "page": 79,
+          "evidence": "inario 1. Il DCO informa l'AM di avere tutta la linea da Caluso ad Aosta disconnessa (sono visibili solo le stazioni di Chivasso, Montanaro e Rodallo) e di non sapere dove sia localizzato il treno 10027. ore 23:33 (CVR 1581): il DCO informa"
+        },
+        {
+          "surface": "Chivasso",
+          "char_start": 28871,
+          "char_end": 28879,
+          "heading": "Causa indiretta 2",
+          "page": 91,
+          "evidence": "seggeri. ## Causa indiretta 2 Mancata applicazione di quanto previsto nella 'Istruzione per l'Esercizio Linea Chivasso - Aosta Impianto di protezione automatica al P.L. km 12+413' del novembre 1963 e nella Circolare normativa R"
+        },
+        {
+          "surface": "Chivasso",
+          "char_start": 29068,
+          "char_end": 29076,
+          "heading": "Causa indiretta 2",
+          "page": 91,
+          "evidence": "3' del novembre 1963 e nella Circolare normativa RFI R/9703207/P del 08.10.1997. La ' Istruzione per l'Esercizio Linea Chivasso - Aosta Impianto di protezione automatica al P.L. km 12+413 ' al paragrafo 4.4 ' Transito veicoli stradali con"
+        },
+        {
+          "surface": "Chivasso",
+          "char_start": 46216,
+          "char_end": 46224,
+          "heading": "3.7.5.1 Collisione tra treno merci n. 40252 e un autoarticolato in data 03.08.2018",
+          "page": 117,
+          "evidence": "a durante la presente inchiesta riguardante il grave incidente del 23.05.2018 sulla tratta Rodallo - Caluso della linea Chivasso - Aosta, si è verificato un episodio analogo, in data 03.08.2018: il treno Merci n. 40252 della SBB Cargo"
+        }
+      ]
+    },
+    {
+      "name": "Rodallo",
+      "surfaces": [
+        "Rodallo"
+      ],
+      "category": "station",
+      "relation": "section_endpoint",
+      "relation_detail": "section endpoint",
+      "confidence": 1.0,
+      "mentions": [
+        {
+          "surface": "Rodallo",
+          "char_start": 393,
+          "char_end": 400,
+          "heading": "1.1. Breve descrizione dell'evento",
+          "page": 8,
+          "evidence": "dopo aver effettuato fermata presso la stazione di Chivasso, transitava in orario (ore 23:16) nella stazione di Rodallo con i segnali disposti a via libera e con il regolare funzionamento degli impianti di segnalamento. Il treno impegnava"
+        },
+        {
+          "surface": "Rodallo",
+          "char_start": 556,
+          "char_end": 563,
+          "heading": "1.1. Breve descrizione dell'evento",
+          "page": 8,
+          "evidence": "e con il regolare funzionamento degli impianti di segnalamento. Il treno impegnava quindi la tratta tra le stazioni di Rodallo e Caluso e, proseguendo la sua corsa, transitava (alla progressiva km 11+065) sui pedali di comando Pc1a-Pc1b lato Ro"
+        },
+        {
+          "surface": "Rodallo",
+          "char_start": 681,
+          "char_end": 688,
+          "heading": "1.1. Breve descrizione dell'evento",
+          "page": 8,
+          "evidence": "lo e Caluso e, proseguendo la sua corsa, transitava (alla progressiva km 11+065) sui pedali di comando Pc1a-Pc1b lato Rodallo, attivando la chiusura del PLA (passaggio a livello automatico) km 12+413. Alle ore 23:17 circa il treno, giunto in cor"
+        },
+        {
+          "surface": "Rodallo",
+          "char_start": 3098,
+          "char_end": 3105,
+          "heading": "2.1.1.Descrizione degli eventi e del sito dell'incidente, attività dei servizi di soccorso e di emergenza",
+          "page": 11,
+          "evidence": "rogrammato ( Figura 2 ). Alle ore 23:16 il treno transita, in orario, dalla Località di Servizio (LdS) di Rodallo (velocità max ammessa pari a 125 km/h) e avrebbe dovuto percorrere la tratta compresa tra Rodallo e Caluso in circa 2 m"
+        },
+        {
+          "surface": "Rodallo",
+          "char_start": 3196,
+          "char_end": 3203,
+          "heading": "2.1.1.Descrizione degli eventi e del sito dell'incidente, attività dei servizi di soccorso e di emergenza",
+          "page": 11,
+          "evidence": "Servizio (LdS) di Rodallo (velocità max ammessa pari a 125 km/h) e avrebbe dovuto percorrere la tratta compresa tra Rodallo e Caluso in circa 2 minuti. Il treno, dopo il transito presso la stazione di Rodallo ad una velocità di c"
+        },
+        {
+          "surface": "Rodallo",
+          "char_start": 3290,
+          "char_end": 3297,
+          "heading": "2.1.1.Descrizione degli eventi e del sito dell'incidente, attività dei servizi di soccorso e di emergenza",
+          "page": 11,
+          "evidence": "re la tratta compresa tra Rodallo e Caluso in circa 2 minuti. Il treno, dopo il transito presso la stazione di Rodallo ad una velocità di circa 120 km/h, ha iniziato alle ore 23:16:25 una frenatura elettrica, probabilmente per adegu"
+        },
+        {
+          "surface": "Rodallo",
+          "char_start": 7513,
+          "char_end": 7520,
+          "heading": "2.1.1.Descrizione degli eventi e del sito dell'incidente, attività dei servizi di soccorso e di emergenza",
+          "page": 17,
+          "evidence": "la Operativa Regionale) Piemonte che il treno 10027 risultava fermo in prossimità del PL km 12+413 tra le località di Rodallo e Caluso, e che di questa anormalità non si conoscevano le cause. Alle 23:25 circa la SOR veniva informata che il treno"
+        },
+        {
+          "surface": "Rodallo",
+          "char_start": 9840,
+          "char_end": 9847,
+          "heading": "2.2.3. Infrastruttura e sistema di segnalamento",
+          "page": 20,
+          "evidence": "è avvenuto in prossimità del PL km 12+413 della linea Chivasso - Ivrea Aosta, nella tratta compresa tra le stazioni di Rodallo e Caluso. La linea Chivasso - Aosta è a semplice binario esercita con Dirigente Centrale Operativo (sede a"
+        },
+        {
+          "surface": "Rodallo",
+          "char_start": 13009,
+          "char_end": 13016,
+          "heading": "2.2.8. Attivazione del piano di emergenza ferroviaria",
+          "page": 31,
+          "evidence": "Sala Operativa Regionale) Piemonte che il treno 10027 risulta fermo in prossimità del PL km 12+413 tra le località di Rodallo e Caluso, e che di questa anormalità non si conoscono le cause. Subito dopo gli operatori della SOR tentano di mettersi"
+        },
+        {
+          "surface": "Rodallo",
+          "char_start": 24790,
+          "char_end": 24797,
+          "heading": "3.5.2. Scambio di messaggi verbali in relazione all'evento",
+          "page": 79,
+          "evidence": "ma l'AM di avere tutta la linea da Caluso ad Aosta disconnessa (sono visibili solo le stazioni di Chivasso, Montanaro e Rodallo) e di non sapere dove sia localizzato il treno 10027. ore 23:33 (CVR 1581): il DCO informa il DM di Aosta ch"
+        },
+        {
+          "surface": "Rodallo",
+          "char_start": 25134,
+          "char_end": 25141,
+          "heading": "3.5.2. Scambio di messaggi verbali in relazione all'evento",
+          "page": 80,
+          "evidence": "sconnessa, forse a causa di un investimento o uno svio. Il DCO dice inoltre di vedere la sezione di blocco tra Caluso e Rodallo occupata. ore 23:40 (CVR 1618/3028): l'AM in servizio presso la stazione di Ivrea chiede al DCO un aggiornamento sulla"
+        },
+        {
+          "surface": "Rodallo",
+          "char_start": 25726,
+          "char_end": 25733,
+          "heading": "3.5.2. Scambio di messaggi verbali in relazione all'evento",
+          "page": 80,
+          "evidence": "avere visto tutte le stazioni da Caluso ad Aosta che si disconnettevano. Inoltre la sezione di blocco tra Caluso e Rodallo risultava occupata. Il DCO dice di non aver avuto, prima del passaggio del treno, nessun tipo di allarme: sembra che il"
+        },
+        {
+          "surface": "Rodallo",
+          "char_start": 26872,
+          "char_end": 26879,
+          "heading": "3.5.2. Scambio di messaggi verbali in relazione all'evento",
+          "page": 80,
+          "evidence": "la stazione di Ivrea il fonogramma di interruzione della circolazione dalle ore 23:30 fino a nuovo avviso sulla tratta Rodallo-Caluso, causa svio treno 10027 avvenuto al PLA di Caluso. Inoltre viene annullata la prevista interruzione programmata"
+        },
+        {
+          "surface": "Rodallo",
+          "char_start": 46187,
+          "char_end": 46194,
+          "heading": "3.7.5.1 Collisione tra treno merci n. 40252 e un autoarticolato in data 03.08.2018",
+          "page": 117,
+          "evidence": "so dell'istruttoria effettuata durante la presente inchiesta riguardante il grave incidente del 23.05.2018 sulla tratta Rodallo - Caluso della linea Chivasso - Aosta, si è verificato un episodio analogo, in data 03.08.2018: il treno Merci"
+        },
+        {
+          "surface": "Rodallo",
+          "char_start": 61343,
+          "char_end": 61350,
+          "heading": "3.7.6 Incidenti, inconvenienti e tallonamenti in alcuni passaggi a livello presenti sulla tratta Bojano-Guardiaregia della linea ferroviaria Venafro - Termoli (Molise)",
+          "page": 133,
+          "evidence": "te significativo. 16/12/2016, PL km = 16+516. 16/12/2016, Tipologia PL = PL a barriere complete. 23/05/2018, Località = Rodallo - Caluso. 23/05/2018, DTP = Torino. 23/05/2018, Descrizione = Treno 10027 urtava contro un TIR con trasporto eccezional"
+        }
+      ]
+    },
+    {
+      "name": "Caluso",
+      "surfaces": [
+        "Caluso"
+      ],
+      "category": "station",
+      "relation": "section_endpoint",
+      "relation_detail": "section endpoint",
+      "confidence": 1.0,
+      "mentions": [
+        {
+          "surface": "Caluso",
+          "char_start": 566,
+          "char_end": 572,
+          "heading": "1.1. Breve descrizione dell'evento",
+          "page": 8,
+          "evidence": "regolare funzionamento degli impianti di segnalamento. Il treno impegnava quindi la tratta tra le stazioni di Rodallo e Caluso e, proseguendo la sua corsa, transitava (alla progressiva km 11+065) sui pedali di comando Pc1a-Pc1b lato Rodallo, at"
+        },
+        {
+          "surface": "Caluso",
+          "char_start": 3206,
+          "char_end": 3212,
+          "heading": "2.1.1.Descrizione degli eventi e del sito dell'incidente, attività dei servizi di soccorso e di emergenza",
+          "page": 11,
+          "evidence": "(LdS) di Rodallo (velocità max ammessa pari a 125 km/h) e avrebbe dovuto percorrere la tratta compresa tra Rodallo e Caluso in circa 2 minuti. Il treno, dopo il transito presso la stazione di Rodallo ad una velocità di circa 120"
+        },
+        {
+          "surface": "Caluso",
+          "char_start": 3476,
+          "char_end": 3482,
+          "heading": "2.1.1.Descrizione degli eventi e del sito dell'incidente, attività dei servizi di soccorso e di emergenza",
+          "page": 11,
+          "evidence": "ore 23:16:25 una frenatura elettrica, probabilmente per adeguare la velocità alla variazione prevista nella stazione di Caluso (da 125 a 80 km/h). Alle ore 23:16:31 (orario in cui è stata registrata l'apertura dell'Interruttore Extrarapido IR), è"
+        },
+        {
+          "surface": "Caluso",
+          "char_start": 4233,
+          "char_end": 4239,
+          "heading": "2.1.1.Descrizione degli eventi e del sito dell'incidente, attività dei servizi di soccorso e di emergenza",
+          "page": 14,
+          "evidence": "ente il carico eccezionale, posizionato sulla corsia di sinistra della strada statale n. 26 in direzione Caluso e ingombrante la linea ferroviaria. Sono altresì visibili due autoveicoli della scorta, fermi sulle due corsie della"
+        },
+        {
+          "surface": "Caluso",
+          "char_start": 7523,
+          "char_end": 7529,
+          "heading": "2.1.1.Descrizione degli eventi e del sito dell'incidente, attività dei servizi di soccorso e di emergenza",
+          "page": 17,
+          "evidence": "iva Regionale) Piemonte che il treno 10027 risultava fermo in prossimità del PL km 12+413 tra le località di Rodallo e Caluso, e che di questa anormalità non si conoscevano le cause. Alle 23:25 circa la SOR veniva informata che il treno era svia"
+        },
+        {
+          "surface": "Caluso",
+          "char_start": 9850,
+          "char_end": 9856,
+          "heading": "2.2.3. Infrastruttura e sistema di segnalamento",
+          "page": 20,
+          "evidence": "o in prossimità del PL km 12+413 della linea Chivasso - Ivrea Aosta, nella tratta compresa tra le stazioni di Rodallo e Caluso. La linea Chivasso - Aosta è a semplice binario esercita con Dirigente Centrale Operativo (sede a Torino Li"
+        },
+        {
+          "surface": "Caluso",
+          "char_start": 10437,
+          "char_end": 10443,
+          "heading": "2.2.4. Infrastruttura stradale",
+          "page": 27,
+          "evidence": "ana Superiore, e si dirige verso nord su un tracciato pianeggiante e rettilineo; attraversa i comuni di Caluso, Candia Canavese, Mercenasco, Strambino e Romano Canavese, interseca l'autostrada A4/A5 (diramazione Ivrea-Santhià"
+        },
+        {
+          "surface": "Caluso",
+          "char_start": 11929,
+          "char_end": 11935,
+          "heading": "2.2.4. Infrastruttura stradale",
+          "page": 27,
+          "evidence": "pianto lampeggiante ottico/acustico e semibarriera per corsia di marcia. Sulle testate esterne dello spartitraffico di Caluso sono installati dei pannelli catarifrangenti (le ' Istruzioni per l'Esercizio del PL km 12+413 ' prevedono, al"
+        },
+        {
+          "surface": "Caluso",
+          "char_start": 12309,
+          "char_end": 12315,
+          "heading": "2.2.4. Infrastruttura stradale",
+          "page": 27,
+          "evidence": "nte dall'impianto del P.L. '). Figura 15 - Strada statale SS 26 in corrispondenza del PLA Km 12+413, direzione Chivasso Caluso (fonte Relazione Informativa RFI S.p.A. ) Figura 16 - Strada statale SS 26 in corrispondenza PLA Km 12+413, direzione C"
+        },
+        {
+          "surface": "Caluso",
+          "char_start": 12443,
+          "char_end": 12449,
+          "heading": "2.2.4. Infrastruttura stradale",
+          "page": 27,
+          "evidence": "Relazione Informativa RFI S.p.A. ) Figura 16 - Strada statale SS 26 in corrispondenza PLA Km 12+413, direzione Chivasso-Caluso (fonte Digifema - sopralluogo in data 07.08.2018) ## 2.2.8. Attivazione del piano di emergenza ferroviaria Alle ore 23"
+        },
+        {
+          "surface": "Caluso",
+          "char_start": 13019,
+          "char_end": 13025,
+          "heading": "2.2.8. Attivazione del piano di emergenza ferroviaria",
+          "page": 31,
+          "evidence": "ativa Regionale) Piemonte che il treno 10027 risulta fermo in prossimità del PL km 12+413 tra le località di Rodallo e Caluso, e che di questa anormalità non si conoscono le cause. Subito dopo gli operatori della SOR tentano di mettersi in conta"
+        },
+        {
+          "surface": "Caluso",
+          "char_start": 24705,
+          "char_end": 24711,
+          "heading": "3.5.2. Scambio di messaggi verbali in relazione all'evento",
+          "page": 79,
+          "evidence": "il nulla osta alla ripresa della circolazione ambito stazione binario 1. Il DCO informa l'AM di avere tutta la linea da Caluso ad Aosta disconnessa (sono visibili solo le stazioni di Chivasso, Montanaro e Rodallo) e di non sapere dove sia localiz"
+        },
+        {
+          "surface": "Caluso",
+          "char_start": 24996,
+          "char_end": 25002,
+          "heading": "3.5.2. Scambio di messaggi verbali in relazione all'evento",
+          "page": 80,
+          "evidence": "il DCO informa il DM di Aosta che deve essere successo qualcosa al treno 10027 e di avere tutta la linea da Caluso ad Aosta disconnessa, forse a causa di un investimento o uno svio. Il DCO dice inoltre di vedere la sezione di blocco t"
+        },
+        {
+          "surface": "Caluso",
+          "char_start": 25125,
+          "char_end": 25131,
+          "heading": "3.5.2. Scambio di messaggi verbali in relazione all'evento",
+          "page": 80,
+          "evidence": "Aosta disconnessa, forse a causa di un investimento o uno svio. Il DCO dice inoltre di vedere la sezione di blocco tra Caluso e Rodallo occupata. ore 23:40 (CVR 1618/3028): l'AM in servizio presso la stazione di Ivrea chiede al DCO un aggiorname"
+        },
+        {
+          "surface": "Caluso",
+          "char_start": 25289,
+          "char_end": 25295,
+          "heading": "3.5.2. Scambio di messaggi verbali in relazione all'evento",
+          "page": 80,
+          "evidence": "18/3028): l'AM in servizio presso la stazione di Ivrea chiede al DCO un aggiornamento sulla situazione nella tratta tra Caluso e Aosta. Il DCO informa che dovrebbe essere sviato il treno, probabilmente al PLA di Caluso a causa di un veicolo trans"
+        },
+        {
+          "surface": "Caluso",
+          "char_start": 25381,
+          "char_end": 25387,
+          "heading": "3.5.2. Scambio di messaggi verbali in relazione all'evento",
+          "page": 80,
+          "evidence": "situazione nella tratta tra Caluso e Aosta. Il DCO informa che dovrebbe essere sviato il treno, probabilmente al PLA di Caluso a causa di un veicolo transitato con le barriere chiuse. ore 23:46 (CVR 1665): il DCO informa l'AM IS di aver"
+        },
+        {
+          "surface": "Caluso",
+          "char_start": 25644,
+          "char_end": 25650,
+          "heading": "3.5.2. Scambio di messaggi verbali in relazione all'evento",
+          "page": 80,
+          "evidence": "le 23:18, un 'colpo, come una scarica elettrica' nell'automatico e di avere visto tutte le stazioni da Caluso ad Aosta che si disconnettevano. Inoltre la sezione di blocco tra Caluso e Rodallo risultava occupata. Il DCO dice di n"
+        },
+        {
+          "surface": "Caluso",
+          "char_start": 25717,
+          "char_end": 25723,
+          "heading": "3.5.2. Scambio di messaggi verbali in relazione all'evento",
+          "page": 80,
+          "evidence": "e di avere visto tutte le stazioni da Caluso ad Aosta che si disconnettevano. Inoltre la sezione di blocco tra Caluso e Rodallo risultava occupata. Il DCO dice di non aver avuto, prima del passaggio del treno, nessun tipo di allarme: sem"
+        },
+        {
+          "surface": "Caluso",
+          "char_start": 26043,
+          "char_end": 26049,
+          "heading": "3.5.2. Scambio di messaggi verbali in relazione all'evento",
+          "page": 80,
+          "evidence": "): il DCO dà conferma all'AM in servizio presso la stazione di Ivrea dell'incidente avvenuto al PLA di Caluso, informando della presenza di feriti e dell'intervento del 118. ore 23:50 (CVR 3097): il DCO dà conferma all'AM I"
+        },
+        {
+          "surface": "Caluso",
+          "char_start": 26205,
+          "char_end": 26211,
+          "heading": "3.5.2. Scambio di messaggi verbali in relazione all'evento",
+          "page": 80,
+          "evidence": "feriti e dell'intervento del 118. ore 23:50 (CVR 3097): il DCO dà conferma all'AM IS dell'incidente avvenuto al PLA di Caluso, informando dello svio del treno 10027 e della presenza di feriti, e ribadisce che gli impianti erano funzionanti e c"
+        },
+        {
+          "surface": "Caluso",
+          "char_start": 26880,
+          "char_end": 26886,
+          "heading": "3.5.2. Scambio di messaggi verbali in relazione all'evento",
+          "page": 80,
+          "evidence": "ione di Ivrea il fonogramma di interruzione della circolazione dalle ore 23:30 fino a nuovo avviso sulla tratta Rodallo-Caluso, causa svio treno 10027 avvenuto al PLA di Caluso. Inoltre viene annullata la prevista interruzione programmata sulla m"
+        },
+        {
+          "surface": "Caluso",
+          "char_start": 26930,
+          "char_end": 26936,
+          "heading": "3.5.2. Scambio di messaggi verbali in relazione all'evento",
+          "page": 80,
+          "evidence": "circolazione dalle ore 23:30 fino a nuovo avviso sulla tratta Rodallo-Caluso, causa svio treno 10027 avvenuto al PLA di Caluso. Inoltre viene annullata la prevista interruzione programmata sulla medesima linea. ore 02:16 (CVR 2388): il DCO richie"
+        },
+        {
+          "surface": "Caluso",
+          "char_start": 29516,
+          "char_end": 29522,
+          "heading": "Causa indiretta 2",
+          "page": 91,
+          "evidence": "0 Codice della strada), che abbiano di conseguenza bassi valori di velocità e di accelerazione. In particolare il DM di Caluso deve essere tempestivamente avvisato dall'Ente interessato a mezzo di un proprio rappresentante. Il DM prende accordi c"
+        },
+        {
+          "surface": "Caluso",
+          "char_start": 30021,
+          "char_end": 30027,
+          "heading": "Causa indiretta 2",
+          "page": 91,
+          "evidence": "fermato il veicolo eccezionale prima che impegni l'attraversamento, chiederà verbalmente benestare al DM di Caluso il quale, assunte le necessarie informazioni sulla circolazione dei treni nella tratta, autorizzerà il passaggio del"
+        },
+        {
+          "surface": "Caluso",
+          "char_start": 30253,
+          "char_end": 30259,
+          "heading": "Causa indiretta 2",
+          "page": 91,
+          "evidence": "passaggio del trasporto eccezionale con fonogramma. Avvenuto il passaggio, l'agente del P.L. ne darà conferma al DM di Caluso sempre mediante fonogramma. La successiva Circolare Normativa RFI R/9703207/P del 08.10.1997 , avente ad oggetto il ' T"
+        },
+        {
+          "surface": "Caluso",
+          "char_start": 46197,
+          "char_end": 46203,
+          "heading": "3.7.5.1 Collisione tra treno merci n. 40252 e un autoarticolato in data 03.08.2018",
+          "page": 117,
+          "evidence": "truttoria effettuata durante la presente inchiesta riguardante il grave incidente del 23.05.2018 sulla tratta Rodallo - Caluso della linea Chivasso - Aosta, si è verificato un episodio analogo, in data 03.08.2018: il treno Merci n. 402"
+        },
+        {
+          "surface": "Caluso",
+          "char_start": 56485,
+          "char_end": 56491,
+          "heading": "3.7.6 Incidenti, inconvenienti e tallonamenti in alcuni passaggi a livello presenti sulla tratta Bojano-Guardiaregia della linea ferroviaria Venafro - Termoli (Molise)",
+          "page": 132,
+          "evidence": "richiesta dell'ANSF, ha fornito un censimento di tutti gli eventi caratterizzati da dinamiche similari all'incidente di Caluso del 23.05.2018 e a quello di Ternate del 03.08.2018. In particolare RFI S.p.A. ha indicato che, nel periodo tra il 01.0"
+        },
+        {
+          "surface": "Caluso",
+          "char_start": 61353,
+          "char_end": 61359,
+          "heading": "3.7.6 Incidenti, inconvenienti e tallonamenti in alcuni passaggi a livello presenti sulla tratta Bojano-Guardiaregia della linea ferroviaria Venafro - Termoli (Molise)",
+          "page": 133,
+          "evidence": "cativo. 16/12/2016, PL km = 16+516. 16/12/2016, Tipologia PL = PL a barriere complete. 23/05/2018, Località = Rodallo - Caluso. 23/05/2018, DTP = Torino. 23/05/2018, Descrizione = Treno 10027 urtava contro un TIR con trasporto eccezionale rimasto"
+        }
+      ]
+    },
+    {
+      "name": "km 12+413",
+      "surfaces": [
+        "PLA (passaggio a livello automatico) km 12+413",
+        "PLA km 12+413",
+        "PL km 12+413",
+        "PL Km 12+413",
+        "PLA di Caluso",
+        "PLA Km 12+413",
+        "P.L. km 12+413"
+      ],
+      "category": "level crossing",
+      "relation": "site",
+      "relation_detail": "collision site",
+      "confidence": 1.0,
+      "mentions": [
+        {
+          "surface": "PLA (passaggio a livello automatico) km 12+413",
+          "char_start": 716,
+          "char_end": 762,
+          "heading": "1.1. Breve descrizione dell'evento",
+          "page": 8,
+          "evidence": "corsa, transitava (alla progressiva km 11+065) sui pedali di comando Pc1a-Pc1b lato Rodallo, attivando la chiusura del PLA (passaggio a livello automatico) km 12+413. Alle ore 23:17 circa il treno, giunto in corrispondenza del PLA km 12+413 (relativo all'incrocio con la Strada Statale"
+        },
+        {
+          "surface": "km 12+413",
+          "char_start": 753,
+          "char_end": 762,
+          "heading": "1.1. Breve descrizione dell'evento",
+          "page": 8,
+          "evidence": "km 11+065) sui pedali di comando Pc1a-Pc1b lato Rodallo, attivando la chiusura del PLA (passaggio a livello automatico) km 12+413. Alle ore 23:17 circa il treno, giunto in corrispondenza del PLA km 12+413 (relativo all'incrocio con la Strada Statale"
+        },
+        {
+          "surface": "PLA km 12+413",
+          "char_start": 824,
+          "char_end": 837,
+          "heading": "1.1. Breve descrizione dell'evento",
+          "page": 8,
+          "evidence": "hiusura del PLA (passaggio a livello automatico) km 12+413. Alle ore 23:17 circa il treno, giunto in corrispondenza del PLA km 12+413 (relativo all'incrocio con la Strada Statale 26 della Valle d'Aosta - SS26), urtava un autoarticolato, composto da un"
+        },
+        {
+          "surface": "km 12+413",
+          "char_start": 828,
+          "char_end": 837,
+          "heading": "1.1. Breve descrizione dell'evento",
+          "page": 8,
+          "evidence": "ura del PLA (passaggio a livello automatico) km 12+413. Alle ore 23:17 circa il treno, giunto in corrispondenza del PLA km 12+413 (relativo all'incrocio con la Strada Statale 26 della Valle d'Aosta - SS26), urtava un autoarticolato, composto da un"
+        },
+        {
+          "surface": "PL km 12+413",
+          "char_start": 7481,
+          "char_end": 7493,
+          "heading": "2.1.1.Descrizione degli eventi e del sito dell'incidente, attività dei servizi di soccorso e di emergenza",
+          "page": 17,
+          "evidence": "Torino informava la SOR (Sala Operativa Regionale) Piemonte che il treno 10027 risultava fermo in prossimità del PL km 12+413 tra le località di Rodallo e Caluso, e che di questa anormalità non si conoscevano le cause. Alle 23:25 circa la SOR ve"
+        },
+        {
+          "surface": "km 12+413",
+          "char_start": 7484,
+          "char_end": 7493,
+          "heading": "2.1.1.Descrizione degli eventi e del sito dell'incidente, attività dei servizi di soccorso e di emergenza",
+          "page": 17,
+          "evidence": "rino informava la SOR (Sala Operativa Regionale) Piemonte che il treno 10027 risultava fermo in prossimità del PL km 12+413 tra le località di Rodallo e Caluso, e che di questa anormalità non si conoscevano le cause. Alle 23:25 circa la SOR ve"
+        },
+        {
+          "surface": "PL km 12+413",
+          "char_start": 7691,
+          "char_end": 7703,
+          "heading": "2.1.1.Descrizione degli eventi e del sito dell'incidente, attività dei servizi di soccorso e di emergenza",
+          "page": 17,
+          "evidence": "evano le cause. Alle 23:25 circa la SOR veniva informata che il treno era sviato, a causa di un urto con un ostacolo al PL km 12+413, con conseguente ribaltamento della vettura semipilota. Venivano attivati i soccorsi, effettuati gli avvisi alle strutt"
+        },
+        {
+          "surface": "km 12+413",
+          "char_start": 7694,
+          "char_end": 7703,
+          "heading": "2.1.1.Descrizione degli eventi e del sito dell'incidente, attività dei servizi di soccorso e di emergenza",
+          "page": 17,
+          "evidence": "no le cause. Alle 23:25 circa la SOR veniva informata che il treno era sviato, a causa di un urto con un ostacolo al PL km 12+413, con conseguente ribaltamento della vettura semipilota. Venivano attivati i soccorsi, effettuati gli avvisi alle strutt"
+        },
+        {
+          "surface": "PL Km 12+413",
+          "char_start": 8787,
+          "char_end": 8801,
+          "heading": "2.1.1.Descrizione degli eventi e del sito dell'incidente, attività dei servizi di soccorso e di emergenza",
+          "page": 18,
+          "evidence": "te funzionanti anche dopo l'evento come rilevabile dall'audio dei filmati presenti in internet. Ai due impianti del PL Km 12+413 risultavano mancanti le due semibarriere di alluminio. La prima semibarriera, quella nella corsia di sini"
+        },
+        {
+          "surface": "PL km 12+413",
+          "char_start": 9750,
+          "char_end": 9762,
+          "heading": "2.2.3. Infrastruttura e sistema di segnalamento",
+          "page": 20,
+          "evidence": "minavano intorno alle ore 21. ## 2.2.3. Infrastruttura e sistema di segnalamento L'evento è avvenuto in prossimità del PL km 12+413 della linea Chivasso - Ivrea Aosta, nella tratta compresa tra le stazioni di Rodallo e Caluso. La linea Chivasso -"
+        },
+        {
+          "surface": "km 12+413",
+          "char_start": 9753,
+          "char_end": 9762,
+          "heading": "2.2.3. Infrastruttura e sistema di segnalamento",
+          "page": 20,
+          "evidence": "avano intorno alle ore 21. ## 2.2.3. Infrastruttura e sistema di segnalamento L'evento è avvenuto in prossimità del PL km 12+413 della linea Chivasso - Ivrea Aosta, nella tratta compresa tra le stazioni di Rodallo e Caluso. La linea Chivasso -"
+        },
+        {
+          "surface": "PL km 12+413",
+          "char_start": 12024,
+          "char_end": 12038,
+          "heading": "2.2.4. Infrastruttura stradale",
+          "page": 27,
+          "evidence": "dello spartitraffico di Caluso sono installati dei pannelli catarifrangenti (le ' Istruzioni per l'Esercizio del PL km 12+413 ' prevedono, al punto 1.5, che ' le testate esterne dello spartitraffico sono illuminate nelle ore notturne con alime"
+        },
+        {
+          "surface": "km 12+413",
+          "char_start": 12028,
+          "char_end": 12038,
+          "heading": "2.2.4. Infrastruttura stradale",
+          "page": 27,
+          "evidence": "lo spartitraffico di Caluso sono installati dei pannelli catarifrangenti (le ' Istruzioni per l'Esercizio del PL km 12+413 ' prevedono, al punto 1.5, che ' le testate esterne dello spartitraffico sono illuminate nelle ore notturne con alime"
+        },
+        {
+          "surface": "PLA Km 12+413",
+          "char_start": 12275,
+          "char_end": 12288,
+          "heading": "2.2.4. Infrastruttura stradale",
+          "page": 27,
+          "evidence": "imentazione comandata automaticamente dall'impianto del P.L. '). Figura 15 - Strada statale SS 26 in corrispondenza del PLA Km 12+413, direzione Chivasso Caluso (fonte Relazione Informativa RFI S.p.A. ) Figura 16 - Strada statale SS 26 in corrispondenza"
+        },
+        {
+          "surface": "PLA Km 12+413",
+          "char_start": 12409,
+          "char_end": 12422,
+          "heading": "2.2.4. Infrastruttura stradale",
+          "page": 27,
+          "evidence": "direzione Chivasso Caluso (fonte Relazione Informativa RFI S.p.A. ) Figura 16 - Strada statale SS 26 in corrispondenza PLA Km 12+413, direzione Chivasso-Caluso (fonte Digifema - sopralluogo in data 07.08.2018) ## 2.2.8. Attivazione del piano di emerge"
+        },
+        {
+          "surface": "PL km 12+413",
+          "char_start": 12977,
+          "char_end": 12989,
+          "heading": "2.2.8. Attivazione del piano di emergenza ferroviaria",
+          "page": 31,
+          "evidence": "di Torino informa la SOR (Sala Operativa Regionale) Piemonte che il treno 10027 risulta fermo in prossimità del PL km 12+413 tra le località di Rodallo e Caluso, e che di questa anormalità non si conoscono le cause. Subito dopo gli operatori de"
+        },
+        {
+          "surface": "km 12+413",
+          "char_start": 12980,
+          "char_end": 12989,
+          "heading": "2.2.8. Attivazione del piano di emergenza ferroviaria",
+          "page": 31,
+          "evidence": "Torino informa la SOR (Sala Operativa Regionale) Piemonte che il treno 10027 risulta fermo in prossimità del PL km 12+413 tra le località di Rodallo e Caluso, e che di questa anormalità non si conoscono le cause. Subito dopo gli operatori de"
+        },
+        {
+          "surface": "PL km 12+413",
+          "char_start": 13302,
+          "char_end": 13314,
+          "heading": "2.2.8. Attivazione del piano di emergenza ferroviaria",
+          "page": 31,
+          "evidence": "mai ottenere risposta. Alle 23:25 circa la SOR è informata dello svio del treno, causato da un urto con un ostacolo al PL km 12+413, con conseguente ribaltamento della vettura semipilota. Vengono attivati i soccorsi, effettuati gli avvisi alle struttu"
+        },
+        {
+          "surface": "km 12+413",
+          "char_start": 13305,
+          "char_end": 13314,
+          "heading": "2.2.8. Attivazione del piano di emergenza ferroviaria",
+          "page": 31,
+          "evidence": "i ottenere risposta. Alle 23:25 circa la SOR è informata dello svio del treno, causato da un urto con un ostacolo al PL km 12+413, con conseguente ribaltamento della vettura semipilota. Vengono attivati i soccorsi, effettuati gli avvisi alle struttu"
+        },
+        {
+          "surface": "PLA km 12+413",
+          "char_start": 16246,
+          "char_end": 16261,
+          "heading": "2.3.3. Materiale rotabile, infrastruttura ed ambiente",
+          "page": 32,
+          "evidence": "e del carico eccezionale; - lavori di ripristino dell'armamento; - demolizione del vecchio casello adiacente il PLA km 12+413, già parzialmente abbattuto dall'urto con le vetture deragliate. RFI ha inoltre previsto un intervento tecnologico"
+        },
+        {
+          "surface": "km 12+413",
+          "char_start": 16251,
+          "char_end": 16261,
+          "heading": "2.3.3. Materiale rotabile, infrastruttura ed ambiente",
+          "page": 32,
+          "evidence": "l carico eccezionale; - lavori di ripristino dell'armamento; - demolizione del vecchio casello adiacente il PLA km 12+413, già parzialmente abbattuto dall'urto con le vetture deragliate. RFI ha inoltre previsto un intervento tecnologico"
+        },
+        {
+          "surface": "PLA di Caluso",
+          "char_start": 25374,
+          "char_end": 25387,
+          "heading": "3.5.2. Scambio di messaggi verbali in relazione all'evento",
+          "page": 80,
+          "evidence": "sulla situazione nella tratta tra Caluso e Aosta. Il DCO informa che dovrebbe essere sviato il treno, probabilmente al PLA di Caluso a causa di un veicolo transitato con le barriere chiuse. ore 23:46 (CVR 1665): il DCO informa l'AM IS di aver"
+        },
+        {
+          "surface": "PLA di Caluso",
+          "char_start": 26034,
+          "char_end": 26049,
+          "heading": "3.5.2. Scambio di messaggi verbali in relazione all'evento",
+          "page": 80,
+          "evidence": "CVR 3094): il DCO dà conferma all'AM in servizio presso la stazione di Ivrea dell'incidente avvenuto al PLA di Caluso, informando della presenza di feriti e dell'intervento del 118. ore 23:50 (CVR 3097): il DCO dà conferma all'AM I"
+        },
+        {
+          "surface": "PLA di Caluso",
+          "char_start": 26198,
+          "char_end": 26211,
+          "heading": "3.5.2. Scambio di messaggi verbali in relazione all'evento",
+          "page": 80,
+          "evidence": "a di feriti e dell'intervento del 118. ore 23:50 (CVR 3097): il DCO dà conferma all'AM IS dell'incidente avvenuto al PLA di Caluso, informando dello svio del treno 10027 e della presenza di feriti, e ribadisce che gli impianti erano funzionanti e c"
+        },
+        {
+          "surface": "PLA km 12+413",
+          "char_start": 26507,
+          "char_end": 26520,
+          "heading": "3.5.2. Scambio di messaggi verbali in relazione all'evento",
+          "page": 80,
+          "evidence": "0036. ore 00:29 (CVR 1943): l'AM IS informa il DCO che sta raggiungendo il luogo dell'incidente, presso il PLA km 12+413, e che sicuramente il PL stesso era funzionante in quanto gli avvisatori acustici erano ancora attivi e le ba"
+        },
+        {
+          "surface": "km 12+413",
+          "char_start": 26511,
+          "char_end": 26520,
+          "heading": "3.5.2. Scambio di messaggi verbali in relazione all'evento",
+          "page": 80,
+          "evidence": ". ore 00:29 (CVR 1943): l'AM IS informa il DCO che sta raggiungendo il luogo dell'incidente, presso il PLA km 12+413, e che sicuramente il PL stesso era funzionante in quanto gli avvisatori acustici erano ancora attivi e le ba"
+        },
+        {
+          "surface": "PLA di Caluso",
+          "char_start": 26923,
+          "char_end": 26936,
+          "heading": "3.5.2. Scambio di messaggi verbali in relazione all'evento",
+          "page": 80,
+          "evidence": "della circolazione dalle ore 23:30 fino a nuovo avviso sulla tratta Rodallo-Caluso, causa svio treno 10027 avvenuto al PLA di Caluso. Inoltre viene annullata la prevista interruzione programmata sulla medesima linea. ore 02:16 (CVR 2388): il DCO richie"
+        },
+        {
+          "surface": "PLA km 12+413",
+          "char_start": 28159,
+          "char_end": 28174,
+          "heading": "3.5.3. Provvedimenti adottati a tutela e salvaguardia del sito dell'evento",
+          "page": 81,
+          "evidence": "o spostamento delle vetture ferroviarie e del carico eccezionale; - demolizione del vecchio casello adiacente il PLA km 12+413, già parzialmente abbattuto dell'urto con le vetture deragliate. I veicoli ferroviario e stradale coinvolti nell'inci"
+        },
+        {
+          "surface": "km 12+413",
+          "char_start": 28164,
+          "char_end": 28174,
+          "heading": "3.5.3. Provvedimenti adottati a tutela e salvaguardia del sito dell'evento",
+          "page": 81,
+          "evidence": "stamento delle vetture ferroviarie e del carico eccezionale; - demolizione del vecchio casello adiacente il PLA km 12+413, già parzialmente abbattuto dell'urto con le vetture deragliate. I veicoli ferroviario e stradale coinvolti nell'inci"
+        },
+        {
+          "surface": "PL km 12+413",
+          "char_start": 28502,
+          "char_end": 28514,
+          "heading": "ore 23:25 circa:",
+          "page": 86,
+          "evidence": "e di Ivrea. ## ore 23:25 circa: La SOR veniva informata che il treno era sviato, a causa di un urto con un ostacolo al PL km 12+413, con conseguente ribaltamento della vettura semipilota. Venivano attivati i soccorsi, effettuati gli avvisi alle"
+        },
+        {
+          "surface": "km 12+413",
+          "char_start": 28505,
+          "char_end": 28514,
+          "heading": "ore 23:25 circa:",
+          "page": 86,
+          "evidence": "i Ivrea. ## ore 23:25 circa: La SOR veniva informata che il treno era sviato, a causa di un urto con un ostacolo al PL km 12+413, con conseguente ribaltamento della vettura semipilota. Venivano attivati i soccorsi, effettuati gli avvisi alle"
+        },
+        {
+          "surface": "P.L. km 12+413",
+          "char_start": 28933,
+          "char_end": 28949,
+          "heading": "Causa indiretta 2",
+          "page": 91,
+          "evidence": "to previsto nella 'Istruzione per l'Esercizio Linea Chivasso - Aosta Impianto di protezione automatica al P.L. km 12+413' del novembre 1963 e nella Circolare normativa RFI R/9703207/P del 08.10.1997. La ' Istruzione per l'Esercizio Linea C"
+        },
+        {
+          "surface": "km 12+413",
+          "char_start": 28939,
+          "char_end": 28949,
+          "heading": "Causa indiretta 2",
+          "page": 91,
+          "evidence": "evisto nella 'Istruzione per l'Esercizio Linea Chivasso - Aosta Impianto di protezione automatica al P.L. km 12+413' del novembre 1963 e nella Circolare normativa RFI R/9703207/P del 08.10.1997. La ' Istruzione per l'Esercizio Linea C"
+        },
+        {
+          "surface": "P.L. km 12+413",
+          "char_start": 29122,
+          "char_end": 29138,
+          "heading": "Causa indiretta 2",
+          "page": 91,
+          "evidence": "R/9703207/P del 08.10.1997. La ' Istruzione per l'Esercizio Linea Chivasso - Aosta Impianto di protezione automatica al P.L. km 12+413 ' al paragrafo 4.4 ' Transito veicoli stradali con carichi eccezionali ' stabilisce alcune particolari disposi"
+        },
+        {
+          "surface": "km 12+413",
+          "char_start": 29128,
+          "char_end": 29138,
+          "heading": "Causa indiretta 2",
+          "page": 91,
+          "evidence": "207/P del 08.10.1997. La ' Istruzione per l'Esercizio Linea Chivasso - Aosta Impianto di protezione automatica al P.L. km 12+413 ' al paragrafo 4.4 ' Transito veicoli stradali con carichi eccezionali ' stabilisce alcune particolari disposi"
+        },
+        {
+          "surface": "P.L. km 12+413",
+          "char_start": 32448,
+          "char_end": 32462,
+          "heading": "Causa indiretta 2",
+          "page": 92,
+          "evidence": "l'Esercizio che nella successiva Circolare Normativa RFI R/9703207/P, e viste alcune specifiche caratteristiche del P.L. km 12+413 (presenza di potenziali interferenze laterali quali isola spartitraffico con new jersey, cassa di manovra della"
+        },
+        {
+          "surface": "km 12+413",
+          "char_start": 32453,
+          "char_end": 32462,
+          "heading": "Causa indiretta 2",
+          "page": 92,
+          "evidence": "ercizio che nella successiva Circolare Normativa RFI R/9703207/P, e viste alcune specifiche caratteristiche del P.L. km 12+413 (presenza di potenziali interferenze laterali quali isola spartitraffico con new jersey, cassa di manovra della"
+        }
+      ]
+    },
+    {
+      "name": "12+413",
+      "surfaces": [
+        "12+413",
+        "km 12+413",
+        "Km 12+413"
+      ],
+      "category": "kilometre post",
+      "relation": "site",
+      "relation_detail": "accident site",
+      "confidence": 1.0,
+      "mentions": [
+        {
+          "surface": "km 12+413",
+          "char_start": 753,
+          "char_end": 762,
+          "heading": "1.1. Breve descrizione dell'evento",
+          "page": 8,
+          "evidence": "km 11+065) sui pedali di comando Pc1a-Pc1b lato Rodallo, attivando la chiusura del PLA (passaggio a livello automatico) km 12+413. Alle ore 23:17 circa il treno, giunto in corrispondenza del PLA km 12+413 (relativo all'incrocio con la Strada Statale"
+        },
+        {
+          "surface": "12+413",
+          "char_start": 756,
+          "char_end": 762,
+          "heading": "1.1. Breve descrizione dell'evento",
+          "page": 8,
+          "evidence": "11+065) sui pedali di comando Pc1a-Pc1b lato Rodallo, attivando la chiusura del PLA (passaggio a livello automatico) km 12+413. Alle ore 23:17 circa il treno, giunto in corrispondenza del PLA km 12+413 (relativo all'incrocio con la Strada Statale"
+        },
+        {
+          "surface": "km 12+413",
+          "char_start": 828,
+          "char_end": 837,
+          "heading": "1.1. Breve descrizione dell'evento",
+          "page": 8,
+          "evidence": "ura del PLA (passaggio a livello automatico) km 12+413. Alle ore 23:17 circa il treno, giunto in corrispondenza del PLA km 12+413 (relativo all'incrocio con la Strada Statale 26 della Valle d'Aosta - SS26), urtava un autoarticolato, composto da un"
+        },
+        {
+          "surface": "12+413",
+          "char_start": 831,
+          "char_end": 837,
+          "heading": "1.1. Breve descrizione dell'evento",
+          "page": 8,
+          "evidence": "del PLA (passaggio a livello automatico) km 12+413. Alle ore 23:17 circa il treno, giunto in corrispondenza del PLA km 12+413 (relativo all'incrocio con la Strada Statale 26 della Valle d'Aosta - SS26), urtava un autoarticolato, composto da un"
+        },
+        {
+          "surface": "km 12+413",
+          "char_start": 7484,
+          "char_end": 7493,
+          "heading": "2.1.1.Descrizione degli eventi e del sito dell'incidente, attività dei servizi di soccorso e di emergenza",
+          "page": 17,
+          "evidence": "rino informava la SOR (Sala Operativa Regionale) Piemonte che il treno 10027 risultava fermo in prossimità del PL km 12+413 tra le località di Rodallo e Caluso, e che di questa anormalità non si conoscevano le cause. Alle 23:25 circa la SOR ve"
+        },
+        {
+          "surface": "12+413",
+          "char_start": 7487,
+          "char_end": 7493,
+          "heading": "2.1.1.Descrizione degli eventi e del sito dell'incidente, attività dei servizi di soccorso e di emergenza",
+          "page": 17,
+          "evidence": "o informava la SOR (Sala Operativa Regionale) Piemonte che il treno 10027 risultava fermo in prossimità del PL km 12+413 tra le località di Rodallo e Caluso, e che di questa anormalità non si conoscevano le cause. Alle 23:25 circa la SOR ve"
+        },
+        {
+          "surface": "km 12+413",
+          "char_start": 7694,
+          "char_end": 7703,
+          "heading": "2.1.1.Descrizione degli eventi e del sito dell'incidente, attività dei servizi di soccorso e di emergenza",
+          "page": 17,
+          "evidence": "no le cause. Alle 23:25 circa la SOR veniva informata che il treno era sviato, a causa di un urto con un ostacolo al PL km 12+413, con conseguente ribaltamento della vettura semipilota. Venivano attivati i soccorsi, effettuati gli avvisi alle strutt"
+        },
+        {
+          "surface": "12+413",
+          "char_start": 7697,
+          "char_end": 7703,
+          "heading": "2.1.1.Descrizione degli eventi e del sito dell'incidente, attività dei servizi di soccorso e di emergenza",
+          "page": 17,
+          "evidence": "le cause. Alle 23:25 circa la SOR veniva informata che il treno era sviato, a causa di un urto con un ostacolo al PL km 12+413, con conseguente ribaltamento della vettura semipilota. Venivano attivati i soccorsi, effettuati gli avvisi alle strutt"
+        },
+        {
+          "surface": "Km 12+413",
+          "char_start": 8791,
+          "char_end": 8801,
+          "heading": "2.1.1.Descrizione degli eventi e del sito dell'incidente, attività dei servizi di soccorso e di emergenza",
+          "page": 18,
+          "evidence": "unzionanti anche dopo l'evento come rilevabile dall'audio dei filmati presenti in internet. Ai due impianti del PL Km 12+413 risultavano mancanti le due semibarriere di alluminio. La prima semibarriera, quella nella corsia di sini"
+        },
+        {
+          "surface": "12+413",
+          "char_start": 8795,
+          "char_end": 8801,
+          "heading": "2.1.1.Descrizione degli eventi e del sito dell'incidente, attività dei servizi di soccorso e di emergenza",
+          "page": 18,
+          "evidence": "onanti anche dopo l'evento come rilevabile dall'audio dei filmati presenti in internet. Ai due impianti del PL Km 12+413 risultavano mancanti le due semibarriere di alluminio. La prima semibarriera, quella nella corsia di sini"
+        },
+        {
+          "surface": "km 12+413",
+          "char_start": 9753,
+          "char_end": 9762,
+          "heading": "2.2.3. Infrastruttura e sistema di segnalamento",
+          "page": 20,
+          "evidence": "avano intorno alle ore 21. ## 2.2.3. Infrastruttura e sistema di segnalamento L'evento è avvenuto in prossimità del PL km 12+413 della linea Chivasso - Ivrea Aosta, nella tratta compresa tra le stazioni di Rodallo e Caluso. La linea Chivasso -"
+        },
+        {
+          "surface": "12+413",
+          "char_start": 9756,
+          "char_end": 9762,
+          "heading": "2.2.3. Infrastruttura e sistema di segnalamento",
+          "page": 20,
+          "evidence": "no intorno alle ore 21. ## 2.2.3. Infrastruttura e sistema di segnalamento L'evento è avvenuto in prossimità del PL km 12+413 della linea Chivasso - Ivrea Aosta, nella tratta compresa tra le stazioni di Rodallo e Caluso. La linea Chivasso -"
+        },
+        {
+          "surface": "km 12+413",
+          "char_start": 12028,
+          "char_end": 12038,
+          "heading": "2.2.4. Infrastruttura stradale",
+          "page": 27,
+          "evidence": "lo spartitraffico di Caluso sono installati dei pannelli catarifrangenti (le ' Istruzioni per l'Esercizio del PL km 12+413 ' prevedono, al punto 1.5, che ' le testate esterne dello spartitraffico sono illuminate nelle ore notturne con alime"
+        },
+        {
+          "surface": "12+413",
+          "char_start": 12032,
+          "char_end": 12038,
+          "heading": "2.2.4. Infrastruttura stradale",
+          "page": 27,
+          "evidence": "partitraffico di Caluso sono installati dei pannelli catarifrangenti (le ' Istruzioni per l'Esercizio del PL km 12+413 ' prevedono, al punto 1.5, che ' le testate esterne dello spartitraffico sono illuminate nelle ore notturne con alime"
+        },
+        {
+          "surface": "Km 12+413",
+          "char_start": 12279,
+          "char_end": 12288,
+          "heading": "2.2.4. Infrastruttura stradale",
+          "page": 27,
+          "evidence": "tazione comandata automaticamente dall'impianto del P.L. '). Figura 15 - Strada statale SS 26 in corrispondenza del PLA Km 12+413, direzione Chivasso Caluso (fonte Relazione Informativa RFI S.p.A. ) Figura 16 - Strada statale SS 26 in corrispondenza"
+        },
+        {
+          "surface": "12+413",
+          "char_start": 12282,
+          "char_end": 12288,
+          "heading": "2.2.4. Infrastruttura stradale",
+          "page": 27,
+          "evidence": "ione comandata automaticamente dall'impianto del P.L. '). Figura 15 - Strada statale SS 26 in corrispondenza del PLA Km 12+413, direzione Chivasso Caluso (fonte Relazione Informativa RFI S.p.A. ) Figura 16 - Strada statale SS 26 in corrispondenza"
+        },
+        {
+          "surface": "Km 12+413",
+          "char_start": 12413,
+          "char_end": 12422,
+          "heading": "2.2.4. Infrastruttura stradale",
+          "page": 27,
+          "evidence": "ezione Chivasso Caluso (fonte Relazione Informativa RFI S.p.A. ) Figura 16 - Strada statale SS 26 in corrispondenza PLA Km 12+413, direzione Chivasso-Caluso (fonte Digifema - sopralluogo in data 07.08.2018) ## 2.2.8. Attivazione del piano di emerge"
+        },
+        {
+          "surface": "12+413",
+          "char_start": 12416,
+          "char_end": 12422,
+          "heading": "2.2.4. Infrastruttura stradale",
+          "page": 27,
+          "evidence": "one Chivasso Caluso (fonte Relazione Informativa RFI S.p.A. ) Figura 16 - Strada statale SS 26 in corrispondenza PLA Km 12+413, direzione Chivasso-Caluso (fonte Digifema - sopralluogo in data 07.08.2018) ## 2.2.8. Attivazione del piano di emerge"
+        },
+        {
+          "surface": "km 12+413",
+          "char_start": 12980,
+          "char_end": 12989,
+          "heading": "2.2.8. Attivazione del piano di emergenza ferroviaria",
+          "page": 31,
+          "evidence": "Torino informa la SOR (Sala Operativa Regionale) Piemonte che il treno 10027 risulta fermo in prossimità del PL km 12+413 tra le località di Rodallo e Caluso, e che di questa anormalità non si conoscono le cause. Subito dopo gli operatori de"
+        },
+        {
+          "surface": "12+413",
+          "char_start": 12983,
+          "char_end": 12989,
+          "heading": "2.2.8. Attivazione del piano di emergenza ferroviaria",
+          "page": 31,
+          "evidence": "orino informa la SOR (Sala Operativa Regionale) Piemonte che il treno 10027 risulta fermo in prossimità del PL km 12+413 tra le località di Rodallo e Caluso, e che di questa anormalità non si conoscono le cause. Subito dopo gli operatori de"
+        },
+        {
+          "surface": "km 12+413",
+          "char_start": 13305,
+          "char_end": 13314,
+          "heading": "2.2.8. Attivazione del piano di emergenza ferroviaria",
+          "page": 31,
+          "evidence": "i ottenere risposta. Alle 23:25 circa la SOR è informata dello svio del treno, causato da un urto con un ostacolo al PL km 12+413, con conseguente ribaltamento della vettura semipilota. Vengono attivati i soccorsi, effettuati gli avvisi alle struttu"
+        },
+        {
+          "surface": "12+413",
+          "char_start": 13308,
+          "char_end": 13314,
+          "heading": "2.2.8. Attivazione del piano di emergenza ferroviaria",
+          "page": 31,
+          "evidence": "ttenere risposta. Alle 23:25 circa la SOR è informata dello svio del treno, causato da un urto con un ostacolo al PL km 12+413, con conseguente ribaltamento della vettura semipilota. Vengono attivati i soccorsi, effettuati gli avvisi alle struttu"
+        },
+        {
+          "surface": "km 12+413",
+          "char_start": 16251,
+          "char_end": 16261,
+          "heading": "2.3.3. Materiale rotabile, infrastruttura ed ambiente",
+          "page": 32,
+          "evidence": "l carico eccezionale; - lavori di ripristino dell'armamento; - demolizione del vecchio casello adiacente il PLA km 12+413, già parzialmente abbattuto dall'urto con le vetture deragliate. RFI ha inoltre previsto un intervento tecnologico"
+        },
+        {
+          "surface": "12+413",
+          "char_start": 16255,
+          "char_end": 16261,
+          "heading": "2.3.3. Materiale rotabile, infrastruttura ed ambiente",
+          "page": 32,
+          "evidence": "rico eccezionale; - lavori di ripristino dell'armamento; - demolizione del vecchio casello adiacente il PLA km 12+413, già parzialmente abbattuto dall'urto con le vetture deragliate. RFI ha inoltre previsto un intervento tecnologico"
+        },
+        {
+          "surface": "km 12+413",
+          "char_start": 26511,
+          "char_end": 26520,
+          "heading": "3.5.2. Scambio di messaggi verbali in relazione all'evento",
+          "page": 80,
+          "evidence": ". ore 00:29 (CVR 1943): l'AM IS informa il DCO che sta raggiungendo il luogo dell'incidente, presso il PLA km 12+413, e che sicuramente il PL stesso era funzionante in quanto gli avvisatori acustici erano ancora attivi e le ba"
+        },
+        {
+          "surface": "12+413",
+          "char_start": 26514,
+          "char_end": 26520,
+          "heading": "3.5.2. Scambio di messaggi verbali in relazione all'evento",
+          "page": 80,
+          "evidence": "re 00:29 (CVR 1943): l'AM IS informa il DCO che sta raggiungendo il luogo dell'incidente, presso il PLA km 12+413, e che sicuramente il PL stesso era funzionante in quanto gli avvisatori acustici erano ancora attivi e le ba"
+        },
+        {
+          "surface": "km 12+413",
+          "char_start": 28164,
+          "char_end": 28174,
+          "heading": "3.5.3. Provvedimenti adottati a tutela e salvaguardia del sito dell'evento",
+          "page": 81,
+          "evidence": "stamento delle vetture ferroviarie e del carico eccezionale; - demolizione del vecchio casello adiacente il PLA km 12+413, già parzialmente abbattuto dell'urto con le vetture deragliate. I veicoli ferroviario e stradale coinvolti nell'inci"
+        },
+        {
+          "surface": "12+413",
+          "char_start": 28168,
+          "char_end": 28174,
+          "heading": "3.5.3. Provvedimenti adottati a tutela e salvaguardia del sito dell'evento",
+          "page": 81,
+          "evidence": "ento delle vetture ferroviarie e del carico eccezionale; - demolizione del vecchio casello adiacente il PLA km 12+413, già parzialmente abbattuto dell'urto con le vetture deragliate. I veicoli ferroviario e stradale coinvolti nell'inci"
+        },
+        {
+          "surface": "km 12+413",
+          "char_start": 28505,
+          "char_end": 28514,
+          "heading": "ore 23:25 circa:",
+          "page": 86,
+          "evidence": "i Ivrea. ## ore 23:25 circa: La SOR veniva informata che il treno era sviato, a causa di un urto con un ostacolo al PL km 12+413, con conseguente ribaltamento della vettura semipilota. Venivano attivati i soccorsi, effettuati gli avvisi alle"
+        },
+        {
+          "surface": "12+413",
+          "char_start": 28508,
+          "char_end": 28514,
+          "heading": "ore 23:25 circa:",
+          "page": 86,
+          "evidence": "vrea. ## ore 23:25 circa: La SOR veniva informata che il treno era sviato, a causa di un urto con un ostacolo al PL km 12+413, con conseguente ribaltamento della vettura semipilota. Venivano attivati i soccorsi, effettuati gli avvisi alle"
+        },
+        {
+          "surface": "km 12+413",
+          "char_start": 28939,
+          "char_end": 28949,
+          "heading": "Causa indiretta 2",
+          "page": 91,
+          "evidence": "evisto nella 'Istruzione per l'Esercizio Linea Chivasso - Aosta Impianto di protezione automatica al P.L. km 12+413' del novembre 1963 e nella Circolare normativa RFI R/9703207/P del 08.10.1997. La ' Istruzione per l'Esercizio Linea C"
+        },
+        {
+          "surface": "12+413",
+          "char_start": 28943,
+          "char_end": 28949,
+          "heading": "Causa indiretta 2",
+          "page": 91,
+          "evidence": "to nella 'Istruzione per l'Esercizio Linea Chivasso - Aosta Impianto di protezione automatica al P.L. km 12+413' del novembre 1963 e nella Circolare normativa RFI R/9703207/P del 08.10.1997. La ' Istruzione per l'Esercizio Linea C"
+        },
+        {
+          "surface": "km 12+413",
+          "char_start": 29128,
+          "char_end": 29138,
+          "heading": "Causa indiretta 2",
+          "page": 91,
+          "evidence": "207/P del 08.10.1997. La ' Istruzione per l'Esercizio Linea Chivasso - Aosta Impianto di protezione automatica al P.L. km 12+413 ' al paragrafo 4.4 ' Transito veicoli stradali con carichi eccezionali ' stabilisce alcune particolari disposi"
+        },
+        {
+          "surface": "12+413",
+          "char_start": 29132,
+          "char_end": 29138,
+          "heading": "Causa indiretta 2",
+          "page": 91,
+          "evidence": "P del 08.10.1997. La ' Istruzione per l'Esercizio Linea Chivasso - Aosta Impianto di protezione automatica al P.L. km 12+413 ' al paragrafo 4.4 ' Transito veicoli stradali con carichi eccezionali ' stabilisce alcune particolari disposi"
+        },
+        {
+          "surface": "km 12+413",
+          "char_start": 32453,
+          "char_end": 32462,
+          "heading": "Causa indiretta 2",
+          "page": 92,
+          "evidence": "ercizio che nella successiva Circolare Normativa RFI R/9703207/P, e viste alcune specifiche caratteristiche del P.L. km 12+413 (presenza di potenziali interferenze laterali quali isola spartitraffico con new jersey, cassa di manovra della"
+        },
+        {
+          "surface": "12+413",
+          "char_start": 32456,
+          "char_end": 32462,
+          "heading": "Causa indiretta 2",
+          "page": 92,
+          "evidence": "izio che nella successiva Circolare Normativa RFI R/9703207/P, e viste alcune specifiche caratteristiche del P.L. km 12+413 (presenza di potenziali interferenze laterali quali isola spartitraffico con new jersey, cassa di manovra della"
+        },
+        {
+          "surface": "12+413",
+          "char_start": 61593,
+          "char_end": 61599,
+          "heading": "3.7.6 Incidenti, inconvenienti e tallonamenti in alcuni passaggi a livello presenti sulla tratta Bojano-Guardiaregia della linea ferroviaria Venafro - Termoli (Molise)",
+          "page": 133,
+          "evidence": "imasto intrappolato tra le barriere del PL. 23/05/2018, Tipologia evento = Incidente significativo. 23/05/2018, PL km = 12+413. 23/05/2018, Tipologia PL = PL Automatico a semi barriere ## 3.7.6.1 PLA km 5+789: collisione treno 3490 con autoartic"
+        }
+      ]
+    },
+    {
+      "name": "Pc1a-Pc1b lato Rodallo",
+      "surfaces": [
+        "pedali di comando Pc1a-Pc1b lato Rodallo",
+        "Pc1a-Pc1b lato Rodallo"
+      ],
+      "category": "other element",
+      "relation": "route_point",
+      "relation_detail": "passed treadles",
+      "confidence": 0.95,
+      "mentions": [
+        {
+          "surface": "pedali di comando Pc1a-Pc1b lato Rodallo",
+          "char_start": 648,
+          "char_end": 688,
+          "heading": "1.1. Breve descrizione dell'evento",
+          "page": 8,
+          "evidence": "a tratta tra le stazioni di Rodallo e Caluso e, proseguendo la sua corsa, transitava (alla progressiva km 11+065) sui pedali di comando Pc1a-Pc1b lato Rodallo, attivando la chiusura del PLA (passaggio a livello automatico) km 12+413. Alle ore 23:17 circa il treno, giunto in cor"
+        },
+        {
+          "surface": "Pc1a-Pc1b lato Rodallo",
+          "char_start": 666,
+          "char_end": 688,
+          "heading": "1.1. Breve descrizione dell'evento",
+          "page": 8,
+          "evidence": "azioni di Rodallo e Caluso e, proseguendo la sua corsa, transitava (alla progressiva km 11+065) sui pedali di comando Pc1a-Pc1b lato Rodallo, attivando la chiusura del PLA (passaggio a livello automatico) km 12+413. Alle ore 23:17 circa il treno, giunto in cor"
+        }
+      ]
+    },
+    {
+      "name": "11+065",
+      "surfaces": [
+        "km 11+065",
+        "11+065"
+      ],
+      "category": "kilometre post",
+      "relation": "route_point",
+      "relation_detail": "passed kilometre post",
+      "confidence": 1.0,
+      "mentions": [
+        {
+          "surface": "km 11+065",
+          "char_start": 633,
+          "char_end": 642,
+          "heading": "1.1. Breve descrizione dell'evento",
+          "page": 8,
+          "evidence": "egnava quindi la tratta tra le stazioni di Rodallo e Caluso e, proseguendo la sua corsa, transitava (alla progressiva km 11+065) sui pedali di comando Pc1a-Pc1b lato Rodallo, attivando la chiusura del PLA (passaggio a livello automatico) km 12+413"
+        },
+        {
+          "surface": "11+065",
+          "char_start": 636,
+          "char_end": 642,
+          "heading": "1.1. Breve descrizione dell'evento",
+          "page": 8,
+          "evidence": "ava quindi la tratta tra le stazioni di Rodallo e Caluso e, proseguendo la sua corsa, transitava (alla progressiva km 11+065) sui pedali di comando Pc1a-Pc1b lato Rodallo, attivando la chiusura del PLA (passaggio a livello automatico) km 12+413"
+        }
+      ]
+    },
+    {
+      "name": "Strada Statale 26 della Valle d'Aosta",
+      "surfaces": [
+        "Strada Statale 26 della Valle d'Aosta - SS26",
+        "SS26",
+        "strada statale n. 26",
+        "SS 26",
+        "Strada Statale 26 della Valle d'Aosta",
+        "Strada statale SS 26"
+      ],
+      "category": "road",
+      "relation": "site",
+      "relation_detail": "road at level crossing",
+      "confidence": 1.0,
+      "mentions": [
+        {
+          "surface": "Strada Statale 26 della Valle d'Aosta",
+          "char_start": 868,
+          "char_end": 905,
+          "heading": "1.1. Breve descrizione dell'evento",
+          "page": 8,
+          "evidence": "ico) km 12+413. Alle ore 23:17 circa il treno, giunto in corrispondenza del PLA km 12+413 (relativo all'incrocio con la Strada Statale 26 della Valle d'Aosta - SS26), urtava un autoarticolato, composto da una motrice ed un semirimorchio adibito a 'Trasporto Eccezionale'"
+        },
+        {
+          "surface": "Strada Statale 26 della Valle d'Aosta - SS26",
+          "char_start": 868,
+          "char_end": 912,
+          "heading": "1.1. Breve descrizione dell'evento",
+          "page": 8,
+          "evidence": "ico) km 12+413. Alle ore 23:17 circa il treno, giunto in corrispondenza del PLA km 12+413 (relativo all'incrocio con la Strada Statale 26 della Valle d'Aosta - SS26), urtava un autoarticolato, composto da una motrice ed un semirimorchio adibito a 'Trasporto Eccezionale' occupa"
+        },
+        {
+          "surface": "SS26",
+          "char_start": 908,
+          "char_end": 912,
+          "heading": "1.1. Breve descrizione dell'evento",
+          "page": 8,
+          "evidence": "treno, giunto in corrispondenza del PLA km 12+413 (relativo all'incrocio con la Strada Statale 26 della Valle d'Aosta - SS26), urtava un autoarticolato, composto da una motrice ed un semirimorchio adibito a 'Trasporto Eccezionale' occupa"
+        },
+        {
+          "surface": "SS26",
+          "char_start": 1082,
+          "char_end": 1086,
+          "heading": "1.1. Breve descrizione dell'evento",
+          "page": 8,
+          "evidence": "trice ed un semirimorchio adibito a 'Trasporto Eccezionale' occupante la linea ferroviaria sulla corsia di sx della SS26. Il treno era composto da una vettura semipilota in testa, n. 4 carrozze viaggiatori e il locomotore tipo E464 in coda."
+        },
+        {
+          "surface": "strada statale n. 26",
+          "char_start": 4193,
+          "char_end": 4216,
+          "heading": "2.1.1.Descrizione degli eventi e del sito dell'incidente, attività dei servizi di soccorso e di emergenza",
+          "page": 14,
+          "evidence": "ate mostrano il semirimorchio contenente il carico eccezionale, posizionato sulla corsia di sinistra della strada statale n. 26 in direzione Caluso e ingombrante la linea ferroviaria. Sono altresì visibili due autoveicoli della scorta, fermi s"
+        },
+        {
+          "surface": "SS26",
+          "char_start": 4361,
+          "char_end": 4365,
+          "heading": "2.1.1.Descrizione degli eventi e del sito dell'incidente, attività dei servizi di soccorso e di emergenza",
+          "page": 14,
+          "evidence": "e ingombrante la linea ferroviaria. Sono altresì visibili due autoveicoli della scorta, fermi sulle due corsie della SS26, posteriormente al semirimorchio del trasporto eccezionale, e si intravede la motrice del secondo autoarticolat"
+        },
+        {
+          "surface": "strada statale n. 26",
+          "char_start": 9324,
+          "char_end": 9344,
+          "heading": "2.1.1.Descrizione degli eventi e del sito dell'incidente, attività dei servizi di soccorso e di emergenza",
+          "page": 18,
+          "evidence": "distaccata dai supporti ma relativamente integra ed appoggiata a terra, sulla corsia opposta. Le semicarreggiate della strada statale n. 26 non hanno subito danni apprezzabili. Il giorno seguente, a partire dalle ore 19:30, hanno avuto inizio le o"
+        },
+        {
+          "surface": "strada statale n. 26",
+          "char_start": 10024,
+          "char_end": 10047,
+          "heading": "2.2.4. Infrastruttura stradale",
+          "page": 27,
+          "evidence": "binario esercita con Dirigente Centrale Operativo (sede a Torino Lingotto). ## 2.2.4. Infrastruttura stradale La strada statale n. 26 della Valle d'Aosta (SS 26) è una strada extraurbana secondaria (secondo l'art. 2 del Codice della Stra"
+        },
+        {
+          "surface": "SS 26",
+          "char_start": 10073,
+          "char_end": 10079,
+          "heading": "2.2.4. Infrastruttura stradale",
+          "page": 27,
+          "evidence": "ativo (sede a Torino Lingotto). ## 2.2.4. Infrastruttura stradale La strada statale n. 26 della Valle d'Aosta (SS 26) è una strada extraurbana secondaria (secondo l'art. 2 del Codice della Strada: strade ad unica carreggia"
+        },
+        {
+          "surface": "SS 26",
+          "char_start": 11100,
+          "char_end": 11105,
+          "heading": "2.2.4. Infrastruttura stradale",
+          "page": 27,
+          "evidence": ". La banchina di destra delle C1 è larga 1,50 metri mentre quella delle C2 è larga 1,25 metri. Nella frazione di Arè la SS 26 interseca la linea ferroviaria Torino-Aosta; il modulo di corsia, inteso come distanza tra gli assi delle strisce che d"
+        },
+        {
+          "surface": "Strada statale SS 26",
+          "char_start": 12232,
+          "char_end": 12252,
+          "heading": "2.2.4. Infrastruttura stradale",
+          "page": 27,
+          "evidence": "sono illuminate nelle ore notturne con alimentazione comandata automaticamente dall'impianto del P.L. '). Figura 15 - Strada statale SS 26 in corrispondenza del PLA Km 12+413, direzione Chivasso Caluso (fonte Relazione Informativa RFI S.p.A. ) Figura 16 - St"
+        },
+        {
+          "surface": "SS 26",
+          "char_start": 12247,
+          "char_end": 12252,
+          "heading": "2.2.4. Infrastruttura stradale",
+          "page": 27,
+          "evidence": "te nelle ore notturne con alimentazione comandata automaticamente dall'impianto del P.L. '). Figura 15 - Strada statale SS 26 in corrispondenza del PLA Km 12+413, direzione Chivasso Caluso (fonte Relazione Informativa RFI S.p.A. ) Figura 16 - St"
+        },
+        {
+          "surface": "Strada statale SS 26",
+          "char_start": 12370,
+          "char_end": 12390,
+          "heading": "2.2.4. Infrastruttura stradale",
+          "page": 27,
+          "evidence": "26 in corrispondenza del PLA Km 12+413, direzione Chivasso Caluso (fonte Relazione Informativa RFI S.p.A. ) Figura 16 - Strada statale SS 26 in corrispondenza PLA Km 12+413, direzione Chivasso-Caluso (fonte Digifema - sopralluogo in data 07.08.2018) ## 2.2.8."
+        },
+        {
+          "surface": "SS 26",
+          "char_start": 12385,
+          "char_end": 12390,
+          "heading": "2.2.4. Infrastruttura stradale",
+          "page": 27,
+          "evidence": "denza del PLA Km 12+413, direzione Chivasso Caluso (fonte Relazione Informativa RFI S.p.A. ) Figura 16 - Strada statale SS 26 in corrispondenza PLA Km 12+413, direzione Chivasso-Caluso (fonte Digifema - sopralluogo in data 07.08.2018) ## 2.2.8."
+        }
+      ]
+    },
+    {
+      "name": "Chivasso - Ivrea Aosta",
+      "surfaces": [
+        "Chivasso-Prè S. Didier",
+        "Chivasso - Ivrea Aosta",
+        "Chivasso - Aosta",
+        "Chivasso-Aosta",
+        "Torino-Aosta"
+      ],
+      "category": "line",
+      "relation": "site",
+      "relation_detail": "line of the accident",
+      "confidence": 1.0,
+      "mentions": [
+        {
+          "surface": "Chivasso-Prè S. Didier",
+          "char_start": 2793,
+          "char_end": 2815,
+          "heading": "2.1.1.Descrizione degli eventi e del sito dell'incidente, attività dei servizi di soccorso e di emergenza",
+          "page": 11,
+          "evidence": "rispetto all'orario programmato) diretto ad Ivrea, con arrivo previsto alle ore 23:31 ( Figura 1 ). Figura 1 - Linea Chivasso-Prè S. Didier (fonte RFI S.p.A.) Alle ore 22:53 il treno 10027 giunge nella stazione di Chivasso, ripartendo alle ore 23:10, con circ"
+        },
+        {
+          "surface": "Chivasso - Ivrea Aosta",
+          "char_start": 9775,
+          "char_end": 9797,
+          "heading": "2.2.3. Infrastruttura e sistema di segnalamento",
+          "page": 20,
+          "evidence": "21. ## 2.2.3. Infrastruttura e sistema di segnalamento L'evento è avvenuto in prossimità del PL km 12+413 della linea Chivasso - Ivrea Aosta, nella tratta compresa tra le stazioni di Rodallo e Caluso. La linea Chivasso - Aosta è a semplice binario ese"
+        },
+        {
+          "surface": "Chivasso - Aosta",
+          "char_start": 9869,
+          "char_end": 9887,
+          "heading": "2.2.3. Infrastruttura e sistema di segnalamento",
+          "page": 20,
+          "evidence": "PL km 12+413 della linea Chivasso - Ivrea Aosta, nella tratta compresa tra le stazioni di Rodallo e Caluso. La linea Chivasso - Aosta è a semplice binario esercita con Dirigente Centrale Operativo (sede a Torino Lingotto). ## 2.2.4. Infrastrutt"
+        },
+        {
+          "surface": "Torino-Aosta",
+          "char_start": 11137,
+          "char_end": 11149,
+          "heading": "2.2.4. Infrastruttura stradale",
+          "page": 27,
+          "evidence": "rga 1,50 metri mentre quella delle C2 è larga 1,25 metri. Nella frazione di Arè la SS 26 interseca la linea ferroviaria Torino-Aosta; il modulo di corsia, inteso come distanza tra gli assi delle strisce che delimitano la corsia, misura 3,50 ed è presen"
+        },
+        {
+          "surface": "Chivasso-Aosta",
+          "char_start": 23864,
+          "char_end": 23878,
+          "heading": "3.5.2. Scambio di messaggi verbali in relazione all'evento",
+          "page": 79,
+          "evidence": "ontenuto delle Comunicazioni Verbali Registrate (CVR) della postazione del Dirigente Centrale Operativo DCO della linea Chivasso-Aosta (localizzata presso la sala CCC di Torino): ore 22:33 (CVR 1250/2656): l'AM in servizio presso la stazione di"
+        },
+        {
+          "surface": "Chivasso - Aosta",
+          "char_start": 28871,
+          "char_end": 28889,
+          "heading": "Causa indiretta 2",
+          "page": 91,
+          "evidence": "seggeri. ## Causa indiretta 2 Mancata applicazione di quanto previsto nella 'Istruzione per l'Esercizio Linea Chivasso - Aosta Impianto di protezione automatica al P.L. km 12+413' del novembre 1963 e nella Circolare normativa RFI R/97032"
+        },
+        {
+          "surface": "Chivasso - Aosta",
+          "char_start": 29068,
+          "char_end": 29084,
+          "heading": "Causa indiretta 2",
+          "page": 91,
+          "evidence": "3' del novembre 1963 e nella Circolare normativa RFI R/9703207/P del 08.10.1997. La ' Istruzione per l'Esercizio Linea Chivasso - Aosta Impianto di protezione automatica al P.L. km 12+413 ' al paragrafo 4.4 ' Transito veicoli stradali con carich"
+        },
+        {
+          "surface": "Chivasso - Aosta",
+          "char_start": 46216,
+          "char_end": 46232,
+          "heading": "3.7.5.1 Collisione tra treno merci n. 40252 e un autoarticolato in data 03.08.2018",
+          "page": 117,
+          "evidence": "a durante la presente inchiesta riguardante il grave incidente del 23.05.2018 sulla tratta Rodallo - Caluso della linea Chivasso - Aosta, si è verificato un episodio analogo, in data 03.08.2018: il treno Merci n. 40252 della SBB Cargo Italy"
+        }
+      ]
+    },
+    {
+      "name": "Arè",
+      "surfaces": [
+        "Arè"
+      ],
+      "category": "settlement",
+      "relation": "site",
+      "relation_detail": "accident location",
+      "confidence": 0.95,
+      "mentions": [
+        {
+          "surface": "Arè",
+          "char_start": 11093,
+          "char_end": 11096,
+          "heading": "2.2.4. Infrastruttura stradale",
+          "page": 27,
+          "evidence": "0 metri. La banchina di destra delle C1 è larga 1,50 metri mentre quella delle C2 è larga 1,25 metri. Nella frazione di Arè la SS 26 interseca la linea ferroviaria Torino-Aosta; il modulo di corsia, inteso come distanza tra gli assi delle stri"
+        }
+      ]
+    },
+    {
+      "name": "sezione di blocco tra Caluso e Rodallo",
+      "surfaces": [
+        "sezione di blocco tra Caluso e Rodallo"
+      ],
+      "category": "block section",
+      "relation": "site",
+      "relation_detail": "occupied block section",
+      "confidence": 0.9,
+      "mentions": [
+        {
+          "surface": "sezione di blocco tra Caluso e Rodallo",
+          "char_start": 25103,
+          "char_end": 25141,
+          "heading": "3.5.2. Scambio di messaggi verbali in relazione all'evento",
+          "page": 80,
+          "evidence": "la linea da Caluso ad Aosta disconnessa, forse a causa di un investimento o uno svio. Il DCO dice inoltre di vedere la sezione di blocco tra Caluso e Rodallo occupata. ore 23:40 (CVR 1618/3028): l'AM in servizio presso la stazione di Ivrea chiede al DCO un aggiornamento sulla"
+        },
+        {
+          "surface": "sezione di blocco tra Caluso e Rodallo",
+          "char_start": 25695,
+          "char_end": 25733,
+          "heading": "3.5.2. Scambio di messaggi verbali in relazione all'evento",
+          "page": 80,
+          "evidence": "rica' nell'automatico e di avere visto tutte le stazioni da Caluso ad Aosta che si disconnettevano. Inoltre la sezione di blocco tra Caluso e Rodallo risultava occupata. Il DCO dice di non aver avuto, prima del passaggio del treno, nessun tipo di allarme: sembra che il"
+        }
+      ]
+    }
+  ]
+}

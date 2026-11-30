@@ -1,0 +1,309 @@
+# Retrieval queries per document language: a semantic sentence, bm25 keywords and heading-routing keywords per retrieval need
+
+en:
+  site:
+    semantic: "Where the accident happened: the station, stop, line section, kilometre position, level crossing, switch, signal or tunnel at the place of the occurrence."
+    bm25: "accident occurred location site station stop line section kilometre km point level crossing switch signal tunnel track"
+    routing: "summary location site occurrence accident description course of events infrastructure"
+  trains:
+    semantic: "The trains involved in the occurrence: train number, operator, origin, destination, route and scheduled stops."
+    bm25: "train number origin destination route stops departed bound passenger freight operator journey"
+    routing: "trains involved train route journey rolling stock operation"
+  infrastructure:
+    semantic: "The infrastructure at the place of the occurrence: tracks, switches, signals, level crossings, bridges, tunnels, speed restrictions and works, with their numbers and kilometre positions."
+    bm25: "infrastructure track switch signal level crossing bridge tunnel km kilometre works speed restriction signalling"
+    routing: "infrastructure track signalling signals switches level crossing works description"
+
+cs:
+  site:
+    semantic: "Kde se nehoda stala: stanice, zastávka, úsek trati, kilometrická poloha, železniční přejezd, výhybka, návěstidlo nebo tunel v místě události."
+    bm25: "nehoda stala místo lokace stanice zastávka úsek trati kilometr km bod železniční přejezd výhybka návěstidlo tunel trať"
+    routing: "shrnutí místo lokace událost nehoda popis průběh událostí infrastruktura"
+  trains:
+    semantic: "Vlaky zúčastněné na události: číslo vlaku, dopravce, výchozí stanice, cílová stanice, trasa a plánované zastávky."
+    bm25: "vlak číslo výchozí cílová trasa zastávky odjel směřující cestující nákladní dopravce cesta"
+    routing: "zúčastněné vlaky vlak trasa cesta kolejová vozidla provoz"
+  infrastructure:
+    semantic: "Infrastruktura v místě události: tratě, výhybky, návěstidla, železniční přejezdy, mosty, tunely, omezení rychlosti a práce, s jejich čísly a kilometrickými polohami."
+    bm25: "infrastruktura trať výhybka návěstidlo železniční přejezd most tunel km kilometr práce omezení rychlosti signalizace"
+    routing: "infrastruktura trať signalizace návěstidla výhybky železniční přejezd práce popis"
+
+da:
+  site:
+    semantic: "Hvor ulykken skete: stationen, trinbrættet, strækningsafsnittet, kilometerpositionen, overkørslen, sporskiftet, signalet eller tunnelen på hændelsesstedet."
+    bm25: "ulykke skete sted lokation station trinbræt strækningsafsnit kilometer km punkt overkørsel sporskifte signal tunnel spor"
+    routing: "resumé lokation sted hændelse ulykke beskrivelse begivenhedsforløb infrastruktur"
+  trains:
+    semantic: "Togene involveret i hændelsen: tognummer, operatør, oprindelse, destination, rute og planlagte stop."
+    bm25: "tog nummer oprindelse destination rute stop afgået mod passager gods operatør rejse"
+    routing: "involverede tog tog rute rejse rullende materiel drift"
+  infrastructure:
+    semantic: "Infrastrukturen på hændelsesstedet: spor, sporskifter, signaler, overkørsler, broer, tunneler, hastighedsbegrænsninger og vejarbejde med deres numre og kilometerpositioner."
+    bm25: "infrastruktur spor sporskifte signal overkørsel bro tunnel km kilometer arbejde hastighedsbegrænsning signalering"
+    routing: "infrastruktur spor signalering signaler sporskifter overkørsel arbejde beskrivelse"
+
+de:
+  site: 
+    semantic: "Wo sich der Unfall ereignete: Bahnhof, Haltepunkt, Streckenabschnitt, Kilometerangabe, Bahnübergang, Weiche, Signal oder Tunnel am Ort des Ereignisses."
+    bm25: "unfall ereignete ort stelle bahnhof haltepunkt streckenabschnitt kilometer km punkt bahnübergang weiche signal tunnel gleis"
+    routing: "zusammenfassung ort stelle ereignis unfall beschreibung unfallhergang infrastruktur"
+  trains:
+    semantic: "Die am Ereignis beteiligten Züge: Zugnummer, Betreiber, Start, Ziel, Route und planmäßige Halte."
+    bm25: "zug nummer start ziel route halte abgefahren richtung fahrgast güter betreiber fahrt"
+    routing: "beteiligte züge zug route fahrt rollmaterial betrieb"
+  infrastructure:
+    semantic: "Die Infrastruktur am Ort des Ereignisses: Gleise, Weichen, Signale, Bahnübergänge, Brücken, Tunnel, Geschwindigkeitsbeschränkungen und Baustellen mit ihren Nummern und Kilometerangaben."
+    bm25: "infrastruktur gleis weiche signal bahnübergang brücke tunnel km kilometer baustellen geschwindigkeitsbeschränkung signalisierung"
+    routing: "infrastruktur gleis signalisierung signale weichen bahnübergang baustellen beschreibung"
+
+el:
+  site:
+    semantic: "Πού συνέβη το ατύχημα: ο σταθμός, η στάση, το τμήμα της γραμμής, η χιλιομετρική θέση, η ισόπεδη διάβαση, η αλλαγή τροχιάς, το σήμα ή η σήραγγα στον τόπο του συμβάντος."
+    bm25: "ατύχημα συνέβη τοποθεσία τόπος σταθμός στάση τμήμα γραμμής χιλιόμετρο km σημείο ισόπεδη διάβαση αλλαγή τροχιάς σήμα σήραγγα γραμμή"
+    routing: "περίληψη τοποθεσία τόπος συμβάν ατύχημα περιγραφή πορεία γεγονότων υποδομή"
+  trains:
+    semantic: "Τα τρένα που εμπλέκονται στο συμβάν: αριθμός τρένου, φορέας εκμετάλλευσης, προέλευση, προορισμός, διαδρομή και προγραμματισμένες στάσεις."
+    bm25: "τρένο αριθμός προέλευση προορισμός διαδρομή στάσεις αναχώρησε με κατεύθυνση επιβάτης εμπόρευμα φορέας εκμετάλλευσης ταξίδι"
+    routing: "εμπλεκόμενα τρένα τρένο διαδρομή ταξίδι τροχαίο υλικό λειτουργία"
+  infrastructure:
+    semantic: "Η υποδομή στον τόπο του συμβάντος: γραμμές, αλλαγές τροχιάς, σήματα, ισόπεδες διαβάσεις, γέφυρες, σήραγγες, περιορισμοί ταχύτητας και έργα, με τους αριθμούς και τις χιλιομετρικές τους θέσεις."
+    bm25: "υποδομή γραμμή αλλαγή τροχιάς σήμα ισόπεδη διάβαση γέφυρα σήραγγα km χιλιόμετρο έργα περιορισμός ταχύτητας σηματοδότηση"
+    routing: "υποδομή γραμμή σηματοδότηση σήματα αλλαγές τροχιάς ισόπεδη διάβαση έργα περιγραφή"
+
+es:
+  site:
+    semantic: "Dónde ocurrió el accidente: la estación, parada, tramo de línea, punto kilométrico, paso a nivel, desvío, señal o túnel en el lugar del suceso."
+    bm25: "accidente ocurrió ubicación lugar estación parada tramo línea kilómetro km punto paso nivel desvío señal túnel vía"
+    routing: "resumen ubicación lugar suceso accidente descripción curso eventos infraestructura"
+  trains:
+    semantic: "Los trenes implicados en el suceso: número de tren, operador, origen, destino, ruta y paradas programadas."
+    bm25: "tren número origen destino ruta paradas salido dirección pasajero mercancía operador viaje"
+    routing: "trenes implicados tren ruta viaje material rodante operación"
+  infrastructure:
+    semantic: "La infraestructura en el lugar del suceso: vías, desvíos, señales, pasos a nivel, puentes, túneles, restricciones de velocidad y obras, con sus números y puntos kilométricos."
+    bm25: "infraestructura vía desvío señal paso nivel puente túnel km kilómetro obras restricción velocidad señalización"
+    routing: "infraestructura vía señalización señales desvíos paso nivel obras descripción"
+
+et:
+  site:
+    semantic: "Kus õnnetus juhtus: jaam, peatus, liinilõik, kilomeetripunkt, ülesõit, pööre, signaal või tunnel sündmuskohal."
+    bm25: "õnnetus juhtus asukoht koht jaam peatus liinilõik kilomeeter km punkt ülesõit pööre signaal tunnel rööbastee"
+    routing: "kokkuvõte asukoht koht sündmus õnnetus kirjeldus sündmuste käik infrastruktuur"
+  trains:
+    semantic: "Sündmuses osalenud rongid: rongi number, operaator, lähteriik, sihtkoht, marsruut ja planeeritud peatused."
+    bm25: "rong number lähteriik sihtkoht marsruut peatused väljunud suunduv reisija kaubavedu operaator teekond"
+    routing: "osalenud rongid rong marsruut teekond veerem operatsioon"
+  infrastructure:
+    semantic: "Infrastruktuur sündmuskohal: rööbasteed, pöörangud, signaalid, ülesõidud, sillad, tunnelid, kiiruspiirangud ja teetööd koos nende numbrite ja kilomeetripunktidega."
+    bm25: "infrastruktuur rööbastee pöörang signaal ülesõit sild tunnel km kilomeeter teetööd kiiruspiirang signalisatsioon"
+    routing: "infrastruktuur rööbastee signalisatsioon signaalid pöörangud ülesõit teetööd kirjeldus"
+
+fi:
+  site:
+    semantic: "Missä onnettomuus tapahtui: asema, pysäkki, rataosuus, kilometrisijainti, tasoristeys, vaihde, opastin tai tunneili tapahtumapaikalla."
+    bm25: "onnettomuus tapahtui sijainti paikka asema pysäkki rataosuus kilometri km piste tasoristeys vaihde opastin tunneli rata"
+    routing: "yhteenveto sijainti paikka tapahtuma onnettomuus kuvaus tapahtumien kulku infrastruktuuri"
+  trains:
+    semantic: "Tapahtumaan osallistuneet junat: junanumero, liikennöitsijä, lähtöpaikka, määränpää, reitti ja aikataulun mukaiset pysähdykset."
+    bm25: "juna numero lähtöpaikka määränpää reitti pysähdykset lähtenyt matkalla matkustaja rahti liikennöitsijä matka"
+    routing: "osallistuneet junat juna reitti matka liikkuva kalusto toiminta"
+  infrastructure:
+    semantic: "Infrastruktuuri tapahtumapaikalla: radat, vaihteet, opastimet, tasoristeykset, sillat, tunnelit, nopeusrajoitukset ja työmaat, numeroineen ja kilometrisijainteineen."
+    bm25: "infrastruktuuri rata vaihde opastin tasoristeys silta tunneli km kilometri työmaat nopeusrajoitus asetinlaite"
+    routing: "infrastruktuuri rata asetinlaite opastimet vaihteet tasoristeys työmaat kuvaus"
+
+fr:
+  site:
+    semantic: "Où l'accident s'est produit: la gare, l'arrêt, la section de ligne, le point kilométrique, le passage à niveau, l'aiguillage, le signal ou le tunnel sur le lieu de l'événement."
+    bm25: "accident produit emplacement site gare arrêt section ligne kilomètre km point passage niveau aiguillage signal tunnel voie"
+    routing: "résumé emplacement site événement accident description déroulement événements infrastructure"
+  trains:
+    semantic: "Les trains impliqués dans l'événement: numéro de train, opérateur, origine, destination, itinéraire et arrêts prévus."
+    bm25: "train numéro origine destination itinéraire arrêts parti direction passager fret opérateur trajet"
+    routing: "trains impliqués train itinéraire trajet matériel roulant exploitation"
+  infrastructure:
+    semantic: "L'infrastructure sur le lieu de l'événement: voies, aiguillages, signaux, passages à niveau, ponts, tunnels, limitations de vitesse et travaux, avec leurs numéros et points kilométriques."
+    bm25: "infrastructure voie aiguillage signal passage niveau pont tunnel km kilomètre travaux limitation vitesse signalisation"
+    routing: "infrastructure voie signalisation signaux aiguillages passage niveau travaux description"
+
+hr:
+  site:
+    semantic: "Gdje se nesreća dogodila: kolodvor, stajalište, dionica pruge, kilometarski položaj, željezničko-cestovni prijelaz, skretnica, signal ili tunel na mjestu događaja."
+    bm25: "nesreća dogodila lokacija mjesto kolodvor stajalište dionica pruge kilometar km točka prijelaz skretnica signal tunel kolosijek"
+    routing: "sažetak lokacija mjesto događaj nesreća opis tijek događaja infrastruktura"
+  trains:
+    semantic: "Vlakovi uključeni u događaj: broj vlaka, operater, polazište, odredište, ruta i planirana zaustavljanja."
+    bm25: "vlak broj polazište odredište ruta zaustavljanja krenuo prema putnik teret operater putovanje"
+    routing: "uključeni vlakovi vlak ruta putovanje željeznička vozila rad"
+  infrastructure:
+    semantic: "Infrastruktura na mjestu događaja: kolosijeci, skretnice, signali, željezničko-cestovni prijelazi, mostovi, tuneli, ograničenja brzine i radovi, s njihovim brojevima i kilometarskim položajima."
+    bm25: "infrastruktura kolosijek skretnica signal prijelaz most tunel km kilometar radovi ograničenje brzine signalizacija"
+    routing: "infrastruktura kolosijek signalizacija signali skretnice prijelaz radovi opis"
+
+hu:
+  site:
+    semantic: "Ahol a baleset történt: az állomás, megállóhely, vonalszakasz, kilométerszelvény, útátjáró, váltó, jelző vagy alagút az esemény helyszínén."
+    bm25: "baleset történt helyszín hely állomás megállóhely vonalszakasz kilométer km pont útátjáró váltó jelző alagút vágány"
+    routing: "összefoglaló helyszín hely esemény baleset leírás események menete infrastruktúra"
+  trains:
+    semantic: "Az eseményben érintett vonatok: vonatszám, üzemeltető, indulási hely, célállomás, útvonal és menetrend szerinti megállók."
+    bm25: "vonat szám indulási célállomás útvonal megállók indult tartó utas áru üzemeltető utazás"
+    routing: "érintett vonatok vonat útvonal utazás gördülőállomány üzemeltetés"
+  infrastructure:
+    semantic: "Az infrastruktúra az esemény helyszínén: vágányok, váltók, jelzők, útátjárók, hidak, alagutak, sebességkorlátozások és munkálatok, azok számaival és kilométerszelvényeivel."
+    bm25: "infrastruktúra vágány váltó jelző útátjáró híd alagút km kilométer munkálatok sebességkorlátozás biztosítóberendezés"
+    routing: "infrastruktúra vágány biztosítóberendezés jelzők váltók útátjáró munkálatok leírás"
+
+it:
+  site:
+    semantic: "Dove si è verificato l'incidente: stazione, fermata, tratta di linea, posizione chilometrica, passaggio a livello, scambio, segnale o galleria sul luogo dell'evento."
+    bm25: "incidente verificato luogo sito stazione fermata tratta linea chilometro km punto passaggio livello scambio segnale galleria binario"
+    routing: "riepilogo luogo sito evento incidente descrizione dinamica eventi infrastruttura"
+  trains:
+    semantic: "I treni coinvolti nell'evento: numero del treno, operatore, origine, destinazione, percorso e fermate previste."
+    bm25: "treno numero origine destinazione percorso fermate partito diretto passeggeri merci operatore viaggio"
+    routing: "treni coinvolti treno percorso viaggio materiale rotabile operazione"
+  infrastructure:
+    semantic: "L'infrastruttura sul luogo dell'evento: binari, scambi, segnali, passaggi a livello, ponti, gallerie, limiti di velocità e lavori, con i loro numeri e posizioni chilometriche."
+    bm25: "infrastruttura binario scambio segnale passaggio livello ponte galleria km chilometro lavori limite velocità segnalamento"
+    routing: "infrastruttura binario segnalamento segnali scambi passaggio livello lavori descrizione"
+
+lv:
+  site:
+    semantic: "Kur notika negadījums: stacija, pietura, dzelzceļa posms, kilometra atzīme, dzelzceļa pārbrauktuve, pārmija, signāls vai tunelis notikuma vietā."
+    bm25: "negadījums notika atrašanās vieta stacija pietura posms kilometrs km punkts pārbrauktuve pārmija signāls tunelis sliedes"
+    routing: "kopsavilkums atrašanās vieta notikums negadījums apraksts notikumu gaita infrastruktūra"
+  trains:
+    semantic: "Notikumā iesaistītie vilcieni: vilciena numurs, operators, izbraukšanas vieta, galamērķis, maršruts un plānotās pieturas."
+    bm25: "vilciens numurs izbraukšanas galamērķis maršruts pieturas devās ceļā pasažieru kravas operators brauciens"
+    routing: "iesaistītie vilcieni vilciens maršruts brauciens ritošais sastāvs darbība"
+  infrastructure:
+    semantic: "Infrastruktūra notikuma vietā: sliedes, pārmijas, signāli, dzelzceļa pārbrauktuves, tilti, tuneļi, ātruma ierobežojumi un darbi, ar to numuriem un kilometru atzīmēm."
+    bm25: "infrastruktūra sliedes pārmija signāls pārbrauktuve tilts tunelis km kilometrs darbi ātruma ierobežojums signalizācija"
+    routing: "infrastruktūra sliedes signalizācija signāli pārmijas pārbrauktuve darbi apraksts"
+
+nb:
+  site:
+    semantic: "Hvor ulykken skjedde: stasjonen, holdeplassen, linjeseksjonen, kilometerposisjonen, planovergangen, sporvekselen, signalet eller tunnelen på hendelsesstedet."
+    bm25: "ulykke skjedde sted lokasjon stasjon holdeplass linjeseksjon kilometer km punkt planovergang sporveksel signal tunnel spor"
+    routing: "sammendrag lokasjon sted hendelse ulykke beskrivelse hendelsesforløp infrastruktur"
+  trains:
+    semantic: "Togene involvert i hendelsen: tognummer, operatør, opprinnelse, destinasjon, rute og rutemessige stopp."
+    bm25: "tog nummer opprinnelse destinasjon rute stopp avgått påvei passasjer gods operatør reise"
+    routing: "involverte tog tog rute reise rullende materiell drift"
+  infrastructure:
+    semantic: "Infrastrukturen på hendelsesstedet: spor, sporveksler, signaler, planoverganger, broer, tunneler, hastighetsbegrensninger og arbeider, med deres numre og kilometerposisjoner."
+    bm25: "infrastruktur spor sporveksel signal planovergang bro tunnel km kilometer arbeider hastighetsbegrensning signalering"
+    routing: "infrastruktur spor signalering signaler sporveksler planovergang arbeider beskrivelse"
+
+nl:
+  site:
+    semantic: "Waar het ongeval gebeurde: het station, de halte, het baanvak, de kilometerpositie, de overweg, het wissel, het sein of de tunnel op de plaats van het voorval."
+    bm25: "ongeval gebeurde locatie plaats station halte baanvak kilometer km punt overweg wissel sein tunnel spoor"
+    routing: "samenvatting locatie plaats voorval ongeval beschrijving verloop gebeurtenissen infrastructuur"
+  trains:
+    semantic: "De treinen betrokken bij het voorval: treinnummer, vervoerder, vertrekpunt, bestemming, route en geplande stops."
+    bm25: "trein nummer vertrekpunt bestemming route stops vertrokken richting passagier vracht vervoerder reis"
+    routing: "betrokken treinen trein route reis rollend materieel operatie"
+  infrastructure:
+    semantic: "De infrastructuur op de plaats van het voorval: sporen, wissels, seinen, overwegen, bruggen, tunnels, snelheidsbeperkingen en werkzaamheden, met hun nummers en kilometerposities."
+    bm25: "infrastructuur spoor wissel sein overweg brug tunnel km kilometer werkzaamheden snelheidsbeperking signalering"
+    routing: "infrastructuur spoor signalering seinen wissels overweg werkzaamheden beschrijving"
+
+nn:
+  site:
+    semantic: "Der ulykka skjedde: stasjonen, haldeplassen, linjeseksjonen, kilometerposisjonen, planovergangen, sporvekselen, signalet eller tunnelen på hendingsstaden."
+    bm25: "ulykke skjedde stad lokasjon stasjon haldeplass linjeseksjon kilometer km punkt planovergang sporveksel signal tunnel spor"
+    routing: "samandrag lokasjon stad hending ulykke skildring hendingsforløp infrastruktur"
+  trains:
+    semantic: "Toga involvert i hendinga: tognummer, operatør, opphav, destinasjon, rute og rutemessige stopp."
+    bm25: "tog nummer opphav destinasjon rute stopp avgått påveg passasjer gods operatør reise"
+    routing: "involverte tog tog rute reise rullande materiell drift"
+  infrastructure:
+    semantic: "Infrastrukturen på hendingsstaden: spor, sporvekslar, signal, planovergangar, bruer, tunnelar, fartsgrenser og arbeid, med nummera og kilometerposisjonane deira."
+    bm25: "infrastruktur spor sporveksel signal planovergang bru tunnel km kilometer arbeid fartsgrense signalering"
+    routing: "infrastruktur spor signalering signal sporvekslar planovergang arbeid skildring"
+
+pl:
+  site:
+    semantic: "Gdzie doszło do wypadku: stacja, przystanek, odcinek linii, pikietaż, przejazd kolejowy, rozjazd, semafor lub tunel w miejscu zdarzenia."
+    bm25: "wypadek doszło lokalizacja miejsce stacja przystanek odcinek linii kilometr km punkt przejazd kolejowy rozjazd semafor tunel tor"
+    routing: "podsumowanie lokalizacja miejsce zdarzenie wypadek opis przebieg zdarzeń infrastruktura"
+  trains:
+    semantic: "Pociągi biorące udział w zdarzeniu: numer pociągu, operator, stacja początkowa, stacja docelowa, trasa i planowe postoje."
+    bm25: "pociąg numer początkowa docelowa trasa postoje odjechał kierunek pasażer towar operator podróż"
+    routing: "biorące udział pociągi pociąg trasa podróż tabor eksploatacja"
+  infrastructure:
+    semantic: "Infrastruktura w miejscu zdarzenia: tory, rozjazdy, semafory, przejazdy kolejowe, mosty, tunele, ograniczenia prędkości i roboty torowe, wraz z ich numerami i pikietażem."
+    bm25: "infrastruktura tor rozjazd semafor przejazd kolejowy most tunel km kilometr roboty ograniczenie prędkości urządzenia sterowania"
+    routing: "infrastruktura tor urządzenia sterowania semafory rozjazdy przejazd kolejowy roboty opis"
+
+pt:
+  site:
+    semantic: "Onde o acidente ocorreu: a estação, apeadeiro, troço da linha, posição quilométrica, passagem de nível, agulha, sinal ou túnel no local da ocorrência."
+    bm25: "acidente ocorreu localização local estação apeadeiro troço linha quilómetro km ponto passagem nível agulha sinal túnel via"
+    routing: "resumo localização local ocorrência acidente descrição curso eventos infraestrutura"
+  trains:
+    semantic: "Os comboios envolvidos na ocorrência: número do comboio, operador, origem, destino, rota e paragens programadas."
+    bm25: "comboio número origem destino rota paragens partido rumo passageiro mercadoria operador viagem"
+    routing: "comboios envolvidos comboio rota viagem material circulante operação"
+  infrastructure:
+    semantic: "A infraestrutura no local da ocorrência: vias, agulhas, sinais, passagens de nível, pontes, túneis, restrições de velocidade e obras, com os seus números e posições quilométricas."
+    bm25: "infraestrutura via agulha sinal passagem nível ponte túnel km quilómetro obras restrição velocidade sinalização"
+    routing: "infraestrutura via sinalização sinais agulhas passagem nível obras descrição"
+
+ro:
+  site:
+    semantic: "Unde a avut loc accidentul: stația, halta, porțiunea de linie, poziția kilometrică, trecerea la nivel, macazul, semnalul sau tunelul la locul evenimentului."
+    bm25: "accident avut loc locație amplasament stație haltă secțiune linie kilometru km punct trecere nivel macaz semnal tunel cale"
+    routing: "rezumat locație amplasament eveniment accident descriere curs evenimente infrastructură"
+  trains:
+    semantic: "Trenurile implicate în eveniment: numărul trenului, operatorul, originea, destinația, ruta și opririle programate."
+    bm25: "tren număr origine destinație rută opriri plecat direcție călător marfă operator călătorie"
+    routing: "trenuri implicate tren rută călătorie material rulant exploatare"
+  infrastructure:
+    semantic: "Infrastructura la locul evenimentului: linii, macazuri, semnale, treceri la nivel, poduri, tuneluri, restricții de viteză și lucrări, cu numerele și pozițiile lor kilometrice."
+    bm25: "infrastructură linie macaz semnal trecere nivel pod tunel km kilometru lucrări restricție viteză semnalizare"
+    routing: "infrastructură linie semnalizare semnale macazuri trecere nivel lucrări descriere"
+
+sk:
+  site:
+    semantic: "Kde sa nehoda stala: stanica, zastávka, úsek trate, kilometrická poloha, železničné priecestie, výhybka, návestidlo alebo tunel v mieste udalosti."
+    bm25: "nehoda stala miesto lokalita stanica zastávka úsek trate kilometer km bod železničné priecestie výhybka návestidlo tunel trať"
+    routing: "zhrnutie miesto lokalita udalosť nehoda popis priebeh udalostí infraštruktúra"
+  trains:
+    semantic: "Vlaky zúčastnené na udalosti: číslo vlaku, dopravca, východisková stanica, cieľová stanica, trasa a plánované zastávky."
+    bm25: "vlak číslo východisková cieľová trasa zastávky odišiel smerujúci cestujúci nákladný dopravca cesta"
+    routing: "zúčastnené vlaky vlak trasa cesta koľajové vozidlá prevádzka"
+  infrastructure:
+    semantic: "Infraštruktúra v mieste udalosti: trate, výhybky, návestidlá, železničné priecestia, mosty, tunely, obmedzenia rýchlosti a práce, s ich číslami a kilometrickými polohami."
+    bm25: "infraštruktúra trať výhybka návestidlo železničné priecestie most tunel km kilometer práce obmedzenie rýchlosti signalizácia"
+    routing: "infraštruktúra trať signalizácia návestidlá výhybky železničné priecestie práce popis"
+
+sv:
+  site:
+    semantic: "Var olyckan inträffade: stationen, hållplatsen, bandelen, kilometerläget, plankorsningen, växeln, signalen eller tunneln på platsen för händelsen."
+    bm25: "olycka inträffade plats station hållplats bandel linje sträcka kilometer km punkt plankorsning växel signal tunnel spår"
+    routing: "sammanfattning plats olycksplats händelse olycka beskrivning händelseförlopp infrastruktur"
+  trains:
+    semantic: "Tågen som var inblandade i händelsen: tågnummer, operatör, utgångsstation, destination, färdväg och planerade uppehåll."
+    bm25: "tåg tågnummer utgångsstation destination färdväg uppehåll avgick mot resandetåg godståg operatör järnvägsföretag resa"
+    routing: "inblandade tåg tåg färdväg resa fordon rullande materiel trafik drift"
+  infrastructure:
+    semantic: "Infrastrukturen på platsen för händelsen: spår, växlar, signaler, plankorsningar, broar, tunnlar, hastighetsnedsättningar och banarbeten, med deras nummer och kilometerlägen."
+    bm25: "infrastruktur spår växel signal plankorsning bro tunnel km kilometer banarbete hastighetsnedsättning signalsystem"
+    routing: "infrastruktur spår signalsystem signaler växlar plankorsning banarbete beskrivning"
+
+lt:
+  site:
+    semantic: "Kur įvyko avarija: stotis, stotelė, linijos ruožas, kilometro padėtis, pervaža, iešmas, šviesoforas ar tunelis įvykio vietoje."
+    bm25: "avarija įvykis įvyko vieta stotis stotelė linija ruožas kilometras km taškas pervaža iešmas šviesoforas tunelis kelias"
+    routing: "santrauka vieta įvykio vieta įvykis avarija aprašymas įvykių eiga infrastruktūra"
+  trains:
+    semantic: "Įvykyje dalyvavę traukiniai: traukinio numeris, vežėjas, išvykimo stotis, paskirties stotis, maršrutas ir numatyti sustojimai."
+    bm25: "traukinys numeris išvykimo paskirties maršrutas sustojimai išvyko į keleivinis prekinis vežėjas kelionė reisas"
+    routing: "dalyvavę traukiniai traukinys maršrutas kelionė riedmenys eismas"
+  infrastructure:
+    semantic: "Infrastruktūra įvykio vietoje: keliai, iešmai, šviesoforai, pervažos, tiltai, tuneliai, greičio apribojimai ir darbai, su jų numeriais ir kilometrų padėtimis."
+    bm25: "infrastruktūra kelias iešmas šviesoforas pervaža tiltas tunelis km kilometras darbai greičio apribojimas signalizacija"
+    routing: "infrastruktūra kelias signalizacija šviesoforai iešmai pervaža darbai aprašymas"

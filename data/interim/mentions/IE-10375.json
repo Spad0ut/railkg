@@ -1,0 +1,402 @@
+{
+  "doc_id": "IE-10375",
+  "model_version": "gemini-3.7-flash",
+  "entities": [
+    {
+      "name": "28 miles 1540 yards",
+      "surfaces": [
+        "28 miles 1540 yards"
+      ],
+      "category": "kilometre post",
+      "relation": "site",
+      "relation_detail": "mileage of accident",
+      "confidence": 1.0,
+      "mentions": [
+        {
+          "surface": "28 miles 1540 yards",
+          "char_start": 9037,
+          "char_end": 9056,
+          "heading": "Infrastructure",
+          "page": 17,
+          "evidence": "tch having four tracks. - 32 The line is continuous welded rail (CWR) throughout. - 33 The accident occurred near the 28 miles 1540 yards on the Up line between Kildare and Newbridge (see Figure 3). Figure 3 - Location of the accident ## Rolling Stock - 34"
+        },
+        {
+          "surface": "28 miles 1540 yards",
+          "char_start": 45425,
+          "char_end": 45444,
+          "heading": "References",
+          "page": 80,
+          "evidence": "re section) IÉ (2007), Rule Book. IÉ-IM & AD Little (2022), Train J283 collision with equipment attached to the rail at 28 miles 1540 yards between Newbridge and Kildare on 27 th August 2021, R0102-2022-02. IÉ-IM (2018), CCE-SMS-001, CCE Safety Management Sy"
+        }
+      ]
+    },
+    {
+      "name": "Up Line",
+      "surfaces": [
+        "Up Line",
+        "Up line",
+        "Up road"
+      ],
+      "category": "track",
+      "relation": "site",
+      "relation_detail": "track of accident",
+      "confidence": 1.0,
+      "mentions": [
+        {
+          "surface": "Up Line",
+          "char_start": 1645,
+          "char_end": 1652,
+          "heading": "Report Summary",
+          "page": 4,
+          "evidence": "ail during rail replacement works). The two other contracted welders started to attach the clamp to the Down Leg of the Up Line. The contractor that was digging the ballast, turned to put down his shovel, when he saw the lights of an approaching t"
+        },
+        {
+          "surface": "Up Line",
+          "char_start": 7564,
+          "char_end": 7572,
+          "heading": "Summary of the accident",
+          "page": 16,
+          "evidence": "mp 6 was to be placed, whilst the two other contracted welders started to attach the clamp to the Down Leg of the Up Line. Figure 2 illustrates how the clamp would be fixed to the rail during the works. - 27 The contractor that w"
+        },
+        {
+          "surface": "Up Line",
+          "char_start": 8200,
+          "char_end": 8207,
+          "heading": "Summary of the accident",
+          "page": 16,
+          "evidence": "ain J283 had struck something on the line as the train approached the Curragh; and, that he saw members of staff on the Up Line who had moved off the line as Train J283 approached. - 30 There were issues with the reporting of the accident by the"
+        },
+        {
+          "surface": "Up line",
+          "char_start": 9064,
+          "char_end": 9071,
+          "heading": "Infrastructure",
+          "page": 17,
+          "evidence": "2 The line is continuous welded rail (CWR) throughout. - 33 The accident occurred near the 28 miles 1540 yards on the Up line between Kildare and Newbridge (see Figure 3). Figure 3 - Location of the accident ## Rolling Stock - 34 The train inv"
+        },
+        {
+          "surface": "Up Line",
+          "char_start": 10828,
+          "char_end": 10835,
+          "heading": "Operations",
+          "page": 19,
+          "evidence": "found to have contributed to the accident. ## Operations - 43 Trains travelling towards Dublin, are travelling on the Up Line, in the Up Direction. Trains travelling towards Cork are travelling on the Down Line , in the Down Direction . - 44 Th"
+        },
+        {
+          "surface": "Up road",
+          "char_start": 11268,
+          "char_end": 11275,
+          "heading": "Operations",
+          "page": 19,
+          "evidence": "here was a permanent speed restriction of 90 mph (145 km/h) in place between 29 MP and the 28 ½ MP over the Up road. ## Senior Track & Structures Engineers (STSEs) - 57 The STSE is accountable for TS&SS in CCE Locations in his/her re"
+        },
+        {
+          "surface": "Up Line",
+          "char_start": 16666,
+          "char_end": 16673,
+          "heading": "Events during the accident",
+          "page": 42,
+          "evidence": "here the clamp was to be placed, whilst the two other contracted GOs started to attach the clamp to the Down Leg of the Up Line. - 130 At 00:15 hrs, Train J283 departed Kildare Station, the train had been involved in a SPAD at Limerick Junction wa"
+        },
+        {
+          "surface": "Up Line",
+          "char_start": 17964,
+          "char_end": 17971,
+          "heading": "Events after the accident in terms of reporting",
+          "page": 43,
+          "evidence": "ow on the line, and that he heard a bang, as the train approached the Curragh; and, that he saw members of staff on the Up Line who had moved off the line as Train J283 approached. After getting signal protection, Driver J283 carried out a visual"
+        },
+        {
+          "surface": "Up Line",
+          "char_start": 45102,
+          "char_end": 45109,
+          "heading": "Glossary of terms",
+          "page": 79,
+          "evidence": "ck Safety Co-ordinators, clearly defines the roles and responsibilities of the TSC.. Up Direction, 1 = Towards Dublin.. Up Line, 1 = Line where trains are travelling towards Dublin. ## References CRR (2019), Post Occurrence Inspection, Train coll"
+        }
+      ]
+    },
+    {
+      "name": "Kildare",
+      "surfaces": [
+        "Kildare",
+        "Kildare Station"
+      ],
+      "category": "station",
+      "relation": "section_endpoint",
+      "relation_detail": "section endpoint",
+      "confidence": 1.0,
+      "mentions": [
+        {
+          "surface": "Kildare",
+          "char_start": 392,
+          "char_end": 399,
+          "heading": "Report Summary",
+          "page": 4,
+          "evidence": ") and eight contracted staff, met for a safety briefing at a works compound adjacent to the old Curragh Station, County Kildare. The work scheduled by the CCE Infrastructure Department was to replace a defective nine metre (m) section of rail. The"
+        },
+        {
+          "surface": "Kildare",
+          "char_start": 9080,
+          "char_end": 9087,
+          "heading": "Infrastructure",
+          "page": 17,
+          "evidence": "ontinuous welded rail (CWR) throughout. - 33 The accident occurred near the 28 miles 1540 yards on the Up line between Kildare and Newbridge (see Figure 3). Figure 3 - Location of the accident ## Rolling Stock - 34 The train involved in the acc"
+        },
+        {
+          "surface": "Kildare",
+          "char_start": 14447,
+          "char_end": 14454,
+          "heading": "Events before the accident",
+          "page": 41,
+          "evidence": "three welders, three GOs and two RRVOs)) assembled at the IÉ Compound adjacent to the Old Curragh Railway Station, Kildare, to replace nine metres of defective rail under a T3 Possession (paragraph 107 and 116). It should be noted that IÉ-IM"
+        },
+        {
+          "surface": "Kildare",
+          "char_start": 15268,
+          "char_end": 15275,
+          "heading": "Events before the accident",
+          "page": 41,
+          "evidence": "g Signalman. - 123 At approximately 23:59 hrs, the last scheduled train (as per the IÉ timetable), Train J219, departed Kildare for Heuston Station. - 124 At approximately 00:10 hrs on the 27 th August 2021, when the ES and GO arrived at the work"
+        },
+        {
+          "surface": "Kildare",
+          "char_start": 16715,
+          "char_end": 16722,
+          "heading": "Events during the accident",
+          "page": 42,
+          "evidence": "ther contracted GOs started to attach the clamp to the Down Leg of the Up Line. - 130 At 00:15 hrs, Train J283 departed Kildare Station, the train had been involved in a SPAD at Limerick Junction was returning to Heuston, Dublin, outside the norma"
+        },
+        {
+          "surface": "Kildare Station",
+          "char_start": 16715,
+          "char_end": 16730,
+          "heading": "Events during the accident",
+          "page": 42,
+          "evidence": "ther contracted GOs started to attach the clamp to the Down Leg of the Up Line. - 130 At 00:15 hrs, Train J283 departed Kildare Station, the train had been involved in a SPAD at Limerick Junction was returning to Heuston, Dublin, outside the normal timeta"
+        },
+        {
+          "surface": "Kildare",
+          "char_start": 45300,
+          "char_end": 45307,
+          "heading": "References",
+          "page": 80,
+          "evidence": "RR (2019), Post Occurrence Inspection, Train collision with stressing equipment between 28 ¾ and 29 milepost (Newbridge-Kildare section) IÉ (2007), Rule Book. IÉ-IM & AD Little (2022), Train J283 collision with equipment attached to the rail at 28"
+        },
+        {
+          "surface": "Kildare",
+          "char_start": 45467,
+          "char_end": 45474,
+          "heading": "References",
+          "page": 80,
+          "evidence": "AD Little (2022), Train J283 collision with equipment attached to the rail at 28 miles 1540 yards between Newbridge and Kildare on 27 th August 2021, R0102-2022-02. IÉ-IM (2018), CCE-SMS-001, CCE Safety Management System. IÉ-IM (2018), CCE-SMS-00"
+        }
+      ]
+    },
+    {
+      "name": "Newbridge",
+      "surfaces": [
+        "Newbridge"
+      ],
+      "category": "station",
+      "relation": "section_endpoint",
+      "relation_detail": "section endpoint",
+      "confidence": 1.0,
+      "mentions": [
+        {
+          "surface": "Newbridge",
+          "char_start": 9092,
+          "char_end": 9101,
+          "heading": "Infrastructure",
+          "page": 17,
+          "evidence": "lded rail (CWR) throughout. - 33 The accident occurred near the 28 miles 1540 yards on the Up line between Kildare and Newbridge (see Figure 3). Figure 3 - Location of the accident ## Rolling Stock - 34 The train involved in the accident (Train J"
+        },
+        {
+          "surface": "Newbridge",
+          "char_start": 45290,
+          "char_end": 45299,
+          "heading": "References",
+          "page": 80,
+          "evidence": "ferences CRR (2019), Post Occurrence Inspection, Train collision with stressing equipment between 28 ¾ and 29 milepost (Newbridge-Kildare section) IÉ (2007), Rule Book. IÉ-IM & AD Little (2022), Train J283 collision with equipment attached to the ra"
+        },
+        {
+          "surface": "Newbridge",
+          "char_start": 45453,
+          "char_end": 45462,
+          "heading": "References",
+          "page": 80,
+          "evidence": "Book. IÉ-IM & AD Little (2022), Train J283 collision with equipment attached to the rail at 28 miles 1540 yards between Newbridge and Kildare on 27 th August 2021, R0102-2022-02. IÉ-IM (2018), CCE-SMS-001, CCE Safety Management System. IÉ-IM (2018)"
+        }
+      ]
+    },
+    {
+      "name": "Limerick Junction",
+      "surfaces": [
+        "Limerick Junction"
+      ],
+      "category": "station",
+      "relation": "route_point",
+      "relation_detail": "origin of Train J283",
+      "confidence": 1.0,
+      "mentions": [
+        {
+          "surface": "Limerick Junction",
+          "char_start": 1924,
+          "char_end": 1941,
+          "heading": "Report Summary",
+          "page": 4,
+          "evidence": "all staff quickly moved to a position of safety. The train (Train J283), an unscheduled empty train was travelling from Limerick Junction to Heuston Station, approached the worksite and struck the clamp which was clamped onto the rail. The driver of Tra"
+        },
+        {
+          "surface": "Limerick Junction",
+          "char_start": 9270,
+          "char_end": 9287,
+          "heading": "Rolling Stock",
+          "page": 18,
+          "evidence": "ent ## Rolling Stock - 34 The train involved in the accident (Train J283) was a 201 powered MK IV set travelling from Limerick Junction to Heuston Station, Train ID J283 (see Figure 4 for an example of a MK IV). - 35 The unit was a seven-piece set, with"
+        },
+        {
+          "surface": "Limerick Junction",
+          "char_start": 9968,
+          "char_end": 9985,
+          "heading": "Rolling Stock",
+          "page": 18,
+          "evidence": "le of an MK IV. - 37 The train was an empty train having been involved in a Signal Passed at Danger (SPAD) accident at Limerick Junction on the 26 th August and was returning to Heuston, Dublin. - 38 No factors related to the rolling stock were found to"
+        },
+        {
+          "surface": "Limerick Junction",
+          "char_start": 16773,
+          "char_end": 16790,
+          "heading": "Events during the accident",
+          "page": 42,
+          "evidence": "n Leg of the Up Line. - 130 At 00:15 hrs, Train J283 departed Kildare Station, the train had been involved in a SPAD at Limerick Junction was returning to Heuston, Dublin, outside the normal timetable. - 131 The contracted GO that was digging the ballast, t"
+        }
+      ]
+    },
+    {
+      "name": "Heuston",
+      "surfaces": [
+        "Heuston Station",
+        "Heuston"
+      ],
+      "category": "passenger terminal",
+      "relation": "route_point",
+      "relation_detail": "destination of Train J283",
+      "confidence": 1.0,
+      "mentions": [
+        {
+          "surface": "Heuston",
+          "char_start": 1945,
+          "char_end": 1952,
+          "heading": "Report Summary",
+          "page": 4,
+          "evidence": "ed to a position of safety. The train (Train J283), an unscheduled empty train was travelling from Limerick Junction to Heuston Station, approached the worksite and struck the clamp which was clamped onto the rail. The driver of Train J283,"
+        },
+        {
+          "surface": "Heuston Station",
+          "char_start": 1945,
+          "char_end": 1960,
+          "heading": "Report Summary",
+          "page": 4,
+          "evidence": "ed to a position of safety. The train (Train J283), an unscheduled empty train was travelling from Limerick Junction to Heuston Station, approached the worksite and struck the clamp which was clamped onto the rail. The driver of Train J283, Driver"
+        },
+        {
+          "surface": "Heuston",
+          "char_start": 8740,
+          "char_end": 8747,
+          "heading": "Infrastructure",
+          "page": 17,
+          "evidence": "as part of the rail stressing process used during rail replacement. ## Infrastructure - 31 The railway line between Heuston Station, Dublin (0 Mile Post (MP)) and Kent Station, Cork (165 ¼ MP) is 266 kilometres (km); and is a double line throu"
+        },
+        {
+          "surface": "Heuston Station",
+          "char_start": 8740,
+          "char_end": 8755,
+          "heading": "Infrastructure",
+          "page": 17,
+          "evidence": "as part of the rail stressing process used during rail replacement. ## Infrastructure - 31 The railway line between Heuston Station, Dublin (0 Mile Post (MP)) and Kent Station, Cork (165 ¼ MP) is 266 kilometres (km); and is a double line throughout wi"
+        },
+        {
+          "surface": "Heuston",
+          "char_start": 9291,
+          "char_end": 9298,
+          "heading": "Rolling Stock",
+          "page": 18,
+          "evidence": "- 34 The train involved in the accident (Train J283) was a 201 powered MK IV set travelling from Limerick Junction to Heuston Station, Train ID J283 (see Figure 4 for an example of a MK IV). - 35 The unit was a seven-piece set, with the Driving"
+        },
+        {
+          "surface": "Heuston Station",
+          "char_start": 9291,
+          "char_end": 9306,
+          "heading": "Rolling Stock",
+          "page": 18,
+          "evidence": "- 34 The train involved in the accident (Train J283) was a 201 powered MK IV set travelling from Limerick Junction to Heuston Station, Train ID J283 (see Figure 4 for an example of a MK IV). - 35 The unit was a seven-piece set, with the Driving Van Tra"
+        },
+        {
+          "surface": "Heuston",
+          "char_start": 10028,
+          "char_end": 10035,
+          "heading": "Rolling Stock",
+          "page": 18,
+          "evidence": "en involved in a Signal Passed at Danger (SPAD) accident at Limerick Junction on the 26 th August and was returning to Heuston, Dublin. - 38 No factors related to the rolling stock were found to have contributed to the accident. ## Signalling a"
+        },
+        {
+          "surface": "Heuston",
+          "char_start": 15280,
+          "char_end": 15287,
+          "heading": "Events before the accident",
+          "page": 41,
+          "evidence": "- 123 At approximately 23:59 hrs, the last scheduled train (as per the IÉ timetable), Train J219, departed Kildare for Heuston Station. - 124 At approximately 00:10 hrs on the 27 th August 2021, when the ES and GO arrived at the work site. The G"
+        },
+        {
+          "surface": "Heuston Station",
+          "char_start": 15280,
+          "char_end": 15295,
+          "heading": "Events before the accident",
+          "page": 41,
+          "evidence": "- 123 At approximately 23:59 hrs, the last scheduled train (as per the IÉ timetable), Train J219, departed Kildare for Heuston Station. - 124 At approximately 00:10 hrs on the 27 th August 2021, when the ES and GO arrived at the work site. The GO exited"
+        },
+        {
+          "surface": "Heuston",
+          "char_start": 15672,
+          "char_end": 15679,
+          "heading": "Events before the accident",
+          "page": 41,
+          "evidence": "T3 Possession was granted. - 125 The ES remained in the van and phoned the PIC to see if the last timetabled train into Heuston (Train J219) had passed through the worksite; the PIC confirmed that he had seen the train pass his location while at t"
+        },
+        {
+          "surface": "Heuston",
+          "char_start": 16808,
+          "char_end": 16815,
+          "heading": "Events during the accident",
+          "page": 42,
+          "evidence": "5 hrs, Train J283 departed Kildare Station, the train had been involved in a SPAD at Limerick Junction was returning to Heuston, Dublin, outside the normal timetable. - 131 The contracted GO that was digging the ballast, turned to put his shovel d"
+        },
+        {
+          "surface": "Heuston",
+          "char_start": 18626,
+          "char_end": 18633,
+          "heading": "Events after the accident in terms of reporting",
+          "page": 43,
+          "evidence": "C reporting no obvious damage to the train and the Mainline Signalman CTC gave permission for Train J283 to continue to Heuston Station. - 142 Around this time, the ES informed the PICOP that while they were doing preparatory work before the posse"
+        },
+        {
+          "surface": "Heuston Station",
+          "char_start": 18626,
+          "char_end": 18641,
+          "heading": "Events after the accident in terms of reporting",
+          "page": 43,
+          "evidence": "C reporting no obvious damage to the train and the Mainline Signalman CTC gave permission for Train J283 to continue to Heuston Station. - 142 Around this time, the ES informed the PICOP that while they were doing preparatory work before the possession a"
+        },
+        {
+          "surface": "Heuston",
+          "char_start": 27393,
+          "char_end": 27400,
+          "heading": "Events after the accident in terms of the inspection of Train J283",
+          "page": 48,
+          "evidence": "accident, no obvious damage to the train was identified (paragraph 141). - 177 A few hours later, a report was sent to Heuston CME Platform Support stating that Train J283 with Generator Car (GC) 4003 leading (to be referred to as Train with GC 4"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,151 @@
+{
+  "doc_id": "DK-10282",
+  "model_version": "gemini-3.7-flash",
+  "entities": [
+    {
+      "name": "Hjørring",
+      "surfaces": [
+        "Hjørring",
+        "Hjørring Station"
+      ],
+      "category": "station",
+      "relation": "site",
+      "relation_detail": "fire occurred during stop at station",
+      "confidence": 1.0,
+      "mentions": [
+        {
+          "surface": "Hjørring",
+          "char_start": 73,
+          "char_end": 81,
+          "heading": "GENERELT",
+          "page": 4,
+          "evidence": "## GENERELT Sagsnummer: 2021-453 Dato: 23-12-2021 Tidspunkt: 07:49 Sted: Hjørring spor 2, ved perron Uheldstype: Ulykke Uheldskategori: Brand Kørselskategori: Togkørsel Infrastrukturforvalter: Banedanm"
+        },
+        {
+          "surface": "Hjørring",
+          "char_start": 515,
+          "char_end": 523,
+          "heading": "Underretning",
+          "page": 4,
+          "evidence": "Havarikommissionen modtog underretning d. 23-12-2021 kl. 07:57 fra Banedanmark om, at der havde været brand i togsæt i Hjørring. Branden var blevet slukket af togets personale. Idet Havarikommissionen vurderer, at hændelsen under andre omstændighe"
+        },
+        {
+          "surface": "Hjørring",
+          "char_start": 797,
+          "char_end": 805,
+          "heading": "1 RESUMÉ",
+          "page": 5,
+          "evidence": "ulykke, besluttede kommissionen at gennemføre en undersøgelse af hændelsen. ## 1 RESUMÉ Under tog NP 1917's ophold på Hjørring Station, bemærkede en passager røg fra bagerste togsæts forreste bogie. Lokomotivføreren konstaterede en mindre brand,"
+        },
+        {
+          "surface": "Hjørring Station",
+          "char_start": 797,
+          "char_end": 813,
+          "heading": "1 RESUMÉ",
+          "page": 5,
+          "evidence": "ulykke, besluttede kommissionen at gennemføre en undersøgelse af hændelsen. ## 1 RESUMÉ Under tog NP 1917's ophold på Hjørring Station, bemærkede en passager røg fra bagerste togsæts forreste bogie. Lokomotivføreren konstaterede en mindre brand, som han"
+        },
+        {
+          "surface": "Hjørring",
+          "char_start": 2998,
+          "char_end": 3006,
+          "heading": "2.1 Beskrivelse af uheldet",
+          "page": 6,
+          "evidence": "ilspænding. ## 2.1 Beskrivelse af uheldet Torsdag d. 23-12-2021 opstod en mindre brand omkring en bogie på et togsæt i Hjørring. ## 2.2 Omstændigheder Tog NP 1917, der bestod af to Desiro togsæt, skulle køre fra Aalborg til Skagen. Da toget stand"
+        },
+        {
+          "surface": "Hjørring",
+          "char_start": 3133,
+          "char_end": 3141,
+          "heading": "2.2 Omstændigheder",
+          "page": 6,
+          "evidence": ".2 Omstændigheder Tog NP 1917, der bestod af to Desiro togsæt, skulle køre fra Aalborg til Skagen. Da toget standsede i Hjørring for passagerudveksling og lokomotivførerskifte, bemærkede en passager, at der kom røg fra det bagerste togsæt (litra DM"
+        },
+        {
+          "surface": "Hjørring",
+          "char_start": 3819,
+          "char_end": 3827,
+          "heading": "3.1 Materieltekniske undersøgelser",
+          "page": 7,
+          "evidence": "sleverandør. ## 3.1 Materieltekniske undersøgelser DM506 blev tilset af personale fra jernbanevirksomhedens værksted i Hjørring, imens togsættet stadig holdt på spor 2 efter hændelsen. Det blev besluttet at flytte DM506 til værkstedsområdet for næ"
+        }
+      ]
+    },
+    {
+      "name": "spor 2",
+      "surfaces": [
+        "spor 2"
+      ],
+      "category": "track",
+      "relation": "site",
+      "relation_detail": "track where train was standing during fire",
+      "confidence": 1.0,
+      "mentions": [
+        {
+          "surface": "spor 2",
+          "char_start": 82,
+          "char_end": 88,
+          "heading": "GENERELT",
+          "page": 4,
+          "evidence": "## GENERELT Sagsnummer: 2021-453 Dato: 23-12-2021 Tidspunkt: 07:49 Sted: Hjørring spor 2, ved perron Uheldstype: Ulykke Uheldskategori: Brand Kørselskategori: Togkørsel Infrastrukturforvalter: Banedanmark Jer"
+        },
+        {
+          "surface": "spor 2",
+          "char_start": 3861,
+          "char_end": 3867,
+          "heading": "3.1 Materieltekniske undersøgelser",
+          "page": 7,
+          "evidence": "rsøgelser DM506 blev tilset af personale fra jernbanevirksomhedens værksted i Hjørring, imens togsættet stadig holdt på spor 2 efter hændelsen. Det blev besluttet at flytte DM506 til værkstedsområdet for nærmere undersøgelse. Her kunne det konsta"
+        }
+      ]
+    },
+    {
+      "name": "Aalborg",
+      "surfaces": [
+        "Aalborg"
+      ],
+      "category": "station",
+      "relation": "route_point",
+      "relation_detail": "origin of train NP 1917",
+      "confidence": 1.0,
+      "mentions": [
+        {
+          "surface": "Aalborg",
+          "char_start": 3092,
+          "char_end": 3099,
+          "heading": "2.2 Omstændigheder",
+          "page": 6,
+          "evidence": "g en bogie på et togsæt i Hjørring. ## 2.2 Omstændigheder Tog NP 1917, der bestod af to Desiro togsæt, skulle køre fra Aalborg til Skagen. Da toget standsede i Hjørring for passagerudveksling og lokomotivførerskifte, bemærkede en passager, at der"
+        }
+      ]
+    },
+    {
+      "name": "Skagen",
+      "surfaces": [
+        "Skagen"
+      ],
+      "category": "station",
+      "relation": "route_point",
+      "relation_detail": "destination of train NP 1917",
+      "confidence": 1.0,
+      "mentions": [
+        {
+          "surface": "Skagen",
+          "char_start": 3104,
+          "char_end": 3110,
+          "heading": "2.2 Omstændigheder",
+          "page": 6,
+          "evidence": "å et togsæt i Hjørring. ## 2.2 Omstændigheder Tog NP 1917, der bestod af to Desiro togsæt, skulle køre fra Aalborg til Skagen. Da toget standsede i Hjørring for passagerudveksling og lokomotivførerskifte, bemærkede en passager, at der kom røg fr"
+        },
+        {
+          "surface": "Skagen",
+          "char_start": 3544,
+          "char_end": 3550,
+          "heading": "2.2 Omstændigheder",
+          "page": 6,
+          "evidence": "bogie. Branden blev slukket med slukningsmidler fra togsættet, hvorefter forreste togsæt efter afkobling fortsatte mod Skagen. ## 2.2.1 Involverede virksomheder Nordjyske Jernbaner, Jernbanevirksomhed. Deutsche Bahn hjulsætværksted, Kassel, Tys"
+        }
+      ]
+    }
+  ]
+}

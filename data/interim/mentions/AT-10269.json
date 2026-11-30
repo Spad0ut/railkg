@@ -1,0 +1,804 @@
+{
+  "doc_id": "AT-10269",
+  "model_version": "gemini-3.7-flash",
+  "entities": [
+    {
+      "name": "13001",
+      "surfaces": [
+        "13001",
+        "13001 (Wien Meidling - Linz Hbf)",
+        "Strecke 13001 (Wien Meidling - Linz Hbf)"
+      ],
+      "category": "line",
+      "relation": "site",
+      "relation_detail": "line of occurrence",
+      "confidence": 1.0,
+      "mentions": [
+        {
+          "surface": "Strecke 13001 (Wien Meidling - Linz Hbf)",
+          "char_start": 4728,
+          "char_end": 4768,
+          "heading": "1.2 Örtlichkeit",
+          "page": 8,
+          "evidence": "rt, klappte während der Fahrt auf und ragte aus dem Lichtraumprofil heraus. ## 1.2 Örtlichkeit IM ÖBB-Infrastruktur AG Strecke 13001 (Wien Meidling - Linz Hbf) Bf St. Pölten Hbf im km 60,563, Bstg 5, Gl 204 Abbildung 1: Skizze Eisenbahnlinien Österreich (Quelle SUB) ## 1.6 Bete"
+        },
+        {
+          "surface": "13001",
+          "char_start": 4736,
+          "char_end": 4741,
+          "heading": "1.2 Örtlichkeit",
+          "page": 8,
+          "evidence": "pte während der Fahrt auf und ragte aus dem Lichtraumprofil heraus. ## 1.2 Örtlichkeit IM ÖBB-Infrastruktur AG Strecke 13001 (Wien Meidling - Linz Hbf) Bf St. Pölten Hbf im km 60,563, Bstg 5, Gl 204 Abbildung 1: Skizze Eisenbahnlinien Österreic"
+        },
+        {
+          "surface": "13001 (Wien Meidling - Linz Hbf)",
+          "char_start": 4736,
+          "char_end": 4768,
+          "heading": "1.2 Örtlichkeit",
+          "page": 8,
+          "evidence": "pte während der Fahrt auf und ragte aus dem Lichtraumprofil heraus. ## 1.2 Örtlichkeit IM ÖBB-Infrastruktur AG Strecke 13001 (Wien Meidling - Linz Hbf) Bf St. Pölten Hbf im km 60,563, Bstg 5, Gl 204 Abbildung 1: Skizze Eisenbahnlinien Österreich (Quelle SUB) ## 1.6 Bete"
+        }
+      ]
+    },
+    {
+      "name": "St. Pölten Hbf",
+      "surfaces": [
+        "St. Pölten Hbf",
+        "Bf St. Pölten Hbf",
+        "Bf St. Pölten",
+        "St. Pölten"
+      ],
+      "category": "station",
+      "relation": "site",
+      "relation_detail": "station where collision occurred",
+      "confidence": 1.0,
+      "mentions": [
+        {
+          "surface": "Bf St. Pölten Hbf",
+          "char_start": 4769,
+          "char_end": 4786,
+          "heading": "1.2 Örtlichkeit",
+          "page": 8,
+          "evidence": "te aus dem Lichtraumprofil heraus. ## 1.2 Örtlichkeit IM ÖBB-Infrastruktur AG Strecke 13001 (Wien Meidling - Linz Hbf) Bf St. Pölten Hbf im km 60,563, Bstg 5, Gl 204 Abbildung 1: Skizze Eisenbahnlinien Österreich (Quelle SUB) ## 1.6 Beteiligte Fahrten EV"
+        },
+        {
+          "surface": "Bf St. Pölten",
+          "char_start": 4769,
+          "char_end": 4782,
+          "heading": "1.2 Örtlichkeit",
+          "page": 8,
+          "evidence": "te aus dem Lichtraumprofil heraus. ## 1.2 Örtlichkeit IM ÖBB-Infrastruktur AG Strecke 13001 (Wien Meidling - Linz Hbf) Bf St. Pölten Hbf im km 60,563, Bstg 5, Gl 204 Abbildung 1: Skizze Eisenbahnlinien Österreich (Quelle SUB) ## 1.6 Beteiligte Fahrten"
+        },
+        {
+          "surface": "St. Pölten Hbf",
+          "char_start": 4772,
+          "char_end": 4786,
+          "heading": "1.2 Örtlichkeit",
+          "page": 8,
+          "evidence": "aus dem Lichtraumprofil heraus. ## 1.2 Örtlichkeit IM ÖBB-Infrastruktur AG Strecke 13001 (Wien Meidling - Linz Hbf) Bf St. Pölten Hbf im km 60,563, Bstg 5, Gl 204 Abbildung 1: Skizze Eisenbahnlinien Österreich (Quelle SUB) ## 1.6 Beteiligte Fahrten EV"
+        },
+        {
+          "surface": "St. Pölten",
+          "char_start": 4772,
+          "char_end": 4782,
+          "heading": "1.2 Örtlichkeit",
+          "page": 8,
+          "evidence": "aus dem Lichtraumprofil heraus. ## 1.2 Örtlichkeit IM ÖBB-Infrastruktur AG Strecke 13001 (Wien Meidling - Linz Hbf) Bf St. Pölten Hbf im km 60,563, Bstg 5, Gl 204 Abbildung 1: Skizze Eisenbahnlinien Österreich (Quelle SUB) ## 1.6 Beteiligte Fahrten"
+        },
+        {
+          "surface": "Bf St. Pölten Hbf",
+          "char_start": 6324,
+          "char_end": 6344,
+          "heading": "1.7.2 Auszug aus ÖBB Buchfahrplan",
+          "page": 11,
+          "evidence": "4: Auszug aus dem Musterfahrplan M 9011 (Quelle ÖBB) Gemäß Buchfahrplan Heft 110-1, Musterfahrplan M 9011 ist im Bf St. Pölten Hbf / Vorfallbereich eine Fahrplangeschwindigkeit von 80 km/h zugelassen. RJ 160 verkehrt nach dem Musterfahrplan M 9011"
+        },
+        {
+          "surface": "Bf St. Pölten",
+          "char_start": 6324,
+          "char_end": 6339,
+          "heading": "1.7.2 Auszug aus ÖBB Buchfahrplan",
+          "page": 11,
+          "evidence": "4: Auszug aus dem Musterfahrplan M 9011 (Quelle ÖBB) Gemäß Buchfahrplan Heft 110-1, Musterfahrplan M 9011 ist im Bf St. Pölten Hbf / Vorfallbereich eine Fahrplangeschwindigkeit von 80 km/h zugelassen. RJ 160 verkehrt nach dem Musterfahrplan M"
+        },
+        {
+          "surface": "St. Pölten Hbf",
+          "char_start": 6328,
+          "char_end": 6344,
+          "heading": "1.7.2 Auszug aus ÖBB Buchfahrplan",
+          "page": 11,
+          "evidence": "Auszug aus dem Musterfahrplan M 9011 (Quelle ÖBB) Gemäß Buchfahrplan Heft 110-1, Musterfahrplan M 9011 ist im Bf St. Pölten Hbf / Vorfallbereich eine Fahrplangeschwindigkeit von 80 km/h zugelassen. RJ 160 verkehrt nach dem Musterfahrplan M 9011"
+        },
+        {
+          "surface": "St. Pölten",
+          "char_start": 6328,
+          "char_end": 6339,
+          "heading": "1.7.2 Auszug aus ÖBB Buchfahrplan",
+          "page": 11,
+          "evidence": "Auszug aus dem Musterfahrplan M 9011 (Quelle ÖBB) Gemäß Buchfahrplan Heft 110-1, Musterfahrplan M 9011 ist im Bf St. Pölten Hbf / Vorfallbereich eine Fahrplangeschwindigkeit von 80 km/h zugelassen. RJ 160 verkehrt nach dem Musterfahrplan M"
+        },
+        {
+          "surface": "Bf St. Pölten Hbf",
+          "char_start": 6544,
+          "char_end": 6561,
+          "heading": "2.1 Allgemeines",
+          "page": 11,
+          "evidence": "verkehrt nach dem Musterfahrplan M 9011. ## 2.1 Allgemeines Bei der signalmäßig tauglichen Einfahrt von RJ 160 in den Bf St. Pölten Hbf auf Gl 204 kollidierte eine offen stehende, linke Seitenschürze (Grauwasserabdeckung) vom 12. Wagen (73 81 8590.541-6)"
+        },
+        {
+          "surface": "Bf St. Pölten",
+          "char_start": 6544,
+          "char_end": 6557,
+          "heading": "2.1 Allgemeines",
+          "page": 11,
+          "evidence": "verkehrt nach dem Musterfahrplan M 9011. ## 2.1 Allgemeines Bei der signalmäßig tauglichen Einfahrt von RJ 160 in den Bf St. Pölten Hbf auf Gl 204 kollidierte eine offen stehende, linke Seitenschürze (Grauwasserabdeckung) vom 12. Wagen (73 81 8590.541"
+        },
+        {
+          "surface": "St. Pölten Hbf",
+          "char_start": 6547,
+          "char_end": 6561,
+          "heading": "2.1 Allgemeines",
+          "page": 11,
+          "evidence": "rkehrt nach dem Musterfahrplan M 9011. ## 2.1 Allgemeines Bei der signalmäßig tauglichen Einfahrt von RJ 160 in den Bf St. Pölten Hbf auf Gl 204 kollidierte eine offen stehende, linke Seitenschürze (Grauwasserabdeckung) vom 12. Wagen (73 81 8590.541-6)"
+        },
+        {
+          "surface": "St. Pölten",
+          "char_start": 6547,
+          "char_end": 6557,
+          "heading": "2.1 Allgemeines",
+          "page": 11,
+          "evidence": "rkehrt nach dem Musterfahrplan M 9011. ## 2.1 Allgemeines Bei der signalmäßig tauglichen Einfahrt von RJ 160 in den Bf St. Pölten Hbf auf Gl 204 kollidierte eine offen stehende, linke Seitenschürze (Grauwasserabdeckung) vom 12. Wagen (73 81 8590.541"
+        },
+        {
+          "surface": "Bf St. Pölten Hbf",
+          "char_start": 7767,
+          "char_end": 7784,
+          "heading": "2.1 Allgemeines",
+          "page": 11,
+          "evidence": "ein Fahrzeugteil im Gleis liegend bemerkt und wurde nach einem erfolglosen Versuch der Verständigung des Fdl Bf St. Pölten Hbf die VLS telefonisch in Kenntnis gesetzt. Die VLS ordnete einen außerplanmäßigen Halt im Bf Pöchlarn zur Kontrolle des Z"
+        },
+        {
+          "surface": "Bf St. Pölten",
+          "char_start": 7767,
+          "char_end": 7780,
+          "heading": "2.1 Allgemeines",
+          "page": 11,
+          "evidence": "ein Fahrzeugteil im Gleis liegend bemerkt und wurde nach einem erfolglosen Versuch der Verständigung des Fdl Bf St. Pölten Hbf die VLS telefonisch in Kenntnis gesetzt. Die VLS ordnete einen außerplanmäßigen Halt im Bf Pöchlarn zur Kontrolle d"
+        },
+        {
+          "surface": "St. Pölten Hbf",
+          "char_start": 7770,
+          "char_end": 7784,
+          "heading": "2.1 Allgemeines",
+          "page": 11,
+          "evidence": "n Fahrzeugteil im Gleis liegend bemerkt und wurde nach einem erfolglosen Versuch der Verständigung des Fdl Bf St. Pölten Hbf die VLS telefonisch in Kenntnis gesetzt. Die VLS ordnete einen außerplanmäßigen Halt im Bf Pöchlarn zur Kontrolle des Z"
+        },
+        {
+          "surface": "St. Pölten",
+          "char_start": 7770,
+          "char_end": 7780,
+          "heading": "2.1 Allgemeines",
+          "page": 11,
+          "evidence": "n Fahrzeugteil im Gleis liegend bemerkt und wurde nach einem erfolglosen Versuch der Verständigung des Fdl Bf St. Pölten Hbf die VLS telefonisch in Kenntnis gesetzt. Die VLS ordnete einen außerplanmäßigen Halt im Bf Pöchlarn zur Kontrolle d"
+        },
+        {
+          "surface": "Bf St. Pölten Hbf",
+          "char_start": 8417,
+          "char_end": 8434,
+          "heading": "2.1 Allgemeines",
+          "page": 11,
+          "evidence": "informiert. Zum gleichen Zeitpunkt wurde durch die ARAMIS Zuglenkung (Selbststellbetrieb) für Z 904 die Einfahrt im Bf St. Pölten Hbf auf Gl 204 gestellt. RJ 160 befand sich zu diesem Zeitpunkt bereits im Abschnitt b34 vor der Einfahrt in de"
+        },
+        {
+          "surface": "Bf St. Pölten",
+          "char_start": 8417,
+          "char_end": 8430,
+          "heading": "2.1 Allgemeines",
+          "page": 11,
+          "evidence": "informiert. Zum gleichen Zeitpunkt wurde durch die ARAMIS Zuglenkung (Selbststellbetrieb) für Z 904 die Einfahrt im Bf St. Pölten Hbf auf Gl 204 gestellt. RJ 160 befand sich zu diesem Zeitpunkt bereits im Abschnitt b34 vor der Einfahrt i"
+        },
+        {
+          "surface": "St. Pölten Hbf",
+          "char_start": 8420,
+          "char_end": 8434,
+          "heading": "2.1 Allgemeines",
+          "page": 11,
+          "evidence": "formiert. Zum gleichen Zeitpunkt wurde durch die ARAMIS Zuglenkung (Selbststellbetrieb) für Z 904 die Einfahrt im Bf St. Pölten Hbf auf Gl 204 gestellt. RJ 160 befand sich zu diesem Zeitpunkt bereits im Abschnitt b34 vor der Einfahrt in de"
+        },
+        {
+          "surface": "St. Pölten",
+          "char_start": 8420,
+          "char_end": 8430,
+          "heading": "2.1 Allgemeines",
+          "page": 11,
+          "evidence": "formiert. Zum gleichen Zeitpunkt wurde durch die ARAMIS Zuglenkung (Selbststellbetrieb) für Z 904 die Einfahrt im Bf St. Pölten Hbf auf Gl 204 gestellt. RJ 160 befand sich zu diesem Zeitpunkt bereits im Abschnitt b34 vor der Einfahrt i"
+        },
+        {
+          "surface": "Bf St. Pölten Hbf",
+          "char_start": 8814,
+          "char_end": 8831,
+          "heading": "2.1 Allgemeines",
+          "page": 12,
+          "evidence": "iert und beauftragt, Nachschau zu halten. Zu diesem Zeitpunkt befand sich Z 904 bereits im Bereich des freizeigenden ES Bf St. Pölten Hbf. Im Bereich des Bahnsteiganfangs (Bstg 5) überfuhr Z 904 ein im Gl 204 zwischen den Schienen liegendes Objekt ber"
+        },
+        {
+          "surface": "Bf St. Pölten",
+          "char_start": 8814,
+          "char_end": 8827,
+          "heading": "2.1 Allgemeines",
+          "page": 12,
+          "evidence": "iert und beauftragt, Nachschau zu halten. Zu diesem Zeitpunkt befand sich Z 904 bereits im Bereich des freizeigenden ES Bf St. Pölten Hbf. Im Bereich des Bahnsteiganfangs (Bstg 5) überfuhr Z 904 ein im Gl 204 zwischen den Schienen liegendes Objekt"
+        },
+        {
+          "surface": "St. Pölten Hbf",
+          "char_start": 8817,
+          "char_end": 8831,
+          "heading": "2.1 Allgemeines",
+          "page": 12,
+          "evidence": "t und beauftragt, Nachschau zu halten. Zu diesem Zeitpunkt befand sich Z 904 bereits im Bereich des freizeigenden ES Bf St. Pölten Hbf. Im Bereich des Bahnsteiganfangs (Bstg 5) überfuhr Z 904 ein im Gl 204 zwischen den Schienen liegendes Objekt ber"
+        },
+        {
+          "surface": "St. Pölten",
+          "char_start": 8817,
+          "char_end": 8827,
+          "heading": "2.1 Allgemeines",
+          "page": 12,
+          "evidence": "t und beauftragt, Nachschau zu halten. Zu diesem Zeitpunkt befand sich Z 904 bereits im Bereich des freizeigenden ES Bf St. Pölten Hbf. Im Bereich des Bahnsteiganfangs (Bstg 5) überfuhr Z 904 ein im Gl 204 zwischen den Schienen liegendes Objekt"
+        },
+        {
+          "surface": "Bf St. Pölten Hbf",
+          "char_start": 11221,
+          "char_end": 11238,
+          "heading": "7.5.1 Auswertung für RJ 160 ÖBB PV AG",
+          "page": 21,
+          "evidence": "RJ 160 - -Westbahn GmbH EVU Z 904 ## 7.5.1 Auswertung für RJ 160 ÖBB PV AG Abbildung 14: Kollisionsstelle und Halt im Bf St. Pölten Hbf von RJ 160 (Quelle ÖBB Infra) Im Diagramm in Abbildung 14 ist auf der horizontalen Achse die Zeit und auf der senkrecht"
+        },
+        {
+          "surface": "Bf St. Pölten",
+          "char_start": 11221,
+          "char_end": 11234,
+          "heading": "7.5.1 Auswertung für RJ 160 ÖBB PV AG",
+          "page": 21,
+          "evidence": "RJ 160 - -Westbahn GmbH EVU Z 904 ## 7.5.1 Auswertung für RJ 160 ÖBB PV AG Abbildung 14: Kollisionsstelle und Halt im Bf St. Pölten Hbf von RJ 160 (Quelle ÖBB Infra) Im Diagramm in Abbildung 14 ist auf der horizontalen Achse die Zeit und auf der senkr"
+        },
+        {
+          "surface": "St. Pölten Hbf",
+          "char_start": 11224,
+          "char_end": 11238,
+          "heading": "7.5.1 Auswertung für RJ 160 ÖBB PV AG",
+          "page": 21,
+          "evidence": "160 - -Westbahn GmbH EVU Z 904 ## 7.5.1 Auswertung für RJ 160 ÖBB PV AG Abbildung 14: Kollisionsstelle und Halt im Bf St. Pölten Hbf von RJ 160 (Quelle ÖBB Infra) Im Diagramm in Abbildung 14 ist auf der horizontalen Achse die Zeit und auf der senkrecht"
+        },
+        {
+          "surface": "St. Pölten",
+          "char_start": 11224,
+          "char_end": 11234,
+          "heading": "7.5.1 Auswertung für RJ 160 ÖBB PV AG",
+          "page": 21,
+          "evidence": "160 - -Westbahn GmbH EVU Z 904 ## 7.5.1 Auswertung für RJ 160 ÖBB PV AG Abbildung 14: Kollisionsstelle und Halt im Bf St. Pölten Hbf von RJ 160 (Quelle ÖBB Infra) Im Diagramm in Abbildung 14 ist auf der horizontalen Achse die Zeit und auf der senkr"
+        },
+        {
+          "surface": "Bf St. Pölten Hbf",
+          "char_start": 13902,
+          "char_end": 13919,
+          "heading": "Anmerkung SUB: eingearbeitet",
+          "page": 29,
+          "evidence": "len. 7. zu Punkt 1.7.2, Auszug aus ÖBB Buchfahrplan, Text, 'Gemäß Buchfahrplan Heft 110-1, Fahrplanmuster M 9011 ist im Bf St. Pölten Hbf eine Fahrplangeschwindigkeit von 80 km/h zugelassen.': - im Text wäre der Begriff 'Fahrplanmuster' durch den Begriff 'M"
+        },
+        {
+          "surface": "Bf St. Pölten",
+          "char_start": 13902,
+          "char_end": 13915,
+          "heading": "Anmerkung SUB: eingearbeitet",
+          "page": 29,
+          "evidence": "len. 7. zu Punkt 1.7.2, Auszug aus ÖBB Buchfahrplan, Text, 'Gemäß Buchfahrplan Heft 110-1, Fahrplanmuster M 9011 ist im Bf St. Pölten Hbf eine Fahrplangeschwindigkeit von 80 km/h zugelassen.': - im Text wäre der Begriff 'Fahrplanmuster' durch den Begrif"
+        },
+        {
+          "surface": "St. Pölten Hbf",
+          "char_start": 13905,
+          "char_end": 13919,
+          "heading": "Anmerkung SUB: eingearbeitet",
+          "page": 29,
+          "evidence": ". 7. zu Punkt 1.7.2, Auszug aus ÖBB Buchfahrplan, Text, 'Gemäß Buchfahrplan Heft 110-1, Fahrplanmuster M 9011 ist im Bf St. Pölten Hbf eine Fahrplangeschwindigkeit von 80 km/h zugelassen.': - im Text wäre der Begriff 'Fahrplanmuster' durch den Begriff 'M"
+        },
+        {
+          "surface": "St. Pölten",
+          "char_start": 13905,
+          "char_end": 13915,
+          "heading": "Anmerkung SUB: eingearbeitet",
+          "page": 29,
+          "evidence": ". 7. zu Punkt 1.7.2, Auszug aus ÖBB Buchfahrplan, Text, 'Gemäß Buchfahrplan Heft 110-1, Fahrplanmuster M 9011 ist im Bf St. Pölten Hbf eine Fahrplangeschwindigkeit von 80 km/h zugelassen.': - im Text wäre der Begriff 'Fahrplanmuster' durch den Begrif"
+        },
+        {
+          "surface": "Bf St. Pölten Hbf",
+          "char_start": 14824,
+          "char_end": 14841,
+          "heading": "Anmerkung SUB: eingearbeitet",
+          "page": 29,
+          "evidence": "es Mitarbeiters Maßnahmen eingeleitet? - vierter Absatz, 'Die VLS wurde unmittelbar nach der Abfahrt von RJ 160 aus dem Bf St. Pölten Hbf verständigt und ordnete einen außerplanmäßigen Halt im Bf Pöchlarn zur Kontrolle des Zugverbandes an.' Da die VLS 'unmi"
+        },
+        {
+          "surface": "Bf St. Pölten",
+          "char_start": 14824,
+          "char_end": 14837,
+          "heading": "Anmerkung SUB: eingearbeitet",
+          "page": 29,
+          "evidence": "es Mitarbeiters Maßnahmen eingeleitet? - vierter Absatz, 'Die VLS wurde unmittelbar nach der Abfahrt von RJ 160 aus dem Bf St. Pölten Hbf verständigt und ordnete einen außerplanmäßigen Halt im Bf Pöchlarn zur Kontrolle des Zugverbandes an.' Da die VLS '"
+        },
+        {
+          "surface": "St. Pölten Hbf",
+          "char_start": 14827,
+          "char_end": 14841,
+          "heading": "Anmerkung SUB: eingearbeitet",
+          "page": 29,
+          "evidence": "Mitarbeiters Maßnahmen eingeleitet? - vierter Absatz, 'Die VLS wurde unmittelbar nach der Abfahrt von RJ 160 aus dem Bf St. Pölten Hbf verständigt und ordnete einen außerplanmäßigen Halt im Bf Pöchlarn zur Kontrolle des Zugverbandes an.' Da die VLS 'unmi"
+        },
+        {
+          "surface": "St. Pölten",
+          "char_start": 14827,
+          "char_end": 14837,
+          "heading": "Anmerkung SUB: eingearbeitet",
+          "page": 29,
+          "evidence": "Mitarbeiters Maßnahmen eingeleitet? - vierter Absatz, 'Die VLS wurde unmittelbar nach der Abfahrt von RJ 160 aus dem Bf St. Pölten Hbf verständigt und ordnete einen außerplanmäßigen Halt im Bf Pöchlarn zur Kontrolle des Zugverbandes an.' Da die VLS '"
+        },
+        {
+          "surface": "Bf St. Pölten",
+          "char_start": 15526,
+          "char_end": 15539,
+          "heading": "Anmerkung SUB: eingearbeitet",
+          "page": 30,
+          "evidence": "en? - fünfter Absatz, 'Etwa 10 Minuten nach der Abfahrt von RJ 160 fuhr Z 904 der Westbahn GmbH auf demselben Gl 204 im Bf St. Pölten ein und hielt am Bstg 5 zum planmäßigen Fahrgastwechsel. Unmittelbar vor dem Stillstand überfuhr Z 904 ein im Gl 204 zw"
+        },
+        {
+          "surface": "St. Pölten",
+          "char_start": 15529,
+          "char_end": 15539,
+          "heading": "Anmerkung SUB: eingearbeitet",
+          "page": 30,
+          "evidence": "- fünfter Absatz, 'Etwa 10 Minuten nach der Abfahrt von RJ 160 fuhr Z 904 der Westbahn GmbH auf demselben Gl 204 im Bf St. Pölten ein und hielt am Bstg 5 zum planmäßigen Fahrgastwechsel. Unmittelbar vor dem Stillstand überfuhr Z 904 ein im Gl 204 zw"
+        }
+      ]
+    },
+    {
+      "name": "60,563",
+      "surfaces": [
+        "km 60,563",
+        "60,563"
+      ],
+      "category": "kilometre post",
+      "relation": "site",
+      "relation_detail": "kilometre position of collision",
+      "confidence": 1.0,
+      "mentions": [
+        {
+          "surface": "km 60,563",
+          "char_start": 4790,
+          "char_end": 4799,
+          "heading": "1.2 Örtlichkeit",
+          "page": 8,
+          "evidence": "rofil heraus. ## 1.2 Örtlichkeit IM ÖBB-Infrastruktur AG Strecke 13001 (Wien Meidling - Linz Hbf) Bf St. Pölten Hbf im km 60,563, Bstg 5, Gl 204 Abbildung 1: Skizze Eisenbahnlinien Österreich (Quelle SUB) ## 1.6 Beteiligte Fahrten EVU, RJ 160 = Ö"
+        },
+        {
+          "surface": "60,563",
+          "char_start": 4793,
+          "char_end": 4799,
+          "heading": "1.2 Örtlichkeit",
+          "page": 8,
+          "evidence": "il heraus. ## 1.2 Örtlichkeit IM ÖBB-Infrastruktur AG Strecke 13001 (Wien Meidling - Linz Hbf) Bf St. Pölten Hbf im km 60,563, Bstg 5, Gl 204 Abbildung 1: Skizze Eisenbahnlinien Österreich (Quelle SUB) ## 1.6 Beteiligte Fahrten EVU, RJ 160 = Ö"
+        }
+      ]
+    },
+    {
+      "name": "Gl 204",
+      "surfaces": [
+        "Gl 204"
+      ],
+      "category": "track",
+      "relation": "site",
+      "relation_detail": "track of collision",
+      "confidence": 1.0,
+      "mentions": [
+        {
+          "surface": "Gl 204",
+          "char_start": 4382,
+          "char_end": 4388,
+          "heading": "Folgen",
+          "page": 7,
+          "evidence": "torat, Unternehmen/Stelle = . Vertretung des Personal, Unternehmen/Stelle = ## Folgen Der nachfolgende, auf demselben Gl 204 einfahrende Zug 904 der Westbahn GmbH passierte um 08:09 Uhr die Stelle mit den Trümmern der verlorenen Seitenschürze."
+        },
+        {
+          "surface": "Gl 204",
+          "char_start": 4809,
+          "char_end": 4815,
+          "heading": "1.2 Örtlichkeit",
+          "page": 8,
+          "evidence": ".2 Örtlichkeit IM ÖBB-Infrastruktur AG Strecke 13001 (Wien Meidling - Linz Hbf) Bf St. Pölten Hbf im km 60,563, Bstg 5, Gl 204 Abbildung 1: Skizze Eisenbahnlinien Österreich (Quelle SUB) ## 1.6 Beteiligte Fahrten EVU, RJ 160 = ÖBB PV AG. EVU, Z"
+        },
+        {
+          "surface": "Gl 204",
+          "char_start": 6566,
+          "char_end": 6572,
+          "heading": "2.1 Allgemeines",
+          "page": 11,
+          "evidence": "terfahrplan M 9011. ## 2.1 Allgemeines Bei der signalmäßig tauglichen Einfahrt von RJ 160 in den Bf St. Pölten Hbf auf Gl 204 kollidierte eine offen stehende, linke Seitenschürze (Grauwasserabdeckung) vom 12. Wagen (73 81 8590.541-6) im Zugverba"
+        },
+        {
+          "surface": "Gl 204",
+          "char_start": 8441,
+          "char_end": 8447,
+          "heading": "2.1 Allgemeines",
+          "page": 11,
+          "evidence": "en Zeitpunkt wurde durch die ARAMIS Zuglenkung (Selbststellbetrieb) für Z 904 die Einfahrt im Bf St. Pölten Hbf auf Gl 204 gestellt. RJ 160 befand sich zu diesem Zeitpunkt bereits im Abschnitt b34 vor der Einfahrt in den Bf Prinzers"
+        },
+        {
+          "surface": "Gl 204",
+          "char_start": 8898,
+          "char_end": 8904,
+          "heading": "2.1 Allgemeines",
+          "page": 12,
+          "evidence": "its im Bereich des freizeigenden ES Bf St. Pölten Hbf. Im Bereich des Bahnsteiganfangs (Bstg 5) überfuhr Z 904 ein im Gl 204 zwischen den Schienen liegendes Objekt berührungsfrei. Dieses Objekt war vermutlich ein Bestandteil der Seitens"
+        },
+        {
+          "surface": "Gl 204",
+          "char_start": 15516,
+          "char_end": 15522,
+          "heading": "Anmerkung SUB: eingearbeitet",
+          "page": 30,
+          "evidence": "ndigt wurden? - fünfter Absatz, 'Etwa 10 Minuten nach der Abfahrt von RJ 160 fuhr Z 904 der Westbahn GmbH auf demselben Gl 204 im Bf St. Pölten ein und hielt am Bstg 5 zum planmäßigen Fahrgastwechsel. Unmittelbar vor dem Stillstand überfuhr Z 904"
+        },
+        {
+          "surface": "Gl 204",
+          "char_start": 15650,
+          "char_end": 15656,
+          "heading": "Anmerkung SUB: eingearbeitet",
+          "page": 30,
+          "evidence": "t. Pölten ein und hielt am Bstg 5 zum planmäßigen Fahrgastwechsel. Unmittelbar vor dem Stillstand überfuhr Z 904 ein im Gl 204 zwischen den Schienen liegendes Objekt berührungsfrei.' Aufgrund der Darstellung, dass der Zug 409 unmittelbar vor dem"
+        }
+      ]
+    },
+    {
+      "name": "Bstg 5",
+      "surfaces": [
+        "Bstg 5",
+        "Bst 5",
+        "Bstg"
+      ],
+      "category": "other element",
+      "relation": "site",
+      "relation_detail": "platform struck by train skirt",
+      "confidence": 1.0,
+      "mentions": [
+        {
+          "surface": "Bstg",
+          "char_start": 480,
+          "char_end": 484,
+          "heading": "Verzeichnis der Abkürzungen und Begriffe",
+          "page": 4,
+          "evidence": "erkehr Bf Bahnhof BFZ Betriebsfernsteuerzentrale BMVIT, bmvit Bundesministerium für Verkehr, Innovation und Technologie Bstg Bahnsteig ECM Entity in charge of maintenance (Instandhaltungsverantwortlicher) EVU Eisenbahnverkehrsunternehmen Fdl -"
+        },
+        {
+          "surface": "Bstg 5",
+          "char_start": 4801,
+          "char_end": 4807,
+          "heading": "1.2 Örtlichkeit",
+          "page": 8,
+          "evidence": "s. ## 1.2 Örtlichkeit IM ÖBB-Infrastruktur AG Strecke 13001 (Wien Meidling - Linz Hbf) Bf St. Pölten Hbf im km 60,563, Bstg 5, Gl 204 Abbildung 1: Skizze Eisenbahnlinien Österreich (Quelle SUB) ## 1.6 Beteiligte Fahrten EVU, RJ 160 = ÖBB PV AG"
+        },
+        {
+          "surface": "Bstg",
+          "char_start": 4801,
+          "char_end": 4805,
+          "heading": "1.2 Örtlichkeit",
+          "page": 8,
+          "evidence": "s. ## 1.2 Örtlichkeit IM ÖBB-Infrastruktur AG Strecke 13001 (Wien Meidling - Linz Hbf) Bf St. Pölten Hbf im km 60,563, Bstg 5, Gl 204 Abbildung 1: Skizze Eisenbahnlinien Österreich (Quelle SUB) ## 1.6 Beteiligte Fahrten EVU, RJ 160 = ÖBB PV"
+        },
+        {
+          "surface": "Bstg 5",
+          "char_start": 6718,
+          "char_end": 6724,
+          "heading": "2.1 Allgemeines",
+          "page": 11,
+          "evidence": "ehende, linke Seitenschürze (Grauwasserabdeckung) vom 12. Wagen (73 81 8590.541-6) im Zugverband mit dem Beginn des Bstg 5 bei einer Geschwindigkeit von etwa 35 km/h. In der Folge wurde die Seitenschürze in Fahrtrichtung in den Ra"
+        },
+        {
+          "surface": "Bstg",
+          "char_start": 6718,
+          "char_end": 6722,
+          "heading": "2.1 Allgemeines",
+          "page": 11,
+          "evidence": "ehende, linke Seitenschürze (Grauwasserabdeckung) vom 12. Wagen (73 81 8590.541-6) im Zugverband mit dem Beginn des Bstg 5 bei einer Geschwindigkeit von etwa 35 km/h. In der Folge wurde die Seitenschürze in Fahrtrichtung in den"
+        },
+        {
+          "surface": "Bstg 5",
+          "char_start": 7337,
+          "char_end": 7343,
+          "heading": "2.1 Allgemeines",
+          "page": 11,
+          "evidence": "Schienen zu liegen. Der Tfzf und die beiden Zugbegleiter bemerkten den Vorfall nicht. Der Zug kam unmittelbar danach am Bstg 5 zum Stillstand, um den geplanten Fahrgastwechsel durchzuführen. Der bei der Kollision erzeugte akustische 'Knall' ('Sch"
+        },
+        {
+          "surface": "Bstg",
+          "char_start": 7337,
+          "char_end": 7341,
+          "heading": "2.1 Allgemeines",
+          "page": 11,
+          "evidence": "Schienen zu liegen. Der Tfzf und die beiden Zugbegleiter bemerkten den Vorfall nicht. Der Zug kam unmittelbar danach am Bstg 5 zum Stillstand, um den geplanten Fahrgastwechsel durchzuführen. Der bei der Kollision erzeugte akustische 'Knall' ('S"
+        },
+        {
+          "surface": "Bstg",
+          "char_start": 7500,
+          "char_end": 7504,
+          "heading": "2.1 Allgemeines",
+          "page": 11,
+          "evidence": "rgastwechsel durchzuführen. Der bei der Kollision erzeugte akustische 'Knall' ('Scheppern') wurde von einem zufällig am Bstg befindlichen Mitarbeiter der ÖBB PV AG gehört, ohne jedoch etwas Auffälliges feststellen zu können. Erst nach der Abfah"
+        },
+        {
+          "surface": "Bstg 5",
+          "char_start": 8866,
+          "char_end": 8872,
+          "heading": "2.1 Allgemeines",
+          "page": 12,
+          "evidence": "Zeitpunkt befand sich Z 904 bereits im Bereich des freizeigenden ES Bf St. Pölten Hbf. Im Bereich des Bahnsteiganfangs (Bstg 5) überfuhr Z 904 ein im Gl 204 zwischen den Schienen liegendes Objekt berührungsfrei. Dieses Objekt war vermutl"
+        },
+        {
+          "surface": "Bstg",
+          "char_start": 8866,
+          "char_end": 8870,
+          "heading": "2.1 Allgemeines",
+          "page": 12,
+          "evidence": "Zeitpunkt befand sich Z 904 bereits im Bereich des freizeigenden ES Bf St. Pölten Hbf. Im Bereich des Bahnsteiganfangs (Bstg 5) überfuhr Z 904 ein im Gl 204 zwischen den Schienen liegendes Objekt berührungsfrei. Dieses Objekt war vermu"
+        },
+        {
+          "surface": "Bstg 5",
+          "char_start": 11512,
+          "char_end": 11518,
+          "heading": "7.5.1 Auswertung für RJ 160 ÖBB PV AG",
+          "page": 21,
+          "evidence": "tragen. Der schwarze Pfeil kennzeichnet den Kollisionszeitpunkt bei etwa 35 km/h der Seitenschürze mit dem Beginn des Bstg 5. Unmittelbar danach ist der planmäßige Aufenthalt zum Fahrgastwechsel als Nulllinie zu erkennen. ## Zitat E"
+        },
+        {
+          "surface": "Bstg",
+          "char_start": 11512,
+          "char_end": 11516,
+          "heading": "7.5.1 Auswertung für RJ 160 ÖBB PV AG",
+          "page": 21,
+          "evidence": "tragen. Der schwarze Pfeil kennzeichnet den Kollisionszeitpunkt bei etwa 35 km/h der Seitenschürze mit dem Beginn des Bstg 5. Unmittelbar danach ist der planmäßige Aufenthalt zum Fahrgastwechsel als Nulllinie zu erkennen. ## Zitat"
+        },
+        {
+          "surface": "Bstg",
+          "char_start": 13006,
+          "char_end": 13010,
+          "heading": "13 Ursache",
+          "page": 27,
+          "evidence": "ht ordnungsgemäß gesichert, klappte während der Fahrt auf, ragte aus dem Lichtraumprofil heraus und kollidierte mit dem Bstg. ## Anmerkung SUB: eingearbeitet 4. zu Punkt 1.5, Örtliche Verhältnisse: - in der Abb. 2 wären zur besseren geo"
+        },
+        {
+          "surface": "Bstg 5",
+          "char_start": 15557,
+          "char_end": 15563,
+          "heading": "Anmerkung SUB: eingearbeitet",
+          "page": 30,
+          "evidence": "Minuten nach der Abfahrt von RJ 160 fuhr Z 904 der Westbahn GmbH auf demselben Gl 204 im Bf St. Pölten ein und hielt am Bstg 5 zum planmäßigen Fahrgastwechsel. Unmittelbar vor dem Stillstand überfuhr Z 904 ein im Gl 204 zwischen den Schienen lieg"
+        },
+        {
+          "surface": "Bstg",
+          "char_start": 15557,
+          "char_end": 15561,
+          "heading": "Anmerkung SUB: eingearbeitet",
+          "page": 30,
+          "evidence": "Minuten nach der Abfahrt von RJ 160 fuhr Z 904 der Westbahn GmbH auf demselben Gl 204 im Bf St. Pölten ein und hielt am Bstg 5 zum planmäßigen Fahrgastwechsel. Unmittelbar vor dem Stillstand überfuhr Z 904 ein im Gl 204 zwischen den Schienen li"
+        }
+      ]
+    },
+    {
+      "name": "ES Bf St. Pölten Hbf",
+      "surfaces": [
+        "ES Bf St. Pölten Hbf"
+      ],
+      "category": "signal",
+      "relation": "route_point",
+      "relation_detail": "entry signal passed by train 904",
+      "confidence": 0.95,
+      "mentions": [
+        {
+          "surface": "ES Bf St. Pölten Hbf",
+          "char_start": 8811,
+          "char_end": 8831,
+          "heading": "2.1 Allgemeines",
+          "page": 12,
+          "evidence": "ormiert und beauftragt, Nachschau zu halten. Zu diesem Zeitpunkt befand sich Z 904 bereits im Bereich des freizeigenden ES Bf St. Pölten Hbf. Im Bereich des Bahnsteiganfangs (Bstg 5) überfuhr Z 904 ein im Gl 204 zwischen den Schienen liegendes Objekt ber"
+        }
+      ]
+    },
+    {
+      "name": "Wien Hbf",
+      "surfaces": [
+        "Wien Hbf"
+      ],
+      "category": "passenger terminal",
+      "relation": "route_point",
+      "relation_detail": "departure station of RJ 160",
+      "confidence": 1.0,
+      "mentions": [
+        {
+          "surface": "Wien Hbf",
+          "char_start": 5054,
+          "char_end": 5062,
+          "heading": "1.6 Beteiligte Fahrten",
+          "page": 10,
+          "evidence": "Z 904 = Westbahn GmbH. Zugart, RJ 160 = p-Zug (zwei RJ-Garnituren: 03 und 41). Zugart, Z 904 = p-Zug. Zuglauf, RJ 160 = Wien Hbf nach Zürich Hbf. Zuglauf, Z 904 = Wien Westbf nach Salzburg Hbf. Triebfahrzeug, Triebwagen, Triebzug, RJ 160 = 91 81 11"
+        }
+      ]
+    },
+    {
+      "name": "Zürich Hbf",
+      "surfaces": [
+        "Zürich Hbf"
+      ],
+      "category": "passenger terminal",
+      "relation": "route_point",
+      "relation_detail": "destination station of RJ 160",
+      "confidence": 1.0,
+      "mentions": [
+        {
+          "surface": "Zürich Hbf",
+          "char_start": 5068,
+          "char_end": 5078,
+          "heading": "1.6 Beteiligte Fahrten",
+          "page": 10,
+          "evidence": "hn GmbH. Zugart, RJ 160 = p-Zug (zwei RJ-Garnituren: 03 und 41). Zugart, Z 904 = p-Zug. Zuglauf, RJ 160 = Wien Hbf nach Zürich Hbf. Zuglauf, Z 904 = Wien Westbf nach Salzburg Hbf. Triebfahrzeug, Triebwagen, Triebzug, RJ 160 = 91 81 1116 203-1 und 91"
+        }
+      ]
+    },
+    {
+      "name": "Wien Westbf",
+      "surfaces": [
+        "Wien Westbf"
+      ],
+      "category": "passenger terminal",
+      "relation": "route_point",
+      "relation_detail": "departure station of Z 904",
+      "confidence": 1.0,
+      "mentions": [
+        {
+          "surface": "Wien Westbf",
+          "char_start": 5097,
+          "char_end": 5108,
+          "heading": "1.6 Beteiligte Fahrten",
+          "page": 10,
+          "evidence": "ug (zwei RJ-Garnituren: 03 und 41). Zugart, Z 904 = p-Zug. Zuglauf, RJ 160 = Wien Hbf nach Zürich Hbf. Zuglauf, Z 904 = Wien Westbf nach Salzburg Hbf. Triebfahrzeug, Triebwagen, Triebzug, RJ 160 = 91 81 1116 203-1 und 91 81 1116 229-6. Triebfahrzeug,"
+        }
+      ]
+    },
+    {
+      "name": "Salzburg Hbf",
+      "surfaces": [
+        "Salzburg Hbf"
+      ],
+      "category": "passenger terminal",
+      "relation": "route_point",
+      "relation_detail": "destination station of Z 904",
+      "confidence": 1.0,
+      "mentions": [
+        {
+          "surface": "Salzburg Hbf",
+          "char_start": 5114,
+          "char_end": 5126,
+          "heading": "1.6 Beteiligte Fahrten",
+          "page": 10,
+          "evidence": "turen: 03 und 41). Zugart, Z 904 = p-Zug. Zuglauf, RJ 160 = Wien Hbf nach Zürich Hbf. Zuglauf, Z 904 = Wien Westbf nach Salzburg Hbf. Triebfahrzeug, Triebwagen, Triebzug, RJ 160 = 91 81 1116 203-1 und 91 81 1116 229-6. Triebfahrzeug, Triebwagen, Triebz"
+        }
+      ]
+    },
+    {
+      "name": "Pöchlarn",
+      "surfaces": [
+        "Bf Pöchlarn",
+        "Pöchlarn"
+      ],
+      "category": "station",
+      "relation": "route_point",
+      "relation_detail": "unscheduled stop of RJ 160",
+      "confidence": 0.95,
+      "mentions": [
+        {
+          "surface": "Bf Pöchlarn",
+          "char_start": 7873,
+          "char_end": 7884,
+          "heading": "2.1 Allgemeines",
+          "page": 11,
+          "evidence": "igung des Fdl Bf St. Pölten Hbf die VLS telefonisch in Kenntnis gesetzt. Die VLS ordnete einen außerplanmäßigen Halt im Bf Pöchlarn zur Kontrolle des Zugverbandes an. Dabei wurden die fehlende Seitenschürze sowie eine Beschädigung des Faltenbalges bei"
+        },
+        {
+          "surface": "Pöchlarn",
+          "char_start": 7876,
+          "char_end": 7884,
+          "heading": "2.1 Allgemeines",
+          "page": 11,
+          "evidence": "ng des Fdl Bf St. Pölten Hbf die VLS telefonisch in Kenntnis gesetzt. Die VLS ordnete einen außerplanmäßigen Halt im Bf Pöchlarn zur Kontrolle des Zugverbandes an. Dabei wurden die fehlende Seitenschürze sowie eine Beschädigung des Faltenbalges bei"
+        },
+        {
+          "surface": "Bf Pöchlarn",
+          "char_start": 14897,
+          "char_end": 14908,
+          "heading": "Anmerkung SUB: eingearbeitet",
+          "page": 29,
+          "evidence": "nmittelbar nach der Abfahrt von RJ 160 aus dem Bf St. Pölten Hbf verständigt und ordnete einen außerplanmäßigen Halt im Bf Pöchlarn zur Kontrolle des Zugverbandes an.' Da die VLS 'unmittelbar' nach der Abfahrt des Zuges RJ 160 (gemäß Punkt 2.3 Chronol"
+        },
+        {
+          "surface": "Pöchlarn",
+          "char_start": 14900,
+          "char_end": 14908,
+          "heading": "Anmerkung SUB: eingearbeitet",
+          "page": 29,
+          "evidence": "ttelbar nach der Abfahrt von RJ 160 aus dem Bf St. Pölten Hbf verständigt und ordnete einen außerplanmäßigen Halt im Bf Pöchlarn zur Kontrolle des Zugverbandes an.' Da die VLS 'unmittelbar' nach der Abfahrt des Zuges RJ 160 (gemäß Punkt 2.3 Chronol"
+        }
+      ]
+    },
+    {
+      "name": "Abschnitt b34",
+      "surfaces": [
+        "Abschnitt b34"
+      ],
+      "category": "block section",
+      "relation": "route_point",
+      "relation_detail": "block section passed by RJ 160",
+      "confidence": 0.9,
+      "mentions": [
+        {
+          "surface": "Abschnitt b34",
+          "char_start": 8518,
+          "char_end": 8531,
+          "heading": "2.1 Allgemeines",
+          "page": 11,
+          "evidence": "die Einfahrt im Bf St. Pölten Hbf auf Gl 204 gestellt. RJ 160 befand sich zu diesem Zeitpunkt bereits im Abschnitt b34 vor der Einfahrt in den Bf Prinzersdorf. Um ca. 08:08 Uhr wurde der Tfzf von Z 904 über GSM-R von der VLZ über ein verm"
+        }
+      ]
+    },
+    {
+      "name": "Prinzersdorf",
+      "surfaces": [
+        "Bf Prinzersdorf",
+        "Prinzersdorf"
+      ],
+      "category": "small station",
+      "relation": "route_point",
+      "relation_detail": "station approached by RJ 160",
+      "confidence": 0.95,
+      "mentions": [
+        {
+          "surface": "Bf Prinzersdorf",
+          "char_start": 8556,
+          "char_end": 8571,
+          "heading": "2.1 Allgemeines",
+          "page": 11,
+          "evidence": "auf Gl 204 gestellt. RJ 160 befand sich zu diesem Zeitpunkt bereits im Abschnitt b34 vor der Einfahrt in den Bf Prinzersdorf. Um ca. 08:08 Uhr wurde der Tfzf von Z 904 über GSM-R von der VLZ über ein vermutlich im Gleis liegendes Blechteils inf"
+        },
+        {
+          "surface": "Prinzersdorf",
+          "char_start": 8559,
+          "char_end": 8571,
+          "heading": "2.1 Allgemeines",
+          "page": 11,
+          "evidence": "Gl 204 gestellt. RJ 160 befand sich zu diesem Zeitpunkt bereits im Abschnitt b34 vor der Einfahrt in den Bf Prinzersdorf. Um ca. 08:08 Uhr wurde der Tfzf von Z 904 über GSM-R von der VLZ über ein vermutlich im Gleis liegendes Blechteils inf"
+        },
+        {
+          "surface": "Bf Prinzersdorf",
+          "char_start": 15215,
+          "char_end": 15230,
+          "heading": "Anmerkung SUB: eingearbeitet",
+          "page": 30,
+          "evidence": "e, wäre zu klären, warum das außerplanmäßige Anhalten erst um 08:14 Uhr angeordnet wurde und nicht schon früher z.B. im Bf Prinzersdorf? Darüber hinaus wäre zu klären, wie im Rahmen des Notfallmanagements der Kommunikationsablauf erfolgte, insbesondere wi"
+        },
+        {
+          "surface": "Prinzersdorf",
+          "char_start": 15218,
+          "char_end": 15230,
+          "heading": "Anmerkung SUB: eingearbeitet",
+          "page": 30,
+          "evidence": "wäre zu klären, warum das außerplanmäßige Anhalten erst um 08:14 Uhr angeordnet wurde und nicht schon früher z.B. im Bf Prinzersdorf? Darüber hinaus wäre zu klären, wie im Rahmen des Notfallmanagements der Kommunikationsablauf erfolgte, insbesondere wi"
+        }
+      ]
+    }
+  ]
+}

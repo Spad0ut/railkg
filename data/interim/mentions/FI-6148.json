@@ -1,0 +1,794 @@
+{
+  "doc_id": "FI-6148",
+  "model_version": "gemini-3.7-flash",
+  "entities": [
+    {
+      "name": "711",
+      "surfaces": [
+        "rataosalla numero 711",
+        "711"
+      ],
+      "category": "line",
+      "relation": "site",
+      "relation_detail": "line of the accident",
+      "confidence": 0.98,
+      "mentions": [
+        {
+          "surface": "rataosalla numero 711",
+          "char_start": 122,
+          "char_end": 143,
+          "heading": "1.1.1 Tapahtuma-aika ja paikka",
+          "page": 5,
+          "evidence": "1.1.1 Tapahtuma-aika ja paikka Onnettomuus tapahtui maanantaina 9.12.2019 kello 15.00 Kesälahden ja Puhoksen välisellä rataosalla numero 711, ratakilometrillä 444+899. Onnettomuuspaikka sijaitsee 15 kilometriä Kiteen rautatieasemalta etelään. Kuva 1. Onnettomu"
+        },
+        {
+          "surface": "711",
+          "char_start": 140,
+          "char_end": 143,
+          "heading": "1.1.1 Tapahtuma-aika ja paikka",
+          "page": 5,
+          "evidence": "ika ja paikka Onnettomuus tapahtui maanantaina 9.12.2019 kello 15.00 Kesälahden ja Puhoksen välisellä rataosalla numero 711, ratakilometrillä 444+899. Onnettomuuspaikka sijaitsee 15 kilometriä Kiteen rautatieasemalta etelään. Kuva 1. Onnettomu"
+        }
+      ]
+    },
+    {
+      "name": "444+899",
+      "surfaces": [
+        "ratakilometrillä 444+899",
+        "444+899"
+      ],
+      "category": "kilometre post",
+      "relation": "site",
+      "relation_detail": "accident location",
+      "confidence": 0.99,
+      "mentions": [
+        {
+          "surface": "ratakilometrillä 444+899",
+          "char_start": 145,
+          "char_end": 169,
+          "heading": "1.1.1 Tapahtuma-aika ja paikka",
+          "page": 5,
+          "evidence": "a paikka Onnettomuus tapahtui maanantaina 9.12.2019 kello 15.00 Kesälahden ja Puhoksen välisellä rataosalla numero 711, ratakilometrillä 444+899. Onnettomuuspaikka sijaitsee 15 kilometriä Kiteen rautatieasemalta etelään. Kuva 1. Onnettomuuspaikka (Pohjakartta: Väy"
+        },
+        {
+          "surface": "444+899",
+          "char_start": 162,
+          "char_end": 169,
+          "heading": "1.1.1 Tapahtuma-aika ja paikka",
+          "page": 5,
+          "evidence": "uus tapahtui maanantaina 9.12.2019 kello 15.00 Kesälahden ja Puhoksen välisellä rataosalla numero 711, ratakilometrillä 444+899. Onnettomuuspaikka sijaitsee 15 kilometriä Kiteen rautatieasemalta etelään. Kuva 1. Onnettomuuspaikka (Pohjakartta: Väy"
+        },
+        {
+          "surface": "ratakilometrillä 444+899",
+          "char_start": 11500,
+          "char_end": 11524,
+          "heading": "2.1.2 Rata",
+          "page": 16,
+          "evidence": "5. Hbin-vaunu. (Kuva: VR Transpoint) ## 2.1.2 Rata Rataosa Kesälahti-Puhos on yksiraiteinen. Onnettomuusrataosuudella, ratakilometrillä 444+899, raiteiston rataluokka on C2. Radan tukikerros on raidesepeliä ja ratapölkyt ovat betonia. Suurin sallittu akselipaino"
+        },
+        {
+          "surface": "444+899",
+          "char_start": 11517,
+          "char_end": 11524,
+          "heading": "2.1.2 Rata",
+          "page": 16,
+          "evidence": "uva: VR Transpoint) ## 2.1.2 Rata Rataosa Kesälahti-Puhos on yksiraiteinen. Onnettomuusrataosuudella, ratakilometrillä 444+899, raiteiston rataluokka on C2. Radan tukikerros on raidesepeliä ja ratapölkyt ovat betonia. Suurin sallittu akselipaino"
+        }
+      ]
+    },
+    {
+      "name": "Kesälahti",
+      "surfaces": [
+        "Kesälahden",
+        "Kesälahti",
+        "Kesälahden asemalta",
+        "Kesälahtea",
+        "Kesälahdella",
+        "Kesälahden suuntaan"
+      ],
+      "category": "station",
+      "relation": "section_endpoint",
+      "relation_detail": "section endpoint",
+      "confidence": 0.99,
+      "mentions": [
+        {
+          "surface": "Kesälahden",
+          "char_start": 89,
+          "char_end": 99,
+          "heading": "1.1.1 Tapahtuma-aika ja paikka",
+          "page": 5,
+          "evidence": "## 1.1.1 Tapahtuma-aika ja paikka Onnettomuus tapahtui maanantaina 9.12.2019 kello 15.00 Kesälahden ja Puhoksen välisellä rataosalla numero 711, ratakilometrillä 444+899. Onnettomuuspaikka sijaitsee 15 kilometriä Kiteen"
+        },
+        {
+          "surface": "Kesälahti",
+          "char_start": 552,
+          "char_end": 561,
+          "heading": "1.1.2 Onnettomuus ja sitä edeltäneet tapahtumat",
+          "page": 5,
+          "evidence": "Tavarajuna oli matkalla Joensuusta Kouvolaan. Ratatyökone oli tela-alusteinen monitoimikaira, jolla tehtiin kairauksia Kesälahti-Puhos-välisellä rataosalla maaperätutkimuksia varten. Sweco Oy:n kairakoneenkuljettaja, joka toimi myös ratatyövastaava"
+        },
+        {
+          "surface": "Kesälahti",
+          "char_start": 1321,
+          "char_end": 1330,
+          "heading": "1.1.2 Onnettomuus ja sitä edeltäneet tapahtumat",
+          "page": 6,
+          "evidence": "rakoneenkuljettaja teki ratatyöilmoituksen erehdyksessä Puhos-Kitee-rataosalle, vaikka maanäytteitä oli tarkoitus ottaa Kesälahti-Puhos-rataosalla. Ratatyöstä ei ollut tehty ennakkosuunnitelmaa, koska työ oli tarkoitus tehdä liikenteen ehdoilla. Enn"
+        },
+        {
+          "surface": "Kesälahden",
+          "char_start": 1509,
+          "char_end": 1519,
+          "heading": "1.1.2 Onnettomuus ja sitä edeltäneet tapahtumat",
+          "page": 6,
+          "evidence": "elmaa, koska työ oli tarkoitus tehdä liikenteen ehdoilla. Ennen kello kahdeksaa kairakoneenkuljettaja nouti kairakoneen Kesälahden asemalta ja vei sen Syrjäsalmelle. Kairakonetta siirreltiin kuorma-auton lavetilla. Kairakoneenkuljettajan tapasi Syrjä"
+        },
+        {
+          "surface": "Kesälahden asemalta",
+          "char_start": 1509,
+          "char_end": 1528,
+          "heading": "1.1.2 Onnettomuus ja sitä edeltäneet tapahtumat",
+          "page": 6,
+          "evidence": "elmaa, koska työ oli tarkoitus tehdä liikenteen ehdoilla. Ennen kello kahdeksaa kairakoneenkuljettaja nouti kairakoneen Kesälahden asemalta ja vei sen Syrjäsalmelle. Kairakonetta siirreltiin kuorma-auton lavetilla. Kairakoneenkuljettajan tapasi Syrjäsalmella"
+        },
+        {
+          "surface": "Kesälahtea",
+          "char_start": 3802,
+          "char_end": 3812,
+          "heading": "1.1.2 Onnettomuus ja sitä edeltäneet tapahtumat",
+          "page": 6,
+          "evidence": "n outoa. Saatuaan työluvan kuljettaja ajoi koneen kairauspaikalle. Kairakoneenkuljettaja aloitti raiteella työt lähinnä Kesälahtea olevasta pisteestä ja kairasi sen sekä seuraavan pisteen. Kuljettaja ajoi seuraavaksi kairakoneen kolmannelle kairauspi"
+        },
+        {
+          "surface": "Kesälahtea",
+          "char_start": 4295,
+          "char_end": 4305,
+          "heading": "1.1.2 Onnettomuus ja sitä edeltäneet tapahtumat",
+          "page": 6,
+          "evidence": "i kairauspaikkaa Puhoksen suunnasta. Joensuusta Kouvolaan matkalla ollut juna oli lähtenyt Puhokselta kello 14.49 kohti Kesälahtea. Tavarajunassa oli 31 kuormattua vaunua. Juna ylitti Syrjäsalmen sillan 62 km/h-nopeudella. 1 Rataurakoitsijan mobiilia"
+        },
+        {
+          "surface": "Kesälahti",
+          "char_start": 11440,
+          "char_end": 11449,
+          "heading": "2.1.2 Rata",
+          "page": 16,
+          "evidence": "25-25,5 t. Kuva 14. Hain-vaunu. (Kuva: VR Transpoint) Kuva 15. Hbin-vaunu. (Kuva: VR Transpoint) ## 2.1.2 Rata Rataosa Kesälahti-Puhos on yksiraiteinen. Onnettomuusrataosuudella, ratakilometrillä 444+899, raiteiston rataluokka on C2. Radan tukikerr"
+        },
+        {
+          "surface": "Kesälahden",
+          "char_start": 16867,
+          "char_end": 16877,
+          "heading": "2.3.2 Liikenteenohjauksen puhetallenteet",
+          "page": 22,
+          "evidence": "i, että veturi näytti melko ehjältä, mutta työkone oli metsässä. Liikenteenohjaaja totesi, että juna lähti Puhoksesta Kesälahden suuntaan, vaikka oli puhetta Kitee-Puhos -välistä. Ratatyövastaava totesi olleensa vää- rällä välillä. Ratatyövastaava"
+        },
+        {
+          "surface": "Kesälahden suuntaan",
+          "char_start": 16867,
+          "char_end": 16886,
+          "heading": "2.3.2 Liikenteenohjauksen puhetallenteet",
+          "page": 22,
+          "evidence": "i, että veturi näytti melko ehjältä, mutta työkone oli metsässä. Liikenteenohjaaja totesi, että juna lähti Puhoksesta Kesälahden suuntaan, vaikka oli puhetta Kitee-Puhos -välistä. Ratatyövastaava totesi olleensa vää- rällä välillä. Ratatyövastaava kysyi vet"
+        },
+        {
+          "surface": "Kesälahdella",
+          "char_start": 17908,
+          "char_end": 17920,
+          "heading": "2.3.2 Liikenteenohjauksen puhetallenteet",
+          "page": 22,
+          "evidence": "n20 tilapäisen nopeusrajoituksen paikantamismerkille 444 saakka, jonka jälkeen juna saisi käyttää normaalino- peutta ja Kesälahdella olisi väistettävä takaa tulevaa IC-junaa. Liikenteenohjaus antoi junalle lähtöluvan. ## 2.4.1 Osallisten henkilöiden r"
+        },
+        {
+          "surface": "Kesälahden",
+          "char_start": 19370,
+          "char_end": 19380,
+          "heading": "2.4.1 Osallisten henkilöiden rooli onnettomuudessa",
+          "page": 23,
+          "evidence": "aja oli lähtenyt työmatkalle onnettomuutta edeltävänä päivänä kello 15 junalla Turusta. Hän oli jäänyt junasta kello 21 Kesälahden asemalla ja saapunut hotelli Pajarinhoviin Puhokselle kello 21.30. Hän nukkui seitsemän tunnin yöunet ja heräsi 9.12.20"
+        }
+      ]
+    },
+    {
+      "name": "Puhos",
+      "surfaces": [
+        "Puhoksen",
+        "Puhos",
+        "Puhokselta",
+        "Puhoksella",
+        "Puhoksen ratapihalla",
+        "Puhoksen ratapihan",
+        "Puhoksen liikennepaikalla",
+        "Puhoksessa"
+      ],
+      "category": "station",
+      "relation": "section_endpoint",
+      "relation_detail": "section endpoint",
+      "confidence": 0.99,
+      "mentions": [
+        {
+          "surface": "Puhoksen",
+          "char_start": 103,
+          "char_end": 111,
+          "heading": "1.1.1 Tapahtuma-aika ja paikka",
+          "page": 5,
+          "evidence": "## 1.1.1 Tapahtuma-aika ja paikka Onnettomuus tapahtui maanantaina 9.12.2019 kello 15.00 Kesälahden ja Puhoksen välisellä rataosalla numero 711, ratakilometrillä 444+899. Onnettomuuspaikka sijaitsee 15 kilometriä Kiteen rautatiease"
+        },
+        {
+          "surface": "Puhos",
+          "char_start": 562,
+          "char_end": 567,
+          "heading": "1.1.2 Onnettomuus ja sitä edeltäneet tapahtumat",
+          "page": 5,
+          "evidence": "a oli matkalla Joensuusta Kouvolaan. Ratatyökone oli tela-alusteinen monitoimikaira, jolla tehtiin kairauksia Kesälahti-Puhos-välisellä rataosalla maaperätutkimuksia varten. Sweco Oy:n kairakoneenkuljettaja, joka toimi myös ratatyövastaavana, ka"
+        },
+        {
+          "surface": "Puhos",
+          "char_start": 1092,
+          "char_end": 1097,
+          "heading": "1.1.2 Onnettomuus ja sitä edeltäneet tapahtumat",
+          "page": 6,
+          "evidence": "le tunnuksen. Ratatyöilmoituksen mukaan radalla tultiin tekemään maaperätutkimuksia tela-alustaisella monitoimikairalla Puhos-Kitee-välisellä rataosalla. Ilmoituksessa mainittiin, että radalla liikkuu kaira ja kaksi henkilöä. Kairakoneenkuljetta"
+        },
+        {
+          "surface": "Puhos",
+          "char_start": 1257,
+          "char_end": 1262,
+          "heading": "1.1.2 Onnettomuus ja sitä edeltäneet tapahtumat",
+          "page": 6,
+          "evidence": "sa mainittiin, että radalla liikkuu kaira ja kaksi henkilöä. Kairakoneenkuljettaja teki ratatyöilmoituksen erehdyksessä Puhos-Kitee-rataosalle, vaikka maanäytteitä oli tarkoitus ottaa Kesälahti-Puhos-rataosalla. Ratatyöstä ei ollut tehty ennakko"
+        },
+        {
+          "surface": "Puhos",
+          "char_start": 1331,
+          "char_end": 1336,
+          "heading": "1.1.2 Onnettomuus ja sitä edeltäneet tapahtumat",
+          "page": 6,
+          "evidence": "ljettaja teki ratatyöilmoituksen erehdyksessä Puhos-Kitee-rataosalle, vaikka maanäytteitä oli tarkoitus ottaa Kesälahti-Puhos-rataosalla. Ratatyöstä ei ollut tehty ennakkosuunnitelmaa, koska työ oli tarkoitus tehdä liikenteen ehdoilla. Ennen kel"
+        },
+        {
+          "surface": "Puhoksen",
+          "char_start": 1982,
+          "char_end": 1990,
+          "heading": "1.1.2 Onnettomuus ja sitä edeltäneet tapahtumat",
+          "page": 6,
+          "evidence": "a huomasi, että koneen puomi oli jumissa. Puomin hydrauliikka vaati korjaamista. Sopiva korjausyritys löytyi kello 8.30 Puhoksen pohjoispuolelta Tolosenmäeltä Kiteen rautatieaseman läheltä. Kairakoneenkuljettaja ja maanäytteenottaja veivät kairakon"
+        },
+        {
+          "surface": "Puhos",
+          "char_start": 3542,
+          "char_end": 3547,
+          "heading": "1.1.2 Onnettomuus ja sitä edeltäneet tapahtumat",
+          "page": 6,
+          "evidence": "itti uudelleen liikenteenohjaukseen ja pyysi lupaa ratatyöhön ratatyöilmoituksessa ilmoittamalleen linjaosuudelle Kitee-Puhos. Liikenteenohjaus antoi luvan ratatyöhön. Maanäytteenottaja kuuli sivusta puhelinkeskustelun ratatyöluvasta eikä huoman"
+        },
+        {
+          "surface": "Puhoksen",
+          "char_start": 3940,
+          "char_end": 3948,
+          "heading": "1.1.2 Onnettomuus ja sitä edeltäneet tapahtumat",
+          "page": 6,
+          "evidence": "a pisteestä ja kairasi sen sekä seuraavan pisteen. Kuljettaja ajoi seuraavaksi kairakoneen kolmannelle kairauspisteelle Puhoksen suuntaan. Hän nosti siellä kairakoneen puomin ylös kairausasentoon. Kaira ei ollut vielä maassa. Näytteenottaja työsken"
+        },
+        {
+          "surface": "Puhoksen",
+          "char_start": 4192,
+          "char_end": 4200,
+          "heading": "1.1.2 Onnettomuus ja sitä edeltäneet tapahtumat",
+          "page": 6,
+          "evidence": "radan sivulla pakaten maaperänäytteitä kahteen kylmälaukkuun. Samanaikaisesti tavarajuna T2728 lähestyi kairauspaikkaa Puhoksen suunnasta. Joensuusta Kouvolaan matkalla ollut juna oli lähtenyt Puhokselta kello 14.49 kohti Kesälahtea. Tavarajunassa"
+        },
+        {
+          "surface": "Puhokselta",
+          "char_start": 4266,
+          "char_end": 4276,
+          "heading": "1.1.2 Onnettomuus ja sitä edeltäneet tapahtumat",
+          "page": 6,
+          "evidence": "esti tavarajuna T2728 lähestyi kairauspaikkaa Puhoksen suunnasta. Joensuusta Kouvolaan matkalla ollut juna oli lähtenyt Puhokselta kello 14.49 kohti Kesälahtea. Tavarajunassa oli 31 kuormattua vaunua. Juna ylitti Syrjäsalmen sillan 62 km/h-nopeudella"
+        },
+        {
+          "surface": "Puhos",
+          "char_start": 7602,
+          "char_end": 7607,
+          "heading": "1.1.2 Onnettomuus ja sitä edeltäneet tapahtumat",
+          "page": 11,
+          "evidence": "a soitti heti junan pysähdyttyä liikenteenohjaukseen. Liikenteenohjaus kertoi, että työkoneen piti olla toisaalla Kitee-Puhos-liikennepaikkavälillä. Maanäytteenottaja kiersi veturin kautta radan länsipuolelle missä tapasi veturista laskeutuvan k"
+        },
+        {
+          "surface": "Puhokselta",
+          "char_start": 9250,
+          "char_end": 9260,
+          "heading": "1.3 Seuraukset",
+          "page": 12,
+          "evidence": "oa. Junaliikenne keskeytyi onnettomuuspaikalla noin 50 minuutiksi. IC-juna Joensuusta Helsinkiin myöhästyi 20 minuuttia Puhokselta. Onnettomuuspaikalle asetettiin Sn20-rajoitus 2 siihen saakka, kunnes ratakunnossapitourakoitsija oli tarkastanut rada"
+        },
+        {
+          "surface": "Puhoksen",
+          "char_start": 10240,
+          "char_end": 10248,
+          "heading": "2.1.1 Rautatiekalusto",
+          "page": 15,
+          "evidence": "iakselisia Hbi, Hbin ja Hbikk katettuja kappaletavaravaunuja. Joensuusta lähtiessä junassa oli 24 vaunua. Junan ollessa Puhoksen ratapihalla siitä poistetiin yhdeksän vaunua, jonka jälkeen junaan lisättiin 16 vaunua. Onnettomuushetkellä junassa oli"
+        },
+        {
+          "surface": "Puhoksen ratapihalla",
+          "char_start": 10240,
+          "char_end": 10260,
+          "heading": "2.1.1 Rautatiekalusto",
+          "page": 15,
+          "evidence": "iakselisia Hbi, Hbin ja Hbikk katettuja kappaletavaravaunuja. Joensuusta lähtiessä junassa oli 24 vaunua. Junan ollessa Puhoksen ratapihalla siitä poistetiin yhdeksän vaunua, jonka jälkeen junaan lisättiin 16 vaunua. Onnettomuushetkellä junassa oli 31 vaunua."
+        },
+        {
+          "surface": "Puhos",
+          "char_start": 11450,
+          "char_end": 11455,
+          "heading": "2.1.2 Rata",
+          "page": 16,
+          "evidence": "Kuva 14. Hain-vaunu. (Kuva: VR Transpoint) Kuva 15. Hbin-vaunu. (Kuva: VR Transpoint) ## 2.1.2 Rata Rataosa Kesälahti-Puhos on yksiraiteinen. Onnettomuusrataosuudella, ratakilometrillä 444+899, raiteiston rataluokka on C2. Radan tukikerros on"
+        },
+        {
+          "surface": "Puhokselta",
+          "char_start": 14124,
+          "char_end": 14134,
+          "heading": "2.3.1 Veturin kulunrekisteröintilaitteen tallenteet",
+          "page": 21,
+          "evidence": "atiin tieto muun muassa junan perustiedoista, nopeuksista, sijainnista ja jarrutuksesta. Tallenteiden mukaan juna lähti Puhokselta kello 14.48.49 ja käytti nopeutta 30-59 km/h, suurimman sallitun nopeuden ollessa 80 km/h. Ennen Särkisalmen siltaa, ki"
+        },
+        {
+          "surface": "Puhos",
+          "char_start": 15289,
+          "char_end": 15294,
+          "heading": "2.3.2 Liikenteenohjauksen puhetallenteet",
+          "page": 22,
+          "evidence": "8, Kenelle = Liikenteen- ohjaus. 13.28, Mitä = Ratatyövastaava kysyi mahdollisuutta ratatyölupaan linjaosuudella Kitee- Puhos. Ratatyövastaava piti liikenteenohjaajan tarjoamaa 10 minuutin työra- koa liian lyhyenä. Seuraava pidempi työrako oli k"
+        },
+        {
+          "surface": "Puhoksen",
+          "char_start": 15537,
+          "char_end": 15545,
+          "heading": "2.3.2 Liikenteenohjauksen puhetallenteet",
+          "page": 22,
+          "evidence": "o 14.30. Keskustelun päät- teeksi liikenteenohjaaja pyysi ratatyövastaavaa soittamaan silloin uudelleen.. 13.59, Kuka = Puhoksen vaihto- työnjohtaja. 13.59, Kenelle = Junan T2728 kuljettaja. 13.59, Mitä = Puhoksen ratapihalla työskentelevän vaiht"
+        },
+        {
+          "surface": "Puhoksen",
+          "char_start": 15622,
+          "char_end": 15630,
+          "heading": "2.3.2 Liikenteenohjauksen puhetallenteet",
+          "page": 22,
+          "evidence": "silloin uudelleen.. 13.59, Kuka = Puhoksen vaihto- työnjohtaja. 13.59, Kenelle = Junan T2728 kuljettaja. 13.59, Mitä = Puhoksen ratapihalla työskentelevän vaihtotyöyksikön vaihtotyönjohtaja opasti junaa T2728 pysähtymään oikealle kohdalle Puhoks"
+        },
+        {
+          "surface": "Puhoksen ratapihalla",
+          "char_start": 15622,
+          "char_end": 15644,
+          "heading": "2.3.2 Liikenteenohjauksen puhetallenteet",
+          "page": 22,
+          "evidence": "silloin uudelleen.. 13.59, Kuka = Puhoksen vaihto- työnjohtaja. 13.59, Kenelle = Junan T2728 kuljettaja. 13.59, Mitä = Puhoksen ratapihalla työskentelevän vaihtotyöyksikön vaihtotyönjohtaja opasti junaa T2728 pysähtymään oikealle kohdalle Puhoksen ratapihalla"
+        },
+        {
+          "surface": "Puhoksen",
+          "char_start": 15744,
+          "char_end": 15752,
+          "heading": "2.3.2 Liikenteenohjauksen puhetallenteet",
+          "page": 22,
+          "evidence": "hoksen ratapihalla työskentelevän vaihtotyöyksikön vaihtotyönjohtaja opasti junaa T2728 pysähtymään oikealle kohdalle Puhoksen ratapihalla vau- nujen irrotusta ja lisäämistä varten. Junan pysähdyttyä vaihtotyöjohtaja oh- jeisti kuljettajaa siirty"
+        },
+        {
+          "surface": "Puhoksen ratapihalla",
+          "char_start": 15744,
+          "char_end": 15764,
+          "heading": "2.3.2 Liikenteenohjauksen puhetallenteet",
+          "page": 22,
+          "evidence": "hoksen ratapihalla työskentelevän vaihtotyöyksikön vaihtotyönjohtaja opasti junaa T2728 pysähtymään oikealle kohdalle Puhoksen ratapihalla vau- nujen irrotusta ja lisäämistä varten. Junan pysähdyttyä vaihtotyöjohtaja oh- jeisti kuljettajaa siirtymään vaihtot"
+        },
+        {
+          "surface": "Puhos",
+          "char_start": 16069,
+          "char_end": 16074,
+          "heading": "2.3.2 Liikenteenohjauksen puhetallenteet",
+          "page": 22,
+          "evidence": "aava. 14.27, Kenelle = Liikenteen- ohjaus. 14.27, Mitä = Ratatyövastaava kysyi ja sai ratatyöluvan linjaosuudelle Kitee-Puhos. Ratatyö- vastaava ja liikenteenohjaaja yrittivät puheviestinnässä varmistaa ratatyön si- jainnin oikeellisuuden.. 15.0"
+        },
+        {
+          "surface": "Puhos",
+          "char_start": 16431,
+          "char_end": 16436,
+          "heading": "2.3.2 Liikenteenohjauksen puhetallenteet",
+          "page": 22,
+          "evidence": "tä radalla sillan jälkeen oli työkone, johon hän oli törmännyt. Liikenteenohjaaja sanoi, että työkoneen piti olla Kitee-Puhos-vä- lillä. Veturinkuljettaja sanoi kysyttäessä, että henkilövahinkoja ei tullut, mutta kairakone pyörähti ojaan ja savu"
+        },
+        {
+          "surface": "Puhos",
+          "char_start": 16913,
+          "char_end": 16918,
+          "heading": "2.3.2 Liikenteenohjauksen puhetallenteet",
+          "page": 22,
+          "evidence": "kone oli metsässä. Liikenteenohjaaja totesi, että juna lähti Puhoksesta Kesälahden suuntaan, vaikka oli puhetta Kitee-Puhos -välistä. Ratatyövastaava totesi olleensa vää- rällä välillä. Ratatyövastaava kysyi veturinkuljettajalta voiko juna jat"
+        },
+        {
+          "surface": "Puhos",
+          "char_start": 17294,
+          "char_end": 17299,
+          "heading": "2.3.2 Liikenteenohjauksen puhetallenteet",
+          "page": 22,
+          "evidence": "Kuka = Liikenteen- ohjaus. 15.39, Kenelle = Ratatyö- vastaava. 15.39, Mitä = Liikenteenohjaaja pyysi keskustelua Kitee-Puhos-liikennepaikkavälin ratatyön päättämisestä. Ratatyövastaava ilmoitti, että ratatyö oli loppunut Kitee-Puhos- välillä, r"
+        },
+        {
+          "surface": "Puhos",
+          "char_start": 17402,
+          "char_end": 17407,
+          "heading": "2.3.2 Liikenteenohjauksen puhetallenteet",
+          "page": 22,
+          "evidence": "telua Kitee-Puhos-liikennepaikkavälin ratatyön päättämisestä. Ratatyövastaava ilmoitti, että ratatyö oli loppunut Kitee-Puhos- välillä, rata oli kunnossa eikä ollut liikennerajoitteita. Ratatyövastaava kertoi tarkastaneensa radan kuljettajan ka"
+        },
+        {
+          "surface": "Puhoksen",
+          "char_start": 18730,
+          "char_end": 18738,
+          "heading": "2.4.1 Osallisten henkilöiden rooli onnettomuudessa",
+          "page": 22,
+          "evidence": "hän työskentelee viikot eri työkohteissa ja matkustaa viikonlopuiksi kotiin. Kairakoneenkuljettaja ei tuntenut ennalta Puhoksen läheisiä rataosuuksia muuten kuin, että hän oli lokakuun 2019 puolessa välin käynyt paikalla mittaamassa aiotut kairaus"
+        },
+        {
+          "surface": "Puhoksella",
+          "char_start": 18980,
+          "char_end": 18990,
+          "heading": "2.4.1 Osallisten henkilöiden rooli onnettomuudessa",
+          "page": 22,
+          "evidence": "ikat. Kairakoneenkuljettajan normaaleihin tehtäviin kuului myös kairakoneen kuljettaminen työkohteisiin kuorma-autolla. Puhoksella hän oli normaaliin tapaan kuljettanut kairakoneen maanäytteenottopaikan läheisyyteen kuorma-autolla ja sen lavetilla. M"
+        },
+        {
+          "surface": "Puhoksella",
+          "char_start": 20250,
+          "char_end": 20260,
+          "heading": "2.4.1 Osallisten henkilöiden rooli onnettomuudessa",
+          "page": 23,
+          "evidence": "tajan älypuhelimella hankalaksi eikä hänellä ollut tapana pitää kannettavaa tietokonetta mukanaan maanäytteiden otossa. Puhoksella hän toimi näin normaalin työkäytäntönsä mukaisesti. Kairakoneenkuljettaja ei ilmoittanut puheviestinnässä liikenteenohj"
+        },
+        {
+          "surface": "Puhos",
+          "char_start": 21682,
+          "char_end": 21687,
+          "heading": "2.4.1 Osallisten henkilöiden rooli onnettomuudessa",
+          "page": 23,
+          "evidence": "un oikeesta välistä, kun mä olen ite (toiselta paikkakunnalta), niin ettei tule väärinkäsitystä. Liikenteenohjaaja: Joo Puhos ja Kitee -liikennepaikkaväli on nimenommaan kysseessä. Kairakoneenkuljettaja: Joo, joo. 42028, Puhos-Kitee ja lupa rata"
+        },
+        {
+          "surface": "Puhos",
+          "char_start": 21783,
+          "char_end": 21788,
+          "heading": "2.4.1 Osallisten henkilöiden rooli onnettomuudessa",
+          "page": 23,
+          "evidence": "enteenohjaaja: Joo Puhos ja Kitee -liikennepaikkaväli on nimenommaan kysseessä. Kairakoneenkuljettaja: Joo, joo. 42028, Puhos-Kitee ja lupa ratatyöhön. Ja takaraja on 15.40. Liikenteenohjaaja: Juurikin näin. Tämä oli oikein. Kairakoneenkuljettaj"
+        },
+        {
+          "surface": "Puhoksen",
+          "char_start": 23003,
+          "char_end": 23011,
+          "heading": "2.4.1 Osallisten henkilöiden rooli onnettomuudessa",
+          "page": 24,
+          "evidence": "ektin myötä hänelle tarjoutui myös mahdollisuus vierailla vanhalla kotiseudullaan. Maanäytteenottaja oli saanut ennalta Puhoksen maanäytteenoton kohteeseen liittyvät turvallisuusasiakirjat kairausyritykseltä ja perehtynyt niihin. Hän oli keskustell"
+        },
+        {
+          "surface": "Puhos",
+          "char_start": 26139,
+          "char_end": 26144,
+          "heading": "2.4.1 Osallisten henkilöiden rooli onnettomuudessa",
+          "page": 25,
+          "evidence": "llo 16.00 ja korvaava henkilö tuli hänen tilalleen töihin. Työvuoron alussa liikenteenohjaaja havaitsi näytöltään, että Puhos-Kitee-väliselle rataosalla oli ratatyö aktiivisena. Vuoronvaihdossa aamun liikenteenohjaaja oli kertonut hänelle, ettei"
+        },
+        {
+          "surface": "Puhos",
+          "char_start": 26399,
+          "char_end": 26404,
+          "heading": "2.4.1 Osallisten henkilöiden rooli onnettomuudessa",
+          "page": 25,
+          "evidence": "työhön ollut pyydetty vielä ratatyölupia. Ratatyövastaava soitti liikenteenohjaajalle kello 14.26 ja pyysi ratatyölupaa Puhos-Kitee-väliselle rataosalle. Liikenteenohjaaja kävi läpi ratatyöilmoituksen ja ratatyöalueen eikä nähnyt mitään estettä"
+        },
+        {
+          "surface": "Puhos",
+          "char_start": 26839,
+          "char_end": 26844,
+          "heading": "2.4.1 Osallisten henkilöiden rooli onnettomuudessa",
+          "page": 25,
+          "evidence": "moitettiin oikein. Kairakoneenkuljettaja: Ja ratatyö 42028. Kyselisin mahdollisuutta ratatyölupaan linjaosuudella Kitee-Puhos. Liikenteenohjaaja: Kitee-Puhos -linjaosuudella on… on, on on mahdollista kyllä. Mulla on tietysti ratatyönsuoja tai mu"
+        },
+        {
+          "surface": "Puhos",
+          "char_start": 26871,
+          "char_end": 26876,
+          "heading": "2.4.1 Osallisten henkilöiden rooli onnettomuudessa",
+          "page": 25,
+          "evidence": "ljettaja: Ja ratatyö 42028. Kyselisin mahdollisuutta ratatyölupaan linjaosuudella Kitee-Puhos. Liikenteenohjaaja: Kitee-Puhos -linjaosuudella on… on, on on mahdollista kyllä. Mulla on tietysti ratatyönsuoja tai mulla on vaihtotyöt käymässä Puhok"
+        },
+        {
+          "surface": "Puhoksella",
+          "char_start": 26991,
+          "char_end": 27001,
+          "heading": "2.4.1 Osallisten henkilöiden rooli onnettomuudessa",
+          "page": 25,
+          "evidence": "Puhos -linjaosuudella on… on, on on mahdollista kyllä. Mulla on tietysti ratatyönsuoja tai mulla on vaihtotyöt käymässä Puhoksella, mutta… Ethän sinä Puhoksen liikennepaikalla ole? Kairakoneenkuljettaja: En, ei ei. Juu, tää on linjaosuus. Me ei, ei m"
+        },
+        {
+          "surface": "Puhoksen",
+          "char_start": 27021,
+          "char_end": 27029,
+          "heading": "2.4.1 Osallisten henkilöiden rooli onnettomuudessa",
+          "page": 25,
+          "evidence": "on on mahdollista kyllä. Mulla on tietysti ratatyönsuoja tai mulla on vaihtotyöt käymässä Puhoksella, mutta… Ethän sinä Puhoksen liikennepaikalla ole? Kairakoneenkuljettaja: En, ei ei. Juu, tää on linjaosuus. Me ei, ei mennä sinne kumpaakaan liiken"
+        },
+        {
+          "surface": "Puhoksen liikennepaikalla",
+          "char_start": 27021,
+          "char_end": 27046,
+          "heading": "2.4.1 Osallisten henkilöiden rooli onnettomuudessa",
+          "page": 25,
+          "evidence": "on on mahdollista kyllä. Mulla on tietysti ratatyönsuoja tai mulla on vaihtotyöt käymässä Puhoksella, mutta… Ethän sinä Puhoksen liikennepaikalla ole? Kairakoneenkuljettaja: En, ei ei. Juu, tää on linjaosuus. Me ei, ei mennä sinne kumpaakaan liikennepaikkaan, ei Ki"
+        },
+        {
+          "surface": "Puhoksessa",
+          "char_start": 27313,
+          "char_end": 27323,
+          "heading": "2.4.1 Osallisten henkilöiden rooli onnettomuudessa",
+          "page": 25,
+          "evidence": "kenteenohjaaja: Okei, siinä tapauksessa tehtäis merkintä, että paikallisluvalla laitetaan ratatyön suojaksi Kiteellä ja Puhoksessa. Ja, ja ja… sitten mun pitää sen itekin kun just tulin tähän töihin… (katsoo mihin asti ratatyöllä on aikaa). Niin että"
+        },
+        {
+          "surface": "Puhos",
+          "char_start": 27568,
+          "char_end": 27573,
+          "heading": "2.4.1 Osallisten henkilöiden rooli onnettomuudessa",
+          "page": 25,
+          "evidence": "onkas ne pitäis olla palautuneena pois. Kello 15.40 suunniteltu päättymisaika. Ja tuota noin, ratatyöosa ykkönen, Kitee-Puhos-linjaosuudella, 42028, lupa ratatyöhön. Liikenteenohjaajan ja kairakoneenkuljettajan keskustelu oli sävyltään vapaata,"
+        },
+        {
+          "surface": "Puhoksen",
+          "char_start": 28683,
+          "char_end": 28691,
+          "heading": "2.4.1 Osallisten henkilöiden rooli onnettomuudessa",
+          "page": 25,
+          "evidence": "tatyölupaa ei ole annettu. Molemmat liikenteenohjaajat olivat muistinsa mukaan aiemmin ongelmitta antaneet ratatyölupia Puhoksen onnettomuuteen osalliselle kairakoneenkuljettajalle. Veturinkuljettaja toimi VR-Yhtymä Oy Vetopalvelut Imatran yksikön"
+        },
+        {
+          "surface": "Puhoksen",
+          "char_start": 43781,
+          "char_end": 43789,
+          "heading": "2.6.2 Junan jarruttaminen esteellisellä radalla",
+          "page": 34,
+          "evidence": "htotyöyksikkö törmää radalla olevaan isoon esteeseen. Suojautuminen tapahtuu sähköveturissa poistumalla kulkukäytävään. Puhoksen tapauksessa veturinkuljettaja arvioi esteen ensin pieneksi. Kun hän pian hahmotti esteen melkein kokonaan pois radalta"
+        },
+        {
+          "surface": "Puhoksen",
+          "char_start": 44386,
+          "char_end": 44394,
+          "heading": "3.1 Tapahtuman analysointi",
+          "page": 35,
+          "evidence": "tjuna. Tapahtumaketjun taustalta paljastuvia tekijöitä puretaan kaaviossa eri analyysitasoilla. Kuva 19. Accimap-kaavio Puhoksen onnettomuuden analyysistä. ## 3.1.3 Ratatyölupa ja kairaustöiden aloitus Kairakoneenkuljettaja soitti kello 13.28 liik"
+        },
+        {
+          "surface": "Puhos",
+          "char_start": 44771,
+          "char_end": 44776,
+          "heading": "3.1.3 Ratatyölupa ja kairaustöiden aloitus",
+          "page": 36,
+          "evidence": "30. Kairakoneenkuljettaja soitti kello 14.26 uudelleen liikenteenohjaukseen ja pyysi ja sai ratatyöluvan linjaosuudelle Puhos-Kitee. Kairakoneen kuljettaja ei ollut asettanut RUMA-sovellutusta lähettämään ratatyön GPSsijaintia. Ennen radalle nou"
+        },
+        {
+          "surface": "Puhokselta",
+          "char_start": 48609,
+          "char_end": 48619,
+          "heading": "3.1.4 Junan lähestyminen ja törmäysvaaran havaitseminen",
+          "page": 37,
+          "evidence": "3.1.4 Junan lähestyminen ja törmäysvaaran havaitseminen Maanäytteiden otto oli viivästynyt ja alkoi tulla hämärää, kun Puhokselta kello 14.49 lähtenyt tavarajuna T2728 lähestyi kairauspaikkaa. Tihkusade ja hämärä rajoittivat näkyvyyttä. Syrjäsalmen"
+        }
+      ]
+    },
+    {
+      "name": "Syrjäsalmen silta",
+      "surfaces": [
+        "Syrjäsalmen sillan",
+        "Syrjäsalmelle",
+        "Syrjäsalmella",
+        "Särkisalmen silta"
+      ],
+      "category": "bridge",
+      "relation": "site",
+      "relation_detail": "bridge next to accident site",
+      "confidence": 0.95,
+      "mentions": [
+        {
+          "surface": "Syrjäsalmelle",
+          "char_start": 1540,
+          "char_end": 1553,
+          "heading": "1.1.2 Onnettomuus ja sitä edeltäneet tapahtumat",
+          "page": 6,
+          "evidence": "tehdä liikenteen ehdoilla. Ennen kello kahdeksaa kairakoneenkuljettaja nouti kairakoneen Kesälahden asemalta ja vei sen Syrjäsalmelle. Kairakonetta siirreltiin kuorma-auton lavetilla. Kairakoneenkuljettajan tapasi Syrjäsalmella kello 8 Golder Oy:n maanä"
+        },
+        {
+          "surface": "Syrjäsalmella",
+          "char_start": 1634,
+          "char_end": 1647,
+          "heading": "1.1.2 Onnettomuus ja sitä edeltäneet tapahtumat",
+          "page": 6,
+          "evidence": "ahden asemalta ja vei sen Syrjäsalmelle. Kairakonetta siirreltiin kuorma-auton lavetilla. Kairakoneenkuljettajan tapasi Syrjäsalmella kello 8 Golder Oy:n maanäytteenottajan. Tarkoitus oli heti merkitä maanäytteiden ottopisteet ja ottaa maanäytteet. Suun"
+        },
+        {
+          "surface": "Syrjäsalmelle",
+          "char_start": 2197,
+          "char_end": 2210,
+          "heading": "1.1.2 Onnettomuus ja sitä edeltäneet tapahtumat",
+          "page": 6,
+          "evidence": "maanäytteenottaja veivät kairakoneen sinne korjattavaksi. Kairakoneenkuljettaja meni maanäytteenottajan kanssa takaisin Syrjäsalmelle kairauspaikalle ja kävi hänen kanssaan suullisesti läpi työkohteen turvallisuussuunnitelman. Keskustelussa käytiin läpi"
+        },
+        {
+          "surface": "Syrjäsalmen sillan",
+          "char_start": 2498,
+          "char_end": 2516,
+          "heading": "1.1.2 Onnettomuus ja sitä edeltäneet tapahtumat",
+          "page": 6,
+          "evidence": "tettiin varovaisuutta. Maanäytteenottaja ja kairakoneenkuljettaja merkitsivät 14 näytteenottopistettä 100 metrin välein Syrjäsalmen sillan pohjois- ja eteläpuolella. Maanäytteenottaja määritti kairauspisteiden paikat. Kairauspisteiden määrittämisessä käytett"
+        },
+        {
+          "surface": "Syrjäsalmen sillan",
+          "char_start": 4359,
+          "char_end": 4377,
+          "heading": "1.1.2 Onnettomuus ja sitä edeltäneet tapahtumat",
+          "page": 6,
+          "evidence": "la ollut juna oli lähtenyt Puhokselta kello 14.49 kohti Kesälahtea. Tavarajunassa oli 31 kuormattua vaunua. Juna ylitti Syrjäsalmen sillan 62 km/h-nopeudella. 1 Rataurakoitsijan mobiilialusta. Kuva 2. Kairakoneen liikkeet rata-alueella ennen onnettomuutta. ("
+        },
+        {
+          "surface": "Syrjäsalmen sillan",
+          "char_start": 5606,
+          "char_end": 5624,
+          "heading": "1.1.2 Onnettomuus ja sitä edeltäneet tapahtumat",
+          "page": 8,
+          "evidence": "enee radan itäpuolelle. Kairakoneenkuljettaja alkaa peruuttaa konetta pois kiskoilta radan länsipuolelle. (Kuva: OTKES) Syrjäsalmen sillan jälkeen kairauspaikkaa lähestyessään junan veturinkuljettaja havaitsi radan suunnassa tumman hahmon ja arveli sen oleva"
+        },
+        {
+          "surface": "Särkisalmen silta",
+          "char_start": 11910,
+          "char_end": 11927,
+          "heading": "2.1.2 Rata",
+          "page": 16,
+          "evidence": "n 120 km/h ja 20-22,5 t akselipainolla 100 km/h. Radalla oli tilapäinen nopeusrajoitus 60 km/h välillä 444+802-445+907. Särkisalmen silta on kilometrillä 445+395. ## 2.1.5 Kairakone Onnettomuudessa kolhiutui GM 65 GT -mallinen tela-alusteinen monitoimikair"
+        },
+        {
+          "surface": "Syrjäsalmen sillan",
+          "char_start": 29327,
+          "char_end": 29345,
+          "heading": "2.4.1 Osallisten henkilöiden rooli onnettomuudessa",
+          "page": 26,
+          "evidence": "kello 7.00. Veturikuljettaja koki onnettomuuspäivänä vointinsa normaaliksi ja virkeäksi. Veturinkuljettajan ajoi junaa Syrjäsalmen sillan kohdalla 62 km/h-nopeudella. Ennen Syrjäsalmen siltaa radan suurin sallittu nopeus oli 60 km/h. Kairauspaikkaa lähestyt"
+        },
+        {
+          "surface": "Syrjäsalmen sillan",
+          "char_start": 48727,
+          "char_end": 48745,
+          "heading": "3.1.4 Junan lähestyminen ja törmäysvaaran havaitseminen",
+          "page": 37,
+          "evidence": "n Puhokselta kello 14.49 lähtenyt tavarajuna T2728 lähestyi kairauspaikkaa. Tihkusade ja hämärä rajoittivat näkyvyyttä. Syrjäsalmen sillan jälkeen veturinkuljettaja havaitsi radalla tumman hahmon, jota hän arveli ratatyöntekijäksi, joka väistäisi pois. Lähei"
+        }
+      ]
+    },
+    {
+      "name": "445+395",
+      "surfaces": [
+        "kilometrillä 445+395",
+        "445+395"
+      ],
+      "category": "kilometre post",
+      "relation": "site",
+      "relation_detail": "kilometre post of bridge",
+      "confidence": 0.95,
+      "mentions": [
+        {
+          "surface": "kilometrillä 445+395",
+          "char_start": 11931,
+          "char_end": 11951,
+          "heading": "2.1.2 Rata",
+          "page": 16,
+          "evidence": "t akselipainolla 100 km/h. Radalla oli tilapäinen nopeusrajoitus 60 km/h välillä 444+802-445+907. Särkisalmen silta on kilometrillä 445+395. ## 2.1.5 Kairakone Onnettomuudessa kolhiutui GM 65 GT -mallinen tela-alusteinen monitoimikaira. GM 65 GT kairakoneell"
+        },
+        {
+          "surface": "445+395",
+          "char_start": 11944,
+          "char_end": 11951,
+          "heading": "2.1.2 Rata",
+          "page": 16,
+          "evidence": "olla 100 km/h. Radalla oli tilapäinen nopeusrajoitus 60 km/h välillä 444+802-445+907. Särkisalmen silta on kilometrillä 445+395. ## 2.1.5 Kairakone Onnettomuudessa kolhiutui GM 65 GT -mallinen tela-alusteinen monitoimikaira. GM 65 GT kairakoneell"
+        }
+      ]
+    },
+    {
+      "name": "Joensuu Sulkulahti",
+      "surfaces": [
+        "Joensuun Sulkulahdesta",
+        "Joensuusta"
+      ],
+      "category": "freight terminal",
+      "relation": "route_point",
+      "relation_detail": "departure station",
+      "confidence": 0.95,
+      "mentions": [
+        {
+          "surface": "Joensuusta",
+          "char_start": 457,
+          "char_end": 467,
+          "heading": "1.1.2 Onnettomuus ja sitä edeltäneet tapahtumat",
+          "page": 5,
+          "evidence": "us ja sitä edeltäneet tapahtumat Onnettomuudessa tavarajuna törmäsi raiteella ratatyökoneeseen. Tavarajuna oli matkalla Joensuusta Kouvolaan. Ratatyökone oli tela-alusteinen monitoimikaira, jolla tehtiin kairauksia Kesälahti-Puhos-välisellä rataosall"
+        },
+        {
+          "surface": "Joensuusta",
+          "char_start": 4212,
+          "char_end": 4222,
+          "heading": "1.1.2 Onnettomuus ja sitä edeltäneet tapahtumat",
+          "page": 6,
+          "evidence": "en maaperänäytteitä kahteen kylmälaukkuun. Samanaikaisesti tavarajuna T2728 lähestyi kairauspaikkaa Puhoksen suunnasta. Joensuusta Kouvolaan matkalla ollut juna oli lähtenyt Puhokselta kello 14.49 kohti Kesälahtea. Tavarajunassa oli 31 kuormattua vau"
+        },
+        {
+          "surface": "Joensuusta",
+          "char_start": 9205,
+          "char_end": 9215,
+          "heading": "1.3 Seuraukset",
+          "page": 12,
+          "evidence": "ustannukset vastaavasti olivat noin 1 000 euroa. Junaliikenne keskeytyi onnettomuuspaikalla noin 50 minuutiksi. IC-juna Joensuusta Helsinkiin myöhästyi 20 minuuttia Puhokselta. Onnettomuuspaikalle asetettiin Sn20-rajoitus 2 siihen saakka, kunnes rat"
+        },
+        {
+          "surface": "Joensuun Sulkulahdesta",
+          "char_start": 9977,
+          "char_end": 9999,
+          "heading": "2.1.1 Rautatiekalusto",
+          "page": 15,
+          "evidence": "suojasi siten ylempiä osia pahemmilta vaurioilta. (Kuva: OTKES) ## 2.1.1 Rautatiekalusto Tavarajuna T2728 oli matkalla Joensuun Sulkulahdesta Kouvolan tavararatapihalle. Junan veturina oli Sr1-sähköveturi ja vaunuina sekä neliakselisia Hai, Hain, Hai-t että kak"
+        },
+        {
+          "surface": "Joensuusta",
+          "char_start": 10182,
+          "char_end": 10192,
+          "heading": "2.1.1 Rautatiekalusto",
+          "page": 15,
+          "evidence": "ja vaunuina sekä neliakselisia Hai, Hain, Hai-t että kaksiakselisia Hbi, Hbin ja Hbikk katettuja kappaletavaravaunuja. Joensuusta lähtiessä junassa oli 24 vaunua. Junan ollessa Puhoksen ratapihalla siitä poistetiin yhdeksän vaunua, jonka jälkeen jun"
+        }
+      ]
+    },
+    {
+      "name": "Kouvola tavararatapiha",
+      "surfaces": [
+        "Kouvolan tavararatapihalle",
+        "Kouvolaan"
+      ],
+      "category": "shunting yard",
+      "relation": "route_point",
+      "relation_detail": "destination station",
+      "confidence": 0.95,
+      "mentions": [
+        {
+          "surface": "Kouvolaan",
+          "char_start": 468,
+          "char_end": 477,
+          "heading": "1.1.2 Onnettomuus ja sitä edeltäneet tapahtumat",
+          "page": 5,
+          "evidence": "edeltäneet tapahtumat Onnettomuudessa tavarajuna törmäsi raiteella ratatyökoneeseen. Tavarajuna oli matkalla Joensuusta Kouvolaan. Ratatyökone oli tela-alusteinen monitoimikaira, jolla tehtiin kairauksia Kesälahti-Puhos-välisellä rataosalla maaperät"
+        },
+        {
+          "surface": "Kouvolaan",
+          "char_start": 4223,
+          "char_end": 4232,
+          "heading": "1.1.2 Onnettomuus ja sitä edeltäneet tapahtumat",
+          "page": 6,
+          "evidence": "äytteitä kahteen kylmälaukkuun. Samanaikaisesti tavarajuna T2728 lähestyi kairauspaikkaa Puhoksen suunnasta. Joensuusta Kouvolaan matkalla ollut juna oli lähtenyt Puhokselta kello 14.49 kohti Kesälahtea. Tavarajunassa oli 31 kuormattua vaunua. Juna"
+        },
+        {
+          "surface": "Kouvolan tavararatapihalle",
+          "char_start": 10000,
+          "char_end": 10026,
+          "heading": "2.1.1 Rautatiekalusto",
+          "page": 15,
+          "evidence": "sia pahemmilta vaurioilta. (Kuva: OTKES) ## 2.1.1 Rautatiekalusto Tavarajuna T2728 oli matkalla Joensuun Sulkulahdesta Kouvolan tavararatapihalle. Junan veturina oli Sr1-sähköveturi ja vaunuina sekä neliakselisia Hai, Hain, Hai-t että kaksiakselisia Hbi, Hbin ja Hb"
+        }
+      ]
+    }
+  ]
+}

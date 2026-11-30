@@ -1,0 +1,1290 @@
+{
+  "doc_id": "IE-5452",
+  "model_version": "gemini-3.7-flash",
+  "entities": [
+    {
+      "name": "Howth",
+      "surfaces": [
+        "Howth",
+        "Howth Station"
+      ],
+      "category": "station",
+      "relation": "route_point",
+      "relation_detail": "origin of Train E222",
+      "confidence": 1.0,
+      "mentions": [
+        {
+          "surface": "Howth",
+          "char_start": 87,
+          "char_end": 92,
+          "heading": "Report summary",
+          "page": 4,
+          "evidence": "## Report summary On the 13 th September 2017, the DART passenger service from Howth to Bray (Train E222) was delayed due to a loss of points detection at Points DL115, resulting in Signal DL31 being"
+        },
+        {
+          "surface": "Howth",
+          "char_start": 5561,
+          "char_end": 5566,
+          "heading": "Summary of the accident",
+          "page": 9,
+          "evidence": "nal protection. ## Summary of the accident - 1 On the 13 th September 2017, the 16:45 DART passenger service E222 from Howth to Bray (Train E222), a six car 8100 Electrical Multiple Unit (EMU), was delayed at Salthill Station for"
+        },
+        {
+          "surface": "Howth",
+          "char_start": 10794,
+          "char_end": 10799,
+          "heading": "Infrastructure",
+          "page": 12,
+          "evidence": "(IÉIO) - Responsible for taking charge of the railway interests at the site. ## Infrastructure - 11 The line between Howth Station and Bray Station, see Figure 2, is a double line track with flat bottom continuously welded rail (CWR) mounted"
+        },
+        {
+          "surface": "Howth Station",
+          "char_start": 10794,
+          "char_end": 10807,
+          "heading": "Infrastructure",
+          "page": 12,
+          "evidence": "(IÉIO) - Responsible for taking charge of the railway interests at the site. ## Infrastructure - 11 The line between Howth Station and Bray Station, see Figure 2, is a double line track with flat bottom continuously welded rail (CWR) mounted on concr"
+        },
+        {
+          "surface": "Howth",
+          "char_start": 11910,
+          "char_end": 11915,
+          "heading": "Signalling and Communications",
+          "page": 13,
+          "evidence": "ction (paragraph 38 - 41). Figure 2 - Location of the accident ## Signalling and Communications - 20 The line between Howth Station and Bray Station is controlled by the Controlling Signalman. - 21 The route is fitted with two, three, and fou"
+        },
+        {
+          "surface": "Howth Station",
+          "char_start": 11910,
+          "char_end": 11923,
+          "heading": "Signalling and Communications",
+          "page": 13,
+          "evidence": "ction (paragraph 38 - 41). Figure 2 - Location of the accident ## Signalling and Communications - 20 The line between Howth Station and Bray Station is controlled by the Controlling Signalman. - 21 The route is fitted with two, three, and four aspect"
+        },
+        {
+          "surface": "Howth",
+          "char_start": 24503,
+          "char_end": 24508,
+          "heading": "Events before the accident",
+          "page": 29,
+          "evidence": "was carried out at 18:49 hrs and completed by 19:15 hrs. ## Events before the accident - 83 Train E222, the 16:45 hrs Howth to Bray passenger service departed Howth, on time. - 84 At 17:22 hrs detection was lost on Points DL115 in reverse. Th"
+        },
+        {
+          "surface": "Howth",
+          "char_start": 24544,
+          "char_end": 24549,
+          "heading": "Events before the accident",
+          "page": 29,
+          "evidence": "d by 19:15 hrs. ## Events before the accident - 83 Train E222, the 16:45 hrs Howth to Bray passenger service departed Howth, on time. - 84 At 17:22 hrs detection was lost on Points DL115 in reverse. The Controlling Signalman operated the poin"
+        }
+      ]
+    },
+    {
+      "name": "Bray",
+      "surfaces": [
+        "Bray",
+        "Bray Station"
+      ],
+      "category": "station",
+      "relation": "route_point",
+      "relation_detail": "destination of Train E222",
+      "confidence": 1.0,
+      "mentions": [
+        {
+          "surface": "Bray",
+          "char_start": 98,
+          "char_end": 102,
+          "heading": "Report summary",
+          "page": 4,
+          "evidence": "## Report summary On the 13 th September 2017, the DART passenger service from Howth to Bray (Train E222) was delayed due to a loss of points detection at Points DL115, resulting in Signal DL31 being at danger"
+        },
+        {
+          "surface": "Bray",
+          "char_start": 5570,
+          "char_end": 5574,
+          "heading": "Summary of the accident",
+          "page": 9,
+          "evidence": "ction. ## Summary of the accident - 1 On the 13 th September 2017, the 16:45 DART passenger service E222 from Howth to Bray (Train E222), a six car 8100 Electrical Multiple Unit (EMU), was delayed at Salthill Station for thirty"
+        },
+        {
+          "surface": "Bray",
+          "char_start": 10812,
+          "char_end": 10816,
+          "heading": "Infrastructure",
+          "page": 12,
+          "evidence": "ble for taking charge of the railway interests at the site. ## Infrastructure - 11 The line between Howth Station and Bray Station, see Figure 2, is a double line track with flat bottom continuously welded rail (CWR) mounted on concrete sleep"
+        },
+        {
+          "surface": "Bray Station",
+          "char_start": 10812,
+          "char_end": 10824,
+          "heading": "Infrastructure",
+          "page": 12,
+          "evidence": "ble for taking charge of the railway interests at the site. ## Infrastructure - 11 The line between Howth Station and Bray Station, see Figure 2, is a double line track with flat bottom continuously welded rail (CWR) mounted on concrete sleepers set"
+        },
+        {
+          "surface": "Bray",
+          "char_start": 11928,
+          "char_end": 11932,
+          "heading": "Signalling and Communications",
+          "page": 13,
+          "evidence": "8 - 41). Figure 2 - Location of the accident ## Signalling and Communications - 20 The line between Howth Station and Bray Station is controlled by the Controlling Signalman. - 21 The route is fitted with two, three, and four aspect colour l"
+        },
+        {
+          "surface": "Bray Station",
+          "char_start": 11928,
+          "char_end": 11940,
+          "heading": "Signalling and Communications",
+          "page": 13,
+          "evidence": "8 - 41). Figure 2 - Location of the accident ## Signalling and Communications - 20 The line between Howth Station and Bray Station is controlled by the Controlling Signalman. - 21 The route is fitted with two, three, and four aspect colour light sig"
+        },
+        {
+          "surface": "Bray",
+          "char_start": 24512,
+          "char_end": 24516,
+          "heading": "Events before the accident",
+          "page": 29,
+          "evidence": "ed out at 18:49 hrs and completed by 19:15 hrs. ## Events before the accident - 83 Train E222, the 16:45 hrs Howth to Bray passenger service departed Howth, on time. - 84 At 17:22 hrs detection was lost on Points DL115 in reverse. The Contro"
+        },
+        {
+          "surface": "Bray",
+          "char_start": 36546,
+          "char_end": 36550,
+          "heading": "Glossary of terms",
+          "page": 46,
+          "evidence": "signal will clear.. Double line track, 1 = A route with two tracks.. Down Line, 1 = Trains travelling from Connolly to Bray.. Engineering train, 1 = A train used in connection with engineering works, e.g. carrying spoil.. Engineering Superviso"
+        },
+        {
+          "surface": "Bray",
+          "char_start": 43513,
+          "char_end": 43517,
+          "heading": "Glossary of terms",
+          "page": 48,
+          "evidence": "d maintenance.. Up Line, Any injury requiring hospitalisation for over 24 hours. = The line on which trains travel from Bray to Connolly Station.. Weekly Circular, Any injury requiring hospitalisation for over 24 hours. = A document published o"
+        },
+        {
+          "surface": "Bray",
+          "char_start": 44197,
+          "char_end": 44201,
+          "heading": "Glossary of terms",
+          "page": 48,
+          "evidence": "iring hospitalisation for over 24 hours. = Anywhere between Portlaoise and Heuston, Connolly and Drogheda, Connolly and Bray, and Connolly and Maynooth."
+        }
+      ]
+    },
+    {
+      "name": "Salthill",
+      "surfaces": [
+        "Salthill",
+        "Salthill Station"
+      ],
+      "category": "station",
+      "relation": "route_point",
+      "relation_detail": "scheduled stop before accident",
+      "confidence": 1.0,
+      "mentions": [
+        {
+          "surface": "Salthill",
+          "char_start": 5663,
+          "char_end": 5671,
+          "heading": "Summary of the accident",
+          "page": 9,
+          "evidence": "service E222 from Howth to Bray (Train E222), a six car 8100 Electrical Multiple Unit (EMU), was delayed at Salthill Station for thirty minutes as a result of the Signal DL31 being at danger, due to the failure of Points DL115 going"
+        },
+        {
+          "surface": "Salthill Station",
+          "char_start": 5663,
+          "char_end": 5680,
+          "heading": "Summary of the accident",
+          "page": 9,
+          "evidence": "service E222 from Howth to Bray (Train E222), a six car 8100 Electrical Multiple Unit (EMU), was delayed at Salthill Station for thirty minutes as a result of the Signal DL31 being at danger, due to the failure of Points DL115 going to revers"
+        },
+        {
+          "surface": "Salthill",
+          "char_start": 11055,
+          "char_end": 11063,
+          "heading": "Infrastructure",
+          "page": 12,
+          "evidence": "pers set in ballast. There is a permanent speed restriction of 50 kilometre per hour (km/h) (31 miles per hour) between Salthill through Dun Laoghaire to Glenageary from the 5 ¾ to the 6 1 /8 mile posts (MP) as set out in the working time table eff"
+        },
+        {
+          "surface": "Salthill",
+          "char_start": 22419,
+          "char_end": 22427,
+          "heading": "Actions taken by IÉ on the day of the accident",
+          "page": 28,
+          "evidence": "of the accident - 77 Train E222 was delayed for thirty minutes, derailing approximately four minutes after departing Salthill Station. There was close to 600 passengers on board the train; and, after the derailment they were advised of a further"
+        },
+        {
+          "surface": "Salthill Station",
+          "char_start": 22419,
+          "char_end": 22435,
+          "heading": "Actions taken by IÉ on the day of the accident",
+          "page": 28,
+          "evidence": "of the accident - 77 Train E222 was delayed for thirty minutes, derailing approximately four minutes after departing Salthill Station. There was close to 600 passengers on board the train; and, after the derailment they were advised of a further delay b"
+        },
+        {
+          "surface": "Salthill",
+          "char_start": 25252,
+          "char_end": 25260,
+          "heading": "Events before the accident",
+          "page": 29,
+          "evidence": "fic Regulator CTC requesting him to contact the Controlling Signalman. - 86 At 17:32 hrs, Train E222 arrived at Salthill Station, one minute late. While Train E222 was detained on the platform at Salthill the platform side passenger"
+        },
+        {
+          "surface": "Salthill Station",
+          "char_start": 25252,
+          "char_end": 25269,
+          "heading": "Events before the accident",
+          "page": 29,
+          "evidence": "fic Regulator CTC requesting him to contact the Controlling Signalman. - 86 At 17:32 hrs, Train E222 arrived at Salthill Station, one minute late. While Train E222 was detained on the platform at Salthill the platform side passenger doors we"
+        },
+        {
+          "surface": "Salthill",
+          "char_start": 25344,
+          "char_end": 25352,
+          "heading": "Events before the accident",
+          "page": 29,
+          "evidence": "Train E222 arrived at Salthill Station, one minute late. While Train E222 was detained on the platform at Salthill the platform side passenger doors were in the opened position and updates on the delay were relayed by Driver"
+        },
+        {
+          "surface": "Salthill",
+          "char_start": 28030,
+          "char_end": 28038,
+          "heading": "Events before the accident",
+          "page": 30,
+          "evidence": "ntacted Driver E222 and advised him that Points DL115 were scotched and clipped and advised Driver E222 he could depart Salthill and proceed as far as Signal DL31 which would be at danger and to contact him. Train E222 departed Salthill, after a de"
+        },
+        {
+          "surface": "Salthill",
+          "char_start": 28138,
+          "char_end": 28146,
+          "heading": "Events before the accident",
+          "page": 30,
+          "evidence": "ould depart Salthill and proceed as far as Signal DL31 which would be at danger and to contact him. Train E222 departed Salthill, after a delay of thirty minutes. Driver E222 stopped short of Signal DL31 and contacted the Controlling Signalman; and"
+        }
+      ]
+    },
+    {
+      "name": "Dun Laoghaire",
+      "surfaces": [
+        "Dun Laoghaire",
+        "Dun Laoghaire Station"
+      ],
+      "category": "station",
+      "relation": "site",
+      "relation_detail": "station of accident location",
+      "confidence": 1.0,
+      "mentions": [
+        {
+          "surface": "Dun Laoghaire",
+          "char_start": 257,
+          "char_end": 270,
+          "heading": "Report summary",
+          "page": 4,
+          "evidence": "a loss of points detection at Points DL115, resulting in Signal DL31 being at danger. Arrangements were made to have a Dun Laoghaire Station operative act as a Points Operator and clip and scotch Points DL115 in the normal position . The Point"
+        },
+        {
+          "surface": "Dun Laoghaire Station",
+          "char_start": 257,
+          "char_end": 278,
+          "heading": "Report summary",
+          "page": 4,
+          "evidence": "a loss of points detection at Points DL115, resulting in Signal DL31 being at danger. Arrangements were made to have a Dun Laoghaire Station operative act as a Points Operator and clip and scotch Points DL115 in the normal position . The Points Opera"
+        },
+        {
+          "surface": "Dun Laoghaire",
+          "char_start": 936,
+          "char_end": 949,
+          "heading": "Report summary",
+          "page": 4,
+          "evidence": "of Train E222 derailed while crossing over Points DL115 before coming to a stop approximately 109 metres (m) from Dun Laoghaire Platform 2. The driver of Train E222 immediately reported the accident to the Controlling Signalman who ar"
+        },
+        {
+          "surface": "Dun Laoghaire",
+          "char_start": 5840,
+          "char_end": 5853,
+          "heading": "Summary of the accident",
+          "page": 9,
+          "evidence": "Signal DL31 being at danger, due to the failure of Points DL115 going to reverse. - 2 Arrangements were made to have a Dun Laoghaire Station operative act as a Points Operator and clip and scotch Points DL115 in the normal position. The Points Operator"
+        },
+        {
+          "surface": "Dun Laoghaire Station",
+          "char_start": 5840,
+          "char_end": 5861,
+          "heading": "Summary of the accident",
+          "page": 9,
+          "evidence": "Signal DL31 being at danger, due to the failure of Points DL115 going to reverse. - 2 Arrangements were made to have a Dun Laoghaire Station operative act as a Points Operator and clip and scotch Points DL115 in the normal position. The Points Operator did not"
+        },
+        {
+          "surface": "Dun Laoghaire",
+          "char_start": 6371,
+          "char_end": 6385,
+          "heading": "Summary of the accident",
+          "page": 9,
+          "evidence": "in E222 derailed while crossing over Points DL115 before coming to a stop approximately 109 metres (m) from Dun Laoghaire Platform 2 (Figure 1). Driver E222 immediately reported the accident to the Controlling Signalman who arranged signal p"
+        },
+        {
+          "surface": "Dun Laoghaire",
+          "char_start": 6884,
+          "char_end": 6897,
+          "heading": "Summary of the accident",
+          "page": 9,
+          "evidence": "opened to traffic at 03:30 hrs the on 14 th September 2017. Figure 1 - DART passenger service derailed at Points DL115, Dun Laoghaire ## Iarnród Éireann - 6 IÉ is the railway undertaking (RU) who owns and operates mainline and suburban rai"
+        },
+        {
+          "surface": "Dun Laoghaire",
+          "char_start": 10078,
+          "char_end": 10092,
+          "heading": "Roles involved in the accident",
+          "page": 11,
+          "evidence": "who was driving Train E222 (a driver only service); -  Points Operator - Station operative, working in Dun Laoghaire, certified as competent to manually operate power operated points at the time of the accident; -  Controlling Sign"
+        },
+        {
+          "surface": "Dun Laoghaire",
+          "char_start": 11072,
+          "char_end": 11085,
+          "heading": "Infrastructure",
+          "page": 12,
+          "evidence": "st. There is a permanent speed restriction of 50 kilometre per hour (km/h) (31 miles per hour) between Salthill through Dun Laoghaire to Glenageary from the 5 ¾ to the 6 1 /8 mile posts (MP) as set out in the working time table effective from 20 th Janu"
+        },
+        {
+          "surface": "Dun Laoghaire",
+          "char_start": 12748,
+          "char_end": 12762,
+          "heading": "General Description",
+          "page": 17,
+          "evidence": "Operator is via telephone (including mobile telephone and signal post telephone). ## General Description - 38 At Dun Laoghaire, Points DL115 are situated on the down road on the Dublin side of Dun Laoghaire Station, see Figure 4; an"
+        },
+        {
+          "surface": "Dun Laoghaire",
+          "char_start": 12843,
+          "char_end": 12856,
+          "heading": "General Description",
+          "page": 17,
+          "evidence": "al Description - 38 At Dun Laoghaire, Points DL115 are situated on the down road on the Dublin side of Dun Laoghaire Station, see Figure 4; and allow movement of trains from the main line in the normal position or into the Bay Platform"
+        },
+        {
+          "surface": "Dun Laoghaire Station",
+          "char_start": 12843,
+          "char_end": 12864,
+          "heading": "General Description",
+          "page": 17,
+          "evidence": "al Description - 38 At Dun Laoghaire, Points DL115 are situated on the down road on the Dublin side of Dun Laoghaire Station, see Figure 4; and allow movement of trains from the main line in the normal position or into the Bay Platform 3 in the"
+        },
+        {
+          "surface": "Dun Laoghaire",
+          "char_start": 13238,
+          "char_end": 13252,
+          "heading": "General Description",
+          "page": 17,
+          "evidence": "y a Points Operator as a result of a failure. - 39 DL115A points are located at the five mile 1591 yards at Dun Laoghaire on the Pearse to Shanganagh Junction, see Figure 4. The points are constructed from 113 pound flat bottom rail and"
+        },
+        {
+          "surface": "Dun Laoghaire",
+          "char_start": 22655,
+          "char_end": 22668,
+          "heading": "Actions taken by IÉ on the day of the accident",
+          "page": 28,
+          "evidence": "of a further delay by Driver E222 over the public address system. - 78 Train E222 was located approximately 109 m from Dun Laoghaire Platform 2. - 79 Approximately twenty minutes after the derailment one passenger in the leading carriage (who did not"
+        },
+        {
+          "surface": "Dun Laoghaire",
+          "char_start": 23403,
+          "char_end": 23416,
+          "heading": "Actions taken by IÉ on the day of the accident",
+          "page": 28,
+          "evidence": "sixty to seventy) who made their way away from the train in many different directions on the up and down lines towards Dun Laoghaire Station and the sidings. - 80 During this time, Driver E222 made two further announcements, using the public address s"
+        },
+        {
+          "surface": "Dun Laoghaire Station",
+          "char_start": 23403,
+          "char_end": 23424,
+          "heading": "Actions taken by IÉ on the day of the accident",
+          "page": 28,
+          "evidence": "sixty to seventy) who made their way away from the train in many different directions on the up and down lines towards Dun Laoghaire Station and the sidings. - 80 During this time, Driver E222 made two further announcements, using the public address system, a"
+        },
+        {
+          "surface": "Dun Laoghaire",
+          "char_start": 29852,
+          "char_end": 29866,
+          "heading": "Events after the accident",
+          "page": 30,
+          "evidence": "seventy) who made their way away from the train in many different directions on the up and down lines towards Dun Laoghaire Station and the sidings. - 102 At approximately 18:39 hrs, a District Traction Executive arrived on site and declare"
+        },
+        {
+          "surface": "Dun Laoghaire Station",
+          "char_start": 29852,
+          "char_end": 29875,
+          "heading": "Events after the accident",
+          "page": 30,
+          "evidence": "seventy) who made their way away from the train in many different directions on the up and down lines towards Dun Laoghaire Station and the sidings. - 102 At approximately 18:39 hrs, a District Traction Executive arrived on site and declared himself"
+        }
+      ]
+    },
+    {
+      "name": "Pearse to Shanganagh Junction",
+      "surfaces": [
+        "Pearse to Shanganagh Junction"
+      ],
+      "category": "line",
+      "relation": "site",
+      "relation_detail": "line of occurrence",
+      "confidence": 0.95,
+      "mentions": [
+        {
+          "surface": "Pearse to Shanganagh Junction",
+          "char_start": 13263,
+          "char_end": 13293,
+          "heading": "General Description",
+          "page": 17,
+          "evidence": "result of a failure. - 39 DL115A points are located at the five mile 1591 yards at Dun Laoghaire on the Pearse to Shanganagh Junction, see Figure 4. The points are constructed from 113 pound flat bottom rail and are approximately twenty-one years old. F"
+        }
+      ]
+    },
+    {
+      "name": "Points DL115",
+      "surfaces": [
+        "Points DL115",
+        "DL115",
+        "Points 115",
+        "DL115A points",
+        "DL115A"
+      ],
+      "category": "switch",
+      "relation": "site",
+      "relation_detail": "switch where train derailed",
+      "confidence": 1.0,
+      "mentions": [
+        {
+          "surface": "Points DL115",
+          "char_start": 168,
+          "char_end": 180,
+          "heading": "Report summary",
+          "page": 4,
+          "evidence": "the DART passenger service from Howth to Bray (Train E222) was delayed due to a loss of points detection at Points DL115, resulting in Signal DL31 being at danger. Arrangements were made to have a Dun Laoghaire Station operative act as a Po"
+        },
+        {
+          "surface": "DL115",
+          "char_start": 175,
+          "char_end": 180,
+          "heading": "Report summary",
+          "page": 4,
+          "evidence": "DART passenger service from Howth to Bray (Train E222) was delayed due to a loss of points detection at Points DL115, resulting in Signal DL31 being at danger. Arrangements were made to have a Dun Laoghaire Station operative act as a Po"
+        },
+        {
+          "surface": "Points DL115",
+          "char_start": 337,
+          "char_end": 350,
+          "heading": "Report summary",
+          "page": 4,
+          "evidence": "anger. Arrangements were made to have a Dun Laoghaire Station operative act as a Points Operator and clip and scotch Points DL115 in the normal position . The Points Operator did not carry out the instructions set out in the IÉ Rule Book,"
+        },
+        {
+          "surface": "DL115",
+          "char_start": 345,
+          "char_end": 350,
+          "heading": "Report summary",
+          "page": 4,
+          "evidence": "rrangements were made to have a Dun Laoghaire Station operative act as a Points Operator and clip and scotch Points DL115 in the normal position . The Points Operator did not carry out the instructions set out in the IÉ Rule Book,"
+        },
+        {
+          "surface": "Points DL115",
+          "char_start": 741,
+          "char_end": 753,
+          "heading": "Report summary",
+          "page": 4,
+          "evidence": "nd the Controlling Signalman gave the driver of Train E222 (Driver E222) permission to pass Signal DL31 at danger, over Points DL115. At approximately 18:04 hours (hrs) the leading bogie of Train E222 derailed while crossing over Points D"
+        },
+        {
+          "surface": "DL115",
+          "char_start": 748,
+          "char_end": 753,
+          "heading": "Report summary",
+          "page": 4,
+          "evidence": "Controlling Signalman gave the driver of Train E222 (Driver E222) permission to pass Signal DL31 at danger, over Points DL115. At approximately 18:04 hours (hrs) the leading bogie of Train E222 derailed while crossing over Points D"
+        },
+        {
+          "surface": "Points DL115",
+          "char_start": 865,
+          "char_end": 877,
+          "heading": "Report summary",
+          "page": 4,
+          "evidence": "ts DL115. At approximately 18:04 hours (hrs) the leading bogie of Train E222 derailed while crossing over Points DL115 before coming to a stop approximately 109 metres (m) from Dun Laoghaire Platform 2. The driver of Train E222 immed"
+        },
+        {
+          "surface": "DL115",
+          "char_start": 872,
+          "char_end": 877,
+          "heading": "Report summary",
+          "page": 4,
+          "evidence": "5. At approximately 18:04 hours (hrs) the leading bogie of Train E222 derailed while crossing over Points DL115 before coming to a stop approximately 109 metres (m) from Dun Laoghaire Platform 2. The driver of Train E222 immed"
+        },
+        {
+          "surface": "Points DL115",
+          "char_start": 1459,
+          "char_end": 1471,
+          "heading": "Report summary",
+          "page": 4,
+          "evidence": "ód Éireann (IÉ). The immediate cause of the derailment was as a result of Train E222 travelling over failed Points DL115 which had been incorrectly secured by the Points Operator by leaving a gap between the stock and switch rails. Contribu"
+        },
+        {
+          "surface": "DL115",
+          "char_start": 1466,
+          "char_end": 1471,
+          "heading": "Report summary",
+          "page": 4,
+          "evidence": "ann (IÉ). The immediate cause of the derailment was as a result of Train E222 travelling over failed Points DL115 which had been incorrectly secured by the Points Operator by leaving a gap between the stock and switch rails. Contribu"
+        },
+        {
+          "surface": "Points DL115",
+          "char_start": 5772,
+          "char_end": 5784,
+          "heading": "Summary of the accident",
+          "page": 9,
+          "evidence": "layed at Salthill Station for thirty minutes as a result of the Signal DL31 being at danger, due to the failure of Points DL115 going to reverse. - 2 Arrangements were made to have a Dun Laoghaire Station operative act as a Points Operator and cli"
+        },
+        {
+          "surface": "DL115",
+          "char_start": 5779,
+          "char_end": 5784,
+          "heading": "Summary of the accident",
+          "page": 9,
+          "evidence": "at Salthill Station for thirty minutes as a result of the Signal DL31 being at danger, due to the failure of Points DL115 going to reverse. - 2 Arrangements were made to have a Dun Laoghaire Station operative act as a Points Operator and cli"
+        },
+        {
+          "surface": "Points DL115",
+          "char_start": 5917,
+          "char_end": 5929,
+          "heading": "Summary of the accident",
+          "page": 9,
+          "evidence": "erse. - 2 Arrangements were made to have a Dun Laoghaire Station operative act as a Points Operator and clip and scotch Points DL115 in the normal position. The Points Operator did not carry out the task correctly and advised the Controlling Signalman"
+        },
+        {
+          "surface": "DL115",
+          "char_start": 5924,
+          "char_end": 5929,
+          "heading": "Summary of the accident",
+          "page": 9,
+          "evidence": "2 Arrangements were made to have a Dun Laoghaire Station operative act as a Points Operator and clip and scotch Points DL115 in the normal position. The Points Operator did not carry out the task correctly and advised the Controlling Signalman"
+        },
+        {
+          "surface": "Points DL115",
+          "char_start": 6288,
+          "char_end": 6301,
+          "heading": "Summary of the accident",
+          "page": 9,
+          "evidence": "nal DL31 at danger. - 3 At approximately 18:04 hours (hrs) the leading bogie of Train E222 derailed while crossing over Points DL115 before coming to a stop approximately 109 metres (m) from Dun Laoghaire Platform 2 (Figure 1). Driver E222"
+        },
+        {
+          "surface": "DL115",
+          "char_start": 6296,
+          "char_end": 6301,
+          "heading": "Summary of the accident",
+          "page": 9,
+          "evidence": "at danger. - 3 At approximately 18:04 hours (hrs) the leading bogie of Train E222 derailed while crossing over Points DL115 before coming to a stop approximately 109 metres (m) from Dun Laoghaire Platform 2 (Figure 1). Driver E222"
+        },
+        {
+          "surface": "Points DL115",
+          "char_start": 6870,
+          "char_end": 6882,
+          "heading": "Summary of the accident",
+          "page": 9,
+          "evidence": "5 The line reopened to traffic at 03:30 hrs the on 14 th September 2017. Figure 1 - DART passenger service derailed at Points DL115, Dun Laoghaire ## Iarnród Éireann - 6 IÉ is the railway undertaking (RU) who owns and operates mainline and"
+        },
+        {
+          "surface": "DL115",
+          "char_start": 6877,
+          "char_end": 6882,
+          "heading": "Summary of the accident",
+          "page": 9,
+          "evidence": "line reopened to traffic at 03:30 hrs the on 14 th September 2017. Figure 1 - DART passenger service derailed at Points DL115, Dun Laoghaire ## Iarnród Éireann - 6 IÉ is the railway undertaking (RU) who owns and operates mainline and"
+        },
+        {
+          "surface": "Points DL115",
+          "char_start": 10362,
+          "char_end": 10374,
+          "heading": "Roles involved in the accident",
+          "page": 11,
+          "evidence": "located at Centralised Traffic Control (CTC) in Connolly Station; who instructed the Points Operator to scotch and clip Points DL115. ## Roles not directly involved in the accident 10 The roles not directly involved in this accident: -  Competency A"
+        },
+        {
+          "surface": "DL115",
+          "char_start": 10369,
+          "char_end": 10374,
+          "heading": "Roles involved in the accident",
+          "page": 11,
+          "evidence": "at Centralised Traffic Control (CTC) in Connolly Station; who instructed the Points Operator to scotch and clip Points DL115. ## Roles not directly involved in the accident 10 The roles not directly involved in this accident: -  Competency A"
+        },
+        {
+          "surface": "Points DL115",
+          "char_start": 11733,
+          "char_end": 11745,
+          "heading": "Infrastructure",
+          "page": 12,
+          "evidence": "tallations enabling trains to be guided from one track to another such as at a junction or where a siding branches off. Points DL115 will be further discussed in the Evidence Section (paragraph 38 - 41). Figure 2 - Location of the accident ## Signalli"
+        },
+        {
+          "surface": "DL115",
+          "char_start": 11740,
+          "char_end": 11745,
+          "heading": "Infrastructure",
+          "page": 12,
+          "evidence": "ons enabling trains to be guided from one track to another such as at a junction or where a siding branches off. Points DL115 will be further discussed in the Evidence Section (paragraph 38 - 41). Figure 2 - Location of the accident ## Signalli"
+        },
+        {
+          "surface": "Points DL115",
+          "char_start": 12765,
+          "char_end": 12778,
+          "heading": "General Description",
+          "page": 17,
+          "evidence": "ia telephone (including mobile telephone and signal post telephone). ## General Description - 38 At Dun Laoghaire, Points DL115 are situated on the down road on the Dublin side of Dun Laoghaire Station, see Figure 4; and allow movement"
+        },
+        {
+          "surface": "DL115",
+          "char_start": 12773,
+          "char_end": 12778,
+          "heading": "General Description",
+          "page": 17,
+          "evidence": "hone (including mobile telephone and signal post telephone). ## General Description - 38 At Dun Laoghaire, Points DL115 are situated on the down road on the Dublin side of Dun Laoghaire Station, see Figure 4; and allow movement"
+        },
+        {
+          "surface": "DL115A points",
+          "char_start": 13170,
+          "char_end": 13184,
+          "heading": "General Description",
+          "page": 17,
+          "evidence": "by the Controlling Signalman under regular conditions or manually by a Points Operator as a result of a failure. - 39 DL115A points are located at the five mile 1591 yards at Dun Laoghaire on the Pearse to Shanganagh Junction, see Figur"
+        },
+        {
+          "surface": "DL115A",
+          "char_start": 13170,
+          "char_end": 13176,
+          "heading": "General Description",
+          "page": 17,
+          "evidence": "by the Controlling Signalman under regular conditions or manually by a Points Operator as a result of a failure. - 39 DL115A points are located at the five mile 1591 yards at Dun Laoghaire on the Pearse to Shanganagh Junction, s"
+        },
+        {
+          "surface": "Points DL115",
+          "char_start": 13435,
+          "char_end": 13447,
+          "heading": "General Description",
+          "page": 17,
+          "evidence": "ints are constructed from 113 pound flat bottom rail and are approximately twenty-one years old. Figure 4 - Location of Points DL115 (DL115A facing, DL115B trailing) (Figure taken from IÉ Report) - 40 Points DL115 are classified as Clamp Lock Po"
+        },
+        {
+          "surface": "DL115",
+          "char_start": 13442,
+          "char_end": 13447,
+          "heading": "General Description",
+          "page": 17,
+          "evidence": "e constructed from 113 pound flat bottom rail and are approximately twenty-one years old. Figure 4 - Location of Points DL115 (DL115A facing, DL115B trailing) (Figure taken from IÉ Report) - 40 Points DL115 are classified as Clamp Lock Po"
+        },
+        {
+          "surface": "DL115A",
+          "char_start": 13449,
+          "char_end": 13455,
+          "heading": "General Description",
+          "page": 17,
+          "evidence": "ructed from 113 pound flat bottom rail and are approximately twenty-one years old. Figure 4 - Location of Points DL115 (DL115A facing, DL115B trailing) (Figure taken from IÉ Report) - 40 Points DL115 are classified as Clamp Lock Points whi"
+        },
+        {
+          "surface": "Points DL115",
+          "char_start": 13517,
+          "char_end": 13530,
+          "heading": "General Description",
+          "page": 18,
+          "evidence": "one years old. Figure 4 - Location of Points DL115 (DL115A facing, DL115B trailing) (Figure taken from IÉ Report) - 40 Points DL115 are classified as Clamp Lock Points which use a hydraulic system for the movement of the switch rail . The p"
+        },
+        {
+          "surface": "DL115",
+          "char_start": 13525,
+          "char_end": 13530,
+          "heading": "General Description",
+          "page": 18,
+          "evidence": "s old. Figure 4 - Location of Points DL115 (DL115A facing, DL115B trailing) (Figure taken from IÉ Report) - 40 Points DL115 are classified as Clamp Lock Points which use a hydraulic system for the movement of the switch rail . The p"
+        },
+        {
+          "surface": "DL115",
+          "char_start": 13816,
+          "char_end": 13821,
+          "heading": "General Description",
+          "page": 18,
+          "evidence": "by the movement of the switch rails items 7 and 8, in Figure 5. - 41 The planned scheduled maintenance work for points DL115 was up to date, with no outstanding items from the maintenance requiring attention despite a fault of 'Fail"
+        },
+        {
+          "surface": "Points DL115",
+          "char_start": 24601,
+          "char_end": 24613,
+          "heading": "Events before the accident",
+          "page": 29,
+          "evidence": "n E222, the 16:45 hrs Howth to Bray passenger service departed Howth, on time. - 84 At 17:22 hrs detection was lost on Points DL115 in reverse. The Controlling Signalman operated the points a number of times to test if detection could be regained but"
+        },
+        {
+          "surface": "DL115",
+          "char_start": 24608,
+          "char_end": 24613,
+          "heading": "Events before the accident",
+          "page": 29,
+          "evidence": "the 16:45 hrs Howth to Bray passenger service departed Howth, on time. - 84 At 17:22 hrs detection was lost on Points DL115 in reverse. The Controlling Signalman operated the points a number of times to test if detection could be regained but"
+        },
+        {
+          "surface": "Points DL115",
+          "char_start": 24802,
+          "char_end": 24815,
+          "heading": "Events before the accident",
+          "page": 29,
+          "evidence": "f times to test if detection could be regained but then detection was lost in both the reverse and normal directions on Points DL115. SET maintenance staff were advised and made arrangements to travel to site by road; but due to heavy traffic made inst"
+        },
+        {
+          "surface": "DL115",
+          "char_start": 24810,
+          "char_end": 24815,
+          "heading": "Events before the accident",
+          "page": 29,
+          "evidence": "to test if detection could be regained but then detection was lost in both the reverse and normal directions on Points DL115. SET maintenance staff were advised and made arrangements to travel to site by road; but due to heavy traffic made inst"
+        },
+        {
+          "surface": "Points DL115",
+          "char_start": 25654,
+          "char_end": 25667,
+          "heading": "Events before the accident",
+          "page": 29,
+          "evidence": "t 17:33 hrs the Controlling Signalman contacted the Points Operator, and the Points Operator stated he would go to Points DL115 and visually check the points. The Controlling Signalman instructed the Points Operator to make contact when he"
+        },
+        {
+          "surface": "DL115",
+          "char_start": 25662,
+          "char_end": 25667,
+          "heading": "Events before the accident",
+          "page": 29,
+          "evidence": "hrs the Controlling Signalman contacted the Points Operator, and the Points Operator stated he would go to Points DL115 and visually check the points. The Controlling Signalman instructed the Points Operator to make contact when he"
+        },
+        {
+          "surface": "Points DL115",
+          "char_start": 25795,
+          "char_end": 25807,
+          "heading": "Events before the accident",
+          "page": 29,
+          "evidence": "isually check the points. The Controlling Signalman instructed the Points Operator to make contact when he was at Points DL115. - 88 The Points Operator went to Points DL115, bringing only the scotch and clip (and not bringing the key, lock or p"
+        },
+        {
+          "surface": "DL115",
+          "char_start": 25802,
+          "char_end": 25807,
+          "heading": "Events before the accident",
+          "page": 29,
+          "evidence": "check the points. The Controlling Signalman instructed the Points Operator to make contact when he was at Points DL115. - 88 The Points Operator went to Points DL115, bringing only the scotch and clip (and not bringing the key, lock or p"
+        },
+        {
+          "surface": "Points DL115",
+          "char_start": 25843,
+          "char_end": 25855,
+          "heading": "Events before the accident",
+          "page": 29,
+          "evidence": "Signalman instructed the Points Operator to make contact when he was at Points DL115. - 88 The Points Operator went to Points DL115, bringing only the scotch and clip (and not bringing the key, lock or points handle as required by the Rule Book). - 89"
+        },
+        {
+          "surface": "DL115",
+          "char_start": 25850,
+          "char_end": 25855,
+          "heading": "Events before the accident",
+          "page": 29,
+          "evidence": "an instructed the Points Operator to make contact when he was at Points DL115. - 88 The Points Operator went to Points DL115, bringing only the scotch and clip (and not bringing the key, lock or points handle as required by the Rule Book). - 89"
+        },
+        {
+          "surface": "Points DL115",
+          "char_start": 26278,
+          "char_end": 26291,
+          "heading": "Events before the accident",
+          "page": 29,
+          "evidence": "- 90 At 17:40 hrs the Controlling Signalman phoned the Points Operator and requested that the Points Operator check Points DL115 for blockages at the points. The Points Operator reported no blockages were found, the Controlling Signalman"
+        },
+        {
+          "surface": "DL115",
+          "char_start": 26286,
+          "char_end": 26291,
+          "heading": "Events before the accident",
+          "page": 29,
+          "evidence": "t 17:40 hrs the Controlling Signalman phoned the Points Operator and requested that the Points Operator check Points DL115 for blockages at the points. The Points Operator reported no blockages were found, the Controlling Signalman"
+        },
+        {
+          "surface": "Points DL115",
+          "char_start": 26727,
+          "char_end": 26739,
+          "heading": "Events before the accident",
+          "page": 29,
+          "evidence": "switch rail and the stock rail. - 91 The Controlling Signalman then instructed the Points Operator to scotch and clip Points DL115 in the normal position, and reminded him to take the power off the points before pumping them across. He"
+        },
+        {
+          "surface": "DL115",
+          "char_start": 26734,
+          "char_end": 26739,
+          "heading": "Events before the accident",
+          "page": 29,
+          "evidence": "rail and the stock rail. - 91 The Controlling Signalman then instructed the Points Operator to scotch and clip Points DL115 in the normal position, and reminded him to take the power off the points before pumping them across. He"
+        },
+        {
+          "surface": "Points DL115",
+          "char_start": 26933,
+          "char_end": 26945,
+          "heading": "Events before the accident",
+          "page": 29,
+          "evidence": "the points before pumping them across. He also informed the Points Operator that no trains would be operating over Points DL115 (the Controlling Signalman was referring to the train movements during the time the Points Operator was"
+        },
+        {
+          "surface": "DL115",
+          "char_start": 26940,
+          "char_end": 26945,
+          "heading": "Events before the accident",
+          "page": 29,
+          "evidence": "oints before pumping them across. He also informed the Points Operator that no trains would be operating over Points DL115 (the Controlling Signalman was referring to the train movements during the time the Points Operator was"
+        },
+        {
+          "surface": "Points DL115",
+          "char_start": 27289,
+          "char_end": 27301,
+          "heading": "Events before the accident",
+          "page": 29,
+          "evidence": "avelling over the points, until inspected by SET maintenance staff). - 92 The Points Operator while manually operating Points DL115: -  Did not turn off the power to the points to take local control; -  Did not pump the points until the points were"
+        },
+        {
+          "surface": "DL115",
+          "char_start": 27296,
+          "char_end": 27301,
+          "heading": "Events before the accident",
+          "page": 29,
+          "evidence": "g over the points, until inspected by SET maintenance staff). - 92 The Points Operator while manually operating Points DL115: -  Did not turn off the power to the points to take local control; -  Did not pump the points until the points were"
+        },
+        {
+          "surface": "Points DL115",
+          "char_start": 27798,
+          "char_end": 27810,
+          "heading": "Events before the accident",
+          "page": 29,
+          "evidence": "e switch rails. - 93 At 17:57 hrs the Points Operator contacted the Controlling Signalman to confirm that Points DL115 were 'scotched and clipped' in the normal position. - 94 At 18:02 hrs the Controlling Signalman contacted Driver E222"
+        },
+        {
+          "surface": "DL115",
+          "char_start": 27805,
+          "char_end": 27810,
+          "heading": "Events before the accident",
+          "page": 29,
+          "evidence": "h rails. - 93 At 17:57 hrs the Points Operator contacted the Controlling Signalman to confirm that Points DL115 were 'scotched and clipped' in the normal position. - 94 At 18:02 hrs the Controlling Signalman contacted Driver E222"
+        },
+        {
+          "surface": "Points DL115",
+          "char_start": 27951,
+          "char_end": 27963,
+          "heading": "Events before the accident",
+          "page": 30,
+          "evidence": "lipped' in the normal position. - 94 At 18:02 hrs the Controlling Signalman contacted Driver E222 and advised him that Points DL115 were scotched and clipped and advised Driver E222 he could depart Salthill and proceed as far as Signal DL31 which woul"
+        },
+        {
+          "surface": "DL115",
+          "char_start": 27958,
+          "char_end": 27963,
+          "heading": "Events before the accident",
+          "page": 30,
+          "evidence": "in the normal position. - 94 At 18:02 hrs the Controlling Signalman contacted Driver E222 and advised him that Points DL115 were scotched and clipped and advised Driver E222 he could depart Salthill and proceed as far as Signal DL31 which woul"
+        },
+        {
+          "surface": "Points DL115",
+          "char_start": 28485,
+          "char_end": 28498,
+          "heading": "Events during the accident",
+          "page": 30,
+          "evidence": "31 at danger and to proceed as far as Signal DL45 and obey. ## Events during the accident - 95 Driver E222 checked Points DL115 as he approached at caution and did not notice anything unusual. - 96 As Train E222 travelled over Points DL"
+        },
+        {
+          "surface": "DL115",
+          "char_start": 28493,
+          "char_end": 28498,
+          "heading": "Events during the accident",
+          "page": 30,
+          "evidence": "nger and to proceed as far as Signal DL45 and obey. ## Events during the accident - 95 Driver E222 checked Points DL115 as he approached at caution and did not notice anything unusual. - 96 As Train E222 travelled over Points DL"
+        },
+        {
+          "surface": "Points DL115",
+          "char_start": 28609,
+          "char_end": 28621,
+          "heading": "Events during the accident",
+          "page": 30,
+          "evidence": "ts DL115 as he approached at caution and did not notice anything unusual. - 96 As Train E222 travelled over Points DL115, the leading bogie of EMU 8308 derailed. - 97 Driver E222 brought the train to a stop and at 18:04 hrs mad"
+        },
+        {
+          "surface": "DL115",
+          "char_start": 28616,
+          "char_end": 28621,
+          "heading": "Events during the accident",
+          "page": 30,
+          "evidence": "15 as he approached at caution and did not notice anything unusual. - 96 As Train E222 travelled over Points DL115, the leading bogie of EMU 8308 derailed. - 97 Driver E222 brought the train to a stop and at 18:04 hrs mad"
+        },
+        {
+          "surface": "Points 115",
+          "char_start": 31299,
+          "char_end": 31310,
+          "heading": "Actions of the Points Operator",
+          "page": 34,
+          "evidence": "locks, necessary keys and points handles (IÉ Rule Book Section B, 10.2; General Appendix, Section E, 2.4) to Points 115 despite the equipment being available to him (paragraphs 44, 45, 88); -  Turn off power to Points 115 (IÉ Rule Book,"
+        },
+        {
+          "surface": "Points 115",
+          "char_start": 31405,
+          "char_end": 31415,
+          "heading": "Actions of the Points Operator",
+          "page": 34,
+          "evidence": "E, 2.4) to Points 115 despite the equipment being available to him (paragraphs 44, 45, 88); -  Turn off power to Points 115 (IÉ Rule Book, Section B 10.3.1 & 10.3.3; General Appendix, Section E, 2.6) to take local control (paragraphs 46, 92);"
+        }
+      ]
+    },
+    {
+      "name": "five mile 1591 yards",
+      "surfaces": [
+        "five mile 1591 yards"
+      ],
+      "category": "kilometre post",
+      "relation": "site",
+      "relation_detail": "location of Points DL115A",
+      "confidence": 0.9,
+      "mentions": [
+        {
+          "surface": "five mile 1591 yards",
+          "char_start": 13209,
+          "char_end": 13232,
+          "heading": "General Description",
+          "page": 17,
+          "evidence": "ular conditions or manually by a Points Operator as a result of a failure. - 39 DL115A points are located at the five mile 1591 yards at Dun Laoghaire on the Pearse to Shanganagh Junction, see Figure 4. The points are constructed from 113 pound f"
+        }
+      ]
+    },
+    {
+      "name": "Signal DL31",
+      "surfaces": [
+        "Signal DL31"
+      ],
+      "category": "signal",
+      "relation": "site",
+      "relation_detail": "signal passed at danger",
+      "confidence": 1.0,
+      "mentions": [
+        {
+          "surface": "Signal DL31",
+          "char_start": 195,
+          "char_end": 206,
+          "heading": "Report summary",
+          "page": 4,
+          "evidence": "vice from Howth to Bray (Train E222) was delayed due to a loss of points detection at Points DL115, resulting in Signal DL31 being at danger. Arrangements were made to have a Dun Laoghaire Station operative act as a Points Operator and clip an"
+        },
+        {
+          "surface": "Signal DL31",
+          "char_start": 713,
+          "char_end": 724,
+          "heading": "Report summary",
+          "page": 4,
+          "evidence": "man that the route was set and the Controlling Signalman gave the driver of Train E222 (Driver E222) permission to pass Signal DL31 at danger, over Points DL115. At approximately 18:04 hours (hrs) the leading bogie of Train E222 derailed w"
+        },
+        {
+          "surface": "Signal DL31",
+          "char_start": 5721,
+          "char_end": 5732,
+          "heading": "Summary of the accident",
+          "page": 9,
+          "evidence": "8100 Electrical Multiple Unit (EMU), was delayed at Salthill Station for thirty minutes as a result of the Signal DL31 being at danger, due to the failure of Points DL115 going to reverse. - 2 Arrangements were made to have a Dun Laoghair"
+        },
+        {
+          "surface": "Signal DL31",
+          "char_start": 6165,
+          "char_end": 6176,
+          "heading": "Summary of the accident",
+          "page": 9,
+          "evidence": "man that the route was set and the Controlling Signalman gave the driver of Train E222 (Driver E222) permission to pass Signal DL31 at danger. - 3 At approximately 18:04 hours (hrs) the leading bogie of Train E222 derailed while crossing over Points"
+        },
+        {
+          "surface": "Signal DL31",
+          "char_start": 28061,
+          "char_end": 28072,
+          "heading": "Events before the accident",
+          "page": 30,
+          "evidence": "him that Points DL115 were scotched and clipped and advised Driver E222 he could depart Salthill and proceed as far as Signal DL31 which would be at danger and to contact him. Train E222 departed Salthill, after a delay of thirty minutes. Driver E222"
+        },
+        {
+          "surface": "Signal DL31",
+          "char_start": 28210,
+          "char_end": 28221,
+          "heading": "Events before the accident",
+          "page": 30,
+          "evidence": "danger and to contact him. Train E222 departed Salthill, after a delay of thirty minutes. Driver E222 stopped short of Signal DL31 and contacted the Controlling Signalman; and filled out the 'Authority to pass signal a danger' form and was given perm"
+        },
+        {
+          "surface": "Signal DL31",
+          "char_start": 28356,
+          "char_end": 28367,
+          "heading": "Events before the accident",
+          "page": 30,
+          "evidence": "the Controlling Signalman; and filled out the 'Authority to pass signal a danger' form and was given permission to pass Signal DL31 at danger and to proceed as far as Signal DL45 and obey. ## Events during the accident - 95 Driver E222 checked Po"
+        }
+      ]
+    },
+    {
+      "name": "Signal DL40",
+      "surfaces": [
+        "Signal DL40"
+      ],
+      "category": "signal",
+      "relation": "site",
+      "relation_detail": "SPT location used by points operator",
+      "confidence": 0.9,
+      "mentions": [
+        {
+          "surface": "Signal DL40",
+          "char_start": 26093,
+          "char_end": 26104,
+          "heading": "Events before the accident",
+          "page": 29,
+          "evidence": "89 At 17:39 hrs the Points Operator contacted the Controlling Signalman from the Signal Post Telephone at Signal DL40 and gave the Controlling Signalman his mobile number. - 90 At 17:40 hrs the Controlling Signalman phoned the Points Op"
+        }
+      ]
+    },
+    {
+      "name": "Signal DL45",
+      "surfaces": [
+        "Signal DL45"
+      ],
+      "category": "signal",
+      "relation": "site",
+      "relation_detail": "limit of proceed authority",
+      "confidence": 0.9,
+      "mentions": [
+        {
+          "surface": "Signal DL45",
+          "char_start": 28403,
+          "char_end": 28414,
+          "heading": "Events before the accident",
+          "page": 30,
+          "evidence": "Authority to pass signal a danger' form and was given permission to pass Signal DL31 at danger and to proceed as far as Signal DL45 and obey. ## Events during the accident - 95 Driver E222 checked Points DL115 as he approached at caution a"
+        }
+      ]
+    },
+    {
+      "name": "down road",
+      "surfaces": [
+        "down road",
+        "down lines",
+        "Down Line"
+      ],
+      "category": "track",
+      "relation": "site",
+      "relation_detail": "track of derailment",
+      "confidence": 0.95,
+      "mentions": [
+        {
+          "surface": "down lines",
+          "char_start": 1113,
+          "char_end": 1123,
+          "heading": "Report summary",
+          "page": 4,
+          "evidence": "mmediately reported the accident to the Controlling Signalman who arranged signal protection to both the up and down lines . Approximately sixty to seventy passengers carried out an uncontrolled impromptu evacuation from the train on to th"
+        },
+        {
+          "surface": "down lines",
+          "char_start": 6534,
+          "char_end": 6544,
+          "heading": "Summary of the accident",
+          "page": 9,
+          "evidence": "r E222 immediately reported the accident to the Controlling Signalman who arranged signal protection to both the up and down lines . - 4 Between 18:25 and 18:40 hrs approximately sixty to seventy passengers carried out uncontrolled impromptus evacuat"
+        },
+        {
+          "surface": "down road",
+          "char_start": 12804,
+          "char_end": 12814,
+          "heading": "General Description",
+          "page": 17,
+          "evidence": "e and signal post telephone). ## General Description - 38 At Dun Laoghaire, Points DL115 are situated on the down road on the Dublin side of Dun Laoghaire Station, see Figure 4; and allow movement of trains from the main line in the"
+        },
+        {
+          "surface": "down lines",
+          "char_start": 23384,
+          "char_end": 23394,
+          "heading": "Actions taken by IÉ on the day of the accident",
+          "page": 28,
+          "evidence": "s (approximately sixty to seventy) who made their way away from the train in many different directions on the up and down lines towards Dun Laoghaire Station and the sidings. - 80 During this time, Driver E222 made two further announcements, usin"
+        },
+        {
+          "surface": "down lines",
+          "char_start": 28989,
+          "char_end": 28999,
+          "heading": "Events after the accident",
+          "page": 30,
+          "evidence": "opposite line. ## Events after the accident - 98 The Controlling Signalman gave signal protection to both the up and down lines. - 99 Driver E222 did not fit the Track Circuit Operating Device (TCOD) to the adjacent line after the derailment, as"
+        },
+        {
+          "surface": "down lines",
+          "char_start": 29830,
+          "char_end": 29841,
+          "heading": "Events after the accident",
+          "page": 30,
+          "evidence": "pproximately sixty to seventy) who made their way away from the train in many different directions on the up and down lines towards Dun Laoghaire Station and the sidings. - 102 At approximately 18:39 hrs, a District Traction Executive ar"
+        },
+        {
+          "surface": "Down Line",
+          "char_start": 36496,
+          "char_end": 36505,
+          "heading": "Glossary of terms",
+          "page": 46,
+          "evidence": ". Detection must be achieved before the protecting signal will clear.. Double line track, 1 = A route with two tracks.. Down Line, 1 = Trains travelling from Connolly to Bray.. Engineering train, 1 = A train used in connection with engineering works"
+        }
+      ]
+    },
+    {
+      "name": "Up Line",
+      "surfaces": [
+        "up and down lines",
+        "Up Line"
+      ],
+      "category": "track",
+      "relation": "site",
+      "relation_detail": "adjacent protected track",
+      "confidence": 0.9,
+      "mentions": [
+        {
+          "surface": "up and down lines",
+          "char_start": 1106,
+          "char_end": 1123,
+          "heading": "Report summary",
+          "page": 4,
+          "evidence": "E222 immediately reported the accident to the Controlling Signalman who arranged signal protection to both the up and down lines . Approximately sixty to seventy passengers carried out an uncontrolled impromptu evacuation from the train on to th"
+        },
+        {
+          "surface": "up and down lines",
+          "char_start": 6527,
+          "char_end": 6544,
+          "heading": "Summary of the accident",
+          "page": 9,
+          "evidence": ". Driver E222 immediately reported the accident to the Controlling Signalman who arranged signal protection to both the up and down lines . - 4 Between 18:25 and 18:40 hrs approximately sixty to seventy passengers carried out uncontrolled impromptus evacuat"
+        },
+        {
+          "surface": "up and down lines",
+          "char_start": 23377,
+          "char_end": 23394,
+          "heading": "Actions taken by IÉ on the day of the accident",
+          "page": 28,
+          "evidence": "ssengers (approximately sixty to seventy) who made their way away from the train in many different directions on the up and down lines towards Dun Laoghaire Station and the sidings. - 80 During this time, Driver E222 made two further announcements, usin"
+        },
+        {
+          "surface": "up and down lines",
+          "char_start": 28982,
+          "char_end": 28999,
+          "heading": "Events after the accident",
+          "page": 30,
+          "evidence": "ing the opposite line. ## Events after the accident - 98 The Controlling Signalman gave signal protection to both the up and down lines. - 99 Driver E222 did not fit the Track Circuit Operating Device (TCOD) to the adjacent line after the derailment, as"
+        },
+        {
+          "surface": "Up Line",
+          "char_start": 29194,
+          "char_end": 29201,
+          "heading": "Events after the accident",
+          "page": 30,
+          "evidence": "o the adjacent line after the derailment, as Driver E222 could see there was a train stopped, with a red signal, on the Up Line. - 100 Driver E222 advised the passengers, by the public address system, of a further delay. - 101 At approximately 1"
+        },
+        {
+          "surface": "up and down lines",
+          "char_start": 29821,
+          "char_end": 29841,
+          "heading": "Events after the accident",
+          "page": 30,
+          "evidence": "engers (approximately sixty to seventy) who made their way away from the train in many different directions on the up and down lines towards Dun Laoghaire Station and the sidings. - 102 At approximately 18:39 hrs, a District Traction Executive ar"
+        },
+        {
+          "surface": "Up Line",
+          "char_start": 43409,
+          "char_end": 43416,
+          "heading": "Glossary of terms",
+          "page": 48,
+          "evidence": "cause, Any injury requiring hospitalisation for over 24 hours. = Causes related to skills, procedures and maintenance.. Up Line, Any injury requiring hospitalisation for over 24 hours. = The line on which trains travel from Bray to Connolly Statio"
+        }
+      ]
+    },
+    {
+      "name": "Platform 2",
+      "surfaces": [
+        "Dun Laoghaire Platform 2",
+        "Platform 2"
+      ],
+      "category": "other element",
+      "relation": "site",
+      "relation_detail": "reference location for stopping point",
+      "confidence": 0.85,
+      "mentions": [
+        {
+          "surface": "Dun Laoghaire Platform 2",
+          "char_start": 936,
+          "char_end": 960,
+          "heading": "Report summary",
+          "page": 4,
+          "evidence": "of Train E222 derailed while crossing over Points DL115 before coming to a stop approximately 109 metres (m) from Dun Laoghaire Platform 2. The driver of Train E222 immediately reported the accident to the Controlling Signalman who arranged sign"
+        },
+        {
+          "surface": "Platform 2",
+          "char_start": 950,
+          "char_end": 960,
+          "heading": "Report summary",
+          "page": 4,
+          "evidence": "2 derailed while crossing over Points DL115 before coming to a stop approximately 109 metres (m) from Dun Laoghaire Platform 2. The driver of Train E222 immediately reported the accident to the Controlling Signalman who arranged sign"
+        },
+        {
+          "surface": "Dun Laoghaire Platform 2",
+          "char_start": 6371,
+          "char_end": 6396,
+          "heading": "Summary of the accident",
+          "page": 9,
+          "evidence": "in E222 derailed while crossing over Points DL115 before coming to a stop approximately 109 metres (m) from Dun Laoghaire Platform 2 (Figure 1). Driver E222 immediately reported the accident to the Controlling Signalman who arranged signal protection t"
+        },
+        {
+          "surface": "Platform 2",
+          "char_start": 6386,
+          "char_end": 6396,
+          "heading": "Summary of the accident",
+          "page": 9,
+          "evidence": "d while crossing over Points DL115 before coming to a stop approximately 109 metres (m) from Dun Laoghaire Platform 2 (Figure 1). Driver E222 immediately reported the accident to the Controlling Signalman who arranged signal protection t"
+        },
+        {
+          "surface": "Dun Laoghaire Platform 2",
+          "char_start": 22655,
+          "char_end": 22679,
+          "heading": "Actions taken by IÉ on the day of the accident",
+          "page": 28,
+          "evidence": "of a further delay by Driver E222 over the public address system. - 78 Train E222 was located approximately 109 m from Dun Laoghaire Platform 2. - 79 Approximately twenty minutes after the derailment one passenger in the leading carriage (who did not adhere to t"
+        },
+        {
+          "surface": "Platform 2",
+          "char_start": 22669,
+          "char_end": 22679,
+          "heading": "Actions taken by IÉ on the day of the accident",
+          "page": 28,
+          "evidence": "elay by Driver E222 over the public address system. - 78 Train E222 was located approximately 109 m from Dun Laoghaire Platform 2. - 79 Approximately twenty minutes after the derailment one passenger in the leading carriage (who did not adhere to t"
+        }
+      ]
+    },
+    {
+      "name": "Bay Platform 3",
+      "surfaces": [
+        "Bay Platform 3"
+      ],
+      "category": "other element",
+      "relation": "site",
+      "relation_detail": "diverging route of Points DL115",
+      "confidence": 0.85,
+      "mentions": [
+        {
+          "surface": "Bay Platform 3",
+          "char_start": 12963,
+          "char_end": 12977,
+          "heading": "General Description",
+          "page": 17,
+          "evidence": "Dun Laoghaire Station, see Figure 4; and allow movement of trains from the main line in the normal position or into the Bay Platform 3 in the reverse position. The points can be requested (normal or reverse) by the Controlling Signalman under regular con"
+        }
+      ]
+    }
+  ]
+}

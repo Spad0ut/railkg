@@ -1,0 +1,1537 @@
+{
+  "doc_id": "IT-5510",
+  "model_version": "gemini-3.7-flash",
+  "entities": [
+    {
+      "name": "Roma Termini",
+      "surfaces": [
+        "Roma Termini"
+      ],
+      "category": "station",
+      "relation": "route_point",
+      "relation_detail": "train departure station",
+      "confidence": 1.0,
+      "mentions": [
+        {
+          "surface": "Roma Termini",
+          "char_start": 9966,
+          "char_end": 9978,
+          "heading": "1.1. Breve descrizione dell'evento",
+          "page": 8,
+          "evidence": "oviaria (IF) Trenitalia S.p.A., adibito all'esercizio di trasporto passeggeri, con partenza prevista dalla Stazione 'Roma Termini' alle ore 09:45 ed arrivo atteso in Stazione 'Bergamo' alle ore 14:20, è stato effettuato con materiale rotabile ETR600"
+        },
+        {
+          "surface": "Roma Termini",
+          "char_start": 15729,
+          "char_end": 15741,
+          "heading": "2.1. Evento",
+          "page": 13,
+          "evidence": "rvizi di soccorso ed emergenza Il treno ES8510, alle ore 09:49 ha iniziato l'esercizio, con partenza dalla Stazione 'Roma Termini', ed orario previsto di arrivo nella Stazione di 'Bergamo' alle ore 14:20. Il vettore ha impegnato l'iti"
+        },
+        {
+          "surface": "Roma Termini",
+          "char_start": 44684,
+          "char_end": 44697,
+          "heading": "4.1. Resoconto finale della catena di eventi",
+          "page": 62,
+          "evidence": "ateriale ETR600.004, inizia alle ore 09:49 il servizio di trasporto passeggeri, con partenza dalla Stazione 'Roma Termini', destinazione Stazione 'Bergamo' ed arrivo previsto per le ore 14:20 circa. L'itinerario del vettore prevede l'uscita"
+        }
+      ]
+    },
+    {
+      "name": "Bergamo",
+      "surfaces": [
+        "Bergamo"
+      ],
+      "category": "station",
+      "relation": "route_point",
+      "relation_detail": "train destination station",
+      "confidence": 1.0,
+      "mentions": [
+        {
+          "surface": "Bergamo",
+          "char_start": 10025,
+          "char_end": 10032,
+          "heading": "1.1. Breve descrizione dell'evento",
+          "page": 8,
+          "evidence": "trasporto passeggeri, con partenza prevista dalla Stazione 'Roma Termini' alle ore 09:45 ed arrivo atteso in Stazione 'Bergamo' alle ore 14:20, è stato effettuato con materiale rotabile ETR600.004 'Frecciargento' (Fig. 1), su itinerario comprende"
+        },
+        {
+          "surface": "Bergamo",
+          "char_start": 15801,
+          "char_end": 15808,
+          "heading": "2.1. Evento",
+          "page": 13,
+          "evidence": "ziato l'esercizio, con partenza dalla Stazione 'Roma Termini', ed orario previsto di arrivo nella Stazione di 'Bergamo' alle ore 14:20. Il vettore ha impegnato l'itinerario 'AV DD Roma-Firenze' (Fig. 3) alla velocità massima di 249"
+        },
+        {
+          "surface": "Bergamo",
+          "char_start": 44723,
+          "char_end": 44730,
+          "heading": "4.1. Resoconto finale della catena di eventi",
+          "page": 62,
+          "evidence": "9:49 il servizio di trasporto passeggeri, con partenza dalla Stazione 'Roma Termini', destinazione Stazione 'Bergamo' ed arrivo previsto per le ore 14:20 circa. L'itinerario del vettore prevede l'uscita dalla sezione urbana della"
+        }
+      ]
+    },
+    {
+      "name": "Firenze Campo di Marte",
+      "surfaces": [
+        "Firenze Campo di Marte"
+      ],
+      "category": "station",
+      "relation": "route_point",
+      "relation_detail": "scheduled intermediate stop",
+      "confidence": 1.0,
+      "mentions": [
+        {
+          "surface": "Firenze Campo di Marte",
+          "char_start": 15985,
+          "char_end": 16010,
+          "heading": "2.1. Evento",
+          "page": 13,
+          "evidence": "rio 'AV DD Roma-Firenze' (Fig. 3) alla velocità massima di 249 km/h, giungendo alle ore 11:02 presso la Stazione 'Firenze Campo di Marte', ove ha svolto regolare servizio passeggeri. L'ES8510 alle ore 11:03 ha ripreso il moto, transitando nella Stazio"
+        },
+        {
+          "surface": "Firenze Campo di Marte",
+          "char_start": 26329,
+          "char_end": 26351,
+          "heading": "2.2.6. Attivazione del piano di emergenza ferroviaria e relativa catena di eventi",
+          "page": 42,
+          "evidence": "zione dei passeggeri presenti sul l'ES8510, avvenuta mediante trasbordo su treno di scorta, proveniente dalla Stazione 'Firenze Campo di Marte', e trasporto in Stazione 'Bologna Centrale'. Le condizioni di alimentazione elettrica della linea sono state gestite i"
+        },
+        {
+          "surface": "Firenze Campo di Marte",
+          "char_start": 40461,
+          "char_end": 40483,
+          "heading": "3.5.1. Provvedimenti adottati dal personale per il controllo del traffico ed il segnalamento",
+          "page": 58,
+          "evidence": ":10 l'ES8510 è stato affiancato dalla 'riserva calda' (treno 31876 sul I Binario dispari AV proveniente dalla Stazione 'Firenze Campo di Marte') ed è iniziata l'attività di trasbordo dei passeggeri, terminata alle ore 13:55 circa. Alle ore 14:10 il treno 31876 c"
+        },
+        {
+          "surface": "Firenze Campo di Marte",
+          "char_start": 42615,
+          "char_end": 42638,
+          "heading": "3.5.2. Scambio di messaggi verbali in relazione all'evento",
+          "page": 59,
+          "evidence": "ti dalle procedure interne del GI e della IF, hanno riguardato l'avviso esteso da parte del PdC al DCCM della Stazione 'Firenze Campo di Marte' relativo all'avvenuto svio del secondo carrello (s.m.t.) in località Stazione 'Firenze Castello'. Il GI ha"
+        },
+        {
+          "surface": "Firenze Campo di Marte",
+          "char_start": 45844,
+          "char_end": 45869,
+          "heading": "4.1. Resoconto finale della catena di eventi",
+          "page": 62,
+          "evidence": "a raggiunto una velocità massima di 249 km/h, prima di diminuire fino a 181 km/h in approccio alla Stazione di 'Firenze Campo di Marte', per segnalazione di avaria 'Assetto Cassa', tacitata in seguito dal PdC. L'ES8510 ha ripreso il viaggio alle"
+        },
+        {
+          "surface": "Firenze Campo di Marte",
+          "char_start": 46019,
+          "char_end": 46044,
+          "heading": "4.1. Resoconto finale della catena di eventi",
+          "page": 62,
+          "evidence": "ria 'Assetto Cassa', tacitata in seguito dal PdC. L'ES8510 ha ripreso il viaggio alle ore 11:03 dalla Stazione 'Firenze Campo di Marte'. Durante il transito presso il segnale di protezione della Stazione 'Firenze Castello', in corrispondenza dell'inizio"
+        },
+        {
+          "surface": "Firenze Campo di Marte",
+          "char_start": 49399,
+          "char_end": 49421,
+          "heading": "4.2.3. Analisi riguardanti le osservazioni aggiuntive",
+          "page": 65,
+          "evidence": "m 224+022 in località 'PC Renacci', ultimo apparato di misura termica delle boccole, precedente la Stazione 'Firenze Campo di Marte'. Questi valori sono stati analizzati al variare della tipologia di treno in servizio di trasporto passeggeri il giorno"
+        }
+      ]
+    },
+    {
+      "name": "Firenze Rifredi",
+      "surfaces": [
+        "Firenze Rifredi"
+      ],
+      "category": "station",
+      "relation": "route_point",
+      "relation_detail": "passed station",
+      "confidence": 1.0,
+      "mentions": [
+        {
+          "surface": "Firenze Rifredi",
+          "char_start": 16134,
+          "char_end": 16149,
+          "heading": "2.1. Evento",
+          "page": 13,
+          "evidence": "ove ha svolto regolare servizio passeggeri. L'ES8510 alle ore 11:03 ha ripreso il moto, transitando nella Stazione 'Firenze Rifredi' alle ore 11:08 circa, alla velocità di circa 60 km/h (Fig. 4). Fig. 3 - Schema semplificato della Linea AV 'Direttissi"
+        },
+        {
+          "surface": "Firenze Rifredi",
+          "char_start": 22250,
+          "char_end": 22265,
+          "heading": "2.1. Evento",
+          "page": 18,
+          "evidence": "iale Produzione di Firenze, GI) Fig. 6 - Particolare delle tracce ferroviarie del nodo ferroviario di Firenze - tratta 'Firenze Rifredi - Firenze Castello', convergenti sulla Stazione 'Firenze Castello' e posizione del materiale rotabile arrestato per fre"
+        },
+        {
+          "surface": "Firenze Rifredi",
+          "char_start": 25465,
+          "char_end": 25480,
+          "heading": "2.2.6. Attivazione del piano di emergenza ferroviaria e relativa catena di eventi",
+          "page": 42,
+          "evidence": "L'inizio dello svio del secondo carrello della vettura n. 6 dell'ETR 600.004, transitato dal Binario IV della Stazione 'Firenze Rifredi' e diretto verso Bologna, è avvenuto sulla tratta 'Firenze Rifredi - Firenze Castello', in ambito Stazione 'Firenze Cas"
+        },
+        {
+          "surface": "Firenze Rifredi",
+          "char_start": 25532,
+          "char_end": 25547,
+          "heading": "2.2.6. Attivazione del piano di emergenza ferroviaria e relativa catena di eventi",
+          "page": 42,
+          "evidence": "R 600.004, transitato dal Binario IV della Stazione 'Firenze Rifredi' e diretto verso Bologna, è avvenuto sulla tratta 'Firenze Rifredi - Firenze Castello', in ambito Stazione 'Firenze Castello', sul Binario II di corsa pari. Sono risultati danneggiati il"
+        },
+        {
+          "surface": "Firenze Rifredi",
+          "char_start": 35828,
+          "char_end": 35843,
+          "heading": "3.4.2. Infrastruttura",
+          "page": 57,
+          "evidence": "ea, con il personale, delle barriere antirumore presenti sulla tratta tra le Stazione 'Firenze Castello' e la Stazione 'Firenze Rifredi'. In particolare il GI ha informato DiGIFeMA sulle attività manutentive effettuate sui dispositivi RTB della"
+        },
+        {
+          "surface": "Firenze Rifredi",
+          "char_start": 39475,
+          "char_end": 39490,
+          "heading": "3.5.1. Provvedimenti adottati dal personale per il controllo del traffico ed il segnalamento",
+          "page": 58,
+          "evidence": "iore appartenente al carrello posteriore della vettura n. 6 dell'ETR 600.004, transitato dal Binario IV della Stazione 'Firenze Rifredi' e diretto verso Bologna, è avvenuto al km 4+102 della linea 'Firenze Rifredi - Firenze Castello (AV)', in ambito Stazi"
+        },
+        {
+          "surface": "Firenze Rifredi",
+          "char_start": 39553,
+          "char_end": 39568,
+          "heading": "3.5.1. Provvedimenti adottati dal personale per il controllo del traffico ed il segnalamento",
+          "page": 58,
+          "evidence": "transitato dal Binario IV della Stazione 'Firenze Rifredi' e diretto verso Bologna, è avvenuto al km 4+102 della linea 'Firenze Rifredi - Firenze Castello (AV)', in ambito Stazione 'Firenze Castello', sul II Binario di corsa pari. A causa dello svio, come"
+        }
+      ]
+    },
+    {
+      "name": "Binario IV",
+      "surfaces": [
+        "Binario IV"
+      ],
+      "category": "track",
+      "relation": "route_point",
+      "relation_detail": "passed track in Firenze Rifredi",
+      "confidence": 0.95,
+      "mentions": [
+        {
+          "surface": "Binario IV",
+          "char_start": 25438,
+          "char_end": 25448,
+          "heading": "2.2.6. Attivazione del piano di emergenza ferroviaria e relativa catena di eventi",
+          "page": 42,
+          "evidence": "relativa catena di eventi L'inizio dello svio del secondo carrello della vettura n. 6 dell'ETR 600.004, transitato dal Binario IV della Stazione 'Firenze Rifredi' e diretto verso Bologna, è avvenuto sulla tratta 'Firenze Rifredi - Firenze Castello',"
+        },
+        {
+          "surface": "Binario IV",
+          "char_start": 39448,
+          "char_end": 39458,
+          "heading": "3.5.1. Provvedimenti adottati dal personale per il controllo del traffico ed il segnalamento",
+          "page": 58,
+          "evidence": "ello svio dell'assile anteriore appartenente al carrello posteriore della vettura n. 6 dell'ETR 600.004, transitato dal Binario IV della Stazione 'Firenze Rifredi' e diretto verso Bologna, è avvenuto al km 4+102 della linea 'Firenze Rifredi - Firenze"
+        }
+      ]
+    },
+    {
+      "name": "AV DD Roma-Firenze",
+      "surfaces": [
+        "AV DD Roma-Firenze",
+        "Direttissima Roma-Firenze",
+        "Direttissima RM-FI",
+        "DD AV Roma-Firenze",
+        "AV DD RomaFirenze"
+      ],
+      "category": "line",
+      "relation": "route_point",
+      "relation_detail": "line of train journey",
+      "confidence": 0.95,
+      "mentions": [
+        {
+          "surface": "AV DD Roma-Firenze",
+          "char_start": 10184,
+          "char_end": 10202,
+          "heading": "1.1. Breve descrizione dell'evento",
+          "page": 8,
+          "evidence": "uato con materiale rotabile ETR600.004 'Frecciargento' (Fig. 1), su itinerario comprendente la tratta ad Alta Velocità 'AV DD Roma-Firenze', esercita dal Gestore dell'Infrastruttura (GI) Rete Ferroviaria Italiana S.p.A. Fig. 1 - Un esemplare del materiale ro"
+        },
+        {
+          "surface": "AV DD Roma-Firenze",
+          "char_start": 15870,
+          "char_end": 15888,
+          "heading": "2.1. Evento",
+          "page": 13,
+          "evidence": "rario previsto di arrivo nella Stazione di 'Bergamo' alle ore 14:20. Il vettore ha impegnato l'itinerario 'AV DD Roma-Firenze' (Fig. 3) alla velocità massima di 249 km/h, giungendo alle ore 11:02 presso la Stazione 'Firenze Campo di Mar"
+        },
+        {
+          "surface": "Direttissima Roma-Firenze",
+          "char_start": 16259,
+          "char_end": 16284,
+          "heading": "2.1. Evento",
+          "page": 13,
+          "evidence": "ze Rifredi' alle ore 11:08 circa, alla velocità di circa 60 km/h (Fig. 4). Fig. 3 - Schema semplificato della Linea AV 'Direttissima Roma-Firenze' (Fonte: Elaborazione DiGIFeMa) Fig. 4 - Descrizione schematica della sezione della linea 'Direttissima RM-FI' tra il '"
+        },
+        {
+          "surface": "Direttissima RM-FI",
+          "char_start": 16376,
+          "char_end": 16394,
+          "heading": "2.1. Evento",
+          "page": 13,
+          "evidence": "V 'Direttissima Roma-Firenze' (Fonte: Elaborazione DiGIFeMa) Fig. 4 - Descrizione schematica della sezione della linea 'Direttissima RM-FI' tra il '1° Bivio Orte Nord' e le diramazioni sulle direttrici AV per Bologna, Parma, Genova (Fonte: Estratto [6]) La r"
+        },
+        {
+          "surface": "AV DD Roma-Firenze",
+          "char_start": 24087,
+          "char_end": 24105,
+          "heading": "2.2.3. Infrastruttura e sistema di segnalamento",
+          "page": 41,
+          "evidence": "S8510 (Fonte: Documentazione fornita dalla IF a DiGIFeMa) ## 2.2.3. Infrastruttura e sistema di segnalamento La linea 'AV DD Roma-Firenze' è esercita dal GI per servizio in Alta Velocità (vmax = 250 km/h). Il sistema di comando, monitoraggio e control"
+        },
+        {
+          "surface": "DD AV Roma-Firenze",
+          "char_start": 36789,
+          "char_end": 36807,
+          "heading": "3.4.2. Infrastruttura",
+          "page": 57,
+          "evidence": "ra' appartenente all'apparato di misura della temperatura delle boccole dell'RTB posizionato al km 224+022 delle Linea 'DD AV Roma-Firenze'. ## 3.4.4. Materiale rotabile, registrazione da parte di apparecchi automatici di registrazione Il treno ETR600.004 a"
+        },
+        {
+          "surface": "AV DD RomaFirenze",
+          "char_start": 44892,
+          "char_end": 44910,
+          "heading": "4.1. Resoconto finale della catena di eventi",
+          "page": 62,
+          "evidence": "a. L'itinerario del vettore prevede l'uscita dalla sezione urbana della Capitale e l'immissione sulla linea 'AV DD RomaFirenze'. L'elettrotreno ETR600 è materiale rotabile dotato di dispositivo di variabilità dell'assetto (angolo di inclinazione)"
+        },
+        {
+          "surface": "AV DD Roma-Firenze",
+          "char_start": 45179,
+          "char_end": 45197,
+          "heading": "4.1. Resoconto finale della catena di eventi",
+          "page": 62,
+          "evidence": "La circolazione di materiale rotabile con vetture ad assetto variabile è sulla maggior parte delle tratte della linea 'AV DD Roma-Firenze' fissata al Rango P (limite alla accelerazione non compensata pari a 1.8 m/s 2 ) e sulle rimanenti tratte al rango C di"
+        },
+        {
+          "surface": "AV DD Roma-Firenze",
+          "char_start": 48419,
+          "char_end": 48438,
+          "heading": "4.2.3. Analisi riguardanti le osservazioni aggiuntive",
+          "page": 65,
+          "evidence": "sura dell'apparato di Rilevamento della Temperatura delle Boccole (RTB) installato sulla sede ferroviaria della linea 'AV DD Roma-Firenze'. Sulla base delle informazioni apprese mediante colloqui tecnici con i rappresentanti del GI e del Costruttor"
+        },
+        {
+          "surface": "AV DD Roma-Firenze",
+          "char_start": 49049,
+          "char_end": 49069,
+          "heading": "4.2.3. Analisi riguardanti le osservazioni aggiuntive",
+          "page": 65,
+          "evidence": "tione degli apparati RTB di terra) degli avvisi di avaria termo-meccanica. Gli apparati RTB disposti sulla linea 'AV DD Roma-Firenze' registrano le misure di temperatura delle boccole per ogni transito di treno. È stato possibile allora tracciare l"
+        },
+        {
+          "surface": "AV DD Roma-Firenze",
+          "char_start": 49890,
+          "char_end": 49908,
+          "heading": "4.2.3. Analisi riguardanti le osservazioni aggiuntive",
+          "page": 65,
+          "evidence": "nalisi delle misure termiche rilevate da tutti gli apparati RTB di terra, dislocati sulla sede ferroviaria della linea 'AV DD Roma-Firenze' per tutti gli assili dell'ES8510 (Fig. 25). Dall'analisi dei dati emerge un comportamento regolare, nei limiti"
+        },
+        {
+          "surface": "DD AV Roma-Firenze",
+          "char_start": 52025,
+          "char_end": 52043,
+          "heading": "4.2.3. Analisi riguardanti le osservazioni aggiuntive",
+          "page": 68,
+          "evidence": "destra-dx) di tutti gli assili del treno ES8510 rilevate da tutti i dispositivi RTB di terra, durante il viaggio sulla 'DD AV Roma-Firenze' il giorno 09 novembre 2017; si noti che per l'assile n. 23 non è presente nel diagramma la misura di temperatura di 12"
+        },
+        {
+          "surface": "AV DD Roma-Firenze",
+          "char_start": 52580,
+          "char_end": 52598,
+          "heading": "4.2.3. Analisi riguardanti le osservazioni aggiuntive",
+          "page": 69,
+          "evidence": "lettura del documento di registrazione dei dati termici (Fig. 26), relativi al dispositivo RTB allocato lungo la linea 'AV DD Roma-Firenze' alla progressiva km 224+022. Dalla analisi della registrazione emerge una misura di 125 °C sulla boccola destra dell'a"
+        }
+      ]
+    },
+    {
+      "name": "PC Renacci",
+      "surfaces": [
+        "PC Renacci"
+      ],
+      "category": "junction",
+      "relation": "route_point",
+      "relation_detail": "passed communication post",
+      "confidence": 0.9,
+      "mentions": [
+        {
+          "surface": "PC Renacci",
+          "char_start": 49302,
+          "char_end": 49312,
+          "heading": "4.2.3. Analisi riguardanti le osservazioni aggiuntive",
+          "page": 65,
+          "evidence": "ciare l'evoluzione del comportamento operativo del dispositivo RTB, collocato sulla progressiva km 224+022 in località 'PC Renacci', ultimo apparato di misura termica delle boccole, precedente la Stazione 'Firenze Campo di Marte'. Questi v"
+        }
+      ]
+    },
+    {
+      "name": "Firenze Rifredi - Firenze Castello (AV)",
+      "surfaces": [
+        "Firenze Rifredi - Firenze Castello (AV)",
+        "Firenze Rifredi - Firenze Castello"
+      ],
+      "category": "line",
+      "relation": "site",
+      "relation_detail": "line section of derailment",
+      "confidence": 0.95,
+      "mentions": [
+        {
+          "surface": "Firenze Rifredi - Firenze Castello",
+          "char_start": 22250,
+          "char_end": 22284,
+          "heading": "2.1. Evento",
+          "page": 18,
+          "evidence": "iale Produzione di Firenze, GI) Fig. 6 - Particolare delle tracce ferroviarie del nodo ferroviario di Firenze - tratta 'Firenze Rifredi - Firenze Castello', convergenti sulla Stazione 'Firenze Castello' e posizione del materiale rotabile arrestato per frenatura di emergenza"
+        },
+        {
+          "surface": "Firenze Rifredi - Firenze Castello",
+          "char_start": 25532,
+          "char_end": 25566,
+          "heading": "2.2.6. Attivazione del piano di emergenza ferroviaria e relativa catena di eventi",
+          "page": 42,
+          "evidence": "R 600.004, transitato dal Binario IV della Stazione 'Firenze Rifredi' e diretto verso Bologna, è avvenuto sulla tratta 'Firenze Rifredi - Firenze Castello', in ambito Stazione 'Firenze Castello', sul Binario II di corsa pari. Sono risultati danneggiati il binario, i deviato"
+        },
+        {
+          "surface": "Firenze Rifredi - Firenze Castello (AV)",
+          "char_start": 39553,
+          "char_end": 39592,
+          "heading": "3.5.1. Provvedimenti adottati dal personale per il controllo del traffico ed il segnalamento",
+          "page": 58,
+          "evidence": "transitato dal Binario IV della Stazione 'Firenze Rifredi' e diretto verso Bologna, è avvenuto al km 4+102 della linea 'Firenze Rifredi - Firenze Castello (AV)', in ambito Stazione 'Firenze Castello', sul II Binario di corsa pari. A causa dello svio, come descritto in precedenza"
+        },
+        {
+          "surface": "Firenze Rifredi - Firenze Castello",
+          "char_start": 39553,
+          "char_end": 39587,
+          "heading": "3.5.1. Provvedimenti adottati dal personale per il controllo del traffico ed il segnalamento",
+          "page": 58,
+          "evidence": "transitato dal Binario IV della Stazione 'Firenze Rifredi' e diretto verso Bologna, è avvenuto al km 4+102 della linea 'Firenze Rifredi - Firenze Castello (AV)', in ambito Stazione 'Firenze Castello', sul II Binario di corsa pari. A causa dello svio, come descritto in prece"
+        }
+      ]
+    },
+    {
+      "name": "Firenze Castello",
+      "surfaces": [
+        "Firenze Castello",
+        "Firenze-Castello"
+      ],
+      "category": "station",
+      "relation": "site",
+      "relation_detail": "station of derailment",
+      "confidence": 1.0,
+      "mentions": [
+        {
+          "surface": "Firenze Castello",
+          "char_start": 10517,
+          "char_end": 10533,
+          "heading": "1.1. Breve descrizione dell'evento",
+          "page": 8,
+          "evidence": "50 circa sull'itinerario di transito 'Binario II' (pari), in prossimità del Fabbricato Viaggiatori (FV) della Stazione 'Firenze Castello'. Il Personale di Condotta (PdC) ha eseguito l'ispezione visiva dell'intero materiale rotabile, accertando lo svio di e"
+        },
+        {
+          "surface": "Firenze Castello",
+          "char_start": 11091,
+          "char_end": 11107,
+          "heading": "1.1. Breve descrizione dell'evento",
+          "page": 8,
+          "evidence": "rcolazione sul 'Binario II' (pari) e sull'attiguo 'Binario I' (dispari), entrambi di transito ed interni alla Stazione 'Firenze Castello'. Nessun danno è stato segnalato ai passeggeri, al Personale di Bordo (PdB), al PdC ed al Personale di Ri"
+        },
+        {
+          "surface": "Firenze Castello",
+          "char_start": 16893,
+          "char_end": 16909,
+          "heading": "2.1. Evento",
+          "page": 14,
+          "evidence": "terra. Alle ore 11:10 il treno approccia il segnale di protezione (numero operativo S122) della Stazione 'Firenze Castello' disposto al giallo (Fig. 5A Punto A) posizionato sull'itinerario 'Bretella S.M.N. (Scavalco)' alla velocità di circa 2"
+        },
+        {
+          "surface": "Firenze Castello",
+          "char_start": 17297,
+          "char_end": 17313,
+          "heading": "2.1. Evento",
+          "page": 14,
+          "evidence": "velocità di 82 km/h. Il treno supera, sul 'Binario II', il segnale di protezione S122 della Stazione di 'Firenze Castello' impegnando: - -il circuito di binario (cdb) n. 122 (Fig. 5A Punto B): ivi è ipotizzabile il completamento della frattu"
+        },
+        {
+          "surface": "Firenze Castello",
+          "char_start": 20420,
+          "char_end": 20436,
+          "heading": "2.1. Evento",
+          "page": 16,
+          "evidence": "ività di soccorso da parte del Servizio 118 e dei Vigili del Fuoco. Fig. 5A - Transito del treno ES8510 nella Stazione 'Firenze Castello': A Segnale di protezione Stazione \"Firenze Castello\", B Distacco del fusello dall'assile n. 23 e svio, C inizio danneg"
+        },
+        {
+          "surface": "Firenze Castello",
+          "char_start": 20473,
+          "char_end": 20489,
+          "heading": "2.1. Evento",
+          "page": 16,
+          "evidence": "ili del Fuoco. Fig. 5A - Transito del treno ES8510 nella Stazione 'Firenze Castello': A Segnale di protezione Stazione \"Firenze Castello\", B Distacco del fusello dall'assile n. 23 e svio, C inizio danneggiamento del binario: segni di urti ripetuti di un un"
+        },
+        {
+          "surface": "Firenze Castello",
+          "char_start": 20976,
+          "char_end": 20992,
+          "heading": "2.1. Evento",
+          "page": 16,
+          "evidence": "ale (deviatoio n.108a transitato di calcio) (Fonte: Elaborazione DiGIFeMa su Estratto del Piano Schematico IS Stazione 'Firenze Castello, Tavola n. PS01, Direzione Territoriale Produzione di Firenze, GI) Fig. 5B - Transito del treno ES8510 nella Stazione '"
+        },
+        {
+          "surface": "Firenze Castello",
+          "char_start": 21112,
+          "char_end": 21128,
+          "heading": "2.1. Evento",
+          "page": 17,
+          "evidence": ", Tavola n. PS01, Direzione Territoriale Produzione di Firenze, GI) Fig. 5B - Transito del treno ES8510 nella Stazione 'Firenze Castello': F impatto dell'assile sviato contro apparecchi di piazzale (deviatoio n.110 transitato di punta), G impatto dell'assi"
+        },
+        {
+          "surface": "Firenze Castello",
+          "char_start": 21743,
+          "char_end": 21759,
+          "heading": "2.1. Evento",
+          "page": 17,
+          "evidence": "zale (deviatoio n.114b transitato di punta) (Fonte: Elaborazione DiGIFeMa su Estratto del Piano Schematico IS Stazione 'Firenze Castello, Tavola n. PS01, Direzione Territoriale Produzione di Firenze, GI) Fig. 5C - Transito del treno ES8510 nella Stazione '"
+        },
+        {
+          "surface": "Firenze Castello",
+          "char_start": 21879,
+          "char_end": 21895,
+          "heading": "2.1. Evento",
+          "page": 18,
+          "evidence": ", Tavola n. PS01, Direzione Territoriale Produzione di Firenze, GI) Fig. 5C - Transito del treno ES8510 nella Stazione 'Firenze Castello': J inizio arresto del treno sul cdb n.126, K Arresto definitivo del treno (vettura di testa sul cdb 127) (Fonte: Elabo"
+        },
+        {
+          "surface": "Firenze Castello",
+          "char_start": 22078,
+          "char_end": 22094,
+          "heading": "2.1. Evento",
+          "page": 18,
+          "evidence": "vo del treno (vettura di testa sul cdb 127) (Fonte: Elaborazione DiGIFeMa su Estratto del Piano Schematico IS Stazione 'Firenze Castello, Tavola n. PS01, Direzione Territoriale Produzione di Firenze, GI) Fig. 6 - Particolare delle tracce ferroviarie del no"
+        },
+        {
+          "surface": "Firenze Castello",
+          "char_start": 22268,
+          "char_end": 22284,
+          "heading": "2.1. Evento",
+          "page": 18,
+          "evidence": "Firenze, GI) Fig. 6 - Particolare delle tracce ferroviarie del nodo ferroviario di Firenze - tratta 'Firenze Rifredi - Firenze Castello', convergenti sulla Stazione 'Firenze Castello' e posizione del materiale rotabile arrestato per frenatura di emergenza"
+        },
+        {
+          "surface": "Firenze Castello",
+          "char_start": 22315,
+          "char_end": 22331,
+          "heading": "2.1. Evento",
+          "page": 18,
+          "evidence": "ferroviarie del nodo ferroviario di Firenze - tratta 'Firenze Rifredi - Firenze Castello', convergenti sulla Stazione 'Firenze Castello' e posizione del materiale rotabile arrestato per frenatura di emergenza a seguito di svio (Fonte: Elaborazione DiGIFeM"
+        },
+        {
+          "surface": "Firenze Castello",
+          "char_start": 24496,
+          "char_end": 24512,
+          "heading": "2.2.3. Infrastruttura e sistema di segnalamento",
+          "page": 41,
+          "evidence": "te sistema di Apparato Centrale Elettrico (ACC/ACEI), coadiuvato da Sistema Controllo Marcia Treno (SCMT). La Stazione 'Firenze Castello' per il treno ES8510 non impegna lo svolgimento del servizio viaggiatori: i binari di transito AV (di ingresso ed uscit"
+        },
+        {
+          "surface": "Firenze Castello",
+          "char_start": 24856,
+          "char_end": 24872,
+          "heading": "2.2.3. Infrastruttura e sistema di segnalamento",
+          "page": 41,
+          "evidence": "rtale sulla sede ferroviaria. Gli itinerari che il materiale rotabile deve seguire nell'attraversamento della Stazione 'Firenze Castello', sono formati dalla Direzione Circolazione Area Firenze. ## 2.2.5. Lavori svolti presso il sito dell'evento Dalle inf"
+        },
+        {
+          "surface": "Firenze Castello",
+          "char_start": 25550,
+          "char_end": 25566,
+          "heading": "2.2.6. Attivazione del piano di emergenza ferroviaria e relativa catena di eventi",
+          "page": 42,
+          "evidence": "ato dal Binario IV della Stazione 'Firenze Rifredi' e diretto verso Bologna, è avvenuto sulla tratta 'Firenze Rifredi - Firenze Castello', in ambito Stazione 'Firenze Castello', sul Binario II di corsa pari. Sono risultati danneggiati il binario, i deviato"
+        },
+        {
+          "surface": "Firenze Castello",
+          "char_start": 25589,
+          "char_end": 25605,
+          "heading": "2.2.6. Attivazione del piano di emergenza ferroviaria e relativa catena di eventi",
+          "page": 42,
+          "evidence": "nze Rifredi' e diretto verso Bologna, è avvenuto sulla tratta 'Firenze Rifredi - Firenze Castello', in ambito Stazione 'Firenze Castello', sul Binario II di corsa pari. Sono risultati danneggiati il binario, i deviatoi ed i relativi dispositivi di manovra,"
+        },
+        {
+          "surface": "Firenze Castello",
+          "char_start": 26143,
+          "char_end": 26159,
+          "heading": "2.2.6. Attivazione del piano di emergenza ferroviaria e relativa catena di eventi",
+          "page": 42,
+          "evidence": "ioni danneggiate, ripristinando e liberando temporaneamente la circolazione sulla direttrice in ingresso alla Stazione 'Firenze Castello'. L'emergenza ha rivolto l'attenzione alla evacuazione dei passeggeri presenti sul l'ES8510, avvenuta mediante trasbord"
+        },
+        {
+          "surface": "Firenze Castello",
+          "char_start": 33193,
+          "char_end": 33209,
+          "heading": "3.4.1. Sistema di segnalamento e comando-controllo, registrazione da parte di apparecchi automatici di registrazione",
+          "page": 56,
+          "evidence": "in riferimento alla registrazione degli eventi avvenuta per mezzo degli enti di linea/piazzale di Stazione 'Firenze Castello', la documentazione fornita dal GI precisa che: -  Alle ore 11:10:30 il segnale di protezione n.122 di Firenze Castell"
+        },
+        {
+          "surface": "Firenze Castello",
+          "char_start": 33314,
+          "char_end": 33330,
+          "heading": "3.4.1. Sistema di segnalamento e comando-controllo, registrazione da parte di apparecchi automatici di registrazione",
+          "page": 56,
+          "evidence": "irenze Castello', la documentazione fornita dal GI precisa che: -  Alle ore 11:10:30 il segnale di protezione n.122 di Firenze Castello ha l'aspetto di GIALLO (KS122_I_G in stato di ON) ed è presente regolare codifica su tutti i circuiti di"
+        },
+        {
+          "surface": "Firenze Castello",
+          "char_start": 35536,
+          "char_end": 35553,
+          "heading": "3.4.2. Infrastruttura",
+          "page": 57,
+          "evidence": "e nelle settimane n. 44 e n. 45 del 2017, sul binario pari AV della Linea di transito interna alla Stazione di 'Firenze Castello' sono state svolte attività di manutenzione ordinaria (verifica dei circuiti di binario e misure delle quote dei d"
+        },
+        {
+          "surface": "Firenze Castello",
+          "char_start": 35795,
+          "char_end": 35811,
+          "heading": "3.4.2. Infrastruttura",
+          "page": 57,
+          "evidence": "iatoi) e di verifica lungo la linea, con il personale, delle barriere antirumore presenti sulla tratta tra le Stazione 'Firenze Castello' e la Stazione 'Firenze Rifredi'. In particolare il GI ha informato DiGIFeMA sulle attività manutentive effet"
+        },
+        {
+          "surface": "Firenze Castello",
+          "char_start": 39571,
+          "char_end": 39587,
+          "heading": "3.5.1. Provvedimenti adottati dal personale per il controllo del traffico ed il segnalamento",
+          "page": 58,
+          "evidence": "ario IV della Stazione 'Firenze Rifredi' e diretto verso Bologna, è avvenuto al km 4+102 della linea 'Firenze Rifredi - Firenze Castello (AV)', in ambito Stazione 'Firenze Castello', sul II Binario di corsa pari. A causa dello svio, come descritto in prece"
+        },
+        {
+          "surface": "Firenze Castello",
+          "char_start": 39615,
+          "char_end": 39631,
+          "heading": "3.5.1. Provvedimenti adottati dal personale per il controllo del traffico ed il segnalamento",
+          "page": 58,
+          "evidence": "iretto verso Bologna, è avvenuto al km 4+102 della linea 'Firenze Rifredi - Firenze Castello (AV)', in ambito Stazione 'Firenze Castello', sul II Binario di corsa pari. A causa dello svio, come descritto in precedenza, sono risultati danneggiati i deviatoi"
+        },
+        {
+          "surface": "Firenze Castello",
+          "char_start": 40115,
+          "char_end": 40131,
+          "heading": "3.5.1. Provvedimenti adottati dal personale per il controllo del traffico ed il segnalamento",
+          "page": 58,
+          "evidence": "rmascambiatura per la posizione normale di alcuni deviatoi, permettendo quindi il movimento in ingresso nella Stazione 'Firenze Castello', corridoio AV, dei treni dispari, sebbene in condizione di esercizio con prescrizioni. Il processo di riattivazione de"
+        },
+        {
+          "surface": "Firenze Castello",
+          "char_start": 40940,
+          "char_end": 40956,
+          "heading": "3.5.1. Provvedimenti adottati dal personale per il controllo del traffico ed il segnalamento",
+          "page": 58,
+          "evidence": "tato interrotto il binario dispari per consentire i rilievi dell'Autorità Giudiziaria. In contemporaneità, la Stazione 'Firenze Castello' è stata raggiunta dal carro attrezzi, attivato per la rimozione del treno ES8510. Alle ore 19:45 sono termin"
+        },
+        {
+          "surface": "Firenze Castello",
+          "char_start": 41401,
+          "char_end": 41417,
+          "heading": "3.5.1. Provvedimenti adottati dal personale per il controllo del traffico ed il segnalamento",
+          "page": 58,
+          "evidence": "ne del treno ES8510 sul binario. Alle ore 22:00 sono stati demoliti alcuni deviatoi ed intersezioni in ambito Stazione 'Firenze Castello'. Le operazioni di ripristino della posizione plano altimetrica del binario dispari sono state concluse alle ore 23:00."
+        },
+        {
+          "surface": "Firenze Castello",
+          "char_start": 42730,
+          "char_end": 42746,
+          "heading": "3.5.2. Scambio di messaggi verbali in relazione all'evento",
+          "page": 59,
+          "evidence": "one 'Firenze Campo di Marte' relativo all'avvenuto svio del secondo carrello (s.m.t.) in località Stazione 'Firenze Castello'. Il GI ha diramato ad ANSF e a DiGIFeMa il 'Primo Rapporto Informativo [15] e la Relazione Informativa [16] in meri"
+        },
+        {
+          "surface": "Firenze Castello",
+          "char_start": 43412,
+          "char_end": 43428,
+          "heading": "3.5.3. Provvedimenti adottati a tutela e salvaguardia del sito dell'evento",
+          "page": 59,
+          "evidence": "colazione che impegna itinerari percorsi dal rodiggio sviato sulla linea in approccio ed all'interno della Stazione di 'Firenze Castello', è stato protetto ed interdetto per permetterne la ristrutturazione della sede ferroviaria (binario ed apparecchi di p"
+        },
+        {
+          "surface": "Firenze Castello",
+          "char_start": 46115,
+          "char_end": 46131,
+          "heading": "4.1. Resoconto finale della catena di eventi",
+          "page": 62,
+          "evidence": "1:03 dalla Stazione 'Firenze Campo di Marte'. Durante il transito presso il segnale di protezione della Stazione 'Firenze Castello', in corrispondenza dell'inizio della 'Bretella di Scavalco', avvengono la frattura ed il distacco del fusello dal rela"
+        },
+        {
+          "surface": "Firenze Castello",
+          "char_start": 47024,
+          "char_end": 47040,
+          "heading": "4.1. Resoconto finale della catena di eventi",
+          "page": 62,
+          "evidence": "PdC. L'assile sviato urta ripetutamente apparecchi di gestione degli itinerari installati nell'ambito della Stazione 'Firenze Castello' (deviatoi, casse di manovra, comunicazioni). È probabile che durante questa fase, l'urto dell'assile sviato contro una"
+        },
+        {
+          "surface": "Firenze-Castello",
+          "char_start": 48003,
+          "char_end": 48019,
+          "heading": "4.1. Resoconto finale della catena di eventi",
+          "page": 62,
+          "evidence": "assa n.6 (s.m.t.), viene evidenziata, a treno completamente arrestato (ore 11:12) in prossimità dell'FV della Stazione 'Firenze-Castello' dalla ispezione visiva del PdC. ## 4.2.3. Analisi riguardanti le osservazioni aggiuntive Alle cause dirette ed indire"
+        }
+      ]
+    },
+    {
+      "name": "Binario II",
+      "surfaces": [
+        "Binario II",
+        "II Binario"
+      ],
+      "category": "track",
+      "relation": "site",
+      "relation_detail": "track of derailment",
+      "confidence": 1.0,
+      "mentions": [
+        {
+          "surface": "Binario II",
+          "char_start": 10435,
+          "char_end": 10445,
+          "heading": "1.1. Breve descrizione dell'evento",
+          "page": 8,
+          "evidence": "iale rotabile ETR600 (Fonte: [5]) Alle ore 11:12 il treno si è arrestato al Km 5+250 circa sull'itinerario di transito 'Binario II' (pari), in prossimità del Fabbricato Viaggiatori (FV) della Stazione 'Firenze Castello'. Il Personale di Condotta (PdC"
+        },
+        {
+          "surface": "Binario II",
+          "char_start": 10987,
+          "char_end": 10997,
+          "heading": "1.1. Breve descrizione dell'evento",
+          "page": 8,
+          "evidence": "o alla Dirigenza Centrale di Circolazione e Movimento (DCCM) del GI che ha provveduto a sospendere la circolazione sul 'Binario II' (pari) e sull'attiguo 'Binario I' (dispari), entrambi di transito ed interni alla Stazione 'Firenze Castello'. Nessun"
+        },
+        {
+          "surface": "Binario II",
+          "char_start": 11867,
+          "char_end": 11877,
+          "heading": "1.1. Breve descrizione dell'evento",
+          "page": 8,
+          "evidence": "no rimaste in corretta posizione operativa sul binario. La vettura n. 6, decentrata rispetto alla linea d'asse del 'Binario II', a causa della posizione degli assili sviati, non ha impegnato la sagoma limite del 'Binario I'. La circolazione su ta"
+        },
+        {
+          "surface": "Binario II",
+          "char_start": 12315,
+          "char_end": 12325,
+          "heading": "1.1. Breve descrizione dell'evento",
+          "page": 8,
+          "evidence": "F, sito nell'Impianto di Manutenzione Corrente 'IMC Firenze Osmannoro' il giorno 11 novembre 2017. La circolazione sul 'Binario II' è stata riattivata nel pomeriggio del 12 novembre 2017. ## La terza osservazione discende dalle indicazioni fornite n"
+        },
+        {
+          "surface": "Binario II",
+          "char_start": 17225,
+          "char_end": 17236,
+          "heading": "2.1. Evento",
+          "page": 14,
+          "evidence": "erazione dell'itinerario di uscita dalla stazione: il treno raggiunge la velocità di 82 km/h. Il treno supera, sul 'Binario II', il segnale di protezione S122 della Stazione di 'Firenze Castello' impegnando: - -il circuito di binario (cd"
+        },
+        {
+          "surface": "Binario II",
+          "char_start": 25612,
+          "char_end": 25622,
+          "heading": "2.2.6. Attivazione del piano di emergenza ferroviaria e relativa catena di eventi",
+          "page": 42,
+          "evidence": "verso Bologna, è avvenuto sulla tratta 'Firenze Rifredi - Firenze Castello', in ambito Stazione 'Firenze Castello', sul Binario II di corsa pari. Sono risultati danneggiati il binario, i deviatoi ed i relativi dispositivi di manovra, le comunicazioni"
+        },
+        {
+          "surface": "II Binario",
+          "char_start": 39638,
+          "char_end": 39648,
+          "heading": "3.5.1. Provvedimenti adottati dal personale per il controllo del traffico ed il segnalamento",
+          "page": 58,
+          "evidence": "avvenuto al km 4+102 della linea 'Firenze Rifredi - Firenze Castello (AV)', in ambito Stazione 'Firenze Castello', sul II Binario di corsa pari. A causa dello svio, come descritto in precedenza, sono risultati danneggiati i deviatoi, intersezioni e"
+        }
+      ]
+    },
+    {
+      "name": "Binario I",
+      "surfaces": [
+        "Binario I",
+        "I Binario"
+      ],
+      "category": "track",
+      "relation": "site",
+      "relation_detail": "adjacent track affected",
+      "confidence": 0.95,
+      "mentions": [
+        {
+          "surface": "Binario I",
+          "char_start": 11022,
+          "char_end": 11031,
+          "heading": "1.1. Breve descrizione dell'evento",
+          "page": 8,
+          "evidence": "azione e Movimento (DCCM) del GI che ha provveduto a sospendere la circolazione sul 'Binario II' (pari) e sull'attiguo 'Binario I' (dispari), entrambi di transito ed interni alla Stazione 'Firenze Castello'. Nessun danno è stato segnalato ai pa"
+        },
+        {
+          "surface": "Binario I",
+          "char_start": 11964,
+          "char_end": 11973,
+          "heading": "1.1. Breve descrizione dell'evento",
+          "page": 8,
+          "evidence": "alla linea d'asse del 'Binario II', a causa della posizione degli assili sviati, non ha impegnato la sagoma limite del 'Binario I'. La circolazione su tale binario è stata ripristinata nella mattinata del 10 novembre 2017. Il treno, posto in custodi"
+        },
+        {
+          "surface": "I Binario",
+          "char_start": 40412,
+          "char_end": 40421,
+          "heading": "3.5.1. Provvedimenti adottati dal personale per il controllo del traffico ed il segnalamento",
+          "page": 58,
+          "evidence": "i è continuato per tutta la giornata. Alle ore 13:10 l'ES8510 è stato affiancato dalla 'riserva calda' (treno 31876 sul I Binario dispari AV proveniente dalla Stazione 'Firenze Campo di Marte') ed è iniziata l'attività di trasbordo dei passeggeri, t"
+        }
+      ]
+    },
+    {
+      "name": "Bretella S.M.N. (Scavalco)",
+      "surfaces": [
+        "Bretella S.M.N. (Scavalco)",
+        "Bretella di Scavalco"
+      ],
+      "category": "track",
+      "relation": "site",
+      "relation_detail": "connecting track of approach",
+      "confidence": 0.9,
+      "mentions": [
+        {
+          "surface": "Bretella S.M.N. (Scavalco)",
+          "char_start": 16977,
+          "char_end": 17003,
+          "heading": "2.1. Evento",
+          "page": 14,
+          "evidence": "operativo S122) della Stazione 'Firenze Castello' disposto al giallo (Fig. 5A Punto A) posizionato sull'itinerario 'Bretella S.M.N. (Scavalco)' alla velocità di circa 23 km/h. A seguire le condizioni di circolazione vengono modificate dalla liberazione dell'itin"
+        },
+        {
+          "surface": "Bretella di Scavalco",
+          "char_start": 46171,
+          "char_end": 46191,
+          "heading": "4.1. Resoconto finale della catena di eventi",
+          "page": 62,
+          "evidence": "nte il transito presso il segnale di protezione della Stazione 'Firenze Castello', in corrispondenza dell'inizio della 'Bretella di Scavalco', avvengono la frattura ed il distacco del fusello dal relativo assile n.23 della vettura n. 6 che perde dal carrello i"
+        }
+      ]
+    },
+    {
+      "name": "segnale di protezione S122",
+      "surfaces": [
+        "segnale di protezione S122",
+        "S122",
+        "segnale di protezione n.122",
+        "segnale n.122",
+        "segnale 122",
+        "Segnale 122"
+      ],
+      "category": "signal",
+      "relation": "site",
+      "relation_detail": "protection signal passed",
+      "confidence": 0.95,
+      "mentions": [
+        {
+          "surface": "S122",
+          "char_start": 16870,
+          "char_end": 16874,
+          "heading": "2.1. Evento",
+          "page": 14,
+          "evidence": "li eventi di bordo e di terra. Alle ore 11:10 il treno approccia il segnale di protezione (numero operativo S122) della Stazione 'Firenze Castello' disposto al giallo (Fig. 5A Punto A) posizionato sull'itinerario 'Bretella S.M.N. ("
+        },
+        {
+          "surface": "segnale di protezione S122",
+          "char_start": 17244,
+          "char_end": 17273,
+          "heading": "2.1. Evento",
+          "page": 14,
+          "evidence": "rario di uscita dalla stazione: il treno raggiunge la velocità di 82 km/h. Il treno supera, sul 'Binario II', il segnale di protezione S122 della Stazione di 'Firenze Castello' impegnando: - -il circuito di binario (cdb) n. 122 (Fig. 5A Punto B): ivi è ip"
+        },
+        {
+          "surface": "S122",
+          "char_start": 17269,
+          "char_end": 17273,
+          "heading": "2.1. Evento",
+          "page": 14,
+          "evidence": "zione: il treno raggiunge la velocità di 82 km/h. Il treno supera, sul 'Binario II', il segnale di protezione S122 della Stazione di 'Firenze Castello' impegnando: - -il circuito di binario (cdb) n. 122 (Fig. 5A Punto B): ivi è ip"
+        },
+        {
+          "surface": "segnale di protezione S122",
+          "char_start": 25794,
+          "char_end": 25820,
+          "heading": "2.2.6. Attivazione del piano di emergenza ferroviaria e relativa catena di eventi",
+          "page": 42,
+          "evidence": "o, i deviatoi ed i relativi dispositivi di manovra, le comunicazioni e la sede ferroviaria della linea, ad iniziare dal segnale di protezione S122 (km 4+068) fino al km 5+100 circa. L'attivazione del piano per le emergenze ferroviarie ha imposto la percor"
+        },
+        {
+          "surface": "S122",
+          "char_start": 25816,
+          "char_end": 25820,
+          "heading": "2.2.6. Attivazione del piano di emergenza ferroviaria e relativa catena di eventi",
+          "page": 42,
+          "evidence": "ativi dispositivi di manovra, le comunicazioni e la sede ferroviaria della linea, ad iniziare dal segnale di protezione S122 (km 4+068) fino al km 5+100 circa. L'attivazione del piano per le emergenze ferroviarie ha imposto la percor"
+        },
+        {
+          "surface": "segnale di protezione n.122",
+          "char_start": 33283,
+          "char_end": 33310,
+          "heading": "3.4.1. Sistema di segnalamento e comando-controllo, registrazione da parte di apparecchi automatici di registrazione",
+          "page": 56,
+          "evidence": "i linea/piazzale di Stazione 'Firenze Castello', la documentazione fornita dal GI precisa che: -  Alle ore 11:10:30 il segnale di protezione n.122 di Firenze Castello ha l'aspetto di GIALLO (KS122_I_G in stato di ON) ed è presente regolare codifica su tut"
+        },
+        {
+          "surface": "segnale n.122",
+          "char_start": 33641,
+          "char_end": 33654,
+          "heading": "3.4.1. Sistema di segnalamento e comando-controllo, registrazione da parte di apparecchi automatici di registrazione",
+          "page": 56,
+          "evidence": "stato di ON); -  Alle ore 11:10:53 il treno occupa con il primo asse il primo circuito di binario (n.122) a valle del segnale n.122 (HRCB122 in stato OFF) provocando regolarmente la chiusura del segnale di protezione 122 (KS122_I_G in stato di OFF); -"
+        },
+        {
+          "surface": "Segnale 122",
+          "char_start": 35225,
+          "char_end": 35236,
+          "heading": "3.4.1. Sistema di segnalamento e comando-controllo, registrazione da parte di apparecchi automatici di registrazione",
+          "page": 57,
+          "evidence": "-125 liberi; -  Circuiti di binario 124-126-127 occupati; -  Circuito di binario 160 libero con codifica in atto; -  Segnale 122 a via impedita. ## 3.4.2. Infrastruttura Per quanto attiene allo stato di manutenzione, conservazione funziona"
+        },
+        {
+          "surface": "segnale di protezione S122",
+          "char_start": 39802,
+          "char_end": 39828,
+          "heading": "3.5.1. Provvedimenti adottati dal personale per il controllo del traffico ed il segnalamento",
+          "page": 58,
+          "evidence": ", come descritto in precedenza, sono risultati danneggiati i deviatoi, intersezioni e sede ferroviaria della linea, dal segnale di protezione S122 (km 4+068) fino al km 5+100 circa all'interno della Stazione. L'attivazione del Piano per le Emergenze ha prodot"
+        },
+        {
+          "surface": "S122",
+          "char_start": 39824,
+          "char_end": 39828,
+          "heading": "3.5.1. Provvedimenti adottati dal personale per il controllo del traffico ed il segnalamento",
+          "page": 58,
+          "evidence": "ecedenza, sono risultati danneggiati i deviatoi, intersezioni e sede ferroviaria della linea, dal segnale di protezione S122 (km 4+068) fino al km 5+100 circa all'interno della Stazione. L'attivazione del Piano per le Emergenze ha prodot"
+        }
+      ]
+    },
+    {
+      "name": "deviatoio n. 106",
+      "surfaces": [
+        "deviatoio n. 106",
+        "deviatoio n.106",
+        "deviatoio 106"
+      ],
+      "category": "switch",
+      "relation": "site",
+      "relation_detail": "switch struck by derailed axle",
+      "confidence": 0.95,
+      "mentions": [
+        {
+          "surface": "deviatoio n. 106",
+          "char_start": 18015,
+          "char_end": 18031,
+          "heading": "2.1. Evento",
+          "page": 15,
+          "evidence": "anici del dispositivo boccola, della porzione di fusello e della sospensione primaria dell'assile n.23; - -il deviatoio n. 106 (Fig. 5A Punto D): si ha evidenza di una serie di impatti dell'assile sviato contro apparecchi di piazzale; il deviatoi"
+        },
+        {
+          "surface": "deviatoio n.106",
+          "char_start": 20762,
+          "char_end": 20777,
+          "heading": "2.1. Evento",
+          "page": 16,
+          "evidence": "meccanici della sospensione primaria dell'assile n.23, D impatto dell'assile n.23 sviato contro apparecchi di piazzale (deviatoio n.106 transitato di calcio), E impatto dell'assile sviato contro apparecchi di piazzale (deviatoio n.108a transitato di calci"
+        },
+        {
+          "surface": "deviatoio n.106",
+          "char_start": 34049,
+          "char_end": 34064,
+          "heading": "3.4.1. Sistema di segnalamento e comando-controllo, registrazione da parte di apparecchi automatici di registrazione",
+          "page": 57,
+          "evidence": "di OFF); -  Alle ore 11:11:47 il circuito di binario n.122 si libera (CB122 in stato di ON); -  Alle ore 11:11:54 il deviatoio n.106 perde il controllo di posizione normale (KD106N in stato di OFF); -  Alle ore 11:11:54 il circuito di binario n.123 si"
+        },
+        {
+          "surface": "deviatoio 106",
+          "char_start": 34984,
+          "char_end": 34997,
+          "heading": "3.4.1. Sistema di segnalamento e comando-controllo, registrazione da parte di apparecchi automatici di registrazione",
+          "page": 57,
+          "evidence": "ume lo stato finale degli enti di circolazione della stazione dopo tale orario: -  Assenza controllo posizione normale deviatoio 106 e comunicazioni 108 e 114; -  Controllo posizione normale deviatoio n.110; -  Circuiti di binario 122-123-125 liberi;"
+        }
+      ]
+    },
+    {
+      "name": "deviatoio n. 108a",
+      "surfaces": [
+        "deviatoio n. 108a",
+        "comunicazione n.108",
+        "comunicazione 108"
+      ],
+      "category": "switch",
+      "relation": "site",
+      "relation_detail": "switch struck by derailed axle",
+      "confidence": 0.95,
+      "mentions": [
+        {
+          "surface": "deviatoio n. 108a",
+          "char_start": 18224,
+          "char_end": 18241,
+          "heading": "2.1. Evento",
+          "page": 15,
+          "evidence": "iato contro apparecchi di piazzale; il deviatoio viene attraversato in corretto tracciato e superato 'di calcio'; - -il deviatoio n. 108a (Fig. 5A Punto E): l'assile sviato continua la marcia fuori sede impattando contro apparecchi di piazzale; il dev"
+        },
+        {
+          "surface": "comunicazione n.108",
+          "char_start": 34317,
+          "char_end": 34336,
+          "heading": "3.4.1. Sistema di segnalamento e comando-controllo, registrazione da parte di apparecchi automatici di registrazione",
+          "page": 57,
+          "evidence": "3 in stato di ON); -  Alle ore 11:11:55 il treno occupa il cdb 125 (HRCB125 in stato di OFF); -  Alle ore 11:11:57 la comunicazione n.108 perde il controllo di posizione normale (KD108N in stato di OFF); -  Alle ore 11:12:00 il treno occupa il cdb 126 (HRC"
+        }
+      ]
+    },
+    {
+      "name": "deviatoio n. 110",
+      "surfaces": [
+        "deviatoio n. 110",
+        "deviatoio n.110"
+      ],
+      "category": "switch",
+      "relation": "site",
+      "relation_detail": "switch struck by derailed axle",
+      "confidence": 0.95,
+      "mentions": [
+        {
+          "surface": "deviatoio n. 110",
+          "char_start": 18444,
+          "char_end": 18460,
+          "heading": "2.1. Evento",
+          "page": 15,
+          "evidence": "o apparecchi di piazzale; il deviatoio viene superato in corretto tracciato e 'di calcio'; il cdb n. 124 ed il deviatoio n. 110 (Fig. 5B Punto F): l'assile sviato impatta contro altri apparecchi di modifica degli itinerari; il superamento"
+        },
+        {
+          "surface": "deviatoio n.110",
+          "char_start": 21191,
+          "char_end": 21206,
+          "heading": "2.1. Evento",
+          "page": 17,
+          "evidence": "ransito del treno ES8510 nella Stazione 'Firenze Castello': F impatto dell'assile sviato contro apparecchi di piazzale (deviatoio n.110 transitato di punta), G impatto dell'assile sviato contro apparecchi di piazzale (Comunicazione 1001) e probabile inver"
+        },
+        {
+          "surface": "deviatoio n.110",
+          "char_start": 35057,
+          "char_end": 35072,
+          "heading": "3.4.1. Sistema di segnalamento e comando-controllo, registrazione da parte di apparecchi automatici di registrazione",
+          "page": 57,
+          "evidence": "rario: -  Assenza controllo posizione normale deviatoio 106 e comunicazioni 108 e 114; -  Controllo posizione normale deviatoio n.110; -  Circuiti di binario 122-123-125 liberi; -  Circuiti di binario 124-126-127 occupati; -  Circuito di binario 160"
+        }
+      ]
+    },
+    {
+      "name": "comunicazione n. 1001",
+      "surfaces": [
+        "comunicazione n. 1001",
+        "Comunicazione 1001"
+      ],
+      "category": "switch",
+      "relation": "site",
+      "relation_detail": "crossover struck by derailed axle",
+      "confidence": 0.95,
+      "mentions": [
+        {
+          "surface": "comunicazione n. 1001",
+          "char_start": 18647,
+          "char_end": 18670,
+          "heading": "2.1. Evento",
+          "page": 15,
+          "evidence": "i di modifica degli itinerari; il superamento dei deviatoi avviene in corretto tracciato e 'di punta'; - -la comunicazione n. 1001 (Fig. 5B Punto G): il raddoppio delle tracce sulla sede ferroviaria indicano lo svio anche del secondo assile"
+        },
+        {
+          "surface": "Comunicazione 1001",
+          "char_start": 21289,
+          "char_end": 21307,
+          "heading": "2.1. Evento",
+          "page": 17,
+          "evidence": "parecchi di piazzale (deviatoio n.110 transitato di punta), G impatto dell'assile sviato contro apparecchi di piazzale (Comunicazione 1001) e probabile inversione della condizione di svio: la ruota sinistra svia all'esterno del binario e la ruota destra cade"
+        }
+      ]
+    },
+    {
+      "name": "deviatoio n. 114b",
+      "surfaces": [
+        "deviatoio n. 114b",
+        "comunicazione n.114",
+        "comunicazione 114"
+      ],
+      "category": "switch",
+      "relation": "site",
+      "relation_detail": "switch struck by derailed axle",
+      "confidence": 0.95,
+      "mentions": [
+        {
+          "surface": "deviatoio n. 114b",
+          "char_start": 19162,
+          "char_end": 19179,
+          "heading": "2.1. Evento",
+          "page": 15,
+          "evidence": "o del carrello segue l'attivazione del freno a molla con segnalazione di avaria al PdC; - -il cdb n. 125 ed il deviatoio n. 114b (Fig. 5B Punto H): i due assili sviati impattano contro il deviatoio, superandolo di punta; - -il cdb n 126 (Fig."
+        },
+        {
+          "surface": "comunicazione n.114",
+          "char_start": 34504,
+          "char_end": 34523,
+          "heading": "3.4.1. Sistema di segnalamento e comando-controllo, registrazione da parte di apparecchi automatici di registrazione",
+          "page": 57,
+          "evidence": "in stato di OFF); -  Alle ore 11:12:00 il treno occupa il cdb 126 (HRCB126 in stato di OFF); -  Alle ore 11:12:07 la comunicazione n.114 perde il controllo di posizione normale (KD114N in stato di OFF); -  Alle ore 11:12:12 il circuito di binario 125 si l"
+        }
+      ]
+    },
+    {
+      "name": "4+068",
+      "surfaces": [
+        "km 4+068"
+      ],
+      "category": "kilometre post",
+      "relation": "site",
+      "relation_detail": "signal position and damage start",
+      "confidence": 0.95,
+      "mentions": [
+        {
+          "surface": "km 4+068",
+          "char_start": 25822,
+          "char_end": 25830,
+          "heading": "2.2.6. Attivazione del piano di emergenza ferroviaria e relativa catena di eventi",
+          "page": 42,
+          "evidence": "dispositivi di manovra, le comunicazioni e la sede ferroviaria della linea, ad iniziare dal segnale di protezione S122 (km 4+068) fino al km 5+100 circa. L'attivazione del piano per le emergenze ferroviarie ha imposto la percorribilità c"
+        },
+        {
+          "surface": "4+068",
+          "char_start": 25825,
+          "char_end": 25830,
+          "heading": "2.2.6. Attivazione del piano di emergenza ferroviaria e relativa catena di eventi",
+          "page": 42,
+          "evidence": "positivi di manovra, le comunicazioni e la sede ferroviaria della linea, ad iniziare dal segnale di protezione S122 (km 4+068) fino al km 5+100 circa. L'attivazione del piano per le emergenze ferroviarie ha imposto la percorribilità c"
+        },
+        {
+          "surface": "km 4+068",
+          "char_start": 39830,
+          "char_end": 39838,
+          "heading": "3.5.1. Provvedimenti adottati dal personale per il controllo del traffico ed il segnalamento",
+          "page": 58,
+          "evidence": "za, sono risultati danneggiati i deviatoi, intersezioni e sede ferroviaria della linea, dal segnale di protezione S122 (km 4+068) fino al km 5+100 circa all'interno della Stazione. L'attivazione del Piano per le Emergenze ha prodotto alle"
+        },
+        {
+          "surface": "4+068",
+          "char_start": 39833,
+          "char_end": 39838,
+          "heading": "3.5.1. Provvedimenti adottati dal personale per il controllo del traffico ed il segnalamento",
+          "page": 58,
+          "evidence": "sono risultati danneggiati i deviatoi, intersezioni e sede ferroviaria della linea, dal segnale di protezione S122 (km 4+068) fino al km 5+100 circa all'interno della Stazione. L'attivazione del Piano per le Emergenze ha prodotto alle"
+        }
+      ]
+    },
+    {
+      "name": "4+102",
+      "surfaces": [
+        "km 4+102"
+      ],
+      "category": "kilometre post",
+      "relation": "site",
+      "relation_detail": "derailment start position",
+      "confidence": 0.95,
+      "mentions": [
+        {
+          "surface": "km 4+102",
+          "char_start": 27764,
+          "char_end": 27772,
+          "heading": "2.3.3. Materiale rotabile, infrastruttura ed ambiente",
+          "page": 43,
+          "evidence": "'interno di un intervallo di circa 100 m nell'intorno della progressiva della linea, ipotizzata come inizio dello svio (km 4+102). Per la rimozione del treno è stato necessario ripristinare le condizioni di operatività funzionale dell'assile n. 23,"
+        },
+        {
+          "surface": "4+102",
+          "char_start": 27767,
+          "char_end": 27772,
+          "heading": "2.3.3. Materiale rotabile, infrastruttura ed ambiente",
+          "page": 43,
+          "evidence": "terno di un intervallo di circa 100 m nell'intorno della progressiva della linea, ipotizzata come inizio dello svio (km 4+102). Per la rimozione del treno è stato necessario ripristinare le condizioni di operatività funzionale dell'assile n. 23,"
+        },
+        {
+          "surface": "km 4+102",
+          "char_start": 39531,
+          "char_end": 39539,
+          "heading": "3.5.1. Provvedimenti adottati dal personale per il controllo del traffico ed il segnalamento",
+          "page": 58,
+          "evidence": ". 6 dell'ETR 600.004, transitato dal Binario IV della Stazione 'Firenze Rifredi' e diretto verso Bologna, è avvenuto al km 4+102 della linea 'Firenze Rifredi - Firenze Castello (AV)', in ambito Stazione 'Firenze Castello', sul II Binario di corsa p"
+        },
+        {
+          "surface": "4+102",
+          "char_start": 39534,
+          "char_end": 39539,
+          "heading": "3.5.1. Provvedimenti adottati dal personale per il controllo del traffico ed il segnalamento",
+          "page": 58,
+          "evidence": "dell'ETR 600.004, transitato dal Binario IV della Stazione 'Firenze Rifredi' e diretto verso Bologna, è avvenuto al km 4+102 della linea 'Firenze Rifredi - Firenze Castello (AV)', in ambito Stazione 'Firenze Castello', sul II Binario di corsa p"
+        }
+      ]
+    },
+    {
+      "name": "5+100",
+      "surfaces": [
+        "km 5+100"
+      ],
+      "category": "kilometre post",
+      "relation": "site",
+      "relation_detail": "end of track damage",
+      "confidence": 0.95,
+      "mentions": [
+        {
+          "surface": "km 5+100",
+          "char_start": 25840,
+          "char_end": 25848,
+          "heading": "2.2.6. Attivazione del piano di emergenza ferroviaria e relativa catena di eventi",
+          "page": 42,
+          "evidence": "ovra, le comunicazioni e la sede ferroviaria della linea, ad iniziare dal segnale di protezione S122 (km 4+068) fino al km 5+100 circa. L'attivazione del piano per le emergenze ferroviarie ha imposto la percorribilità con fermascambiatur"
+        },
+        {
+          "surface": "5+100",
+          "char_start": 25843,
+          "char_end": 25848,
+          "heading": "2.2.6. Attivazione del piano di emergenza ferroviaria e relativa catena di eventi",
+          "page": 42,
+          "evidence": "a, le comunicazioni e la sede ferroviaria della linea, ad iniziare dal segnale di protezione S122 (km 4+068) fino al km 5+100 circa. L'attivazione del piano per le emergenze ferroviarie ha imposto la percorribilità con fermascambiatur"
+        },
+        {
+          "surface": "km 5+100",
+          "char_start": 39848,
+          "char_end": 39856,
+          "heading": "3.5.1. Provvedimenti adottati dal personale per il controllo del traffico ed il segnalamento",
+          "page": 58,
+          "evidence": "danneggiati i deviatoi, intersezioni e sede ferroviaria della linea, dal segnale di protezione S122 (km 4+068) fino al km 5+100 circa all'interno della Stazione. L'attivazione del Piano per le Emergenze ha prodotto alle ore 12:05 la pe"
+        },
+        {
+          "surface": "5+100",
+          "char_start": 39851,
+          "char_end": 39856,
+          "heading": "3.5.1. Provvedimenti adottati dal personale per il controllo del traffico ed il segnalamento",
+          "page": 58,
+          "evidence": "nneggiati i deviatoi, intersezioni e sede ferroviaria della linea, dal segnale di protezione S122 (km 4+068) fino al km 5+100 circa all'interno della Stazione. L'attivazione del Piano per le Emergenze ha prodotto alle ore 12:05 la pe"
+        }
+      ]
+    },
+    {
+      "name": "5+250",
+      "surfaces": [
+        "Km 5+250",
+        "Km 5 + 250"
+      ],
+      "category": "kilometre post",
+      "relation": "site",
+      "relation_detail": "train final stopping position",
+      "confidence": 0.95,
+      "mentions": [
+        {
+          "surface": "Km 5+250",
+          "char_start": 10391,
+          "char_end": 10399,
+          "heading": "1.1. Breve descrizione dell'evento",
+          "page": 8,
+          "evidence": "liana S.p.A. Fig. 1 - Un esemplare del materiale rotabile ETR600 (Fonte: [5]) Alle ore 11:12 il treno si è arrestato al Km 5+250 circa sull'itinerario di transito 'Binario II' (pari), in prossimità del Fabbricato Viaggiatori (FV) della Stazione 'Fi"
+        },
+        {
+          "surface": "5+250",
+          "char_start": 10394,
+          "char_end": 10399,
+          "heading": "1.1. Breve descrizione dell'evento",
+          "page": 8,
+          "evidence": "na S.p.A. Fig. 1 - Un esemplare del materiale rotabile ETR600 (Fonte: [5]) Alle ore 11:12 il treno si è arrestato al Km 5+250 circa sull'itinerario di transito 'Binario II' (pari), in prossimità del Fabbricato Viaggiatori (FV) della Stazione 'Fi"
+        },
+        {
+          "surface": "Km 5 + 250",
+          "char_start": 19646,
+          "char_end": 19656,
+          "heading": "2.1. Evento",
+          "page": 15,
+          "evidence": "initivamente il moto occupando con le prime vetture il cdb n.127 (Fig. 5C Punto K), in corrispondenza della progressiva Km 5 + 250 circa, alle ore 11:12. Nella immediatezza dell'evento, sulla tratta interessata dallo svio (Fig. 6) sono intervenuti gl"
+        }
+      ]
+    },
+    {
+      "name": "53+254",
+      "surfaces": [
+        "km 53+254"
+      ],
+      "category": "kilometre post",
+      "relation": "route_point",
+      "relation_detail": "HABD detector position",
+      "confidence": 0.9,
+      "mentions": [
+        {
+          "surface": "km 53+254",
+          "char_start": 50631,
+          "char_end": 50640,
+          "heading": "4.2.3. Analisi riguardanti le osservazioni aggiuntive",
+          "page": 66,
+          "evidence": ", all'avanzare lungo la linea, rivela temperature misurate dagli apparati RTB di terra rispettivamente di -  46°C (RTB km 53+254), -  44 °C (RTB km 85+538), -  59 °C (RTB km 121+318), -  64 °C (RTB km 148+300), -  68 °C (RTB km175+679), -  69°"
+        },
+        {
+          "surface": "53+254",
+          "char_start": 50634,
+          "char_end": 50640,
+          "heading": "4.2.3. Analisi riguardanti le osservazioni aggiuntive",
+          "page": 66,
+          "evidence": "ll'avanzare lungo la linea, rivela temperature misurate dagli apparati RTB di terra rispettivamente di -  46°C (RTB km 53+254), -  44 °C (RTB km 85+538), -  59 °C (RTB km 121+318), -  64 °C (RTB km 148+300), -  68 °C (RTB km175+679), -  69°"
+        }
+      ]
+    },
+    {
+      "name": "85+538",
+      "surfaces": [
+        "km 85+538"
+      ],
+      "category": "kilometre post",
+      "relation": "route_point",
+      "relation_detail": "HABD detector position",
+      "confidence": 0.9,
+      "mentions": [
+        {
+          "surface": "km 85+538",
+          "char_start": 50658,
+          "char_end": 50667,
+          "heading": "4.2.3. Analisi riguardanti le osservazioni aggiuntive",
+          "page": 66,
+          "evidence": "ea, rivela temperature misurate dagli apparati RTB di terra rispettivamente di -  46°C (RTB km 53+254), -  44 °C (RTB km 85+538), -  59 °C (RTB km 121+318), -  64 °C (RTB km 148+300), -  68 °C (RTB km175+679), -  69°C (RTB km 202+707), -  19"
+        },
+        {
+          "surface": "85+538",
+          "char_start": 50661,
+          "char_end": 50667,
+          "heading": "4.2.3. Analisi riguardanti le osservazioni aggiuntive",
+          "page": 66,
+          "evidence": "rivela temperature misurate dagli apparati RTB di terra rispettivamente di -  46°C (RTB km 53+254), -  44 °C (RTB km 85+538), -  59 °C (RTB km 121+318), -  64 °C (RTB km 148+300), -  68 °C (RTB km175+679), -  69°C (RTB km 202+707), -  19"
+        }
+      ]
+    },
+    {
+      "name": "121+318",
+      "surfaces": [
+        "km 121+318"
+      ],
+      "category": "kilometre post",
+      "relation": "route_point",
+      "relation_detail": "HABD detector position",
+      "confidence": 0.9,
+      "mentions": [
+        {
+          "surface": "km 121+318",
+          "char_start": 50685,
+          "char_end": 50695,
+          "heading": "4.2.3. Analisi riguardanti le osservazioni aggiuntive",
+          "page": 66,
+          "evidence": "rate dagli apparati RTB di terra rispettivamente di -  46°C (RTB km 53+254), -  44 °C (RTB km 85+538), -  59 °C (RTB km 121+318), -  64 °C (RTB km 148+300), -  68 °C (RTB km175+679), -  69°C (RTB km 202+707), -  19 °C (RTB km 224+022), in sost"
+        },
+        {
+          "surface": "121+318",
+          "char_start": 50688,
+          "char_end": 50695,
+          "heading": "4.2.3. Analisi riguardanti le osservazioni aggiuntive",
+          "page": 66,
+          "evidence": "e dagli apparati RTB di terra rispettivamente di -  46°C (RTB km 53+254), -  44 °C (RTB km 85+538), -  59 °C (RTB km 121+318), -  64 °C (RTB km 148+300), -  68 °C (RTB km175+679), -  69°C (RTB km 202+707), -  19 °C (RTB km 224+022), in sost"
+        }
+      ]
+    },
+    {
+      "name": "148+300",
+      "surfaces": [
+        "km 148+300"
+      ],
+      "category": "kilometre post",
+      "relation": "route_point",
+      "relation_detail": "HABD detector position",
+      "confidence": 0.9,
+      "mentions": [
+        {
+          "surface": "km 148+300",
+          "char_start": 50713,
+          "char_end": 50723,
+          "heading": "4.2.3. Analisi riguardanti le osservazioni aggiuntive",
+          "page": 66,
+          "evidence": "erra rispettivamente di -  46°C (RTB km 53+254), -  44 °C (RTB km 85+538), -  59 °C (RTB km 121+318), -  64 °C (RTB km 148+300), -  68 °C (RTB km175+679), -  69°C (RTB km 202+707), -  19 °C (RTB km 224+022), in sostituzione del valore 125 °C e"
+        },
+        {
+          "surface": "148+300",
+          "char_start": 50716,
+          "char_end": 50723,
+          "heading": "4.2.3. Analisi riguardanti le osservazioni aggiuntive",
+          "page": 66,
+          "evidence": "a rispettivamente di -  46°C (RTB km 53+254), -  44 °C (RTB km 85+538), -  59 °C (RTB km 121+318), -  64 °C (RTB km 148+300), -  68 °C (RTB km175+679), -  69°C (RTB km 202+707), -  19 °C (RTB km 224+022), in sostituzione del valore 125 °C e"
+        }
+      ]
+    },
+    {
+      "name": "175+679",
+      "surfaces": [
+        "km175+679"
+      ],
+      "category": "kilometre post",
+      "relation": "route_point",
+      "relation_detail": "HABD detector position",
+      "confidence": 0.9,
+      "mentions": [
+        {
+          "surface": "km175+679",
+          "char_start": 50741,
+          "char_end": 50750,
+          "heading": "4.2.3. Analisi riguardanti le osservazioni aggiuntive",
+          "page": 66,
+          "evidence": "46°C (RTB km 53+254), -  44 °C (RTB km 85+538), -  59 °C (RTB km 121+318), -  64 °C (RTB km 148+300), -  68 °C (RTB km175+679), -  69°C (RTB km 202+707), -  19 °C (RTB km 224+022), in sostituzione del valore 125 °C effettivamente rilevato. L'u"
+        }
+      ]
+    },
+    {
+      "name": "202+707",
+      "surfaces": [
+        "km 202+707"
+      ],
+      "category": "kilometre post",
+      "relation": "route_point",
+      "relation_detail": "HABD detector position",
+      "confidence": 0.9,
+      "mentions": [
+        {
+          "surface": "km 202+707",
+          "char_start": 50767,
+          "char_end": 50777,
+          "heading": "4.2.3. Analisi riguardanti le osservazioni aggiuntive",
+          "page": 66,
+          "evidence": "44 °C (RTB km 85+538), -  59 °C (RTB km 121+318), -  64 °C (RTB km 148+300), -  68 °C (RTB km175+679), -  69°C (RTB km 202+707), -  19 °C (RTB km 224+022), in sostituzione del valore 125 °C effettivamente rilevato. L'ultima misurazione risulta i"
+        },
+        {
+          "surface": "202+707",
+          "char_start": 50770,
+          "char_end": 50777,
+          "heading": "4.2.3. Analisi riguardanti le osservazioni aggiuntive",
+          "page": 66,
+          "evidence": "°C (RTB km 85+538), -  59 °C (RTB km 121+318), -  64 °C (RTB km 148+300), -  68 °C (RTB km175+679), -  69°C (RTB km 202+707), -  19 °C (RTB km 224+022), in sostituzione del valore 125 °C effettivamente rilevato. L'ultima misurazione risulta i"
+        }
+      ]
+    },
+    {
+      "name": "224+022",
+      "surfaces": [
+        "km 224+022"
+      ],
+      "category": "kilometre post",
+      "relation": "route_point",
+      "relation_detail": "HABD detector position",
+      "confidence": 0.9,
+      "mentions": [
+        {
+          "surface": "km 224+022",
+          "char_start": 36765,
+          "char_end": 36775,
+          "heading": "3.4.2. Infrastruttura",
+          "page": 57,
+          "evidence": "ituzione sonda temperatura' appartenente all'apparato di misura della temperatura delle boccole dell'RTB posizionato al km 224+022 delle Linea 'DD AV Roma-Firenze'. ## 3.4.4. Materiale rotabile, registrazione da parte di apparecchi automatici di reg"
+        },
+        {
+          "surface": "224+022",
+          "char_start": 36768,
+          "char_end": 36775,
+          "heading": "3.4.2. Infrastruttura",
+          "page": 57,
+          "evidence": "zione sonda temperatura' appartenente all'apparato di misura della temperatura delle boccole dell'RTB posizionato al km 224+022 delle Linea 'DD AV Roma-Firenze'. ## 3.4.4. Materiale rotabile, registrazione da parte di apparecchi automatici di reg"
+        },
+        {
+          "surface": "km 224+022",
+          "char_start": 49278,
+          "char_end": 49288,
+          "heading": "4.2.3. Analisi riguardanti le osservazioni aggiuntive",
+          "page": 65,
+          "evidence": "to possibile allora tracciare l'evoluzione del comportamento operativo del dispositivo RTB, collocato sulla progressiva km 224+022 in località 'PC Renacci', ultimo apparato di misura termica delle boccole, precedente la Stazione 'Firenze C"
+        },
+        {
+          "surface": "224+022",
+          "char_start": 49281,
+          "char_end": 49288,
+          "heading": "4.2.3. Analisi riguardanti le osservazioni aggiuntive",
+          "page": 65,
+          "evidence": "possibile allora tracciare l'evoluzione del comportamento operativo del dispositivo RTB, collocato sulla progressiva km 224+022 in località 'PC Renacci', ultimo apparato di misura termica delle boccole, precedente la Stazione 'Firenze C"
+        },
+        {
+          "surface": "km 224+022",
+          "char_start": 50795,
+          "char_end": 50805,
+          "heading": "4.2.3. Analisi riguardanti le osservazioni aggiuntive",
+          "page": 66,
+          "evidence": "9 °C (RTB km 121+318), -  64 °C (RTB km 148+300), -  68 °C (RTB km175+679), -  69°C (RTB km 202+707), -  19 °C (RTB km 224+022), in sostituzione del valore 125 °C effettivamente rilevato. L'ultima misurazione risulta in evidente controtendenza co"
+        },
+        {
+          "surface": "224+022",
+          "char_start": 50798,
+          "char_end": 50805,
+          "heading": "4.2.3. Analisi riguardanti le osservazioni aggiuntive",
+          "page": 66,
+          "evidence": "C (RTB km 121+318), -  64 °C (RTB km 148+300), -  68 °C (RTB km175+679), -  69°C (RTB km 202+707), -  19 °C (RTB km 224+022), in sostituzione del valore 125 °C effettivamente rilevato. L'ultima misurazione risulta in evidente controtendenza co"
+        },
+        {
+          "surface": "km 224+022",
+          "char_start": 51646,
+          "char_end": 51656,
+          "heading": "4.2.3. Analisi riguardanti le osservazioni aggiuntive",
+          "page": 67,
+          "evidence": "cola. Fig. 24 - Misure di temperatura delle boccole relative ai treni in transito in corrispondenza del dispositivo RTB km 224+022 il giorno 09 novembre 2017: temperatura per assile (boccola destra, diagramma a sinistra e boccola sinistra, diagramma"
+        },
+        {
+          "surface": "224+022",
+          "char_start": 51649,
+          "char_end": 51656,
+          "heading": "4.2.3. Analisi riguardanti le osservazioni aggiuntive",
+          "page": 67,
+          "evidence": "a. Fig. 24 - Misure di temperatura delle boccole relative ai treni in transito in corrispondenza del dispositivo RTB km 224+022 il giorno 09 novembre 2017: temperatura per assile (boccola destra, diagramma a sinistra e boccola sinistra, diagramma"
+        },
+        {
+          "surface": "km 224+022",
+          "char_start": 52189,
+          "char_end": 52199,
+          "heading": "4.2.3. Analisi riguardanti le osservazioni aggiuntive",
+          "page": 68,
+          "evidence": "17; si noti che per l'assile n. 23 non è presente nel diagramma la misura di temperatura di 125°C rilevata dall'RTB del km 224+022 e modificata in 19°C dal sistema interno di elaborazione e gestione; in evidenza con colore giallo i dati di temperatur"
+        },
+        {
+          "surface": "224+022",
+          "char_start": 52192,
+          "char_end": 52199,
+          "heading": "4.2.3. Analisi riguardanti le osservazioni aggiuntive",
+          "page": 68,
+          "evidence": "si noti che per l'assile n. 23 non è presente nel diagramma la misura di temperatura di 125°C rilevata dall'RTB del km 224+022 e modificata in 19°C dal sistema interno di elaborazione e gestione; in evidenza con colore giallo i dati di temperatur"
+        },
+        {
+          "surface": "km 224+022",
+          "char_start": 52617,
+          "char_end": 52627,
+          "heading": "4.2.3. Analisi riguardanti le osservazioni aggiuntive",
+          "page": 69,
+          "evidence": "e dei dati termici (Fig. 26), relativi al dispositivo RTB allocato lungo la linea 'AV DD Roma-Firenze' alla progressiva km 224+022. Dalla analisi della registrazione emerge una misura di 125 °C sulla boccola destra dell'assile n. 23 del treno ES8510."
+        },
+        {
+          "surface": "224+022",
+          "char_start": 52620,
+          "char_end": 52627,
+          "heading": "4.2.3. Analisi riguardanti le osservazioni aggiuntive",
+          "page": 69,
+          "evidence": "ei dati termici (Fig. 26), relativi al dispositivo RTB allocato lungo la linea 'AV DD Roma-Firenze' alla progressiva km 224+022. Dalla analisi della registrazione emerge una misura di 125 °C sulla boccola destra dell'assile n. 23 del treno ES8510."
+        }
+      ]
+    }
+  ]
+}

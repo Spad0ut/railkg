@@ -1,0 +1,66 @@
+{
+  "doc_id": "DK-10449",
+  "model_version": "gemini-3.7-flash",
+  "entities": [
+    {
+      "name": "Odense",
+      "surfaces": [
+        "Odense"
+      ],
+      "category": "station",
+      "relation": "section_endpoint",
+      "relation_detail": "endpoint of line section where wheel failure occurred",
+      "confidence": 1.0,
+      "mentions": [
+        {
+          "surface": "Odense",
+          "char_start": 79,
+          "char_end": 85,
+          "heading": "",
+          "page": 1,
+          "evidence": "## Date 02-09-2025 2023-457, broken wheel on passenger train between Odense and Nyborg on 09-09-2023 Translation of Resume, Conclusions and Recommendations into English ## 1. Summary A wheel con"
+        }
+      ]
+    },
+    {
+      "name": "Nyborg",
+      "surfaces": [
+        "Nyborg"
+      ],
+      "category": "station",
+      "relation": "section_endpoint",
+      "relation_detail": "endpoint of line section where wheel failure occurred",
+      "confidence": 1.0,
+      "mentions": [
+        {
+          "surface": "Nyborg",
+          "char_start": 90,
+          "char_end": 96,
+          "heading": "",
+          "page": 1,
+          "evidence": "## Date 02-09-2025 2023-457, broken wheel on passenger train between Odense and Nyborg on 09-09-2023 Translation of Resume, Conclusions and Recommendations into English ## 1. Summary A wheel containing a m"
+        }
+      ]
+    },
+    {
+      "name": "East Funen",
+      "surfaces": [
+        "East Funen"
+      ],
+      "category": "settlement",
+      "relation": "site",
+      "relation_detail": "area where wheel rim detached",
+      "confidence": 0.9,
+      "mentions": [
+        {
+          "surface": "East Funen",
+          "char_start": 851,
+          "char_end": 861,
+          "heading": "1. Summary",
+          "page": 1,
+          "evidence": "r reprofiling could be carried out, a crack had grown so large that part of the wheel rim/tread detached at 170 km/h on East Funen. Regular visual inspections and ring tests had not revealed the crack before it developed into a wheel failure. At this"
+        }
+      ]
+    }
+  ]
+}

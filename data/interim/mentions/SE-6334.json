@@ -1,0 +1,627 @@
+{
+  "doc_id": "SE-6334",
+  "model_version": "gemini-3.7-flash",
+  "entities": [
+    {
+      "name": "Sundsvall C",
+      "surfaces": [
+        "Sundsvalls central",
+        "Sundsvall Central Station",
+        "Sundsvall C",
+        "Sundsvall central"
+      ],
+      "category": "station",
+      "relation": "site",
+      "relation_detail": "accident station",
+      "confidence": 1.0,
+      "mentions": [
+        {
+          "surface": "Sundsvalls central",
+          "char_start": 77,
+          "char_end": 95,
+          "heading": "1. SAMMANFATTNING",
+          "page": 4,
+          "evidence": "## 1. SAMMANFATTNING Morgonen den 5 augusti 2020 inträffade en dödsolycka på Sundsvalls central. Olyckan inträffade under en växlingsrörelse med backande godsvagnar in till en kombiterminal. Signalgivaren som fär"
+        },
+        {
+          "surface": "Sundsvall Central Station",
+          "char_start": 1093,
+          "char_end": 1118,
+          "heading": "SUMMARY IN ENGLISH",
+          "page": 5,
+          "evidence": "ansen och falla av framför vagnen. ## SUMMARY IN ENGLISH On the morning of 5 August 2020, a fatal accident occurred at Sundsvall Central Station. The accident occurred during a shunting operation with reversing freight wagons into a freight terminal. The shunter t"
+        },
+        {
+          "surface": "Sundsvall C",
+          "char_start": 2210,
+          "char_end": 2221,
+          "heading": "a) Händelsen och bakgrundsinformation",
+          "page": 9,
+          "evidence": "ndelse:, 1 = Personolycka med rullande materiel i rörelse. Tidpunkt:, 1 = Den 5 augusti 2020 klockan 05.52. Plats:, 1 = Sundsvall C, Västernorrlands län Spår 30, sidospår på kombiterminalen. Trafikverksamhet:, 1 = Växling. Andra trafikverksamheter ell"
+        },
+        {
+          "surface": "Sundsvall C",
+          "char_start": 4249,
+          "char_end": 4261,
+          "heading": "Händelseförloppet",
+          "page": 10,
+          "evidence": "lingsrörelsen ute på bangården. Parallellt med signalgivarens arbetsuppgifter ankom föraren med tåg 42180 till Sundsvall C kl. 05.26. Efter ankomst ringde föraren upp Trafikverkets fjärrtågklarerare i Ånge med önskemål om att f"
+        },
+        {
+          "surface": "Sundsvall central",
+          "char_start": 5671,
+          "char_end": 5688,
+          "heading": "Händelseförloppet",
+          "page": 10,
+          "evidence": "för växlingsrörelser. 6 För svenska järnvägsfordon benämns vanligen ändarna A respektive B. Figur 1. Satellitbild över Sundsvall central med kombiterminalen markerad med gul streckad ram i den nedre delen av spårområdet. Vagnarna backades in i den gula pil"
+        },
+        {
+          "surface": "Sundsvall C",
+          "char_start": 6166,
+          "char_end": 6177,
+          "heading": "Händelseförloppet",
+          "page": 11,
+          "evidence": "utrustning visar att växlingen backades i upp till 21-22 km/tim. Ett vittne befann sig på resandeplattformen vid Sundsvall C i väntan på att kliva på ett tåg med avgångstid kl. 06.05. Vittnet observerade växlingen backa mot kombitermi"
+        },
+        {
+          "surface": "Sundsvall C",
+          "char_start": 8084,
+          "char_end": 8095,
+          "heading": "Händelseförloppet",
+          "page": 12,
+          "evidence": "d nya vagnar. Föraren och signalgivaren hade regelbundet arbetat tillsammans. Genom sin erfarenhet och lokalkännedom på Sundsvall C hade föraren noterat punkter utmed spåret, exempelvis numrerade kontaktledningsstolpar, där loket befann sig i fö"
+        },
+        {
+          "surface": "Sundsvall C",
+          "char_start": 13320,
+          "char_end": 13331,
+          "heading": "Organisation och roller",
+          "page": 16,
+          "evidence": "Sundsvalls kommun var kombiterminalens ägare. - Trafikverket var infrastrukturförvaltare och utförde trafikledningen av Sundsvall C. - CFL var järnvägsföretag med ansvar för växlingen. - Sandahls var kombiterminalens operatör och signalgivarens arbets"
+        },
+        {
+          "surface": "Sundsvall C",
+          "char_start": 14577,
+          "char_end": 14588,
+          "heading": "Driftplatsen Sundsvall C och kombiterminalen",
+          "page": 22,
+          "evidence": "rukturförvaltare, järnvägsföretag 10 , järnvägsfordon 11 , ECM, utbildningsanordnare och examinatorer. ## Driftplatsen Sundsvall C och kombiterminalen Sundsvall C driftplats är en del av Trafikverkets infrastruktur. På driftplatsen tillämpas trafiksy"
+        },
+        {
+          "surface": "Sundsvall C",
+          "char_start": 14609,
+          "char_end": 14620,
+          "heading": "Driftplatsen Sundsvall C och kombiterminalen",
+          "page": 22,
+          "evidence": "g 10 , järnvägsfordon 11 , ECM, utbildningsanordnare och examinatorer. ## Driftplatsen Sundsvall C och kombiterminalen Sundsvall C driftplats är en del av Trafikverkets infrastruktur. På driftplatsen tillämpas trafiksystem H. Detta innebär att hinder"
+        },
+        {
+          "surface": "Sundsvall C",
+          "char_start": 15003,
+          "char_end": 15014,
+          "heading": "Driftplatsen Sundsvall C och kombiterminalen",
+          "page": 22,
+          "evidence": "en i Ånge. Signalställverket är ett reläställverk av modell 65. Kombiterminalens spår är ej signalreglerade sidospår på Sundsvall C vilket innebär att de inte övervakas av signalställverket. Kombiterminalens två spår, 30 och 31, är parallella, 350 met"
+        },
+        {
+          "surface": "Sundsvall C",
+          "char_start": 24825,
+          "char_end": 24836,
+          "heading": "Trafikstyrning och signalering",
+          "page": 41,
+          "evidence": "av detta slag tar 15 minuter att genomföra. Under tiden som en växlingsrörelse pågår blockeras tågtrafiken söderut från Sundsvall C. Föraren och andra signalgivare har beskrivit vikten av att utföra växlingsrörelsen effektivt. Det har int"
+        }
+      ]
+    },
+    {
+      "name": "Sundsvalls kombiterminal",
+      "surfaces": [
+        "kombiterminal",
+        "kombiterminalen",
+        "freight terminal",
+        "Sundsvalls kombiterminal",
+        "terminalen"
+      ],
+      "category": "freight terminal",
+      "relation": "site",
+      "relation_detail": "accident freight terminal",
+      "confidence": 1.0,
+      "mentions": [
+        {
+          "surface": "kombiterminal",
+          "char_start": 176,
+          "char_end": 189,
+          "heading": "1. SAMMANFATTNING",
+          "page": 4,
+          "evidence": "ade en dödsolycka på Sundsvalls central. Olyckan inträffade under en växlingsrörelse med backande godsvagnar in till en kombiterminal. Signalgivaren som färdades på det första fordonet i rörelseriktningen föll av, blev överkörd och omkom av ska"
+        },
+        {
+          "surface": "freight terminal",
+          "char_start": 1207,
+          "char_end": 1223,
+          "heading": "SUMMARY IN ENGLISH",
+          "page": 5,
+          "evidence": "ed at Sundsvall Central Station. The accident occurred during a shunting operation with reversing freight wagons into a freight terminal. The shunter that was standing on the first vehicle in the direction of travel fell off, was run over and sustained fat"
+        },
+        {
+          "surface": "kombiterminalen",
+          "char_start": 2264,
+          "char_end": 2279,
+          "heading": "a) Händelsen och bakgrundsinformation",
+          "page": 9,
+          "evidence": "lse. Tidpunkt:, 1 = Den 5 augusti 2020 klockan 05.52. Plats:, 1 = Sundsvall C, Västernorrlands län Spår 30, sidospår på kombiterminalen. Trafikverksamhet:, 1 = Växling. Andra trafikverksamheter eller aktiviteter:, 1 = Nej. Infrastrukturförvaltare:, 1 = Tr"
+        },
+        {
+          "surface": "kombiterminalen",
+          "char_start": 2468,
+          "char_end": 2483,
+          "heading": "a) Händelsen och bakgrundsinformation",
+          "page": 9,
+          "evidence": "viteter:, 1 = Nej. Infrastrukturförvaltare:, 1 = Trafikverket. Järnvägsföretag:, 1 = CFL cargo Sverige AB. Operatör vid kombiterminalen:, 1 = Sandahls Goods & Parcel AB. Fordonsägare:, 1 = Real Rail Sweden AB. Direkt berörda fordon:, 1 = Sdgms 832 33 74 4"
+        },
+        {
+          "surface": "kombiterminalen",
+          "char_start": 3101,
+          "char_end": 3116,
+          "heading": "Händelseförloppet",
+          "page": 10,
+          "evidence": "på järnvägsinfrastruktur:, 1 = Nej. Andra skador:, 1 = Nej ## Händelseförloppet Signalgivaren började sin arbetsdag på kombiterminalen kl. 05.00 den 5 augusti 2020. En av de första arbetsuppgifterna för signalgivaren var att växla de ankommande järnv"
+        },
+        {
+          "surface": "kombiterminalen",
+          "char_start": 3276,
+          "char_end": 3291,
+          "heading": "Händelseförloppet",
+          "page": 10,
+          "evidence": "första arbetsuppgifterna för signalgivaren var att växla de ankommande järnvägsvagnarna från tåg 42180 in till kombiterminalen. Vagnarna kom från andra kombiterminaler i Jönköping och Göteborg. Efter växlingen skulle signalgivaren ha synat"
+        },
+        {
+          "surface": "kombiterminalen",
+          "char_start": 4637,
+          "char_end": 4652,
+          "heading": "Händelseförloppet",
+          "page": 10,
+          "evidence": "tad drog föraren som brukligt vagnarna till ett utdragsspår för att därefter med signalgivarens hjälp backa in dem till kombiterminalen. För att kommunicera med föraren under växlingen använde signalgivaren hörselkåpor med trådlös anslutning"
+        },
+        {
+          "surface": "kombiterminalen",
+          "char_start": 5024,
+          "char_end": 5039,
+          "heading": "Händelseförloppet",
+          "page": 10,
+          "evidence": "relseriktningen. Klockan 05.49 ställde Trafikverkets tågklarerare växlingsväg från växlingsdvärgsignal 5 130 till kombiterminalen. Signalgivaren klev upp på första vagnen i rörelseriktningen och meddelade föraren att denne kunde börja backa. Den för"
+        },
+        {
+          "surface": "kombiterminalen",
+          "char_start": 5693,
+          "char_end": 5708,
+          "heading": "Händelseförloppet",
+          "page": 10,
+          "evidence": "6 För svenska järnvägsfordon benämns vanligen ändarna A respektive B. Figur 1. Satellitbild över Sundsvall central med kombiterminalen markerad med gul streckad ram i den nedre delen av spårområdet. Vagnarna backades in i den gula pilens riktning. Olycka"
+        },
+        {
+          "surface": "kombiterminalen",
+          "char_start": 6287,
+          "char_end": 6302,
+          "heading": "Händelseförloppet",
+          "page": 11,
+          "evidence": "undsvall C i väntan på att kliva på ett tåg med avgångstid kl. 06.05. Vittnet observerade växlingen backa mot kombiterminalen med signalgivaren stående på vänster sida i rörelseriktningen. Vittnet har beskrivit att signalgivaren stod med föttern"
+        },
+        {
+          "surface": "kombiterminalen",
+          "char_start": 6877,
+          "char_end": 6892,
+          "heading": "Händelseförloppet",
+          "page": 11,
+          "evidence": "gifterna möjlig position för signalgivaren. Avståndet från vittnets position till vagnarnas förflyttning mot kombiterminalen var från 250 meter till ungefär 100 meter mot platsen för olyckan. Figur 2. Bild som visar var vittnet såg signalgiva"
+        },
+        {
+          "surface": "Sundsvalls kombiterminal",
+          "char_start": 7902,
+          "char_end": 7927,
+          "heading": "Händelseförloppet",
+          "page": 12,
+          "evidence": "om om den aktuella växlingen. Under sommaren hade han arbetat för CFL, ofta med samma arbetspass med vagnar från Sundsvalls kombiterminal till Avesta Krylbo och tillbaka med nya vagnar. Föraren och signalgivaren hade regelbundet arbetat tillsammans. Genom"
+        },
+        {
+          "surface": "kombiterminal",
+          "char_start": 7914,
+          "char_end": 7927,
+          "heading": "Händelseförloppet",
+          "page": 12,
+          "evidence": "aktuella växlingen. Under sommaren hade han arbetat för CFL, ofta med samma arbetspass med vagnar från Sundsvalls kombiterminal till Avesta Krylbo och tillbaka med nya vagnar. Föraren och signalgivaren hade regelbundet arbetat tillsammans. Genom"
+        },
+        {
+          "surface": "kombiterminalen",
+          "char_start": 12043,
+          "char_end": 12058,
+          "heading": "Händelseförloppet",
+          "page": 15,
+          "evidence": "p signalgivaren sex gånger utan resultat. Parallellt med att försöka nå signalgivaren ringde föraren olika kontakter på kombiterminalen samt informerade fjärrtågklareraren om den förlorade kontakten med signalgivaren. Strax före kl. 06 fick föraren"
+        },
+        {
+          "surface": "terminalen",
+          "char_start": 12577,
+          "char_end": 12587,
+          "heading": "Händelseförloppet",
+          "page": 15,
+          "evidence": "112. Arbetsledaren kontaktade vidare platschefen som vid tidpunkten också befann sig i hemmet. När alla hade samlats på terminalen initierade platschefen företagets beredskapsplan för olycka vilket bland annat innebar att jourhavande präst k"
+        },
+        {
+          "surface": "Sundsvalls kombiterminal",
+          "char_start": 13113,
+          "char_end": 13137,
+          "heading": "Organisation och roller",
+          "page": 16,
+          "evidence": "i det fall föraren hade varit för chockad för att själv gå över bangården. ## Organisation och roller Verksamheten vid Sundsvalls kombiterminal utfördes av olika företag och myndigheter, se även figur 8. - Sundsvalls kommun var kombiterminalens ägare. - Trafikver"
+        },
+        {
+          "surface": "kombiterminal",
+          "char_start": 13124,
+          "char_end": 13137,
+          "heading": "Organisation och roller",
+          "page": 16,
+          "evidence": "föraren hade varit för chockad för att själv gå över bangården. ## Organisation och roller Verksamheten vid Sundsvalls kombiterminal utfördes av olika företag och myndigheter, se även figur 8. - Sundsvalls kommun var kombiterminalens ägare. - Trafikver"
+        },
+        {
+          "surface": "kombiterminalen",
+          "char_start": 14338,
+          "char_end": 14353,
+          "heading": "Organisation och roller",
+          "page": 16,
+          "evidence": "hlsbolagen Sweden AB som är verksamt inom logistik och entreprenad. Utöver organisation och roller direkt kopplade till kombiterminalen är Transportstyrelsen tillsynsmyndighet för järnväg och utfärdar tillstånd och godkännanden för infrastrukturförvaltare"
+        },
+        {
+          "surface": "kombiterminalen",
+          "char_start": 14593,
+          "char_end": 14608,
+          "heading": "Driftplatsen Sundsvall C och kombiterminalen",
+          "page": 22,
+          "evidence": ", järnvägsföretag 10 , järnvägsfordon 11 , ECM, utbildningsanordnare och examinatorer. ## Driftplatsen Sundsvall C och kombiterminalen Sundsvall C driftplats är en del av Trafikverkets infrastruktur. På driftplatsen tillämpas trafiksystem H. Detta innebä"
+        },
+        {
+          "surface": "kombiterminal",
+          "char_start": 15623,
+          "char_end": 15636,
+          "heading": "Driftplatsen Sundsvall C och kombiterminalen",
+          "page": 22,
+          "evidence": "platsbesöket den 25 september 2020. Olyckan inträffade ungefär mitt emellan fotografen och vagnarna i bakgrunden. En ny kombiterminal kommer att färdigställas år 2024 och ersätta den befintliga. Den nya terminalen byggs nära Sundsvalls hamn och får tre"
+        },
+        {
+          "surface": "terminalen",
+          "char_start": 15706,
+          "char_end": 15716,
+          "heading": "Driftplatsen Sundsvall C och kombiterminalen",
+          "page": 22,
+          "evidence": "fen och vagnarna i bakgrunden. En ny kombiterminal kommer att färdigställas år 2024 och ersätta den befintliga. Den nya terminalen byggs nära Sundsvalls hamn och får tre spår om 650 meter vardera. De längre spåren medför att hela tågsätt kan växlas i"
+        },
+        {
+          "surface": "terminalen",
+          "char_start": 16448,
+          "char_end": 16458,
+          "heading": "Manöverlogg för signalställverket",
+          "page": 23,
+          "evidence": "visar en bild ur signalställverkets logg över den lagda växlingsvägen i gult från dvärgsignal 130 till terminalen. De blå pilarna är tillförda av SHK för att visa växlingens rörelseriktning. Klockan 05.49 lades växlings"
+        },
+        {
+          "surface": "kombiterminalen",
+          "char_start": 16613,
+          "char_end": 16628,
+          "heading": "Manöverlogg för signalställverket",
+          "page": 23,
+          "evidence": "av SHK för att visa växlingens rörelseriktning. Klockan 05.49 lades växlingsväg från dvärgsignal 130 till kombiterminalen. Klockan 05.50.13 började växlingen att backa. Vidare passerades växlingsdvärgsignal 136 kl. 05.51.05 samt en pu"
+        },
+        {
+          "surface": "kombiterminalen",
+          "char_start": 19800,
+          "char_end": 19815,
+          "heading": "Dokumentation av växling till kombiterminalen",
+          "page": 27,
+          "evidence": "undsvall%22;geo, © Lantmäteriet Dnr R61749 190001. Markeringarna är tillförda av SHK. ## Dokumentation av växling till kombiterminalen Vid platsbesöket i Sundsvall den 25 och 26 september 2020 följde SHK med två växlingsrörelser till kombiterminalen,"
+        },
+        {
+          "surface": "kombiterminalen",
+          "char_start": 19919,
+          "char_end": 19934,
+          "heading": "Dokumentation av växling till kombiterminalen",
+          "page": 27,
+          "evidence": "kombiterminalen Vid platsbesöket i Sundsvall den 25 och 26 september 2020 följde SHK med två växlingsrörelser till kombiterminalen, på första eller andra vagnen i rörelseriktningen. Växlingarna dokumenterades med kameror på första vagnen och i fö"
+        },
+        {
+          "surface": "kombiterminalen",
+          "char_start": 20108,
+          "char_end": 20123,
+          "heading": "Dokumentation av växling till kombiterminalen",
+          "page": 27,
+          "evidence": ". Växlingarna dokumenterades med kameror på första vagnen och i förarhytten som referens för respektive rörelse in till kombiterminalen. SHK monterade också mätutrustning i form av en accelerometer 17 på första fordonet i rörelseriktningen under inväxlin"
+        },
+        {
+          "surface": "kombiterminalen",
+          "char_start": 21121,
+          "char_end": 21136,
+          "heading": "Dokumentation av växling till kombiterminalen",
+          "page": 27,
+          "evidence": "4I, tillverkad av PCE Instruments. Figur 18 visar grafiskt en inbromsning under 7 sekunder vid växling av vagnarna till kombiterminalen den 25 september 2020. Figur 19 visar grafiskt en inbromsning under 11-12 sekunder vid växling av vagnarna"
+        },
+        {
+          "surface": "kombiterminalen",
+          "char_start": 21262,
+          "char_end": 21277,
+          "heading": "Dokumentation av växling till kombiterminalen",
+          "page": 28,
+          "evidence": "5 september 2020. Figur 19 visar grafiskt en inbromsning under 11-12 sekunder vid växling av vagnarna till kombiterminalen den 26 september 2020. I båda mätningarna steg retardationen under cirka en sekund för att sedan minska och"
+        },
+        {
+          "surface": "kombiterminalen",
+          "char_start": 25335,
+          "char_end": 25350,
+          "heading": "Trafikstyrning och signalering",
+          "page": 41,
+          "evidence": "gav därför starttillstånd för växlingen genom att lägga en växlingsväg i signalställverket från dvärgsignal 130 in till kombiterminalen. ## Signalgivaren Signalgivaren anställdes av Sandahls i december 2019. Han hade tidigare arbetat med bland"
+        },
+        {
+          "surface": "kombiterminalen",
+          "char_start": 26514,
+          "char_end": 26529,
+          "heading": "Signalgivaren",
+          "page": 45,
+          "evidence": "are men i högre grad för tillsyningsmän med det övergripande ansvaret för växlingsrörelser (under växling till och från kombiterminalen var föraren tillsyningsman). Det fanns inga teoretiska moment om vagntypen Sdgms 832 i utbildningen, exempelvis"
+        },
+        {
+          "surface": "kombiterminalen",
+          "char_start": 26762,
+          "char_end": 26777,
+          "heading": "Signalgivaren",
+          "page": 45,
+          "evidence": "mpelvis utformning av fotsteg och åkplattform. Praktiska moment instruerades på stillastående Sdgms 832 -vagnar inne på kombiterminalen. Efter examinationen den 17 mars 2020 genomförde signalgivaren ett antal växlingar med och under överseende av kollegor"
+        },
+        {
+          "surface": "Sundsvalls kombiterminal",
+          "char_start": 29986,
+          "char_end": 30010,
+          "heading": "a) Roller och ansvarsområden",
+          "page": 55,
+          "evidence": "personsäkerheten vid växling på både lokal och övergripande nivå. ## a) Roller och ansvarsområden Växlingsarbetet vid Sundsvalls kombiterminal byggde på ett samarbete mellan flera olika parter. Real Rail planerade trafiken och avtalade med CFL att köra tåg och u"
+        },
+        {
+          "surface": "kombiterminal",
+          "char_start": 29997,
+          "char_end": 30010,
+          "heading": "a) Roller och ansvarsområden",
+          "page": 55,
+          "evidence": "rheten vid växling på både lokal och övergripande nivå. ## a) Roller och ansvarsområden Växlingsarbetet vid Sundsvalls kombiterminal byggde på ett samarbete mellan flera olika parter. Real Rail planerade trafiken och avtalade med CFL att köra tåg och u"
+        },
+        {
+          "surface": "Sundsvalls kombiterminal",
+          "char_start": 30149,
+          "char_end": 30173,
+          "heading": "a) Roller och ansvarsområden",
+          "page": 55,
+          "evidence": "rbete mellan flera olika parter. Real Rail planerade trafiken och avtalade med CFL att köra tåg och utföra växling till Sundsvalls kombiterminal där Sandahls var operatör. CFL träffade ett avtal med Sandahls om att Sandahls skulle tillhandahålla signa"
+        },
+        {
+          "surface": "kombiterminal",
+          "char_start": 30160,
+          "char_end": 30173,
+          "heading": "a) Roller och ansvarsområden",
+          "page": 55,
+          "evidence": "n flera olika parter. Real Rail planerade trafiken och avtalade med CFL att köra tåg och utföra växling till Sundsvalls kombiterminal där Sandahls var operatör. CFL träffade ett avtal med Sandahls om att Sandahls skulle tillhandahålla signa"
+        }
+      ]
+    },
+    {
+      "name": "spår 30",
+      "surfaces": [
+        "Spår 30",
+        "spår 30"
+      ],
+      "category": "track",
+      "relation": "site",
+      "relation_detail": "track where accident occurred",
+      "confidence": 1.0,
+      "mentions": [
+        {
+          "surface": "Spår 30",
+          "char_start": 2243,
+          "char_end": 2250,
+          "heading": "a) Händelsen och bakgrundsinformation",
+          "page": 9,
+          "evidence": "lande materiel i rörelse. Tidpunkt:, 1 = Den 5 augusti 2020 klockan 05.52. Plats:, 1 = Sundsvall C, Västernorrlands län Spår 30, sidospår på kombiterminalen. Trafikverksamhet:, 1 = Växling. Andra trafikverksamheter eller aktiviteter:, 1 = Nej. Inf"
+        },
+        {
+          "surface": "spår 30",
+          "char_start": 9527,
+          "char_end": 9534,
+          "heading": "Händelseförloppet",
+          "page": 13,
+          "evidence": "lingsrörelsen bromsade in mot den punkt där signalgivarna normalt brukade stiga av, vid en markering i asfalten mitt på spår 30. Vittnet på resandeplattformen hade iakttagit signalgivaren men just före olyckan öppnades dörrarna till tåget och han"
+        },
+        {
+          "surface": "Spår 30",
+          "char_start": 15291,
+          "char_end": 15298,
+          "heading": "Driftplatsen Sundsvall C och kombiterminalen",
+          "page": 22,
+          "evidence": "pbock. Kontaktledningen slutar så att ett elektriskt lok kan köra in och ställa upp vagnar ytterst på båda spåren. Spår 30, närmast arbetsytan för truckar och lastbilar, har gaturäler och asfalt i nivå med rälernas överkant, se figur 11. Figu"
+        },
+        {
+          "surface": "spår 30",
+          "char_start": 15434,
+          "char_end": 15441,
+          "heading": "Driftplatsen Sundsvall C och kombiterminalen",
+          "page": 22,
+          "evidence": "ytan för truckar och lastbilar, har gaturäler och asfalt i nivå med rälernas överkant, se figur 11. Figur 11. Foto över spår 30 i riktning ut från kombiterminalens område, taget av SHK vid platsbesöket den 25 september 2020. Olyckan inträffade ung"
+        },
+        {
+          "surface": "spår 30",
+          "char_start": 18977,
+          "char_end": 18985,
+          "heading": "Kombination av logguppgifter",
+          "page": 26,
+          "evidence": "s, motsvarar 160 meter. En mätning på kartan visar att den första inbromsningen påbörjades 30 meter eller senare in på spår 30. Tio sekunders ytterligare förflyttning i mellan 22 och 17 km/tim motsvarar ungefär 50 meters förflyttning. Logg"
+        },
+        {
+          "surface": "spår 30",
+          "char_start": 24616,
+          "char_end": 24623,
+          "heading": "Trafikstyrning och signalering",
+          "page": 41,
+          "evidence": "signalering Vid växling till kombiterminalens två spår behöver vagnarna normalt delas upp. Några vagnar backas in till spår 30 och resterande vagnar dras ut och backas in till spår 31. En hel växlingsrörelse av detta slag tar 15 minuter att genom"
+        },
+        {
+          "surface": "spår 30",
+          "char_start": 33946,
+          "char_end": 33953,
+          "heading": "Växlingsrörelsens inbromsning",
+          "page": 58,
+          "evidence": "att i detalj fastställa inbromsningarnas position. Den första inbromsningen bör ha inletts ungefär 30-50 meter in på spår 30 från 21-22 km/tim ner till 10-12 km/tim. Det går sedan inte att avgöra var den andra inbromsningen till stillastående p"
+        },
+        {
+          "surface": "spår 30",
+          "char_start": 34804,
+          "char_end": 34811,
+          "heading": "Olycksförloppet",
+          "page": 59,
+          "evidence": "amlade av från vagnen. Därför har det inte gått att fastställa det exakta händelseförloppet. Olyckan inträffade inne på spår 30, relativt nära den plats där signalgivaren skulle ha klivit av och vagnarna senare kopplats isär. SHK bedömer det som m"
+        }
+      ]
+    },
+    {
+      "name": "växlingsdvärgsignal 130",
+      "surfaces": [
+        "växlingsdvärgsignal 5 130",
+        "dvärgsignal 130",
+        "växlingsdvärgsignal 130",
+        "dvärgsignal  130"
+      ],
+      "category": "signal",
+      "relation": "route_point",
+      "relation_detail": "start of shunting route",
+      "confidence": 1.0,
+      "mentions": [
+        {
+          "surface": "växlingsdvärgsignal 5 130",
+          "char_start": 4993,
+          "char_end": 5018,
+          "heading": "Händelseförloppet",
+          "page": 10,
+          "evidence": "och signalgivarens uppsikt i rörelseriktningen. Klockan 05.49 ställde Trafikverkets tågklarerare växlingsväg från växlingsdvärgsignal 5 130 till kombiterminalen. Signalgivaren klev upp på första vagnen i rörelseriktningen och meddelade föraren att denne kunde"
+        },
+        {
+          "surface": "dvärgsignal 130",
+          "char_start": 16424,
+          "char_end": 16440,
+          "heading": "Manöverlogg för signalställverket",
+          "page": 23,
+          "evidence": "en i figur 12. Figur 12 visar en bild ur signalställverkets logg över den lagda växlingsvägen i gult från dvärgsignal 130 till terminalen. De blå pilarna är tillförda av SHK för att visa växlingens rörelseriktning. Klockan 05.4"
+        },
+        {
+          "surface": "dvärgsignal  130",
+          "char_start": 16424,
+          "char_end": 16440,
+          "heading": "Manöverlogg för signalställverket",
+          "page": 23,
+          "evidence": "en i figur 12. Figur 12 visar en bild ur signalställverkets logg över den lagda växlingsvägen i gult från dvärgsignal 130 till terminalen. De blå pilarna är tillförda av SHK för att visa växlingens rörelseriktning. Klockan 05.4"
+        },
+        {
+          "surface": "dvärgsignal 130",
+          "char_start": 16589,
+          "char_end": 16605,
+          "heading": "Manöverlogg för signalställverket",
+          "page": 23,
+          "evidence": "pilarna är tillförda av SHK för att visa växlingens rörelseriktning. Klockan 05.49 lades växlingsväg från dvärgsignal 130 till kombiterminalen. Klockan 05.50.13 började växlingen att backa. Vidare passerades växlingsdvärgsignal 136"
+        },
+        {
+          "surface": "dvärgsignal  130",
+          "char_start": 16589,
+          "char_end": 16605,
+          "heading": "Manöverlogg för signalställverket",
+          "page": 23,
+          "evidence": "pilarna är tillförda av SHK för att visa växlingens rörelseriktning. Klockan 05.49 lades växlingsväg från dvärgsignal 130 till kombiterminalen. Klockan 05.50.13 började växlingen att backa. Vidare passerades växlingsdvärgsignal 136"
+        },
+        {
+          "surface": "växlingsdvärgsignal 130",
+          "char_start": 17874,
+          "char_end": 17897,
+          "heading": "Lokets logg för körsträcka",
+          "page": 26,
+          "evidence": "2.16. Vidare överensstämmer tiderna med manöverloggen för signalställverket avseende när växlingsrörelsen startade från växlingsdvärgsignal 130. Registreringarna från 18 km/tim, upp till 22 km/tim och ner till den sista registreringen 3 km/tim framgår av tabell 1"
+        },
+        {
+          "surface": "dvärgsignal 130",
+          "char_start": 25311,
+          "char_end": 25326,
+          "heading": "Trafikstyrning och signalering",
+          "page": 41,
+          "evidence": "l. 06.05. Tågklareraren gav därför starttillstånd för växlingen genom att lägga en växlingsväg i signalställverket från dvärgsignal 130 in till kombiterminalen. ## Signalgivaren Signalgivaren anställdes av Sandahls i december 2019. Han hade tidig"
+        },
+        {
+          "surface": "dvärgsignal  130",
+          "char_start": 25311,
+          "char_end": 25326,
+          "heading": "Trafikstyrning och signalering",
+          "page": 41,
+          "evidence": "l. 06.05. Tågklareraren gav därför starttillstånd för växlingen genom att lägga en växlingsväg i signalställverket från dvärgsignal 130 in till kombiterminalen. ## Signalgivaren Signalgivaren anställdes av Sandahls i december 2019. Han hade tidig"
+        }
+      ]
+    },
+    {
+      "name": "växlingsdvärgsignal 136",
+      "surfaces": [
+        "växlingsdvärgsignal 136"
+      ],
+      "category": "signal",
+      "relation": "route_point",
+      "relation_detail": "passed signal",
+      "confidence": 1.0,
+      "mentions": [
+        {
+          "surface": "växlingsdvärgsignal 136",
+          "char_start": 16701,
+          "char_end": 16724,
+          "heading": "Manöverlogg för signalställverket",
+          "page": 23,
+          "evidence": "från dvärgsignal 130 till kombiterminalen. Klockan 05.50.13 började växlingen att backa. Vidare passerades växlingsdvärgsignal 136 kl. 05.51.05 samt en punkt vid den motriktade växlingsdvärgsignalen 241, som reglerar växling ut från kombitermi"
+        }
+      ]
+    },
+    {
+      "name": "växlingsdvärgsignal 241",
+      "surfaces": [
+        "växlingsdvärgsignalen 241",
+        "växlingsdvärgsignal 241",
+        "dvärgsignalen 241"
+      ],
+      "category": "signal",
+      "relation": "route_point",
+      "relation_detail": "passed signal",
+      "confidence": 1.0,
+      "mentions": [
+        {
+          "surface": "växlingsdvärgsignalen 241",
+          "char_start": 16772,
+          "char_end": 16798,
+          "heading": "Manöverlogg för signalställverket",
+          "page": 23,
+          "evidence": "rjade växlingen att backa. Vidare passerades växlingsdvärgsignal 136 kl. 05.51.05 samt en punkt vid den motriktade växlingsdvärgsignalen 241, som reglerar växling ut från kombiterminalens område, kl. 05.51.35. ## Lokets logg för körsträcka Loket var äv"
+        },
+        {
+          "surface": "växlingsdvärgsignalen 241",
+          "char_start": 18550,
+          "char_end": 18575,
+          "heading": "Kombination av logguppgifter",
+          "page": 26,
+          "evidence": "ttning uppskattas. Hastigheten var 22 km/tim samtidigt som den första vagnen kl. 05.51.35 passerade den motriktade växlingsdvärgsignalen 241. Därefter fortsatte växlingsrörelsen i samma hastighet i minst 26 sekunder till kl. 05.52.01. Vid nästa registrering, e"
+        },
+        {
+          "surface": "dvärgsignalen 241",
+          "char_start": 19441,
+          "char_end": 19458,
+          "heading": "Kombination av logguppgifter",
+          "page": 27,
+          "evidence": "örsta vagnen stannade, se figur 17. Figur 17 visar ett utdrag från kartor på Eniro med en blå linje från den motriktade dvärgsignalen 241 till höger, en markering vid 160 m, en efter ytterligare 50 meter samt en med 70 meter fram till platsen där första vag"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,117 @@
+{
+  "doc_id": "HU-10400",
+  "model_version": "gemini-3.7-flash",
+  "entities": [
+    {
+      "name": "Rákosrendező",
+      "surfaces": [
+        "Rákosrendező"
+      ],
+      "category": "station",
+      "relation": "site",
+      "relation_detail": "station where collision occurred",
+      "confidence": 1.0,
+      "mentions": [
+        {
+          "surface": "Rákosrendező",
+          "char_start": 81,
+          "char_end": 93,
+          "heading": "FINAL REPORT (EXTRACTION)",
+          "page": 1,
+          "evidence": "## FINAL REPORT (EXTRACTION) 2023-0366-5 (HU-10400) Railway accident / Collision Rákosrendező (Track XXII), 15 th April 2023 ## Basic principles of the safety investigation The purpose of the safety investigation"
+        },
+        {
+          "surface": "Rákosrendező",
+          "char_start": 2822,
+          "char_end": 2834,
+          "heading": "1. SUMMARY",
+          "page": 3,
+          "evidence": "MMARY On 15 April 2023, at 5:0 a.m., the freight train No. 42290-1, which was scheduled to enter the F24 track of Rákosrendező station, entered the occupied F22 track and collided with a stationary train. There were no injuries. The acciden"
+        }
+      ]
+    },
+    {
+      "name": "Track XXII",
+      "surfaces": [
+        "Track XXII",
+        "F22 track",
+        "F22"
+      ],
+      "category": "track",
+      "relation": "site",
+      "relation_detail": "track where collision occurred",
+      "confidence": 1.0,
+      "mentions": [
+        {
+          "surface": "Track XXII",
+          "char_start": 95,
+          "char_end": 105,
+          "heading": "FINAL REPORT (EXTRACTION)",
+          "page": 1,
+          "evidence": "## FINAL REPORT (EXTRACTION) 2023-0366-5 (HU-10400) Railway accident / Collision Rákosrendező (Track XXII), 15 th April 2023 ## Basic principles of the safety investigation The purpose of the safety investigation fulfilled"
+        },
+        {
+          "surface": "F22 track",
+          "char_start": 2870,
+          "char_end": 2880,
+          "heading": "1. SUMMARY",
+          "page": 3,
+          "evidence": "train No. 42290-1, which was scheduled to enter the F24 track of Rákosrendező station, entered the occupied F22 track and collided with a stationary train. There were no injuries. The accident occurred on a network of tracks where there"
+        },
+        {
+          "surface": "F22",
+          "char_start": 2870,
+          "char_end": 2873,
+          "heading": "1. SUMMARY",
+          "page": 3,
+          "evidence": "train No. 42290-1, which was scheduled to enter the F24 track of Rákosrendező station, entered the occupied F22 track and collided with a stationary train. There were no injuries. The accident occurred on a network of tracks where"
+        },
+        {
+          "surface": "F22 track",
+          "char_start": 4153,
+          "char_end": 4163,
+          "heading": "5.1.1 Direct causes",
+          "page": 4,
+          "evidence": "avoiding of which could probably have prevented the accident or incident: - a) the train arrived on the occupied F22 track due to an incorrect position of the switches; - b) the switch check was not carried out. ## 5.1.2 Indirect causes"
+        },
+        {
+          "surface": "F22",
+          "char_start": 4153,
+          "char_end": 4156,
+          "heading": "5.1.1 Direct causes",
+          "page": 4,
+          "evidence": "avoiding of which could probably have prevented the accident or incident: - a) the train arrived on the occupied F22 track due to an incorrect position of the switches; - b) the switch check was not carried out. ## 5.1.2 Indirect"
+        }
+      ]
+    },
+    {
+      "name": "F24 track",
+      "surfaces": [
+        "F24 track",
+        "F24"
+      ],
+      "category": "track",
+      "relation": "route_point",
+      "relation_detail": "scheduled destination track",
+      "confidence": 0.95,
+      "mentions": [
+        {
+          "surface": "F24 track",
+          "char_start": 2806,
+          "char_end": 2816,
+          "heading": "1. SUMMARY",
+          "page": 3,
+          "evidence": "ource. ## 1. SUMMARY On 15 April 2023, at 5:0 a.m., the freight train No. 42290-1, which was scheduled to enter the F24 track of Rákosrendező station, entered the occupied F22 track and collided with a stationary train. There were no inj"
+        },
+        {
+          "surface": "F24",
+          "char_start": 2806,
+          "char_end": 2809,
+          "heading": "1. SUMMARY",
+          "page": 3,
+          "evidence": "ource. ## 1. SUMMARY On 15 April 2023, at 5:0 a.m., the freight train No. 42290-1, which was scheduled to enter the F24 track of Rákosrendező station, entered the occupied F22 track and collided with a stationary train. There were"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,483 @@
+{
+  "doc_id": "CH-10239",
+  "model_version": "gemini-3.7-flash",
+  "entities": [
+    {
+      "name": "Zollikofen",
+      "surfaces": [
+        "Zollikofen (BE)",
+        "Zollikofen",
+        "Bahnhof Zollikofen"
+      ],
+      "category": "station",
+      "relation": "site",
+      "relation_detail": "collision site",
+      "confidence": 1.0,
+      "mentions": [
+        {
+          "surface": "Zollikofen",
+          "char_start": 489,
+          "char_end": 499,
+          "heading": "Beteiligte Unternehmen",
+          "page": 6,
+          "evidence": "Lokomotive Re 420, SBBC Ein Sonderfahrzeug Bau, SCHEU Drei Sonderfahrzeuge Bau, VMG Sechs Sonderfahrzeuge Bau, CVT Ort Zollikofen (BE) Datum und Zeit 2. Juni 2022, 11:36 Uhr ## 1.3 Ursachen Die Kollision eines Lokzugs mit einem stehenden, abf"
+        },
+        {
+          "surface": "Zollikofen (BE)",
+          "char_start": 489,
+          "char_end": 504,
+          "heading": "Beteiligte Unternehmen",
+          "page": 6,
+          "evidence": "Lokomotive Re 420, SBBC Ein Sonderfahrzeug Bau, SCHEU Drei Sonderfahrzeuge Bau, VMG Sechs Sonderfahrzeuge Bau, CVT Ort Zollikofen (BE) Datum und Zeit 2. Juni 2022, 11:36 Uhr ## 1.3 Ursachen Die Kollision eines Lokzugs mit einem stehenden, abfahrbe"
+        },
+        {
+          "surface": "Zollikofen",
+          "char_start": 661,
+          "char_end": 671,
+          "heading": "1.3 Ursachen",
+          "page": 6,
+          "evidence": "hr ## 1.3 Ursachen Die Kollision eines Lokzugs mit einem stehenden, abfahrbereiten Güterzug am 2. Juni 2022 in Zollikofen ist auf die Vorbeifahrt an einem «Halt» zeigenden Signal zurückzuführen. Der Lokführer erwartete, dass das nächste Sign"
+        },
+        {
+          "surface": "Zollikofen",
+          "char_start": 2611,
+          "char_end": 2621,
+          "heading": "1.4.1 Sicherheitsdefizit",
+          "page": 7,
+          "evidence": "kehren defekte Fahrzeuge auch mehrere Tage. Wie beim Vorfall vom 29. November 2017 in Aarau verkehrte beim Ereignis von Zollikofen eine Lokomotive unnötigerweise und mit verminderter Sicherheit aufgrund eines Ausfalls der Zugbeeinflussung ab einem I"
+        },
+        {
+          "surface": "Zollikofen",
+          "char_start": 3020,
+          "char_end": 3030,
+          "heading": "Cause",
+          "page": 9,
+          "evidence": "chen Lokführer umgesetzt wurde. ## Cause The locomotive train collided with a stationary freight train about to depart Zollikofen station on 2 June 2022 because the locomotive train had passed a stop signal. The driver expected the next signal to be"
+        },
+        {
+          "surface": "Zollikofen",
+          "char_start": 3356,
+          "char_end": 3366,
+          "heading": "3.1.3 Ereignisort",
+          "page": 13,
+          "evidence": "signals. ## 3.1.3 Ereignisort Abbildung 1: Übersichtskarten zum Ort des Unfalls. Blauer Pfeil: Einfahrt des Lokzugs in Zollikofen bis zur Kollisionsstelle. Quelle der Karten: Bundesamt für Landestopografie. ## 3.1.4.4 Infrastruktur Geringe Schäden"
+        },
+        {
+          "surface": "Zollikofen",
+          "char_start": 5257,
+          "char_end": 5267,
+          "heading": "3.1.6.1.3 Fahrzeughalter",
+          "page": 15,
+          "evidence": "r Bedienung des zeugs vom Typ Re 420 und zum Befahren. , 1 = Triebfahr- der Infrastruktur u. a. zwischen Löchligut und Zollikofen vorgelegt, ausgestellt durch das durchführende Eisenbahnverkehrsunternehmen SBB Cargo AG, gültig bis August 2024."
+        },
+        {
+          "surface": "Bahnhof Zollikofen",
+          "char_start": 7241,
+          "char_end": 7259,
+          "heading": "3.1.8.1.1 Beschreibung",
+          "page": 17,
+          "evidence": "ugbeeinflussung systembedingt inaktiv. Sie hatte keinen Einfluss auf den Ereignisablauf. ## 3.1.8.1.1 Beschreibung Der Bahnhof Zollikofen liegt nördlich in der äusseren Agglomeration von Bern. Zum Bahnhof führen Strecken von Bern, Thun, Biel und Olten. Der"
+        },
+        {
+          "surface": "Zollikofen",
+          "char_start": 7249,
+          "char_end": 7259,
+          "heading": "3.1.8.1.1 Beschreibung",
+          "page": 17,
+          "evidence": "lussung systembedingt inaktiv. Sie hatte keinen Einfluss auf den Ereignisablauf. ## 3.1.8.1.1 Beschreibung Der Bahnhof Zollikofen liegt nördlich in der äusseren Agglomeration von Bern. Zum Bahnhof führen Strecken von Bern, Thun, Biel und Olten. Der"
+        },
+        {
+          "surface": "Bahnhof Zollikofen",
+          "char_start": 8592,
+          "char_end": 8610,
+          "heading": "3.1.8.1.1 Beschreibung",
+          "page": 18,
+          "evidence": "ung 4 : Situation nach Stillstand der Fahrzeuge. Grün: Güterzug, Rot: Lokzug. Mit getrennter Betriebsführung besteht im Bahnhof Zollikofen zusätzlich ein doppelspuriger Anschluss einer Meterspurbahn, die zwischen Bern und Solothurn verkehrt. ## 3.2.1.1 Vorg"
+        },
+        {
+          "surface": "Zollikofen",
+          "char_start": 8600,
+          "char_end": 8610,
+          "heading": "3.1.8.1.1 Beschreibung",
+          "page": 18,
+          "evidence": "Situation nach Stillstand der Fahrzeuge. Grün: Güterzug, Rot: Lokzug. Mit getrennter Betriebsführung besteht im Bahnhof Zollikofen zusätzlich ein doppelspuriger Anschluss einer Meterspurbahn, die zwischen Bern und Solothurn verkehrt. ## 3.2.1.1 Vorg"
+        },
+        {
+          "surface": "Zollikofen",
+          "char_start": 12521,
+          "char_end": 12531,
+          "heading": "3.2.1.4 Ablauf des Ereignisses",
+          "page": 21,
+          "evidence": "die Verbindungslinie gegen Löchligut beschleunigte der Lokführer wieder. Bei der Fahrt gegen das Einfahrsignal G208 von Zollikofen erkannte der Lokführer den Fahrbegriff «Warnung». Er interpretierte, dass die Ausfahrt Zollikofen somit noch «Halt» zei"
+        },
+        {
+          "surface": "Zollikofen",
+          "char_start": 12619,
+          "char_end": 12629,
+          "heading": "3.2.1.4 Ablauf des Ereignisses",
+          "page": 21,
+          "evidence": "infahrsignal G208 von Zollikofen erkannte der Lokführer den Fahrbegriff «Warnung». Er interpretierte, dass die Ausfahrt Zollikofen somit noch «Halt» zeigen würde. Da es bis zum Ausfahrsignal noch ein längerer Weg war, liess der Lokführer den Lok"
+        },
+        {
+          "surface": "Zollikofen",
+          "char_start": 12894,
+          "char_end": 12904,
+          "heading": "3.2.1.4 Ablauf des Ereignisses",
+          "page": 21,
+          "evidence": "utomatischen Fahr- und Bremssteuerung, worauf der Zug die vorgewählte Geschwindigkeit beibehielt. Auf dem Gleis 3 von Zollikofen war der Lokpersonalwechsel auf dem Güterzug abgeschlossen, der abgehende Lokführer fahrbereit. Wie vorher mit dem Fahrd"
+        },
+        {
+          "surface": "Zollikofen",
+          "char_start": 14672,
+          "char_end": 14682,
+          "heading": "4.1.7.3 Daten von Stellwerk und Leittechnik",
+          "page": 24,
+          "evidence": "te in Olten. ## 4.1.7.3 Daten von Stellwerk und Leittechnik Um 11:34 Uhr erreichte der Güterzug das Gleis 3 in Zollikofen. Dessen Zugfahrstrasse war bereits eingestellt für die Ausfahrt. Unmittelbar danach wurde die Zugfahrstrasse für den"
+        },
+        {
+          "surface": "Zollikofen",
+          "char_start": 17713,
+          "char_end": 17723,
+          "heading": "4.3.1.1 Befähigung und Erfahrung",
+          "page": 27,
+          "evidence": "führer des Lokzugs war befähigt und berechtigt, mit der Lokomotive Re 475 einen Zug über die Infrastruktur von Zollikofen zu führen. Die nötigen Streckenkenntnisse waren vorhanden. Er galt als erfahren und pflichtbewusst. Die Vorgabe, vor ei"
+        }
+      ]
+    },
+    {
+      "name": "Gleis 3",
+      "surfaces": [
+        "Gleis 3"
+      ],
+      "category": "track",
+      "relation": "site",
+      "relation_detail": "accident track",
+      "confidence": 1.0,
+      "mentions": [
+        {
+          "surface": "Gleis 3",
+          "char_start": 12882,
+          "char_end": 12889,
+          "heading": "3.2.1.4 Ablauf des Ereignisses",
+          "page": 21,
+          "evidence": "in der Automatischen Fahr- und Bremssteuerung, worauf der Zug die vorgewählte Geschwindigkeit beibehielt. Auf dem Gleis 3 von Zollikofen war der Lokpersonalwechsel auf dem Güterzug abgeschlossen, der abgehende Lokführer fahrbereit. Wie vorhe"
+        },
+        {
+          "surface": "Gleis 3",
+          "char_start": 14659,
+          "char_end": 14666,
+          "heading": "4.1.7.3 Daten von Stellwerk und Leittechnik",
+          "page": 24,
+          "evidence": "tzentrale Mitte in Olten. ## 4.1.7.3 Daten von Stellwerk und Leittechnik Um 11:34 Uhr erreichte der Güterzug das Gleis 3 in Zollikofen. Dessen Zugfahrstrasse war bereits eingestellt für die Ausfahrt. Unmittelbar danach wurde die Zugfahr"
+        }
+      ]
+    },
+    {
+      "name": "Abschnittsignal E73",
+      "surfaces": [
+        "Abschnittsignal E73",
+        "Signal E73"
+      ],
+      "category": "signal",
+      "relation": "site",
+      "relation_detail": "passed at danger",
+      "confidence": 1.0,
+      "mentions": [
+        {
+          "surface": "Abschnittsignal E73",
+          "char_start": 8406,
+          "char_end": 8425,
+          "heading": "3.1.8.1.1 Beschreibung",
+          "page": 18,
+          "evidence": "tet. Die Gleis- und Sicherungsanlagen präsentieren sich seit über zehn Jahren in der jetzigen Ausführung. Abbildung 3 : Abschnittsignal E73, letztes Hauptsignal vor der Kollision. Abbildung 4 : Situation nach Stillstand der Fahrzeuge. Grün: Güterzug, Rot: Lok"
+        },
+        {
+          "surface": "Abschnittsignal E73",
+          "char_start": 13325,
+          "char_end": 13344,
+          "heading": "3.2.1.4 Ablauf des Ereignisses",
+          "page": 21,
+          "evidence": "lung «vorwärts» und löste die Bremsen des Zuges. Der Lokzug fuhr am, dem Einfahrsignal G208 folgenden, «Halt» zeigenden Abschnittsignal E73 mit unveränderter Geschwindigkeit vorbei. Als er die drohende Gefahr einer Kollision erkannte, löste der Lokführer eine"
+        },
+        {
+          "surface": "Signal E73",
+          "char_start": 14817,
+          "char_end": 14827,
+          "heading": "4.1.7.3 Daten von Stellwerk und Leittechnik",
+          "page": 24,
+          "evidence": "ahrstrasse war bereits eingestellt für die Ausfahrt. Unmittelbar danach wurde die Zugfahrstrasse für den Lokzug bis zum Signal E73 eingestellt. Für den Lokzug zeigte das Einfahrsignal G208 einen Fahrbegriff («Warnung»), das folgende Abschnittsignal E"
+        },
+        {
+          "surface": "Abschnittsignal E73",
+          "char_start": 14930,
+          "char_end": 14949,
+          "heading": "4.1.7.3 Daten von Stellwerk und Leittechnik",
+          "page": 24,
+          "evidence": "is zum Signal E73 eingestellt. Für den Lokzug zeigte das Einfahrsignal G208 einen Fahrbegriff («Warnung»), das folgende Abschnittsignal E73 zeigte «Halt». Um 11:35 Uhr fuhr der Lokzug am Einfahrsignal G208 und um 11:35:54 Uhr am «Halt» zeigenden Abschnittsign"
+        },
+        {
+          "surface": "Abschnittsignal E73",
+          "char_start": 15056,
+          "char_end": 15075,
+          "heading": "4.1.7.3 Daten von Stellwerk und Leittechnik",
+          "page": 24,
+          "evidence": "ittsignal E73 zeigte «Halt». Um 11:35 Uhr fuhr der Lokzug am Einfahrsignal G208 und um 11:35:54 Uhr am «Halt» zeigenden Abschnittsignal E73 vorbei. ## 4.2.1 Spezifikation Für die Zugbeeinflussung werden technische Einrichtungen verwendet, die Fahrten von Z"
+        }
+      ]
+    },
+    {
+      "name": "Einfahrsignal G208",
+      "surfaces": [
+        "Einfahrsignal G208"
+      ],
+      "category": "signal",
+      "relation": "site",
+      "relation_detail": "passed entry signal",
+      "confidence": 1.0,
+      "mentions": [
+        {
+          "surface": "Einfahrsignal G208",
+          "char_start": 12498,
+          "char_end": 12516,
+          "heading": "3.2.1.4 Ablauf des Ereignisses",
+          "page": 21,
+          "evidence": "ei der Durchfahrt über die Verbindungslinie gegen Löchligut beschleunigte der Lokführer wieder. Bei der Fahrt gegen das Einfahrsignal G208 von Zollikofen erkannte der Lokführer den Fahrbegriff «Warnung». Er interpretierte, dass die Ausfahrt Zollikofen somit"
+        },
+        {
+          "surface": "Einfahrsignal G208",
+          "char_start": 13278,
+          "char_end": 13296,
+          "heading": "3.2.1.4 Ablauf des Ereignisses",
+          "page": 21,
+          "evidence": "r brachte den Fahrrichtungsschalter in die Stellung «vorwärts» und löste die Bremsen des Zuges. Der Lokzug fuhr am, dem Einfahrsignal G208 folgenden, «Halt» zeigenden Abschnittsignal E73 mit unveränderter Geschwindigkeit vorbei. Als er die drohende Gefahr ei"
+        },
+        {
+          "surface": "Einfahrsignal G208",
+          "char_start": 14867,
+          "char_end": 14885,
+          "heading": "4.1.7.3 Daten von Stellwerk und Leittechnik",
+          "page": 24,
+          "evidence": "t. Unmittelbar danach wurde die Zugfahrstrasse für den Lokzug bis zum Signal E73 eingestellt. Für den Lokzug zeigte das Einfahrsignal G208 einen Fahrbegriff («Warnung»), das folgende Abschnittsignal E73 zeigte «Halt». Um 11:35 Uhr fuhr der Lokzug am Einfahrs"
+        },
+        {
+          "surface": "Einfahrsignal G208",
+          "char_start": 14997,
+          "char_end": 15015,
+          "heading": "4.1.7.3 Daten von Stellwerk und Leittechnik",
+          "page": 24,
+          "evidence": "nal G208 einen Fahrbegriff («Warnung»), das folgende Abschnittsignal E73 zeigte «Halt». Um 11:35 Uhr fuhr der Lokzug am Einfahrsignal G208 und um 11:35:54 Uhr am «Halt» zeigenden Abschnittsignal E73 vorbei. ## 4.2.1 Spezifikation Für die Zugbeeinflussung we"
+        }
+      ]
+    },
+    {
+      "name": "Spiez",
+      "surfaces": [
+        "Spiez",
+        "Bahnhof Spiez"
+      ],
+      "category": "station",
+      "relation": "route_point",
+      "relation_detail": "departure station of locomotive train",
+      "confidence": 1.0,
+      "mentions": [
+        {
+          "surface": "Spiez",
+          "char_start": 3936,
+          "char_end": 3941,
+          "heading": "3.1.6.1.3 Fahrzeughalter",
+          "page": 15,
+          "evidence": "Personen - 3.1.6.2.1 Bahnpersonal 3.1.6.2.1.1 Lokführer Person, 1 = Lokzug Jahrgang 1961,. Berechtigung, 1 = Dienstort Spiez BAV 3 -Ausweis der Kategorie B zum Ausführen aller Rangierbewegungen und zum Führen aller Züge, gültig bis Mai 2028. Be"
+        },
+        {
+          "surface": "Spiez",
+          "char_start": 5732,
+          "char_end": 5737,
+          "heading": "3.1.7.1.1 Beschreibung",
+          "page": 16,
+          "evidence": "(zugführend) in Vielfachsteuerung gekuppelt mit einer Lokomotive vom Typ Re 465. Geplant war eine Fahrt als Lokzug von Spiez nach Rietwil. In Riedtwil sollten Güterwagen angekuppelt werden und der Zug sollte als Güterzug durch den Lötschberg-Ba"
+        },
+        {
+          "surface": "Spiez",
+          "char_start": 8805,
+          "char_end": 8810,
+          "heading": "3.2.1.1 Vorgeschichte Lokführer Lokzug",
+          "page": 20,
+          "evidence": "Bern und Solothurn verkehrt. ## 3.2.1.1 Vorgeschichte Lokführer Lokzug Der Lokführer des Lokzugs trat seinen Dienst in Spiez rund eine halbe Stunde vor der geplanten Zeit an. Er wollte den neuen Laptop übernehmen, der künftig sein bisheriges Ar"
+        },
+        {
+          "surface": "Spiez",
+          "char_start": 10260,
+          "char_end": 10265,
+          "heading": "3.2.1.4 Ablauf des Ereignisses",
+          "page": 20,
+          "evidence": "einzustellen. ## 3.2.1.4 Ablauf des Ereignisses Am Morgen des 2. Juni 2022 stand der Lokzug (zugführend die Re 475) in Spiez abfahrbereit vor der Instandhaltungsanlage Richtung Bern. Als die Zugfahrstrasse um 10:08 Uhr eingestellt war, setzte d"
+        },
+        {
+          "surface": "Bahnhof Spiez",
+          "char_start": 10825,
+          "char_end": 10838,
+          "heading": "3.2.1.4 Ablauf des Ereignisses",
+          "page": 20,
+          "evidence": "mehrmals. Der Lokführer vereinbarte mit dem Fahrdienstleiter, unter steten Zwangsbremsungen bis in ein freies Gleis im Bahnhof Spiez zu gelangen. Der Lokführer nahm an, die Störung werde von der Lokomotive Re 465 verursacht. Die Störungssuche blieb jed"
+        },
+        {
+          "surface": "Spiez",
+          "char_start": 10833,
+          "char_end": 10838,
+          "heading": "3.2.1.4 Ablauf des Ereignisses",
+          "page": 20,
+          "evidence": "s. Der Lokführer vereinbarte mit dem Fahrdienstleiter, unter steten Zwangsbremsungen bis in ein freies Gleis im Bahnhof Spiez zu gelangen. Der Lokführer nahm an, die Störung werde von der Lokomotive Re 465 verursacht. Die Störungssuche blieb jed"
+        },
+        {
+          "surface": "Spiez",
+          "char_start": 11972,
+          "char_end": 11977,
+          "heading": "3.2.1.4 Ablauf des Ereignisses",
+          "page": 21,
+          "evidence": "ngestellt und er entschied, das ZUB 262ct der Lokomotive auszuschalten und danach weiterzufahren. Nach der Ausfahrt von Spiez meldete der Lokführer der Leitstelle die Umstände und dass dadurch der Lokzug nun mit einer Geschwindigkeit vo"
+        }
+      ]
+    },
+    {
+      "name": "Riedtwil",
+      "surfaces": [
+        "Rietwil",
+        "Riedtwil"
+      ],
+      "category": "station",
+      "relation": "route_point",
+      "relation_detail": "destination of locomotive train",
+      "confidence": 1.0,
+      "mentions": [
+        {
+          "surface": "Rietwil",
+          "char_start": 5743,
+          "char_end": 5750,
+          "heading": "3.1.7.1.1 Beschreibung",
+          "page": 16,
+          "evidence": "d) in Vielfachsteuerung gekuppelt mit einer Lokomotive vom Typ Re 465. Geplant war eine Fahrt als Lokzug von Spiez nach Rietwil. In Riedtwil sollten Güterwagen angekuppelt werden und der Zug sollte als Güterzug durch den Lötschberg-Basistunnel nac"
+        },
+        {
+          "surface": "Riedtwil",
+          "char_start": 5755,
+          "char_end": 5763,
+          "heading": "3.1.7.1.1 Beschreibung",
+          "page": 16,
+          "evidence": "chsteuerung gekuppelt mit einer Lokomotive vom Typ Re 465. Geplant war eine Fahrt als Lokzug von Spiez nach Rietwil. In Riedtwil sollten Güterwagen angekuppelt werden und der Zug sollte als Güterzug durch den Lötschberg-Basistunnel nach Italien fah"
+        },
+        {
+          "surface": "Riedtwil",
+          "char_start": 9173,
+          "char_end": 9181,
+          "heading": "3.2.1.1 Vorgeschichte Lokführer Lokzug",
+          "page": 20,
+          "evidence": "hrzeuge mitgeteilt, die er zu übernehmen hatte. Geplant war, mit einem aus zwei Triebfahrzeugen bestehenden Lokzug nach Riedtwil zu fahren. Anschliessend sollte von dort mit diesen Triebfahrzeugen ein Güterzug nach Frutigen überführt werden. In Fru"
+        },
+        {
+          "surface": "Riedtwil",
+          "char_start": 11339,
+          "char_end": 11347,
+          "heading": "3.2.1.4 Ablauf des Ereignisses",
+          "page": 20,
+          "evidence": "Störung blieb dennoch bestehen, worauf das ZUB der Re 465 ausgeschaltet wurde. Der Lokführer nahm an, wenn er in Riedtwil auf die dann zugführende Lokomotive Re 465 wechseln würde, wäre die Störung behoben. Für die Weiterfahrt zeigte das näc"
+        }
+      ]
+    },
+    {
+      "name": "Ostermundigen",
+      "surfaces": [
+        "Ostermundigen"
+      ],
+      "category": "station",
+      "relation": "route_point",
+      "relation_detail": "passed station",
+      "confidence": 1.0,
+      "mentions": [
+        {
+          "surface": "Ostermundigen",
+          "char_start": 12288,
+          "char_end": 12301,
+          "heading": "3.2.1.4 Ablauf des Ereignisses",
+          "page": 21,
+          "evidence": "uss auf den Betriebsablauf, als die adaptive Lenkung 4 dem Lokführer eine Richtgeschwindigkeit von 75 km/h empfahl. In Ostermundigen wurde am Ausfahrsignal «Geschwindigkeits-Ausführung 60 km/h» signalisiert. Bei der Durchfahrt über die Verbindungslinie"
+        }
+      ]
+    },
+    {
+      "name": "Löchligut",
+      "surfaces": [
+        "Löchligut"
+      ],
+      "category": "junction",
+      "relation": "route_point",
+      "relation_detail": "passed junction",
+      "confidence": 0.95,
+      "mentions": [
+        {
+          "surface": "Löchligut",
+          "char_start": 5243,
+          "char_end": 5252,
+          "heading": "3.1.6.1.3 Fahrzeughalter",
+          "page": 15,
+          "evidence": "scheinigung zur Bedienung des zeugs vom Typ Re 420 und zum Befahren. , 1 = Triebfahr- der Infrastruktur u. a. zwischen Löchligut und Zollikofen vorgelegt, ausgestellt durch das durchführende Eisenbahnverkehrsunternehmen SBB Cargo AG, gültig bi"
+        },
+        {
+          "surface": "Löchligut",
+          "char_start": 12428,
+          "char_end": 12437,
+          "heading": "3.2.1.4 Ablauf des Ereignisses",
+          "page": 21,
+          "evidence": "am Ausfahrsignal «Geschwindigkeits-Ausführung 60 km/h» signalisiert. Bei der Durchfahrt über die Verbindungslinie gegen Löchligut beschleunigte der Lokführer wieder. Bei der Fahrt gegen das Einfahrsignal G208 von Zollikofen erkannte der Lokführer de"
+        }
+      ]
+    },
+    {
+      "name": "Frutigen",
+      "surfaces": [
+        "Frutigen"
+      ],
+      "category": "station",
+      "relation": "route_point",
+      "relation_detail": "planned intermediate stop",
+      "confidence": 0.85,
+      "mentions": [
+        {
+          "surface": "Frutigen",
+          "char_start": 9268,
+          "char_end": 9276,
+          "heading": "3.2.1.1 Vorgeschichte Lokführer Lokzug",
+          "page": 20,
+          "evidence": "bestehenden Lokzug nach Riedtwil zu fahren. Anschliessend sollte von dort mit diesen Triebfahrzeugen ein Güterzug nach Frutigen überführt werden. In Frutigen würde ein anderer Lokführer den Zug übernehmen und nach Italien fahren. Beim Gang in das"
+        },
+        {
+          "surface": "Frutigen",
+          "char_start": 9298,
+          "char_end": 9306,
+          "heading": "3.2.1.1 Vorgeschichte Lokführer Lokzug",
+          "page": 20,
+          "evidence": "wil zu fahren. Anschliessend sollte von dort mit diesen Triebfahrzeugen ein Güterzug nach Frutigen überführt werden. In Frutigen würde ein anderer Lokführer den Zug übernehmen und nach Italien fahren. Beim Gang in das Gleisfeld schaltete er zuerst"
+        }
+      ]
+    },
+    {
+      "name": "Lötschberg-Basistunnel",
+      "surfaces": [
+        "Lötschberg-Basistunnel"
+      ],
+      "category": "tunnel",
+      "relation": "route_point",
+      "relation_detail": "planned tunnel on route",
+      "confidence": 0.85,
+      "mentions": [
+        {
+          "surface": "Lötschberg-Basistunnel",
+          "char_start": 5844,
+          "char_end": 5866,
+          "heading": "3.1.7.1.1 Beschreibung",
+          "page": 16,
+          "evidence": "zug von Spiez nach Rietwil. In Riedtwil sollten Güterwagen angekuppelt werden und der Zug sollte als Güterzug durch den Lötschberg-Basistunnel nach Italien fahren. ## 3.1.7.1.2 Sicherungssysteme Fahrzeuge Entsprechend ihrer grenzüberschreitenden Einsatzmöglichk"
+        }
+      ]
+    }
+  ]
+}

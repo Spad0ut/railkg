@@ -1,0 +1,737 @@
+{
+  "doc_id": "PT-5606",
+  "model_version": "gemini-3.7-flash",
+  "entities": [
+    {
+      "name": "Linha do Douro",
+      "surfaces": [
+        "Linha do Douro",
+        "Porto to Pocinho line",
+        "Douro"
+      ],
+      "category": "line",
+      "relation": "site",
+      "relation_detail": "line where the accident occurred",
+      "confidence": 1.0,
+      "mentions": [
+        {
+          "surface": "Linha do Douro",
+          "char_start": 97,
+          "char_end": 113,
+          "heading": "TRANSPORTE FERROVIÁRIO",
+          "page": 1,
+          "evidence": "## TRANSPORTE FERROVIÁRIO Descarrilamento dos três últimos vagões do comboio n.º 51323 na Linha do Douro, em 04-02-2018 ## 1.1. Breve descrição da ocorrência || Short description of the occurrence Pelas 09:05 do dia 4 de f"
+        },
+        {
+          "surface": "Douro",
+          "char_start": 108,
+          "char_end": 113,
+          "heading": "TRANSPORTE FERROVIÁRIO",
+          "page": 1,
+          "evidence": "## TRANSPORTE FERROVIÁRIO Descarrilamento dos três últimos vagões do comboio n.º 51323 na Linha do Douro, em 04-02-2018 ## 1.1. Breve descrição da ocorrência || Short description of the occurrence Pelas 09:05 do dia 4 de f"
+        },
+        {
+          "surface": "Porto to Pocinho line",
+          "char_start": 2120,
+          "char_end": 2141,
+          "heading": "1.1. Breve descrição da ocorrência || Short description of the occurrence",
+          "page": 11,
+          "evidence": "ica, S.A., derailed while passing over switch number 5 on track II (through line) of Marco de Canaveses station (on the Porto to Pocinho line, northern Portugal). The train was scheduled to run between the stations of Vila Nova de Gaia and Godim, without"
+        },
+        {
+          "surface": "Linha do Douro",
+          "char_start": 17770,
+          "char_end": 17784,
+          "heading": "2.3.3. Infraestrutura",
+          "page": 23,
+          "evidence": "a manutenção (ERM) = MEDWAY - Transportes e Logística, S.A. ## 2.3.3. Infraestrutura Na zona onde se deu o acidente, a Linha do Douro apresenta as seguintes características principais: - Via única com bitola de 1668 mm; - A estação de Marco de Canaveses"
+        },
+        {
+          "surface": "Douro",
+          "char_start": 17779,
+          "char_end": 17784,
+          "heading": "2.3.3. Infraestrutura",
+          "page": 23,
+          "evidence": "ção (ERM) = MEDWAY - Transportes e Logística, S.A. ## 2.3.3. Infraestrutura Na zona onde se deu o acidente, a Linha do Douro apresenta as seguintes características principais: - Via única com bitola de 1668 mm; - A estação de Marco de Canaveses"
+        },
+        {
+          "surface": "Douro",
+          "char_start": 24339,
+          "char_end": 24344,
+          "heading": "3.3. Normas e regulamentação",
+          "page": 31,
+          "evidence": "entos a adotar entre o GI, as EFT e os serviços de emergência em situações de emergência (IMT, 2016); - IS 2 (Linhas do Douro e Tua), que descreve a sinalização instalada nas estações do Douro e Tua, assim como os regimes de exploração nos respe"
+        },
+        {
+          "surface": "Douro",
+          "char_start": 24406,
+          "char_end": 24411,
+          "heading": "3.3. Normas e regulamentação",
+          "page": 31,
+          "evidence": "tuações de emergência (IMT, 2016); - IS 2 (Linhas do Douro e Tua), que descreve a sinalização instalada nas estações do Douro e Tua, assim como os regimes de exploração nos respetivos troços (IMT, 2016); - RGS II (Sinais), que define as condiçõe"
+        },
+        {
+          "surface": "Linha do Douro",
+          "char_start": 30249,
+          "char_end": 30263,
+          "heading": "3.5. Documentação das ações relativas ao sistema de exploração",
+          "page": 43,
+          "evidence": "ão. ## 3.5. Documentação das ações relativas ao sistema de exploração A estação de Marco de Canaveses está inserida na Linha do Douro, cuja exploração é efetuada em regime de cantonamento telefónico. Para receber o comboio n.º 51323, sem paragem previst"
+        },
+        {
+          "surface": "Douro",
+          "char_start": 30258,
+          "char_end": 30263,
+          "heading": "3.5. Documentação das ações relativas ao sistema de exploração",
+          "page": 43,
+          "evidence": ".5. Documentação das ações relativas ao sistema de exploração A estação de Marco de Canaveses está inserida na Linha do Douro, cuja exploração é efetuada em regime de cantonamento telefónico. Para receber o comboio n.º 51323, sem paragem previst"
+        }
+      ]
+    },
+    {
+      "name": "Marco de Canaveses",
+      "surfaces": [
+        "Marco de Canaveses"
+      ],
+      "category": "station",
+      "relation": "site",
+      "relation_detail": "station where the accident occurred",
+      "confidence": 1.0,
+      "mentions": [
+        {
+          "surface": "Marco de Canaveses",
+          "char_start": 482,
+          "char_end": 500,
+          "heading": "1.1. Breve descrição da ocorrência || Short description of the occurrence",
+          "page": 11,
+          "evidence": "ETF) MEDWAY -Transportes e Logística, S.A., descarrilaram à passagem pelo AMV 5 da linha II (linha geral) da estação de Marco de Canaveses. O comboio tinha marcha estabelecida entre as estações de Vila Nova de Gaia e Godim, sem paragem prevista"
+        },
+        {
+          "surface": "Marco de Canaveses",
+          "char_start": 635,
+          "char_end": 653,
+          "heading": "1.1. Breve descrição da ocorrência || Short description of the occurrence",
+          "page": 11,
+          "evidence": "inha marcha estabelecida entre as estações de Vila Nova de Gaia e Godim, sem paragem prevista na estação de Marco de Canaveses. Era tracionado pela locomotiva 5035 e composto por 17 vagões que transportavam cimento e cal, tendo uma tonelagem brut"
+        },
+        {
+          "surface": "Marco de Canaveses",
+          "char_start": 2085,
+          "char_end": 2103,
+          "heading": "1.1. Breve descrição da ocorrência || Short description of the occurrence",
+          "page": 11,
+          "evidence": "taking MEDWAY -Transportes e Logística, S.A., derailed while passing over switch number 5 on track II (through line) of Marco de Canaveses station (on the Porto to Pocinho line, northern Portugal). The train was scheduled to run between the stations o"
+        },
+        {
+          "surface": "Marco de Canaveses",
+          "char_start": 2282,
+          "char_end": 2300,
+          "heading": "1.1. Breve descrição da ocorrência || Short description of the occurrence",
+          "page": 11,
+          "evidence": "The train was scheduled to run between the stations of Vila Nova de Gaia and Godim, without a scheduled stop at Marco de Canaveses station. It was hauled by diesel locomotive 5035 (STADLER Euro 4000 type) and consisted of 17 press-flo and covered wag"
+        },
+        {
+          "surface": "Marco de Canaveses",
+          "char_start": 3816,
+          "char_end": 3834,
+          "heading": "2.1. Ocorrência",
+          "page": 15,
+          "evidence": "ário MEDWAY -Transportes e Logística, S.A., descarrilaram à passagem pelo AMV 5 da linha II (linha geral) da estação de Marco de Canaveses. Figura 1: Localização do acidente O comboio tinha marcha estabelecida entre as estações de Vila Nova de Gaia e Godim,"
+        },
+        {
+          "surface": "Marco de Canaveses",
+          "char_start": 3989,
+          "char_end": 4007,
+          "heading": "2.1. Ocorrência",
+          "page": 15,
+          "evidence": "O comboio tinha marcha estabelecida entre as estações de Vila Nova de Gaia e Godim, sem paragem prevista na estação de Marco de Canaveses. Era tracionado pela locomotiva n.º 5035 e composto por 17 vagões que transportavam cimento e cal, tendo uma tonelagem"
+        },
+        {
+          "surface": "Marco de Canaveses",
+          "char_start": 7219,
+          "char_end": 7237,
+          "heading": "2.2.5. Processo de investigação",
+          "page": 18,
+          "evidence": "ão ferroviária; - Documentação sobre o responsável pela circulação e pelo operador de manobras em serviço na estação de Marco de Canaveses e suas escalas de serviço; - Legislação, normas, regulamentos e outros documentos normativos aplicáveis; - Registos de"
+        },
+        {
+          "surface": "Marco de Canaveses",
+          "char_start": 7400,
+          "char_end": 7418,
+          "heading": "2.2.5. Processo de investigação",
+          "page": 18,
+          "evidence": "ormas, regulamentos e outros documentos normativos aplicáveis; - Registos de manutenção efetuada ao AMV 5 da estação de Marco de Canaveses; - Relatório da investigação conjunta realizada pelo GI e pela ETF; - Ensaio a um AMV realizado em Lisboa Santa Apolóni"
+        },
+        {
+          "surface": "Marco de Canaveses",
+          "char_start": 7777,
+          "char_end": 7795,
+          "heading": "2.2.5. Processo de investigação",
+          "page": 18,
+          "evidence": "tro últimos vagões do comboio n.º 51323; - Relatório da peritagem efetuada pelo IST a componente do AMV 5 da estação de Marco de Canaveses. O gestor da infraestrutura, a ETF e o IMT mostraram sempre cooperação ao longo da investigação, responde"
+        },
+        {
+          "surface": "Marco de Canaveses",
+          "char_start": 10845,
+          "char_end": 10863,
+          "heading": "2.3.1. Pessoas e entidades envolvidas",
+          "page": 19,
+          "evidence": "fraestrutura onde circulava o comboio n.º 51323. Do GI, esteve diretamente envolvido o pessoal em serviço na estação de Marco de Canaveses no momento do descarrilamento, constituído pelo responsável pela circulação e pelo operador de manobras. - c"
+        },
+        {
+          "surface": "Marco de Canaveses",
+          "char_start": 17886,
+          "char_end": 17904,
+          "heading": "2.3.3. Infraestrutura",
+          "page": 23,
+          "evidence": ", a Linha do Douro apresenta as seguintes características principais: - Via única com bitola de 1668 mm; - A estação de Marco de Canaveses está localizada ao PK 59,954 e possui duas plataformas para serviço de passageiros, uma junto ao edifício principal e o"
+        },
+        {
+          "surface": "Marco de Canaveses",
+          "char_start": 18634,
+          "char_end": 18652,
+          "heading": "2.3.4. Sinalização",
+          "page": 24,
+          "evidence": "e máxima de 60 km/h do PK 57,850 ao PK 58,750, passando a 80 km/h até ao PK 60,300. ## 2.3.4. Sinalização A estação de Marco de Canaveses possui o seguinte tipo de sinalização: - Está equipada com um posto de sinalização eletromecânico do tipo Sie"
+        },
+        {
+          "surface": "Marco de Canaveses",
+          "char_start": 19463,
+          "char_end": 19481,
+          "heading": "2.3.4. Sinalização",
+          "page": 24,
+          "evidence": "a autorização da manobra dos AMV e a abertura e fecho de sinais. Figura 10: Mesa de comando tipo Siemens da estação de Marco de Canaveses Para estas ações existem junto à mesa de comando dois transportadores elétricos com uma chave cada que são libertadas p"
+        },
+        {
+          "surface": "Marco de Canaveses",
+          "char_start": 19911,
+          "char_end": 19929,
+          "heading": "2.3.6. Obras efetuadas no local ou nas imediações",
+          "page": 25,
+          "evidence": ". Obras efetuadas no local ou nas imediações Não se encontravam quaisquer obras a decorrer nas imediações da estação de Marco de Canaveses que tenham relevância para o acidente. ## 2.4.5. Custos materiais do acidente Os custos diretos resultantes do acident"
+        },
+        {
+          "surface": "Marco de Canaveses",
+          "char_start": 20857,
+          "char_end": 20875,
+          "heading": "3.1. Resumo dos depoimentos",
+          "page": 29,
+          "evidence": "pessoas envolvidas na ocorrência, nomeadamente a tripulação do comboio n.º 51323 e os agentes em serviço na estação de Marco de Canaveses na altura do acidente, assim como realizada uma reunião com o representante do Centro Operacional de Manutenção -Sinali"
+        },
+        {
+          "surface": "Marco de Canaveses",
+          "char_start": 25552,
+          "char_end": 25570,
+          "heading": "3.4.1.1. Dados dos aparelhos de registo",
+          "page": 31,
+          "evidence": "cas do comboio estava conforme com o regulamentado. A análise dos dados revela que o comboio se aproximou da estação do Marco de Canaveses dentro dos limites de velocidade admitidos, iniciando-se o descarrilamento quando circulava a cerca de 57 km/h. Entre o"
+        },
+        {
+          "surface": "Marco de Canaveses",
+          "char_start": 30213,
+          "char_end": 30231,
+          "heading": "3.5. Documentação das ações relativas ao sistema de exploração",
+          "page": 43,
+          "evidence": "do 2.º rodado do vagão na 15.ª posição. ## 3.5. Documentação das ações relativas ao sistema de exploração A estação de Marco de Canaveses está inserida na Linha do Douro, cuja exploração é efetuada em regime de cantonamento telefónico. Para receber o comboi"
+        },
+        {
+          "surface": "Marco de Canaveses",
+          "char_start": 30489,
+          "char_end": 30507,
+          "heading": "3.5. Documentação das ações relativas ao sistema de exploração",
+          "page": 43,
+          "evidence": "aragem prevista nessa estação, foi recebido e concedido o avanço desde a estação da Livração. De seguida, a estação de Marco de Canaveses efetuou também o pedido de avanço à estação de Mosteirô e, após garantia das condições de segurança, foram executados o"
+        },
+        {
+          "surface": "Marco de Canaveses",
+          "char_start": 31360,
+          "char_end": 31378,
+          "heading": "3.5. Documentação das ações relativas ao sistema de exploração",
+          "page": 43,
+          "evidence": "e registo do cantonamento telefónico nas linhas de via única e das horas efetivas dos comboios, existente na estação de Marco de Canaveses. Nos momentos que precederam a passagem do comboio pela estação, o responsável pela circulação tomou a posição regulame"
+        },
+        {
+          "surface": "Marco de Canaveses",
+          "char_start": 33377,
+          "char_end": 33395,
+          "heading": "4.1. Relatório final da cadeia de acontecimentos",
+          "page": 45,
+          "evidence": "º 51323 circulava à velocidade aproximada de 57 km/h e iniciou o atravessamento da linha II (linha geral) da estação de Marco de Canaveses, na qual está inserido o AMV 5. Com os esforços dinâmicos causados na via durante a passagem do comboio, a ligação rosc"
+        }
+      ]
+    },
+    {
+      "name": "AMV 5",
+      "surfaces": [
+        "AMV 5",
+        "switch number 5"
+      ],
+      "category": "switch",
+      "relation": "site",
+      "relation_detail": "switch where derailment occurred",
+      "confidence": 1.0,
+      "mentions": [
+        {
+          "surface": "AMV 5",
+          "char_start": 436,
+          "char_end": 441,
+          "heading": "1.1. Breve descrição da ocorrência || Short description of the occurrence",
+          "page": 11,
+          "evidence": "do pela empresa de transporte ferroviário (ETF) MEDWAY -Transportes e Logística, S.A., descarrilaram à passagem pelo AMV 5 da linha II (linha geral) da estação de Marco de Canaveses. O comboio tinha marcha estabelecida entre as estações"
+        },
+        {
+          "surface": "switch number 5",
+          "char_start": 2039,
+          "char_end": 2054,
+          "heading": "1.1. Breve descrição da ocorrência || Short description of the occurrence",
+          "page": 11,
+          "evidence": "ight train 51323 operated by the railway undertaking MEDWAY -Transportes e Logística, S.A., derailed while passing over switch number 5 on track II (through line) of Marco de Canaveses station (on the Porto to Pocinho line, northern Portugal). The train"
+        },
+        {
+          "surface": "AMV 5",
+          "char_start": 3770,
+          "char_end": 3775,
+          "heading": "2.1. Ocorrência",
+          "page": 15,
+          "evidence": "323 operado pela empresa de transporte ferroviário MEDWAY -Transportes e Logística, S.A., descarrilaram à passagem pelo AMV 5 da linha II (linha geral) da estação de Marco de Canaveses. Figura 1: Localização do acidente O comboio tinha marcha es"
+        },
+        {
+          "surface": "AMV 5",
+          "char_start": 7380,
+          "char_end": 7385,
+          "heading": "2.2.5. Processo de investigação",
+          "page": 18,
+          "evidence": "iço; - Legislação, normas, regulamentos e outros documentos normativos aplicáveis; - Registos de manutenção efetuada ao AMV 5 da estação de Marco de Canaveses; - Relatório da investigação conjunta realizada pelo GI e pela ETF; - Ensaio a um AMV"
+        },
+        {
+          "surface": "AMV 5",
+          "char_start": 7757,
+          "char_end": 7762,
+          "heading": "2.2.5. Processo de investigação",
+          "page": 18,
+          "evidence": "de segurança dos quatro últimos vagões do comboio n.º 51323; - Relatório da peritagem efetuada pelo IST a componente do AMV 5 da estação de Marco de Canaveses. O gestor da infraestrutura, a ETF e o IMT mostraram sempre cooperação ao"
+        },
+        {
+          "surface": "AMV 5",
+          "char_start": 18467,
+          "char_end": 18472,
+          "heading": "2.3.3. Infraestrutura",
+          "page": 24,
+          "evidence": "em cruzamentos na estação; - Todos os AMV são de comando manual no local, dotados de ferrolho de agrafe, com exceção do AMV 5 que tem ferrolho de esquadro; - Velocidade máxima de 60 km/h do PK 57,850 ao PK 58,750, passando a 80 km/h até ao PK 60"
+        },
+        {
+          "surface": "AMV 5",
+          "char_start": 28683,
+          "char_end": 28688,
+          "heading": "3.4.2.1. Reconhecimento no local após o acidente",
+          "page": 33,
+          "evidence": "infraestrutura após o descarrilamento Constatou-se também imediatamente que a peça de ligação do aparelho de manobra do AMV 5 à varinha de transmissão deste se encontrava separada, conforme ilustrado na figura seguinte. No sentido de marcha do c"
+        },
+        {
+          "surface": "AMV 5",
+          "char_start": 28862,
+          "char_end": 28867,
+          "heading": "3.4.2.1. Reconhecimento no local após o acidente",
+          "page": 33,
+          "evidence": ", conforme ilustrado na figura seguinte. No sentido de marcha do comboio e no troço entre o primeiro AMV da estação e o AMV 5 não existia qualquer indicação de anormalidade ou vestígios de rodados fora do seu percurso normal. Figura 16: Estado d"
+        },
+        {
+          "surface": "AMV 5",
+          "char_start": 29051,
+          "char_end": 29056,
+          "heading": "3.4.2.1. Reconhecimento no local após o acidente",
+          "page": 34,
+          "evidence": "rodados fora do seu percurso normal. Figura 16: Estado do aparelho de manobra encontrado à chegada Partindo da ponta do AMV 5, foram pesquisados pontos notáveis relacionados com o descarrilamento. Foram identificadas evidências de embate na pont"
+        },
+        {
+          "surface": "AMV 5",
+          "char_start": 29573,
+          "char_end": 29578,
+          "heading": "3.4.2.1. Reconhecimento no local após o acidente",
+          "page": 34,
+          "evidence": "trado após o descarrilamento Figura 18: Primeira marca fora do carril, entre a lança e a contralança do lado direito do AMV 5 As marcas encontradas foram assinaladas no local e alvo de registo fotográfico, sendo também efetuadas medições entre d"
+        },
+        {
+          "surface": "AMV 5",
+          "char_start": 30045,
+          "char_end": 30050,
+          "heading": "3.4.2.1. Reconhecimento no local após o acidente",
+          "page": 35,
+          "evidence": "veis resultantes do descarrilamento Figura 20: Associação da ' 2.ª marca ' (impacto no topo do contracarril esquerdo do AMV 5) à deformação no verdugo da roda esquerda do 2.º rodado do vagão na 15.ª posição. ## 3.5. Documentação das ações relat"
+        },
+        {
+          "surface": "AMV 5",
+          "char_start": 31087,
+          "char_end": 31092,
+          "heading": "3.5. Documentação das ações relativas ao sistema de exploração",
+          "page": 43,
+          "evidence": "oio pela linha II (linha direta), incluindo a comprovação da posição dos AMV inseridos na linha geral, entre os quais o AMV 5. Os pedidos e autorizações dos avanços, assim como as horas efetivas de entrada no cantão pelo comboio n.º 51323, encon"
+        },
+        {
+          "surface": "AMV 5",
+          "char_start": 33421,
+          "char_end": 33426,
+          "heading": "4.1. Relatório final da cadeia de acontecimentos",
+          "page": 45,
+          "evidence": "57 km/h e iniciou o atravessamento da linha II (linha geral) da estação de Marco de Canaveses, na qual está inserido o AMV 5. Com os esforços dinâmicos causados na via durante a passagem do comboio, a ligação roscada entre o aparelho de manobra"
+        },
+        {
+          "surface": "AMV 5",
+          "char_start": 33550,
+          "char_end": 33555,
+          "heading": "4.1. Relatório final da cadeia de acontecimentos",
+          "page": 45,
+          "evidence": "m os esforços dinâmicos causados na via durante a passagem do comboio, a ligação roscada entre o aparelho de manobra do AMV 5 e a sua varinha de transmissão cedeu, por as suas roscas estarem gastas e apenas assegurarem uma interferência muito pr"
+        }
+      ]
+    },
+    {
+      "name": "linha II",
+      "surfaces": [
+        "linha II",
+        "track II"
+      ],
+      "category": "track",
+      "relation": "site",
+      "relation_detail": "track where derailment occurred",
+      "confidence": 1.0,
+      "mentions": [
+        {
+          "surface": "linha II",
+          "char_start": 445,
+          "char_end": 453,
+          "heading": "1.1. Breve descrição da ocorrência || Short description of the occurrence",
+          "page": 11,
+          "evidence": "empresa de transporte ferroviário (ETF) MEDWAY -Transportes e Logística, S.A., descarrilaram à passagem pelo AMV 5 da linha II (linha geral) da estação de Marco de Canaveses. O comboio tinha marcha estabelecida entre as estações de Vila"
+        },
+        {
+          "surface": "linha II",
+          "char_start": 1474,
+          "char_end": 1482,
+          "heading": "1.1. Breve descrição da ocorrência || Short description of the occurrence",
+          "page": 11,
+          "evidence": "ndições de exploração nas linhas I e II, tendo a linha I ficado aberta à exploração às 11:20 do próprio dia e a linha II às 17:30 do dia seguinte. Do descarrilamento decorreu um custo direto para o sistema ferroviário superior a 103 mil eur"
+        },
+        {
+          "surface": "track II",
+          "char_start": 2058,
+          "char_end": 2066,
+          "heading": "1.1. Breve descrição da ocorrência || Short description of the occurrence",
+          "page": 11,
+          "evidence": "erated by the railway undertaking MEDWAY -Transportes e Logística, S.A., derailed while passing over switch number 5 on track II (through line) of Marco de Canaveses station (on the Porto to Pocinho line, northern Portugal). The train was schedu"
+        },
+        {
+          "surface": "linha II",
+          "char_start": 3779,
+          "char_end": 3787,
+          "heading": "2.1. Ocorrência",
+          "page": 15,
+          "evidence": "do pela empresa de transporte ferroviário MEDWAY -Transportes e Logística, S.A., descarrilaram à passagem pelo AMV 5 da linha II (linha geral) da estação de Marco de Canaveses. Figura 1: Localização do acidente O comboio tinha marcha estabelecida e"
+        },
+        {
+          "surface": "linha II",
+          "char_start": 4894,
+          "char_end": 4902,
+          "heading": "2.1. Ocorrência",
+          "page": 16,
+          "evidence": "s e reposição das condições de exploração nas linhas I e II, tendo a linha I ficado aberta à exploração às 11:20 e a linha II às 17:30. ## 2.2.1. Notificação da ocorrência e ações imediatas A ocorrência foi comunicada ao GPIAAF em 04-02-2018 às"
+        },
+        {
+          "surface": "linha II",
+          "char_start": 30976,
+          "char_end": 30984,
+          "heading": "3.5. Documentação das ações relativas ao sistema de exploração",
+          "page": 43,
+          "evidence": "l, foram realizados todos os procedimentos de segurança exigidos na mesa de sinalização para a passagem do comboio pela linha II (linha direta), incluindo a comprovação da posição dos AMV inseridos na linha geral, entre os quais o AMV 5. Os pedidos"
+        },
+        {
+          "surface": "linha II",
+          "char_start": 33340,
+          "char_end": 33348,
+          "heading": "4.1. Relatório final da cadeia de acontecimentos",
+          "page": 45,
+          "evidence": "as 09:05, o comboio de mercadorias n.º 51323 circulava à velocidade aproximada de 57 km/h e iniciou o atravessamento da linha II (linha geral) da estação de Marco de Canaveses, na qual está inserido o AMV 5. Com os esforços dinâmicos causados na vi"
+        }
+      ]
+    },
+    {
+      "name": "linha I",
+      "surfaces": [
+        "linhas I",
+        "linha I",
+        "tracks I",
+        "track I"
+      ],
+      "category": "track",
+      "relation": "site",
+      "relation_detail": "track affected by derailment",
+      "confidence": 1.0,
+      "mentions": [
+        {
+          "surface": "linhas I",
+          "char_start": 1380,
+          "char_end": 1388,
+          "heading": "1.1. Breve descrição da ocorrência || Short description of the occurrence",
+          "page": 11,
+          "evidence": "ionados os meios de socorro ferroviários para carrilamento dos vagões e reposição das condições de exploração nas linhas I e II, tendo a linha I ficado aberta à exploração às 11:20 do próprio dia e a linha II às 17:30 do dia seguinte."
+        },
+        {
+          "surface": "linha I",
+          "char_start": 1403,
+          "char_end": 1411,
+          "heading": "1.1. Breve descrição da ocorrência || Short description of the occurrence",
+          "page": 11,
+          "evidence": "orro ferroviários para carrilamento dos vagões e reposição das condições de exploração nas linhas I e II, tendo a linha I ficado aberta à exploração às 11:20 do próprio dia e a linha II às 17:30 do dia seguinte. Do descarrilamento dec"
+        },
+        {
+          "surface": "tracks I",
+          "char_start": 3073,
+          "char_end": 3081,
+          "heading": "1.1. Breve descrição da ocorrência || Short description of the occurrence",
+          "page": 11,
+          "evidence": "ags that ruptured in the accident. The means for re-railing the wagons and reestablishing the infrastructure on tracks I and II were mobilised, with track I re-opened at 11:20 am of the same day and track at 5:30 pm of the following day. Fr"
+        },
+        {
+          "surface": "track I",
+          "char_start": 3110,
+          "char_end": 3117,
+          "heading": "1.1. Breve descrição da ocorrência || Short description of the occurrence",
+          "page": 11,
+          "evidence": "e means for re-railing the wagons and reestablishing the infrastructure on tracks I and II were mobilised, with track I re-opened at 11:20 am of the same day and track at 5:30 pm of the following day. From the derailment resulted a direct"
+        },
+        {
+          "surface": "linhas I",
+          "char_start": 4823,
+          "char_end": 4831,
+          "heading": "2.1. Ocorrência",
+          "page": 16,
+          "evidence": "s os meios de socorro ferroviários para carrilamento dos vagões e reposição das condições de exploração nas linhas I e II, tendo a linha I ficado aberta à exploração às 11:20 e a linha II às 17:30. ## 2.2.1. Notificação da ocorrência e"
+        },
+        {
+          "surface": "linha I",
+          "char_start": 4846,
+          "char_end": 4853,
+          "heading": "2.1. Ocorrência",
+          "page": 16,
+          "evidence": "ro ferroviários para carrilamento dos vagões e reposição das condições de exploração nas linhas I e II, tendo a linha I ficado aberta à exploração às 11:20 e a linha II às 17:30. ## 2.2.1. Notificação da ocorrência e ações imediatas A oco"
+        }
+      ]
+    },
+    {
+      "name": "linha III",
+      "surfaces": [
+        "linha III"
+      ],
+      "category": "track",
+      "relation": "site",
+      "relation_detail": "track into which derailed wagon diverted",
+      "confidence": 1.0,
+      "mentions": [
+        {
+          "surface": "linha III",
+          "char_start": 31692,
+          "char_end": 31701,
+          "heading": "3.5. Documentação das ações relativas ao sistema de exploração",
+          "page": 43,
+          "evidence": "ção de via livre. À passagem do comboio pela estação, verificou que o último vagão vinha a oscilar e tomou a direção da linha III, verificando que os dois vagões imediatamente à sua frente estavam descarrilados. Assumindo que esta situação poderia c"
+        },
+        {
+          "surface": "linha III",
+          "char_start": 35449,
+          "char_end": 35458,
+          "heading": "4.1. Relatório final da cadeia de acontecimentos",
+          "page": 46,
+          "evidence": "se ter rompido o engate ligando o 16.º ao 17.º veículo, este último continuou pelo caminho da via desviada em direção à linha III, provavelmente descarrilando ao passar sobre o troço em falta no carril direito. Em continuação, tombou lateralmente de"
+        }
+      ]
+    },
+    {
+      "name": "Vila Nova de Gaia",
+      "surfaces": [
+        "Vila Nova de Gaia"
+      ],
+      "category": "station",
+      "relation": "route_point",
+      "relation_detail": "departure station",
+      "confidence": 1.0,
+      "mentions": [
+        {
+          "surface": "Vila Nova de Gaia",
+          "char_start": 567,
+          "char_end": 587,
+          "heading": "1.1. Breve descrição da ocorrência || Short description of the occurrence",
+          "page": 11,
+          "evidence": "nha II (linha geral) da estação de Marco de Canaveses. O comboio tinha marcha estabelecida entre as estações de Vila Nova de Gaia e Godim, sem paragem prevista na estação de Marco de Canaveses. Era tracionado pela locomotiva 5035 e composto por 1"
+        },
+        {
+          "surface": "Vila Nova de Gaia",
+          "char_start": 2225,
+          "char_end": 2242,
+          "heading": "1.1. Breve descrição da ocorrência || Short description of the occurrence",
+          "page": 11,
+          "evidence": "tation (on the Porto to Pocinho line, northern Portugal). The train was scheduled to run between the stations of Vila Nova de Gaia and Godim, without a scheduled stop at Marco de Canaveses station. It was hauled by diesel locomotive 5035 (STADLER Eur"
+        },
+        {
+          "surface": "Vila Nova de Gaia",
+          "char_start": 3927,
+          "char_end": 3944,
+          "heading": "2.1. Ocorrência",
+          "page": 15,
+          "evidence": "tação de Marco de Canaveses. Figura 1: Localização do acidente O comboio tinha marcha estabelecida entre as estações de Vila Nova de Gaia e Godim, sem paragem prevista na estação de Marco de Canaveses. Era tracionado pela locomotiva n.º 5035 e composto por"
+        },
+        {
+          "surface": "Vila Nova de Gaia",
+          "char_start": 26940,
+          "char_end": 26957,
+          "heading": "3.4.1.3. Verificações ao material circulante após o descarrilamento",
+          "page": 32,
+          "evidence": "posição 14 (último vagão não descarrilado), foram sujeitos a um controlo de verificação no dia 09-02-2018 na estação de Vila Nova de Gaia, sendo essas medições acompanhadas pelo GPIAAF. Todos os valores se encontravam em conformidade com os parâ"
+        }
+      ]
+    },
+    {
+      "name": "Godim",
+      "surfaces": [
+        "Godim"
+      ],
+      "category": "station",
+      "relation": "route_point",
+      "relation_detail": "destination station",
+      "confidence": 1.0,
+      "mentions": [
+        {
+          "surface": "Godim",
+          "char_start": 592,
+          "char_end": 597,
+          "heading": "1.1. Breve descrição da ocorrência || Short description of the occurrence",
+          "page": 11,
+          "evidence": "stação de Marco de Canaveses. O comboio tinha marcha estabelecida entre as estações de Vila Nova de Gaia e Godim, sem paragem prevista na estação de Marco de Canaveses. Era tracionado pela locomotiva 5035 e composto por 17 vagões q"
+        },
+        {
+          "surface": "Godim",
+          "char_start": 2247,
+          "char_end": 2252,
+          "heading": "1.1. Breve descrição da ocorrência || Short description of the occurrence",
+          "page": 11,
+          "evidence": "o Pocinho line, northern Portugal). The train was scheduled to run between the stations of Vila Nova de Gaia and Godim, without a scheduled stop at Marco de Canaveses station. It was hauled by diesel locomotive 5035 (STADLER Euro 4000 typ"
+        },
+        {
+          "surface": "Godim",
+          "char_start": 3947,
+          "char_end": 3952,
+          "heading": "2.1. Ocorrência",
+          "page": 15,
+          "evidence": "naveses. Figura 1: Localização do acidente O comboio tinha marcha estabelecida entre as estações de Vila Nova de Gaia e Godim, sem paragem prevista na estação de Marco de Canaveses. Era tracionado pela locomotiva n.º 5035 e composto por 17 vagõe"
+        }
+      ]
+    },
+    {
+      "name": "PK 59,954",
+      "surfaces": [
+        "PK 59,954"
+      ],
+      "category": "kilometre post",
+      "relation": "site",
+      "relation_detail": "kilometre location of station",
+      "confidence": 0.95,
+      "mentions": [
+        {
+          "surface": "PK 59,954",
+          "char_start": 17924,
+          "char_end": 17933,
+          "heading": "2.3.3. Infraestrutura",
+          "page": 23,
+          "evidence": "tes características principais: - Via única com bitola de 1668 mm; - A estação de Marco de Canaveses está localizada ao PK 59,954 e possui duas plataformas para serviço de passageiros, uma junto ao edifício principal e outra que serve as linhas II e"
+        }
+      ]
+    },
+    {
+      "name": "PK 59,830",
+      "surfaces": [
+        "PK 59,830"
+      ],
+      "category": "kilometre post",
+      "relation": "site",
+      "relation_detail": "initial point of derailment",
+      "confidence": 1.0,
+      "mentions": [
+        {
+          "surface": "PK 59,830",
+          "char_start": 29358,
+          "char_end": 29367,
+          "heading": "3.4.2.1. Reconhecimento no local após o acidente",
+          "page": 34,
+          "evidence": "ntralança e sobre os batentes desta. As primeiras marcas de rodado completamente fora dos carris foram identificadas ao PK 59,830, oito metros depois da ponta das lanças do AMV. Figura 17: Aspeto do itinerário encontrado após o descarrilamento Figur"
+        }
+      ]
+    },
+    {
+      "name": "sinal SA1",
+      "surfaces": [
+        "sinal SA1"
+      ],
+      "category": "signal",
+      "relation": "site",
+      "relation_detail": "entry signal opened for the train",
+      "confidence": 0.95,
+      "mentions": [
+        {
+          "surface": "sinal SA1",
+          "char_start": 30662,
+          "char_end": 30671,
+          "heading": "3.5. Documentação das ações relativas ao sistema de exploração",
+          "page": 43,
+          "evidence": "à estação de Mosteirô e, após garantia das condições de segurança, foram executados os procedimentos para a abertura do sinal SA1. Esta estação é dotada de sinalização reduzida, protegida apenas por sinais avançados com focos luminosos, dando deste"
+        }
+      ]
+    },
+    {
+      "name": "Livração",
+      "surfaces": [
+        "Livração"
+      ],
+      "category": "station",
+      "relation": "route_point",
+      "relation_detail": "previous station passed on route",
+      "confidence": 0.95,
+      "mentions": [
+        {
+          "surface": "Livração",
+          "char_start": 30454,
+          "char_end": 30462,
+          "heading": "3.5. Documentação das ações relativas ao sistema de exploração",
+          "page": 43,
+          "evidence": "receber o comboio n.º 51323, sem paragem prevista nessa estação, foi recebido e concedido o avanço desde a estação da Livração. De seguida, a estação de Marco de Canaveses efetuou também o pedido de avanço à estação de Mosteirô e, após garantia d"
+        },
+        {
+          "surface": "Livração",
+          "char_start": 32844,
+          "char_end": 32852,
+          "heading": "3.7. Ocorrências anteriores de caráter semelhante",
+          "page": 44,
+          "evidence": "ento do comboio de passageiros interregional n.º 868, no dia 15 de janeiro de 2017, à passagem pelo AMV 2 da estação da Livração (relatório GPIAAF F_RI2019/03). Embora o contexto e maioria dos fatores causais que estiveram na origem desse descarril"
+        }
+      ]
+    },
+    {
+      "name": "Mosteirô",
+      "surfaces": [
+        "Mosteirô"
+      ],
+      "category": "station",
+      "relation": "route_point",
+      "relation_detail": "next station on route",
+      "confidence": 0.95,
+      "mentions": [
+        {
+          "surface": "Mosteirô",
+          "char_start": 30555,
+          "char_end": 30563,
+          "heading": "3.5. Documentação das ações relativas ao sistema de exploração",
+          "page": 43,
+          "evidence": "desde a estação da Livração. De seguida, a estação de Marco de Canaveses efetuou também o pedido de avanço à estação de Mosteirô e, após garantia das condições de segurança, foram executados os procedimentos para a abertura do sinal SA1. Esta estaç"
+        }
+      ]
+    }
+  ]
+}

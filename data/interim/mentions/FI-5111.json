@@ -1,0 +1,356 @@
+{
+  "doc_id": "FI-5111",
+  "model_version": "gemini-3.7-flash",
+  "entities": [
+    {
+      "name": "Mussalo",
+      "surfaces": [
+        "Kotkan Mussalon sataman",
+        "Kotkan Mussalon satamaratapihalla",
+        "Kotkan Mussalon satamassa",
+        "Mussalon sataman",
+        "Kotkan Mussalossa",
+        "Mussalon satama"
+      ],
+      "category": "shunting yard",
+      "relation": "site",
+      "relation_detail": "accident yard",
+      "confidence": 0.95,
+      "mentions": [
+        {
+          "surface": "Kotkan Mussalon sataman",
+          "char_start": 104,
+          "char_end": 127,
+          "heading": "1.1 Tapahtuma -aika ja -paikka",
+          "page": 5,
+          "evidence": "## 1.1 Tapahtuma -aika ja -paikka Vaihtotyöyksikkö törmäsi raidepuskimeen ja kaksi säiliövaunua suistui Kotkan Mussalon sataman raiteella 822 perjantaina 8.7.2016 kello 21.32. Kuva 1. Onnettomuus tapahtui Kotkan Mussalon satamaratapihalla. (Kuva:"
+        },
+        {
+          "surface": "Mussalon sataman",
+          "char_start": 111,
+          "char_end": 127,
+          "heading": "1.1 Tapahtuma -aika ja -paikka",
+          "page": 5,
+          "evidence": "## 1.1 Tapahtuma -aika ja -paikka Vaihtotyöyksikkö törmäsi raidepuskimeen ja kaksi säiliövaunua suistui Kotkan Mussalon sataman raiteella 822 perjantaina 8.7.2016 kello 21.32. Kuva 1. Onnettomuus tapahtui Kotkan Mussalon satamaratapihalla. (Kuva:"
+        },
+        {
+          "surface": "Kotkan Mussalon satamaratapihalla",
+          "char_start": 205,
+          "char_end": 238,
+          "heading": "1.1 Tapahtuma -aika ja -paikka",
+          "page": 5,
+          "evidence": "iliövaunua suistui Kotkan Mussalon sataman raiteella 822 perjantaina 8.7.2016 kello 21.32. Kuva 1. Onnettomuus tapahtui Kotkan Mussalon satamaratapihalla. (Kuva: OTKES) ## 1.2 Tapahtumien kulku Perjantaina 8.7.2016 työskenteli vaihtotyöyksikkö 6423 Kotkan Mussalon satamas"
+        },
+        {
+          "surface": "Kotkan Mussalon satamassa",
+          "char_start": 335,
+          "char_end": 360,
+          "heading": "1.2 Tapahtumien kulku",
+          "page": 5,
+          "evidence": "salon satamaratapihalla. (Kuva: OTKES) ## 1.2 Tapahtumien kulku Perjantaina 8.7.2016 työskenteli vaihtotyöyksikkö 6423 Kotkan Mussalon satamassa. Yksikössä oli vaihtotyönjohtaja ja junamies. Veturi oli radio-ohjattu. Vaihtotyöyksikkö haki 43 säiliövaunua raiteelta"
+        },
+        {
+          "surface": "Mussalon sataman",
+          "char_start": 2026,
+          "char_end": 2042,
+          "heading": "1.2 Tapahtumien kulku",
+          "page": 6,
+          "evidence": "aurion ja sen, ettei vuotoja ollut. Sen jälkeen vaihtotyönjohtaja ilmoitti tapahtuneesta Kotkan liikenteenohjaajalle ja Mussalon sataman ratapihatyönohjaajalle. Kuopion hätäkeskus vastaanotti ensimmäisen hätäilmoituksen onnettomuudesta kello 21.41. Ilmoitu"
+        },
+        {
+          "surface": "Kotkan Mussalon sataman",
+          "char_start": 2300,
+          "char_end": 2323,
+          "heading": "1.2 Tapahtumien kulku",
+          "page": 6,
+          "evidence": "iikenteenohjaaja vaihtotyönjohtajan pyynnöstä. Ilmoittaja kertoi että kaksi junanvaunua oli mennyt raidepuskimesta läpi Kotkan Mussalon sataman raiteella 822, mutta vaunut olivat pysyneet pystyssä. Hän kertoi, että toisen vaunun säiliössä oli painauma, mutta vuot"
+        },
+        {
+          "surface": "Mussalon sataman",
+          "char_start": 2307,
+          "char_end": 2323,
+          "heading": "1.2 Tapahtumien kulku",
+          "page": 6,
+          "evidence": "enohjaaja vaihtotyönjohtajan pyynnöstä. Ilmoittaja kertoi että kaksi junanvaunua oli mennyt raidepuskimesta läpi Kotkan Mussalon sataman raiteella 822, mutta vaunut olivat pysyneet pystyssä. Hän kertoi, että toisen vaunun säiliössä oli painauma, mutta vuot"
+        },
+        {
+          "surface": "Mussalon sataman",
+          "char_start": 3525,
+          "char_end": 3541,
+          "heading": "1.2 Tapahtumien kulku",
+          "page": 7,
+          "evidence": "vä palomestari ja ambulanssi kello 21.58. Hälytetyt yksiköt olivat kokonaisuudessaan paikalla kello 22.09. P31 pysähtyi Mussalon sataman portilla ja tiedusteli vartijalta onnettomuudesta. Vartijalla ei ollut tietoa eikä ketään ollut opastamassa onnettomuus"
+        },
+        {
+          "surface": "Mussalon sataman",
+          "char_start": 5418,
+          "char_end": 5434,
+          "heading": "1.3.2 Onnettomuudesta aiheutuneet liikennehäiriöt",
+          "page": 8,
+          "evidence": "timellä varustettu SA3-kytkin. (Kuva: OTKES) ## 1.3.2 Onnettomuudesta aiheutuneet liikennehäiriöt Onnettomuus tapahtui Mussalon sataman raiteella 822, jonka omistaa HaminaKotka Satama Oy. Raide toimii tyhjennyspaikalle siirtoa odottavien säiliövaunujen ra"
+        },
+        {
+          "surface": "Kotkan Mussalossa",
+          "char_start": 7383,
+          "char_end": 7400,
+          "heading": "2.6 Olosuhteet",
+          "page": 11,
+          "evidence": "ekuntien viiveellä riippuen veturin tehonsäätö- ja jarrutusominaisuuksista. ## 2.6 Olosuhteet Säätila tapahtuma-aikaan Kotkan Mussalossa oli puolipilvinen. Lämpötila oli +14 °C ja lounaistuuli 5 m/s. Näkyvyys oli 30 km. ## 2.7 Onnettomuuteen liittyvät org"
+        },
+        {
+          "surface": "Kotkan Mussalon sataman",
+          "char_start": 7543,
+          "char_end": 7566,
+          "heading": "2.7 Onnettomuuteen liittyvät organisaatiot ja henkilöt",
+          "page": 11,
+          "evidence": "pötila oli +14 °C ja lounaistuuli 5 m/s. Näkyvyys oli 30 km. ## 2.7 Onnettomuuteen liittyvät organisaatiot ja henkilöt Kotkan Mussalon sataman vaihtotyöt teki VR Transpoint. Ratapihatyönohjaajana toimi tapahtumapäivän iltavuorossa 55-vuotias konduktööri, jolla o"
+        },
+        {
+          "surface": "Mussalon sataman",
+          "char_start": 7550,
+          "char_end": 7566,
+          "heading": "2.7 Onnettomuuteen liittyvät organisaatiot ja henkilöt",
+          "page": 11,
+          "evidence": "oli +14 °C ja lounaistuuli 5 m/s. Näkyvyys oli 30 km. ## 2.7 Onnettomuuteen liittyvät organisaatiot ja henkilöt Kotkan Mussalon sataman vaihtotyöt teki VR Transpoint. Ratapihatyönohjaajana toimi tapahtumapäivän iltavuorossa 55-vuotias konduktööri, jolla o"
+        },
+        {
+          "surface": "Kotkan Mussalon sataman",
+          "char_start": 13916,
+          "char_end": 13939,
+          "heading": "2.10 Turvallisuusjohtamisjärjestelmä",
+          "page": 14,
+          "evidence": "ihtotöissä tapahtui törmäyksiä ja suistumisia vuonna 2015 yhteensä yhdeksän kappaletta ja vuonna 2016 kuusi kappaletta. Kotkan Mussalon sataman vaihtotöistä vastaavan rautatieliikenteen harjoittajan VR-Yhtymä Oy:n VR Transpoint Kotkan yksikön turvallisuusjohtamis"
+        },
+        {
+          "surface": "Mussalon sataman",
+          "char_start": 13923,
+          "char_end": 13939,
+          "heading": "2.10 Turvallisuusjohtamisjärjestelmä",
+          "page": 14,
+          "evidence": "ssä tapahtui törmäyksiä ja suistumisia vuonna 2015 yhteensä yhdeksän kappaletta ja vuonna 2016 kuusi kappaletta. Kotkan Mussalon sataman vaihtotöistä vastaavan rautatieliikenteen harjoittajan VR-Yhtymä Oy:n VR Transpoint Kotkan yksikön turvallisuusjohtamis"
+        },
+        {
+          "surface": "Mussalon sataman",
+          "char_start": 27008,
+          "char_end": 27024,
+          "heading": "2.11.4 Hälyttämiseen liittyvä ohjeistus",
+          "page": 18,
+          "evidence": "isen luokan liikenteenohjauksen alueella, liikenteenohjaus vastaa onnettomuustilanteiden hoitamisesta OVROn mukaisesti. Mussalon sataman pelastussuunnitelman 11 mukaan vaarallista ainetta sisältävän vaunun suistuminen on riskikartoituksessa huomioitu risk"
+        },
+        {
+          "surface": "Mussalon satama",
+          "char_start": 27914,
+          "char_end": 27929,
+          "heading": "2.11.4 Hälyttämiseen liittyvä ohjeistus",
+          "page": 18,
+          "evidence": "I/2821/07.02.00/2016 (26.5.2016). 10 LIVI/5348/07.02.00/2015 (1.6.2016). 11 HaminaKotka Satama Oy:n pelastussuunnitelma Mussalon satama ja teollisuusalue, päivitetty 18.12.2014. Kuva 5. HaminaKotka Satama Oy:n pelastussuunnitelman liitteenä oleva toiminta"
+        },
+        {
+          "surface": "Mussalon satama",
+          "char_start": 32607,
+          "char_end": 32622,
+          "heading": "LÄHDELUETTELO",
+          "page": 27,
+          "evidence": "elmat 2013-2015 ja 2016Kouvolan Rautatie- ja Aikuiskoulutus Oy (KRAO) 18. HaminaKotka Satama Oy:n pelastussuunnitelma - Mussalon satama ja teollisuusalue. 2014 (EI JULKINEN) 19. Vaihtotyöyksikön 6423 työmääräys ilta 8.7.2016 (EI JULKINEN) 20. Työvuorolist"
+        }
+      ]
+    },
+    {
+      "name": "raide 822",
+      "surfaces": [
+        "raiteella 822",
+        "raiteelle 822",
+        "raiteen 822",
+        "raidetta 822"
+      ],
+      "category": "track",
+      "relation": "site",
+      "relation_detail": "derailment track",
+      "confidence": 1.0,
+      "mentions": [
+        {
+          "surface": "raiteella 822",
+          "char_start": 128,
+          "char_end": 141,
+          "heading": "1.1 Tapahtuma -aika ja -paikka",
+          "page": 5,
+          "evidence": "apahtuma -aika ja -paikka Vaihtotyöyksikkö törmäsi raidepuskimeen ja kaksi säiliövaunua suistui Kotkan Mussalon sataman raiteella 822 perjantaina 8.7.2016 kello 21.32. Kuva 1. Onnettomuus tapahtui Kotkan Mussalon satamaratapihalla. (Kuva: OTKES) ## 1.2"
+        },
+        {
+          "surface": "raiteelle 822",
+          "char_start": 585,
+          "char_end": 598,
+          "heading": "1.2 Tapahtumien kulku",
+          "page": 5,
+          "evidence": "aunua raiteelta 744 ja siirsi niistä viisitoista raiteelle 834. Tämän jälkeen yksikkö siirsi jäljelle jääneet 28 vaunua raiteelle 822. Näistä oli tarkoitus jättää 20 vaunua kyseiselle raiteelle. Vaihtotyönjohtaja ohjasi työntöliikettä raiteen vieressä k"
+        },
+        {
+          "surface": "raiteelle 822",
+          "char_start": 867,
+          "char_end": 880,
+          "heading": "1.2 Tapahtumien kulku",
+          "page": 5,
+          "evidence": "in 200 metrin etäisyydellä raidepuskimesta ja ohjasi työntöliikettä kohti raidepuskinta, pysäytti liikkeen sekä irrotti raiteelle 822 jäävät vaunut. Tämän jälkeen vaihtotyöyksikkö siirtyi loppujen vaunujen kanssa takaisin raiteella 834 seisoneisiin vaun"
+        },
+        {
+          "surface": "raiteella 822",
+          "char_start": 1190,
+          "char_end": 1203,
+          "heading": "1.2 Tapahtumien kulku",
+          "page": 5,
+          "evidence": "kettä oli tarkoitus jatkaa kohti raiteen päätekohtaa. Vaihtotyönjohtaja käveli raiteen 834 päähän. Tuolloin hän huomasi raiteella 822 aiemmin tehdyn vaihtoliikkeen menneen raidepuskimen läpi huoltotielle ja kahden säiliövaunun suistuneen kiskoilta. Kuva"
+        },
+        {
+          "surface": "raidetta 822",
+          "char_start": 1615,
+          "char_end": 1627,
+          "heading": "1.2 Tapahtumien kulku",
+          "page": 6,
+          "evidence": "in 15 vaunua ja sen jälkeen siirryttiin vetämällä vaihteen V821 (3) taakse 28 vaunun kanssa. Nämä 28 vaunua työnnettiin raidetta 822 (4) kohti ja niistä 20 irrotettiin kyseiselle raiteelle. Työntösuuntaan kaksi ensimmäistä vaunua menivät raidepuskimen"
+        },
+        {
+          "surface": "raiteella 822",
+          "char_start": 2324,
+          "char_end": 2337,
+          "heading": "1.2 Tapahtumien kulku",
+          "page": 6,
+          "evidence": "yönjohtajan pyynnöstä. Ilmoittaja kertoi että kaksi junanvaunua oli mennyt raidepuskimesta läpi Kotkan Mussalon sataman raiteella 822, mutta vaunut olivat pysyneet pystyssä. Hän kertoi, että toisen vaunun säiliössä oli painauma, mutta vuotoja ei ollut h"
+        },
+        {
+          "surface": "raiteelle 822",
+          "char_start": 2827,
+          "char_end": 2840,
+          "heading": "1.2 Tapahtumien kulku",
+          "page": 6,
+          "evidence": "i paikalle puhalluttamaan vaihtotyöyksikön henkilöstön. Kuva 3. Vaihtotyönjohtajan tähystyspaikka siirrettäessä vaunuja raiteelle 822. Suistuneet vaunut näkyvät nuolen osoittamassa kohdassa. (Kuva: OTKES) Hätäkeskus hälytti vaarallisten aineiden onnetto"
+        },
+        {
+          "surface": "raiteella 822",
+          "char_start": 5435,
+          "char_end": 5448,
+          "heading": "1.3.2 Onnettomuudesta aiheutuneet liikennehäiriöt",
+          "page": 8,
+          "evidence": "u SA3-kytkin. (Kuva: OTKES) ## 1.3.2 Onnettomuudesta aiheutuneet liikennehäiriöt Onnettomuus tapahtui Mussalon sataman raiteella 822, jonka omistaa HaminaKotka Satama Oy. Raide toimii tyhjennyspaikalle siirtoa odottavien säiliövaunujen raiteena. Näin o"
+        },
+        {
+          "surface": "raiteelle 822",
+          "char_start": 5731,
+          "char_end": 5744,
+          "heading": "2.2 Kalusto",
+          "page": 10,
+          "evidence": "häiriöitä rautatie- tai maantieliikenteelle. ## 2.2 Kalusto Vaihtotyöveturina oli radio-ohjattava Dr14-dieselveturi ja raiteelle 822 siirryttäessä sillä oli mukanaan 28 vaunua. Vaunut olivat venäläisiä neliakselisia säiliövaunuja sarjatunnukseltaan Vgo"
+        },
+        {
+          "surface": "raiteen 822",
+          "char_start": 20895,
+          "char_end": 20906,
+          "heading": "VR -Yhtymä Oy:n vaihtotyötä koskevassa toimintaohjeessa 4 on muun muassa:",
+          "page": 16,
+          "evidence": "itsemansa toimintamallin mukaisesti. VR Transpoint Kotkan palveluyksikön ratapihojen työohjeessa vuodelta 2015 ei ollut raiteen 822 osalta erillisiä työohjeita. ## 2.11.3 Vaarallisten aineiden rautatiekuljetukset Vaarallisten aineiden kuljetuksista s"
+        },
+        {
+          "surface": "raiteelle 822",
+          "char_start": 28156,
+          "char_end": 28169,
+          "heading": "3.1.2 Vaihtotyö",
+          "page": 20,
+          "evidence": "leva toimintakortti vaarallisten aineiden onnettomuuteen. (Kuva: HaminaKotka Satama Oy) ## 3.1.2 Vaihtotyö Vaihtoliike raiteelle 822 tehtiin radio-ohjauksella 20 vaunun mitan perusteella arvioidulta vaunujen katkaisukohdalta tähystäen. Vaihtotyönjohtaj"
+        }
+      ]
+    },
+    {
+      "name": "raide 744",
+      "surfaces": [
+        "raiteelta 744"
+      ],
+      "category": "track",
+      "relation": "route_point",
+      "relation_detail": "wagons collected from track",
+      "confidence": 1.0,
+      "mentions": [
+        {
+          "surface": "raiteelta 744",
+          "char_start": 471,
+          "char_end": 484,
+          "heading": "1.2 Tapahtumien kulku",
+          "page": 5,
+          "evidence": "satamassa. Yksikössä oli vaihtotyönjohtaja ja junamies. Veturi oli radio-ohjattu. Vaihtotyöyksikkö haki 43 säiliövaunua raiteelta 744 ja siirsi niistä viisitoista raiteelle 834. Tämän jälkeen yksikkö siirsi jäljelle jääneet 28 vaunua raiteelle 822. Näis"
+        },
+        {
+          "surface": "raiteelta 744",
+          "char_start": 1437,
+          "char_end": 1450,
+          "heading": "1.2 Tapahtumien kulku",
+          "page": 6,
+          "evidence": ". Kuva 2. Onnettomuuteen johtaneessa vaihtotyössä siirrettiin ensimmäisenä vaihtoliikkeenä 43 vaunua veturilla työntäen raiteelta 744 (1) raiteelle 834. Raiteelle 834 (2) jätettiin 15 vaunua ja sen jälkeen siirryttiin vetämällä vaihteen V821 (3) taakse"
+        }
+      ]
+    },
+    {
+      "name": "raide 834",
+      "surfaces": [
+        "raiteelle 834",
+        "raiteella 834",
+        "raiteen 834"
+      ],
+      "category": "track",
+      "relation": "route_point",
+      "relation_detail": "wagons moved to track",
+      "confidence": 1.0,
+      "mentions": [
+        {
+          "surface": "raiteelle 834",
+          "char_start": 514,
+          "char_end": 527,
+          "heading": "1.2 Tapahtumien kulku",
+          "page": 5,
+          "evidence": "ja junamies. Veturi oli radio-ohjattu. Vaihtotyöyksikkö haki 43 säiliövaunua raiteelta 744 ja siirsi niistä viisitoista raiteelle 834. Tämän jälkeen yksikkö siirsi jäljelle jääneet 28 vaunua raiteelle 822. Näistä oli tarkoitus jättää 20 vaunua kyseisell"
+        },
+        {
+          "surface": "raiteella 834",
+          "char_start": 969,
+          "char_end": 982,
+          "heading": "1.2 Tapahtumien kulku",
+          "page": 5,
+          "evidence": "keen sekä irrotti raiteelle 822 jäävät vaunut. Tämän jälkeen vaihtotyöyksikkö siirtyi loppujen vaunujen kanssa takaisin raiteella 834 seisoneisiin vaunuihin kiinni. Jarrujohto kytkettiin ja jarrujärjestelmän täytyttyä liikettä oli tarkoitus jatkaa kohti"
+        },
+        {
+          "surface": "raiteen 834",
+          "char_start": 1149,
+          "char_end": 1160,
+          "heading": "1.2 Tapahtumien kulku",
+          "page": 5,
+          "evidence": "ettiin ja jarrujärjestelmän täytyttyä liikettä oli tarkoitus jatkaa kohti raiteen päätekohtaa. Vaihtotyönjohtaja käveli raiteen 834 päähän. Tuolloin hän huomasi raiteella 822 aiemmin tehdyn vaihtoliikkeen menneen raidepuskimen läpi huoltotielle ja kah"
+        },
+        {
+          "surface": "raiteelle 834",
+          "char_start": 1455,
+          "char_end": 1468,
+          "heading": "1.2 Tapahtumien kulku",
+          "page": 6,
+          "evidence": "uuteen johtaneessa vaihtotyössä siirrettiin ensimmäisenä vaihtoliikkeenä 43 vaunua veturilla työntäen raiteelta 744 (1) raiteelle 834. Raiteelle 834 (2) jätettiin 15 vaunua ja sen jälkeen siirryttiin vetämällä vaihteen V821 (3) taakse 28 vaunun kanssa."
+        }
+      ]
+    },
+    {
+      "name": "vaihde V821",
+      "surfaces": [
+        "vaihteen V821"
+      ],
+      "category": "switch",
+      "relation": "route_point",
+      "relation_detail": "shunted behind switch",
+      "confidence": 1.0,
+      "mentions": [
+        {
+          "surface": "vaihteen V821",
+          "char_start": 1545,
+          "char_end": 1558,
+          "heading": "1.2 Tapahtumien kulku",
+          "page": 6,
+          "evidence": "la työntäen raiteelta 744 (1) raiteelle 834. Raiteelle 834 (2) jätettiin 15 vaunua ja sen jälkeen siirryttiin vetämällä vaihteen V821 (3) taakse 28 vaunun kanssa. Nämä 28 vaunua työnnettiin raidetta 822 (4) kohti ja niistä 20 irrotettiin kyseiselle rait"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,22 @@
+# Reported entities per country per category in the thesis graphs, split by integration
+# outcome: Level 3 (linked entities and the distinct register entries they reach) and the
+# Level-2 NIL causes (awaiting entry, class absent, class unlinked, unresolved).
+PREFIX railkg: <https://w3id.org/railkg/>
+SELECT ?country ?category
+       (COUNT(DISTINCT ?entity) AS ?integrated)
+       (COUNT(DISTINCT ?linked) AS ?level3)
+       (COUNT(DISTINCT ?entry) AS ?level3Targets)
+       (SUM(IF(COALESCE(?reason, "") = "no-candidate", 1, 0)) AS ?awaitingEntry)
+       (SUM(IF(COALESCE(?reason, "") = "class-absent", 1, 0)) AS ?classAbsent)
+       (SUM(IF(COALESCE(?reason, "") = "class-unlinked", 1, 0)) AS ?classUnlinked)
+       (SUM(IF(COALESCE(?reason, "") = "unresolved", 1, 0)) AS ?unresolved)
+WHERE {
+  GRAPH <https://w3id.org/railkg/graph/accidents/entities> {
+    ?entity a railkg:ReportedEntity ; railkg:occurrence ?occurrence ; railkg:category ?category .
+    OPTIONAL { ?link railkg:entity ?entity ; railkg:registerEntry ?entry . BIND(?entity AS ?linked) }
+    OPTIONAL { ?entity railkg:nilReason ?reason }
+  }
+  GRAPH <https://w3id.org/railkg/graph/accidents/erail> { ?occurrence railkg:country ?country }
+}
+GROUP BY ?country ?category
+ORDER BY ?country ?category

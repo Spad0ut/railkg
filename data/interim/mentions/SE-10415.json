@@ -1,0 +1,1495 @@
+{
+  "doc_id": "SE-10415",
+  "model_version": "gemini-3.7-flash",
+  "entities": [
+    {
+      "name": "Blackvreten",
+      "surfaces": [
+        "Blackvretens driftplatsdel",
+        "Blackvreten"
+      ],
+      "category": "small station",
+      "relation": "site",
+      "relation_detail": "derailment location",
+      "confidence": 1.0,
+      "mentions": [
+        {
+          "surface": "Blackvretens driftplatsdel",
+          "char_start": 204,
+          "char_end": 230,
+          "heading": "1. SAMMANFATTNING",
+          "page": 4,
+          "evidence": "7900 från Stockholm C mot Arlanda flygplats med 67 passagerare ombord. När tåget i 178 km/tim passerade växel 106 på Blackvretens driftplatsdel brast ett svetsförband till växelns rörliga korsningsspets. Korsningsspetsen flyttade sig ur läge under tåget och den a"
+        },
+        {
+          "surface": "Blackvretens driftplatsdel",
+          "char_start": 1541,
+          "char_end": 1567,
+          "heading": "Beslutet att inleda en utredning",
+          "page": 8,
+          "evidence": "nleda en utredning SHK underrättades den 27 maj 2023 om att en urspårning inträffat med resandetåg 7900 samma morgon på Blackvretens driftplatsdel, Stockholms län. SHK påbörjade samma dag en olycksplatsundersökning. Den 29 maj 2023 beslutade SHK att utreda händelse"
+        },
+        {
+          "surface": "Blackvretens driftplatsdel",
+          "char_start": 2784,
+          "char_end": 2810,
+          "heading": "a) Händelsen och bakgrundsinformation",
+          "page": 9,
+          "evidence": "023, kl. 04.35. Väderuppgifter:, 1 = Arlanda flygplats registrerade kl. 04.00 7 °C, uppehåll och svag vind. Plats:, 1 = Blackvretens driftplatsdel inom Arlanda driftplats. Infrastrukturförvaltare:, 1 = A-Train AB. Trafikledning:, 1 = Trafikverket. Linjetyp:, 1 = Huv"
+        },
+        {
+          "surface": "Blackvreten",
+          "char_start": 3661,
+          "char_end": 3672,
+          "heading": "Händelseförloppet",
+          "page": 10,
+          "evidence": "bord på tåget fanns 67 passagerare, föraren och en tågvärd. Tåget framfördes i 178 km/tim när det kl. 04.34 närmade sig Blackvreten, några kilometer, söder om Arlanda flygplats, se figur 1. Infartssignal 122 visade 'kör' vilket medgav föraren att"
+        },
+        {
+          "surface": "Blackvretens driftplatsdel",
+          "char_start": 3832,
+          "char_end": 3858,
+          "heading": "Händelseförloppet",
+          "page": 10,
+          "evidence": "plats, se figur 1. Infartssignal 122 visade 'kör' vilket medgav föraren att köra i upp till 200 km/tim genom Blackvretens driftplatsdel. Figur 1 visar platsen för urspårningen, Blackvreten, norr om Stockholm. I den infällda kartvyn visas tågets färdväg me"
+        },
+        {
+          "surface": "Blackvreten",
+          "char_start": 3900,
+          "char_end": 3911,
+          "heading": "Händelseförloppet",
+          "page": 10,
+          "evidence": "raren att köra i upp till 200 km/tim genom Blackvretens driftplatsdel. Figur 1 visar platsen för urspårningen, Blackvreten, norr om Stockholm. I den infällda kartvyn visas tågets färdväg med röd linje. Den avslutande streckade röda linjen vis"
+        },
+        {
+          "surface": "Blackvreten",
+          "char_start": 4803,
+          "char_end": 4814,
+          "heading": "Händelseförloppet",
+          "page": 11,
+          "evidence": "id sidan av rälerna och studsade slutligen över flera växlar innan tåget stannade parallellt med A-Trains depåbyggnad i Blackvreten, se figur 2. Figur 2 visar norra delen av Blackvretens driftplatsdel, med det urspårade tåget och depåanläggningen i ba"
+        },
+        {
+          "surface": "Blackvretens driftplatsdel",
+          "char_start": 4857,
+          "char_end": 4883,
+          "heading": "Händelseförloppet",
+          "page": 11,
+          "evidence": "växlar innan tåget stannade parallellt med A-Trains depåbyggnad i Blackvreten, se figur 2. Figur 2 visar norra delen av Blackvretens driftplatsdel, med det urspårade tåget och depåanläggningen i bakgrunden. Tågets färdväg visas med streckade röda linjer. Tågets sist"
+        },
+        {
+          "surface": "Blackvreten",
+          "char_start": 6564,
+          "char_end": 6575,
+          "heading": "Händelseförloppet",
+          "page": 12,
+          "evidence": "öraren sände kl. 04.37 ett järnvägsnödanrop från förarhyttens MobiSIR 5 : 'Stopp för alla tåg mellan Arlanda och Blackvreten. Möjlig urspårning'. Meddelandet gick ut till trafikcentralen samt till alla tåg i närområdet. Tågklareraren bekräfta"
+        },
+        {
+          "surface": "Blackvreten",
+          "char_start": 9556,
+          "char_end": 9567,
+          "heading": "Räddningsinsatsen",
+          "page": 13,
+          "evidence": "n trafikcentralen till SOS Alarm ger inte några uppgifter om tågets GPS-position eller motsvarande. Vid urspårningen i Blackvreten förmedlade Trafikverkets trafikcentral positionen till SOS Alarm med nummer på två kontaktledningsstolpar. Räddningstjä"
+        },
+        {
+          "surface": "Blackvreten",
+          "char_start": 9787,
+          "char_end": 9798,
+          "heading": "Räddningsinsatsen",
+          "page": 13,
+          "evidence": "tolpar. Räddningstjänsten hade ingen kännedom om nummer på kontaktledningsstolpar men valde att åka mot A-Trains depå i Blackvreten. På väg mot olycksplatsen fick räddningstjänsten kl. 04.46 kompletterande information om att två vagnar spårat ur men i"
+        },
+        {
+          "surface": "Blackvreten",
+          "char_start": 11596,
+          "char_end": 11607,
+          "heading": "Spårtekniska anläggningar",
+          "page": 15,
+          "evidence": "a tågtrafiken fram till år 2050 (även andra järnvägsföretag framför tåg på Arlandabanan mot en avgift). Driftplatsdelen Blackvreten, som ingår i Arlanda driftplats, har tre huvudspår. Spår 9 och 10 är de två huvudspåren från och till Stockholm. Spår 8"
+        },
+        {
+          "surface": "Blackvretens driftplatsdel",
+          "char_start": 11906,
+          "char_end": 11932,
+          "heading": "Spårtekniska anläggningar",
+          "page": 16,
+          "evidence": "örsta tillåtna hastighet 200 km/tim. För tåg till och från spår 8 är hastigheten 50 km/tim. En schematisk spårplan över Blackvretens driftplatsdel framgår av figur 5. Tåg 7900 framfördes genom växel 107 och 106 till spår 9 och vidare genom växlarna 103 och 102 i rik"
+        },
+        {
+          "surface": "Blackvretens driftplatsdel",
+          "char_start": 12107,
+          "char_end": 12133,
+          "heading": "Spårtekniska anläggningar",
+          "page": 16,
+          "evidence": "7 och 106 till spår 9 och vidare genom växlarna 103 och 102 i riktning mot Arlanda/Uppsala. Figur 5 visar en skiss över Blackvretens driftplatsdel med av urspårningen berörda växlar samt färdvägen för tåg 7900 markerade av SHK. Källa: A-Train AB. Växel 106 trafikera"
+        },
+        {
+          "surface": "Blackvreten",
+          "char_start": 12867,
+          "char_end": 12878,
+          "heading": "Infrastrukturen",
+          "page": 17,
+          "evidence": "02 mot det urspårade tåget. Olika rälsbrott bedöms ha orsakats av krafter från redan urspårade vagnar. I södra änden av Blackvreten kunde utredarna iaktta att växel 106 hade ett avvikande läge för den rörliga korsningen. Korsningsspetsen befann sig i"
+        },
+        {
+          "surface": "Blackvretens driftplatsdel",
+          "char_start": 20337,
+          "char_end": 20363,
+          "heading": "Manöverlogg signalställverk",
+          "page": 26,
+          "evidence": "korsningspartiet. I figur 19 och 20 framgår även att det fanns en tågväg ställd söderut, fram till signal 121, norr om Blackvretens driftplatsdel. Tågvägen gällde tåg 71, ett SJ AB nattåg, som vid tidpunkten för urspårningen befann sig norr om och före uppehållet v"
+        },
+        {
+          "surface": "Blackvreten",
+          "char_start": 21255,
+          "char_end": 21266,
+          "heading": "Fordon som trafikerar Arlandabanan",
+          "page": 30,
+          "evidence": ". SHK har inte undersökt om eller hur variationer i gångdynamik mellan olika fordonstyper särskilt påverkat växel 106 i Blackvreten. Ingen fordonstyp trafikerar enbart Arlandabanan utan framförs även på Trafikverkets infrastruktur. ## Besiktningsanmä"
+        },
+        {
+          "surface": "Blackvreten",
+          "char_start": 23426,
+          "char_end": 23437,
+          "heading": "Spårläge",
+          "page": 35,
+          "evidence": "leranserna ställer krav på underhållsåtgärder eller akut felavhjälpning. SHK har tagit del av uppgifter för spårläget i Blackvreten och växel 106 från år 2018. ## Trafikverkets växlar med rörlig korsningsspets Trafikverket har 135 växlar med rörlig k"
+        },
+        {
+          "surface": "Blackvreten",
+          "char_start": 23929,
+          "char_end": 23940,
+          "heading": "Trafikverkets växlar med rörlig korsningsspets",
+          "page": 36,
+          "evidence": "ningen. Den första drivanslutningsplattan, vid korsningsspetsen, har liknande konstruktion som växlarna i 103 och 106 i Blackvreten. ## Växlar av typen EVR-60E-300-1:9 Trafikverket har nio växlar av typen EVR-60E-300-1:9 med sidoplacerat JEA73 växeld"
+        },
+        {
+          "surface": "Blackvreten",
+          "char_start": 24143,
+          "char_end": 24154,
+          "heading": "Växlar av typen EVR-60E-300-1:9",
+          "page": 37,
+          "evidence": "300-1:9 med sidoplacerat JEA73 växeldriv och drivanslutningsplatta i sin infrastruktur, motsvarande växel 103 och 106 i Blackvreten. Sju av växlarna finns i Gällivare, en i Kiruna och en i Murjek. I växlarna i Gällivare och Kiruna är största tillåtna"
+        },
+        {
+          "surface": "Blackvreten",
+          "char_start": 24504,
+          "char_end": 24515,
+          "heading": "Växlar av typen EVR-60E-300-1:9",
+          "page": 37,
+          "evidence": "uktionen. Vidare skiljer sig mängden trafik samt typen av tåg och fordon som trafikerar dessa växlar i förhållande till Blackvreten. Trafikverket har ytterligare tre växlar av typen EVR-60E-300-1:9, dock med slipersintegrerade växeldriv och e"
+        },
+        {
+          "surface": "Blackvreten",
+          "char_start": 24762,
+          "char_end": 24773,
+          "heading": "Växlar i Skavstaby",
+          "page": 37,
+          "evidence": "typ av infästning och kontroll av korsningsspetsen. ## Växlar i Skavstaby Driftplatsen Skavstaby, strax söder om Blackvreten, har åtta växlar av typen EVR-UIC60-2500-1:27,5 med rörlig korsningsspets. De har två växeldriv och drivanslutning"
+        },
+        {
+          "surface": "Blackvreten",
+          "char_start": 25078,
+          "char_end": 25089,
+          "heading": "Växlar i Skavstaby",
+          "page": 37,
+          "evidence": "s i rakläget till och från Arlandabanan i upp till 200 km/tim. De är därför mest jämförbara med växlarna i Blackvreten avseende passerande fordonstyper och hastighet. Växlarna läggs om mer frekvent, ungefär 300 gånger per dygn och trafike"
+        },
+        {
+          "surface": "Blackvreten",
+          "char_start": 26292,
+          "char_end": 26303,
+          "heading": "a) Hur spårade tåg 7900 ur?",
+          "page": 45,
+          "evidence": "till spår 9 samtidigt som föraren inte uppfattade några missljud från första vagnens passage genom växel 106 i Blackvreten. Sannolikt hade drivanslutningsplattan i växel 106 inte brustit helt när tåget körde in över växeln. Till följd av kraf"
+        },
+        {
+          "surface": "Blackvreten",
+          "char_start": 33093,
+          "char_end": 33104,
+          "heading": "f) Kan andra växlar med rörlig korsningsspets påverkas?",
+          "page": 49,
+          "evidence": ". Vissa växlar har dock många besiktningsanmärkningar om exempelvis glapp och lösa bultar, liknande växel 106 i Blackvreten. Det kan tyda på förekomsten av dynamiska laster även i Trafikverkets växlar med rörliga korsningspartier"
+        },
+        {
+          "surface": "Blackvreten",
+          "char_start": 34157,
+          "char_end": 34168,
+          "heading": "f) Kan andra växlar med rörlig korsningsspets påverkas?",
+          "page": 49,
+          "evidence": "säkerställa den mekaniska förbindelsen från korsningsspets till indikering. Efter bytet av växlarna 103 och 106 i Blackvreten har A-Train inga drivanslutningsplattor kvar i sin infrastruktur. De nya slipersintegrerade växeldriven, av typen Easys"
+        },
+        {
+          "surface": "Blackvretens driftplatsdel",
+          "char_start": 35620,
+          "char_end": 35646,
+          "heading": "d) Utredningsresultat",
+          "page": 51,
+          "evidence": "er för att säkerställa drivanslutningsplattornas hållfasthet och funktion. ## d) Utredningsresultat - a) Växel 106 på Blackvretens driftplatsdel byttes år 2008 till följd av högt slitage och stort underhållsbehov. - b) Den nya växeln fick rörlig korsning med sidop"
+        },
+        {
+          "surface": "Blackvretens driftplatsdel",
+          "char_start": 36382,
+          "char_end": 36408,
+          "heading": "d) Utredningsresultat",
+          "page": 51,
+          "evidence": "esandetåg 7900 på väg från Stockholm C till Arlanda med 67 passarerare och två anställda ombord. - g) Tåget närmade sig Blackvretens driftplatsdel i 178 km/tim. - h) Signalsystemet bekräftade säkrad rörelse genom växel 106 till spår 9. - i) Drivanslutningsplattan i"
+        },
+        {
+          "surface": "Blackvreten",
+          "char_start": 37780,
+          "char_end": 37791,
+          "heading": "5 Visuell undersökning av växel 106 på plats",
+          "page": 69,
+          "evidence": "besiktningar eller underhåll av växeln. ## 5 Visuell undersökning av växel 106 på plats Den 26 september 2023 besöktes Blackvreten för att undersöka växel 106 på plats innan demontering. Vid besöket undersöktes den rörliga korsningsspetsen och rälen"
+        }
+      ]
+    },
+    {
+      "name": "Arlandabanan",
+      "surfaces": [
+        "Arlandabanan"
+      ],
+      "category": "line",
+      "relation": "site",
+      "relation_detail": "line of occurrence",
+      "confidence": 1.0,
+      "mentions": [
+        {
+          "surface": "Arlandabanan",
+          "char_start": 11101,
+          "char_end": 11113,
+          "heading": "Spårtekniska anläggningar",
+          "page": 15,
+          "evidence": "änstens arbete under evakueringen cirka en timme efter olyckan. Foto: Brandkåren Attunda. ## Spårtekniska anläggningar Arlandabanan går ut i en båge öster om Ostkustbanan mellan Stockholm och Uppsala, via Arlanda flygplats. Banan började byggas 1995 a"
+        },
+        {
+          "surface": "Arlandabanan",
+          "char_start": 11304,
+          "char_end": 11316,
+          "heading": "Spårtekniska anläggningar",
+          "page": 15,
+          "evidence": "ia Arlanda flygplats. Banan började byggas 1995 av bland annat NCC Construction Sverige AB med privat finansiering. När Arlandabanan stod klar hösten 1999 överlämnades anläggningen till staten. A-Train leasar därefter tillbaka järnvägen med en"
+        },
+        {
+          "surface": "Arlandabanan",
+          "char_start": 11551,
+          "char_end": 11563,
+          "heading": "Spårtekniska anläggningar",
+          "page": 15,
+          "evidence": "d en exklusiv koncession, dvs. rätten att köra tågtrafiken fram till år 2050 (även andra järnvägsföretag framför tåg på Arlandabanan mot en avgift). Driftplatsdelen Blackvreten, som ingår i Arlanda driftplats, har tre huvudspår. Spår 9 och 10 är de två"
+        },
+        {
+          "surface": "Arlandabanan",
+          "char_start": 20839,
+          "char_end": 20851,
+          "heading": "Fordon som trafikerar Arlandabanan",
+          "page": 30,
+          "evidence": "nalställverket att ge 'kör' i signalerna till något annat tåg förbi olycksplatsen på spår 10. ## Fordon som trafikerar Arlandabanan Arlandabanan trafikeras av resandetåg (godståg framförs på sträckan via Märsta). Utöver Arlanda Express for"
+        },
+        {
+          "surface": "Arlandabanan",
+          "char_start": 20852,
+          "char_end": 20864,
+          "heading": "Fordon som trafikerar Arlandabanan",
+          "page": 30,
+          "evidence": "t att ge 'kör' i signalerna till något annat tåg förbi olycksplatsen på spår 10. ## Fordon som trafikerar Arlandabanan Arlandabanan trafikeras av resandetåg (godståg framförs på sträckan via Märsta). Utöver Arlanda Express fordon X3, fra"
+        },
+        {
+          "surface": "Arlandabanan",
+          "char_start": 21303,
+          "char_end": 21315,
+          "heading": "Fordon som trafikerar Arlandabanan",
+          "page": 30,
+          "evidence": "r i gångdynamik mellan olika fordonstyper särskilt påverkat växel 106 i Blackvreten. Ingen fordonstyp trafikerar enbart Arlandabanan utan framförs även på Trafikverkets infrastruktur. ## Besiktningsanmärkningar i växel 106 A-Train har redovisat att s"
+        },
+        {
+          "surface": "Arlandabanan",
+          "char_start": 24989,
+          "char_end": 25001,
+          "heading": "Växlar i Skavstaby",
+          "page": 37,
+          "evidence": "ldriv och drivanslutningsplattor till den rörliga korsningen. Flera av växlarna trafikeras i rakläget till och från Arlandabanan i upp till 200 km/tim. De är därför mest jämförbara med växlarna i Blackvreten avseende passerande fordonstype"
+        }
+      ]
+    },
+    {
+      "name": "Stockholm C",
+      "surfaces": [
+        "Stockholm C",
+        "Stockholm"
+      ],
+      "category": "passenger terminal",
+      "relation": "route_point",
+      "relation_detail": "departure station of train 7900",
+      "confidence": 1.0,
+      "mentions": [
+        {
+          "surface": "Stockholm C",
+          "char_start": 97,
+          "char_end": 108,
+          "heading": "1. SAMMANFATTNING",
+          "page": 4,
+          "evidence": "## 1. SAMMANFATTNING Morgonen den 27 maj 2023 framfördes Arlanda Express tåg 7900 från Stockholm C mot Arlanda flygplats med 67 passagerare ombord. När tåget i 178 km/tim passerade växel 106 på Blackvretens driftplatsd"
+        },
+        {
+          "surface": "Stockholm",
+          "char_start": 97,
+          "char_end": 106,
+          "heading": "1. SAMMANFATTNING",
+          "page": 4,
+          "evidence": "## 1. SAMMANFATTNING Morgonen den 27 maj 2023 framfördes Arlanda Express tåg 7900 från Stockholm C mot Arlanda flygplats med 67 passagerare ombord. När tåget i 178 km/tim passerade växel 106 på Blackvretens driftplat"
+        },
+        {
+          "surface": "Stockholm C",
+          "char_start": 3467,
+          "char_end": 3478,
+          "heading": "Händelseförloppet",
+          "page": 10,
+          "evidence": "= Begränsade läckage av olja från fordon ## Händelseförloppet Morgonen den 27 maj 2023 kl. 04.20 avgick tåg 7900 från Stockholm C som dagens första Arlanda Express 3 till Arlanda flygplats. Ombord på tåget fanns 67 passagerare, föraren och en tågvär"
+        },
+        {
+          "surface": "Stockholm",
+          "char_start": 3467,
+          "char_end": 3476,
+          "heading": "Händelseförloppet",
+          "page": 10,
+          "evidence": "= Begränsade läckage av olja från fordon ## Händelseförloppet Morgonen den 27 maj 2023 kl. 04.20 avgick tåg 7900 från Stockholm C som dagens första Arlanda Express 3 till Arlanda flygplats. Ombord på tåget fanns 67 passagerare, föraren och en tågv"
+        },
+        {
+          "surface": "Stockholm",
+          "char_start": 3921,
+          "char_end": 3930,
+          "heading": "Händelseförloppet",
+          "page": 10,
+          "evidence": "upp till 200 km/tim genom Blackvretens driftplatsdel. Figur 1 visar platsen för urspårningen, Blackvreten, norr om Stockholm. I den infällda kartvyn visas tågets färdväg med röd linje. Den avslutande streckade röda linjen visar översiktligt var"
+        },
+        {
+          "surface": "Stockholm",
+          "char_start": 4262,
+          "char_end": 4271,
+          "heading": "Händelseförloppet",
+          "page": 10,
+          "evidence": "&fs=true, © Lantmäteriet/Infotrader i Ronneby AB 3 Arlanda Express är produktnamn för de tåg som A-Train kör mellan Stockholm och Arlanda flygplats. Föraren har beskrivit att den första indikationen på att något inträffat var att lam"
+        },
+        {
+          "surface": "Stockholm",
+          "char_start": 8956,
+          "char_end": 8965,
+          "heading": "Räddningsinsatsen",
+          "page": 13,
+          "evidence": "larmsamtalet fel med upptagetton. Tågklareraren försökte då i stället ringa till räddningstjänstens räddningscentral i Stockholm. Operatören där meddelade att larmning bör ske direkt till SOS Alarm och föreslog tågklareraren att ringa ett larmsamta"
+        },
+        {
+          "surface": "Stockholm",
+          "char_start": 11160,
+          "char_end": 11169,
+          "heading": "Spårtekniska anläggningar",
+          "page": 15,
+          "evidence": "kan. Foto: Brandkåren Attunda. ## Spårtekniska anläggningar Arlandabanan går ut i en båge öster om Ostkustbanan mellan Stockholm och Uppsala, via Arlanda flygplats. Banan började byggas 1995 av bland annat NCC Construction Sverige AB med privat fin"
+        },
+        {
+          "surface": "Stockholm",
+          "char_start": 11710,
+          "char_end": 11719,
+          "heading": "Spårtekniska anläggningar",
+          "page": 15,
+          "evidence": "delen Blackvreten, som ingår i Arlanda driftplats, har tre huvudspår. Spår 9 och 10 är de två huvudspåren från och till Stockholm. Spår 8 är förbindelsen till A-Trains depå. På spår 9 och 10 är största tillåtna hastighet 200 km/tim. För tåg till och"
+        },
+        {
+          "surface": "Stockholm C",
+          "char_start": 36289,
+          "char_end": 36300,
+          "heading": "d) Utredningsresultat",
+          "page": 51,
+          "evidence": "attans drag- och kontrollstänger år 2017 respektive 2020. - f) Morgonen den 27 maj 2023 var resandetåg 7900 på väg från Stockholm C till Arlanda med 67 passarerare och två anställda ombord. - g) Tåget närmade sig Blackvretens driftplatsdel i 178 km/ti"
+        },
+        {
+          "surface": "Stockholm",
+          "char_start": 36289,
+          "char_end": 36298,
+          "heading": "d) Utredningsresultat",
+          "page": 51,
+          "evidence": "attans drag- och kontrollstänger år 2017 respektive 2020. - f) Morgonen den 27 maj 2023 var resandetåg 7900 på väg från Stockholm C till Arlanda med 67 passarerare och två anställda ombord. - g) Tåget närmade sig Blackvretens driftplatsdel i 178 km/"
+        }
+      ]
+    },
+    {
+      "name": "Arlanda central",
+      "surfaces": [
+        "Arlanda flygplats",
+        "Arlanda",
+        "Arlanda central",
+        "Arlanda C"
+      ],
+      "category": "station",
+      "relation": "route_point",
+      "relation_detail": "destination of train 7900",
+      "confidence": 1.0,
+      "mentions": [
+        {
+          "surface": "Arlanda",
+          "char_start": 63,
+          "char_end": 70,
+          "heading": "1. SAMMANFATTNING",
+          "page": 4,
+          "evidence": "## 1. SAMMANFATTNING Morgonen den 27 maj 2023 framfördes Arlanda Express tåg 7900 från Stockholm C mot Arlanda flygplats med 67 passagerare ombord. När tåget i 178 km/tim passerade"
+        },
+        {
+          "surface": "Arlanda flygplats",
+          "char_start": 113,
+          "char_end": 130,
+          "heading": "1. SAMMANFATTNING",
+          "page": 4,
+          "evidence": "## 1. SAMMANFATTNING Morgonen den 27 maj 2023 framfördes Arlanda Express tåg 7900 från Stockholm C mot Arlanda flygplats med 67 passagerare ombord. När tåget i 178 km/tim passerade växel 106 på Blackvretens driftplatsdel brast ett svetsförb"
+        },
+        {
+          "surface": "Arlanda",
+          "char_start": 113,
+          "char_end": 120,
+          "heading": "1. SAMMANFATTNING",
+          "page": 4,
+          "evidence": "## 1. SAMMANFATTNING Morgonen den 27 maj 2023 framfördes Arlanda Express tåg 7900 från Stockholm C mot Arlanda flygplats med 67 passagerare ombord. När tåget i 178 km/tim passerade växel 106 på Blackvretens driftplatsdel brast ett"
+        },
+        {
+          "surface": "Arlanda flygplats",
+          "char_start": 2701,
+          "char_end": 2718,
+          "heading": "a) Händelsen och bakgrundsinformation",
+          "page": 9,
+          "evidence": "on Typ av händelse:, 1 = Urspårning av ett resandetåg. Tidpunkt:, 1 = Den 27 maj 2023, kl. 04.35. Väderuppgifter:, 1 = Arlanda flygplats registrerade kl. 04.00 7 °C, uppehåll och svag vind. Plats:, 1 = Blackvretens driftplatsdel inom Arlanda driftplats. In"
+        },
+        {
+          "surface": "Arlanda",
+          "char_start": 2701,
+          "char_end": 2708,
+          "heading": "a) Händelsen och bakgrundsinformation",
+          "page": 9,
+          "evidence": "on Typ av händelse:, 1 = Urspårning av ett resandetåg. Tidpunkt:, 1 = Den 27 maj 2023, kl. 04.35. Väderuppgifter:, 1 = Arlanda flygplats registrerade kl. 04.00 7 °C, uppehåll och svag vind. Plats:, 1 = Blackvretens driftplatsdel inom Arlanda drif"
+        },
+        {
+          "surface": "Arlanda",
+          "char_start": 2816,
+          "char_end": 2823,
+          "heading": "a) Händelsen och bakgrundsinformation",
+          "page": 9,
+          "evidence": "1 = Arlanda flygplats registrerade kl. 04.00 7 °C, uppehåll och svag vind. Plats:, 1 = Blackvretens driftplatsdel inom Arlanda driftplats. Infrastrukturförvaltare:, 1 = A-Train AB. Trafikledning:, 1 = Trafikverket. Linjetyp:, 1 = Huvudspår. Typ a"
+        },
+        {
+          "surface": "Arlanda",
+          "char_start": 3497,
+          "char_end": 3504,
+          "heading": "Händelseförloppet",
+          "page": 10,
+          "evidence": "från fordon ## Händelseförloppet Morgonen den 27 maj 2023 kl. 04.20 avgick tåg 7900 från Stockholm C som dagens första Arlanda Express 3 till Arlanda flygplats. Ombord på tåget fanns 67 passagerare, föraren och en tågvärd. Tåget framfördes i 178"
+        },
+        {
+          "surface": "Arlanda flygplats",
+          "char_start": 3520,
+          "char_end": 3537,
+          "heading": "Händelseförloppet",
+          "page": 10,
+          "evidence": "eförloppet Morgonen den 27 maj 2023 kl. 04.20 avgick tåg 7900 från Stockholm C som dagens första Arlanda Express 3 till Arlanda flygplats. Ombord på tåget fanns 67 passagerare, föraren och en tågvärd. Tåget framfördes i 178 km/tim när det kl. 04.34 närmade"
+        },
+        {
+          "surface": "Arlanda",
+          "char_start": 3520,
+          "char_end": 3527,
+          "heading": "Händelseförloppet",
+          "page": 10,
+          "evidence": "eförloppet Morgonen den 27 maj 2023 kl. 04.20 avgick tåg 7900 från Stockholm C som dagens första Arlanda Express 3 till Arlanda flygplats. Ombord på tåget fanns 67 passagerare, föraren och en tågvärd. Tåget framfördes i 178 km/tim när det kl. 04.3"
+        },
+        {
+          "surface": "Arlanda flygplats",
+          "char_start": 3700,
+          "char_end": 3717,
+          "heading": "Händelseförloppet",
+          "page": 10,
+          "evidence": "aren och en tågvärd. Tåget framfördes i 178 km/tim när det kl. 04.34 närmade sig Blackvreten, några kilometer, söder om Arlanda flygplats, se figur 1. Infartssignal 122 visade 'kör' vilket medgav föraren att köra i upp till 200 km/tim genom Black"
+        },
+        {
+          "surface": "Arlanda",
+          "char_start": 3700,
+          "char_end": 3707,
+          "heading": "Händelseförloppet",
+          "page": 10,
+          "evidence": "aren och en tågvärd. Tåget framfördes i 178 km/tim när det kl. 04.34 närmade sig Blackvreten, några kilometer, söder om Arlanda flygplats, se figur 1. Infartssignal 122 visade 'kör' vilket medgav föraren att köra i upp till 200 km/tim ge"
+        },
+        {
+          "surface": "Arlanda",
+          "char_start": 4197,
+          "char_end": 4204,
+          "heading": "Händelseförloppet",
+          "page": 10,
+          "evidence": "från Eniro, https://kartor.eniro.se/?c=59.475430,18.085556&z=11&fs=true, © Lantmäteriet/Infotrader i Ronneby AB 3 Arlanda Express är produktnamn för de tåg som A-Train kör mellan Stockholm och Arlanda flygplats. Föraren har beskrivit att"
+        },
+        {
+          "surface": "Arlanda flygplats",
+          "char_start": 4276,
+          "char_end": 4293,
+          "heading": "Händelseförloppet",
+          "page": 10,
+          "evidence": "Lantmäteriet/Infotrader i Ronneby AB 3 Arlanda Express är produktnamn för de tåg som A-Train kör mellan Stockholm och Arlanda flygplats. Föraren har beskrivit att den första indikationen på att något inträffat var att lampan 'putsbroms' 4 tänd"
+        },
+        {
+          "surface": "Arlanda",
+          "char_start": 4276,
+          "char_end": 4283,
+          "heading": "Händelseförloppet",
+          "page": 10,
+          "evidence": "Lantmäteriet/Infotrader i Ronneby AB 3 Arlanda Express är produktnamn för de tåg som A-Train kör mellan Stockholm och Arlanda flygplats. Föraren har beskrivit att den första indikationen på att något inträffat var att lampan 'putsbro"
+        },
+        {
+          "surface": "Arlanda",
+          "char_start": 6550,
+          "char_end": 6557,
+          "heading": "Händelseförloppet",
+          "page": 12,
+          "evidence": "lektricitet. Föraren sände kl. 04.37 ett järnvägsnödanrop från förarhyttens MobiSIR 5 : 'Stopp för alla tåg mellan Arlanda och Blackvreten. Möjlig urspårning'. Meddelandet gick ut till trafikcentralen samt till alla tåg i närområdet. Tågk"
+        },
+        {
+          "surface": "Arlanda",
+          "char_start": 7597,
+          "char_end": 7604,
+          "heading": "Händelseförloppet",
+          "page": 12,
+          "evidence": "on, kontakt med SOS Alarm för att bättre förklara sina skador. Tågvärden bad två passagerare, kabinpersonal på väg till Arlanda, att stanna med mannen tills räddningstjänsten anlände. Tågvärden observerade att en person nödöppnat en dörr och att n"
+        },
+        {
+          "surface": "Arlanda flygplats",
+          "char_start": 11187,
+          "char_end": 11204,
+          "heading": "Spårtekniska anläggningar",
+          "page": 15,
+          "evidence": "da. ## Spårtekniska anläggningar Arlandabanan går ut i en båge öster om Ostkustbanan mellan Stockholm och Uppsala, via Arlanda flygplats. Banan började byggas 1995 av bland annat NCC Construction Sverige AB med privat finansiering. När Arlandabanan stod kl"
+        },
+        {
+          "surface": "Arlanda",
+          "char_start": 11187,
+          "char_end": 11194,
+          "heading": "Spårtekniska anläggningar",
+          "page": 15,
+          "evidence": "da. ## Spårtekniska anläggningar Arlandabanan går ut i en båge öster om Ostkustbanan mellan Stockholm och Uppsala, via Arlanda flygplats. Banan började byggas 1995 av bland annat NCC Construction Sverige AB med privat finansiering. När Arlandaban"
+        },
+        {
+          "surface": "Arlanda",
+          "char_start": 11621,
+          "char_end": 11628,
+          "heading": "Spårtekniska anläggningar",
+          "page": 15,
+          "evidence": "r 2050 (även andra järnvägsföretag framför tåg på Arlandabanan mot en avgift). Driftplatsdelen Blackvreten, som ingår i Arlanda driftplats, har tre huvudspår. Spår 9 och 10 är de två huvudspåren från och till Stockholm. Spår 8 är förbindelsen till"
+        },
+        {
+          "surface": "Arlanda",
+          "char_start": 12062,
+          "char_end": 12069,
+          "heading": "Spårtekniska anläggningar",
+          "page": 16,
+          "evidence": "v figur 5. Tåg 7900 framfördes genom växel 107 och 106 till spår 9 och vidare genom växlarna 103 och 102 i riktning mot Arlanda/Uppsala. Figur 5 visar en skiss över Blackvretens driftplatsdel med av urspårningen berörda växlar samt färdvägen för t"
+        },
+        {
+          "surface": "Arlanda",
+          "char_start": 16321,
+          "char_end": 16328,
+          "heading": "Övervakningskamera",
+          "page": 23,
+          "evidence": "rain hade en övervakningskamera för depåområdet som dokumenterade när tåg 7900 passerade. Kameran var riktad mot Arlanda och visade därför inte platsen för själva urspårningen. Filmen startar kl. 04.34.50 och tåget blir synligt till hög"
+        },
+        {
+          "surface": "Arlanda",
+          "char_start": 18888,
+          "char_end": 18895,
+          "heading": "Manöverlogg signalställverk",
+          "page": 25,
+          "evidence": "h 102 innan tåget stannar. ## Manöverlogg signalställverk Närmast föregående tåg som passerat spår 9 innan olyckan var Arlanda Express tåg 7880 kl. 00.49, i riktning mot Arlanda. Före det passerade ett MTR pendeltåg mot Uppsala kl. 00.42. Trafikv"
+        },
+        {
+          "surface": "Arlanda",
+          "char_start": 18939,
+          "char_end": 18946,
+          "heading": "Manöverlogg signalställverk",
+          "page": 25,
+          "evidence": "ällverk Närmast föregående tåg som passerat spår 9 innan olyckan var Arlanda Express tåg 7880 kl. 00.49, i riktning mot Arlanda. Före det passerade ett MTR pendeltåg mot Uppsala kl. 00.42. Trafikverket loggar signalsystemets manöversystem. Dat"
+        },
+        {
+          "surface": "Arlanda",
+          "char_start": 19145,
+          "char_end": 19152,
+          "heading": "Manöverlogg signalställverk",
+          "page": 25,
+          "evidence": "gar signalsystemets manöversystem. Data visar att tåg 7900 hade en låst tågväg norrut över spår 9 och vidare mot Arlanda. Klockan 04.34.50 befann sig tåget över växel 106, se figur 19. Figur 19. Det röda strecket visar tåg 7900 vid färd öve"
+        },
+        {
+          "surface": "Arlanda central",
+          "char_start": 20486,
+          "char_end": 20501,
+          "heading": "Manöverlogg signalställverk",
+          "page": 26,
+          "evidence": "ågvägen gällde tåg 71, ett SJ AB nattåg, som vid tidpunkten för urspårningen befann sig norr om och före uppehållet vid Arlanda central. Tågklareraren spärrade av sträckan söder om Arlanda C klockan 04.37.30. Signalen från Arlanda C gick då till"
+        },
+        {
+          "surface": "Arlanda",
+          "char_start": 20486,
+          "char_end": 20493,
+          "heading": "Manöverlogg signalställverk",
+          "page": 26,
+          "evidence": "ågvägen gällde tåg 71, ett SJ AB nattåg, som vid tidpunkten för urspårningen befann sig norr om och före uppehållet vid Arlanda central. Tågklareraren spärrade av sträckan söder om Arlanda C klockan 04.37.30. Signalen från Arlanda C gick"
+        },
+        {
+          "surface": "Arlanda",
+          "char_start": 20553,
+          "char_end": 20560,
+          "heading": "Manöverlogg signalställverk",
+          "page": 26,
+          "evidence": "pårningen befann sig norr om och före uppehållet vid Arlanda central. Tågklareraren spärrade av sträckan söder om Arlanda C klockan 04.37.30. Signalen från Arlanda C gick då till 'stopp' för tåg 71. De uppkomna skadorna på spåret och i vä"
+        },
+        {
+          "surface": "Arlanda C",
+          "char_start": 20553,
+          "char_end": 20563,
+          "heading": "Manöverlogg signalställverk",
+          "page": 26,
+          "evidence": "pårningen befann sig norr om och före uppehållet vid Arlanda central. Tågklareraren spärrade av sträckan söder om Arlanda C klockan 04.37.30. Signalen från Arlanda C gick då till 'stopp' för tåg 71. De uppkomna skadorna på spåret och i växla"
+        },
+        {
+          "surface": "Arlanda",
+          "char_start": 20598,
+          "char_end": 20605,
+          "heading": "Manöverlogg signalställverk",
+          "page": 26,
+          "evidence": "let vid Arlanda central. Tågklareraren spärrade av sträckan söder om Arlanda C klockan 04.37.30. Signalen från Arlanda C gick då till 'stopp' för tåg 71. De uppkomna skadorna på spåret och i växlarna 101-103 hade även förhindrat signalstä"
+        },
+        {
+          "surface": "Arlanda C",
+          "char_start": 20598,
+          "char_end": 20607,
+          "heading": "Manöverlogg signalställverk",
+          "page": 26,
+          "evidence": "let vid Arlanda central. Tågklareraren spärrade av sträckan söder om Arlanda C klockan 04.37.30. Signalen från Arlanda C gick då till 'stopp' för tåg 71. De uppkomna skadorna på spåret och i växlarna 101-103 hade även förhindrat signalställ"
+        },
+        {
+          "surface": "Arlanda",
+          "char_start": 20950,
+          "char_end": 20957,
+          "heading": "Fordon som trafikerar Arlandabanan",
+          "page": 30,
+          "evidence": "afikerar Arlandabanan Arlandabanan trafikeras av resandetåg (godståg framförs på sträckan via Märsta). Utöver Arlanda Express fordon X3, framförs frekvent pendeltåg av typen X60, regionaltåg av typerna X40 och ER1 samt fjärrtåg av"
+        },
+        {
+          "surface": "Arlanda",
+          "char_start": 25309,
+          "char_end": 25316,
+          "heading": "Växlar i Skavstaby",
+          "page": 37,
+          "evidence": "per dygn och trafikeras i kurvläget av tåg till eller från Märsta i upp till 130 km/tim. År 2022 trafikerades banan mot Arlanda av 16,6 miljoner bruttoton. En fjärdedel av trafiken (4,2 miljoner bruttoton) var Arlanda Express-tåg av typen X3. Data"
+        },
+        {
+          "surface": "Arlanda",
+          "char_start": 25399,
+          "char_end": 25406,
+          "heading": "Växlar i Skavstaby",
+          "page": 37,
+          "evidence": "r 2022 trafikerades banan mot Arlanda av 16,6 miljoner bruttoton. En fjärdedel av trafiken (4,2 miljoner bruttoton) var Arlanda Express-tåg av typen X3. Data från Trafikverkets säkerhetsbesiktningar visar att de åtta växlarna i Skavstaby"
+        },
+        {
+          "surface": "Arlanda",
+          "char_start": 36306,
+          "char_end": 36313,
+          "heading": "d) Utredningsresultat",
+          "page": 51,
+          "evidence": "kontrollstänger år 2017 respektive 2020. - f) Morgonen den 27 maj 2023 var resandetåg 7900 på väg från Stockholm C till Arlanda med 67 passarerare och två anställda ombord. - g) Tåget närmade sig Blackvretens driftplatsdel i 178 km/tim. - h) Signa"
+        }
+      ]
+    },
+    {
+      "name": "växel 106",
+      "surfaces": [
+        "växel 106"
+      ],
+      "category": "switch",
+      "relation": "site",
+      "relation_detail": "switch where derailment occurred",
+      "confidence": 1.0,
+      "mentions": [
+        {
+          "surface": "växel 106",
+          "char_start": 191,
+          "char_end": 200,
+          "heading": "1. SAMMANFATTNING",
+          "page": 4,
+          "evidence": "Express tåg 7900 från Stockholm C mot Arlanda flygplats med 67 passagerare ombord. När tåget i 178 km/tim passerade växel 106 på Blackvretens driftplatsdel brast ett svetsförband till växelns rörliga korsningsspets. Korsningsspetsen flyttade sig"
+        },
+        {
+          "surface": "växel 106",
+          "char_start": 859,
+          "char_end": 868,
+          "heading": "1. SAMMANFATTNING",
+          "page": 4,
+          "evidence": "en hade bindfel 1 och utmattningssprickor. Den direkta orsaken till urspårningen var att den rörliga korsningsspetsen i växel 106 flyttades ur läge när svetsförbandet i drivanslutningsplattan brast till följd av restbrott. Dynamiska lastfall från pa"
+        },
+        {
+          "surface": "växel 106",
+          "char_start": 1226,
+          "char_end": 1235,
+          "heading": "1. SAMMANFATTNING",
+          "page": 4,
+          "evidence": "2 bindfel. På systemnivå var drivanslutningsplattan inte konstruerad för de lastfall och förutsättningar som förelåg i växel 106, samtidigt som regler och rutiner för säkerhetsbesiktning och underhåll inte var utformade att identifiera och åtgärda"
+        },
+        {
+          "surface": "växel 106",
+          "char_start": 2247,
+          "char_end": 2257,
+          "heading": "Beslutet att inleda en utredning",
+          "page": 8,
+          "evidence": "undersökningen avser innan undersökningen avslutas och rapporten är färdig. Med ledning av iakttagelser av skador i växel 106 informerade SHK Transportstyrelsens beredskap för händelser i spårtrafik på lördag eftermiddag den 27 maj. Beslu"
+        },
+        {
+          "surface": "växel 106",
+          "char_start": 12906,
+          "char_end": 12915,
+          "heading": "Infrastrukturen",
+          "page": 17,
+          "evidence": "rott bedöms ha orsakats av krafter från redan urspårade vagnar. I södra änden av Blackvreten kunde utredarna iaktta att växel 106 hade ett avvikande läge för den rörliga korsningen. Korsningsspetsen befann sig i ett mittläge, se figur 8. För tå"
+        },
+        {
+          "surface": "växel 106",
+          "char_start": 13156,
+          "char_end": 13166,
+          "heading": "Infrastrukturen",
+          "page": 17,
+          "evidence": "mot spår 9 skulle spetsen ha legat an till vänster i korsningspartiet. Figur 8 visar korsningspartiet i växel 106. Den vita pilen pekar på korsningsspetsen i ett okontrollerat mittläge. Det urspårade tåget befinner sig i bak"
+        },
+        {
+          "surface": "växel 106",
+          "char_start": 13498,
+          "char_end": 13507,
+          "heading": "Infrastrukturen",
+          "page": 19,
+          "evidence": "igur 9 där den vita pilen pekar på skador på vänster sida av själva korsningsspetsen. Parallellt med korsningspartiet i växel 106 observerades diagonala märken på höger räl. Märkena motsvarade att löpytor på hjulaxlarnas högra hjul förflyttat sig åt"
+        },
+        {
+          "surface": "växel 106",
+          "char_start": 13710,
+          "char_end": 13719,
+          "heading": "Infrastrukturen",
+          "page": 19,
+          "evidence": "axlarnas högra hjul förflyttat sig åt vänster, se figur 10. Figur 10 visar höger räl, parallellt med korsningspartiet i växel 106. På den högra bilden framgår märkena som visar var hjulens löpytor förflyttade sig diagonalt över rälhuvudet. Före kors"
+        },
+        {
+          "surface": "växel 106",
+          "char_start": 13854,
+          "char_end": 13863,
+          "heading": "Infrastrukturen",
+          "page": 20,
+          "evidence": "bilden framgår märkena som visar var hjulens löpytor förflyttade sig diagonalt över rälhuvudet. Före korsningspartiet i växel 106 och vidare bakåt i tågets färdväg fanns inga tecken på urspårade hjulaxlar eller andra relevanta skador. Växelt"
+        },
+        {
+          "surface": "växel 106",
+          "char_start": 14004,
+          "char_end": 14013,
+          "heading": "Infrastrukturen",
+          "page": 20,
+          "evidence": "ågets färdväg fanns inga tecken på urspårade hjulaxlar eller andra relevanta skador. Växeltungorna i början av växel 106 var i sina rätta lägen. Efter korsningspartiet syntes de första märkena av urspårade hjul till vänster om respektive rä"
+        },
+        {
+          "surface": "växel 106",
+          "char_start": 14281,
+          "char_end": 14290,
+          "heading": "Infrastrukturen",
+          "page": 20,
+          "evidence": "ar urspårningsmärken på vänster sida om respektive räl vidare till spår 9. Sammantaget visade avsaknaden av skador före växel 106, korsningsspetsens mittläge, skadorna på spetsens vänstra sida samt de diagonala märkena på höger räl att hjulflänsar g"
+        },
+        {
+          "surface": "växel 106",
+          "char_start": 14557,
+          "char_end": 14566,
+          "heading": "Infrastrukturen",
+          "page": 20,
+          "evidence": "gsspetsen och att hjulaxlar därefter spårat ur till vänster i färdriktningen. Växeldrivet till den rörliga korsningen i växel 106 kontrollerades. Den mekaniska låsningen och de elektriska kontakterna intog alla lägen som om korsningsspetsen hade leg"
+        },
+        {
+          "surface": "växel 106",
+          "char_start": 18607,
+          "char_end": 18616,
+          "heading": "Fordonsloggar",
+          "page": 25,
+          "evidence": "rtloggerns data. Källa: A-Train AB. En tolkning av data är att den inledande kraftiga rörelsen uppkommit vid passage av växel 106, där de vänstra hjulen och hjulaxlarna lyfte över korsningspartiet. Den avslutande serien med kraftiga rörelser motsvar"
+        },
+        {
+          "surface": "växel 106",
+          "char_start": 19193,
+          "char_end": 19202,
+          "heading": "Manöverlogg signalställverk",
+          "page": 25,
+          "evidence": "r att tåg 7900 hade en låst tågväg norrut över spår 9 och vidare mot Arlanda. Klockan 04.34.50 befann sig tåget över växel 106, se figur 19. Figur 19. Det röda strecket visar tåg 7900 vid färd över växel 106, markerad med ett blått R. Den vita pi"
+        },
+        {
+          "surface": "växel 106",
+          "char_start": 19274,
+          "char_end": 19283,
+          "heading": "Manöverlogg signalställverk",
+          "page": 25,
+          "evidence": "Klockan 04.34.50 befann sig tåget över växel 106, se figur 19. Figur 19. Det röda strecket visar tåg 7900 vid färd över växel 106, markerad med ett blått R. Den vita pilen är tillförd av SHK för att visa tågets färdriktning. Källa: Trafikverket Tret"
+        },
+        {
+          "surface": "växel 106",
+          "char_start": 21243,
+          "char_end": 21252,
+          "heading": "Fordon som trafikerar Arlandabanan",
+          "page": 30,
+          "evidence": "personvagnar. SHK har inte undersökt om eller hur variationer i gångdynamik mellan olika fordonstyper särskilt påverkat växel 106 i Blackvreten. Ingen fordonstyp trafikerar enbart Arlandabanan utan framförs även på Trafikverkets infrastruktur. ## B"
+        },
+        {
+          "surface": "växel 106",
+          "char_start": 21397,
+          "char_end": 21406,
+          "heading": "Besiktningsanmärkningar i växel 106",
+          "page": 33,
+          "evidence": "donstyp trafikerar enbart Arlandabanan utan framförs även på Trafikverkets infrastruktur. ## Besiktningsanmärkningar i växel 106 A-Train har redovisat att sex säkerhetsbesiktningar genomförts varje år 2015-2022. Under den tiden har 33 anmärkninga"
+        },
+        {
+          "surface": "växel 106",
+          "char_start": 22216,
+          "char_end": 22225,
+          "heading": "Besiktningsanmärkningar i växel 106",
+          "page": 33,
+          "evidence": "fel, en defekt stödknap. I samband med underhållsåtgärder natten mot den 9 maj 2023 identifierades sprickor i växel 106. Trafikverket noterade växeln som farbar i vänsterläge, till spår 8. Felet åtgärdades efterföljande natt. A-Train har p"
+        },
+        {
+          "surface": "växel 106",
+          "char_start": 23442,
+          "char_end": 23451,
+          "heading": "Spårläge",
+          "page": 35,
+          "evidence": "er krav på underhållsåtgärder eller akut felavhjälpning. SHK har tagit del av uppgifter för spårläget i Blackvreten och växel 106 från år 2018. ## Trafikverkets växlar med rörlig korsningsspets Trafikverket har 135 växlar med rörlig korsningsspets,"
+        },
+        {
+          "surface": "växel 106",
+          "char_start": 26279,
+          "char_end": 26289,
+          "heading": "a) Hur spårade tåg 7900 ur?",
+          "page": 45,
+          "evidence": "ljde rälerna till spår 9 samtidigt som föraren inte uppfattade några missljud från första vagnens passage genom växel 106 i Blackvreten. Sannolikt hade drivanslutningsplattan i växel 106 inte brustit helt när tåget körde in över växeln. Till"
+        },
+        {
+          "surface": "växel 106",
+          "char_start": 26345,
+          "char_end": 26354,
+          "heading": "a) Hur spårade tåg 7900 ur?",
+          "page": 45,
+          "evidence": "gra missljud från första vagnens passage genom växel 106 i Blackvreten. Sannolikt hade drivanslutningsplattan i växel 106 inte brustit helt när tåget körde in över växeln. Till följd av krafter från passerande hjulaxlar uppstod sedan restbro"
+        },
+        {
+          "surface": "växel 106",
+          "char_start": 28710,
+          "char_end": 28719,
+          "heading": "d) Hur har korsningspartiet i växel 106 påverkats?",
+          "page": 47,
+          "evidence": "att välta eller kollidera med föremål vid sidan av spåret med stora skador som följd. ## d) Hur har korsningspartiet i växel 106 påverkats? Dynamiska laster bedöms ha varit drivande för de omfattande utmattningssprickorna i svetsförbanden."
+        },
+        {
+          "surface": "växel 106",
+          "char_start": 29906,
+          "char_end": 29915,
+          "heading": "d) Hur har korsningspartiet i växel 106 påverkats?",
+          "page": 47,
+          "evidence": "ade mätningar och reduceringar av spårvidd som mätvagnen registrerat på en sträcka av flera meter i korsningspartiet av växel 106. Den andra änden av den rörliga korsningen var fast förbunden med rälen till spår 9 och kunde inte röra sig"
+        },
+        {
+          "surface": "växel 106",
+          "char_start": 31184,
+          "char_end": 31193,
+          "heading": "d) Hur har korsningspartiet i växel 106 påverkats?",
+          "page": 48,
+          "evidence": "ingspartiets höjdled har sannolikt medfört liknande rörelser i drivanslutningsplattan. Drivanslutningsplattan i växel 106 byttes ut till följd av slitage i hålen till dragoch kontrollstängerna. Åtgärden att montera bussningar i hålen utförde"
+        },
+        {
+          "surface": "växel 106",
+          "char_start": 33078,
+          "char_end": 33088,
+          "heading": "f) Kan andra växlar med rörlig korsningsspets påverkas?",
+          "page": 49,
+          "evidence": "slutningsplatta. Vissa växlar har dock många besiktningsanmärkningar om exempelvis glapp och lösa bultar, liknande växel 106 i Blackvreten. Det kan tyda på förekomsten av dynamiska laster även i Trafikverkets växlar med rörliga k"
+        },
+        {
+          "surface": "växel 106",
+          "char_start": 33282,
+          "char_end": 33291,
+          "heading": "f) Kan andra växlar med rörlig korsningsspets påverkas?",
+          "page": 49,
+          "evidence": "även i Trafikverkets växlar med rörliga korsningspartier och drivanslutningsplattor. Andra växlar av samma typ som växel 106, i Trafikverkets infrastruktur och Köpenhamns metro, trafikeras i lägre hastigheter än 200 km/tim. Dynamiska krafter fr"
+        },
+        {
+          "surface": "växel 106",
+          "char_start": 34418,
+          "char_end": 34427,
+          "heading": "f) Kan andra växlar med rörlig korsningsspets påverkas?",
+          "page": 49,
+          "evidence": "en annan typ av drivning, infästning och direkt kontroll av korsningsspetsens läge. Erfarenheterna och historiken från växel 106 visar samtidigt på särskilda förutsättningar och problematiskt högt slitage. Även den nya typen av växeldriv kan k"
+        },
+        {
+          "surface": "växel 106",
+          "char_start": 34643,
+          "char_end": 34652,
+          "heading": "f) Kan andra växlar med rörlig korsningsspets påverkas?",
+          "page": 49,
+          "evidence": "n av växeldriv kan komma att påverkas negativt av icke beaktade dynamiska laster. Besiktning och underhåll av växel 106 bör därför följas upp proaktivt i syfte att identifiera eventuella okända brister och därmed säkerställa en trafiksäke"
+        },
+        {
+          "surface": "växel 106",
+          "char_start": 36475,
+          "char_end": 36484,
+          "heading": "d) Utredningsresultat",
+          "page": 51,
+          "evidence": "rd. - g) Tåget närmade sig Blackvretens driftplatsdel i 178 km/tim. - h) Signalsystemet bekräftade säkrad rörelse genom växel 106 till spår 9. - i) Drivanslutningsplattan i växel 106 gick sönder när tågets första hjulaxlar hade passerat växeln. - j)"
+        },
+        {
+          "surface": "växel 106",
+          "char_start": 36528,
+          "char_end": 36537,
+          "heading": "d) Utredningsresultat",
+          "page": 51,
+          "evidence": "i 178 km/tim. - h) Signalsystemet bekräftade säkrad rörelse genom växel 106 till spår 9. - i) Drivanslutningsplattan i växel 106 gick sönder när tågets första hjulaxlar hade passerat växeln. - j) Den rörliga korsningsspetsen lämnade sitt rätta läge"
+        },
+        {
+          "surface": "växel 106",
+          "char_start": 37157,
+          "char_end": 37166,
+          "heading": "d) Utredningsresultat",
+          "page": 52,
+          "evidence": "uter till följd av problem med larmning till SOS Alarm och oklarheter om tågets position. - p) Drivanslutningsplattan i växel 106 hade utmattningssprickor i alla svetsar mellan bottenplattan och vinklarna som fäster i korsningsspetsen. - q) Restbrot"
+        },
+        {
+          "surface": "växel 106",
+          "char_start": 37730,
+          "char_end": 37739,
+          "heading": "5 Visuell undersökning av växel 106 på plats",
+          "page": 69,
+          "evidence": "te en av de delar som kontrollerades vid säkerhetsbesiktningar eller underhåll av växeln. ## 5 Visuell undersökning av växel 106 på plats Den 26 september 2023 besöktes Blackvreten för att undersöka växel 106 på plats innan demontering. Vid besöket"
+        },
+        {
+          "surface": "växel 106",
+          "char_start": 37810,
+          "char_end": 37819,
+          "heading": "5 Visuell undersökning av växel 106 på plats",
+          "page": 69,
+          "evidence": "v växeln. ## 5 Visuell undersökning av växel 106 på plats Den 26 september 2023 besöktes Blackvreten för att undersöka växel 106 på plats innan demontering. Vid besöket undersöktes den rörliga korsningsspetsen och rälen med avseende på nötning och"
+        },
+        {
+          "surface": "växel 106",
+          "char_start": 38752,
+          "char_end": 38761,
+          "heading": "5 Visuell undersökning av växel 106 på plats",
+          "page": 69,
+          "evidence": "petsen rör sig lite i sidled (nöter) eller upp och ner (slår) mot glidplanet vid tågpassager. Figur 20. Drönarbild över växel 106 från SHK Figur 21. Sättning i spetsens glidplan markerat, läget är där spetsen ligger när växeln ligger i rakt läge."
+        }
+      ]
+    },
+    {
+      "name": "växel 107",
+      "surfaces": [
+        "växel 107"
+      ],
+      "category": "switch",
+      "relation": "route_point",
+      "relation_detail": "passed before derailment",
+      "confidence": 0.95,
+      "mentions": [
+        {
+          "surface": "växel 107",
+          "char_start": 11979,
+          "char_end": 11988,
+          "heading": "Spårtekniska anläggningar",
+          "page": 16,
+          "evidence": "igheten 50 km/tim. En schematisk spårplan över Blackvretens driftplatsdel framgår av figur 5. Tåg 7900 framfördes genom växel 107 och 106 till spår 9 och vidare genom växlarna 103 och 102 i riktning mot Arlanda/Uppsala. Figur 5 visar en skiss över B"
+        }
+      ]
+    },
+    {
+      "name": "spår 9",
+      "surfaces": [
+        "spår 9"
+      ],
+      "category": "track",
+      "relation": "site",
+      "relation_detail": "track along which train derailed",
+      "confidence": 1.0,
+      "mentions": [
+        {
+          "surface": "spår 9",
+          "char_start": 11767,
+          "char_end": 11773,
+          "heading": "Spårtekniska anläggningar",
+          "page": 16,
+          "evidence": "e huvudspår. Spår 9 och 10 är de två huvudspåren från och till Stockholm. Spår 8 är förbindelsen till A-Trains depå. På spår 9 och 10 är största tillåtna hastighet 200 km/tim. För tåg till och från spår 8 är hastigheten 50 km/tim. En schematisk s"
+        },
+        {
+          "surface": "spår 9",
+          "char_start": 12002,
+          "char_end": 12008,
+          "heading": "Spårtekniska anläggningar",
+          "page": 16,
+          "evidence": "chematisk spårplan över Blackvretens driftplatsdel framgår av figur 5. Tåg 7900 framfördes genom växel 107 och 106 till spår 9 och vidare genom växlarna 103 och 102 i riktning mot Arlanda/Uppsala. Figur 5 visar en skiss över Blackvretens driftpla"
+        },
+        {
+          "surface": "spår 9",
+          "char_start": 12296,
+          "char_end": 12302,
+          "heading": "Spårtekniska anläggningar",
+          "page": 16,
+          "evidence": "rdvägen för tåg 7900 markerade av SHK. Källa: A-Train AB. Växel 106 trafikeras i huvudsak som motväxel 7 rakt fram till spår 9. I den andra änden av spår 8 och 9, trafikeras växel 103 i huvudsak som medväxel 8 i sitt raka läge från spår 9. ## Ol"
+        },
+        {
+          "surface": "spår 9",
+          "char_start": 12408,
+          "char_end": 12414,
+          "heading": "Spårtekniska anläggningar",
+          "page": 16,
+          "evidence": "am till spår 9. I den andra änden av spår 8 och 9, trafikeras växel 103 i huvudsak som medväxel 8 i sitt raka läge från spår 9. ## Olycksplatsundersökning Inledningsvis undersöktes fordonen, därefter spårområdet bakåt i tågets färdriktning, med"
+        },
+        {
+          "surface": "spår 9",
+          "char_start": 12543,
+          "char_end": 12549,
+          "heading": "Olycksplatsundersökning",
+          "page": 17,
+          "evidence": "cksplatsundersökning Inledningsvis undersöktes fordonen, därefter spårområdet bakåt i tågets färdriktning, med fokus på spår 9 och tågets färdväg. ## Infrastrukturen Spårområdet hade stora skador som bedöms ha orsakats i samband med a"
+        },
+        {
+          "surface": "spår 9",
+          "char_start": 13043,
+          "char_end": 13050,
+          "heading": "Infrastrukturen",
+          "page": 17,
+          "evidence": "t avvikande läge för den rörliga korsningen. Korsningsspetsen befann sig i ett mittläge, se figur 8. För tåg mot spår 9 skulle spetsen ha legat an till vänster i korsningspartiet. Figur 8 visar korsningspartiet i växel 106. D"
+        },
+        {
+          "surface": "spår 9",
+          "char_start": 14228,
+          "char_end": 14234,
+          "heading": "Infrastrukturen",
+          "page": 20,
+          "evidence": "vänster om respektive räl, se figur 11. Figur 11 visar urspårningsmärken på vänster sida om respektive räl vidare till spår 9. Sammantaget visade avsaknaden av skador före växel 106, korsningsspetsens mittläge, skadorna på spetsens vänstra sida"
+        },
+        {
+          "surface": "spår 9",
+          "char_start": 14870,
+          "char_end": 14876,
+          "heading": "Infrastrukturen",
+          "page": 20,
+          "evidence": "och i kontroll även i signalställverket. Figur 12 visar att växeldrivet av typen JEA73 intog rätta lägen för färd till spår 9. Vid kontroll av dragstängerna från växeldrivet till den rörliga korsningen observerades att den så kallade drivan"
+        },
+        {
+          "surface": "spår 9",
+          "char_start": 16995,
+          "char_end": 17001,
+          "heading": "Övervakningskamera",
+          "page": 23,
+          "evidence": "älerna i växlarna 103 och 102, se figur 16. Figur 16 visar fyra klipp från övervakningskameran när tåg 7900 passerar på spår 9. De vita pilarna pekar på platsen för växel 103. Den gula pilen pekar på den fjärde vagnen, när den studsar över rälern"
+        },
+        {
+          "surface": "spår 9",
+          "char_start": 18863,
+          "char_end": 18869,
+          "heading": "Manöverlogg signalställverk",
+          "page": 25,
+          "evidence": "agen över växlarna 103 och 102 innan tåget stannar. ## Manöverlogg signalställverk Närmast föregående tåg som passerat spår 9 innan olyckan var Arlanda Express tåg 7880 kl. 00.49, i riktning mot Arlanda. Före det passerade ett MTR pendeltåg mot"
+        },
+        {
+          "surface": "spår 9",
+          "char_start": 19123,
+          "char_end": 19129,
+          "heading": "Manöverlogg signalställverk",
+          "page": 25,
+          "evidence": ".42. Trafikverket loggar signalsystemets manöversystem. Data visar att tåg 7900 hade en låst tågväg norrut över spår 9 och vidare mot Arlanda. Klockan 04.34.50 befann sig tåget över växel 106, se figur 19. Figur 19. Det röda strecket visa"
+        },
+        {
+          "surface": "spår 9",
+          "char_start": 19457,
+          "char_end": 19463,
+          "heading": "Manöverlogg signalställverk",
+          "page": 25,
+          "evidence": "av SHK för att visa tågets färdriktning. Källa: Trafikverket Trettio sekunder senare, kl. 04.35.20 hade tåget passerat spår 9 och påverkat växlarna 103, 102 och 101 så att de gått ur kontroll i signalställverket, se figur 20. Figur 20 visar när"
+        },
+        {
+          "surface": "spår 9",
+          "char_start": 19607,
+          "char_end": 19613,
+          "heading": "Manöverlogg signalställverk",
+          "page": 25,
+          "evidence": "03, 102 och 101 så att de gått ur kontroll i signalställverket, se figur 20. Figur 20 visar när tåg 7900 passerat förbi spår 9 och stannat under de röda siffrorna 007900, till höger om växlarna 103, 102 och 101 i vitt. Den vita färgen indikerar t"
+        },
+        {
+          "surface": "spår 9",
+          "char_start": 20174,
+          "char_end": 20180,
+          "heading": "Manöverlogg signalställverk",
+          "page": 26,
+          "evidence": "d sidan av spåret. Den påverkades därför inte av urspårningen. Växel 106 indikerade rätt läge i signalställverket, till spår 9, även efter att tåg 7900 spårat ur i korsningspartiet. I figur 19 och 20 framgår även att det fanns en tågväg ställd sö"
+        },
+        {
+          "surface": "spår 9",
+          "char_start": 26177,
+          "char_end": 26183,
+          "heading": "a) Hur spårade tåg 7900 ur?",
+          "page": 45,
+          "evidence": "ll variationer i antalet anmärkningar. ## a) Hur spårade tåg 7900 ur? Den första vagnen i tåg 7900 följde rälerna till spår 9 samtidigt som föraren inte uppfattade några missljud från första vagnens passage genom växel 106 i Blackvreten"
+        },
+        {
+          "surface": "spår 9",
+          "char_start": 27492,
+          "char_end": 27498,
+          "heading": "a) Hur spårade tåg 7900 ur?",
+          "page": 45,
+          "evidence": "ättningen har här anpassats efter olyckans typ och omfattning. Övervakningsfilmen visar att tåget förflyttade sig utmed spår 9 med tio urspårade hjulaxlar. Komfortloggerns data visar ökade vertikala rörelser under cirka tio sekunder. Under förfly"
+        },
+        {
+          "surface": "spår 9",
+          "char_start": 27631,
+          "char_end": 27637,
+          "heading": "a) Hur spårade tåg 7900 ur?",
+          "page": 46,
+          "evidence": "årade hjulaxlar. Komfortloggerns data visar ökade vertikala rörelser under cirka tio sekunder. Under förflyttning utmed spår 9 började tåget att nödbromsa, sannolikt till följd av skador och elektriska fel i boggierna. Hastigheten var dock fortsa"
+        },
+        {
+          "surface": "spår 9",
+          "char_start": 27850,
+          "char_end": 27856,
+          "heading": "a) Hur spårade tåg 7900 ur?",
+          "page": 46,
+          "evidence": "Hastigheten var dock fortsatt hög när det urspårade hjulaxlarna lyftes över rälerna i växlarna 103 och 102, i slutet av spår 9. Övervakningsfilmen visar att vagnarna studsade kraftigt från den andra boggin på den andra vagnen. Komfortloggerns dat"
+        },
+        {
+          "surface": "spår 9",
+          "char_start": 28492,
+          "char_end": 28498,
+          "heading": "a) Hur spårade tåg 7900 ur?",
+          "page": 46,
+          "evidence": "förbundna till varandra med kraftiga, fasta koppel. Dessa två faktorer bidrog sannolikt till att tåget fortsatte följa spår 9 nära rälerna. Urspårade vagnar som förskjuts i sidled eller lossnar från varandra riskerar att välta eller kollidera me"
+        },
+        {
+          "surface": "spår 9",
+          "char_start": 29998,
+          "char_end": 30005,
+          "heading": "d) Hur har korsningspartiet i växel 106 påverkats?",
+          "page": 47,
+          "evidence": "meter i korsningspartiet av växel 106. Den andra änden av den rörliga korsningen var fast förbunden med rälen till spår 9 och kunde inte röra sig i längdled. Om växeltungan böjde sig bör korsningsspetsen ha flyttat sig i växelns läng"
+        },
+        {
+          "surface": "spår 9",
+          "char_start": 36490,
+          "char_end": 36496,
+          "heading": "d) Utredningsresultat",
+          "page": 51,
+          "evidence": "närmade sig Blackvretens driftplatsdel i 178 km/tim. - h) Signalsystemet bekräftade säkrad rörelse genom växel 106 till spår 9. - i) Drivanslutningsplattan i växel 106 gick sönder när tågets första hjulaxlar hade passerat växeln. - j) Den rörliga"
+        },
+        {
+          "surface": "spår 9",
+          "char_start": 36775,
+          "char_end": 36781,
+          "heading": "d) Utredningsresultat",
+          "page": 51,
+          "evidence": "ge. - k) Tågets tio sista hjulaxlar spårade ur i korsningspartiet. - l) Tåget färdades, i hög hastighet, urspårat utmed spår 9 och studsade över flera efterföljande växlar. - m) Tåget stannade parallellt med Blackvretendepån med den sista vagnen"
+        }
+      ]
+    },
+    {
+      "name": "spår 10",
+      "surfaces": [
+        "spår 10"
+      ],
+      "category": "track",
+      "relation": "site",
+      "relation_detail": "adjacent track fouled and damaged",
+      "confidence": 0.95,
+      "mentions": [
+        {
+          "surface": "spår 10",
+          "char_start": 5538,
+          "char_end": 5545,
+          "heading": "Händelseförloppet",
+          "page": 11,
+          "evidence": "översystemet för signalställverket där växlar gick ur kontroll både i tågets färdväg och på det intilliggande spår 10. Tågklareraren ringde därför upp föraren och frågade om tåget hade spårat ur. Föraren svarade att det kommit en mängd f"
+        },
+        {
+          "surface": "spår 10",
+          "char_start": 5976,
+          "char_end": 5983,
+          "heading": "Händelseförloppet",
+          "page": 11,
+          "evidence": "sidodörrar, tittade bakåt och såg att tåget spårat ur samt att den sista vagnen stod förskjuten ut i det intilliggande spår 10, se figur 3. 4 Putsbroms kan ansättas för att minska risken för isbildning på fordonets bromsskivor. Figur 3 visar fro"
+        },
+        {
+          "surface": "spår 10",
+          "char_start": 8289,
+          "char_end": 8297,
+          "heading": "Händelseförloppet",
+          "page": 13,
+          "evidence": "hövdes för att säkerställa att olyckan hanterades på ett säkert sätt. Efter att fordonen bärgats och skadorna på spår 10 åtgärdats kunde trafiken återupptas på ett spår. I början av oktober 2023 var båda spåren återställda för normal tra"
+        },
+        {
+          "surface": "spår 10",
+          "char_start": 20804,
+          "char_end": 20811,
+          "heading": "Manöverlogg signalställverk",
+          "page": 26,
+          "evidence": "na 101-103 hade även förhindrat signalställverket att ge 'kör' i signalerna till något annat tåg förbi olycksplatsen på spår 10. ## Fordon som trafikerar Arlandabanan Arlandabanan trafikeras av resandetåg (godståg framförs på sträckan via"
+        }
+      ]
+    },
+    {
+      "name": "växel 103",
+      "surfaces": [
+        "växel 103",
+        "växlarna 103",
+        "växlarna 101-103"
+      ],
+      "category": "switch",
+      "relation": "site",
+      "relation_detail": "bounced over by derailed train",
+      "confidence": 0.95,
+      "mentions": [
+        {
+          "surface": "växlarna 103",
+          "char_start": 12026,
+          "char_end": 12038,
+          "heading": "Spårtekniska anläggningar",
+          "page": 16,
+          "evidence": "Blackvretens driftplatsdel framgår av figur 5. Tåg 7900 framfördes genom växel 107 och 106 till spår 9 och vidare genom växlarna 103 och 102 i riktning mot Arlanda/Uppsala. Figur 5 visar en skiss över Blackvretens driftplatsdel med av urspårningen berö"
+        },
+        {
+          "surface": "växel 103",
+          "char_start": 12350,
+          "char_end": 12359,
+          "heading": "Spårtekniska anläggningar",
+          "page": 16,
+          "evidence": "AB. Växel 106 trafikeras i huvudsak som motväxel 7 rakt fram till spår 9. I den andra änden av spår 8 och 9, trafikeras växel 103 i huvudsak som medväxel 8 i sitt raka läge från spår 9. ## Olycksplatsundersökning Inledningsvis undersöktes fordonen,"
+        },
+        {
+          "surface": "växlarna 103",
+          "char_start": 16884,
+          "char_end": 16896,
+          "heading": "Övervakningskamera",
+          "page": 23,
+          "evidence": "etongslipers. Innan röken skymde sikten framgick att de urspårade vagnarna studsade kraftigt vid passage över rälerna i växlarna 103 och 102, se figur 16. Figur 16 visar fyra klipp från övervakningskameran när tåg 7900 passerar på spår 9. De vita pilar"
+        },
+        {
+          "surface": "växel 103",
+          "char_start": 17040,
+          "char_end": 17049,
+          "heading": "Övervakningskamera",
+          "page": 23,
+          "evidence": "igur 16 visar fyra klipp från övervakningskameran när tåg 7900 passerar på spår 9. De vita pilarna pekar på platsen för växel 103. Den gula pilen pekar på den fjärde vagnen, när den studsar över rälerna i växel 103. Källa: A-Train AB. ## Fordonslog"
+        },
+        {
+          "surface": "växel 103",
+          "char_start": 17125,
+          "char_end": 17134,
+          "heading": "Övervakningskamera",
+          "page": 23,
+          "evidence": "vita pilarna pekar på platsen för växel 103. Den gula pilen pekar på den fjärde vagnen, när den studsar över rälerna i växel 103. Källa: A-Train AB. ## Fordonsloggar Motorvagnens registreringsutrustning har loggat hastighet och status för ett anta"
+        },
+        {
+          "surface": "växlarna 103",
+          "char_start": 18753,
+          "char_end": 18765,
+          "heading": "Fordonsloggar",
+          "page": 25,
+          "evidence": "hjulen och hjulaxlarna lyfte över korsningspartiet. Den avslutande serien med kraftiga rörelser motsvarar passagen över växlarna 103 och 102 innan tåget stannar. ## Manöverlogg signalställverk Närmast föregående tåg som passerat spår 9 innan olyckan v"
+        },
+        {
+          "surface": "växlarna 103",
+          "char_start": 19477,
+          "char_end": 19489,
+          "heading": "Manöverlogg signalställverk",
+          "page": 25,
+          "evidence": "tågets färdriktning. Källa: Trafikverket Trettio sekunder senare, kl. 04.35.20 hade tåget passerat spår 9 och påverkat växlarna 103, 102 och 101 så att de gått ur kontroll i signalställverket, se figur 20. Figur 20 visar när tåg 7900 passerat förbi sp"
+        },
+        {
+          "surface": "växlarna 103",
+          "char_start": 19672,
+          "char_end": 19684,
+          "heading": "Manöverlogg signalställverk",
+          "page": 25,
+          "evidence": "e figur 20. Figur 20 visar när tåg 7900 passerat förbi spår 9 och stannat under de röda siffrorna 007900, till höger om växlarna 103, 102 och 101 i vitt. Den vita färgen indikerar till tågklareraren att växlarna är ur kontroll. Nere till höger i bilden"
+        },
+        {
+          "surface": "växlarna 101-103",
+          "char_start": 20678,
+          "char_end": 20694,
+          "heading": "Manöverlogg signalställverk",
+          "page": 26,
+          "evidence": "da C klockan 04.37.30. Signalen från Arlanda C gick då till 'stopp' för tåg 71. De uppkomna skadorna på spåret och i växlarna 101-103 hade även förhindrat signalställverket att ge 'kör' i signalerna till något annat tåg förbi olycksplatsen på spår 10."
+        },
+        {
+          "surface": "växel 103",
+          "char_start": 24123,
+          "char_end": 24132,
+          "heading": "Växlar av typen EVR-60E-300-1:9",
+          "page": 37,
+          "evidence": "ar av typen EVR-60E-300-1:9 med sidoplacerat JEA73 växeldriv och drivanslutningsplatta i sin infrastruktur, motsvarande växel 103 och 106 i Blackvreten. Sju av växlarna finns i Gällivare, en i Kiruna och en i Murjek. I växlarna i Gällivare och Kirun"
+        },
+        {
+          "surface": "växlarna 103",
+          "char_start": 27816,
+          "char_end": 27828,
+          "heading": "a) Hur spårade tåg 7900 ur?",
+          "page": 46,
+          "evidence": "r och elektriska fel i boggierna. Hastigheten var dock fortsatt hög när det urspårade hjulaxlarna lyftes över rälerna i växlarna 103 och 102, i slutet av spår 9. Övervakningsfilmen visar att vagnarna studsade kraftigt från den andra boggin på den andra"
+        },
+        {
+          "surface": "växlarna 103",
+          "char_start": 34134,
+          "char_end": 34146,
+          "heading": "f) Kan andra växlar med rörlig korsningsspets påverkas?",
+          "page": 49,
+          "evidence": "hanteras genom att säkerställa den mekaniska förbindelsen från korsningsspets till indikering. Efter bytet av växlarna 103 och 106 i Blackvreten har A-Train inga drivanslutningsplattor kvar i sin infrastruktur. De nya slipersintegrerade växel"
+        }
+      ]
+    },
+    {
+      "name": "växel 102",
+      "surfaces": [
+        "växel 102",
+        "växlarna 102",
+        "växlarna 101-103"
+      ],
+      "category": "switch",
+      "relation": "site",
+      "relation_detail": "bounced over by derailed train",
+      "confidence": 0.95,
+      "mentions": [
+        {
+          "surface": "växel 102",
+          "char_start": 12740,
+          "char_end": 12749,
+          "heading": "Infrastrukturen",
+          "page": 17,
+          "evidence": "or som bedöms ha orsakats i samband med att urspårade hjulaxlar passerade, se figur 7. Figur 7 visar skadorna i växel 102 mot det urspårade tåget. Olika rälsbrott bedöms ha orsakats av krafter från redan urspårade vagnar. I södra änden av Bl"
+        },
+        {
+          "surface": "växlarna 101-103",
+          "char_start": 20678,
+          "char_end": 20694,
+          "heading": "Manöverlogg signalställverk",
+          "page": 26,
+          "evidence": "da C klockan 04.37.30. Signalen från Arlanda C gick då till 'stopp' för tåg 71. De uppkomna skadorna på spåret och i växlarna 101-103 hade även förhindrat signalställverket att ge 'kör' i signalerna till något annat tåg förbi olycksplatsen på spår 10."
+        },
+        {
+          "surface": "växel 102",
+          "char_start": 28154,
+          "char_end": 28163,
+          "heading": "a) Hur spårade tåg 7900 ur?",
+          "page": 46,
+          "evidence": "r. Under passagen av växlarna spårade några av hjulaxlarna åter på rälerna. När den sista boggin i tåget passerade över växel 102 följde hjulaxlarna rälerna åt höger så att sista vagnen stannade delvis ut i det intilliggande spåret. Boggikonstruktio"
+        }
+      ]
+    },
+    {
+      "name": "växel 101",
+      "surfaces": [
+        "växlarna 101",
+        "växlarna 101-103"
+      ],
+      "category": "switch",
+      "relation": "site",
+      "relation_detail": "damaged during derailment",
+      "confidence": 0.9,
+      "mentions": [
+        {
+          "surface": "växlarna 101",
+          "char_start": 20678,
+          "char_end": 20690,
+          "heading": "Manöverlogg signalställverk",
+          "page": 26,
+          "evidence": "da C klockan 04.37.30. Signalen från Arlanda C gick då till 'stopp' för tåg 71. De uppkomna skadorna på spåret och i växlarna 101-103 hade även förhindrat signalställverket att ge 'kör' i signalerna till något annat tåg förbi olycksplatsen på spår 1"
+        },
+        {
+          "surface": "växlarna 101-103",
+          "char_start": 20678,
+          "char_end": 20694,
+          "heading": "Manöverlogg signalställverk",
+          "page": 26,
+          "evidence": "da C klockan 04.37.30. Signalen från Arlanda C gick då till 'stopp' för tåg 71. De uppkomna skadorna på spåret och i växlarna 101-103 hade även förhindrat signalställverket att ge 'kör' i signalerna till något annat tåg förbi olycksplatsen på spår 10."
+        }
+      ]
+    },
+    {
+      "name": "Infartssignal 122",
+      "surfaces": [
+        "Infartssignal 122"
+      ],
+      "category": "signal",
+      "relation": "route_point",
+      "relation_detail": "passed entry signal",
+      "confidence": 0.95,
+      "mentions": [
+        {
+          "surface": "Infartssignal 122",
+          "char_start": 3731,
+          "char_end": 3748,
+          "heading": "Händelseförloppet",
+          "page": 10,
+          "evidence": "fördes i 178 km/tim när det kl. 04.34 närmade sig Blackvreten, några kilometer, söder om Arlanda flygplats, se figur 1. Infartssignal 122 visade 'kör' vilket medgav föraren att köra i upp till 200 km/tim genom Blackvretens driftplatsdel. Figur 1"
+        }
+      ]
+    },
+    {
+      "name": "Blackvretendepån",
+      "surfaces": [
+        "A-Trains depåbyggnad",
+        "depåanläggningen i Blackvreten",
+        "A-Trains depå",
+        "Blackvretendepån"
+      ],
+      "category": "depot or workshop",
+      "relation": "site",
+      "relation_detail": "stopping location alongside track",
+      "confidence": 0.9,
+      "mentions": [
+        {
+          "surface": "A-Trains depåbyggnad",
+          "char_start": 4780,
+          "char_end": 4800,
+          "heading": "Händelseförloppet",
+          "page": 11,
+          "evidence": "n spårade ur, rullade vid sidan av rälerna och studsade slutligen över flera växlar innan tåget stannade parallellt med A-Trains depåbyggnad i Blackvreten, se figur 2. Figur 2 visar norra delen av Blackvretens driftplatsdel, med det urspårade tåget och depåanl"
+        },
+        {
+          "surface": "A-Trains depå",
+          "char_start": 9771,
+          "char_end": 9784,
+          "heading": "Räddningsinsatsen",
+          "page": 13,
+          "evidence": "kontaktledningsstolpar. Räddningstjänsten hade ingen kännedom om nummer på kontaktledningsstolpar men valde att åka mot A-Trains depå i Blackvreten. På väg mot olycksplatsen fick räddningstjänsten kl. 04.46 kompletterande information om att två vagnar s"
+        },
+        {
+          "surface": "A-Trains depå",
+          "char_start": 10103,
+          "char_end": 10116,
+          "heading": "Räddningsinsatsen",
+          "page": 13,
+          "evidence": "t sig bra förutom en person som hade allvarligare skador med smärtor i ryggen. Första enhet var framme vid grinden till A-Trains depå kl. 04.53. Grinden var fjärrmanövrerad och det dröjde till kl. 05.05 innan rätt kontakt hade upprättats med A-Train och"
+        },
+        {
+          "surface": "A-Trains depå",
+          "char_start": 11749,
+          "char_end": 11762,
+          "heading": "Spårtekniska anläggningar",
+          "page": 15,
+          "evidence": "driftplats, har tre huvudspår. Spår 9 och 10 är de två huvudspåren från och till Stockholm. Spår 8 är förbindelsen till A-Trains depå. På spår 9 och 10 är största tillåtna hastighet 200 km/tim. För tåg till och från spår 8 är hastigheten 50 km/tim. En s"
+        },
+        {
+          "surface": "Blackvretendepån",
+          "char_start": 36863,
+          "char_end": 36879,
+          "heading": "d) Utredningsresultat",
+          "page": 51,
+          "evidence": "i hög hastighet, urspårat utmed spår 9 och studsade över flera efterföljande växlar. - m) Tåget stannade parallellt med Blackvretendepån med den sista vagnen förskjuten i sidled över i det intilliggande spåret. - n) En resande blev allvarligt skadad. - o)"
+        }
+      ]
+    }
+  ]
+}

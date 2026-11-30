@@ -1,0 +1,78 @@
+{
+  "doc_id": "HU-6360",
+  "model_version": "gemini-3.7-flash",
+  "entities": [
+    {
+      "name": "Budapest-Keleti",
+      "surfaces": [
+        "Budapest-Keleti"
+      ],
+      "category": "station",
+      "relation": "site",
+      "relation_detail": "station of incident",
+      "confidence": 1.0,
+      "mentions": [
+        {
+          "surface": "Budapest-Keleti",
+          "char_start": 110,
+          "char_end": 125,
+          "heading": "FINAL REPORT (EXTRACTION)",
+          "page": 1,
+          "evidence": "## TRANSPORTATION SAFETY BUREAU ## FINAL REPORT (EXTRACTION) 2020-1058-5 (HU-6360) Railway incident / Other Budapest-Keleti (Track IV), 23 October 2020 ## Basic principles of the safety investigation The purpose of the safety investigation fu"
+        },
+        {
+          "surface": "Budapest-Keleti",
+          "char_start": 2381,
+          "char_end": 2396,
+          "heading": "1. SUMMARY",
+          "page": 3,
+          "evidence": "ngs initiated by employers in connection with the accident or incident. ## 1. SUMMARY On 23 October 2020, at 13:03, at Budapest-Keleti station, the passenger train № 545 entered Track IV, following the clear aspect (two yellow lights) shown by the entry"
+        }
+      ]
+    },
+    {
+      "name": "Track IV",
+      "surfaces": [
+        "Track IV"
+      ],
+      "category": "track",
+      "relation": "site",
+      "relation_detail": "track of incident",
+      "confidence": 1.0,
+      "mentions": [
+        {
+          "surface": "Track IV",
+          "char_start": 127,
+          "char_end": 135,
+          "heading": "FINAL REPORT (EXTRACTION)",
+          "page": 1,
+          "evidence": "NSPORTATION SAFETY BUREAU ## FINAL REPORT (EXTRACTION) 2020-1058-5 (HU-6360) Railway incident / Other Budapest-Keleti (Track IV), 23 October 2020 ## Basic principles of the safety investigation The purpose of the safety investigation fulfilled b"
+        },
+        {
+          "surface": "Track IV",
+          "char_start": 2440,
+          "char_end": 2448,
+          "heading": "1. SUMMARY",
+          "page": 3,
+          "evidence": "or incident. ## 1. SUMMARY On 23 October 2020, at 13:03, at Budapest-Keleti station, the passenger train № 545 entered Track IV, following the clear aspect (two yellow lights) shown by the entry signal, but the track had been occupied by a locomot"
+        },
+        {
+          "surface": "Track IV",
+          "char_start": 3961,
+          "char_end": 3969,
+          "heading": "5.1.1 Direct causes",
+          "page": 4,
+          "evidence": "hich could probably have prevented the accident or incident: - a) the safety installation gave a false clear signal for Track IV because the detector of the track had been bypassed; - b) the traffic managers were not aware of the given imp"
+        },
+        {
+          "surface": "Track IV",
+          "char_start": 8207,
+          "char_end": 8215,
+          "heading": "5.4 Proven procedures, good practices",
+          "page": 5,
+          "evidence": "the chief traffic manager asked the outside movements inspector to check the routes before receiving trains onto Track IV; - c) Until finishing repairs, the ends of the track were excluded from traffic at a length which was suffici"
+        }
+      ]
+    }
+  ]
+}

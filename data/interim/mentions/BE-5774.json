@@ -1,0 +1,3207 @@
+{
+  "doc_id": "BE-5774",
+  "model_version": "gemini-3.7-flash",
+  "entities": [
+    {
+      "name": "Virton",
+      "surfaces": [
+        "Virton"
+      ],
+      "category": "station",
+      "relation": "route_point",
+      "relation_detail": "departure station of freight train",
+      "confidence": 1.0,
+      "mentions": [
+        {
+          "surface": "Virton",
+          "char_start": 5345,
+          "char_end": 5351,
+          "heading": "1. SAMENVATTING",
+          "page": 5,
+          "evidence": "dsbeheersysteem ## 1. SAMENVATTING Op 06/09/2018 om 4:05 uur vertrekt goederentrein Z36410 in het reizigersstation van Virton in de richting van het station van Visé CBR. Om 6:38 uur rijdt de goederentrein op spoor B van lijn 43 en rijdt het waa"
+        },
+        {
+          "surface": "Virton",
+          "char_start": 26560,
+          "char_end": 26566,
+          "heading": "2.2.2.1. TREIN Z36410",
+          "page": 11,
+          "evidence": "ld uit 2 locomotieven T77 en 14 wagons (totale lengte: 226 meter). De trein verzorgt de rit tussen het reizigersstation Virton en Visé CBR. ## 2.2.3.3. SEINEN DIE DE SECTIE BEVEILIGEN EN DETECTIE VAN EEN TREIN IN DE SECTIE In de buurt van statio"
+        },
+        {
+          "surface": "Virton",
+          "char_start": 35365,
+          "char_end": 35371,
+          "heading": "3.1.2.3. RECONSTRUCTIE VAN DE VOORTGANG VAN DE TREINEN, GEBASEERD OP VERSCHILLENDE BRONNEN",
+          "page": 19,
+          "evidence": "SEERD OP VERSCHILLENDE BRONNEN Trein Z36410 vertrekt om 4:05 uur op de dag van het incident in het reizigersstation van Virton en rijdt in de richting van Visé CBR. Reizigerstrein E7675 vertrekt om 6:08 uur in het station van Rochefort-Jemelle in"
+        },
+        {
+          "surface": "Virton",
+          "char_start": 45973,
+          "char_end": 45979,
+          "heading": "4.1. \u0007 DEFINITIEVE SAMENVATTING VAN DE OPEENVOLGING VAN GEBEURTENISSEN",
+          "page": 43,
+          "evidence": "DE OPEENVOLGING VAN GEBEURTENISSEN Op 06/09/2018 om 4:05 uur vertrekt goederentrein Z36410 in het reizigersstation van Virton in de richting van het station van Visé CBR. Om 6:38 uur rijdt de goederentrein op lijn 43 (spoor B). De trein rijdt wa"
+        }
+      ]
+    },
+    {
+      "name": "Visé CBR",
+      "surfaces": [
+        "Visé CBR"
+      ],
+      "category": "freight terminal",
+      "relation": "route_point",
+      "relation_detail": "destination of freight train",
+      "confidence": 0.95,
+      "mentions": [
+        {
+          "surface": "Visé CBR",
+          "char_start": 5387,
+          "char_end": 5395,
+          "heading": "1. SAMENVATTING",
+          "page": 5,
+          "evidence": "09/2018 om 4:05 uur vertrekt goederentrein Z36410 in het reizigersstation van Virton in de richting van het station van Visé CBR. Om 6:38 uur rijdt de goederentrein op spoor B van lijn 43 en rijdt het waarschuwingssein o-h.45 voorbij dat een dubbel"
+        },
+        {
+          "surface": "Visé CBR",
+          "char_start": 26570,
+          "char_end": 26578,
+          "heading": "2.2.2.1. TREIN Z36410",
+          "page": 11,
+          "evidence": "ocomotieven T77 en 14 wagons (totale lengte: 226 meter). De trein verzorgt de rit tussen het reizigersstation Virton en Visé CBR. ## 2.2.3.3. SEINEN DIE DE SECTIE BEVEILIGEN EN DETECTIE VAN EEN TREIN IN DE SECTIE In de buurt van stations of wissel"
+        },
+        {
+          "surface": "Visé CBR",
+          "char_start": 35400,
+          "char_end": 35408,
+          "heading": "3.1.2.3. RECONSTRUCTIE VAN DE VOORTGANG VAN DE TREINEN, GEBASEERD OP VERSCHILLENDE BRONNEN",
+          "page": 19,
+          "evidence": "n Z36410 vertrekt om 4:05 uur op de dag van het incident in het reizigersstation van Virton en rijdt in de richting van Visé CBR. Reizigerstrein E7675 vertrekt om 6:08 uur in het station van Rochefort-Jemelle in de richting van het station van Lièg"
+        },
+        {
+          "surface": "Visé CBR",
+          "char_start": 46015,
+          "char_end": 46023,
+          "heading": "4.1. \u0007 DEFINITIEVE SAMENVATTING VAN DE OPEENVOLGING VAN GEBEURTENISSEN",
+          "page": 43,
+          "evidence": "09/2018 om 4:05 uur vertrekt goederentrein Z36410 in het reizigersstation van Virton in de richting van het station van Visé CBR. Om 6:38 uur rijdt de goederentrein op lijn 43 (spoor B). De trein rijdt waarschuwingssein o-h.45 voorbij dat een dubbe"
+        }
+      ]
+    },
+    {
+      "name": "Rochefort-Jemelle",
+      "surfaces": [
+        "Rochefort-Jemelle"
+      ],
+      "category": "station",
+      "relation": "route_point",
+      "relation_detail": "departure station of passenger train",
+      "confidence": 1.0,
+      "mentions": [
+        {
+          "surface": "Rochefort-Jemelle",
+          "char_start": 6371,
+          "char_end": 6388,
+          "heading": "1. SAMENVATTING",
+          "page": 5,
+          "evidence": "eze sectie, gesloten zijn (rood seinbeeld). Op 06/09/2018 om 6:08 uur vertrekt reizigerstrein E7675 uit het station van Rochefort-Jemelle in de richting van het station Liège-Saint-Lambert. De trein rijdt eveneens op lijn 43 vanuit Marloie. Omstreeks 6:38 u"
+        },
+        {
+          "surface": "Rochefort-Jemelle",
+          "char_start": 23803,
+          "char_end": 23820,
+          "heading": "2.1.1. BESCHRIJVING VAN DE GEBEURTENIS",
+          "page": 9,
+          "evidence": "beheerd stopsein B249 en het groot beheerd stopsein O-H.45. Reizigerstrein E7675 vertrok om 6:08 uur in het station van Rochefort-Jemelle en rijdt op lijn 43 van Marloie naar Luik. Omstreeks 6:45 uur bedient hij het station van Hamoir en vervolgens vertrekt"
+        },
+        {
+          "surface": "Rochefort-Jemelle",
+          "char_start": 35471,
+          "char_end": 35488,
+          "heading": "3.1.2.3. RECONSTRUCTIE VAN DE VOORTGANG VAN DE TREINEN, GEBASEERD OP VERSCHILLENDE BRONNEN",
+          "page": 19,
+          "evidence": "rsstation van Virton en rijdt in de richting van Visé CBR. Reizigerstrein E7675 vertrekt om 6:08 uur in het station van Rochefort-Jemelle in de richting van het station van Liège-Saint-Lambert. Trein Z36410 passeert omstreeks 6:30 uur het station van Hamoir"
+        },
+        {
+          "surface": "Rochefort-Jemelle",
+          "char_start": 47013,
+          "char_end": 47030,
+          "heading": "4.1. \u0007 DEFINITIEVE SAMENVATTING VAN DE OPEENVOLGING VAN GEBEURTENISSEN",
+          "page": 43,
+          "evidence": "sectie, gesloten moet zijn (rood seinbeeld). Op 06/09/2018 om 6:08 uur vertrok reizigerstrein E7675 in het station van Rochefort-Jemelle in de richting van het station van Liège-Saint-Lambert. De trein eveneens op lijn 43 vanuit Marloie. Omstreeks 6:38 uur"
+        }
+      ]
+    },
+    {
+      "name": "Liège-Saint-Lambert",
+      "surfaces": [
+        "Liège-Saint-Lambert"
+      ],
+      "category": "station",
+      "relation": "route_point",
+      "relation_detail": "destination of passenger train",
+      "confidence": 1.0,
+      "mentions": [
+        {
+          "surface": "Liège-Saint-Lambert",
+          "char_start": 6420,
+          "char_end": 6439,
+          "heading": "1. SAMENVATTING",
+          "page": 5,
+          "evidence": "/09/2018 om 6:08 uur vertrekt reizigerstrein E7675 uit het station van Rochefort-Jemelle in de richting van het station Liège-Saint-Lambert. De trein rijdt eveneens op lijn 43 vanuit Marloie. Omstreeks 6:38 uur verlaat hij het station van Bomal op spoor B van"
+        },
+        {
+          "surface": "Liège-Saint-Lambert",
+          "char_start": 35524,
+          "char_end": 35543,
+          "heading": "3.1.2.3. RECONSTRUCTIE VAN DE VOORTGANG VAN DE TREINEN, GEBASEERD OP VERSCHILLENDE BRONNEN",
+          "page": 19,
+          "evidence": "CBR. Reizigerstrein E7675 vertrekt om 6:08 uur in het station van Rochefort-Jemelle in de richting van het station van Liège-Saint-Lambert. Trein Z36410 passeert omstreeks 6:30 uur het station van Hamoir (lijn 43) en bevindt zich op dat ogenblik afwaarts van"
+        },
+        {
+          "surface": "Liège-Saint-Lambert",
+          "char_start": 47066,
+          "char_end": 47085,
+          "heading": "4.1. \u0007 DEFINITIEVE SAMENVATTING VAN DE OPEENVOLGING VAN GEBEURTENISSEN",
+          "page": 43,
+          "evidence": "9/2018 om 6:08 uur vertrok reizigerstrein E7675 in het station van Rochefort-Jemelle in de richting van het station van Liège-Saint-Lambert. De trein eveneens op lijn 43 vanuit Marloie. Omstreeks 6:38 uur verlaat hij het station van Bomal op spoor B, omstreek"
+        }
+      ]
+    },
+    {
+      "name": "Marloie",
+      "surfaces": [
+        "Marloie"
+      ],
+      "category": "station",
+      "relation": "route_point",
+      "relation_detail": "route point of passenger train",
+      "confidence": 0.95,
+      "mentions": [
+        {
+          "surface": "Marloie",
+          "char_start": 6483,
+          "char_end": 6490,
+          "heading": "1. SAMENVATTING",
+          "page": 5,
+          "evidence": "ion van Rochefort-Jemelle in de richting van het station Liège-Saint-Lambert. De trein rijdt eveneens op lijn 43 vanuit Marloie. Omstreeks 6:38 uur verlaat hij het station van Bomal op spoor B van lijn 43. De goederentrein staat nog steeds stil aa"
+        },
+        {
+          "surface": "Marloie",
+          "char_start": 23845,
+          "char_end": 23852,
+          "heading": "2.1.1. BESCHRIJVING VAN DE GEBEURTENIS",
+          "page": 9,
+          "evidence": "stopsein O-H.45. Reizigerstrein E7675 vertrok om 6:08 uur in het station van Rochefort-Jemelle en rijdt op lijn 43 van Marloie naar Luik. Omstreeks 6:45 uur bedient hij het station van Hamoir en vervolgens vertrekt hij opnieuw op spoor B. Om 6:48"
+        },
+        {
+          "surface": "Marloie",
+          "char_start": 47123,
+          "char_end": 47130,
+          "heading": "4.1. \u0007 DEFINITIEVE SAMENVATTING VAN DE OPEENVOLGING VAN GEBEURTENISSEN",
+          "page": 43,
+          "evidence": "ation van Rochefort-Jemelle in de richting van het station van Liège-Saint-Lambert. De trein eveneens op lijn 43 vanuit Marloie. Omstreeks 6:38 uur verlaat hij het station van Bomal op spoor B, omstreeks 6:45 uur bedient hij het station van Hamoir"
+        }
+      ]
+    },
+    {
+      "name": "Bomal",
+      "surfaces": [
+        "Bomal"
+      ],
+      "category": "station",
+      "relation": "route_point",
+      "relation_detail": "scheduled stop of passenger train",
+      "confidence": 1.0,
+      "mentions": [
+        {
+          "surface": "Bomal",
+          "char_start": 6539,
+          "char_end": 6544,
+          "heading": "1. SAMENVATTING",
+          "page": 5,
+          "evidence": "Liège-Saint-Lambert. De trein rijdt eveneens op lijn 43 vanuit Marloie. Omstreeks 6:38 uur verlaat hij het station van Bomal op spoor B van lijn 43. De goederentrein staat nog steeds stil aan de voet van gesloten sein O-H.45 (rood seinbeeld). D"
+        },
+        {
+          "surface": "Bomal",
+          "char_start": 19484,
+          "char_end": 19489,
+          "heading": "1. SAMENVATTING",
+          "page": 8,
+          "evidence": "gen, afschaffing van krokodillen, werken aan All-Relais-inrichtingen, enz. Hij neemt deel aan een project op lijn 43 te Bomal (EBP I/O-technologie). Hij wordt opgeroepen om te werken aan het project voor de indienststelling van het station Rivag"
+        },
+        {
+          "surface": "Bomal",
+          "char_start": 29878,
+          "char_end": 29883,
+          "heading": "2.2.6. AFKONDIGING VAN HET SPOORWEGRAMPENPLAN EN DE OPEENVOLGING VAN DE GEBEURTENISSEN",
+          "page": 15,
+          "evidence": "7:14 uur plaatst blok 45 een waarschuwingsinrichting op het EBP-scherm (Paneel 4) op het baanvak tussen de stations van Bomal en Rivage, en met als reden: \"SCr : espacement train' (SCr: afstand trein). Deze inrichting verhindert dat beheerde sei"
+        },
+        {
+          "surface": "Bomal",
+          "char_start": 37052,
+          "char_end": 37057,
+          "heading": "Fase 1:",
+          "page": 19,
+          "evidence": "ereenkomt met de situatie aan het einde van deze fase bevindt zich hieronder. Omstreeks 6:38 uur vertrok trein E7675 in Bomal, en omstreeks 6:42 uur bevindt deze zich volledig in de sectie tussen de grote stopseinen B329 en B288 (zie onderstaand"
+        },
+        {
+          "surface": "Bomal",
+          "char_start": 47179,
+          "char_end": 47184,
+          "heading": "4.1. \u0007 DEFINITIEVE SAMENVATTING VAN DE OPEENVOLGING VAN GEBEURTENISSEN",
+          "page": 43,
+          "evidence": "on van Liège-Saint-Lambert. De trein eveneens op lijn 43 vanuit Marloie. Omstreeks 6:38 uur verlaat hij het station van Bomal op spoor B, omstreeks 6:45 uur bedient hij het station van Hamoir, om vervolgens zijn rit voort te zetten. De goederent"
+        }
+      ]
+    },
+    {
+      "name": "Hamoir",
+      "surfaces": [
+        "Hamoir"
+      ],
+      "category": "station",
+      "relation": "route_point",
+      "relation_detail": "scheduled stop of passenger train",
+      "confidence": 1.0,
+      "mentions": [
+        {
+          "surface": "Hamoir",
+          "char_start": 23911,
+          "char_end": 23917,
+          "heading": "2.1.1. BESCHRIJVING VAN DE GEBEURTENIS",
+          "page": 9,
+          "evidence": "station van Rochefort-Jemelle en rijdt op lijn 43 van Marloie naar Luik. Omstreeks 6:45 uur bedient hij het station van Hamoir en vervolgens vertrekt hij opnieuw op spoor B. Om 6:48 uur, terwijl goederentrein Z36410 nog steeds stilstaat aan de vo"
+        },
+        {
+          "surface": "Hamoir",
+          "char_start": 35602,
+          "char_end": 35608,
+          "heading": "3.1.2.3. RECONSTRUCTIE VAN DE VOORTGANG VAN DE TREINEN, GEBASEERD OP VERSCHILLENDE BRONNEN",
+          "page": 19,
+          "evidence": "emelle in de richting van het station van Liège-Saint-Lambert. Trein Z36410 passeert omstreeks 6:30 uur het station van Hamoir (lijn 43) en bevindt zich op dat ogenblik afwaarts van trein E7675 op spoor B. In de onderstaande fasen wordt de stand"
+        },
+        {
+          "surface": "Hamoir",
+          "char_start": 35938,
+          "char_end": 35944,
+          "heading": "Fase 1:",
+          "page": 19,
+          "evidence": "B249 en O-H.45 beschreven. ## Fase 1: Om 6:35 uur overschrijdt trein Z36410 sein B249 (gelegen tussen het station van Hamoir en de onbewaakte stopplaats van Comblain-la-Tour), dat open staat (groen seinbeeld). Omdat de sectie afwaarts van sein"
+        },
+        {
+          "surface": "Hamoir",
+          "char_start": 47244,
+          "char_end": 47250,
+          "heading": "4.1. \u0007 DEFINITIEVE SAMENVATTING VAN DE OPEENVOLGING VAN GEBEURTENISSEN",
+          "page": 43,
+          "evidence": "arloie. Omstreeks 6:38 uur verlaat hij het station van Bomal op spoor B, omstreeks 6:45 uur bedient hij het station van Hamoir, om vervolgens zijn rit voort te zetten. De goederentrein staat nog steeds stil aan de voet van het gesloten sein O-H.4"
+        }
+      ]
+    },
+    {
+      "name": "Comblain-la-Tour",
+      "surfaces": [
+        "Comblain-la-Tour",
+        "Comblainla-Tour"
+      ],
+      "category": "passenger stop",
+      "relation": "route_point",
+      "relation_detail": "scheduled stop of passenger train",
+      "confidence": 1.0,
+      "mentions": [
+        {
+          "surface": "Comblain-la-Tour",
+          "char_start": 7026,
+          "char_end": 7042,
+          "heading": "1. SAMENVATTING",
+          "page": 5,
+          "evidence": "reizigerstrein rijdt sein B249 voorbij, zet zijn reis verder en bedient om 6:50 uur de onbewaakte stopplaats (PANG) van Comblain-la-Tour. Vervolgens vertrekt hij opnieuw in de richting van het station van Rivage. Hij overschrijdt dan waarschuwingssein o"
+        },
+        {
+          "surface": "Comblain-la-Tour",
+          "char_start": 7396,
+          "char_end": 7412,
+          "heading": "1. SAMENVATTING",
+          "page": 5,
+          "evidence": "(rood seinbeeld) is. De bestuurder zet dan ook een remming in conform de procedure. Bij het uitrijden van de tunnel van Comblain-la-Tour merkt de bestuurder van de reizigerstrein een rode spiegeling op. Dankzij zijn ervaring en lijnkennis leidt hij hieruit"
+        },
+        {
+          "surface": "Comblain-la-Tour",
+          "char_start": 16992,
+          "char_end": 17008,
+          "heading": "1. SAMENVATTING",
+          "page": 7,
+          "evidence": "werden gemaakt teneinde de herhaling ervan te vermijden, maar dit lijkt ontoereikend en liet niet toe om het geval van Comblain-la-Tour te voorkomen. Deze afwijkingen ten opzichte van Toelichting 22 maken deel uit van de elementen die een audit zoals be"
+        },
+        {
+          "surface": "Comblainla-Tour",
+          "char_start": 24210,
+          "char_end": 24225,
+          "heading": "2.1.1. BESCHRIJVING VAN DE GEBEURTENIS",
+          "page": 9,
+          "evidence": "9 dat een groen seinbeeld vertoont. Vervolgens bedient hij de onbewaakte stopplaats (PANG: point d'arrêt non gardé) van Comblainla-Tour, alvorens opnieuw te vertrekken richting het station van Rivage. Bij het uitrijden van de tunnel van Comblain-la-Tour m"
+        },
+        {
+          "surface": "Comblain-la-Tour",
+          "char_start": 24327,
+          "char_end": 24343,
+          "heading": "2.1.1. BESCHRIJVING VAN DE GEBEURTENIS",
+          "page": 9,
+          "evidence": "an Comblainla-Tour, alvorens opnieuw te vertrekken richting het station van Rivage. Bij het uitrijden van de tunnel van Comblain-la-Tour merkt de bestuurder een rode spiegeling op en voert hij een maximale remming uit. Hij komt tot stilstand op ongeveer 10"
+        },
+        {
+          "surface": "Comblain-la-Tour",
+          "char_start": 31777,
+          "char_end": 31793,
+          "heading": "3.1.1.2. TRAJECT VAN TREIN E7675",
+          "page": 17,
+          "evidence": "et een dienstremming in tot de trein tot stilstand komt om de onbewaakte stopplaats (PANG: point d'arrêt non gardé) van Comblain-la-Tour te bedienen (tussen 6:49:30 uur en 6:50 uur). - Enkele seconden na 6:50 uur vertrekt hij opnieuw en versnelt hij tot b"
+        },
+        {
+          "surface": "Comblain-la-Tour",
+          "char_start": 32275,
+          "char_end": 32291,
+          "heading": "3.1.1.2. TRAJECT VAN TREIN E7675",
+          "page": 17,
+          "evidence": "en afgeleid dat het sein een dubbel geel seinbeeld vertoont. Volgens het SSP rijdt de trein op die plaats de tunnel van Comblain-la-Tour in, waar de bestuurder de bedrijfsremming dienstremming aanhoudt. De snelheid van de trein neemt geleidelijk af. - Bij"
+        },
+        {
+          "surface": "Comblain-la-Tour",
+          "char_start": 32444,
+          "char_end": 32460,
+          "heading": "3.1.1.2. TRAJECT VAN TREIN E7675",
+          "page": 17,
+          "evidence": "fsremming dienstremming aanhoudt. De snelheid van de trein neemt geleidelijk af. - Bij het uitrijden van de tunnel van Comblain-la-Tour zet de bestuurder een maximale remming in en houdt deze aan tot de trein volledig tot stilstand komt. - De trein vertr"
+        },
+        {
+          "surface": "Comblain-la-Tour",
+          "char_start": 33901,
+          "char_end": 33917,
+          "heading": "Situatie 2: trein in de sectie [O-H.45 - B249], met gesloten O-H.45",
+          "page": 18,
+          "evidence": "van Rivage gesloten is, en een trein de sectie [O-H.45 B249] bezet (bijvoorbeeld hier, bij de onbewaakte stopplaats van Comblain-la-Tour): - het onafhankelijke waarschuwingssein o-h.45 vertoont een dubbel geel seinbeeld; - sein B249 is gesloten (sectie w"
+        },
+        {
+          "surface": "Comblain-la-Tour",
+          "char_start": 35977,
+          "char_end": 35993,
+          "heading": "Fase 1:",
+          "page": 19,
+          "evidence": "Om 6:35 uur overschrijdt trein Z36410 sein B249 (gelegen tussen het station van Hamoir en de onbewaakte stopplaats van Comblain-la-Tour), dat open staat (groen seinbeeld). Omdat de sectie afwaarts van sein B249 wordt bezet, zorgt de bezetting van spoorstr"
+        },
+        {
+          "surface": "Comblain-la-Tour",
+          "char_start": 37984,
+          "char_end": 38000,
+          "heading": "Fase 1:",
+          "page": 20,
+          "evidence": "249 wordt bezet, wordt het sein gesloten. Trein E7675 rijdt verder in de sectie en bedient de onbewaakte stopplaats van Comblain-la-Tour en bezet dus SSK2. Hij vertrekt opnieuw in de richting van het station van Rivage. Hij overschrijdt waarschuwingssein o"
+        },
+        {
+          "surface": "Comblain-la-Tour",
+          "char_start": 47765,
+          "char_end": 47781,
+          "heading": "4.1. \u0007 DEFINITIEVE SAMENVATTING VAN DE OPEENVOLGING VAN GEBEURTENISSEN",
+          "page": 43,
+          "evidence": "jdt het sein B249 voorbij, zet zijn reis verder en bedient de onbewaakte stopplaats (PANG: point d'arrêt non gardé) van Comblain-la-Tour. Vervolgens vertrekt hij opnieuw in de richting van het station van Rivage. Hij overschrijdt dan waarschuwingssein o-h."
+        },
+        {
+          "surface": "Comblain-la-Tour",
+          "char_start": 48134,
+          "char_end": 48150,
+          "heading": "4.1. \u0007 DEFINITIEVE SAMENVATTING VAN DE OPEENVOLGING VAN GEBEURTENISSEN",
+          "page": 43,
+          "evidence": "beschouwd te worden. De bestuurder zet dan ook een remming in conform de procedure. Bij het uitrijden van de tunnel van Comblain-la-Tour merkt de bestuurder van de reizigerstrein een rode spiegeling op. Dankzij zijn ervaring en lijnkennis leidt hij hieruit"
+        }
+      ]
+    },
+    {
+      "name": "Comblain-la-Tour",
+      "surfaces": [
+        "tunnel van Comblain-la-Tour"
+      ],
+      "category": "tunnel",
+      "relation": "site",
+      "relation_detail": "tunnel exited before near collision",
+      "confidence": 0.95,
+      "mentions": [
+        {
+          "surface": "Comblain-la-Tour",
+          "char_start": 7026,
+          "char_end": 7042,
+          "heading": "1. SAMENVATTING",
+          "page": 5,
+          "evidence": "reizigerstrein rijdt sein B249 voorbij, zet zijn reis verder en bedient om 6:50 uur de onbewaakte stopplaats (PANG) van Comblain-la-Tour. Vervolgens vertrekt hij opnieuw in de richting van het station van Rivage. Hij overschrijdt dan waarschuwingssein o"
+        },
+        {
+          "surface": "tunnel van Comblain-la-Tour",
+          "char_start": 7385,
+          "char_end": 7412,
+          "heading": "1. SAMENVATTING",
+          "page": 5,
+          "evidence": "k gesloten (rood seinbeeld) is. De bestuurder zet dan ook een remming in conform de procedure. Bij het uitrijden van de tunnel van Comblain-la-Tour merkt de bestuurder van de reizigerstrein een rode spiegeling op. Dankzij zijn ervaring en lijnkennis leidt hij hieruit"
+        },
+        {
+          "surface": "Comblain-la-Tour",
+          "char_start": 7396,
+          "char_end": 7412,
+          "heading": "1. SAMENVATTING",
+          "page": 5,
+          "evidence": "(rood seinbeeld) is. De bestuurder zet dan ook een remming in conform de procedure. Bij het uitrijden van de tunnel van Comblain-la-Tour merkt de bestuurder van de reizigerstrein een rode spiegeling op. Dankzij zijn ervaring en lijnkennis leidt hij hieruit"
+        },
+        {
+          "surface": "Comblain-la-Tour",
+          "char_start": 16992,
+          "char_end": 17008,
+          "heading": "1. SAMENVATTING",
+          "page": 7,
+          "evidence": "werden gemaakt teneinde de herhaling ervan te vermijden, maar dit lijkt ontoereikend en liet niet toe om het geval van Comblain-la-Tour te voorkomen. Deze afwijkingen ten opzichte van Toelichting 22 maken deel uit van de elementen die een audit zoals be"
+        },
+        {
+          "surface": "tunnel van Comblain-la-Tour",
+          "char_start": 24316,
+          "char_end": 24343,
+          "heading": "2.1.1. BESCHRIJVING VAN DE GEBEURTENIS",
+          "page": 9,
+          "evidence": "on gardé) van Comblainla-Tour, alvorens opnieuw te vertrekken richting het station van Rivage. Bij het uitrijden van de tunnel van Comblain-la-Tour merkt de bestuurder een rode spiegeling op en voert hij een maximale remming uit. Hij komt tot stilstand op ongeveer 10"
+        },
+        {
+          "surface": "Comblain-la-Tour",
+          "char_start": 24327,
+          "char_end": 24343,
+          "heading": "2.1.1. BESCHRIJVING VAN DE GEBEURTENIS",
+          "page": 9,
+          "evidence": "an Comblainla-Tour, alvorens opnieuw te vertrekken richting het station van Rivage. Bij het uitrijden van de tunnel van Comblain-la-Tour merkt de bestuurder een rode spiegeling op en voert hij een maximale remming uit. Hij komt tot stilstand op ongeveer 10"
+        },
+        {
+          "surface": "Comblain-la-Tour",
+          "char_start": 31777,
+          "char_end": 31793,
+          "heading": "3.1.1.2. TRAJECT VAN TREIN E7675",
+          "page": 17,
+          "evidence": "et een dienstremming in tot de trein tot stilstand komt om de onbewaakte stopplaats (PANG: point d'arrêt non gardé) van Comblain-la-Tour te bedienen (tussen 6:49:30 uur en 6:50 uur). - Enkele seconden na 6:50 uur vertrekt hij opnieuw en versnelt hij tot b"
+        },
+        {
+          "surface": "tunnel van Comblain-la-Tour",
+          "char_start": 32264,
+          "char_end": 32291,
+          "heading": "3.1.1.2. TRAJECT VAN TREIN E7675",
+          "page": 17,
+          "evidence": "an dus worden afgeleid dat het sein een dubbel geel seinbeeld vertoont. Volgens het SSP rijdt de trein op die plaats de tunnel van Comblain-la-Tour in, waar de bestuurder de bedrijfsremming dienstremming aanhoudt. De snelheid van de trein neemt geleidelijk af. - Bij"
+        },
+        {
+          "surface": "Comblain-la-Tour",
+          "char_start": 32275,
+          "char_end": 32291,
+          "heading": "3.1.1.2. TRAJECT VAN TREIN E7675",
+          "page": 17,
+          "evidence": "en afgeleid dat het sein een dubbel geel seinbeeld vertoont. Volgens het SSP rijdt de trein op die plaats de tunnel van Comblain-la-Tour in, waar de bestuurder de bedrijfsremming dienstremming aanhoudt. De snelheid van de trein neemt geleidelijk af. - Bij"
+        },
+        {
+          "surface": "tunnel van Comblain-la-Tour",
+          "char_start": 32433,
+          "char_end": 32460,
+          "heading": "3.1.1.2. TRAJECT VAN TREIN E7675",
+          "page": 17,
+          "evidence": "r de bedrijfsremming dienstremming aanhoudt. De snelheid van de trein neemt geleidelijk af. - Bij het uitrijden van de tunnel van Comblain-la-Tour zet de bestuurder een maximale remming in en houdt deze aan tot de trein volledig tot stilstand komt. - De trein vertr"
+        },
+        {
+          "surface": "Comblain-la-Tour",
+          "char_start": 32444,
+          "char_end": 32460,
+          "heading": "3.1.1.2. TRAJECT VAN TREIN E7675",
+          "page": 17,
+          "evidence": "fsremming dienstremming aanhoudt. De snelheid van de trein neemt geleidelijk af. - Bij het uitrijden van de tunnel van Comblain-la-Tour zet de bestuurder een maximale remming in en houdt deze aan tot de trein volledig tot stilstand komt. - De trein vertr"
+        },
+        {
+          "surface": "Comblain-la-Tour",
+          "char_start": 33901,
+          "char_end": 33917,
+          "heading": "Situatie 2: trein in de sectie [O-H.45 - B249], met gesloten O-H.45",
+          "page": 18,
+          "evidence": "van Rivage gesloten is, en een trein de sectie [O-H.45 B249] bezet (bijvoorbeeld hier, bij de onbewaakte stopplaats van Comblain-la-Tour): - het onafhankelijke waarschuwingssein o-h.45 vertoont een dubbel geel seinbeeld; - sein B249 is gesloten (sectie w"
+        },
+        {
+          "surface": "Comblain-la-Tour",
+          "char_start": 35977,
+          "char_end": 35993,
+          "heading": "Fase 1:",
+          "page": 19,
+          "evidence": "Om 6:35 uur overschrijdt trein Z36410 sein B249 (gelegen tussen het station van Hamoir en de onbewaakte stopplaats van Comblain-la-Tour), dat open staat (groen seinbeeld). Omdat de sectie afwaarts van sein B249 wordt bezet, zorgt de bezetting van spoorstr"
+        },
+        {
+          "surface": "Comblain-la-Tour",
+          "char_start": 37984,
+          "char_end": 38000,
+          "heading": "Fase 1:",
+          "page": 20,
+          "evidence": "249 wordt bezet, wordt het sein gesloten. Trein E7675 rijdt verder in de sectie en bedient de onbewaakte stopplaats van Comblain-la-Tour en bezet dus SSK2. Hij vertrekt opnieuw in de richting van het station van Rivage. Hij overschrijdt waarschuwingssein o"
+        },
+        {
+          "surface": "Comblain-la-Tour",
+          "char_start": 47765,
+          "char_end": 47781,
+          "heading": "4.1. \u0007 DEFINITIEVE SAMENVATTING VAN DE OPEENVOLGING VAN GEBEURTENISSEN",
+          "page": 43,
+          "evidence": "jdt het sein B249 voorbij, zet zijn reis verder en bedient de onbewaakte stopplaats (PANG: point d'arrêt non gardé) van Comblain-la-Tour. Vervolgens vertrekt hij opnieuw in de richting van het station van Rivage. Hij overschrijdt dan waarschuwingssein o-h."
+        },
+        {
+          "surface": "tunnel van Comblain-la-Tour",
+          "char_start": 48123,
+          "char_end": 48150,
+          "heading": "4.1. \u0007 DEFINITIEVE SAMENVATTING VAN DE OPEENVOLGING VAN GEBEURTENISSEN",
+          "page": 43,
+          "evidence": "ood) dient beschouwd te worden. De bestuurder zet dan ook een remming in conform de procedure. Bij het uitrijden van de tunnel van Comblain-la-Tour merkt de bestuurder van de reizigerstrein een rode spiegeling op. Dankzij zijn ervaring en lijnkennis leidt hij hieruit"
+        },
+        {
+          "surface": "Comblain-la-Tour",
+          "char_start": 48134,
+          "char_end": 48150,
+          "heading": "4.1. \u0007 DEFINITIEVE SAMENVATTING VAN DE OPEENVOLGING VAN GEBEURTENISSEN",
+          "page": 43,
+          "evidence": "beschouwd te worden. De bestuurder zet dan ook een remming in conform de procedure. Bij het uitrijden van de tunnel van Comblain-la-Tour merkt de bestuurder van de reizigerstrein een rode spiegeling op. Dankzij zijn ervaring en lijnkennis leidt hij hieruit"
+        }
+      ]
+    },
+    {
+      "name": "Rivage",
+      "surfaces": [
+        "Rivage"
+      ],
+      "category": "station",
+      "relation": "site",
+      "relation_detail": "station where entrance signal is located",
+      "confidence": 1.0,
+      "mentions": [
+        {
+          "surface": "Rivage",
+          "char_start": 7111,
+          "char_end": 7117,
+          "heading": "1. SAMENVATTING",
+          "page": 5,
+          "evidence": "e onbewaakte stopplaats (PANG) van Comblain-la-Tour. Vervolgens vertrekt hij opnieuw in de richting van het station van Rivage. Hij overschrijdt dan waarschuwingssein o-h.45 dat een dubbel geel seinbeeld vertoont, wat erop wijst dat het volgen"
+        },
+        {
+          "surface": "Rivage",
+          "char_start": 8432,
+          "char_end": 8438,
+          "heading": "1. SAMENVATTING",
+          "page": 5,
+          "evidence": "tie tussen het groot onbediend stopsein B249 en het grote bediende stopsein O-H.45 gelegen bij de inrit van het station Rivage op lijn 43. Het seinhuis van Liège TGV (blok 45) beheert het gebied waar het incident plaatsvond. Sein B249 is een auto"
+        },
+        {
+          "surface": "Rivage",
+          "char_start": 9887,
+          "char_end": 9893,
+          "heading": "1. SAMENVATTING",
+          "page": 6,
+          "evidence": "j de infrastructuurbeheerder werden ingewonnen, blijkt dat er werken zijn gebeurd aan de seingeving van het station van Rivage in het raam van het project voor de concentratie van seinhuizen. Bij deze werken waren meerdere ploegen betrokken. In h"
+        },
+        {
+          "surface": "Rivage",
+          "char_start": 10206,
+          "char_end": 10212,
+          "heading": "1. SAMENVATTING",
+          "page": 6,
+          "evidence": "cten voor wijzigingen aan de seininrichtingen op lijn 43 opgestart, waaronder een seininrichtingsproject in het station Rivage. Volgens het oorspronkelijke ontwerp stond de indienststelling van de seininrichting van het station Rivage gepland voo"
+        },
+        {
+          "surface": "Rivage",
+          "char_start": 10314,
+          "char_end": 10320,
+          "heading": "1. SAMENVATTING",
+          "page": 6,
+          "evidence": "het station Rivage. Volgens het oorspronkelijke ontwerp stond de indienststelling van de seininrichting van het station Rivage gepland voor juni 2017. Hiertoe had een Infrabel-ploeg (ploeg 1) een eerste studie uitgevoerd. In deze studie werd"
+        },
+        {
+          "surface": "Rivage",
+          "char_start": 12414,
+          "char_end": 12420,
+          "heading": "1. SAMENVATTING",
+          "page": 6,
+          "evidence": ". Bij de wissel van twee ploegen die belast waren met het project tot wijziging van de seininrichtingen van het station Rivage, vond er een overleg plaats tussen de twee ploegen om de informatieoverdracht te garanderen. De vervanging van de vier"
+        },
+        {
+          "surface": "Rivage",
+          "char_start": 13448,
+          "char_end": 13454,
+          "heading": "1. SAMENVATTING",
+          "page": 6,
+          "evidence": ", SSK2 (B242) en SSK1 (B249)) staat echter nog altijd gepland. In de loop van het seininrichtingsinstallatieproject van Rivage werden er verschillende opeenvolgende versies van plannen opgesteld. Bepaalde wijzigingen werden manueel op de papieren"
+        },
+        {
+          "surface": "Rivage",
+          "char_start": 16398,
+          "char_end": 16404,
+          "heading": "1. SAMENVATTING",
+          "page": 7,
+          "evidence": "overgang tussen de verschillende ploegen belast met het project tot wijziging van de seininrichting van het station van Rivage op lijn 43, werd de eis inzake stabiliteit van Toelichting 22 niet nageleefd. De regel van Toelichting 22 aan de hand w"
+        },
+        {
+          "surface": "Rivage",
+          "char_start": 16720,
+          "char_end": 16726,
+          "heading": "1. SAMENVATTING",
+          "page": 7,
+          "evidence": "seinen, heeft een interpretatiemarge gelaten, zowel bij het project tot wijziging van de seininrichting van het station Rivage als bij eerdere projecten. In 2017 werd er gestart met een eendaagse opleiding over Toelichting 22. Deze vestigt de aan"
+        },
+        {
+          "surface": "Rivage",
+          "char_start": 18227,
+          "char_end": 18233,
+          "heading": "1. SAMENVATTING",
+          "page": 7,
+          "evidence": "niet uitgevoerd in de area Zuidoost, die verantwoordelijk is voor het project voor de indienststelling van het station Rivage. Deze audits werden niet op jaarbasis herhaald. Het Onderzoeksorgaan beveelt de Infrastructuurbeheerder aan om erop toe"
+        },
+        {
+          "surface": "Rivage",
+          "char_start": 18677,
+          "char_end": 18683,
+          "heading": "1. SAMENVATTING",
+          "page": 8,
+          "evidence": "erd personeel moet zijn. Het personeel van de ploeg die het project tot wijziging van de seininrichting van het station Rivage op lijn 43 beheerde, was gekwalificeerd personeel, maar in een ander expertisedomein dan dat welke vereist was voor het"
+        },
+        {
+          "surface": "Rivage",
+          "char_start": 18864,
+          "char_end": 18870,
+          "heading": "1. SAMENVATTING",
+          "page": 8,
+          "evidence": "en ander expertisedomein dan dat welke vereist was voor het project tot wijziging van de seininrichting van het station Rivage. De ingenieur die voor Ploeg 2 verantwoordelijk was voor het project is in dienst getreden in 2009. Bij zijn indiensttr"
+        },
+        {
+          "surface": "Rivage",
+          "char_start": 19604,
+          "char_end": 19610,
+          "heading": "1. SAMENVATTING",
+          "page": 8,
+          "evidence": "Bomal (EBP I/O-technologie). Hij wordt opgeroepen om te werken aan het project voor de indienststelling van het station Rivage (EBP/PLPtechnologie), gelet op de grote werklast van de ploegen die toen met het project waren belast. Dit project is z"
+        },
+        {
+          "surface": "Rivage",
+          "char_start": 21065,
+          "char_end": 21071,
+          "heading": "1. SAMENVATTING",
+          "page": 8,
+          "evidence": "ering, de PLP-parametrering en de buiteninstallaties te controleren. Voor de indienststelling van de seininrichting van Rivage, werden de veiligheidstesten uitgevoerd volgens de voorschriften en documenten vermeld in Toelichting 22 en de bijlagen"
+        },
+        {
+          "surface": "Rivage",
+          "char_start": 22278,
+          "char_end": 22284,
+          "heading": "1. SAMENVATTING",
+          "page": 8,
+          "evidence": "elke detector die de gedekte sectie omvat. In het raam van het project tot wijziging van de inrichting van Rivage omvatte het testprogramma geen seintest (meer bepaald B249), ook al was dit in Toelichting 22 wel voorzien. De onafh"
+        },
+        {
+          "surface": "Rivage",
+          "char_start": 23473,
+          "char_end": 23479,
+          "heading": "2.1.1. BESCHRIJVING VAN DE GEBEURTENIS",
+          "page": 9,
+          "evidence": "ING VAN DE GEBEURTENIS Goederentrein Z36410 rijdt op 06/09/2018 op lijn 43 (spoor B) in de richting van het station van Rivage en komt om 6:42 uur aan de voet van het gesloten groot beheerd stopsein O-H.45 (rood seinbeeld) tot stilstand. Op dat o"
+        },
+        {
+          "surface": "Rivage",
+          "char_start": 24283,
+          "char_end": 24289,
+          "heading": "2.1.1. BESCHRIJVING VAN DE GEBEURTENIS",
+          "page": 9,
+          "evidence": "stopplaats (PANG: point d'arrêt non gardé) van Comblainla-Tour, alvorens opnieuw te vertrekken richting het station van Rivage. Bij het uitrijden van de tunnel van Comblain-la-Tour merkt de bestuurder een rode spiegeling op en voert hij een maxim"
+        },
+        {
+          "surface": "Rivage",
+          "char_start": 29887,
+          "char_end": 29893,
+          "heading": "2.2.6. AFKONDIGING VAN HET SPOORWEGRAMPENPLAN EN DE OPEENVOLGING VAN DE GEBEURTENISSEN",
+          "page": 15,
+          "evidence": "plaatst blok 45 een waarschuwingsinrichting op het EBP-scherm (Paneel 4) op het baanvak tussen de stations van Bomal en Rivage, en met als reden: \"SCr : espacement train' (SCr: afstand trein). Deze inrichting verhindert dat beheerde seinen die to"
+        },
+        {
+          "surface": "Rivage",
+          "char_start": 33346,
+          "char_end": 33352,
+          "heading": "Situatie 1: zonder trein in de sectie [O-H.45 - B249], met gesloten O-H.45",
+          "page": 18,
+          "evidence": "aande afbeelding wordt de stand van de seininrichting weergegeven wanneer sein O-H.45 voor de inrit van het station van Rivage gesloten is, maar geen enkele trein de sectie [O-H.45 - B249] bezet: - het onafhankelijke waarschuwingssein o-h.45 ver"
+        },
+        {
+          "surface": "Rivage",
+          "char_start": 33785,
+          "char_end": 33791,
+          "heading": "Situatie 2: trein in de sectie [O-H.45 - B249], met gesloten O-H.45",
+          "page": 18,
+          "evidence": "aande afbeelding wordt de stand van de seininrichting weergegeven wanneer sein O-H.45 voor de inrit van het station van Rivage gesloten is, en een trein de sectie [O-H.45 B249] bezet (bijvoorbeeld hier, bij de onbewaakte stopplaats van Comblain-l"
+        },
+        {
+          "surface": "Rivage",
+          "char_start": 34537,
+          "char_end": 34543,
+          "heading": "Situatie op 06/09: trein op SSK 4 van sectie [O-H.45 - B249], met gesloten O-H.45",
+          "page": 18,
+          "evidence": "tilstaat aan de voet van sein O-H.45 (gesloten ten gevolge van een kruisende beweging - trein E5555 die het station van Rivage uitrijdt). Zoals in voorgaande 'Situatie 2' bevindt trein Z36410 zich in de sectie [O-H.45 - B249], bezet deze SSK4, of"
+        },
+        {
+          "surface": "Rivage",
+          "char_start": 38076,
+          "char_end": 38082,
+          "heading": "Fase 1:",
+          "page": 20,
+          "evidence": "e onbewaakte stopplaats van Comblain-la-Tour en bezet dus SSK2. Hij vertrekt opnieuw in de richting van het station van Rivage. Hij overschrijdt waarschuwingssein o-h.45 dat een dubbel geel seinbeeld vertoont. Op dat ogenblik bevindt hij zich op"
+        },
+        {
+          "surface": "Rivage",
+          "char_start": 41627,
+          "char_end": 41633,
+          "heading": "PLP-systeem) :",
+          "page": 37,
+          "evidence": "rijspoordetectie; - de juiste werking van het spoorvrijgaveproces. In het raam van de indienststelling van het station Rivage werden daarom vooraf subreiswegen opgesteld door de ingenieur die verantwoordelijk is voor de testen. Tijdens de testen"
+        },
+        {
+          "surface": "Rivage",
+          "char_start": 47850,
+          "char_end": 47856,
+          "heading": "4.1. \u0007 DEFINITIEVE SAMENVATTING VAN DE OPEENVOLGING VAN GEBEURTENISSEN",
+          "page": 43,
+          "evidence": "PANG: point d'arrêt non gardé) van Comblain-la-Tour. Vervolgens vertrekt hij opnieuw in de richting van het station van Rivage. Hij overschrijdt dan waarschuwingssein o-h.45 dat een dubbel geel seinbeeld vertoont, wat erop wijst dat het volgende"
+        },
+        {
+          "surface": "Rivage",
+          "char_start": 50748,
+          "char_end": 50754,
+          "heading": "4.2.1. ANALYSE VAN DE TECHNISCHE FACTOREN",
+          "page": 44,
+          "evidence": "g in een seinkast (seinkast o-h.45 in dit geval). Bij de wijziging van de seininrichtingsinstallatie in het station Rivage blijkt dat noch de oplossing van de PLP-parametrering, noch de logische optelsomoplossing op bekabelingsniveau"
+        },
+        {
+          "surface": "Rivage",
+          "char_start": 51467,
+          "char_end": 51473,
+          "heading": "4.2.1. ANALYSE VAN DE TECHNISCHE FACTOREN",
+          "page": 44,
+          "evidence": "e aansluiting van de SSK4 ter hoogte van de seinkast van sein o-h.45 niet voorzien in de plannen voor de installatie te Rivage. De bezettingsinformatie van SSK4 werd wel doorgegeven aan het EBP-PLP-systeem, maar de aansluiting van deze SSK voor s"
+        },
+        {
+          "surface": "Rivage",
+          "char_start": 52005,
+          "char_end": 52011,
+          "heading": "4.2.1. ANALYSE VAN DE TECHNISCHE FACTOREN",
+          "page": 44,
+          "evidence": "de goede werking en de veiligheid van de volledige installatie aantonen. Vóór de indienststelling van de installatie te Rivage werden verschillende soorten tests uitgevoerd: - werkingstesten: controles om na te gaan dat het geteste syst"
+        },
+        {
+          "surface": "Rivage",
+          "char_start": 53177,
+          "char_end": 53183,
+          "heading": "· Traceerbaarheid",
+          "page": 48,
+          "evidence": "Bij de wissel van twee ploegen die belast waren met het project tot wijziging van de seininrichtingen van het station Rivage, vond er een overleg plaats tussen de twee ploegen om de informatieoverdracht te garanderen. - Tijdens het projectbehe"
+        }
+      ]
+    },
+    {
+      "name": "43",
+      "surfaces": [
+        "lijn 43",
+        "Lijn 43",
+        "43"
+      ],
+      "category": "line",
+      "relation": "site",
+      "relation_detail": "line of occurrence",
+      "confidence": 1.0,
+      "mentions": [
+        {
+          "surface": "lijn 43",
+          "char_start": 5447,
+          "char_end": 5454,
+          "heading": "1. SAMENVATTING",
+          "page": 5,
+          "evidence": "zigersstation van Virton in de richting van het station van Visé CBR. Om 6:38 uur rijdt de goederentrein op spoor B van lijn 43 en rijdt het waarschuwingssein o-h.45 voorbij dat een dubbel geel seinbeeld vertoont, wat erop wijst dat het volgende s"
+        },
+        {
+          "surface": "43",
+          "char_start": 5452,
+          "char_end": 5454,
+          "heading": "1. SAMENVATTING",
+          "page": 5,
+          "evidence": "sstation van Virton in de richting van het station van Visé CBR. Om 6:38 uur rijdt de goederentrein op spoor B van lijn 43 en rijdt het waarschuwingssein o-h.45 voorbij dat een dubbel geel seinbeeld vertoont, wat erop wijst dat het volgende s"
+        },
+        {
+          "surface": "lijn 43",
+          "char_start": 6468,
+          "char_end": 6475,
+          "heading": "1. SAMENVATTING",
+          "page": 5,
+          "evidence": "75 uit het station van Rochefort-Jemelle in de richting van het station Liège-Saint-Lambert. De trein rijdt eveneens op lijn 43 vanuit Marloie. Omstreeks 6:38 uur verlaat hij het station van Bomal op spoor B van lijn 43. De goederentrein staat nog"
+        },
+        {
+          "surface": "43",
+          "char_start": 6473,
+          "char_end": 6475,
+          "heading": "1. SAMENVATTING",
+          "page": 5,
+          "evidence": "t het station van Rochefort-Jemelle in de richting van het station Liège-Saint-Lambert. De trein rijdt eveneens op lijn 43 vanuit Marloie. Omstreeks 6:38 uur verlaat hij het station van Bomal op spoor B van lijn 43. De goederentrein staat nog"
+        },
+        {
+          "surface": "lijn 43",
+          "char_start": 6560,
+          "char_end": 6567,
+          "heading": "1. SAMENVATTING",
+          "page": 5,
+          "evidence": "De trein rijdt eveneens op lijn 43 vanuit Marloie. Omstreeks 6:38 uur verlaat hij het station van Bomal op spoor B van lijn 43. De goederentrein staat nog steeds stil aan de voet van gesloten sein O-H.45 (rood seinbeeld). De reizigerstrein rijdt"
+        },
+        {
+          "surface": "43",
+          "char_start": 6565,
+          "char_end": 6567,
+          "heading": "1. SAMENVATTING",
+          "page": 5,
+          "evidence": "rein rijdt eveneens op lijn 43 vanuit Marloie. Omstreeks 6:38 uur verlaat hij het station van Bomal op spoor B van lijn 43. De goederentrein staat nog steeds stil aan de voet van gesloten sein O-H.45 (rood seinbeeld). De reizigerstrein rijdt"
+        },
+        {
+          "surface": "lijn 43",
+          "char_start": 8442,
+          "char_end": 8449,
+          "heading": "1. SAMENVATTING",
+          "page": 5,
+          "evidence": "het groot onbediend stopsein B249 en het grote bediende stopsein O-H.45 gelegen bij de inrit van het station Rivage op lijn 43. Het seinhuis van Liège TGV (blok 45) beheert het gebied waar het incident plaatsvond. Sein B249 is een automatisch sei"
+        },
+        {
+          "surface": "43",
+          "char_start": 8447,
+          "char_end": 8449,
+          "heading": "1. SAMENVATTING",
+          "page": 5,
+          "evidence": "groot onbediend stopsein B249 en het grote bediende stopsein O-H.45 gelegen bij de inrit van het station Rivage op lijn 43. Het seinhuis van Liège TGV (blok 45) beheert het gebied waar het incident plaatsvond. Sein B249 is een automatisch sei"
+        },
+        {
+          "surface": "lijn 43",
+          "char_start": 10135,
+          "char_end": 10142,
+          "heading": "1. SAMENVATTING",
+          "page": 6,
+          "evidence": "raam van de concentratie van seinhuizen, heeft Infrabel meerdere projecten voor wijzigingen aan de seininrichtingen op lijn 43 opgestart, waaronder een seininrichtingsproject in het station Rivage. Volgens het oorspronkelijke ontwerp stond de ind"
+        },
+        {
+          "surface": "43",
+          "char_start": 10140,
+          "char_end": 10142,
+          "heading": "1. SAMENVATTING",
+          "page": 6,
+          "evidence": "van de concentratie van seinhuizen, heeft Infrabel meerdere projecten voor wijzigingen aan de seininrichtingen op lijn 43 opgestart, waaronder een seininrichtingsproject in het station Rivage. Volgens het oorspronkelijke ontwerp stond de ind"
+        },
+        {
+          "surface": "lijn 43",
+          "char_start": 16408,
+          "char_end": 16415,
+          "heading": "1. SAMENVATTING",
+          "page": 7,
+          "evidence": "ussen de verschillende ploegen belast met het project tot wijziging van de seininrichting van het station van Rivage op lijn 43, werd de eis inzake stabiliteit van Toelichting 22 niet nageleefd. De regel van Toelichting 22 aan de hand waarvan het"
+        },
+        {
+          "surface": "43",
+          "char_start": 16413,
+          "char_end": 16415,
+          "heading": "1. SAMENVATTING",
+          "page": 7,
+          "evidence": "de verschillende ploegen belast met het project tot wijziging van de seininrichting van het station van Rivage op lijn 43, werd de eis inzake stabiliteit van Toelichting 22 niet nageleefd. De regel van Toelichting 22 aan de hand waarvan het"
+        },
+        {
+          "surface": "lijn 43",
+          "char_start": 18687,
+          "char_end": 18694,
+          "heading": "1. SAMENVATTING",
+          "page": 8,
+          "evidence": "eel moet zijn. Het personeel van de ploeg die het project tot wijziging van de seininrichting van het station Rivage op lijn 43 beheerde, was gekwalificeerd personeel, maar in een ander expertisedomein dan dat welke vereist was voor het project to"
+        },
+        {
+          "surface": "43",
+          "char_start": 18692,
+          "char_end": 18694,
+          "heading": "1. SAMENVATTING",
+          "page": 8,
+          "evidence": "oet zijn. Het personeel van de ploeg die het project tot wijziging van de seininrichting van het station Rivage op lijn 43 beheerde, was gekwalificeerd personeel, maar in een ander expertisedomein dan dat welke vereist was voor het project to"
+        },
+        {
+          "surface": "lijn 43",
+          "char_start": 19473,
+          "char_end": 19480,
+          "heading": "1. SAMENVATTING",
+          "page": 8,
+          "evidence": "aan overwegen, afschaffing van krokodillen, werken aan All-Relais-inrichtingen, enz. Hij neemt deel aan een project op lijn 43 te Bomal (EBP I/O-technologie). Hij wordt opgeroepen om te werken aan het project voor de indienststelling van het stat"
+        },
+        {
+          "surface": "43",
+          "char_start": 19478,
+          "char_end": 19480,
+          "heading": "1. SAMENVATTING",
+          "page": 8,
+          "evidence": "overwegen, afschaffing van krokodillen, werken aan All-Relais-inrichtingen, enz. Hij neemt deel aan een project op lijn 43 te Bomal (EBP I/O-technologie). Hij wordt opgeroepen om te werken aan het project voor de indienststelling van het stat"
+        },
+        {
+          "surface": "lijn 43",
+          "char_start": 23420,
+          "char_end": 23427,
+          "heading": "2.1.1. BESCHRIJVING VAN DE GEBEURTENIS",
+          "page": 9,
+          "evidence": "n deze aanpassing op te nemen. 1 ## 2.1.1. BESCHRIJVING VAN DE GEBEURTENIS Goederentrein Z36410 rijdt op 06/09/2018 op lijn 43 (spoor B) in de richting van het station van Rivage en komt om 6:42 uur aan de voet van het gesloten groot beheerd stop"
+        },
+        {
+          "surface": "43",
+          "char_start": 23425,
+          "char_end": 23427,
+          "heading": "2.1.1. BESCHRIJVING VAN DE GEBEURTENIS",
+          "page": 9,
+          "evidence": "e aanpassing op te nemen. 1 ## 2.1.1. BESCHRIJVING VAN DE GEBEURTENIS Goederentrein Z36410 rijdt op 06/09/2018 op lijn 43 (spoor B) in de richting van het station van Rivage en komt om 6:42 uur aan de voet van het gesloten groot beheerd stop"
+        },
+        {
+          "surface": "lijn 43",
+          "char_start": 23833,
+          "char_end": 23840,
+          "heading": "2.1.1. BESCHRIJVING VAN DE GEBEURTENIS",
+          "page": 9,
+          "evidence": "root beheerd stopsein O-H.45. Reizigerstrein E7675 vertrok om 6:08 uur in het station van Rochefort-Jemelle en rijdt op lijn 43 van Marloie naar Luik. Omstreeks 6:45 uur bedient hij het station van Hamoir en vervolgens vertrekt hij opnieuw op spoo"
+        },
+        {
+          "surface": "43",
+          "char_start": 23838,
+          "char_end": 23840,
+          "heading": "2.1.1. BESCHRIJVING VAN DE GEBEURTENIS",
+          "page": 9,
+          "evidence": "beheerd stopsein O-H.45. Reizigerstrein E7675 vertrok om 6:08 uur in het station van Rochefort-Jemelle en rijdt op lijn 43 van Marloie naar Luik. Omstreeks 6:45 uur bedient hij het station van Hamoir en vervolgens vertrekt hij opnieuw op spoo"
+        },
+        {
+          "surface": "43",
+          "char_start": 29230,
+          "char_end": 29232,
+          "heading": "2.2.6. AFKONDIGING VAN HET SPOORWEGRAMPENPLAN EN DE OPEENVOLGING VAN DE GEBEURTENISSEN",
+          "page": 15,
+          "evidence": "OLGING VAN DE GEBEURTENISSEN Om 6:55 uur brengt de bestuurder van trein E7675 blok 45 (dat toezicht houdt op lijnen 42, 43 en 125) telefonisch op de hoogte van een afwijking in de opeenvolging van de seinen die hij te zien kreeg. Vervolgens d"
+        },
+        {
+          "surface": "lijn 43",
+          "char_start": 35610,
+          "char_end": 35617,
+          "heading": "3.1.2.3. RECONSTRUCTIE VAN DE VOORTGANG VAN DE TREINEN, GEBASEERD OP VERSCHILLENDE BRONNEN",
+          "page": 19,
+          "evidence": "n de richting van het station van Liège-Saint-Lambert. Trein Z36410 passeert omstreeks 6:30 uur het station van Hamoir (lijn 43) en bevindt zich op dat ogenblik afwaarts van trein E7675 op spoor B. In de onderstaande fasen wordt de stand van de se"
+        },
+        {
+          "surface": "43",
+          "char_start": 35615,
+          "char_end": 35617,
+          "heading": "3.1.2.3. RECONSTRUCTIE VAN DE VOORTGANG VAN DE TREINEN, GEBASEERD OP VERSCHILLENDE BRONNEN",
+          "page": 19,
+          "evidence": "richting van het station van Liège-Saint-Lambert. Trein Z36410 passeert omstreeks 6:30 uur het station van Hamoir (lijn 43) en bevindt zich op dat ogenblik afwaarts van trein E7675 op spoor B. In de onderstaande fasen wordt de stand van de se"
+        },
+        {
+          "surface": "lijn 43",
+          "char_start": 38649,
+          "char_end": 38656,
+          "heading": "3.1.4. BESLUITEN UIT DE TECHNISCHE ANALYSE VAN DE GEBEURTENISSEN VAN 06/09/2018",
+          "page": 22,
+          "evidence": "EURTENISSEN VAN 06/09/2018 Toen de treinen Z36410 en E7675 op de dag van het voorval tussen de seinen B249 en O-H.45 op lijn 43 reden, bleek de seininrichting een minder beperkend seinbeeld dan verwacht te tonen: om 6.48 uur, bij de doorrit van tr"
+        },
+        {
+          "surface": "43",
+          "char_start": 38654,
+          "char_end": 38656,
+          "heading": "3.1.4. BESLUITEN UIT DE TECHNISCHE ANALYSE VAN DE GEBEURTENISSEN VAN 06/09/2018",
+          "page": 22,
+          "evidence": "NISSEN VAN 06/09/2018 Toen de treinen Z36410 en E7675 op de dag van het voorval tussen de seinen B249 en O-H.45 op lijn 43 reden, bleek de seininrichting een minder beperkend seinbeeld dan verwacht te tonen: om 6.48 uur, bij de doorrit van tr"
+        },
+        {
+          "surface": "lijn 43",
+          "char_start": 43327,
+          "char_end": 43334,
+          "heading": "PLP-systeem) :",
+          "page": 38,
+          "evidence": "ldingen tonen de seinen vervat in de sectie tussen de seinen B249 en O-H.45 (spoor B) en AX249 en OX-H.45 (spoor A) van lijn 43. Op deze afbeeldingen zijn de seinen aangegeven waarop de testen werden uitgevoerd. Voor spoor B werden testen uitgevoe"
+        },
+        {
+          "surface": "43",
+          "char_start": 43332,
+          "char_end": 43334,
+          "heading": "PLP-systeem) :",
+          "page": 38,
+          "evidence": "en tonen de seinen vervat in de sectie tussen de seinen B249 en O-H.45 (spoor B) en AX249 en OX-H.45 (spoor A) van lijn 43. Op deze afbeeldingen zijn de seinen aangegeven waarop de testen werden uitgevoerd. Voor spoor B werden testen uitgevoe"
+        },
+        {
+          "surface": "lijn 43",
+          "char_start": 46063,
+          "char_end": 46070,
+          "heading": "4.1. \u0007 DEFINITIEVE SAMENVATTING VAN DE OPEENVOLGING VAN GEBEURTENISSEN",
+          "page": 43,
+          "evidence": "0 in het reizigersstation van Virton in de richting van het station van Visé CBR. Om 6:38 uur rijdt de goederentrein op lijn 43 (spoor B). De trein rijdt waarschuwingssein o-h.45 voorbij dat een dubbel geel seinbeeld vertoont, wat erop wijst dat h"
+        },
+        {
+          "surface": "43",
+          "char_start": 46068,
+          "char_end": 46070,
+          "heading": "4.1. \u0007 DEFINITIEVE SAMENVATTING VAN DE OPEENVOLGING VAN GEBEURTENISSEN",
+          "page": 43,
+          "evidence": "het reizigersstation van Virton in de richting van het station van Visé CBR. Om 6:38 uur rijdt de goederentrein op lijn 43 (spoor B). De trein rijdt waarschuwingssein o-h.45 voorbij dat een dubbel geel seinbeeld vertoont, wat erop wijst dat h"
+        },
+        {
+          "surface": "lijn 43",
+          "char_start": 47108,
+          "char_end": 47115,
+          "heading": "4.1. \u0007 DEFINITIEVE SAMENVATTING VAN DE OPEENVOLGING VAN GEBEURTENISSEN",
+          "page": 43,
+          "evidence": "E7675 in het station van Rochefort-Jemelle in de richting van het station van Liège-Saint-Lambert. De trein eveneens op lijn 43 vanuit Marloie. Omstreeks 6:38 uur verlaat hij het station van Bomal op spoor B, omstreeks 6:45 uur bedient hij het sta"
+        },
+        {
+          "surface": "43",
+          "char_start": 47113,
+          "char_end": 47115,
+          "heading": "4.1. \u0007 DEFINITIEVE SAMENVATTING VAN DE OPEENVOLGING VAN GEBEURTENISSEN",
+          "page": 43,
+          "evidence": "in het station van Rochefort-Jemelle in de richting van het station van Liège-Saint-Lambert. De trein eveneens op lijn 43 vanuit Marloie. Omstreeks 6:38 uur verlaat hij het station van Bomal op spoor B, omstreeks 6:45 uur bedient hij het sta"
+        },
+        {
+          "surface": "Lijn 43",
+          "char_start": 49207,
+          "char_end": 49214,
+          "heading": "4.2.1. ANALYSE VAN DE TECHNISCHE FACTOREN",
+          "page": 44,
+          "evidence": "rtse deel van de sectie bezette. Sein B249 bevindt zich in een zone met automatische werking. De seinen in dit deel van Lijn 43 zijn onbediend: ze worden niet aangestuurd door een seinhuisbediende, maar door het treindetectiesysteem in de sectie."
+        },
+        {
+          "surface": "43",
+          "char_start": 49212,
+          "char_end": 49214,
+          "heading": "4.2.1. ANALYSE VAN DE TECHNISCHE FACTOREN",
+          "page": 44,
+          "evidence": "deel van de sectie bezette. Sein B249 bevindt zich in een zone met automatische werking. De seinen in dit deel van Lijn 43 zijn onbediend: ze worden niet aangestuurd door een seinhuisbediende, maar door het treindetectiesysteem in de sectie."
+        }
+      ]
+    },
+    {
+      "name": "spoor B",
+      "surfaces": [
+        "spoor B"
+      ],
+      "category": "track",
+      "relation": "site",
+      "relation_detail": "track of occurrence",
+      "confidence": 1.0,
+      "mentions": [
+        {
+          "surface": "spoor B",
+          "char_start": 5435,
+          "char_end": 5442,
+          "heading": "1. SAMENVATTING",
+          "page": 5,
+          "evidence": "0 in het reizigersstation van Virton in de richting van het station van Visé CBR. Om 6:38 uur rijdt de goederentrein op spoor B van lijn 43 en rijdt het waarschuwingssein o-h.45 voorbij dat een dubbel geel seinbeeld vertoont, wat erop wijst dat he"
+        },
+        {
+          "surface": "spoor B",
+          "char_start": 6548,
+          "char_end": 6555,
+          "heading": "1. SAMENVATTING",
+          "page": 5,
+          "evidence": "int-Lambert. De trein rijdt eveneens op lijn 43 vanuit Marloie. Omstreeks 6:38 uur verlaat hij het station van Bomal op spoor B van lijn 43. De goederentrein staat nog steeds stil aan de voet van gesloten sein O-H.45 (rood seinbeeld). De reizigers"
+        },
+        {
+          "surface": "spoor B",
+          "char_start": 23429,
+          "char_end": 23436,
+          "heading": "2.1.1. BESCHRIJVING VAN DE GEBEURTENIS",
+          "page": 9,
+          "evidence": "npassing op te nemen. 1 ## 2.1.1. BESCHRIJVING VAN DE GEBEURTENIS Goederentrein Z36410 rijdt op 06/09/2018 op lijn 43 (spoor B) in de richting van het station van Rivage en komt om 6:42 uur aan de voet van het gesloten groot beheerd stopsein O-H."
+        },
+        {
+          "surface": "spoor B",
+          "char_start": 23956,
+          "char_end": 23963,
+          "heading": "2.1.1. BESCHRIJVING VAN DE GEBEURTENIS",
+          "page": 9,
+          "evidence": "n 43 van Marloie naar Luik. Omstreeks 6:45 uur bedient hij het station van Hamoir en vervolgens vertrekt hij opnieuw op spoor B. Om 6:48 uur, terwijl goederentrein Z36410 nog steeds stilstaat aan de voet van sein O-H.45, overschrijdt trein E7675 s"
+        },
+        {
+          "surface": "spoor B",
+          "char_start": 35679,
+          "char_end": 35686,
+          "heading": "3.1.2.3. RECONSTRUCTIE VAN DE VOORTGANG VAN DE TREINEN, GEBASEERD OP VERSCHILLENDE BRONNEN",
+          "page": 19,
+          "evidence": "asseert omstreeks 6:30 uur het station van Hamoir (lijn 43) en bevindt zich op dat ogenblik afwaarts van trein E7675 op spoor B. In de onderstaande fasen wordt de stand van de seininrichting tijdens de bewegingen van de twee treinen op de sectie t"
+        },
+        {
+          "surface": "spoor B",
+          "char_start": 43284,
+          "char_end": 43291,
+          "heading": "PLP-systeem) :",
+          "page": 38,
+          "evidence": "2017 te velde uitgevoerd. De volgende afbeeldingen tonen de seinen vervat in de sectie tussen de seinen B249 en O-H.45 (spoor B) en AX249 en OX-H.45 (spoor A) van lijn 43. Op deze afbeeldingen zijn de seinen aangegeven waarop de testen werden uitg"
+        },
+        {
+          "surface": "spoor B",
+          "char_start": 43424,
+          "char_end": 43431,
+          "heading": "PLP-systeem) :",
+          "page": 38,
+          "evidence": "OX-H.45 (spoor A) van lijn 43. Op deze afbeeldingen zijn de seinen aangegeven waarop de testen werden uitgevoerd. Voor spoor B werden testen uitgevoerd op de seinbeelden van sein O-H.45, herhalingssein O-H.45 en sein o-h.45. Sein B249 is niet opg"
+        },
+        {
+          "surface": "spoor B",
+          "char_start": 46072,
+          "char_end": 46079,
+          "heading": "4.1. \u0007 DEFINITIEVE SAMENVATTING VAN DE OPEENVOLGING VAN GEBEURTENISSEN",
+          "page": 43,
+          "evidence": "reizigersstation van Virton in de richting van het station van Visé CBR. Om 6:38 uur rijdt de goederentrein op lijn 43 (spoor B). De trein rijdt waarschuwingssein o-h.45 voorbij dat een dubbel geel seinbeeld vertoont, wat erop wijst dat het volgen"
+        },
+        {
+          "surface": "spoor B",
+          "char_start": 47188,
+          "char_end": 47195,
+          "heading": "4.1. \u0007 DEFINITIEVE SAMENVATTING VAN DE OPEENVOLGING VAN GEBEURTENISSEN",
+          "page": 43,
+          "evidence": "ège-Saint-Lambert. De trein eveneens op lijn 43 vanuit Marloie. Omstreeks 6:38 uur verlaat hij het station van Bomal op spoor B, omstreeks 6:45 uur bedient hij het station van Hamoir, om vervolgens zijn rit voort te zetten. De goederentrein staat"
+        }
+      ]
+    },
+    {
+      "name": "sein B249",
+      "surfaces": [
+        "sein B249",
+        "B249",
+        "groot onbediend stopsein B249",
+        "groot niet-beheerd stopsein B249",
+        "automatische sein B249"
+      ],
+      "category": "signal",
+      "relation": "site",
+      "relation_detail": "improperly displayed green signal",
+      "confidence": 1.0,
+      "mentions": [
+        {
+          "surface": "B249",
+          "char_start": 5910,
+          "char_end": 5914,
+          "heading": "1. SAMENVATTING",
+          "page": 5,
+          "evidence": "is (rood seinbeeld). Op dat ogenblik bezet trein Z36410 de laatste spoorstroomkring (SSK4) van de sectie tussen seinen B249 en O-H.45. Deze sectie maakt deel uit van een zone met automatische seininrichting: de seinen in deze gedeelten zijn ni"
+        },
+        {
+          "surface": "sein B249",
+          "char_start": 6201,
+          "char_end": 6210,
+          "heading": "1. SAMENVATTING",
+          "page": 5,
+          "evidence": "ndetectiesysteem in de sectie worden aangestuurd. Gezien de aanwezigheid van de goederentrein in de sectie afwaarts van sein B249, moet sein B249, dat toegang geeft tot deze sectie, gesloten zijn (rood seinbeeld). Op 06/09/2018 om 6:08 uur vertrekt"
+        },
+        {
+          "surface": "B249",
+          "char_start": 6206,
+          "char_end": 6210,
+          "heading": "1. SAMENVATTING",
+          "page": 5,
+          "evidence": "ctiesysteem in de sectie worden aangestuurd. Gezien de aanwezigheid van de goederentrein in de sectie afwaarts van sein B249, moet sein B249, dat toegang geeft tot deze sectie, gesloten zijn (rood seinbeeld). Op 06/09/2018 om 6:08 uur vertrekt"
+        },
+        {
+          "surface": "sein B249",
+          "char_start": 6217,
+          "char_end": 6226,
+          "heading": "1. SAMENVATTING",
+          "page": 5,
+          "evidence": "in de sectie worden aangestuurd. Gezien de aanwezigheid van de goederentrein in de sectie afwaarts van sein B249, moet sein B249, dat toegang geeft tot deze sectie, gesloten zijn (rood seinbeeld). Op 06/09/2018 om 6:08 uur vertrekt reizigerstrein E"
+        },
+        {
+          "surface": "B249",
+          "char_start": 6222,
+          "char_end": 6226,
+          "heading": "1. SAMENVATTING",
+          "page": 5,
+          "evidence": "e sectie worden aangestuurd. Gezien de aanwezigheid van de goederentrein in de sectie afwaarts van sein B249, moet sein B249, dat toegang geeft tot deze sectie, gesloten zijn (rood seinbeeld). Op 06/09/2018 om 6:08 uur vertrekt reizigerstrein E"
+        },
+        {
+          "surface": "sein B249",
+          "char_start": 6705,
+          "char_end": 6714,
+          "heading": "1. SAMENVATTING",
+          "page": 5,
+          "evidence": "staat nog steeds stil aan de voet van gesloten sein O-H.45 (rood seinbeeld). De reizigerstrein rijdt verder en ontmoet sein B249. Dit sein vertoont een groen seinbeeld (open): gezien de aanwezigheid van de goederentrein in de sectie afwaarts van se"
+        },
+        {
+          "surface": "B249",
+          "char_start": 6710,
+          "char_end": 6714,
+          "heading": "1. SAMENVATTING",
+          "page": 5,
+          "evidence": "t nog steeds stil aan de voet van gesloten sein O-H.45 (rood seinbeeld). De reizigerstrein rijdt verder en ontmoet sein B249. Dit sein vertoont een groen seinbeeld (open): gezien de aanwezigheid van de goederentrein in de sectie afwaarts van se"
+        },
+        {
+          "surface": "sein B249",
+          "char_start": 6832,
+          "char_end": 6841,
+          "heading": "1. SAMENVATTING",
+          "page": 5,
+          "evidence": "49. Dit sein vertoont een groen seinbeeld (open): gezien de aanwezigheid van de goederentrein in de sectie afwaarts van sein B249, had dit sein een rood seinbeeld moeten vertonen (gesloten). De reizigerstrein rijdt sein B249 voorbij, zet zijn reis v"
+        },
+        {
+          "surface": "B249",
+          "char_start": 6837,
+          "char_end": 6841,
+          "heading": "1. SAMENVATTING",
+          "page": 5,
+          "evidence": "it sein vertoont een groen seinbeeld (open): gezien de aanwezigheid van de goederentrein in de sectie afwaarts van sein B249, had dit sein een rood seinbeeld moeten vertonen (gesloten). De reizigerstrein rijdt sein B249 voorbij, zet zijn reis v"
+        },
+        {
+          "surface": "sein B249",
+          "char_start": 6927,
+          "char_end": 6936,
+          "heading": "1. SAMENVATTING",
+          "page": 5,
+          "evidence": "n de sectie afwaarts van sein B249, had dit sein een rood seinbeeld moeten vertonen (gesloten). De reizigerstrein rijdt sein B249 voorbij, zet zijn reis verder en bedient om 6:50 uur de onbewaakte stopplaats (PANG) van Comblain-la-Tour. Vervolgens v"
+        },
+        {
+          "surface": "B249",
+          "char_start": 6932,
+          "char_end": 6936,
+          "heading": "1. SAMENVATTING",
+          "page": 5,
+          "evidence": "sectie afwaarts van sein B249, had dit sein een rood seinbeeld moeten vertonen (gesloten). De reizigerstrein rijdt sein B249 voorbij, zet zijn reis verder en bedient om 6:50 uur de onbewaakte stopplaats (PANG) van Comblain-la-Tour. Vervolgens v"
+        },
+        {
+          "surface": "sein B249",
+          "char_start": 8170,
+          "char_end": 8179,
+          "heading": "1. SAMENVATTING",
+          "page": 5,
+          "evidence": "he analyse kon worden vastgesteld dat de seingeving een minder beperkend seinbeeld vertoonde dan verwacht, namelijk dat sein B249 een groen seinbeeld (open) vertoonde, terwijl de afwaartse sectie door een trein werd bezet. 1 Het incident deed zich v"
+        },
+        {
+          "surface": "B249",
+          "char_start": 8175,
+          "char_end": 8179,
+          "heading": "1. SAMENVATTING",
+          "page": 5,
+          "evidence": "alyse kon worden vastgesteld dat de seingeving een minder beperkend seinbeeld vertoonde dan verwacht, namelijk dat sein B249 een groen seinbeeld (open) vertoonde, terwijl de afwaartse sectie door een trein werd bezet. 1 Het incident deed zich v"
+        },
+        {
+          "surface": "groot onbediend stopsein B249",
+          "char_start": 8327,
+          "char_end": 8356,
+          "heading": "1. SAMENVATTING",
+          "page": 5,
+          "evidence": "vertoonde, terwijl de afwaartse sectie door een trein werd bezet. 1 Het incident deed zich voor in de sectie tussen het groot onbediend stopsein B249 en het grote bediende stopsein O-H.45 gelegen bij de inrit van het station Rivage op lijn 43. Het seinhuis van Liège TG"
+        },
+        {
+          "surface": "B249",
+          "char_start": 8352,
+          "char_end": 8356,
+          "heading": "1. SAMENVATTING",
+          "page": 5,
+          "evidence": "aartse sectie door een trein werd bezet. 1 Het incident deed zich voor in de sectie tussen het groot onbediend stopsein B249 en het grote bediende stopsein O-H.45 gelegen bij de inrit van het station Rivage op lijn 43. Het seinhuis van Liège TG"
+        },
+        {
+          "surface": "B249",
+          "char_start": 8542,
+          "char_end": 8546,
+          "heading": "1. SAMENVATTING",
+          "page": 5,
+          "evidence": "t station Rivage op lijn 43. Het seinhuis van Liège TGV (blok 45) beheert het gebied waar het incident plaatsvond. Sein B249 is een automatisch sein: het wordt niet door een seinhuisbediende aangestuurd, maar door het detectiesysteem dat uit sp"
+        },
+        {
+          "surface": "B249",
+          "char_start": 8716,
+          "char_end": 8720,
+          "heading": "1. SAMENVATTING",
+          "page": 6,
+          "evidence": "seinhuisbediende aangestuurd, maar door het detectiesysteem dat uit spoorstroomkringen bestaat. De sectie tussen seinen B249 en O-H.45 wordt door 4 spoorstroomkringen gedekt. Indien ten minste één spoorstroomkring van de sectie wordt bezet, dan"
+        },
+        {
+          "surface": "sein B249",
+          "char_start": 8938,
+          "char_end": 8947,
+          "heading": "1. SAMENVATTING",
+          "page": 6,
+          "evidence": "ectie wordt bezet, dan: - moet de volledige sectie als bezet worden beschouwd; - moet het toegangssein van de sectie (sein B249) een rood seinbeeld (gesloten) vertonen. Uit het onderzoek blijkt dat het sein op de dag van het incident, bij de doorr"
+        },
+        {
+          "surface": "B249",
+          "char_start": 8943,
+          "char_end": 8947,
+          "heading": "1. SAMENVATTING",
+          "page": 6,
+          "evidence": "wordt bezet, dan: - moet de volledige sectie als bezet worden beschouwd; - moet het toegangssein van de sectie (sein B249) een rood seinbeeld (gesloten) vertonen. Uit het onderzoek blijkt dat het sein op de dag van het incident, bij de doorr"
+        },
+        {
+          "surface": "sein B249",
+          "char_start": 9108,
+          "char_end": 9117,
+          "heading": "1. SAMENVATTING",
+          "page": 6,
+          "evidence": "Uit het onderzoek blijkt dat het sein op de dag van het incident, bij de doorrit van de reizigerstrein aan de voet van sein B249, een groen seinbeeld vertoonde, terwijl de goederentrein de laatste spoorstroomkring van de sectie bezette. Op de dag v"
+        },
+        {
+          "surface": "B249",
+          "char_start": 9113,
+          "char_end": 9117,
+          "heading": "1. SAMENVATTING",
+          "page": 6,
+          "evidence": "het onderzoek blijkt dat het sein op de dag van het incident, bij de doorrit van de reizigerstrein aan de voet van sein B249, een groen seinbeeld vertoonde, terwijl de goederentrein de laatste spoorstroomkring van de sectie bezette. Op de dag v"
+        },
+        {
+          "surface": "sein B249",
+          "char_start": 9336,
+          "char_end": 9345,
+          "heading": "1. SAMENVATTING",
+          "page": 6,
+          "evidence": "bezette. Op de dag van het incident heeft de bezetting van de laatste spoorstroomkring niet geleid tot de sluiting van sein B249. Het onderzoek heeft eveneens aangetoond dat de bezetting van de laatste spoorstroomkring wel werd weergegeven op het E"
+        },
+        {
+          "surface": "B249",
+          "char_start": 9341,
+          "char_end": 9345,
+          "heading": "1. SAMENVATTING",
+          "page": 6,
+          "evidence": "tte. Op de dag van het incident heeft de bezetting van de laatste spoorstroomkring niet geleid tot de sluiting van sein B249. Het onderzoek heeft eveneens aangetoond dat de bezetting van de laatste spoorstroomkring wel werd weergegeven op het E"
+        },
+        {
+          "surface": "sein B249",
+          "char_start": 9719,
+          "char_end": 9728,
+          "heading": "1. SAMENVATTING",
+          "page": 6,
+          "evidence": "at informatie over de detectie uit de laatste spoorstroomkring werd weggelaten in de voorwaarden voor het seinbeeld van sein B249. Uit de analyse van de gegevens die bij de infrastructuurbeheerder werden ingewonnen, blijkt dat er werken zijn gebeurd"
+        },
+        {
+          "surface": "B249",
+          "char_start": 9724,
+          "char_end": 9728,
+          "heading": "1. SAMENVATTING",
+          "page": 6,
+          "evidence": "formatie over de detectie uit de laatste spoorstroomkring werd weggelaten in de voorwaarden voor het seinbeeld van sein B249. Uit de analyse van de gegevens die bij de infrastructuurbeheerder werden ingewonnen, blijkt dat er werken zijn gebeurd"
+        },
+        {
+          "surface": "sein B249",
+          "char_start": 12572,
+          "char_end": 12581,
+          "heading": "1. SAMENVATTING",
+          "page": 6,
+          "evidence": "sen de twee ploegen om de informatieoverdracht te garanderen. De vervanging van de vier spoorstroomkringen afwaarts van sein B249 vereist de plaatsing van nieuwe kabels, een taak waarvan de uitvoering via een openbare aanbesteding werd toevertrouwd"
+        },
+        {
+          "surface": "B249",
+          "char_start": 12577,
+          "char_end": 12581,
+          "heading": "1. SAMENVATTING",
+          "page": 6,
+          "evidence": "e twee ploegen om de informatieoverdracht te garanderen. De vervanging van de vier spoorstroomkringen afwaarts van sein B249 vereist de plaatsing van nieuwe kabels, een taak waarvan de uitvoering via een openbare aanbesteding werd toevertrouwd"
+        },
+        {
+          "surface": "B249",
+          "char_start": 13174,
+          "char_end": 13178,
+          "heading": "1. SAMENVATTING",
+          "page": 6,
+          "evidence": "eer bepaald de onderstaande wijzigingen aan: - behoud van drie van de vier aanwezige SSK in de sectie tussen de seinen B249 en O-H.45; - vervanging van de laatste SSK (B218) door een SSK van de Jade-technologie. De som van de 4 spoorstroomkri"
+        },
+        {
+          "surface": "B249",
+          "char_start": 13351,
+          "char_end": 13355,
+          "heading": "1. SAMENVATTING",
+          "page": 6,
+          "evidence": "oor een SSK van de Jade-technologie. De som van de 4 spoorstroomkringen (SSK4 (B218), SSK3 (B234), SSK2 (B242) en SSK1 (B249)) staat echter nog altijd gepland. In de loop van het seininrichtingsinstallatieproject van Rivage werden er verschille"
+        },
+        {
+          "surface": "B249",
+          "char_start": 21536,
+          "char_end": 21540,
+          "heading": "1. SAMENVATTING",
+          "page": 8,
+          "evidence": "ervolgens heeft de ingenieur seininrichting deze in de dagen die voorafgingen aan de indienststelling goedgekeurd. Sein B249 is een groot onbediend stopsein, gelegen in een niet-EBP-zone en werkt volgens de 'All-Relais'-technologie. Toelichting"
+        },
+        {
+          "surface": "B249",
+          "char_start": 22342,
+          "char_end": 22346,
+          "heading": "1. SAMENVATTING",
+          "page": 8,
+          "evidence": "het project tot wijziging van de inrichting van Rivage omvatte het testprogramma geen seintest (meer bepaald B249), ook al was dit in Toelichting 22 wel voorzien. De onafhankelijkheid tussen de ingenieur die de lijst van alle te test"
+        },
+        {
+          "surface": "sein B249",
+          "char_start": 22669,
+          "char_end": 22678,
+          "heading": "1. SAMENVATTING",
+          "page": 8,
+          "evidence": "ieten niet toe dat het risico van een interpretatie van de te testen zone werd beperkt en evenmin dat het ontbreken van sein B249 in de lijst van de te testen elementen werd opgemerkt. In het verleden hebben er zich gevallen van minder beperkende se"
+        },
+        {
+          "surface": "B249",
+          "char_start": 22674,
+          "char_end": 22678,
+          "heading": "1. SAMENVATTING",
+          "page": 8,
+          "evidence": "niet toe dat het risico van een interpretatie van de te testen zone werd beperkt en evenmin dat het ontbreken van sein B249 in de lijst van de te testen elementen werd opgemerkt. In het verleden hebben er zich gevallen van minder beperkende se"
+        },
+        {
+          "surface": "groot niet-beheerd stopsein B249",
+          "char_start": 23672,
+          "char_end": 23704,
+          "heading": "2.1.1. BESCHRIJVING VAN DE GEBEURTENIS",
+          "page": 9,
+          "evidence": "O-H.45 (rood seinbeeld) tot stilstand. Op dat ogenblik bezet trein Z36410 de laatste spoorstroomkring van de sectie het groot niet-beheerd stopsein B249 en het groot beheerd stopsein O-H.45. Reizigerstrein E7675 vertrok om 6:08 uur in het station van Rochefort-Jemelle en"
+        },
+        {
+          "surface": "B249",
+          "char_start": 23700,
+          "char_end": 23704,
+          "heading": "2.1.1. BESCHRIJVING VAN DE GEBEURTENIS",
+          "page": 9,
+          "evidence": "stilstand. Op dat ogenblik bezet trein Z36410 de laatste spoorstroomkring van de sectie het groot niet-beheerd stopsein B249 en het groot beheerd stopsein O-H.45. Reizigerstrein E7675 vertrok om 6:08 uur in het station van Rochefort-Jemelle en"
+        },
+        {
+          "surface": "sein B249",
+          "char_start": 24082,
+          "char_end": 24091,
+          "heading": "2.1.1. BESCHRIJVING VAN DE GEBEURTENIS",
+          "page": 9,
+          "evidence": "B. Om 6:48 uur, terwijl goederentrein Z36410 nog steeds stilstaat aan de voet van sein O-H.45, overschrijdt trein E7675 sein B249 dat een groen seinbeeld vertoont. Vervolgens bedient hij de onbewaakte stopplaats (PANG: point d'arrêt non gardé) van C"
+        },
+        {
+          "surface": "B249",
+          "char_start": 24087,
+          "char_end": 24091,
+          "heading": "2.1.1. BESCHRIJVING VAN DE GEBEURTENIS",
+          "page": 9,
+          "evidence": "6:48 uur, terwijl goederentrein Z36410 nog steeds stilstaat aan de voet van sein O-H.45, overschrijdt trein E7675 sein B249 dat een groen seinbeeld vertoont. Vervolgens bedient hij de onbewaakte stopplaats (PANG: point d'arrêt non gardé) van C"
+        },
+        {
+          "surface": "B249",
+          "char_start": 28314,
+          "char_end": 28318,
+          "heading": "Detectie \"vrij spoor\"",
+          "page": 13,
+          "evidence": "binnen deze sectie bestaat uit 4 spoorstroomkringen 9 , zoals in onderstaande figuur wordt weergegeven: - SSK1 (TFSK (B249)): tussen sein B249 en de korte SSK van OW26 (lengte = 627m); - SSK2 (PSK (B242)): tussen de korte SSK van OW26 en de"
+        },
+        {
+          "surface": "sein B249",
+          "char_start": 28329,
+          "char_end": 28338,
+          "heading": "Detectie \"vrij spoor\"",
+          "page": 13,
+          "evidence": "ctie bestaat uit 4 spoorstroomkringen 9 , zoals in onderstaande figuur wordt weergegeven: - SSK1 (TFSK (B249)): tussen sein B249 en de korte SSK van OW26 (lengte = 627m); - SSK2 (PSK (B242)): tussen de korte SSK van OW26 en de aankondigingszone va"
+        },
+        {
+          "surface": "B249",
+          "char_start": 28334,
+          "char_end": 28338,
+          "heading": "Detectie \"vrij spoor\"",
+          "page": 13,
+          "evidence": "bestaat uit 4 spoorstroomkringen 9 , zoals in onderstaande figuur wordt weergegeven: - SSK1 (TFSK (B249)): tussen sein B249 en de korte SSK van OW26 (lengte = 627m); - SSK2 (PSK (B242)): tussen de korte SSK van OW26 en de aankondigingszone va"
+        },
+        {
+          "surface": "B249",
+          "char_start": 28836,
+          "char_end": 28840,
+          "heading": "Detectie \"vrij spoor\"",
+          "page": 13,
+          "evidence": "het EBP-scherm weergegeven. Deze vier spoorstroomkringen vormen het systeem dat de spoorbezetting voor de sectie tussen B249 en O-H.45 detecteert. Indien er ten minste één SSK van de sectie wordt bezet, dan wordt de volledige sectie als bezet b"
+        },
+        {
+          "surface": "sein B249",
+          "char_start": 30682,
+          "char_end": 30691,
+          "heading": "3.1.1.1. TRAJECT VAN TREIN Z36410",
+          "page": 17,
+          "evidence": "erstaande figuur wordt de analyse van het opnametoestel van trein Z36410 weergegeven 11 . - Trein Z36410 overschrijdt sein B249 omstreeks 6:35 uur. Op dat ogenblik vertoont sein B249 een groen seinbeeld (open sein) (1). - De doorrit aan waarsc"
+        },
+        {
+          "surface": "B249",
+          "char_start": 30687,
+          "char_end": 30691,
+          "heading": "3.1.1.1. TRAJECT VAN TREIN Z36410",
+          "page": 17,
+          "evidence": "ande figuur wordt de analyse van het opnametoestel van trein Z36410 weergegeven 11 . - Trein Z36410 overschrijdt sein B249 omstreeks 6:35 uur. Op dat ogenblik vertoont sein B249 een groen seinbeeld (open sein) (1). - De doorrit aan waarsc"
+        },
+        {
+          "surface": "sein B249",
+          "char_start": 30737,
+          "char_end": 30746,
+          "heading": "3.1.1.1. TRAJECT VAN TREIN Z36410",
+          "page": 17,
+          "evidence": "van trein Z36410 weergegeven 11 . - Trein Z36410 overschrijdt sein B249 omstreeks 6:35 uur. Op dat ogenblik vertoont sein B249 een groen seinbeeld (open sein) (1). - De doorrit aan waarschuwingssein o-h.45 vindt omstreeks 6:37 uur plaat"
+        },
+        {
+          "surface": "B249",
+          "char_start": 30742,
+          "char_end": 30746,
+          "heading": "3.1.1.1. TRAJECT VAN TREIN Z36410",
+          "page": 17,
+          "evidence": "trein Z36410 weergegeven 11 . - Trein Z36410 overschrijdt sein B249 omstreeks 6:35 uur. Op dat ogenblik vertoont sein B249 een groen seinbeeld (open sein) (1). - De doorrit aan waarschuwingssein o-h.45 vindt omstreeks 6:37 uur plaat"
+        },
+        {
+          "surface": "sein B249",
+          "char_start": 31599,
+          "char_end": 31608,
+          "heading": "3.1.1.2. TRAJECT VAN TREIN E7675",
+          "page": 17,
+          "evidence": "figuur wordt de analyse van het opnametoestel van trein E7675 weergegeven 12 . - Om 6:48 uur overschrijdt trein E7675 sein B249 dat een open seinbeeld vertoont. De bestuurder zet een dienstremming in tot de trein tot stilstand komt om de onbewaakt"
+        },
+        {
+          "surface": "B249",
+          "char_start": 31604,
+          "char_end": 31608,
+          "heading": "3.1.1.2. TRAJECT VAN TREIN E7675",
+          "page": 17,
+          "evidence": "ur wordt de analyse van het opnametoestel van trein E7675 weergegeven 12 . - Om 6:48 uur overschrijdt trein E7675 sein B249 dat een open seinbeeld vertoont. De bestuurder zet een dienstremming in tot de trein tot stilstand komt om de onbewaakt"
+        },
+        {
+          "surface": "sein B249",
+          "char_start": 32899,
+          "char_end": 32908,
+          "heading": "3.1.1.2. TRAJECT VAN TREIN E7675",
+          "page": 17,
+          "evidence": "5 dat een groen seinbeeld (open sein) vertoont. Vaststelling: Uit de analyse van de snelheidsregistratieband blijkt dat sein B249 een open seinbeeld vertoonde wanneer de bestuurder van trein E7675 het sein overschreed. 12 De tijd op de band voor de"
+        },
+        {
+          "surface": "B249",
+          "char_start": 32904,
+          "char_end": 32908,
+          "heading": "3.1.1.2. TRAJECT VAN TREIN E7675",
+          "page": 17,
+          "evidence": "een groen seinbeeld (open sein) vertoont. Vaststelling: Uit de analyse van de snelheidsregistratieband blijkt dat sein B249 een open seinbeeld vertoonde wanneer de bestuurder van trein E7675 het sein overschreed. 12 De tijd op de band voor de"
+        },
+        {
+          "surface": "B249",
+          "char_start": 33186,
+          "char_end": 33190,
+          "heading": "Situatie 1: zonder trein in de sectie [O-H.45 - B249], met gesloten O-H.45",
+          "page": 18,
+          "evidence": "oon. Voor de gesynchroniseerde tijd moet er 2 uur worden bijgeteld. ## Situatie 1: zonder trein in de sectie [O-H.45 - B249], met gesloten O-H.45 Op de onderstaande afbeelding wordt de stand van de seininrichting weergegeven wanneer sein O-H.4"
+        },
+        {
+          "surface": "B249",
+          "char_start": 33409,
+          "char_end": 33413,
+          "heading": "Situatie 1: zonder trein in de sectie [O-H.45 - B249], met gesloten O-H.45",
+          "page": 18,
+          "evidence": "en wanneer sein O-H.45 voor de inrit van het station van Rivage gesloten is, maar geen enkele trein de sectie [O-H.45 - B249] bezet: - het onafhankelijke waarschuwingssein o-h.45 vertoont een dubbel geel seinbeeld; - sein B249 staat open; -"
+        },
+        {
+          "surface": "sein B249",
+          "char_start": 33508,
+          "char_end": 33517,
+          "heading": "Situatie 1: zonder trein in de sectie [O-H.45 - B249], met gesloten O-H.45",
+          "page": 18,
+          "evidence": "de sectie [O-H.45 - B249] bezet: - het onafhankelijke waarschuwingssein o-h.45 vertoont een dubbel geel seinbeeld; - sein B249 staat open; - de opwaartse seinen (b249 en B288) staan open. ## Situatie 2: trein in de sectie [O-H.45 - B249], met g"
+        },
+        {
+          "surface": "B249",
+          "char_start": 33513,
+          "char_end": 33517,
+          "heading": "Situatie 1: zonder trein in de sectie [O-H.45 - B249], met gesloten O-H.45",
+          "page": 18,
+          "evidence": "ectie [O-H.45 - B249] bezet: - het onafhankelijke waarschuwingssein o-h.45 vertoont een dubbel geel seinbeeld; - sein B249 staat open; - de opwaartse seinen (b249 en B288) staan open. ## Situatie 2: trein in de sectie [O-H.45 - B249], met g"
+        },
+        {
+          "surface": "B249",
+          "char_start": 33625,
+          "char_end": 33629,
+          "heading": "Situatie 2: trein in de sectie [O-H.45 - B249], met gesloten O-H.45",
+          "page": 18,
+          "evidence": "- sein B249 staat open; - de opwaartse seinen (b249 en B288) staan open. ## Situatie 2: trein in de sectie [O-H.45 - B249], met gesloten O-H.45 Op de onderstaande afbeelding wordt de stand van de seininrichting weergegeven wanneer sein O-H.4"
+        },
+        {
+          "surface": "B249",
+          "char_start": 33836,
+          "char_end": 33840,
+          "heading": "Situatie 2: trein in de sectie [O-H.45 - B249], met gesloten O-H.45",
+          "page": 18,
+          "evidence": "ng weergegeven wanneer sein O-H.45 voor de inrit van het station van Rivage gesloten is, en een trein de sectie [O-H.45 B249] bezet (bijvoorbeeld hier, bij de onbewaakte stopplaats van Comblain-la-Tour): - het onafhankelijke waarschuwingssein"
+        },
+        {
+          "surface": "sein B249",
+          "char_start": 34006,
+          "char_end": 34015,
+          "heading": "Situatie 2: trein in de sectie [O-H.45 - B249], met gesloten O-H.45",
+          "page": 18,
+          "evidence": "stopplaats van Comblain-la-Tour): - het onafhankelijke waarschuwingssein o-h.45 vertoont een dubbel geel seinbeeld; - sein B249 is gesloten (sectie wordt bezet); - het onafhankelijke waarschuwingssein b249 opwaarts van sein B249 vertoont een dubb"
+        },
+        {
+          "surface": "B249",
+          "char_start": 34011,
+          "char_end": 34015,
+          "heading": "Situatie 2: trein in de sectie [O-H.45 - B249], met gesloten O-H.45",
+          "page": 18,
+          "evidence": "laats van Comblain-la-Tour): - het onafhankelijke waarschuwingssein o-h.45 vertoont een dubbel geel seinbeeld; - sein B249 is gesloten (sectie wordt bezet); - het onafhankelijke waarschuwingssein b249 opwaarts van sein B249 vertoont een dubb"
+        },
+        {
+          "surface": "sein B249",
+          "char_start": 34108,
+          "char_end": 34117,
+          "heading": "Situatie 2: trein in de sectie [O-H.45 - B249], met gesloten O-H.45",
+          "page": 18,
+          "evidence": "eel seinbeeld; - sein B249 is gesloten (sectie wordt bezet); - het onafhankelijke waarschuwingssein b249 opwaarts van sein B249 vertoont een dubbel geel seinbeeld; - sein B288 staat open. ## Situatie op 06/09: trein op SSK 4 van sectie [O-H.45 -"
+        },
+        {
+          "surface": "B249",
+          "char_start": 34113,
+          "char_end": 34117,
+          "heading": "Situatie 2: trein in de sectie [O-H.45 - B249], met gesloten O-H.45",
+          "page": 18,
+          "evidence": "einbeeld; - sein B249 is gesloten (sectie wordt bezet); - het onafhankelijke waarschuwingssein b249 opwaarts van sein B249 vertoont een dubbel geel seinbeeld; - sein B288 staat open. ## Situatie op 06/09: trein op SSK 4 van sectie [O-H.45 -"
+        },
+        {
+          "surface": "B249",
+          "char_start": 34238,
+          "char_end": 34242,
+          "heading": "Situatie op 06/09: trein op SSK 4 van sectie [O-H.45 - B249], met gesloten O-H.45",
+          "page": 18,
+          "evidence": "vertoont een dubbel geel seinbeeld; - sein B288 staat open. ## Situatie op 06/09: trein op SSK 4 van sectie [O-H.45 - B249], met gesloten O-H.45 Op de onderstaande afbeelding wordt de stand van de seininrichting op 06/09/2018 weergegeven, met"
+        },
+        {
+          "surface": "B249",
+          "char_start": 34637,
+          "char_end": 34641,
+          "heading": "Situatie op 06/09: trein op SSK 4 van sectie [O-H.45 - B249], met gesloten O-H.45",
+          "page": 18,
+          "evidence": "die het station van Rivage uitrijdt). Zoals in voorgaande 'Situatie 2' bevindt trein Z36410 zich in de sectie [O-H.45 - B249], bezet deze SSK4, oftewel de laatste van de 4 spoorstroomkringen die de sectie [O-H.45 - B249] dekken. In de situatie"
+        },
+        {
+          "surface": "B249",
+          "char_start": 34732,
+          "char_end": 34736,
+          "heading": "Situatie op 06/09: trein op SSK 4 van sectie [O-H.45 - B249], met gesloten O-H.45",
+          "page": 18,
+          "evidence": "h in de sectie [O-H.45 - B249], bezet deze SSK4, oftewel de laatste van de 4 spoorstroomkringen die de sectie [O-H.45 - B249] dekken. In de situatie op 06/09/2018: - vertoonde het onafhankelijke waarschuwingssein o-h.45 een dubbel geel seinbee"
+        },
+        {
+          "surface": "sein B249",
+          "char_start": 34867,
+          "char_end": 34876,
+          "heading": "Situatie op 06/09: trein op SSK 4 van sectie [O-H.45 - B249], met gesloten O-H.45",
+          "page": 18,
+          "evidence": "n de situatie op 06/09/2018: - vertoonde het onafhankelijke waarschuwingssein o-h.45 een dubbel geel seinbeeld; - was sein B249 open (groen) 13 , - waren de opwaartse seinen (b249 en B288) ook open. Vaststelling: In de situatie op 06/09/2018 vert"
+        },
+        {
+          "surface": "B249",
+          "char_start": 34872,
+          "char_end": 34876,
+          "heading": "Situatie op 06/09: trein op SSK 4 van sectie [O-H.45 - B249], met gesloten O-H.45",
+          "page": 18,
+          "evidence": "situatie op 06/09/2018: - vertoonde het onafhankelijke waarschuwingssein o-h.45 een dubbel geel seinbeeld; - was sein B249 open (groen) 13 , - waren de opwaartse seinen (b249 en B288) ook open. Vaststelling: In de situatie op 06/09/2018 vert"
+        },
+        {
+          "surface": "automatische sein B249",
+          "char_start": 35006,
+          "char_end": 35028,
+          "heading": "Situatie op 06/09: trein op SSK 4 van sectie [O-H.45 - B249], met gesloten O-H.45",
+          "page": 18,
+          "evidence": "en) 13 , - waren de opwaartse seinen (b249 en B288) ook open. Vaststelling: In de situatie op 06/09/2018 vertoonde het automatische sein B249, dat toegang geeft tot de sectie tussen B249 en O-H.45, een groen seinbeeld terwijl een trein de laatste spoorstroomkri"
+        },
+        {
+          "surface": "sein B249",
+          "char_start": 35019,
+          "char_end": 35028,
+          "heading": "Situatie op 06/09: trein op SSK 4 van sectie [O-H.45 - B249], met gesloten O-H.45",
+          "page": 18,
+          "evidence": "aren de opwaartse seinen (b249 en B288) ook open. Vaststelling: In de situatie op 06/09/2018 vertoonde het automatische sein B249, dat toegang geeft tot de sectie tussen B249 en O-H.45, een groen seinbeeld terwijl een trein de laatste spoorstroomkri"
+        },
+        {
+          "surface": "B249",
+          "char_start": 35024,
+          "char_end": 35028,
+          "heading": "Situatie op 06/09: trein op SSK 4 van sectie [O-H.45 - B249], met gesloten O-H.45",
+          "page": 18,
+          "evidence": "de opwaartse seinen (b249 en B288) ook open. Vaststelling: In de situatie op 06/09/2018 vertoonde het automatische sein B249, dat toegang geeft tot de sectie tussen B249 en O-H.45, een groen seinbeeld terwijl een trein de laatste spoorstroomkri"
+        },
+        {
+          "surface": "B249",
+          "char_start": 35069,
+          "char_end": 35073,
+          "heading": "Situatie op 06/09: trein op SSK 4 van sectie [O-H.45 - B249], met gesloten O-H.45",
+          "page": 18,
+          "evidence": "Vaststelling: In de situatie op 06/09/2018 vertoonde het automatische sein B249, dat toegang geeft tot de sectie tussen B249 en O-H.45, een groen seinbeeld terwijl een trein de laatste spoorstroomkring (SSK4) van de sectie bezette. ## 3.1.2.3."
+        },
+        {
+          "surface": "B249",
+          "char_start": 35819,
+          "char_end": 35823,
+          "heading": "3.1.2.3. RECONSTRUCTIE VAN DE VOORTGANG VAN DE TREINEN, GEBASEERD OP VERSCHILLENDE BRONNEN",
+          "page": 19,
+          "evidence": "staande fasen wordt de stand van de seininrichting tijdens de bewegingen van de twee treinen op de sectie tussen seinen B249 en O-H.45 beschreven. ## Fase 1: Om 6:35 uur overschrijdt trein Z36410 sein B249 (gelegen tussen het station van Hamoi"
+        },
+        {
+          "surface": "sein B249",
+          "char_start": 35896,
+          "char_end": 35905,
+          "heading": "Fase 1:",
+          "page": 19,
+          "evidence": "de twee treinen op de sectie tussen seinen B249 en O-H.45 beschreven. ## Fase 1: Om 6:35 uur overschrijdt trein Z36410 sein B249 (gelegen tussen het station van Hamoir en de onbewaakte stopplaats van Comblain-la-Tour), dat open staat (groen seinbee"
+        },
+        {
+          "surface": "B249",
+          "char_start": 35901,
+          "char_end": 35905,
+          "heading": "Fase 1:",
+          "page": 19,
+          "evidence": "ee treinen op de sectie tussen seinen B249 en O-H.45 beschreven. ## Fase 1: Om 6:35 uur overschrijdt trein Z36410 sein B249 (gelegen tussen het station van Hamoir en de onbewaakte stopplaats van Comblain-la-Tour), dat open staat (groen seinbee"
+        },
+        {
+          "surface": "sein B249",
+          "char_start": 36059,
+          "char_end": 36068,
+          "heading": "Fase 1:",
+          "page": 19,
+          "evidence": "amoir en de onbewaakte stopplaats van Comblain-la-Tour), dat open staat (groen seinbeeld). Omdat de sectie afwaarts van sein B249 wordt bezet, zorgt de bezetting van spoorstroomkring SSK1 voor de sluiting van het sein (rood seinbeeld). Trein Z36410"
+        },
+        {
+          "surface": "B249",
+          "char_start": 36064,
+          "char_end": 36068,
+          "heading": "Fase 1:",
+          "page": 19,
+          "evidence": "en de onbewaakte stopplaats van Comblain-la-Tour), dat open staat (groen seinbeeld). Omdat de sectie afwaarts van sein B249 wordt bezet, zorgt de bezetting van spoorstroomkring SSK1 voor de sluiting van het sein (rood seinbeeld). Trein Z36410"
+        },
+        {
+          "surface": "B249",
+          "char_start": 36278,
+          "char_end": 36282,
+          "heading": "Fase 1:",
+          "page": 19,
+          "evidence": "rood seinbeeld). Trein Z36410 rijdt verder in de sectie en bezet achtereenvolgens spoorstroomkringen SSK2 en SSK3. Sein B249 is nog steeds gesloten (rood seinbeeld). Om 6:38 uur rijdt trein Z36410 voorbij waarschuwingssein o-h.45 dat een dubbel"
+        },
+        {
+          "surface": "B249",
+          "char_start": 36802,
+          "char_end": 36806,
+          "heading": "Fase 1:",
+          "page": 19,
+          "evidence": "at ogenblik bevindt trein Z36410 zich enkel op de laatste spoorstroomkring (SSK4) van de sectie tussen seinen O-H.45 en B249. Sein B249 springt op groen (open), wat de doorrit toelaat, hoewel de sectie door een trein wordt bezet. Het EBP-beeld"
+        },
+        {
+          "surface": "B249",
+          "char_start": 36813,
+          "char_end": 36817,
+          "heading": "Fase 1:",
+          "page": 19,
+          "evidence": "bevindt trein Z36410 zich enkel op de laatste spoorstroomkring (SSK4) van de sectie tussen seinen O-H.45 en B249. Sein B249 springt op groen (open), wat de doorrit toelaat, hoewel de sectie door een trein wordt bezet. Het EBP-beeld dat overeen"
+        },
+        {
+          "surface": "sein B249",
+          "char_start": 37799,
+          "char_end": 37808,
+          "heading": "Fase 1:",
+          "page": 20,
+          "evidence": "kt uit de analyse van de opnames van de treingegevens. Volgens de opnameband van trein E7675 overschrijdt deze het open sein B249 om 6:48 uur. Omdat de sectie (SSK1) afwaarts van sein B249 wordt bezet, wordt het sein gesloten. Trein E7675 rijdt verd"
+        },
+        {
+          "surface": "B249",
+          "char_start": 37804,
+          "char_end": 37808,
+          "heading": "Fase 1:",
+          "page": 20,
+          "evidence": "t de analyse van de opnames van de treingegevens. Volgens de opnameband van trein E7675 overschrijdt deze het open sein B249 om 6:48 uur. Omdat de sectie (SSK1) afwaarts van sein B249 wordt bezet, wordt het sein gesloten. Trein E7675 rijdt verd"
+        },
+        {
+          "surface": "sein B249",
+          "char_start": 37858,
+          "char_end": 37867,
+          "heading": "Fase 1:",
+          "page": 20,
+          "evidence": "ens de opnameband van trein E7675 overschrijdt deze het open sein B249 om 6:48 uur. Omdat de sectie (SSK1) afwaarts van sein B249 wordt bezet, wordt het sein gesloten. Trein E7675 rijdt verder in de sectie en bedient de onbewaakte stopplaats van Com"
+        },
+        {
+          "surface": "B249",
+          "char_start": 37863,
+          "char_end": 37867,
+          "heading": "Fase 1:",
+          "page": 20,
+          "evidence": "e opnameband van trein E7675 overschrijdt deze het open sein B249 om 6:48 uur. Omdat de sectie (SSK1) afwaarts van sein B249 wordt bezet, wordt het sein gesloten. Trein E7675 rijdt verder in de sectie en bedient de onbewaakte stopplaats van Com"
+        },
+        {
+          "surface": "sein B249",
+          "char_start": 38392,
+          "char_end": 38401,
+          "heading": "Fase 1:",
+          "page": 20,
+          "evidence": "e het beperkende seinbeeld. Op dat ogenblik wordt SSK4 door beide treinen bezet. Hoewel de sectie wordt bezet, vertoont sein B249 echter een groen seinbeeld, wat de doorrit voor alle treinen toelaat. ## 3.1.4. BESLUITEN UIT DE TECHNISCHE ANALYSE VA"
+        },
+        {
+          "surface": "B249",
+          "char_start": 38397,
+          "char_end": 38401,
+          "heading": "Fase 1:",
+          "page": 20,
+          "evidence": "beperkende seinbeeld. Op dat ogenblik wordt SSK4 door beide treinen bezet. Hoewel de sectie wordt bezet, vertoont sein B249 echter een groen seinbeeld, wat de doorrit voor alle treinen toelaat. ## 3.1.4. BESLUITEN UIT DE TECHNISCHE ANALYSE VA"
+        },
+        {
+          "surface": "B249",
+          "char_start": 38631,
+          "char_end": 38635,
+          "heading": "3.1.4. BESLUITEN UIT DE TECHNISCHE ANALYSE VAN DE GEBEURTENISSEN VAN 06/09/2018",
+          "page": 22,
+          "evidence": "ANALYSE VAN DE GEBEURTENISSEN VAN 06/09/2018 Toen de treinen Z36410 en E7675 op de dag van het voorval tussen de seinen B249 en O-H.45 op lijn 43 reden, bleek de seininrichting een minder beperkend seinbeeld dan verwacht te tonen: om 6.48 uur,"
+        },
+        {
+          "surface": "sein B249",
+          "char_start": 38802,
+          "char_end": 38811,
+          "heading": "3.1.4. BESLUITEN UIT DE TECHNISCHE ANALYSE VAN DE GEBEURTENISSEN VAN 06/09/2018",
+          "page": 22,
+          "evidence": "hting een minder beperkend seinbeeld dan verwacht te tonen: om 6.48 uur, bij de doorrit van trein E7675 aan de voet van sein B249 vertoonde dit sein een Groen seinbeeld in plaats van een Rood, terwijl trein Z36410 aan de voet van sein O-H.45 stond e"
+        },
+        {
+          "surface": "B249",
+          "char_start": 38807,
+          "char_end": 38811,
+          "heading": "3.1.4. BESLUITEN UIT DE TECHNISCHE ANALYSE VAN DE GEBEURTENISSEN VAN 06/09/2018",
+          "page": 22,
+          "evidence": "een minder beperkend seinbeeld dan verwacht te tonen: om 6.48 uur, bij de doorrit van trein E7675 aan de voet van sein B249 vertoonde dit sein een Groen seinbeeld in plaats van een Rood, terwijl trein Z36410 aan de voet van sein O-H.45 stond e"
+        },
+        {
+          "surface": "B249",
+          "char_start": 38960,
+          "char_end": 38964,
+          "heading": "3.1.4. BESLUITEN UIT DE TECHNISCHE ANALYSE VAN DE GEBEURTENISSEN VAN 06/09/2018",
+          "page": 22,
+          "evidence": "seinbeeld in plaats van een Rood, terwijl trein Z36410 aan de voet van sein O-H.45 stond en de sectie tussen de seinen B249 en O-H.45 bezette. Sein B249 is een automatisch sein: het wordt niet bestuurd door een seinpostbediende, maar door het"
+        },
+        {
+          "surface": "B249",
+          "char_start": 38989,
+          "char_end": 38993,
+          "heading": "3.1.4. BESLUITEN UIT DE TECHNISCHE ANALYSE VAN DE GEBEURTENISSEN VAN 06/09/2018",
+          "page": 22,
+          "evidence": "Rood, terwijl trein Z36410 aan de voet van sein O-H.45 stond en de sectie tussen de seinen B249 en O-H.45 bezette. Sein B249 is een automatisch sein: het wordt niet bestuurd door een seinpostbediende, maar door het detectiesysteem bestaande uit"
+        },
+        {
+          "surface": "B249",
+          "char_start": 39161,
+          "char_end": 39165,
+          "heading": "3.1.4. BESLUITEN UIT DE TECHNISCHE ANALYSE VAN DE GEBEURTENISSEN VAN 06/09/2018",
+          "page": 22,
+          "evidence": "d door een seinpostbediende, maar door het detectiesysteem bestaande uit spoorstroomkringen. De sectie tussen de seinen B249 en O-H.45 wordt gedekt door 4 spoorstroomkringen. Als ten minste één van de spoorstroomkringen in de sectie is bezet, d"
+        },
+        {
+          "surface": "sein B249",
+          "char_start": 39390,
+          "char_end": 39399,
+          "heading": "3.1.4. BESLUITEN UIT DE TECHNISCHE ANALYSE VAN DE GEBEURTENISSEN VAN 06/09/2018",
+          "page": 22,
+          "evidence": "tie is bezet, dan: - moet de volledige sectie als bezet worden beschouwd; - moet het toegangssein voor de sectie (het sein B249) een Rood (gesloten) seinbeeld tonen. Uit het onderzoek blijkt dat op de dag van het incident bij de doorrit van trein"
+        },
+        {
+          "surface": "B249",
+          "char_start": 39395,
+          "char_end": 39399,
+          "heading": "3.1.4. BESLUITEN UIT DE TECHNISCHE ANALYSE VAN DE GEBEURTENISSEN VAN 06/09/2018",
+          "page": 22,
+          "evidence": "s bezet, dan: - moet de volledige sectie als bezet worden beschouwd; - moet het toegangssein voor de sectie (het sein B249) een Rood (gesloten) seinbeeld tonen. Uit het onderzoek blijkt dat op de dag van het incident bij de doorrit van trein"
+        },
+        {
+          "surface": "sein B249",
+          "char_start": 39541,
+          "char_end": 39550,
+          "heading": "3.1.4. BESLUITEN UIT DE TECHNISCHE ANALYSE VAN DE GEBEURTENISSEN VAN 06/09/2018",
+          "page": 22,
+          "evidence": "seinbeeld tonen. Uit het onderzoek blijkt dat op de dag van het incident bij de doorrit van trein E7675 aan de voet van sein B249, het sein een Groen seinbeeld toonde, terwijl goederentrein Z36410 de laatste spoorstroomkring van de sectie bezette. D"
+        },
+        {
+          "surface": "B249",
+          "char_start": 39546,
+          "char_end": 39550,
+          "heading": "3.1.4. BESLUITEN UIT DE TECHNISCHE ANALYSE VAN DE GEBEURTENISSEN VAN 06/09/2018",
+          "page": 22,
+          "evidence": "eeld tonen. Uit het onderzoek blijkt dat op de dag van het incident bij de doorrit van trein E7675 aan de voet van sein B249, het sein een Groen seinbeeld toonde, terwijl goederentrein Z36410 de laatste spoorstroomkring van de sectie bezette. D"
+        },
+        {
+          "surface": "sein B249",
+          "char_start": 39759,
+          "char_end": 39768,
+          "heading": "3.1.4. BESLUITEN UIT DE TECHNISCHE ANALYSE VAN DE GEBEURTENISSEN VAN 06/09/2018",
+          "page": 22,
+          "evidence": "mkring van de sectie bezette. De bezetting van de laatste spoorstroomkring in de sectie leidde niet tot de sluiting van sein B249. De bezetting van de laatste spoorstroomkring was wel goed weergegeven in het EBP-beeld van de zone. ## 3.2.1.1. CONCE"
+        },
+        {
+          "surface": "B249",
+          "char_start": 39764,
+          "char_end": 39768,
+          "heading": "3.1.4. BESLUITEN UIT DE TECHNISCHE ANALYSE VAN DE GEBEURTENISSEN VAN 06/09/2018",
+          "page": 22,
+          "evidence": "g van de sectie bezette. De bezetting van de laatste spoorstroomkring in de sectie leidde niet tot de sluiting van sein B249. De bezetting van de laatste spoorstroomkring was wel goed weergegeven in het EBP-beeld van de zone. ## 3.2.1.1. CONCE"
+        },
+        {
+          "surface": "B249",
+          "char_start": 41092,
+          "char_end": 41096,
+          "heading": "PLP-systeem) :",
+          "page": 37,
+          "evidence": "tegratietests van de sloten en sperringen; - Integratietests van de overwegen (met name OW26, gelegen tussen de seinen B249 en O-H.45). De testen bestonden uit het openstellen voor doorrit van het of de betrokken sein(en) en het laten rijden v"
+        },
+        {
+          "surface": "B249",
+          "char_start": 43268,
+          "char_end": 43272,
+          "heading": "PLP-systeem) :",
+          "page": 38,
+          "evidence": "werden op 06/11/2017 te velde uitgevoerd. De volgende afbeeldingen tonen de seinen vervat in de sectie tussen de seinen B249 en O-H.45 (spoor B) en AX249 en OX-H.45 (spoor A) van lijn 43. Op deze afbeeldingen zijn de seinen aangegeven waarop de"
+        },
+        {
+          "surface": "B249",
+          "char_start": 43535,
+          "char_end": 43539,
+          "heading": "PLP-systeem) :",
+          "page": 38,
+          "evidence": "rd. Voor spoor B werden testen uitgevoerd op de seinbeelden van sein O-H.45, herhalingssein O-H.45 en sein o-h.45. Sein B249 is niet opgenomen in de lijst van geteste seinen. Voor spoor A werden testen uitgevoerd op de seinbeelden van de seinen"
+        },
+        {
+          "surface": "B249",
+          "char_start": 44010,
+          "char_end": 44014,
+          "heading": "PLP-systeem) :",
+          "page": 38,
+          "evidence": "op 06/11/2017 te velde uitgevoerd. De testen werden uitgevoerd volgens een door de ingenieur uitgewerkt document. Sein B249 maakte geen deel uit van de geteste seinen. ## 3.7.1. IZEGEM - 26/04/2007 Op 26 april 2007 rijdt de reizigerstrein E81"
+        },
+        {
+          "surface": "B249",
+          "char_start": 46550,
+          "char_end": 46554,
+          "heading": "4.1. \u0007 DEFINITIEVE SAMENVATTING VAN DE OPEENVOLGING VAN GEBEURTENISSEN",
+          "page": 43,
+          "evidence": "(rood seinbeeld). Op dat ogenblik bezet de goederentrein de laatste spoorstroomkring (SSK4) van de sectie tussen seinen B249 en O-H.45. Deze sectie maakt deel uit van een zone met automatische seininrichting: de seinen in deze gedeelten zijn ni"
+        },
+        {
+          "surface": "sein B249",
+          "char_start": 46841,
+          "char_end": 46850,
+          "heading": "4.1. \u0007 DEFINITIEVE SAMENVATTING VAN DE OPEENVOLGING VAN GEBEURTENISSEN",
+          "page": 43,
+          "evidence": "ndetectiesysteem in de sectie worden aangestuurd. Gezien de aanwezigheid van de goederentrein in de sectie afwaarts van sein B249 moet sein B249, dat toegang geeft tot deze sectie, gesloten moet zijn (rood seinbeeld). Op 06/09/2018 om 6:08 uur vertr"
+        },
+        {
+          "surface": "B249",
+          "char_start": 46846,
+          "char_end": 46850,
+          "heading": "4.1. \u0007 DEFINITIEVE SAMENVATTING VAN DE OPEENVOLGING VAN GEBEURTENISSEN",
+          "page": 43,
+          "evidence": "ctiesysteem in de sectie worden aangestuurd. Gezien de aanwezigheid van de goederentrein in de sectie afwaarts van sein B249 moet sein B249, dat toegang geeft tot deze sectie, gesloten moet zijn (rood seinbeeld). Op 06/09/2018 om 6:08 uur vertr"
+        },
+        {
+          "surface": "sein B249",
+          "char_start": 46856,
+          "char_end": 46865,
+          "heading": "4.1. \u0007 DEFINITIEVE SAMENVATTING VAN DE OPEENVOLGING VAN GEBEURTENISSEN",
+          "page": 43,
+          "evidence": "m in de sectie worden aangestuurd. Gezien de aanwezigheid van de goederentrein in de sectie afwaarts van sein B249 moet sein B249, dat toegang geeft tot deze sectie, gesloten moet zijn (rood seinbeeld). Op 06/09/2018 om 6:08 uur vertrok reizigerstre"
+        },
+        {
+          "surface": "B249",
+          "char_start": 46861,
+          "char_end": 46865,
+          "heading": "4.1. \u0007 DEFINITIEVE SAMENVATTING VAN DE OPEENVOLGING VAN GEBEURTENISSEN",
+          "page": 43,
+          "evidence": "de sectie worden aangestuurd. Gezien de aanwezigheid van de goederentrein in de sectie afwaarts van sein B249 moet sein B249, dat toegang geeft tot deze sectie, gesloten moet zijn (rood seinbeeld). Op 06/09/2018 om 6:08 uur vertrok reizigerstre"
+        },
+        {
+          "surface": "sein B249",
+          "char_start": 47433,
+          "char_end": 47442,
+          "heading": "4.1. \u0007 DEFINITIEVE SAMENVATTING VAN DE OPEENVOLGING VAN GEBEURTENISSEN",
+          "page": 43,
+          "evidence": "t nog steeds stil aan de voet van het gesloten sein O-H.45 (rood seinbeeld). De reizigerstrein rijdt verder en komt aan sein B249, dat een groen seinbeeld (open) vertoont. Gezien de aanwezigheid van de goederentrein in de sectie afwaarts van sein B2"
+        },
+        {
+          "surface": "B249",
+          "char_start": 47438,
+          "char_end": 47442,
+          "heading": "4.1. \u0007 DEFINITIEVE SAMENVATTING VAN DE OPEENVOLGING VAN GEBEURTENISSEN",
+          "page": 43,
+          "evidence": "steeds stil aan de voet van het gesloten sein O-H.45 (rood seinbeeld). De reizigerstrein rijdt verder en komt aan sein B249, dat een groen seinbeeld (open) vertoont. Gezien de aanwezigheid van de goederentrein in de sectie afwaarts van sein B2"
+        },
+        {
+          "surface": "sein B249",
+          "char_start": 47555,
+          "char_end": 47564,
+          "heading": "4.1. \u0007 DEFINITIEVE SAMENVATTING VAN DE OPEENVOLGING VAN GEBEURTENISSEN",
+          "page": 43,
+          "evidence": "in B249, dat een groen seinbeeld (open) vertoont. Gezien de aanwezigheid van de goederentrein in de sectie afwaarts van sein B249 had dit sein een rood seinbeeld (gesloten) moeten vertonen. De reizigerstrein rijdt het sein B249 voorbij, zet zijn rei"
+        },
+        {
+          "surface": "B249",
+          "char_start": 47560,
+          "char_end": 47564,
+          "heading": "4.1. \u0007 DEFINITIEVE SAMENVATTING VAN DE OPEENVOLGING VAN GEBEURTENISSEN",
+          "page": 43,
+          "evidence": "49, dat een groen seinbeeld (open) vertoont. Gezien de aanwezigheid van de goederentrein in de sectie afwaarts van sein B249 had dit sein een rood seinbeeld (gesloten) moeten vertonen. De reizigerstrein rijdt het sein B249 voorbij, zet zijn rei"
+        },
+        {
+          "surface": "sein B249",
+          "char_start": 47653,
+          "char_end": 47662,
+          "heading": "4.1. \u0007 DEFINITIEVE SAMENVATTING VAN DE OPEENVOLGING VAN GEBEURTENISSEN",
+          "page": 43,
+          "evidence": "e sectie afwaarts van sein B249 had dit sein een rood seinbeeld (gesloten) moeten vertonen. De reizigerstrein rijdt het sein B249 voorbij, zet zijn reis verder en bedient de onbewaakte stopplaats (PANG: point d'arrêt non gardé) van Comblain-la-Tour."
+        },
+        {
+          "surface": "B249",
+          "char_start": 47658,
+          "char_end": 47662,
+          "heading": "4.1. \u0007 DEFINITIEVE SAMENVATTING VAN DE OPEENVOLGING VAN GEBEURTENISSEN",
+          "page": 43,
+          "evidence": "tie afwaarts van sein B249 had dit sein een rood seinbeeld (gesloten) moeten vertonen. De reizigerstrein rijdt het sein B249 voorbij, zet zijn reis verder en bedient de onbewaakte stopplaats (PANG: point d'arrêt non gardé) van Comblain-la-Tour."
+        },
+        {
+          "surface": "sein B249",
+          "char_start": 49009,
+          "char_end": 49018,
+          "heading": "4.2.1. ANALYSE VAN DE TECHNISCHE FACTOREN",
+          "page": 44,
+          "evidence": "jkt dat de seininrichting een minder beperkend seinbeeld toonde dan verwacht: bij de doorrit van trein E7675 toonde het sein B249 een Groen seinbeeld, terwijl er op dat moment een trein het de afwaartse deel van de sectie bezette. Sein B249 bevindt"
+        },
+        {
+          "surface": "B249",
+          "char_start": 49014,
+          "char_end": 49018,
+          "heading": "4.2.1. ANALYSE VAN DE TECHNISCHE FACTOREN",
+          "page": 44,
+          "evidence": "at de seininrichting een minder beperkend seinbeeld toonde dan verwacht: bij de doorrit van trein E7675 toonde het sein B249 een Groen seinbeeld, terwijl er op dat moment een trein het de afwaartse deel van de sectie bezette. Sein B249 bevindt"
+        },
+        {
+          "surface": "B249",
+          "char_start": 49125,
+          "char_end": 49129,
+          "heading": "4.2.1. ANALYSE VAN DE TECHNISCHE FACTOREN",
+          "page": 44,
+          "evidence": "het sein B249 een Groen seinbeeld, terwijl er op dat moment een trein het de afwaartse deel van de sectie bezette. Sein B249 bevindt zich in een zone met automatische werking. De seinen in dit deel van Lijn 43 zijn onbediend: ze worden niet aan"
+        },
+        {
+          "surface": "B249",
+          "char_start": 49748,
+          "char_end": 49752,
+          "heading": "4.2.1. ANALYSE VAN DE TECHNISCHE FACTOREN",
+          "page": 44,
+          "evidence": "aatste spoorstroomkring opwaarts van sein O-H.45 is beschikbaar op het niveau van de EBP. In de sectie tussen de seinen B249 en O-H.45 waar het incident plaatsvond, bestaat de bezettingsinformatie van de sectie uit 4 spoorstroomkringen. Het beg"
+        },
+        {
+          "surface": "sein B249",
+          "char_start": 50023,
+          "char_end": 50032,
+          "heading": "4.2.1. ANALYSE VAN DE TECHNISCHE FACTOREN",
+          "page": 44,
+          "evidence": "n van de spoorstroomkringen van de sectie bezet is, de hele sectie als bezet wordt beschouwd en het sectietoegangssein (sein B249) een Rood (gesloten) seinbeeld moet tonen. Om de spoorbezettingsinformatie voor de volledige sectie tussen de seinen B2"
+        },
+        {
+          "surface": "B249",
+          "char_start": 50028,
+          "char_end": 50032,
+          "heading": "4.2.1. ANALYSE VAN DE TECHNISCHE FACTOREN",
+          "page": 44,
+          "evidence": "de spoorstroomkringen van de sectie bezet is, de hele sectie als bezet wordt beschouwd en het sectietoegangssein (sein B249) een Rood (gesloten) seinbeeld moet tonen. Om de spoorbezettingsinformatie voor de volledige sectie tussen de seinen B2"
+        },
+        {
+          "surface": "B249",
+          "char_start": 50150,
+          "char_end": 50154,
+          "heading": "4.2.1. ANALYSE VAN DE TECHNISCHE FACTOREN",
+          "page": 44,
+          "evidence": "49) een Rood (gesloten) seinbeeld moet tonen. Om de spoorbezettingsinformatie voor de volledige sectie tussen de seinen B249 en O-H.45 te genereren, is het nodig om de individuele bezettingsinformatie van elke SSK van de sectie bij elkaar op te"
+        },
+        {
+          "surface": "sein B249",
+          "char_start": 50989,
+          "char_end": 50998,
+          "heading": "4.2.1. ANALYSE VAN DE TECHNISCHE FACTOREN",
+          "page": 44,
+          "evidence": "iveau werd toegepast: er ontbrak een element in de informatie van de sectiebezettingsdetectie dat het seinbeeld van het sein B249 bepaalt. Enerzijds werd de SSK-sominformatie in de PLP-parametrering tussen twee versies van de bekabelingsschema's ver"
+        },
+        {
+          "surface": "B249",
+          "char_start": 50994,
+          "char_end": 50998,
+          "heading": "4.2.1. ANALYSE VAN DE TECHNISCHE FACTOREN",
+          "page": 44,
+          "evidence": "werd toegepast: er ontbrak een element in de informatie van de sectiebezettingsdetectie dat het seinbeeld van het sein B249 bepaalt. Enerzijds werd de SSK-sominformatie in de PLP-parametrering tussen twee versies van de bekabelingsschema's ver"
+        },
+        {
+          "surface": "sein B249",
+          "char_start": 51592,
+          "char_end": 51601,
+          "heading": "4.2.1. ANALYSE VAN DE TECHNISCHE FACTOREN",
+          "page": 44,
+          "evidence": "e. De bezettingsinformatie van SSK4 werd wel doorgegeven aan het EBP-PLP-systeem, maar de aansluiting van deze SSK voor sein B249 was niet aanwezig: er was dus geen logische som op bekabelingsniveau. De opeenvolging van de verschillende versies van"
+        },
+        {
+          "surface": "B249",
+          "char_start": 51597,
+          "char_end": 51601,
+          "heading": "4.2.1. ANALYSE VAN DE TECHNISCHE FACTOREN",
+          "page": 44,
+          "evidence": "bezettingsinformatie van SSK4 werd wel doorgegeven aan het EBP-PLP-systeem, maar de aansluiting van deze SSK voor sein B249 was niet aanwezig: er was dus geen logische som op bekabelingsniveau. De opeenvolging van de verschillende versies van"
+        },
+        {
+          "surface": "sein B249",
+          "char_start": 52522,
+          "char_end": 52531,
+          "heading": "4.2.1. ANALYSE VAN DE TECHNISCHE FACTOREN",
+          "page": 44,
+          "evidence": "EBP-werkpost tot aan de elementen te velde te controleren. Bij de uitwerking van de scope van de integratietesten werd sein B249 dat toegang geeft tot de sectie niet opgenomen in de lijst van te testen onderdelen. De afwezigheid van SSK4 in de spoo"
+        },
+        {
+          "surface": "B249",
+          "char_start": 52527,
+          "char_end": 52531,
+          "heading": "4.2.1. ANALYSE VAN DE TECHNISCHE FACTOREN",
+          "page": 44,
+          "evidence": "werkpost tot aan de elementen te velde te controleren. Bij de uitwerking van de scope van de integratietesten werd sein B249 dat toegang geeft tot de sectie niet opgenomen in de lijst van te testen onderdelen. De afwezigheid van SSK4 in de spoo"
+        },
+        {
+          "surface": "sein B249",
+          "char_start": 52948,
+          "char_end": 52957,
+          "heading": "4.2.1. ANALYSE VAN DE TECHNISCHE FACTOREN",
+          "page": 44,
+          "evidence": "ekt: de informatie van een spoorstroomkring in de bezetting van de sectie ontbrak, waardoor de situatie ontstond waarin sein B249 een open seinbeeld kon tonen terwijl een trein de afwaartse sectie bezette. ## · Traceerbaarheid - Bij de wissel van"
+        },
+        {
+          "surface": "B249",
+          "char_start": 52953,
+          "char_end": 52957,
+          "heading": "4.2.1. ANALYSE VAN DE TECHNISCHE FACTOREN",
+          "page": 44,
+          "evidence": "de informatie van een spoorstroomkring in de bezetting van de sectie ontbrak, waardoor de situatie ontstond waarin sein B249 een open seinbeeld kon tonen terwijl een trein de afwaartse sectie bezette. ## · Traceerbaarheid - Bij de wissel van"
+        }
+      ]
+    },
+    {
+      "name": "sein O-H.45",
+      "surfaces": [
+        "sein O-H.45",
+        "O-H.45",
+        "grote bediende stopsein O-H.45",
+        "groot beheerd stopsein O-H.45"
+      ],
+      "category": "signal",
+      "relation": "site",
+      "relation_detail": "closed signal where train was stopped",
+      "confidence": 1.0,
+      "mentions": [
+        {
+          "surface": "sein O-H.45",
+          "char_start": 5573,
+          "char_end": 5584,
+          "heading": "1. SAMENVATTING",
+          "page": 5,
+          "evidence": "3 en rijdt het waarschuwingssein o-h.45 voorbij dat een dubbel geel seinbeeld vertoont, wat erop wijst dat het volgende sein O-H.45 als gesloten (rood seinbeeld) dient beschouwd te worden. De bestuurder van de goederentrein voert een remming uit om zi"
+        },
+        {
+          "surface": "O-H.45",
+          "char_start": 5578,
+          "char_end": 5584,
+          "heading": "1. SAMENVATTING",
+          "page": 5,
+          "evidence": "rijdt het waarschuwingssein o-h.45 voorbij dat een dubbel geel seinbeeld vertoont, wat erop wijst dat het volgende sein O-H.45 als gesloten (rood seinbeeld) dient beschouwd te worden. De bestuurder van de goederentrein voert een remming uit om zi"
+        },
+        {
+          "surface": "sein O-H.45",
+          "char_start": 5766,
+          "char_end": 5777,
+          "heading": "1. SAMENVATTING",
+          "page": 5,
+          "evidence": "estuurder van de goederentrein voert een remming uit om zijn trein om 6:42 uur tot stilstand te brengen aan de voet van sein O-H.45 dat gesloten is (rood seinbeeld). Op dat ogenblik bezet trein Z36410 de laatste spoorstroomkring (SSK4) van de sectie t"
+        },
+        {
+          "surface": "O-H.45",
+          "char_start": 5771,
+          "char_end": 5777,
+          "heading": "1. SAMENVATTING",
+          "page": 5,
+          "evidence": "rder van de goederentrein voert een remming uit om zijn trein om 6:42 uur tot stilstand te brengen aan de voet van sein O-H.45 dat gesloten is (rood seinbeeld). Op dat ogenblik bezet trein Z36410 de laatste spoorstroomkring (SSK4) van de sectie t"
+        },
+        {
+          "surface": "O-H.45",
+          "char_start": 5918,
+          "char_end": 5924,
+          "heading": "1. SAMENVATTING",
+          "page": 5,
+          "evidence": "d seinbeeld). Op dat ogenblik bezet trein Z36410 de laatste spoorstroomkring (SSK4) van de sectie tussen seinen B249 en O-H.45. Deze sectie maakt deel uit van een zone met automatische seininrichting: de seinen in deze gedeelten zijn niet beheerd"
+        },
+        {
+          "surface": "sein O-H.45",
+          "char_start": 6633,
+          "char_end": 6644,
+          "heading": "1. SAMENVATTING",
+          "page": 5,
+          "evidence": "rlaat hij het station van Bomal op spoor B van lijn 43. De goederentrein staat nog steeds stil aan de voet van gesloten sein O-H.45 (rood seinbeeld). De reizigerstrein rijdt verder en ontmoet sein B249. Dit sein vertoont een groen seinbeeld (open): ge"
+        },
+        {
+          "surface": "O-H.45",
+          "char_start": 6638,
+          "char_end": 6644,
+          "heading": "1. SAMENVATTING",
+          "page": 5,
+          "evidence": "hij het station van Bomal op spoor B van lijn 43. De goederentrein staat nog steeds stil aan de voet van gesloten sein O-H.45 (rood seinbeeld). De reizigerstrein rijdt verder en ontmoet sein B249. Dit sein vertoont een groen seinbeeld (open): ge"
+        },
+        {
+          "surface": "sein O-H.45",
+          "char_start": 7240,
+          "char_end": 7251,
+          "heading": "1. SAMENVATTING",
+          "page": 5,
+          "evidence": "ij overschrijdt dan waarschuwingssein o-h.45 dat een dubbel geel seinbeeld vertoont, wat erop wijst dat het volgende sein O-H.45 waarschijnlijk gesloten (rood seinbeeld) is. De bestuurder zet dan ook een remming in conform de procedure. Bij het uit"
+        },
+        {
+          "surface": "O-H.45",
+          "char_start": 7245,
+          "char_end": 7251,
+          "heading": "1. SAMENVATTING",
+          "page": 5,
+          "evidence": "verschrijdt dan waarschuwingssein o-h.45 dat een dubbel geel seinbeeld vertoont, wat erop wijst dat het volgende sein O-H.45 waarschijnlijk gesloten (rood seinbeeld) is. De bestuurder zet dan ook een remming in conform de procedure. Bij het uit"
+        },
+        {
+          "surface": "sein O-H.45",
+          "char_start": 7561,
+          "char_end": 7572,
+          "heading": "1. SAMENVATTING",
+          "page": 5,
+          "evidence": "eizigerstrein een rode spiegeling op. Dankzij zijn ervaring en lijnkennis leidt hij hieruit af dat deze spiegeling niet sein O-H.45 kan zijn dat zich meer dan 500 meter verderop bevindt. Hij voert een maximale remming uit en komt tot stilstand op onge"
+        },
+        {
+          "surface": "O-H.45",
+          "char_start": 7566,
+          "char_end": 7572,
+          "heading": "1. SAMENVATTING",
+          "page": 5,
+          "evidence": "erstrein een rode spiegeling op. Dankzij zijn ervaring en lijnkennis leidt hij hieruit af dat deze spiegeling niet sein O-H.45 kan zijn dat zich meer dan 500 meter verderop bevindt. Hij voert een maximale remming uit en komt tot stilstand op onge"
+        },
+        {
+          "surface": "grote bediende stopsein O-H.45",
+          "char_start": 8364,
+          "char_end": 8394,
+          "heading": "1. SAMENVATTING",
+          "page": 5,
+          "evidence": "e door een trein werd bezet. 1 Het incident deed zich voor in de sectie tussen het groot onbediend stopsein B249 en het grote bediende stopsein O-H.45 gelegen bij de inrit van het station Rivage op lijn 43. Het seinhuis van Liège TGV (blok 45) beheert het gebied waar he"
+        },
+        {
+          "surface": "O-H.45",
+          "char_start": 8388,
+          "char_end": 8394,
+          "heading": "1. SAMENVATTING",
+          "page": 5,
+          "evidence": "zet. 1 Het incident deed zich voor in de sectie tussen het groot onbediend stopsein B249 en het grote bediende stopsein O-H.45 gelegen bij de inrit van het station Rivage op lijn 43. Het seinhuis van Liège TGV (blok 45) beheert het gebied waar he"
+        },
+        {
+          "surface": "O-H.45",
+          "char_start": 8724,
+          "char_end": 8730,
+          "heading": "1. SAMENVATTING",
+          "page": 6,
+          "evidence": "bediende aangestuurd, maar door het detectiesysteem dat uit spoorstroomkringen bestaat. De sectie tussen seinen B249 en O-H.45 wordt door 4 spoorstroomkringen gedekt. Indien ten minste één spoorstroomkring van de sectie wordt bezet, dan: - moet"
+        },
+        {
+          "surface": "O-H.45",
+          "char_start": 13182,
+          "char_end": 13188,
+          "heading": "1. SAMENVATTING",
+          "page": 6,
+          "evidence": "ald de onderstaande wijzigingen aan: - behoud van drie van de vier aanwezige SSK in de sectie tussen de seinen B249 en O-H.45; - vervanging van de laatste SSK (B218) door een SSK van de Jade-technologie. De som van de 4 spoorstroomkringen (SSK4"
+        },
+        {
+          "surface": "groot beheerd stopsein O-H.45",
+          "char_start": 23529,
+          "char_end": 23558,
+          "heading": "2.1.1. BESCHRIJVING VAN DE GEBEURTENIS",
+          "page": 9,
+          "evidence": "09/2018 op lijn 43 (spoor B) in de richting van het station van Rivage en komt om 6:42 uur aan de voet van het gesloten groot beheerd stopsein O-H.45 (rood seinbeeld) tot stilstand. Op dat ogenblik bezet trein Z36410 de laatste spoorstroomkring van de sectie het groot"
+        },
+        {
+          "surface": "O-H.45",
+          "char_start": 23552,
+          "char_end": 23558,
+          "heading": "2.1.1. BESCHRIJVING VAN DE GEBEURTENIS",
+          "page": 9,
+          "evidence": "or B) in de richting van het station van Rivage en komt om 6:42 uur aan de voet van het gesloten groot beheerd stopsein O-H.45 (rood seinbeeld) tot stilstand. Op dat ogenblik bezet trein Z36410 de laatste spoorstroomkring van de sectie het groot"
+        },
+        {
+          "surface": "groot beheerd stopsein O-H.45",
+          "char_start": 23712,
+          "char_end": 23741,
+          "heading": "2.1.1. BESCHRIJVING VAN DE GEBEURTENIS",
+          "page": 9,
+          "evidence": "p dat ogenblik bezet trein Z36410 de laatste spoorstroomkring van de sectie het groot niet-beheerd stopsein B249 en het groot beheerd stopsein O-H.45. Reizigerstrein E7675 vertrok om 6:08 uur in het station van Rochefort-Jemelle en rijdt op lijn 43 van Marloie naar Lui"
+        },
+        {
+          "surface": "O-H.45",
+          "char_start": 23735,
+          "char_end": 23741,
+          "heading": "2.1.1. BESCHRIJVING VAN DE GEBEURTENIS",
+          "page": 9,
+          "evidence": "ein Z36410 de laatste spoorstroomkring van de sectie het groot niet-beheerd stopsein B249 en het groot beheerd stopsein O-H.45. Reizigerstrein E7675 vertrok om 6:08 uur in het station van Rochefort-Jemelle en rijdt op lijn 43 van Marloie naar Lui"
+        },
+        {
+          "surface": "sein O-H.45",
+          "char_start": 24044,
+          "char_end": 24055,
+          "heading": "2.1.1. BESCHRIJVING VAN DE GEBEURTENIS",
+          "page": 9,
+          "evidence": "volgens vertrekt hij opnieuw op spoor B. Om 6:48 uur, terwijl goederentrein Z36410 nog steeds stilstaat aan de voet van sein O-H.45, overschrijdt trein E7675 sein B249 dat een groen seinbeeld vertoont. Vervolgens bedient hij de onbewaakte stopplaats ("
+        },
+        {
+          "surface": "O-H.45",
+          "char_start": 24049,
+          "char_end": 24055,
+          "heading": "2.1.1. BESCHRIJVING VAN DE GEBEURTENIS",
+          "page": 9,
+          "evidence": "ns vertrekt hij opnieuw op spoor B. Om 6:48 uur, terwijl goederentrein Z36410 nog steeds stilstaat aan de voet van sein O-H.45, overschrijdt trein E7675 sein B249 dat een groen seinbeeld vertoont. Vervolgens bedient hij de onbewaakte stopplaats ("
+        },
+        {
+          "surface": "sein O-H.45",
+          "char_start": 24544,
+          "char_end": 24555,
+          "heading": "2.1.1. BESCHRIJVING VAN DE GEBEURTENIS",
+          "page": 9,
+          "evidence": ". Hij komt tot stilstand op ongeveer 100 meter van de staart van trein Z36410, die nog steeds stilstaat aan de voet van sein O-H.45. Om 6:55 uur neemt de bestuurder van de E7675 contact op met blok 45 en vervolgens om 6:59 uur met Traffic Control om t"
+        },
+        {
+          "surface": "O-H.45",
+          "char_start": 24549,
+          "char_end": 24555,
+          "heading": "2.1.1. BESCHRIJVING VAN DE GEBEURTENIS",
+          "page": 9,
+          "evidence": "komt tot stilstand op ongeveer 100 meter van de staart van trein Z36410, die nog steeds stilstaat aan de voet van sein O-H.45. Om 6:55 uur neemt de bestuurder van de E7675 contact op met blok 45 en vervolgens om 6:59 uur met Traffic Control om t"
+        },
+        {
+          "surface": "sein O-H.45",
+          "char_start": 28620,
+          "char_end": 28631,
+          "heading": "Detectie \"vrij spoor\"",
+          "page": 13,
+          "evidence": "4)): tussen de aankondigingszone van OW26 en sein o-h.45 (lengte = 1143m); - SSK4 (TFSK (B218)): tussen sein o-h.45 en sein O-H.45 (lengte = 937m). De informatie over de bezetting van deze spoorstroomkring wordt op het EBP-scherm weergegeven. Deze vi"
+        },
+        {
+          "surface": "O-H.45",
+          "char_start": 28625,
+          "char_end": 28631,
+          "heading": "Detectie \"vrij spoor\"",
+          "page": 13,
+          "evidence": "tussen de aankondigingszone van OW26 en sein o-h.45 (lengte = 1143m); - SSK4 (TFSK (B218)): tussen sein o-h.45 en sein O-H.45 (lengte = 937m). De informatie over de bezetting van deze spoorstroomkring wordt op het EBP-scherm weergegeven. Deze vi"
+        },
+        {
+          "surface": "O-H.45",
+          "char_start": 28844,
+          "char_end": 28850,
+          "heading": "Detectie \"vrij spoor\"",
+          "page": 13,
+          "evidence": "scherm weergegeven. Deze vier spoorstroomkringen vormen het systeem dat de spoorbezetting voor de sectie tussen B249 en O-H.45 detecteert. Indien er ten minste één SSK van de sectie wordt bezet, dan wordt de volledige sectie als bezet beschouwd e"
+        },
+        {
+          "surface": "sein O-H.45",
+          "char_start": 31227,
+          "char_end": 31238,
+          "heading": "3.1.1.1. TRAJECT VAN TREIN Z36410",
+          "page": 17,
+          "evidence": "inbeeld vertoont (2). - Na de doorrit aan dit sein vermindert de snelheid van de trein dus. De trein komt opwaarts van sein O-H.45 tot stilstand, waar deze ongeveer 13 minuten stilstaat. - Trein Z36410 vertrekt om 6:55 uur opnieuw en overschri"
+        },
+        {
+          "surface": "O-H.45",
+          "char_start": 31232,
+          "char_end": 31238,
+          "heading": "3.1.1.1. TRAJECT VAN TREIN Z36410",
+          "page": 17,
+          "evidence": "ld vertoont (2). - Na de doorrit aan dit sein vermindert de snelheid van de trein dus. De trein komt opwaarts van sein O-H.45 tot stilstand, waar deze ongeveer 13 minuten stilstaat. - Trein Z36410 vertrekt om 6:55 uur opnieuw en overschri"
+        },
+        {
+          "surface": "sein O-H.45",
+          "char_start": 31362,
+          "char_end": 31373,
+          "heading": "3.1.1.1. TRAJECT VAN TREIN Z36410",
+          "page": 17,
+          "evidence": "stilstand, waar deze ongeveer 13 minuten stilstaat. - Trein Z36410 vertrekt om 6:55 uur opnieuw en overschrijdt sein O-H.45 dat een groen seinbeeld (open sein) vertoont (3). ## 3.1.1.2. TRAJECT VAN TREIN E7675 In de onderstaande figuur wordt"
+        },
+        {
+          "surface": "O-H.45",
+          "char_start": 31367,
+          "char_end": 31373,
+          "heading": "3.1.1.1. TRAJECT VAN TREIN Z36410",
+          "page": 17,
+          "evidence": "stand, waar deze ongeveer 13 minuten stilstaat. - Trein Z36410 vertrekt om 6:55 uur opnieuw en overschrijdt sein O-H.45 dat een groen seinbeeld (open sein) vertoont (3). ## 3.1.1.2. TRAJECT VAN TREIN E7675 In de onderstaande figuur wordt"
+        },
+        {
+          "surface": "sein O-H.45",
+          "char_start": 32671,
+          "char_end": 32682,
+          "heading": "3.1.1.2. TRAJECT VAN TREIN E7675",
+          "page": 17,
+          "evidence": "stand komt. - De trein vertrekt om 6:56 uur opnieuw met een lage snelheid om daarna ongeveer 7 minuten aan de voet van sein O-H.45 te blijven stilstaan. - De trein vertrekt omstreeks 7:04 uur opnieuw en overschrijdt sein O-H.45 dat een groen seinbee"
+        },
+        {
+          "surface": "O-H.45",
+          "char_start": 32676,
+          "char_end": 32682,
+          "heading": "3.1.1.2. TRAJECT VAN TREIN E7675",
+          "page": 17,
+          "evidence": "komt. - De trein vertrekt om 6:56 uur opnieuw met een lage snelheid om daarna ongeveer 7 minuten aan de voet van sein O-H.45 te blijven stilstaan. - De trein vertrekt omstreeks 7:04 uur opnieuw en overschrijdt sein O-H.45 dat een groen seinbee"
+        },
+        {
+          "surface": "sein O-H.45",
+          "char_start": 32769,
+          "char_end": 32780,
+          "heading": "3.1.1.2. TRAJECT VAN TREIN E7675",
+          "page": 17,
+          "evidence": "nuten aan de voet van sein O-H.45 te blijven stilstaan. - De trein vertrekt omstreeks 7:04 uur opnieuw en overschrijdt sein O-H.45 dat een groen seinbeeld (open sein) vertoont. Vaststelling: Uit de analyse van de snelheidsregistratieband blijkt dat s"
+        },
+        {
+          "surface": "O-H.45",
+          "char_start": 32774,
+          "char_end": 32780,
+          "heading": "3.1.1.2. TRAJECT VAN TREIN E7675",
+          "page": 17,
+          "evidence": "aan de voet van sein O-H.45 te blijven stilstaan. - De trein vertrekt omstreeks 7:04 uur opnieuw en overschrijdt sein O-H.45 dat een groen seinbeeld (open sein) vertoont. Vaststelling: Uit de analyse van de snelheidsregistratieband blijkt dat s"
+        },
+        {
+          "surface": "O-H.45",
+          "char_start": 33177,
+          "char_end": 33183,
+          "heading": "Situatie 1: zonder trein in de sectie [O-H.45 - B249], met gesloten O-H.45",
+          "page": 18,
+          "evidence": "et synchroon. Voor de gesynchroniseerde tijd moet er 2 uur worden bijgeteld. ## Situatie 1: zonder trein in de sectie [O-H.45 - B249], met gesloten O-H.45 Op de onderstaande afbeelding wordt de stand van de seininrichting weergegeven wanneer sei"
+        },
+        {
+          "surface": "O-H.45",
+          "char_start": 33206,
+          "char_end": 33212,
+          "heading": "Situatie 1: zonder trein in de sectie [O-H.45 - B249], met gesloten O-H.45",
+          "page": 18,
+          "evidence": "roniseerde tijd moet er 2 uur worden bijgeteld. ## Situatie 1: zonder trein in de sectie [O-H.45 - B249], met gesloten O-H.45 Op de onderstaande afbeelding wordt de stand van de seininrichting weergegeven wanneer sein O-H.45 voor de inrit van he"
+        },
+        {
+          "surface": "sein O-H.45",
+          "char_start": 33300,
+          "char_end": 33311,
+          "heading": "Situatie 1: zonder trein in de sectie [O-H.45 - B249], met gesloten O-H.45",
+          "page": 18,
+          "evidence": ".45 - B249], met gesloten O-H.45 Op de onderstaande afbeelding wordt de stand van de seininrichting weergegeven wanneer sein O-H.45 voor de inrit van het station van Rivage gesloten is, maar geen enkele trein de sectie [O-H.45 - B249] bezet: - het on"
+        },
+        {
+          "surface": "O-H.45",
+          "char_start": 33305,
+          "char_end": 33311,
+          "heading": "Situatie 1: zonder trein in de sectie [O-H.45 - B249], met gesloten O-H.45",
+          "page": 18,
+          "evidence": "B249], met gesloten O-H.45 Op de onderstaande afbeelding wordt de stand van de seininrichting weergegeven wanneer sein O-H.45 voor de inrit van het station van Rivage gesloten is, maar geen enkele trein de sectie [O-H.45 - B249] bezet: - het on"
+        },
+        {
+          "surface": "O-H.45",
+          "char_start": 33400,
+          "char_end": 33406,
+          "heading": "Situatie 1: zonder trein in de sectie [O-H.45 - B249], met gesloten O-H.45",
+          "page": 18,
+          "evidence": "weergegeven wanneer sein O-H.45 voor de inrit van het station van Rivage gesloten is, maar geen enkele trein de sectie [O-H.45 - B249] bezet: - het onafhankelijke waarschuwingssein o-h.45 vertoont een dubbel geel seinbeeld; - sein B249 staat op"
+        },
+        {
+          "surface": "O-H.45",
+          "char_start": 33616,
+          "char_end": 33622,
+          "heading": "Situatie 2: trein in de sectie [O-H.45 - B249], met gesloten O-H.45",
+          "page": 18,
+          "evidence": "inbeeld; - sein B249 staat open; - de opwaartse seinen (b249 en B288) staan open. ## Situatie 2: trein in de sectie [O-H.45 - B249], met gesloten O-H.45 Op de onderstaande afbeelding wordt de stand van de seininrichting weergegeven wanneer sei"
+        },
+        {
+          "surface": "O-H.45",
+          "char_start": 33645,
+          "char_end": 33651,
+          "heading": "Situatie 2: trein in de sectie [O-H.45 - B249], met gesloten O-H.45",
+          "page": 18,
+          "evidence": "pen; - de opwaartse seinen (b249 en B288) staan open. ## Situatie 2: trein in de sectie [O-H.45 - B249], met gesloten O-H.45 Op de onderstaande afbeelding wordt de stand van de seininrichting weergegeven wanneer sein O-H.45 voor de inrit van he"
+        },
+        {
+          "surface": "sein O-H.45",
+          "char_start": 33739,
+          "char_end": 33750,
+          "heading": "Situatie 2: trein in de sectie [O-H.45 - B249], met gesloten O-H.45",
+          "page": 18,
+          "evidence": ".45 - B249], met gesloten O-H.45 Op de onderstaande afbeelding wordt de stand van de seininrichting weergegeven wanneer sein O-H.45 voor de inrit van het station van Rivage gesloten is, en een trein de sectie [O-H.45 B249] bezet (bijvoorbeeld hier, bi"
+        },
+        {
+          "surface": "O-H.45",
+          "char_start": 33744,
+          "char_end": 33750,
+          "heading": "Situatie 2: trein in de sectie [O-H.45 - B249], met gesloten O-H.45",
+          "page": 18,
+          "evidence": "B249], met gesloten O-H.45 Op de onderstaande afbeelding wordt de stand van de seininrichting weergegeven wanneer sein O-H.45 voor de inrit van het station van Rivage gesloten is, en een trein de sectie [O-H.45 B249] bezet (bijvoorbeeld hier, bi"
+        },
+        {
+          "surface": "O-H.45",
+          "char_start": 33829,
+          "char_end": 33835,
+          "heading": "Situatie 2: trein in de sectie [O-H.45 - B249], met gesloten O-H.45",
+          "page": 18,
+          "evidence": "nrichting weergegeven wanneer sein O-H.45 voor de inrit van het station van Rivage gesloten is, en een trein de sectie [O-H.45 B249] bezet (bijvoorbeeld hier, bij de onbewaakte stopplaats van Comblain-la-Tour): - het onafhankelijke waarschuwings"
+        },
+        {
+          "surface": "O-H.45",
+          "char_start": 34229,
+          "char_end": 34235,
+          "heading": "Situatie op 06/09: trein op SSK 4 van sectie [O-H.45 - B249], met gesloten O-H.45",
+          "page": 18,
+          "evidence": "ein B249 vertoont een dubbel geel seinbeeld; - sein B288 staat open. ## Situatie op 06/09: trein op SSK 4 van sectie [O-H.45 - B249], met gesloten O-H.45 Op de onderstaande afbeelding wordt de stand van de seininrichting op 06/09/2018 weergegev"
+        },
+        {
+          "surface": "O-H.45",
+          "char_start": 34258,
+          "char_end": 34264,
+          "heading": "Situatie op 06/09: trein op SSK 4 van sectie [O-H.45 - B249], met gesloten O-H.45",
+          "page": 18,
+          "evidence": "geel seinbeeld; - sein B288 staat open. ## Situatie op 06/09: trein op SSK 4 van sectie [O-H.45 - B249], met gesloten O-H.45 Op de onderstaande afbeelding wordt de stand van de seininrichting op 06/09/2018 weergegeven, met gesloten sein O-H.45,"
+        },
+        {
+          "surface": "sein O-H.45",
+          "char_start": 34372,
+          "char_end": 34383,
+          "heading": "Situatie op 06/09: trein op SSK 4 van sectie [O-H.45 - B249], met gesloten O-H.45",
+          "page": 18,
+          "evidence": "loten O-H.45 Op de onderstaande afbeelding wordt de stand van de seininrichting op 06/09/2018 weergegeven, met gesloten sein O-H.45, en de goederentrein Z36410 die stilstaat aan de voet van sein O-H.45 (gesloten ten gevolge van een kruisende beweging"
+        },
+        {
+          "surface": "O-H.45",
+          "char_start": 34377,
+          "char_end": 34383,
+          "heading": "Situatie op 06/09: trein op SSK 4 van sectie [O-H.45 - B249], met gesloten O-H.45",
+          "page": 18,
+          "evidence": "O-H.45 Op de onderstaande afbeelding wordt de stand van de seininrichting op 06/09/2018 weergegeven, met gesloten sein O-H.45, en de goederentrein Z36410 die stilstaat aan de voet van sein O-H.45 (gesloten ten gevolge van een kruisende beweging"
+        },
+        {
+          "surface": "sein O-H.45",
+          "char_start": 34442,
+          "char_end": 34453,
+          "heading": "Situatie op 06/09: trein op SSK 4 van sectie [O-H.45 - B249], met gesloten O-H.45",
+          "page": 18,
+          "evidence": "nrichting op 06/09/2018 weergegeven, met gesloten sein O-H.45, en de goederentrein Z36410 die stilstaat aan de voet van sein O-H.45 (gesloten ten gevolge van een kruisende beweging - trein E5555 die het station van Rivage uitrijdt). Zoals in voorgaand"
+        },
+        {
+          "surface": "O-H.45",
+          "char_start": 34447,
+          "char_end": 34453,
+          "heading": "Situatie op 06/09: trein op SSK 4 van sectie [O-H.45 - B249], met gesloten O-H.45",
+          "page": 18,
+          "evidence": "ting op 06/09/2018 weergegeven, met gesloten sein O-H.45, en de goederentrein Z36410 die stilstaat aan de voet van sein O-H.45 (gesloten ten gevolge van een kruisende beweging - trein E5555 die het station van Rivage uitrijdt). Zoals in voorgaand"
+        },
+        {
+          "surface": "O-H.45",
+          "char_start": 34628,
+          "char_end": 34634,
+          "heading": "Situatie op 06/09: trein op SSK 4 van sectie [O-H.45 - B249], met gesloten O-H.45",
+          "page": 18,
+          "evidence": "in E5555 die het station van Rivage uitrijdt). Zoals in voorgaande 'Situatie 2' bevindt trein Z36410 zich in de sectie [O-H.45 - B249], bezet deze SSK4, oftewel de laatste van de 4 spoorstroomkringen die de sectie [O-H.45 - B249] dekken. In de si"
+        },
+        {
+          "surface": "O-H.45",
+          "char_start": 34723,
+          "char_end": 34729,
+          "heading": "Situatie op 06/09: trein op SSK 4 van sectie [O-H.45 - B249], met gesloten O-H.45",
+          "page": 18,
+          "evidence": "36410 zich in de sectie [O-H.45 - B249], bezet deze SSK4, oftewel de laatste van de 4 spoorstroomkringen die de sectie [O-H.45 - B249] dekken. In de situatie op 06/09/2018: - vertoonde het onafhankelijke waarschuwingssein o-h.45 een dubbel geel"
+        },
+        {
+          "surface": "O-H.45",
+          "char_start": 35077,
+          "char_end": 35083,
+          "heading": "Situatie op 06/09: trein op SSK 4 van sectie [O-H.45 - B249], met gesloten O-H.45",
+          "page": 18,
+          "evidence": "ling: In de situatie op 06/09/2018 vertoonde het automatische sein B249, dat toegang geeft tot de sectie tussen B249 en O-H.45, een groen seinbeeld terwijl een trein de laatste spoorstroomkring (SSK4) van de sectie bezette. ## 3.1.2.3. RECONSTRU"
+        },
+        {
+          "surface": "O-H.45",
+          "char_start": 35827,
+          "char_end": 35833,
+          "heading": "3.1.2.3. RECONSTRUCTIE VAN DE VOORTGANG VAN DE TREINEN, GEBASEERD OP VERSCHILLENDE BRONNEN",
+          "page": 19,
+          "evidence": "fasen wordt de stand van de seininrichting tijdens de bewegingen van de twee treinen op de sectie tussen seinen B249 en O-H.45 beschreven. ## Fase 1: Om 6:35 uur overschrijdt trein Z36410 sein B249 (gelegen tussen het station van Hamoir en de on"
+        },
+        {
+          "surface": "sein O-H.45",
+          "char_start": 36466,
+          "char_end": 36477,
+          "heading": "Fase 1:",
+          "page": 19,
+          "evidence": "n Z36410 voorbij waarschuwingssein o-h.45 dat een dubbel geel seinbeeld vertoont, wat wil zeggen dat het volgende sein, sein O-H.45, een gesloten seinbeeld vertoont. De bestuurder van trein Z36410 voert een remming uit om zijn trein om 6:42 uur tot st"
+        },
+        {
+          "surface": "O-H.45",
+          "char_start": 36471,
+          "char_end": 36477,
+          "heading": "Fase 1:",
+          "page": 19,
+          "evidence": "410 voorbij waarschuwingssein o-h.45 dat een dubbel geel seinbeeld vertoont, wat wil zeggen dat het volgende sein, sein O-H.45, een gesloten seinbeeld vertoont. De bestuurder van trein Z36410 voert een remming uit om zijn trein om 6:42 uur tot st"
+        },
+        {
+          "surface": "sein O-H.45",
+          "char_start": 36632,
+          "char_end": 36643,
+          "heading": "Fase 1:",
+          "page": 19,
+          "evidence": "De bestuurder van trein Z36410 voert een remming uit om zijn trein om 6:42 uur tot stilstand te brengen aan de voet van sein O-H.45 dat gesloten is (rood seinbeeld). Op dat ogenblik bevindt trein Z36410 zich enkel op de laatste spoorstroomkring (SSK4)"
+        },
+        {
+          "surface": "O-H.45",
+          "char_start": 36637,
+          "char_end": 36643,
+          "heading": "Fase 1:",
+          "page": 19,
+          "evidence": "stuurder van trein Z36410 voert een remming uit om zijn trein om 6:42 uur tot stilstand te brengen aan de voet van sein O-H.45 dat gesloten is (rood seinbeeld). Op dat ogenblik bevindt trein Z36410 zich enkel op de laatste spoorstroomkring (SSK4)"
+        },
+        {
+          "surface": "O-H.45",
+          "char_start": 36792,
+          "char_end": 36798,
+          "heading": "Fase 1:",
+          "page": 19,
+          "evidence": "eld). Op dat ogenblik bevindt trein Z36410 zich enkel op de laatste spoorstroomkring (SSK4) van de sectie tussen seinen O-H.45 en B249. Sein B249 springt op groen (open), wat de doorrit toelaat, hoewel de sectie door een trein wordt bezet. Het EB"
+        },
+        {
+          "surface": "sein O-H.45",
+          "char_start": 37443,
+          "char_end": 37454,
+          "heading": "Fase 1:",
+          "page": 20,
+          "evidence": "van de EBP-post op dat ogenblik uit het EBP-overzicht kan afleiden dat: - trein Z36410 zich onmiddellijk opwaarts van sein O-H.45 bevindt; - trein E7675 zich ergens tussen trein Z36410 en sein B329 bevindt, zonder echter de precieze locatie te wete"
+        },
+        {
+          "surface": "O-H.45",
+          "char_start": 37448,
+          "char_end": 37454,
+          "heading": "Fase 1:",
+          "page": 20,
+          "evidence": "de EBP-post op dat ogenblik uit het EBP-overzicht kan afleiden dat: - trein Z36410 zich onmiddellijk opwaarts van sein O-H.45 bevindt; - trein E7675 zich ergens tussen trein Z36410 en sein B329 bevindt, zonder echter de precieze locatie te wete"
+        },
+        {
+          "surface": "O-H.45",
+          "char_start": 38639,
+          "char_end": 38645,
+          "heading": "3.1.4. BESLUITEN UIT DE TECHNISCHE ANALYSE VAN DE GEBEURTENISSEN VAN 06/09/2018",
+          "page": 22,
+          "evidence": "VAN DE GEBEURTENISSEN VAN 06/09/2018 Toen de treinen Z36410 en E7675 op de dag van het voorval tussen de seinen B249 en O-H.45 op lijn 43 reden, bleek de seininrichting een minder beperkend seinbeeld dan verwacht te tonen: om 6.48 uur, bij de doo"
+        },
+        {
+          "surface": "sein O-H.45",
+          "char_start": 38912,
+          "char_end": 38923,
+          "heading": "3.1.4. BESLUITEN UIT DE TECHNISCHE ANALYSE VAN DE GEBEURTENISSEN VAN 06/09/2018",
+          "page": 22,
+          "evidence": "voet van sein B249 vertoonde dit sein een Groen seinbeeld in plaats van een Rood, terwijl trein Z36410 aan de voet van sein O-H.45 stond en de sectie tussen de seinen B249 en O-H.45 bezette. Sein B249 is een automatisch sein: het wordt niet bestuurd"
+        },
+        {
+          "surface": "O-H.45",
+          "char_start": 38917,
+          "char_end": 38923,
+          "heading": "3.1.4. BESLUITEN UIT DE TECHNISCHE ANALYSE VAN DE GEBEURTENISSEN VAN 06/09/2018",
+          "page": 22,
+          "evidence": "van sein B249 vertoonde dit sein een Groen seinbeeld in plaats van een Rood, terwijl trein Z36410 aan de voet van sein O-H.45 stond en de sectie tussen de seinen B249 en O-H.45 bezette. Sein B249 is een automatisch sein: het wordt niet bestuurd"
+        },
+        {
+          "surface": "O-H.45",
+          "char_start": 38968,
+          "char_end": 38974,
+          "heading": "3.1.4. BESLUITEN UIT DE TECHNISCHE ANALYSE VAN DE GEBEURTENISSEN VAN 06/09/2018",
+          "page": 22,
+          "evidence": "ld in plaats van een Rood, terwijl trein Z36410 aan de voet van sein O-H.45 stond en de sectie tussen de seinen B249 en O-H.45 bezette. Sein B249 is een automatisch sein: het wordt niet bestuurd door een seinpostbediende, maar door het detectiesy"
+        },
+        {
+          "surface": "O-H.45",
+          "char_start": 39169,
+          "char_end": 39175,
+          "heading": "3.1.4. BESLUITEN UIT DE TECHNISCHE ANALYSE VAN DE GEBEURTENISSEN VAN 06/09/2018",
+          "page": 22,
+          "evidence": "en seinpostbediende, maar door het detectiesysteem bestaande uit spoorstroomkringen. De sectie tussen de seinen B249 en O-H.45 wordt gedekt door 4 spoorstroomkringen. Als ten minste één van de spoorstroomkringen in de sectie is bezet, dan: - moe"
+        },
+        {
+          "surface": "O-H.45",
+          "char_start": 41100,
+          "char_end": 41106,
+          "heading": "PLP-systeem) :",
+          "page": 37,
+          "evidence": "tests van de sloten en sperringen; - Integratietests van de overwegen (met name OW26, gelegen tussen de seinen B249 en O-H.45). De testen bestonden uit het openstellen voor doorrit van het of de betrokken sein(en) en het laten rijden van een tes"
+        },
+        {
+          "surface": "sein O-H.45",
+          "char_start": 42384,
+          "char_end": 42395,
+          "heading": "PLP-systeem) :",
+          "page": 37,
+          "evidence": "e reiswegen wordt getoond, te valideren. Een uittreksel uit deze tweede fiche is te zien in de volgende figuur voor het sein O-H.45 20 . Deze door de ingenieur opgestelde fiches bevatten echter niet alle informatie die in de templates en checklists va"
+        },
+        {
+          "surface": "O-H.45",
+          "char_start": 42389,
+          "char_end": 42395,
+          "heading": "PLP-systeem) :",
+          "page": 37,
+          "evidence": "swegen wordt getoond, te valideren. Een uittreksel uit deze tweede fiche is te zien in de volgende figuur voor het sein O-H.45 20 . Deze door de ingenieur opgestelde fiches bevatten echter niet alle informatie die in de templates en checklists va"
+        },
+        {
+          "surface": "O-H.45",
+          "char_start": 42984,
+          "char_end": 42990,
+          "heading": "PLP-systeem) :",
+          "page": 37,
+          "evidence": "re meermaals doorlopen, volgens de vooraf vastgelegde reiswegen. De verschillende seinbeelden van de seinen (bijv. voor O-H.45 rood, Dubbel-Geel en Groen) werden slechts één keer getest. De testen voor de bediende seinen, de onbediende seinen en"
+        },
+        {
+          "surface": "O-H.45",
+          "char_start": 43276,
+          "char_end": 43282,
+          "heading": "PLP-systeem) :",
+          "page": 38,
+          "evidence": "p 06/11/2017 te velde uitgevoerd. De volgende afbeeldingen tonen de seinen vervat in de sectie tussen de seinen B249 en O-H.45 (spoor B) en AX249 en OX-H.45 (spoor A) van lijn 43. Op deze afbeeldingen zijn de seinen aangegeven waarop de testen we"
+        },
+        {
+          "surface": "sein O-H.45",
+          "char_start": 43479,
+          "char_end": 43490,
+          "heading": "PLP-systeem) :",
+          "page": 38,
+          "evidence": "jn de seinen aangegeven waarop de testen werden uitgevoerd. Voor spoor B werden testen uitgevoerd op de seinbeelden van sein O-H.45, herhalingssein O-H.45 en sein o-h.45. Sein B249 is niet opgenomen in de lijst van geteste seinen. Voor spoor A werden"
+        },
+        {
+          "surface": "O-H.45",
+          "char_start": 43484,
+          "char_end": 43490,
+          "heading": "PLP-systeem) :",
+          "page": 38,
+          "evidence": "seinen aangegeven waarop de testen werden uitgevoerd. Voor spoor B werden testen uitgevoerd op de seinbeelden van sein O-H.45, herhalingssein O-H.45 en sein o-h.45. Sein B249 is niet opgenomen in de lijst van geteste seinen. Voor spoor A werden"
+        },
+        {
+          "surface": "O-H.45",
+          "char_start": 43507,
+          "char_end": 43513,
+          "heading": "PLP-systeem) :",
+          "page": 38,
+          "evidence": "op de testen werden uitgevoerd. Voor spoor B werden testen uitgevoerd op de seinbeelden van sein O-H.45, herhalingssein O-H.45 en sein o-h.45. Sein B249 is niet opgenomen in de lijst van geteste seinen. Voor spoor A werden testen uitgevoerd op de"
+        },
+        {
+          "surface": "sein O-H.45",
+          "char_start": 46202,
+          "char_end": 46213,
+          "heading": "4.1. \u0007 DEFINITIEVE SAMENVATTING VAN DE OPEENVOLGING VAN GEBEURTENISSEN",
+          "page": 43,
+          "evidence": "De trein rijdt waarschuwingssein o-h.45 voorbij dat een dubbel geel seinbeeld vertoont, wat erop wijst dat het volgende sein O-H.45 dient beschouwd te worden als gesloten (rood seinbeeld). De bestuurder van de goederentrein Z36410 voert een remming ui"
+        },
+        {
+          "surface": "O-H.45",
+          "char_start": 46207,
+          "char_end": 46213,
+          "heading": "4.1. \u0007 DEFINITIEVE SAMENVATTING VAN DE OPEENVOLGING VAN GEBEURTENISSEN",
+          "page": 43,
+          "evidence": "ein rijdt waarschuwingssein o-h.45 voorbij dat een dubbel geel seinbeeld vertoont, wat erop wijst dat het volgende sein O-H.45 dient beschouwd te worden als gesloten (rood seinbeeld). De bestuurder van de goederentrein Z36410 voert een remming ui"
+        },
+        {
+          "surface": "sein O-H.45",
+          "char_start": 46402,
+          "char_end": 46413,
+          "heading": "4.1. \u0007 DEFINITIEVE SAMENVATTING VAN DE OPEENVOLGING VAN GEBEURTENISSEN",
+          "page": 43,
+          "evidence": "er van de goederentrein Z36410 voert een remming uit om zijn trein om 6:42 uur tot stilstand te brengen aan de voet van sein O-H.45 dat gesloten is (rood seinbeeld). Op dat ogenblik bezet de goederentrein de laatste spoorstroomkring (SSK4) van de sect"
+        },
+        {
+          "surface": "O-H.45",
+          "char_start": 46407,
+          "char_end": 46413,
+          "heading": "4.1. \u0007 DEFINITIEVE SAMENVATTING VAN DE OPEENVOLGING VAN GEBEURTENISSEN",
+          "page": 43,
+          "evidence": "n de goederentrein Z36410 voert een remming uit om zijn trein om 6:42 uur tot stilstand te brengen aan de voet van sein O-H.45 dat gesloten is (rood seinbeeld). Op dat ogenblik bezet de goederentrein de laatste spoorstroomkring (SSK4) van de sect"
+        },
+        {
+          "surface": "O-H.45",
+          "char_start": 46558,
+          "char_end": 46564,
+          "heading": "4.1. \u0007 DEFINITIEVE SAMENVATTING VAN DE OPEENVOLGING VAN GEBEURTENISSEN",
+          "page": 43,
+          "evidence": "inbeeld). Op dat ogenblik bezet de goederentrein de laatste spoorstroomkring (SSK4) van de sectie tussen seinen B249 en O-H.45. Deze sectie maakt deel uit van een zone met automatische seininrichting: de seinen in deze gedeelten zijn niet beheerd"
+        },
+        {
+          "surface": "sein O-H.45",
+          "char_start": 47360,
+          "char_end": 47371,
+          "heading": "4.1. \u0007 DEFINITIEVE SAMENVATTING VAN DE OPEENVOLGING VAN GEBEURTENISSEN",
+          "page": 43,
+          "evidence": "van Hamoir, om vervolgens zijn rit voort te zetten. De goederentrein staat nog steeds stil aan de voet van het gesloten sein O-H.45 (rood seinbeeld). De reizigerstrein rijdt verder en komt aan sein B249, dat een groen seinbeeld (open) vertoont. Gezien"
+        },
+        {
+          "surface": "O-H.45",
+          "char_start": 47365,
+          "char_end": 47371,
+          "heading": "4.1. \u0007 DEFINITIEVE SAMENVATTING VAN DE OPEENVOLGING VAN GEBEURTENISSEN",
+          "page": 43,
+          "evidence": "amoir, om vervolgens zijn rit voort te zetten. De goederentrein staat nog steeds stil aan de voet van het gesloten sein O-H.45 (rood seinbeeld). De reizigerstrein rijdt verder en komt aan sein B249, dat een groen seinbeeld (open) vertoont. Gezien"
+        },
+        {
+          "surface": "sein O-H.45",
+          "char_start": 47976,
+          "char_end": 47987,
+          "heading": "4.1. \u0007 DEFINITIEVE SAMENVATTING VAN DE OPEENVOLGING VAN GEBEURTENISSEN",
+          "page": 43,
+          "evidence": ". Hij overschrijdt dan waarschuwingssein o-h.45 dat een dubbel geel seinbeeld vertoont, wat erop wijst dat het volgende sein O-H.45 als gesloten (rood) dient beschouwd te worden. De bestuurder zet dan ook een remming in conform de procedure. Bij het u"
+        },
+        {
+          "surface": "O-H.45",
+          "char_start": 47981,
+          "char_end": 47987,
+          "heading": "4.1. \u0007 DEFINITIEVE SAMENVATTING VAN DE OPEENVOLGING VAN GEBEURTENISSEN",
+          "page": 43,
+          "evidence": "overschrijdt dan waarschuwingssein o-h.45 dat een dubbel geel seinbeeld vertoont, wat erop wijst dat het volgende sein O-H.45 als gesloten (rood) dient beschouwd te worden. De bestuurder zet dan ook een remming in conform de procedure. Bij het u"
+        },
+        {
+          "surface": "sein O-H.45",
+          "char_start": 48299,
+          "char_end": 48310,
+          "heading": "4.1. \u0007 DEFINITIEVE SAMENVATTING VAN DE OPEENVOLGING VAN GEBEURTENISSEN",
+          "page": 43,
+          "evidence": "eizigerstrein een rode spiegeling op. Dankzij zijn ervaring en lijnkennis leidt hij hieruit af dat deze spiegeling niet sein O-H.45, dat zich 500 meter verderop bevindt, kan zijn. Hij voert een maximale remming uit en komt tot stilstand op ongeveer 10"
+        },
+        {
+          "surface": "O-H.45",
+          "char_start": 48304,
+          "char_end": 48310,
+          "heading": "4.1. \u0007 DEFINITIEVE SAMENVATTING VAN DE OPEENVOLGING VAN GEBEURTENISSEN",
+          "page": 43,
+          "evidence": "erstrein een rode spiegeling op. Dankzij zijn ervaring en lijnkennis leidt hij hieruit af dat deze spiegeling niet sein O-H.45, dat zich 500 meter verderop bevindt, kan zijn. Hij voert een maximale remming uit en komt tot stilstand op ongeveer 10"
+        },
+        {
+          "surface": "sein O-H.45",
+          "char_start": 49665,
+          "char_end": 49676,
+          "heading": "4.2.1. ANALYSE VAN DE TECHNISCHE FACTOREN",
+          "page": 44,
+          "evidence": "richtingsvlak mogelijk vanuit een EBP-post. Alleen de bezettingsinformatie van de laatste spoorstroomkring opwaarts van sein O-H.45 is beschikbaar op het niveau van de EBP. In de sectie tussen de seinen B249 en O-H.45 waar het incident plaatsvond, bes"
+        },
+        {
+          "surface": "O-H.45",
+          "char_start": 49670,
+          "char_end": 49676,
+          "heading": "4.2.1. ANALYSE VAN DE TECHNISCHE FACTOREN",
+          "page": 44,
+          "evidence": "ingsvlak mogelijk vanuit een EBP-post. Alleen de bezettingsinformatie van de laatste spoorstroomkring opwaarts van sein O-H.45 is beschikbaar op het niveau van de EBP. In de sectie tussen de seinen B249 en O-H.45 waar het incident plaatsvond, bes"
+        },
+        {
+          "surface": "O-H.45",
+          "char_start": 49756,
+          "char_end": 49762,
+          "heading": "4.2.1. ANALYSE VAN DE TECHNISCHE FACTOREN",
+          "page": 44,
+          "evidence": "poorstroomkring opwaarts van sein O-H.45 is beschikbaar op het niveau van de EBP. In de sectie tussen de seinen B249 en O-H.45 waar het incident plaatsvond, bestaat de bezettingsinformatie van de sectie uit 4 spoorstroomkringen. Het beginsel is d"
+        },
+        {
+          "surface": "O-H.45",
+          "char_start": 50158,
+          "char_end": 50164,
+          "heading": "4.2.1. ANALYSE VAN DE TECHNISCHE FACTOREN",
+          "page": 44,
+          "evidence": "Rood (gesloten) seinbeeld moet tonen. Om de spoorbezettingsinformatie voor de volledige sectie tussen de seinen B249 en O-H.45 te genereren, is het nodig om de individuele bezettingsinformatie van elke SSK van de sectie bij elkaar op te tellen. E"
+        }
+      ]
+    },
+    {
+      "name": "waarschuwingssein o-h.45",
+      "surfaces": [
+        "waarschuwingssein o-h.45",
+        "o-h.45",
+        "sein o-h.45",
+        "onafhankelijke waarschuwingssein o-h.45"
+      ],
+      "category": "signal",
+      "relation": "site",
+      "relation_detail": "distant warning signal passed by trains",
+      "confidence": 0.95,
+      "mentions": [
+        {
+          "surface": "waarschuwingssein o-h.45",
+          "char_start": 5468,
+          "char_end": 5492,
+          "heading": "1. SAMENVATTING",
+          "page": 5,
+          "evidence": "ton in de richting van het station van Visé CBR. Om 6:38 uur rijdt de goederentrein op spoor B van lijn 43 en rijdt het waarschuwingssein o-h.45 voorbij dat een dubbel geel seinbeeld vertoont, wat erop wijst dat het volgende sein O-H.45 als gesloten (rood seinbeel"
+        },
+        {
+          "surface": "o-h.45",
+          "char_start": 5486,
+          "char_end": 5492,
+          "heading": "1. SAMENVATTING",
+          "page": 5,
+          "evidence": "van het station van Visé CBR. Om 6:38 uur rijdt de goederentrein op spoor B van lijn 43 en rijdt het waarschuwingssein o-h.45 voorbij dat een dubbel geel seinbeeld vertoont, wat erop wijst dat het volgende sein O-H.45 als gesloten (rood seinbeel"
+        },
+        {
+          "surface": "waarschuwingssein o-h.45",
+          "char_start": 7143,
+          "char_end": 7167,
+          "heading": "1. SAMENVATTING",
+          "page": 5,
+          "evidence": "an Comblain-la-Tour. Vervolgens vertrekt hij opnieuw in de richting van het station van Rivage. Hij overschrijdt dan waarschuwingssein o-h.45 dat een dubbel geel seinbeeld vertoont, wat erop wijst dat het volgende sein O-H.45 waarschijnlijk gesloten (rood seinb"
+        },
+        {
+          "surface": "o-h.45",
+          "char_start": 7161,
+          "char_end": 7167,
+          "heading": "1. SAMENVATTING",
+          "page": 5,
+          "evidence": "r. Vervolgens vertrekt hij opnieuw in de richting van het station van Rivage. Hij overschrijdt dan waarschuwingssein o-h.45 dat een dubbel geel seinbeeld vertoont, wat erop wijst dat het volgende sein O-H.45 waarschijnlijk gesloten (rood seinb"
+        },
+        {
+          "surface": "sein o-h.45",
+          "char_start": 28545,
+          "char_end": 28556,
+          "heading": "Detectie \"vrij spoor\"",
+          "page": 13,
+          "evidence": "n OW26 en de aankondigingszone van OW26 (lengte = 1336m); - SSK3 (PSK (B234)): tussen de aankondigingszone van OW26 en sein o-h.45 (lengte = 1143m); - SSK4 (TFSK (B218)): tussen sein o-h.45 en sein O-H.45 (lengte = 937m). De informatie over de bezet"
+        },
+        {
+          "surface": "o-h.45",
+          "char_start": 28550,
+          "char_end": 28556,
+          "heading": "Detectie \"vrij spoor\"",
+          "page": 13,
+          "evidence": "6 en de aankondigingszone van OW26 (lengte = 1336m); - SSK3 (PSK (B234)): tussen de aankondigingszone van OW26 en sein o-h.45 (lengte = 1143m); - SSK4 (TFSK (B218)): tussen sein o-h.45 en sein O-H.45 (lengte = 937m). De informatie over de bezet"
+        },
+        {
+          "surface": "sein o-h.45",
+          "char_start": 28605,
+          "char_end": 28616,
+          "heading": "Detectie \"vrij spoor\"",
+          "page": 13,
+          "evidence": "SSK3 (PSK (B234)): tussen de aankondigingszone van OW26 en sein o-h.45 (lengte = 1143m); - SSK4 (TFSK (B218)): tussen sein o-h.45 en sein O-H.45 (lengte = 937m). De informatie over de bezetting van deze spoorstroomkring wordt op het EBP-scherm weerg"
+        },
+        {
+          "surface": "o-h.45",
+          "char_start": 28610,
+          "char_end": 28616,
+          "heading": "Detectie \"vrij spoor\"",
+          "page": 13,
+          "evidence": "(PSK (B234)): tussen de aankondigingszone van OW26 en sein o-h.45 (lengte = 1143m); - SSK4 (TFSK (B218)): tussen sein o-h.45 en sein O-H.45 (lengte = 937m). De informatie over de bezetting van deze spoorstroomkring wordt op het EBP-scherm weerg"
+        },
+        {
+          "surface": "waarschuwingssein o-h.45",
+          "char_start": 30805,
+          "char_end": 30830,
+          "heading": "3.1.1.1. TRAJECT VAN TREIN Z36410",
+          "page": 17,
+          "evidence": "n B249 omstreeks 6:35 uur. Op dat ogenblik vertoont sein B249 een groen seinbeeld (open sein) (1). - De doorrit aan waarschuwingssein o-h.45 vindt omstreeks 6:37 uur plaats. Dit sein vertoont een beperkend seinbeeld en staat in voor de activeri"
+        },
+        {
+          "surface": "o-h.45",
+          "char_start": 30824,
+          "char_end": 30830,
+          "heading": "3.1.1.1. TRAJECT VAN TREIN Z36410",
+          "page": 17,
+          "evidence": "35 uur. Op dat ogenblik vertoont sein B249 een groen seinbeeld (open sein) (1). - De doorrit aan waarschuwingssein o-h.45 vindt omstreeks 6:37 uur plaats. Dit sein vertoont een beperkend seinbeeld en staat in voor de activeri"
+        },
+        {
+          "surface": "sein o-h.45",
+          "char_start": 31963,
+          "char_end": 31974,
+          "heading": "3.1.1.2. TRAJECT VAN TREIN E7675",
+          "page": 17,
+          "evidence": "Enkele seconden na 6:50 uur vertrekt hij opnieuw en versnelt hij tot bijna 90 km/u. - Om 6:52 uur zet hij opwaarts van sein o-h.45 een dienstremming in. Bij de doorrit aan waarschuwingssein o-h.45 vertoont dit sein een beperkend seinbeeld dat instaat"
+        },
+        {
+          "surface": "o-h.45",
+          "char_start": 31968,
+          "char_end": 31974,
+          "heading": "3.1.1.2. TRAJECT VAN TREIN E7675",
+          "page": 17,
+          "evidence": "e seconden na 6:50 uur vertrekt hij opnieuw en versnelt hij tot bijna 90 km/u. - Om 6:52 uur zet hij opwaarts van sein o-h.45 een dienstremming in. Bij de doorrit aan waarschuwingssein o-h.45 vertoont dit sein een beperkend seinbeeld dat instaat"
+        },
+        {
+          "surface": "waarschuwingssein o-h.45",
+          "char_start": 32016,
+          "char_end": 32040,
+          "heading": "3.1.1.2. TRAJECT VAN TREIN E7675",
+          "page": 17,
+          "evidence": "ersnelt hij tot bijna 90 km/u. - Om 6:52 uur zet hij opwaarts van sein o-h.45 een dienstremming in. Bij de doorrit aan waarschuwingssein o-h.45 vertoont dit sein een beperkend seinbeeld dat instaat voor de activering van de CVR-modus. - Hieruit kan dus worden af"
+        },
+        {
+          "surface": "o-h.45",
+          "char_start": 32034,
+          "char_end": 32040,
+          "heading": "3.1.1.2. TRAJECT VAN TREIN E7675",
+          "page": 17,
+          "evidence": "jna 90 km/u. - Om 6:52 uur zet hij opwaarts van sein o-h.45 een dienstremming in. Bij de doorrit aan waarschuwingssein o-h.45 vertoont dit sein een beperkend seinbeeld dat instaat voor de activering van de CVR-modus. - Hieruit kan dus worden af"
+        },
+        {
+          "surface": "onafhankelijke waarschuwingssein o-h.45",
+          "char_start": 33429,
+          "char_end": 33468,
+          "heading": "Situatie 1: zonder trein in de sectie [O-H.45 - B249], met gesloten O-H.45",
+          "page": 18,
+          "evidence": "45 voor de inrit van het station van Rivage gesloten is, maar geen enkele trein de sectie [O-H.45 - B249] bezet: - het onafhankelijke waarschuwingssein o-h.45 vertoont een dubbel geel seinbeeld; - sein B249 staat open; - de opwaartse seinen (b249 en B288) staan open. ## Situ"
+        },
+        {
+          "surface": "waarschuwingssein o-h.45",
+          "char_start": 33444,
+          "char_end": 33468,
+          "heading": "Situatie 1: zonder trein in de sectie [O-H.45 - B249], met gesloten O-H.45",
+          "page": 18,
+          "evidence": "t van het station van Rivage gesloten is, maar geen enkele trein de sectie [O-H.45 - B249] bezet: - het onafhankelijke waarschuwingssein o-h.45 vertoont een dubbel geel seinbeeld; - sein B249 staat open; - de opwaartse seinen (b249 en B288) staan open. ## Situ"
+        },
+        {
+          "surface": "o-h.45",
+          "char_start": 33462,
+          "char_end": 33468,
+          "heading": "Situatie 1: zonder trein in de sectie [O-H.45 - B249], met gesloten O-H.45",
+          "page": 18,
+          "evidence": "van Rivage gesloten is, maar geen enkele trein de sectie [O-H.45 - B249] bezet: - het onafhankelijke waarschuwingssein o-h.45 vertoont een dubbel geel seinbeeld; - sein B249 staat open; - de opwaartse seinen (b249 en B288) staan open. ## Situ"
+        },
+        {
+          "surface": "onafhankelijke waarschuwingssein o-h.45",
+          "char_start": 33927,
+          "char_end": 33966,
+          "heading": "Situatie 2: trein in de sectie [O-H.45 - B249], met gesloten O-H.45",
+          "page": 18,
+          "evidence": "een trein de sectie [O-H.45 B249] bezet (bijvoorbeeld hier, bij de onbewaakte stopplaats van Comblain-la-Tour): - het onafhankelijke waarschuwingssein o-h.45 vertoont een dubbel geel seinbeeld; - sein B249 is gesloten (sectie wordt bezet); - het onafhankelijke waarschuwingss"
+        },
+        {
+          "surface": "waarschuwingssein o-h.45",
+          "char_start": 33942,
+          "char_end": 33966,
+          "heading": "Situatie 2: trein in de sectie [O-H.45 - B249], met gesloten O-H.45",
+          "page": 18,
+          "evidence": "ectie [O-H.45 B249] bezet (bijvoorbeeld hier, bij de onbewaakte stopplaats van Comblain-la-Tour): - het onafhankelijke waarschuwingssein o-h.45 vertoont een dubbel geel seinbeeld; - sein B249 is gesloten (sectie wordt bezet); - het onafhankelijke waarschuwingss"
+        },
+        {
+          "surface": "o-h.45",
+          "char_start": 33960,
+          "char_end": 33966,
+          "heading": "Situatie 2: trein in de sectie [O-H.45 - B249], met gesloten O-H.45",
+          "page": 18,
+          "evidence": "] bezet (bijvoorbeeld hier, bij de onbewaakte stopplaats van Comblain-la-Tour): - het onafhankelijke waarschuwingssein o-h.45 vertoont een dubbel geel seinbeeld; - sein B249 is gesloten (sectie wordt bezet); - het onafhankelijke waarschuwingss"
+        },
+        {
+          "surface": "onafhankelijke waarschuwingssein o-h.45",
+          "char_start": 34793,
+          "char_end": 34832,
+          "heading": "Situatie op 06/09: trein op SSK 4 van sectie [O-H.45 - B249], met gesloten O-H.45",
+          "page": 18,
+          "evidence": "aatste van de 4 spoorstroomkringen die de sectie [O-H.45 - B249] dekken. In de situatie op 06/09/2018: - vertoonde het onafhankelijke waarschuwingssein o-h.45 een dubbel geel seinbeeld; - was sein B249 open (groen) 13 , - waren de opwaartse seinen (b249 en B288) ook open. Vas"
+        },
+        {
+          "surface": "waarschuwingssein o-h.45",
+          "char_start": 34808,
+          "char_end": 34832,
+          "heading": "Situatie op 06/09: trein op SSK 4 van sectie [O-H.45 - B249], met gesloten O-H.45",
+          "page": 18,
+          "evidence": "spoorstroomkringen die de sectie [O-H.45 - B249] dekken. In de situatie op 06/09/2018: - vertoonde het onafhankelijke waarschuwingssein o-h.45 een dubbel geel seinbeeld; - was sein B249 open (groen) 13 , - waren de opwaartse seinen (b249 en B288) ook open. Vas"
+        },
+        {
+          "surface": "o-h.45",
+          "char_start": 34826,
+          "char_end": 34832,
+          "heading": "Situatie op 06/09: trein op SSK 4 van sectie [O-H.45 - B249], met gesloten O-H.45",
+          "page": 18,
+          "evidence": "n die de sectie [O-H.45 - B249] dekken. In de situatie op 06/09/2018: - vertoonde het onafhankelijke waarschuwingssein o-h.45 een dubbel geel seinbeeld; - was sein B249 open (groen) 13 , - waren de opwaartse seinen (b249 en B288) ook open. Vas"
+        },
+        {
+          "surface": "waarschuwingssein o-h.45",
+          "char_start": 36363,
+          "char_end": 36387,
+          "heading": "Fase 1:",
+          "page": 19,
+          "evidence": "orstroomkringen SSK2 en SSK3. Sein B249 is nog steeds gesloten (rood seinbeeld). Om 6:38 uur rijdt trein Z36410 voorbij waarschuwingssein o-h.45 dat een dubbel geel seinbeeld vertoont, wat wil zeggen dat het volgende sein, sein O-H.45, een gesloten seinbeeld verto"
+        },
+        {
+          "surface": "o-h.45",
+          "char_start": 36381,
+          "char_end": 36387,
+          "heading": "Fase 1:",
+          "page": 19,
+          "evidence": "K2 en SSK3. Sein B249 is nog steeds gesloten (rood seinbeeld). Om 6:38 uur rijdt trein Z36410 voorbij waarschuwingssein o-h.45 dat een dubbel geel seinbeeld vertoont, wat wil zeggen dat het volgende sein, sein O-H.45, een gesloten seinbeeld verto"
+        },
+        {
+          "surface": "waarschuwingssein o-h.45",
+          "char_start": 38101,
+          "char_end": 38125,
+          "heading": "Fase 1:",
+          "page": 20,
+          "evidence": "an Comblain-la-Tour en bezet dus SSK2. Hij vertrekt opnieuw in de richting van het station van Rivage. Hij overschrijdt waarschuwingssein o-h.45 dat een dubbel geel seinbeeld vertoont. Op dat ogenblik bevindt hij zich op SSK4. De bestuurder zet een remming in conf"
+        },
+        {
+          "surface": "o-h.45",
+          "char_start": 38119,
+          "char_end": 38125,
+          "heading": "Fase 1:",
+          "page": 20,
+          "evidence": "r en bezet dus SSK2. Hij vertrekt opnieuw in de richting van het station van Rivage. Hij overschrijdt waarschuwingssein o-h.45 dat een dubbel geel seinbeeld vertoont. Op dat ogenblik bevindt hij zich op SSK4. De bestuurder zet een remming in conf"
+        },
+        {
+          "surface": "sein o-h.45",
+          "char_start": 43517,
+          "char_end": 43528,
+          "heading": "PLP-systeem) :",
+          "page": 38,
+          "evidence": "en werden uitgevoerd. Voor spoor B werden testen uitgevoerd op de seinbeelden van sein O-H.45, herhalingssein O-H.45 en sein o-h.45. Sein B249 is niet opgenomen in de lijst van geteste seinen. Voor spoor A werden testen uitgevoerd op de seinbeelden va"
+        },
+        {
+          "surface": "o-h.45",
+          "char_start": 43522,
+          "char_end": 43528,
+          "heading": "PLP-systeem) :",
+          "page": 38,
+          "evidence": "rden uitgevoerd. Voor spoor B werden testen uitgevoerd op de seinbeelden van sein O-H.45, herhalingssein O-H.45 en sein o-h.45. Sein B249 is niet opgenomen in de lijst van geteste seinen. Voor spoor A werden testen uitgevoerd op de seinbeelden va"
+        },
+        {
+          "surface": "waarschuwingssein o-h.45",
+          "char_start": 46097,
+          "char_end": 46121,
+          "heading": "4.1. \u0007 DEFINITIEVE SAMENVATTING VAN DE OPEENVOLGING VAN GEBEURTENISSEN",
+          "page": 43,
+          "evidence": "on in de richting van het station van Visé CBR. Om 6:38 uur rijdt de goederentrein op lijn 43 (spoor B). De trein rijdt waarschuwingssein o-h.45 voorbij dat een dubbel geel seinbeeld vertoont, wat erop wijst dat het volgende sein O-H.45 dient beschouwd te worden a"
+        },
+        {
+          "surface": "o-h.45",
+          "char_start": 46115,
+          "char_end": 46121,
+          "heading": "4.1. \u0007 DEFINITIEVE SAMENVATTING VAN DE OPEENVOLGING VAN GEBEURTENISSEN",
+          "page": 43,
+          "evidence": "van het station van Visé CBR. Om 6:38 uur rijdt de goederentrein op lijn 43 (spoor B). De trein rijdt waarschuwingssein o-h.45 voorbij dat een dubbel geel seinbeeld vertoont, wat erop wijst dat het volgende sein O-H.45 dient beschouwd te worden a"
+        },
+        {
+          "surface": "waarschuwingssein o-h.45",
+          "char_start": 47879,
+          "char_end": 47903,
+          "heading": "4.1. \u0007 DEFINITIEVE SAMENVATTING VAN DE OPEENVOLGING VAN GEBEURTENISSEN",
+          "page": 43,
+          "evidence": ") van Comblain-la-Tour. Vervolgens vertrekt hij opnieuw in de richting van het station van Rivage. Hij overschrijdt dan waarschuwingssein o-h.45 dat een dubbel geel seinbeeld vertoont, wat erop wijst dat het volgende sein O-H.45 als gesloten (rood) dient beschouwd"
+        },
+        {
+          "surface": "o-h.45",
+          "char_start": 47897,
+          "char_end": 47903,
+          "heading": "4.1. \u0007 DEFINITIEVE SAMENVATTING VAN DE OPEENVOLGING VAN GEBEURTENISSEN",
+          "page": 43,
+          "evidence": "Tour. Vervolgens vertrekt hij opnieuw in de richting van het station van Rivage. Hij overschrijdt dan waarschuwingssein o-h.45 dat een dubbel geel seinbeeld vertoont, wat erop wijst dat het volgende sein O-H.45 als gesloten (rood) dient beschouwd"
+        },
+        {
+          "surface": "o-h.45",
+          "char_start": 50660,
+          "char_end": 50666,
+          "heading": "4.2.1. ANALYSE VAN DE TECHNISCHE FACTOREN",
+          "page": 44,
+          "evidence": "ste drie (SSK1+SSK2+ SSK3) en de laatste SSK (SSK4) via een bekabelde verbinding in een seinkast (seinkast o-h.45 in dit geval). Bij de wijziging van de seininrichtingsinstallatie in het station Rivage blijkt dat noch de oplossing v"
+        },
+        {
+          "surface": "sein o-h.45",
+          "char_start": 51404,
+          "char_end": 51415,
+          "heading": "4.2.1. ANALYSE VAN DE TECHNISCHE FACTOREN",
+          "page": 44,
+          "evidence": "chtingsinstallatie vast te stellen. Anderzijds werd de bekabelde aansluiting van de SSK4 ter hoogte van de seinkast van sein o-h.45 niet voorzien in de plannen voor de installatie te Rivage. De bezettingsinformatie van SSK4 werd wel doorgegeven aan he"
+        },
+        {
+          "surface": "o-h.45",
+          "char_start": 51409,
+          "char_end": 51415,
+          "heading": "4.2.1. ANALYSE VAN DE TECHNISCHE FACTOREN",
+          "page": 44,
+          "evidence": "gsinstallatie vast te stellen. Anderzijds werd de bekabelde aansluiting van de SSK4 ter hoogte van de seinkast van sein o-h.45 niet voorzien in de plannen voor de installatie te Rivage. De bezettingsinformatie van SSK4 werd wel doorgegeven aan he"
+        }
+      ]
+    }
+  ]
+}

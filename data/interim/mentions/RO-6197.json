@@ -1,0 +1,1569 @@
+{
+  "doc_id": "RO-6197",
+  "model_version": "gemini-3.7-flash",
+  "entities": [
+    {
+      "name": "Predeal",
+      "surfaces": [
+        "Predeal",
+        "CFR Predeal"
+      ],
+      "category": "station",
+      "relation": "route_point",
+      "relation_detail": "departure station of freight train",
+      "confidence": 1.0,
+      "mentions": [
+        {
+          "surface": "CFR Predeal",
+          "char_start": 5398,
+          "char_end": 5409,
+          "heading": "C.1. Descrierea incidentului",
+          "page": 7,
+          "evidence": "estigare. ## C.1. Descrierea incidentului La data de 20.02.2020, trenul de marfă nr.83124-1 a fost expediat din stația CFR Predeal în direcția Constanța Port Zona A. La ora 17.03, IDM localist din stația CFR Palas, a primit dispoziție de la Regulato"
+        },
+        {
+          "surface": "Predeal",
+          "char_start": 5402,
+          "char_end": 5409,
+          "heading": "C.1. Descrierea incidentului",
+          "page": 7,
+          "evidence": "gare. ## C.1. Descrierea incidentului La data de 20.02.2020, trenul de marfă nr.83124-1 a fost expediat din stația CFR Predeal în direcția Constanța Port Zona A. La ora 17.03, IDM localist din stația CFR Palas, a primit dispoziție de la Regulato"
+        }
+      ]
+    },
+    {
+      "name": "Constanța Port Zona A",
+      "surfaces": [
+        "Constanța Port Zona A"
+      ],
+      "category": "freight terminal",
+      "relation": "route_point",
+      "relation_detail": "initial destination of freight train",
+      "confidence": 1.0,
+      "mentions": [
+        {
+          "surface": "Constanța Port Zona A",
+          "char_start": 5423,
+          "char_end": 5444,
+          "heading": "C.1. Descrierea incidentului",
+          "page": 7,
+          "evidence": "erea incidentului La data de 20.02.2020, trenul de marfă nr.83124-1 a fost expediat din stația CFR Predeal în direcția Constanța Port Zona A. La ora 17.03, IDM localist din stația CFR Palas, a primit dispoziție de la Regulatorul de Circulație cu nr.19 prin"
+        }
+      ]
+    },
+    {
+      "name": "Valul lui Traian",
+      "surfaces": [
+        "Valul lui Traian",
+        "CFR Valul lui Traian"
+      ],
+      "category": "station",
+      "relation": "route_point",
+      "relation_detail": "station passed by freight train",
+      "confidence": 1.0,
+      "mentions": [
+        {
+          "surface": "CFR Valul lui Traian",
+          "char_start": 9358,
+          "char_end": 9378,
+          "heading": "Referitor la activitatea personalului cu responsăbilități în așigurarea circulației feroviare",
+          "page": 10,
+          "evidence": "nsăbilități în așigurarea circulației feroviare IDM localist din stația CFR Palas a primit avizul de plecare din stația CFR Valul lui Traian și a informat IDM dispozitor din stația CFR Palas asupra faptului că trenul de marfă nr.83124-1 urmează să sosească în"
+        },
+        {
+          "surface": "Valul lui Traian",
+          "char_start": 9362,
+          "char_end": 9378,
+          "heading": "Referitor la activitatea personalului cu responsăbilități în așigurarea circulației feroviare",
+          "page": 10,
+          "evidence": "ilități în așigurarea circulației feroviare IDM localist din stația CFR Palas a primit avizul de plecare din stația CFR Valul lui Traian și a informat IDM dispozitor din stația CFR Palas asupra faptului că trenul de marfă nr.83124-1 urmează să sosească în"
+        }
+      ]
+    },
+    {
+      "name": "Palas",
+      "surfaces": [
+        "Palas",
+        "CFR Palas"
+      ],
+      "category": "station",
+      "relation": "section_endpoint",
+      "relation_detail": "line section endpoint",
+      "confidence": 1.0,
+      "mentions": [
+        {
+          "surface": "Palas",
+          "char_start": 501,
+          "char_end": 506,
+          "heading": "AVIZ",
+          "page": 1,
+          "evidence": "viar produs la data de 21.02.2020, ora 00:18, pe raza de activitate a Sucursalei Regionale CF Constanța, între stațiile Palas - Constanța Port Zona B, la îndrumarea trenului de marfă nr.83124Z-1, aparținând operatorului de transport feroviar SN"
+        },
+        {
+          "surface": "Palas",
+          "char_start": 1563,
+          "char_end": 1568,
+          "heading": "AVIZ",
+          "page": 1,
+          "evidence": "viar produs la data de 21.02.2020, ora 00:18, pe raza de activitate a Sucursălei Regionale CF Constanța, între stațiile Palas - Constanța Port Zona B, la îndrumarea trenului de marfă nr.83124Z-1, aparținând operatorului de transpo"
+        },
+        {
+          "surface": "Palas",
+          "char_start": 1977,
+          "char_end": 1982,
+          "heading": "RAPORT DE INVESTIGARE",
+          "page": 2,
+          "evidence": "oviar produs la data de 21.02.2020, pe raza de activitate a Sucursalei Regionale de Căi Ferate Constanța între stațiile Palas - Constanța Port Zona B prin îndrumarea în mod eronat a trenului de marfă nr.83124Z-1 în direcția Constanța Port Zona"
+        },
+        {
+          "surface": "Palas",
+          "char_start": 4781,
+          "char_end": 4786,
+          "heading": "A.2. Procesul investigaţiei",
+          "page": 5,
+          "evidence": "viar produs la data de 21.02.2020, pe raza de activitate a Sucursalei Regionale de Căi Ferate Constanța, între stațiile Palas - Constanța Port Zona B, prin îndrumarea trenului de marfă nr.83124Z-1, aparțînând operatorului de transport feroviar"
+        },
+        {
+          "surface": "CFR Palas",
+          "char_start": 5484,
+          "char_end": 5493,
+          "heading": "C.1. Descrierea incidentului",
+          "page": 7,
+          "evidence": "3124-1 a fost expediat din stația CFR Predeal în direcția Constanța Port Zona A. La ora 17.03, IDM localist din stația CFR Palas, a primit dispoziție de la Regulatorul de Circulație cu nr.19 prin care este avizat că trenul de marfă nr.831"
+        },
+        {
+          "surface": "Palas",
+          "char_start": 5488,
+          "char_end": 5493,
+          "heading": "C.1. Descrierea incidentului",
+          "page": 7,
+          "evidence": "-1 a fost expediat din stația CFR Predeal în direcția Constanța Port Zona A. La ora 17.03, IDM localist din stația CFR Palas, a primit dispoziție de la Regulatorul de Circulație cu nr.19 prin care este avizat că trenul de marfă nr.831"
+        },
+        {
+          "surface": "Palas",
+          "char_start": 5729,
+          "char_end": 5734,
+          "heading": "C.1. Descrierea incidentului",
+          "page": 7,
+          "evidence": ".83124Z-1 va circula în direcția Constanța Port Terminal Ferry-Boat. Trenul de marfă nr.83124-1 a sosit în stația Palas la ora 22.47. Conform ,,Livretului cu mersul trenurilor de marfă Sucursala Regională de Căi Ferate Constanța exemplar"
+        },
+        {
+          "surface": "Palas",
+          "char_start": 6088,
+          "char_end": 6093,
+          "heading": "C.1. Descrierea incidentului",
+          "page": 7,
+          "evidence": "Boat. După întocmirea Ordinului de circulație și înmânarea lui mecanicului de locomotivă de către IDM POST 4 din stația Palas în care este specificat pentru trenul de marfă nr.83124-1 ,,Circulați în condițiile din livret ale trenului 81300Z', tr"
+        },
+        {
+          "surface": "Palas",
+          "char_start": 6298,
+          "char_end": 6303,
+          "heading": "C.1. Descrierea incidentului",
+          "page": 7,
+          "evidence": "din livret ale trenului 81300Z', trenul a fost expediat la ora 23.58. După expedierea trenului, IDM localist din stația Palas a transmis către IDM dispozitor întrucât IDM localist din stația Constanța Oraș nu era în acel moment în biroul"
+        },
+        {
+          "surface": "Palas",
+          "char_start": 8239,
+          "char_end": 8244,
+          "heading": "- CNCF 'CFR' S.A. - Sucursala Regională C.F. Constanța",
+          "page": 8,
+          "evidence": "Secției L1 Constanța. Instalațiile de semnalizare, centralizare și blocare (SCB) de pe secţia de circulaţie Palas Constanța Port Zona B sunt întreţinute de către salariaţii din cadrul Secției CT1 Constanța. - SNTFM 'CFR Marfă SĂ' ."
+        },
+        {
+          "surface": "Palas",
+          "char_start": 8604,
+          "char_end": 8609,
+          "heading": "C.2.3.1. Linii",
+          "page": 8,
+          "evidence": "CFR Marfă SA' . ## C.2.3.1. Linii Descrierea traseului căii Linia curentă dintre stațiile CFR Constanța Port Zona B și Palas este linie dublă, electrificată. În zona producerii incidentului, traseul în planul orizontal al căii este în aliniamen"
+        },
+        {
+          "surface": "Palas",
+          "char_start": 8825,
+          "char_end": 8830,
+          "heading": "C.2.3.1. Linii",
+          "page": 8,
+          "evidence": "l căii este în aliniament iar profilul în lung este rampă în sensul de mers al trenului. Panta caracteristică pe secția Palas - Constanța Port zona B este de 13‰ . ## Descrierea suprastructurii căii Suprastructura căii ferate este alcătuită din"
+        },
+        {
+          "surface": "CFR Palas",
+          "char_start": 9310,
+          "char_end": 9319,
+          "heading": "Referitor la activitatea personalului cu responsăbilități în așigurarea circulației feroviare",
+          "page": 10,
+          "evidence": "# Referitor la activitatea personalului cu responsăbilități în așigurarea circulației feroviare IDM localist din stația CFR Palas a primit avizul de plecare din stația CFR Valul lui Traian și a informat IDM dispozitor din stația CFR Palas asupra fap"
+        },
+        {
+          "surface": "Palas",
+          "char_start": 9314,
+          "char_end": 9319,
+          "heading": "Referitor la activitatea personalului cu responsăbilități în așigurarea circulației feroviare",
+          "page": 10,
+          "evidence": "feritor la activitatea personalului cu responsăbilități în așigurarea circulației feroviare IDM localist din stația CFR Palas a primit avizul de plecare din stația CFR Valul lui Traian și a informat IDM dispozitor din stația CFR Palas asupra fap"
+        },
+        {
+          "surface": "CFR Palas",
+          "char_start": 9419,
+          "char_end": 9428,
+          "heading": "Referitor la activitatea personalului cu responsăbilități în așigurarea circulației feroviare",
+          "page": 10,
+          "evidence": "din stația CFR Palas a primit avizul de plecare din stația CFR Valul lui Traian și a informat IDM dispozitor din stația CFR Palas asupra faptului că trenul de marfă nr.83124-1 urmează să sosească în stația CFR Palas. Trenul a garat la linia 5 tranzi"
+        },
+        {
+          "surface": "Palas",
+          "char_start": 9423,
+          "char_end": 9428,
+          "heading": "Referitor la activitatea personalului cu responsăbilități în așigurarea circulației feroviare",
+          "page": 10,
+          "evidence": "stația CFR Palas a primit avizul de plecare din stația CFR Valul lui Traian și a informat IDM dispozitor din stația CFR Palas asupra faptului că trenul de marfă nr.83124-1 urmează să sosească în stația CFR Palas. Trenul a garat la linia 5 tranzi"
+        },
+        {
+          "surface": "CFR Palas",
+          "char_start": 9505,
+          "char_end": 9514,
+          "heading": "Referitor la activitatea personalului cu responsăbilități în așigurarea circulației feroviare",
+          "page": 10,
+          "evidence": "nformat IDM dispozitor din stația CFR Palas asupra faptului că trenul de marfă nr.83124-1 urmează să sosească în stația CFR Palas. Trenul a garat la linia 5 tranzit la ora 22.47. IDM de la cabina 4 din stația CFR Palas a fost informat de către IDM d"
+        },
+        {
+          "surface": "Palas",
+          "char_start": 9509,
+          "char_end": 9514,
+          "heading": "Referitor la activitatea personalului cu responsăbilități în așigurarea circulației feroviare",
+          "page": 10,
+          "evidence": "mat IDM dispozitor din stația CFR Palas asupra faptului că trenul de marfă nr.83124-1 urmează să sosească în stația CFR Palas. Trenul a garat la linia 5 tranzit la ora 22.47. IDM de la cabina 4 din stația CFR Palas a fost informat de către IDM d"
+        },
+        {
+          "surface": "CFR Palas",
+          "char_start": 9594,
+          "char_end": 9603,
+          "heading": "Referitor la activitatea personalului cu responsăbilități în așigurarea circulației feroviare",
+          "page": 10,
+          "evidence": "urmează să sosească în stația CFR Palas. Trenul a garat la linia 5 tranzit la ora 22.47. IDM de la cabina 4 din stația CFR Palas a fost informat de către IDM dispozitor al stației CFR Palas, asupra faptului că la linia 5 tranzit din stație se află"
+        },
+        {
+          "surface": "Palas",
+          "char_start": 9598,
+          "char_end": 9603,
+          "heading": "Referitor la activitatea personalului cu responsăbilități în așigurarea circulației feroviare",
+          "page": 10,
+          "evidence": "ează să sosească în stația CFR Palas. Trenul a garat la linia 5 tranzit la ora 22.47. IDM de la cabina 4 din stația CFR Palas a fost informat de către IDM dispozitor al stației CFR Palas, asupra faptului că la linia 5 tranzit din stație se află"
+        },
+        {
+          "surface": "CFR Palas",
+          "char_start": 9655,
+          "char_end": 9664,
+          "heading": "Referitor la activitatea personalului cu responsăbilități în așigurarea circulației feroviare",
+          "page": 10,
+          "evidence": "inia 5 tranzit la ora 22.47. IDM de la cabina 4 din stația CFR Palas a fost informat de către IDM dispozitor al stației CFR Palas, asupra faptului că la linia 5 tranzit din stație se află garat trenul de marfa nr.83124-1. După transmiterea analizei"
+        },
+        {
+          "surface": "Palas",
+          "char_start": 9659,
+          "char_end": 9664,
+          "heading": "Referitor la activitatea personalului cu responsăbilități în așigurarea circulației feroviare",
+          "page": 10,
+          "evidence": "5 tranzit la ora 22.47. IDM de la cabina 4 din stația CFR Palas a fost informat de către IDM dispozitor al stației CFR Palas, asupra faptului că la linia 5 tranzit din stație se află garat trenul de marfa nr.83124-1. După transmiterea analizei"
+        },
+        {
+          "surface": "CFR Palas",
+          "char_start": 9823,
+          "char_end": 9832,
+          "heading": "Referitor la activitatea personalului cu responsăbilități în așigurarea circulației feroviare",
+          "page": 10,
+          "evidence": "din stație se află garat trenul de marfa nr.83124-1. După transmiterea analizei trenului către IDM localist din stația CFR Palas, a completat ordinul de circulație în care a fost specificat că trenul circulă în conditiile din livret ale tr"
+        },
+        {
+          "surface": "Palas",
+          "char_start": 9827,
+          "char_end": 9832,
+          "heading": "Referitor la activitatea personalului cu responsăbilități în așigurarea circulației feroviare",
+          "page": 10,
+          "evidence": "stație se află garat trenul de marfa nr.83124-1. După transmiterea analizei trenului către IDM localist din stația CFR Palas, a completat ordinul de circulație în care a fost specificat că trenul circulă în conditiile din livret ale tr"
+        },
+        {
+          "surface": "CFR Palas",
+          "char_start": 10335,
+          "char_end": 10344,
+          "heading": "Referitor la activitatea personalului cu responsăbilități în așigurarea circulației feroviare",
+          "page": 10,
+          "evidence": "La ora 23.58 IDM Dispozitor din stația CFR Constanța Oraș a fost sunat de către IDM localist din staţia CFR Palas pentru transmiterea avizului de plecare pentru trenul de marfă nr.83124Z1. După efectuarea comenzii în instalația"
+        },
+        {
+          "surface": "Palas",
+          "char_start": 10339,
+          "char_end": 10344,
+          "heading": "Referitor la activitatea personalului cu responsăbilități în așigurarea circulației feroviare",
+          "page": 10,
+          "evidence": "ora 23.58 IDM Dispozitor din stația CFR Constanța Oraș a fost sunat de către IDM localist din staţia CFR Palas pentru transmiterea avizului de plecare pentru trenul de marfă nr.83124Z1. După efectuarea comenzii în instalația"
+        },
+        {
+          "surface": "CFR Palas",
+          "char_start": 10898,
+          "char_end": 10907,
+          "heading": "Referitor la activitatea personalului cu responsăbilități în așigurarea circulației feroviare",
+          "page": 10,
+          "evidence": "3124Z-1, îndrumat către stația Constanța Port Terminal Ferry-Boat care a fost transmis de către IDM localist din stația CFR Palas și nu cu nr.83124-1 către staţia Constanţa Port Zona B înțeles de către IDM dispozitor din stația CFR Constanța Oraș."
+        },
+        {
+          "surface": "Palas",
+          "char_start": 10902,
+          "char_end": 10907,
+          "heading": "Referitor la activitatea personalului cu responsăbilități în așigurarea circulației feroviare",
+          "page": 10,
+          "evidence": "Z-1, îndrumat către stația Constanța Port Terminal Ferry-Boat care a fost transmis de către IDM localist din stația CFR Palas și nu cu nr.83124-1 către staţia Constanţa Port Zona B înțeles de către IDM dispozitor din stația CFR Constanța Oraș."
+        },
+        {
+          "surface": "CFR Palas",
+          "char_start": 11241,
+          "char_end": 11251,
+          "heading": "Referitor la activitatea de deservire și conducere a locomotivei ED 050, locomotiva de remorcare a trenului de marfa nr.83124-1",
+          "page": 10,
+          "evidence": "rcare a trenului de marfa nr.83124-1 Mecanicul de locomotivă a luat în primire locomotiva ED 050, în stația CFR Palas. După efectuarea probei de continuitate a primit de la IDM cabina4, din stația Palas, Ordinul de circulație, prin car"
+        },
+        {
+          "surface": "Palas",
+          "char_start": 11246,
+          "char_end": 11251,
+          "heading": "Referitor la activitatea de deservire și conducere a locomotivei ED 050, locomotiva de remorcare a trenului de marfa nr.83124-1",
+          "page": 10,
+          "evidence": "a trenului de marfa nr.83124-1 Mecanicul de locomotivă a luat în primire locomotiva ED 050, în stația CFR Palas. După efectuarea probei de continuitate a primit de la IDM cabina4, din stația Palas, Ordinul de circulație, prin car"
+        },
+        {
+          "surface": "Palas",
+          "char_start": 11332,
+          "char_end": 11337,
+          "heading": "Referitor la activitatea de deservire și conducere a locomotivei ED 050, locomotiva de remorcare a trenului de marfa nr.83124-1",
+          "page": 10,
+          "evidence": "otiva ED 050, în stația CFR Palas. După efectuarea probei de continuitate a primit de la IDM cabina4, din stația Palas, Ordinul de circulație, prin care a fost avizat că trenul circulă în direcția Constanța Port Terminal Ferry-Boat în co"
+        },
+        {
+          "surface": "Palas",
+          "char_start": 17302,
+          "char_end": 17307,
+          "heading": "C.5.5. Interfaţă om-maşină-organizaţie",
+          "page": 12,
+          "evidence": "putut influența producerea incidentului. ## C.5.5. Interfaţă om-maşină-organizaţie Incidentul feroviar între stațiile Palas și Constanța Port Zona B, avut în lanțul cauzal o serie de erori succesive, a doi operatori umani diferiți, care s-au d"
+        },
+        {
+          "surface": "CFR Palas",
+          "char_start": 18799,
+          "char_end": 18808,
+          "heading": "C.6.4. Analiză și concluzii privind modul de producere a incidentului",
+          "page": 13,
+          "evidence": "ementări în vigoare privind activitatea de transport feroviar, astfel: - neînţelegerea între IDM localist din stația CFR Palas și IDM dispozitor din stația CFR Constanța Oraș (în lipsa IDM localist din Constanța Oraș) în momentul transmiterii di"
+        },
+        {
+          "surface": "Palas",
+          "char_start": 18803,
+          "char_end": 18808,
+          "heading": "C.6.4. Analiză și concluzii privind modul de producere a incidentului",
+          "page": 13,
+          "evidence": "tări în vigoare privind activitatea de transport feroviar, astfel: - neînţelegerea între IDM localist din stația CFR Palas și IDM dispozitor din stația CFR Constanța Oraș (în lipsa IDM localist din Constanța Oraș) în momentul transmiterii di"
+        }
+      ]
+    },
+    {
+      "name": "Constanța Port Zona B",
+      "surfaces": [
+        "Constanța Port Zona B",
+        "Constanța Port (zona B)",
+        "Constanța Port B",
+        "Constanţa Port Zona B"
+      ],
+      "category": "freight terminal",
+      "relation": "section_endpoint",
+      "relation_detail": "line section endpoint",
+      "confidence": 1.0,
+      "mentions": [
+        {
+          "surface": "Constanța Port Zona B",
+          "char_start": 509,
+          "char_end": 530,
+          "heading": "AVIZ",
+          "page": 1,
+          "evidence": "dus la data de 21.02.2020, ora 00:18, pe raza de activitate a Sucursalei Regionale CF Constanța, între stațiile Palas - Constanța Port Zona B, la îndrumarea trenului de marfă nr.83124Z-1, aparținând operatorului de transport feroviar SNTFM 'CFR Marfă' SA, spre"
+        },
+        {
+          "surface": "Constanța Port Zona B",
+          "char_start": 658,
+          "char_end": 679,
+          "heading": "AVIZ",
+          "page": 1,
+          "evidence": "rumarea trenului de marfă nr.83124Z-1, aparținând operatorului de transport feroviar SNTFM 'CFR Marfă' SA, spre stația Constanța Port Zona B în loc de stația Constanța Port Terminal Ferry-Boat. Prin acțiunea de investigare desfășurată, au fost strânse"
+        },
+        {
+          "surface": "Constanța Port Zona B",
+          "char_start": 1572,
+          "char_end": 1596,
+          "heading": "AVIZ",
+          "page": 1,
+          "evidence": "us la data de 21.02.2020, ora 00:18, pe raza de activitate a Sucursălei Regionale CF Constanța, între stațiile Palas - Constanța Port Zona B, la îndrumarea trenului de marfă nr.83124Z-1, aparținând operatorului de transport feroviar SNTFM 'CFR Marfă"
+        },
+        {
+          "surface": "Constanța Port Zona B",
+          "char_start": 1734,
+          "char_end": 1755,
+          "heading": "AVIZ",
+          "page": 1,
+          "evidence": "trenului de marfă nr.83124Z-1, aparținând operatorului de transport feroviar SNTFM 'CFR Marfă' SA, spre stația Constanța Port Zona B în loc de stația Constanța Port Terminal Ferry-Boat. ## RAPORT DE INVESTIGARE privind incidentul feroviar produs la da"
+        },
+        {
+          "surface": "Constanța Port Zona B",
+          "char_start": 1985,
+          "char_end": 2006,
+          "heading": "RAPORT DE INVESTIGARE",
+          "page": 2,
+          "evidence": "odus la data de 21.02.2020, pe raza de activitate a Sucursalei Regionale de Căi Ferate Constanța între stațiile Palas - Constanța Port Zona B prin îndrumarea în mod eronat a trenului de marfă nr.83124Z-1 în direcția Constanța Port Zona B Raport fînal 25.11.202"
+        },
+        {
+          "surface": "Constanța Port Zona B",
+          "char_start": 2082,
+          "char_end": 2103,
+          "heading": "RAPORT DE INVESTIGARE",
+          "page": 2,
+          "evidence": "între stațiile Palas - Constanța Port Zona B prin îndrumarea în mod eronat a trenului de marfă nr.83124Z-1 în direcția Constanța Port Zona B Raport fînal 25.11.2020 ## AVERTISMENT Acest RAPORT prezintă date, analize, concluzii și recomandări privind siguranța"
+        },
+        {
+          "surface": "Constanța Port Zona B",
+          "char_start": 4789,
+          "char_end": 4810,
+          "heading": "A.2. Procesul investigaţiei",
+          "page": 5,
+          "evidence": "dus la data de 21.02.2020, pe raza de activitate a Sucursalei Regionale de Căi Ferate Constanța, între stațiile Palas - Constanța Port Zona B, prin îndrumarea trenului de marfă nr.83124Z-1, aparțînând operatorului de transport feroviar SNTFM 'CFR Marfă' S"
+        },
+        {
+          "surface": "Constanța Port Zona B",
+          "char_start": 4948,
+          "char_end": 4972,
+          "heading": "A.2. Procesul investigaţiei",
+          "page": 5,
+          "evidence": "trenului de marfă nr.83124Z-1, aparțînând operatorului de transport feroviar SNTFM 'CFR Marfă' SA, spre stația Constanța Port Zona B în loc de stația Constanța Port Terminal Ferry-Boat și luând în considerare faptul că acest incident în condiţii uş"
+        },
+        {
+          "surface": "Constanța Port Zona B",
+          "char_start": 6800,
+          "char_end": 6821,
+          "heading": "C.1. Descrierea incidentului",
+          "page": 7,
+          "evidence": "ifica dispoziția RC în care era menționat 83124-1-Z a efectuat parcurs peste schimbătorul de cale nr.8 în direcția Constanța Port Zona B și nu în direcția Constanța Port Terminal Ferry-Boat cum era prevăzut. Mecanicul a întâlnit semnalul de intrare XPF al"
+        },
+        {
+          "surface": "Constanța Port (zona B)",
+          "char_start": 7686,
+          "char_end": 7709,
+          "heading": "C.1. Descrierea incidentului",
+          "page": 7,
+          "evidence": "ia galben și indicatorul de direcție să afișeze litera ,,A,,. După ce trenul a oprit la semnalul de intrare al stației Constanța Port (zona B), trenul a fost primit în stația Constanța Port (zona B). Semnalul de ieșire XIIB al stației Constanța Oraș cu indicato"
+        },
+        {
+          "surface": "Constanța Port (zona B)",
+          "char_start": 7742,
+          "char_end": 7765,
+          "heading": "C.1. Descrierea incidentului",
+          "page": 7,
+          "evidence": ",A,,. După ce trenul a oprit la semnalul de intrare al stației Constanța Port (zona B), trenul a fost primit în stația Constanța Port (zona B). Semnalul de ieșire XIIB al stației Constanța Oraș cu indicator de direcție A și B. Nu s-au înregistrat victime omeneş"
+        },
+        {
+          "surface": "Constanța Port Zona B",
+          "char_start": 8246,
+          "char_end": 8267,
+          "heading": "- CNCF 'CFR' S.A. - Sucursala Regională C.F. Constanța",
+          "page": 8,
+          "evidence": "L1 Constanța. Instalațiile de semnalizare, centralizare și blocare (SCB) de pe secţia de circulaţie Palas Constanța Port Zona B sunt întreţinute de către salariaţii din cadrul Secției CT1 Constanța. - SNTFM 'CFR Marfă SĂ' . Trenul de marfă nr.8312"
+        },
+        {
+          "surface": "Constanța Port Zona B",
+          "char_start": 8579,
+          "char_end": 8600,
+          "heading": "C.2.3.1. Linii",
+          "page": 8,
+          "evidence": "feroviar de marfă SNTFM 'CFR Marfă SA' . ## C.2.3.1. Linii Descrierea traseului căii Linia curentă dintre stațiile CFR Constanța Port Zona B și Palas este linie dublă, electrificată. În zona producerii incidentului, traseul în planul orizontal al căii este în"
+        },
+        {
+          "surface": "Constanţa Port Zona B",
+          "char_start": 10485,
+          "char_end": 10509,
+          "heading": "Referitor la activitatea personalului cu responsăbilități în așigurarea circulației feroviare",
+          "page": 10,
+          "evidence": "avizului de plecare pentru trenul de marfă nr.83124Z1. După efectuarea comenzii în instalația CE către direcția Constanţa Port Zona B şi transmiterea avizului, IDM de la staţia Constanţa Port Zona B a comunicat faptul că trenul de marfă nr.83124Z -1 n"
+        },
+        {
+          "surface": "Constanţa Port Zona B",
+          "char_start": 10555,
+          "char_end": 10576,
+          "heading": "Referitor la activitatea personalului cu responsăbilități în așigurarea circulației feroviare",
+          "page": 10,
+          "evidence": "a comenzii în instalația CE către direcția Constanţa Port Zona B şi transmiterea avizului, IDM de la staţia Constanţa Port Zona B a comunicat faptul că trenul de marfă nr.83124Z -1 nu este în program. În urma verificării în Registrul de Dispozitii R"
+        },
+        {
+          "surface": "Constanţa Port Zona B",
+          "char_start": 10941,
+          "char_end": 10962,
+          "heading": "Referitor la activitatea personalului cu responsăbilități în așigurarea circulației feroviare",
+          "page": 10,
+          "evidence": "rt Terminal Ferry-Boat care a fost transmis de către IDM localist din stația CFR Palas și nu cu nr.83124-1 către staţia Constanţa Port Zona B înțeles de către IDM dispozitor din stația CFR Constanța Oraș. ## Referitor la activitatea de deservire și conducere a"
+        },
+        {
+          "surface": "Constanța Port Zona B",
+          "char_start": 11988,
+          "char_end": 12009,
+          "heading": "Referitor la activitatea de deservire și conducere a locomotivei ED 050, locomotiva de remorcare a trenului de marfa nr.83124-1",
+          "page": 10,
+          "evidence": "operatorul de circulație aparținând CFR Marfă SA, întrebându-l dacă nu cumva trasa trenului este schimbată pentru Constanța Port Zona B. Operatorul de la CFR Marfă a făcut comunicarea că trebuia să meargă în direcția Constanța Port Terminal Ferry-Boat. Tr"
+        },
+        {
+          "surface": "Constanța Port Zona B",
+          "char_start": 12181,
+          "char_end": 12202,
+          "heading": "Referitor la activitatea de deservire și conducere a locomotivei ED 050, locomotiva de remorcare a trenului de marfa nr.83124-1",
+          "page": 10,
+          "evidence": "trebuia să meargă în direcția Constanța Port Terminal Ferry-Boat. Trenul a fost oprit la semnalul de intrare al stației Constanța Port Zona B, ulterior el fiind primit în stație. ## C.5.2. 1. La nivelul administratorului infrastructurii feroviare publice CNCF"
+        },
+        {
+          "surface": "Constanța Port Zona B",
+          "char_start": 17311,
+          "char_end": 17332,
+          "heading": "C.5.5. Interfaţă om-maşină-organizaţie",
+          "page": 12,
+          "evidence": "fluența producerea incidentului. ## C.5.5. Interfaţă om-maşină-organizaţie Incidentul feroviar între stațiile Palas și Constanța Port Zona B, avut în lanțul cauzal o serie de erori succesive, a doi operatori umani diferiți, care s-au datorat lipsei de atenție."
+        },
+        {
+          "surface": "Constanța Port Zona B",
+          "char_start": 17656,
+          "char_end": 17677,
+          "heading": "C.5.5. Interfaţă om-maşină-organizaţie",
+          "page": 12,
+          "evidence": "cuprinse în dispoziția operatorului RC și a executat parcurs eronat, îndrumând trenul de marfă nr.83124Z-1 spre stația Constanța Port Zona B și nerespectând indicația de a face parcursul spre stația Constanța Port Ferry-Boat. Acesta nu a verificat dacă parcur"
+        },
+        {
+          "surface": "Constanța Port B",
+          "char_start": 19431,
+          "char_end": 19447,
+          "heading": "C.6.4. Analiză și concluzii privind modul de producere a incidentului",
+          "page": 13,
+          "evidence": "trenului care se impuneau la observarea indicației indicatorului de direcție a semnalului XIIB care era B spre stația Constanța Port B în loc de A spre stația Constanța Port Terminal Ferry-Boat așa cum era prevăzut pentru circulația trenului"
+        },
+        {
+          "surface": "Constanța Port Zona B",
+          "char_start": 19766,
+          "char_end": 19787,
+          "heading": "C.6.4. Analiză și concluzii privind modul de producere a incidentului",
+          "page": 13,
+          "evidence": "posibilă executarea eronată a parcursului de trecere a trenului de marfă nr.83124Z-1și circulația trenului în direcția Constanța Port Zona B în loc de Constanța Port Terminal Ferry-Boat. ## D. Safety recommendations. None. Prezentul Raport de Investigare se v"
+        }
+      ]
+    },
+    {
+      "name": "Constanța Port Terminal Ferry-Boat",
+      "surfaces": [
+        "Constanța Port Terminal Ferry-Boat",
+        "Constanța Port Ferry-Boat"
+      ],
+      "category": "freight terminal",
+      "relation": "route_point",
+      "relation_detail": "intended destination of freight train",
+      "confidence": 1.0,
+      "mentions": [
+        {
+          "surface": "Constanța Port Terminal Ferry-Boat",
+          "char_start": 697,
+          "char_end": 731,
+          "heading": "AVIZ",
+          "page": 1,
+          "evidence": "aparținând operatorului de transport feroviar SNTFM 'CFR Marfă' SA, spre stația Constanța Port Zona B în loc de stația Constanța Port Terminal Ferry-Boat. Prin acțiunea de investigare desfășurată, au fost strânse şi analizate informații în legătură cu producer"
+        },
+        {
+          "surface": "Constanța Port Terminal Ferry-Boat",
+          "char_start": 1773,
+          "char_end": 1807,
+          "heading": "AVIZ",
+          "page": 1,
+          "evidence": "parținând operatorului de transport feroviar SNTFM 'CFR Marfă' SA, spre stația Constanța Port Zona B în loc de stația Constanța Port Terminal Ferry-Boat. ## RAPORT DE INVESTIGARE privind incidentul feroviar produs la data de 21.02.2020, pe raza de activitate a Sucursalei"
+        },
+        {
+          "surface": "Constanța Port Terminal Ferry-Boat",
+          "char_start": 4994,
+          "char_end": 5028,
+          "heading": "A.2. Procesul investigaţiei",
+          "page": 5,
+          "evidence": "atorului de transport feroviar SNTFM 'CFR Marfă' SA, spre stația Constanța Port Zona B în loc de stația Constanța Port Terminal Ferry-Boat și luând în considerare faptul că acest incident în condiţii uşor diferite ar fi putut conduce la producerea unui accid"
+        },
+        {
+          "surface": "Constanța Port Terminal Ferry-Boat",
+          "char_start": 5647,
+          "char_end": 5682,
+          "heading": "C.1. Descrierea incidentului",
+          "page": 7,
+          "evidence": "torul de Circulație cu nr.19 prin care este avizat că trenul de marfă nr.83124Z-1 va circula în direcția Constanța Port Terminal Ferry-Boat. Trenul de marfă nr.83124-1 a sosit în stația Palas la ora 22.47. Conform ,,Livretului cu mersul trenurilor de marfă Su"
+        },
+        {
+          "surface": "Constanța Port Terminal Ferry-Boat",
+          "char_start": 5937,
+          "char_end": 5972,
+          "heading": "C.1. Descrierea incidentului",
+          "page": 7,
+          "evidence": "lă de Căi Ferate Constanța exemplar de serviciu 2019/2020 , trenul de marfă nr.83124Z-1 circulă în direcția Constanța Port Terminal Ferry-Boat. După întocmirea Ordinului de circulație și înmânarea lui mecanicului de locomotivă de către IDM POST 4 din stația Pala"
+        },
+        {
+          "surface": "Constanța Port Terminal Ferry-Boat",
+          "char_start": 6840,
+          "char_end": 6874,
+          "heading": "C.1. Descrierea incidentului",
+          "page": 7,
+          "evidence": "ționat 83124-1-Z a efectuat parcurs peste schimbătorul de cale nr.8 în direcția Constanța Port Zona B și nu în direcția Constanța Port Terminal Ferry-Boat cum era prevăzut. Mecanicul a întâlnit semnalul de intrare XPF al stației Constanța Oraș cu indicația verde care preves"
+        },
+        {
+          "surface": "Constanța Port Terminal Ferry-Boat",
+          "char_start": 7401,
+          "char_end": 7435,
+          "heading": "C.1. Descrierea incidentului",
+          "page": 7,
+          "evidence": "a întâlnit semnalul de ieșire XIIB cu indicația verde și indicatorul de direcție afișa litera ,,B,, dar pentru direcţia Constanța Port Terminal Ferry-Boat trebuia să întâlnească semnalul de ieșire XIIB al stației Constanța Oraș cu indicația indicatorului luminos de viteză 3"
+        },
+        {
+          "surface": "Constanța Port Terminal Ferry-Boat",
+          "char_start": 10809,
+          "char_end": 10843,
+          "heading": "Referitor la activitatea personalului cu responsăbilități în așigurarea circulației feroviare",
+          "page": 10,
+          "evidence": "zitii RC, IDM stația CFR Constanța Oraș a observat faptul că trenul de marfă este cu nr.83124Z-1, îndrumat către stația Constanța Port Terminal Ferry-Boat care a fost transmis de către IDM localist din stația CFR Palas și nu cu nr.83124-1 către staţia Constanţa Port Zona B"
+        },
+        {
+          "surface": "Constanța Port Terminal Ferry-Boat",
+          "char_start": 11417,
+          "char_end": 11451,
+          "heading": "Referitor la activitatea de deservire și conducere a locomotivei ED 050, locomotiva de remorcare a trenului de marfa nr.83124-1",
+          "page": 10,
+          "evidence": "imit de la IDM cabina4, din stația Palas, Ordinul de circulație, prin care a fost avizat că trenul circulă în direcția Constanța Port Terminal Ferry-Boat în condițiile trenului de marfă nr.81003-Z. După expedierea din statie de la linia 5 tranzit, cu semnalul X5 care indic"
+        },
+        {
+          "surface": "Constanța Port Terminal Ferry-Boat",
+          "char_start": 12091,
+          "char_end": 12125,
+          "heading": "Referitor la activitatea de deservire și conducere a locomotivei ED 050, locomotiva de remorcare a trenului de marfa nr.83124-1",
+          "page": 10,
+          "evidence": "schimbată pentru Constanța Port Zona B. Operatorul de la CFR Marfă a făcut comunicarea că trebuia să meargă în direcția Constanța Port Terminal Ferry-Boat. Trenul a fost oprit la semnalul de intrare al stației Constanța Port Zona B, ulterior el fiind primit în stație. ## C"
+        },
+        {
+          "surface": "Constanța Port Ferry-Boat",
+          "char_start": 17736,
+          "char_end": 17761,
+          "heading": "C.5.5. Interfaţă om-maşină-organizaţie",
+          "page": 12,
+          "evidence": "trenul de marfă nr.83124Z-1 spre stația Constanța Port Zona B și nerespectând indicația de a face parcursul spre stația Constanța Port Ferry-Boat. Acesta nu a verificat dacă parcursul era corect și nu a urmărit pe luminoschemă trecerea trenului. La rândul lui meca"
+        },
+        {
+          "surface": "Constanța Port Terminal Ferry-Boat",
+          "char_start": 19474,
+          "char_end": 19510,
+          "heading": "C.6.4. Analiză și concluzii privind modul de producere a incidentului",
+          "page": 13,
+          "evidence": "dicației indicatorului de direcție a semnalului XIIB care era B spre stația Constanța Port B în loc de A spre stația Constanța Port Terminal Ferry-Boat așa cum era prevăzut pentru circulația trenului în direcția Constanța Port Terminal Ferry-Boat. . În aceste"
+        },
+        {
+          "surface": "Constanța Port Terminal Ferry-Boat",
+          "char_start": 19581,
+          "char_end": 19616,
+          "heading": "C.6.4. Analiză și concluzii privind modul de producere a incidentului",
+          "page": 13,
+          "evidence": "spre stația Constanța Port Terminal Ferry-Boat așa cum era prevăzut pentru circulația trenului în direcția Constanța Port Terminal Ferry-Boat. . În aceste condiţii a fost posibilă executarea eronată a parcursului de trecere a trenului de marfă nr.83124Z-1și cir"
+        },
+        {
+          "surface": "Constanța Port Terminal Ferry-Boat",
+          "char_start": 19798,
+          "char_end": 19832,
+          "heading": "C.6.4. Analiză și concluzii privind modul de producere a incidentului",
+          "page": 13,
+          "evidence": "rcursului de trecere a trenului de marfă nr.83124Z-1și circulația trenului în direcția Constanța Port Zona B în loc de Constanța Port Terminal Ferry-Boat. ## D. Safety recommendations. None. Prezentul Raport de Investigare se va transmite către ASFR, gestionarului de infr"
+        }
+      ]
+    },
+    {
+      "name": "Constanța Oraș",
+      "surfaces": [
+        "Constanța Oraș",
+        "CFR Constanța Oraș",
+        "Constanța",
+        "Constanţa Oraş",
+        "CFR Constanţa Oraş"
+      ],
+      "category": "station",
+      "relation": "site",
+      "relation_detail": "station where wrong route was set",
+      "confidence": 1.0,
+      "mentions": [
+        {
+          "surface": "Constanța",
+          "char_start": 475,
+          "char_end": 484,
+          "heading": "AVIZ",
+          "page": 1,
+          "evidence": "are pentru incidentul feroviar produs la data de 21.02.2020, ora 00:18, pe raza de activitate a Sucursalei Regionale CF Constanța, între stațiile Palas - Constanța Port Zona B, la îndrumarea trenului de marfă nr.83124Z-1, aparținând operatorului de"
+        },
+        {
+          "surface": "Constanța",
+          "char_start": 509,
+          "char_end": 518,
+          "heading": "AVIZ",
+          "page": 1,
+          "evidence": "dus la data de 21.02.2020, ora 00:18, pe raza de activitate a Sucursalei Regionale CF Constanța, între stațiile Palas - Constanța Port Zona B, la îndrumarea trenului de marfă nr.83124Z-1, aparținând operatorului de transport feroviar SNTFM 'CFR Mar"
+        },
+        {
+          "surface": "Constanța",
+          "char_start": 658,
+          "char_end": 667,
+          "heading": "AVIZ",
+          "page": 1,
+          "evidence": "rumarea trenului de marfă nr.83124Z-1, aparținând operatorului de transport feroviar SNTFM 'CFR Marfă' SA, spre stația Constanța Port Zona B în loc de stația Constanța Port Terminal Ferry-Boat. Prin acțiunea de investigare desfășurată, au fos"
+        },
+        {
+          "surface": "Constanța",
+          "char_start": 697,
+          "char_end": 706,
+          "heading": "AVIZ",
+          "page": 1,
+          "evidence": "aparținând operatorului de transport feroviar SNTFM 'CFR Marfă' SA, spre stația Constanța Port Zona B în loc de stația Constanța Port Terminal Ferry-Boat. Prin acțiunea de investigare desfășurată, au fost strânse şi analizate informații"
+        },
+        {
+          "surface": "Constanța",
+          "char_start": 1537,
+          "char_end": 1546,
+          "heading": "AVIZ",
+          "page": 1,
+          "evidence": "tigare a incidentului feroviar produs la data de 21.02.2020, ora 00:18, pe raza de activitate a Sucursălei Regionale CF Constanța, între stațiile Palas - Constanța Port Zona B, la îndrumarea trenului de marfă nr.83124Z-1, aparținând op"
+        },
+        {
+          "surface": "Constanța",
+          "char_start": 1572,
+          "char_end": 1581,
+          "heading": "AVIZ",
+          "page": 1,
+          "evidence": "us la data de 21.02.2020, ora 00:18, pe raza de activitate a Sucursălei Regionale CF Constanța, între stațiile Palas - Constanța Port Zona B, la îndrumarea trenului de marfă nr.83124Z-1, aparținând operatorului de transport feroviar S"
+        },
+        {
+          "surface": "Constanța",
+          "char_start": 1734,
+          "char_end": 1743,
+          "heading": "AVIZ",
+          "page": 1,
+          "evidence": "trenului de marfă nr.83124Z-1, aparținând operatorului de transport feroviar SNTFM 'CFR Marfă' SA, spre stația Constanța Port Zona B în loc de stația Constanța Port Terminal Ferry-Boat. ## RAPORT DE INVESTIGARE privind incidentul feroviar"
+        },
+        {
+          "surface": "Constanța",
+          "char_start": 1773,
+          "char_end": 1782,
+          "heading": "AVIZ",
+          "page": 1,
+          "evidence": "parținând operatorului de transport feroviar SNTFM 'CFR Marfă' SA, spre stația Constanța Port Zona B în loc de stația Constanța Port Terminal Ferry-Boat. ## RAPORT DE INVESTIGARE privind incidentul feroviar produs la data de 21.02.2020, pe raza d"
+        },
+        {
+          "surface": "Constanța",
+          "char_start": 1952,
+          "char_end": 1961,
+          "heading": "RAPORT DE INVESTIGARE",
+          "page": 2,
+          "evidence": "RE privind incidentul feroviar produs la data de 21.02.2020, pe raza de activitate a Sucursalei Regionale de Căi Ferate Constanța între stațiile Palas - Constanța Port Zona B prin îndrumarea în mod eronat a trenului de marfă nr.83124Z-1 în direcția"
+        },
+        {
+          "surface": "Constanța",
+          "char_start": 1985,
+          "char_end": 1994,
+          "heading": "RAPORT DE INVESTIGARE",
+          "page": 2,
+          "evidence": "odus la data de 21.02.2020, pe raza de activitate a Sucursalei Regionale de Căi Ferate Constanța între stațiile Palas - Constanța Port Zona B prin îndrumarea în mod eronat a trenului de marfă nr.83124Z-1 în direcția Constanța Port Zona B Raport fîn"
+        },
+        {
+          "surface": "Constanța",
+          "char_start": 2082,
+          "char_end": 2091,
+          "heading": "RAPORT DE INVESTIGARE",
+          "page": 2,
+          "evidence": "între stațiile Palas - Constanța Port Zona B prin îndrumarea în mod eronat a trenului de marfă nr.83124Z-1 în direcția Constanța Port Zona B Raport fînal 25.11.2020 ## AVERTISMENT Acest RAPORT prezintă date, analize, concluzii și recomandări privi"
+        },
+        {
+          "surface": "Constanța",
+          "char_start": 4627,
+          "char_end": 4636,
+          "heading": "A.2. Procesul investigaţiei",
+          "page": 5,
+          "evidence": "ransmisă de Revizoratul Regional de Siguranța Circulaţiei Feroviare din cadrul Sucursalei Regionale de Căi Ferate Constanța, privind incidentul feroviar produs la data de 21.02.2020, pe raza de activitate a Sucursalei Regionale de Căi Ferate C"
+        },
+        {
+          "surface": "Constanța",
+          "char_start": 4755,
+          "char_end": 4764,
+          "heading": "A.2. Procesul investigaţiei",
+          "page": 5,
+          "evidence": "a, privind incidentul feroviar produs la data de 21.02.2020, pe raza de activitate a Sucursalei Regionale de Căi Ferate Constanța, între stațiile Palas - Constanța Port Zona B, prin îndrumarea trenului de marfă nr.83124Z-1, aparțînând operatorului d"
+        },
+        {
+          "surface": "Constanța",
+          "char_start": 4789,
+          "char_end": 4798,
+          "heading": "A.2. Procesul investigaţiei",
+          "page": 5,
+          "evidence": "dus la data de 21.02.2020, pe raza de activitate a Sucursalei Regionale de Căi Ferate Constanța, între stațiile Palas - Constanța Port Zona B, prin îndrumarea trenului de marfă nr.83124Z-1, aparțînând operatorului de transport feroviar SNTFM 'CF"
+        },
+        {
+          "surface": "Constanța",
+          "char_start": 4948,
+          "char_end": 4957,
+          "heading": "A.2. Procesul investigaţiei",
+          "page": 5,
+          "evidence": "trenului de marfă nr.83124Z-1, aparțînând operatorului de transport feroviar SNTFM 'CFR Marfă' SA, spre stația Constanța Port Zona B în loc de stația Constanța Port Terminal Ferry-Boat și luând în considerare faptul că acest incident"
+        },
+        {
+          "surface": "Constanța",
+          "char_start": 4994,
+          "char_end": 5003,
+          "heading": "A.2. Procesul investigaţiei",
+          "page": 5,
+          "evidence": "atorului de transport feroviar SNTFM 'CFR Marfă' SA, spre stația Constanța Port Zona B în loc de stația Constanța Port Terminal Ferry-Boat și luând în considerare faptul că acest incident în condiţii uşor diferite ar fi putut conduce"
+        },
+        {
+          "surface": "Constanța",
+          "char_start": 5423,
+          "char_end": 5432,
+          "heading": "C.1. Descrierea incidentului",
+          "page": 7,
+          "evidence": "erea incidentului La data de 20.02.2020, trenul de marfă nr.83124-1 a fost expediat din stația CFR Predeal în direcția Constanța Port Zona A. La ora 17.03, IDM localist din stația CFR Palas, a primit dispoziție de la Regulatorul de Circulație cu n"
+        },
+        {
+          "surface": "Constanța",
+          "char_start": 5647,
+          "char_end": 5656,
+          "heading": "C.1. Descrierea incidentului",
+          "page": 7,
+          "evidence": "torul de Circulație cu nr.19 prin care este avizat că trenul de marfă nr.83124Z-1 va circula în direcția Constanța Port Terminal Ferry-Boat. Trenul de marfă nr.83124-1 a sosit în stația Palas la ora 22.47. Conform ,,Livretului cu mer"
+        },
+        {
+          "surface": "Constanța",
+          "char_start": 5834,
+          "char_end": 5843,
+          "heading": "C.1. Descrierea incidentului",
+          "page": 7,
+          "evidence": "osit în stația Palas la ora 22.47. Conform ,,Livretului cu mersul trenurilor de marfă Sucursala Regională de Căi Ferate Constanța exemplar de serviciu 2019/2020 , trenul de marfă nr.83124Z-1 circulă în direcția Constanța Port Terminal F"
+        },
+        {
+          "surface": "Constanța",
+          "char_start": 5937,
+          "char_end": 5946,
+          "heading": "C.1. Descrierea incidentului",
+          "page": 7,
+          "evidence": "lă de Căi Ferate Constanța exemplar de serviciu 2019/2020 , trenul de marfă nr.83124Z-1 circulă în direcția Constanța Port Terminal Ferry-Boat. După întocmirea Ordinului de circulație și înmânarea lui mecanicului de locomotivă de către"
+        },
+        {
+          "surface": "Constanța Oraș",
+          "char_start": 6369,
+          "char_end": 6383,
+          "heading": "C.1. Descrierea incidentului",
+          "page": 7,
+          "evidence": "upă expedierea trenului, IDM localist din stația Palas a transmis către IDM dispozitor întrucât IDM localist din stația Constanța Oraș nu era în acel moment în biroul de mișcare, expedierea trenului. Existând o neînțelegere de transmitere"
+        },
+        {
+          "surface": "Constanța",
+          "char_start": 6369,
+          "char_end": 6378,
+          "heading": "C.1. Descrierea incidentului",
+          "page": 7,
+          "evidence": "upă expedierea trenului, IDM localist din stația Palas a transmis către IDM dispozitor întrucât IDM localist din stația Constanța Oraș nu era în acel moment în biroul de mișcare, expedierea trenului. Existând o neînțelegere de transmi"
+        },
+        {
+          "surface": "Constanța Oraș",
+          "char_start": 6610,
+          "char_end": 6625,
+          "heading": "C.1. Descrierea incidentului",
+          "page": 7,
+          "evidence": "transmitere a trenului referitoare la faptul că trenul de marfă este 83124-1 ori 83124Z-1, IDM dispozitor al stației Constanța Oraș a înțeles că este trenul 83124-1 și fără a verifica dispoziția RC în care era menționat 83124-1-Z a efectu"
+        },
+        {
+          "surface": "Constanța",
+          "char_start": 6610,
+          "char_end": 6619,
+          "heading": "C.1. Descrierea incidentului",
+          "page": 7,
+          "evidence": "transmitere a trenului referitoare la faptul că trenul de marfă este 83124-1 ori 83124Z-1, IDM dispozitor al stației Constanța Oraș a înțeles că este trenul 83124-1 și fără a verifica dispoziția RC în care era menționat 83124-1-Z a"
+        },
+        {
+          "surface": "Constanța",
+          "char_start": 6800,
+          "char_end": 6809,
+          "heading": "C.1. Descrierea incidentului",
+          "page": 7,
+          "evidence": "ifica dispoziția RC în care era menționat 83124-1-Z a efectuat parcurs peste schimbătorul de cale nr.8 în direcția Constanța Port Zona B și nu în direcția Constanța Port Terminal Ferry-Boat cum era prevăzut. Mecanicul a întâlnit semnalul de int"
+        },
+        {
+          "surface": "Constanța",
+          "char_start": 6840,
+          "char_end": 6849,
+          "heading": "C.1. Descrierea incidentului",
+          "page": 7,
+          "evidence": "ționat 83124-1-Z a efectuat parcurs peste schimbătorul de cale nr.8 în direcția Constanța Port Zona B și nu în direcția Constanța Port Terminal Ferry-Boat cum era prevăzut. Mecanicul a întâlnit semnalul de intrare XPF al stației Constanța Oraș cu in"
+        },
+        {
+          "surface": "Constanța Oraș",
+          "char_start": 6949,
+          "char_end": 6963,
+          "heading": "C.1. Descrierea incidentului",
+          "page": 7,
+          "evidence": "n direcția Constanța Port Terminal Ferry-Boat cum era prevăzut. Mecanicul a întâlnit semnalul de intrare XPF al stației Constanța Oraș cu indicația verde care prevestește indicația semnalului de ieșire XIIB, dar pentru direcția Constanța Port Terminal Fe"
+        },
+        {
+          "surface": "Constanța",
+          "char_start": 6949,
+          "char_end": 6958,
+          "heading": "C.1. Descrierea incidentului",
+          "page": 7,
+          "evidence": "n direcția Constanța Port Terminal Ferry-Boat cum era prevăzut. Mecanicul a întâlnit semnalul de intrare XPF al stației Constanța Oraș cu indicația verde care prevestește indicația semnalului de ieșire XIIB, dar pentru direcția Constanța Port Termin"
+        },
+        {
+          "surface": "Constanța",
+          "char_start": 7057,
+          "char_end": 7066,
+          "heading": "C.1. Descrierea incidentului",
+          "page": 7,
+          "evidence": "al stației Constanța Oraș cu indicația verde care prevestește indicația semnalului de ieșire XIIB, dar pentru direcția Constanța Port Terminal Ferry -Boat trebuia să întâlnească semnalul de intrare XPF al stației Constanța Oraș cu indicația verde c"
+        },
+        {
+          "surface": "Constanța Oraș",
+          "char_start": 7151,
+          "char_end": 7165,
+          "heading": "C.1. Descrierea incidentului",
+          "page": 7,
+          "evidence": "XIIB, dar pentru direcția Constanța Port Terminal Ferry -Boat trebuia să întâlnească semnalul de intrare XPF al stației Constanța Oraș cu indicația verde clipitor și cifra 3 la indicatorul prevestitor de viteză. În continuare mecanicul de locomotivă a în"
+        },
+        {
+          "surface": "Constanța",
+          "char_start": 7151,
+          "char_end": 7160,
+          "heading": "C.1. Descrierea incidentului",
+          "page": 7,
+          "evidence": "XIIB, dar pentru direcția Constanța Port Terminal Ferry -Boat trebuia să întâlnească semnalul de intrare XPF al stației Constanța Oraș cu indicația verde clipitor și cifra 3 la indicatorul prevestitor de viteză. În continuare mecanicul de locomotivă"
+        },
+        {
+          "surface": "Constanța",
+          "char_start": 7401,
+          "char_end": 7410,
+          "heading": "C.1. Descrierea incidentului",
+          "page": 7,
+          "evidence": "a întâlnit semnalul de ieșire XIIB cu indicația verde și indicatorul de direcție afișa litera ,,B,, dar pentru direcţia Constanța Port Terminal Ferry-Boat trebuia să întâlnească semnalul de ieșire XIIB al stației Constanța Oraș cu indicația indicato"
+        },
+        {
+          "surface": "Constanța Oraș",
+          "char_start": 7494,
+          "char_end": 7508,
+          "heading": "C.1. Descrierea incidentului",
+          "page": 7,
+          "evidence": ",,B,, dar pentru direcţia Constanța Port Terminal Ferry-Boat trebuia să întâlnească semnalul de ieșire XIIB al stației Constanța Oraș cu indicația indicatorului luminos de viteză 3 și indicația galben și indicatorul de direcție să afișeze litera ,,A,,."
+        },
+        {
+          "surface": "Constanța",
+          "char_start": 7494,
+          "char_end": 7503,
+          "heading": "C.1. Descrierea incidentului",
+          "page": 7,
+          "evidence": ",,B,, dar pentru direcţia Constanța Port Terminal Ferry-Boat trebuia să întâlnească semnalul de ieșire XIIB al stației Constanța Oraș cu indicația indicatorului luminos de viteză 3 și indicația galben și indicatorul de direcție să afișeze litera ,,"
+        },
+        {
+          "surface": "Constanța",
+          "char_start": 7686,
+          "char_end": 7695,
+          "heading": "C.1. Descrierea incidentului",
+          "page": 7,
+          "evidence": "ia galben și indicatorul de direcție să afișeze litera ,,A,,. După ce trenul a oprit la semnalul de intrare al stației Constanța Port (zona B), trenul a fost primit în stația Constanța Port (zona B). Semnalul de ieșire XIIB al stației Constanța Or"
+        },
+        {
+          "surface": "Constanța",
+          "char_start": 7742,
+          "char_end": 7751,
+          "heading": "C.1. Descrierea incidentului",
+          "page": 7,
+          "evidence": ",A,,. După ce trenul a oprit la semnalul de intrare al stației Constanța Port (zona B), trenul a fost primit în stația Constanța Port (zona B). Semnalul de ieșire XIIB al stației Constanța Oraș cu indicator de direcție A și B. Nu s-au înregistrat"
+        },
+        {
+          "surface": "Constanța Oraș",
+          "char_start": 7803,
+          "char_end": 7817,
+          "heading": "C.1. Descrierea incidentului",
+          "page": 7,
+          "evidence": "ei Constanța Port (zona B), trenul a fost primit în stația Constanța Port (zona B). Semnalul de ieșire XIIB al stației Constanța Oraș cu indicator de direcție A și B. Nu s-au înregistrat victime omeneşti. Nu s-au înregistrat pagube la linii și instalați"
+        },
+        {
+          "surface": "Constanța",
+          "char_start": 7803,
+          "char_end": 7812,
+          "heading": "C.1. Descrierea incidentului",
+          "page": 7,
+          "evidence": "ei Constanța Port (zona B), trenul a fost primit în stația Constanța Port (zona B). Semnalul de ieșire XIIB al stației Constanța Oraș cu indicator de direcție A și B. Nu s-au înregistrat victime omeneşti. Nu s-au înregistrat pagube la linii și inst"
+        },
+        {
+          "surface": "Constanța",
+          "char_start": 7989,
+          "char_end": 7998,
+          "heading": "- CNCF 'CFR' S.A. - Sucursala Regională C.F. Constanța",
+          "page": 8,
+          "evidence": "t victime omeneşti. Nu s-au înregistrat pagube la linii și instalații. ## - CNCF 'CFR' S.A. - Sucursala Regională C.F. Constanța Infrastructura și suprastructura căii ferate la locul producerii incidentului feroviar sunt în administrarea"
+        },
+        {
+          "surface": "Constanța",
+          "char_start": 8130,
+          "char_end": 8139,
+          "heading": "- CNCF 'CFR' S.A. - Sucursala Regională C.F. Constanța",
+          "page": 8,
+          "evidence": "ura și suprastructura căii ferate la locul producerii incidentului feroviar sunt în administrarea Secției L1 Constanța. Instalațiile de semnalizare, centralizare și blocare (SCB) de pe secţia de circulaţie Palas Constanța Por"
+        },
+        {
+          "surface": "Constanța",
+          "char_start": 8246,
+          "char_end": 8255,
+          "heading": "- CNCF 'CFR' S.A. - Sucursala Regională C.F. Constanța",
+          "page": 8,
+          "evidence": "L1 Constanța. Instalațiile de semnalizare, centralizare și blocare (SCB) de pe secţia de circulaţie Palas Constanța Port Zona B sunt întreţinute de către salariaţii din cadrul Secției CT1 Constanța. - SNTFM 'CFR Marfă SĂ' . Trenul de m"
+        },
+        {
+          "surface": "Constanța",
+          "char_start": 8328,
+          "char_end": 8337,
+          "heading": "- CNCF 'CFR' S.A. - Sucursala Regională C.F. Constanța",
+          "page": 8,
+          "evidence": "e pe secţia de circulaţie Palas Constanța Port Zona B sunt întreţinute de către salariaţii din cadrul Secției CT1 Constanța. - SNTFM 'CFR Marfă SĂ' . Trenul de marfă nr.83124Z-1, remorcat cu locomotiva ED 050, aparţine operatorului de transpor"
+        },
+        {
+          "surface": "Constanța",
+          "char_start": 8579,
+          "char_end": 8588,
+          "heading": "C.2.3.1. Linii",
+          "page": 8,
+          "evidence": "feroviar de marfă SNTFM 'CFR Marfă SA' . ## C.2.3.1. Linii Descrierea traseului căii Linia curentă dintre stațiile CFR Constanța Port Zona B și Palas este linie dublă, electrificată. În zona producerii incidentului, traseul în planul orizontal al c"
+        },
+        {
+          "surface": "Constanța",
+          "char_start": 8833,
+          "char_end": 8842,
+          "heading": "C.2.3.1. Linii",
+          "page": 8,
+          "evidence": "ste în aliniament iar profilul în lung este rampă în sensul de mers al trenului. Panta caracteristică pe secția Palas - Constanța Port zona B este de 13‰ . ## Descrierea suprastructurii căii Suprastructura căii ferate este alcătuită din șină tip 49"
+        },
+        {
+          "surface": "CFR Constanța Oraș",
+          "char_start": 10262,
+          "char_end": 10282,
+          "heading": "Referitor la activitatea personalului cu responsăbilități în așigurarea circulației feroviare",
+          "page": 10,
+          "evidence": "biroul de mișcare pentru a merge pentru necesităţi fiziologice. La ora 23.58 IDM Dispozitor din stația CFR Constanța Oraș a fost sunat de către IDM localist din staţia CFR Palas pentru transmiterea avizului de plecare pentru trenul de"
+        },
+        {
+          "surface": "Constanța Oraș",
+          "char_start": 10267,
+          "char_end": 10282,
+          "heading": "Referitor la activitatea personalului cu responsăbilități în așigurarea circulației feroviare",
+          "page": 10,
+          "evidence": "oul de mișcare pentru a merge pentru necesităţi fiziologice. La ora 23.58 IDM Dispozitor din stația CFR Constanța Oraș a fost sunat de către IDM localist din staţia CFR Palas pentru transmiterea avizului de plecare pentru trenul de"
+        },
+        {
+          "surface": "Constanța",
+          "char_start": 10267,
+          "char_end": 10276,
+          "heading": "Referitor la activitatea personalului cu responsăbilități în așigurarea circulației feroviare",
+          "page": 10,
+          "evidence": "oul de mișcare pentru a merge pentru necesităţi fiziologice. La ora 23.58 IDM Dispozitor din stația CFR Constanța Oraș a fost sunat de către IDM localist din staţia CFR Palas pentru transmiterea avizului de plecare pentru tren"
+        },
+        {
+          "surface": "CFR Constanța Oraș",
+          "char_start": 10710,
+          "char_end": 10728,
+          "heading": "Referitor la activitatea personalului cu responsăbilități în așigurarea circulației feroviare",
+          "page": 10,
+          "evidence": "aptul că trenul de marfă nr.83124Z -1 nu este în program. În urma verificării în Registrul de Dispozitii RC, IDM stația CFR Constanța Oraș a observat faptul că trenul de marfă este cu nr.83124Z-1, îndrumat către stația Constanța Port Terminal Ferry-Boat care"
+        },
+        {
+          "surface": "Constanța Oraș",
+          "char_start": 10714,
+          "char_end": 10728,
+          "heading": "Referitor la activitatea personalului cu responsăbilități în așigurarea circulației feroviare",
+          "page": 10,
+          "evidence": "l că trenul de marfă nr.83124Z -1 nu este în program. În urma verificării în Registrul de Dispozitii RC, IDM stația CFR Constanța Oraș a observat faptul că trenul de marfă este cu nr.83124Z-1, îndrumat către stația Constanța Port Terminal Ferry-Boat care"
+        },
+        {
+          "surface": "Constanța",
+          "char_start": 10714,
+          "char_end": 10723,
+          "heading": "Referitor la activitatea personalului cu responsăbilități în așigurarea circulației feroviare",
+          "page": 10,
+          "evidence": "l că trenul de marfă nr.83124Z -1 nu este în program. În urma verificării în Registrul de Dispozitii RC, IDM stația CFR Constanța Oraș a observat faptul că trenul de marfă este cu nr.83124Z-1, îndrumat către stația Constanța Port Terminal Ferry-Boat"
+        },
+        {
+          "surface": "Constanța",
+          "char_start": 10809,
+          "char_end": 10818,
+          "heading": "Referitor la activitatea personalului cu responsăbilități în așigurarea circulației feroviare",
+          "page": 10,
+          "evidence": "zitii RC, IDM stația CFR Constanța Oraș a observat faptul că trenul de marfă este cu nr.83124Z-1, îndrumat către stația Constanța Port Terminal Ferry-Boat care a fost transmis de către IDM localist din stația CFR Palas și nu cu nr.83124-1 către staţ"
+        },
+        {
+          "surface": "CFR Constanța Oraș",
+          "char_start": 11006,
+          "char_end": 11024,
+          "heading": "Referitor la activitatea personalului cu responsăbilități în așigurarea circulației feroviare",
+          "page": 10,
+          "evidence": "din stația CFR Palas și nu cu nr.83124-1 către staţia Constanţa Port Zona B înțeles de către IDM dispozitor din stația CFR Constanța Oraș. ## Referitor la activitatea de deservire și conducere a locomotivei ED 050, locomotiva de remorcare a trenului de mar"
+        },
+        {
+          "surface": "Constanța Oraș",
+          "char_start": 11010,
+          "char_end": 11024,
+          "heading": "Referitor la activitatea personalului cu responsăbilități în așigurarea circulației feroviare",
+          "page": 10,
+          "evidence": "stația CFR Palas și nu cu nr.83124-1 către staţia Constanţa Port Zona B înțeles de către IDM dispozitor din stația CFR Constanța Oraș. ## Referitor la activitatea de deservire și conducere a locomotivei ED 050, locomotiva de remorcare a trenului de mar"
+        },
+        {
+          "surface": "Constanța",
+          "char_start": 11010,
+          "char_end": 11019,
+          "heading": "Referitor la activitatea personalului cu responsăbilități în așigurarea circulației feroviare",
+          "page": 10,
+          "evidence": "stația CFR Palas și nu cu nr.83124-1 către staţia Constanţa Port Zona B înțeles de către IDM dispozitor din stația CFR Constanța Oraș. ## Referitor la activitatea de deservire și conducere a locomotivei ED 050, locomotiva de remorcare a trenului d"
+        },
+        {
+          "surface": "Constanța",
+          "char_start": 11417,
+          "char_end": 11426,
+          "heading": "Referitor la activitatea de deservire și conducere a locomotivei ED 050, locomotiva de remorcare a trenului de marfa nr.83124-1",
+          "page": 10,
+          "evidence": "imit de la IDM cabina4, din stația Palas, Ordinul de circulație, prin care a fost avizat că trenul circulă în direcția Constanța Port Terminal Ferry-Boat în condițiile trenului de marfă nr.81003-Z. După expedierea din statie de la linia 5 tranzit,"
+        },
+        {
+          "surface": "Constanța",
+          "char_start": 11988,
+          "char_end": 11997,
+          "heading": "Referitor la activitatea de deservire și conducere a locomotivei ED 050, locomotiva de remorcare a trenului de marfa nr.83124-1",
+          "page": 10,
+          "evidence": "operatorul de circulație aparținând CFR Marfă SA, întrebându-l dacă nu cumva trasa trenului este schimbată pentru Constanța Port Zona B. Operatorul de la CFR Marfă a făcut comunicarea că trebuia să meargă în direcția Constanța Port Terminal Fe"
+        },
+        {
+          "surface": "Constanța",
+          "char_start": 12091,
+          "char_end": 12100,
+          "heading": "Referitor la activitatea de deservire și conducere a locomotivei ED 050, locomotiva de remorcare a trenului de marfa nr.83124-1",
+          "page": 10,
+          "evidence": "schimbată pentru Constanța Port Zona B. Operatorul de la CFR Marfă a făcut comunicarea că trebuia să meargă în direcția Constanța Port Terminal Ferry-Boat. Trenul a fost oprit la semnalul de intrare al stației Constanța Port Zona B, ulterior el fiin"
+        },
+        {
+          "surface": "Constanța",
+          "char_start": 12181,
+          "char_end": 12190,
+          "heading": "Referitor la activitatea de deservire și conducere a locomotivei ED 050, locomotiva de remorcare a trenului de marfa nr.83124-1",
+          "page": 10,
+          "evidence": "trebuia să meargă în direcția Constanța Port Terminal Ferry-Boat. Trenul a fost oprit la semnalul de intrare al stației Constanța Port Zona B, ulterior el fiind primit în stație. ## C.5.2. 1. La nivelul administratorului infrastructurii feroviare p"
+        },
+        {
+          "surface": "Constanța",
+          "char_start": 16477,
+          "char_end": 16486,
+          "heading": "C.5.3. Norme și reglementări. Surse şi referinţe pentru investigare",
+          "page": 11,
+          "evidence": "lor de semnalizare centralizare și bloc (SCB) nr.351/1988; - Instrucția de manipulare a instalațiilor S.C.B. din stația Constanța; - Ordinul MTCT nr.1482/2006 pentru aprobarea Regulamentului de semnalizare nr. 004; - Ordinul MTCT nr.2229/2006 privin"
+        },
+        {
+          "surface": "Constanța",
+          "char_start": 17311,
+          "char_end": 17320,
+          "heading": "C.5.5. Interfaţă om-maşină-organizaţie",
+          "page": 12,
+          "evidence": "fluența producerea incidentului. ## C.5.5. Interfaţă om-maşină-organizaţie Incidentul feroviar între stațiile Palas și Constanța Port Zona B, avut în lanțul cauzal o serie de erori succesive, a doi operatori umani diferiți, care s-au datorat lipsei"
+        },
+        {
+          "surface": "Constanța Oraș",
+          "char_start": 17486,
+          "char_end": 17500,
+          "heading": "C.5.5. Interfaţă om-maşină-organizaţie",
+          "page": 12,
+          "evidence": "erori succesive, a doi operatori umani diferiți, care s-au datorat lipsei de atenție. Astfel IDM dispozitor din Stația Constanța Oraș nu a urmărit cu atenție indicațiile cuprinse în dispoziția operatorului RC și a executat parcurs eronat, îndrumând tren"
+        },
+        {
+          "surface": "Constanța",
+          "char_start": 17486,
+          "char_end": 17495,
+          "heading": "C.5.5. Interfaţă om-maşină-organizaţie",
+          "page": 12,
+          "evidence": "erori succesive, a doi operatori umani diferiți, care s-au datorat lipsei de atenție. Astfel IDM dispozitor din Stația Constanța Oraș nu a urmărit cu atenție indicațiile cuprinse în dispoziția operatorului RC și a executat parcurs eronat, îndrumând"
+        },
+        {
+          "surface": "Constanța",
+          "char_start": 17656,
+          "char_end": 17665,
+          "heading": "C.5.5. Interfaţă om-maşină-organizaţie",
+          "page": 12,
+          "evidence": "cuprinse în dispoziția operatorului RC și a executat parcurs eronat, îndrumând trenul de marfă nr.83124Z-1 spre stația Constanța Port Zona B și nerespectând indicația de a face parcursul spre stația Constanța Port Ferry-Boat. Acesta nu a verificat"
+        },
+        {
+          "surface": "Constanța",
+          "char_start": 17736,
+          "char_end": 17745,
+          "heading": "C.5.5. Interfaţă om-maşină-organizaţie",
+          "page": 12,
+          "evidence": "trenul de marfă nr.83124Z-1 spre stația Constanța Port Zona B și nerespectând indicația de a face parcursul spre stația Constanța Port Ferry-Boat. Acesta nu a verificat dacă parcursul era corect și nu a urmărit pe luminoschemă trecerea trenului. La"
+        },
+        {
+          "surface": "CFR Constanța Oraș",
+          "char_start": 18838,
+          "char_end": 18856,
+          "heading": "C.6.4. Analiză și concluzii privind modul de producere a incidentului",
+          "page": 13,
+          "evidence": "tea de transport feroviar, astfel: - neînţelegerea între IDM localist din stația CFR Palas și IDM dispozitor din stația CFR Constanța Oraș (în lipsa IDM localist din Constanța Oraș) în momentul transmiterii dispoziției de expediere a trenului de marfă nr. 8"
+        },
+        {
+          "surface": "Constanța Oraș",
+          "char_start": 18842,
+          "char_end": 18856,
+          "heading": "C.6.4. Analiză și concluzii privind modul de producere a incidentului",
+          "page": 13,
+          "evidence": "de transport feroviar, astfel: - neînţelegerea între IDM localist din stația CFR Palas și IDM dispozitor din stația CFR Constanța Oraș (în lipsa IDM localist din Constanța Oraș) în momentul transmiterii dispoziției de expediere a trenului de marfă nr. 8"
+        },
+        {
+          "surface": "Constanța",
+          "char_start": 18842,
+          "char_end": 18851,
+          "heading": "C.6.4. Analiză și concluzii privind modul de producere a incidentului",
+          "page": 13,
+          "evidence": "de transport feroviar, astfel: - neînţelegerea între IDM localist din stația CFR Palas și IDM dispozitor din stația CFR Constanța Oraș (în lipsa IDM localist din Constanța Oraș) în momentul transmiterii dispoziției de expediere a trenului de marfă"
+        },
+        {
+          "surface": "Constanța Oraș",
+          "char_start": 18885,
+          "char_end": 18899,
+          "heading": "C.6.4. Analiză și concluzii privind modul de producere a incidentului",
+          "page": 13,
+          "evidence": "rea între IDM localist din stația CFR Palas și IDM dispozitor din stația CFR Constanța Oraș (în lipsa IDM localist din Constanța Oraș) în momentul transmiterii dispoziției de expediere a trenului de marfă nr. 83124Z-1 - lipsa verificării de către IDM Di"
+        },
+        {
+          "surface": "Constanța",
+          "char_start": 18885,
+          "char_end": 18894,
+          "heading": "C.6.4. Analiză și concluzii privind modul de producere a incidentului",
+          "page": 13,
+          "evidence": "rea între IDM localist din stația CFR Palas și IDM dispozitor din stația CFR Constanța Oraș (în lipsa IDM localist din Constanța Oraș) în momentul transmiterii dispoziției de expediere a trenului de marfă nr. 83124Z-1 - lipsa verificării de către I"
+        },
+        {
+          "surface": "CFR Constanţa Oraş",
+          "char_start": 19039,
+          "char_end": 19057,
+          "heading": "C.6.4. Analiză și concluzii privind modul de producere a incidentului",
+          "page": 13,
+          "evidence": "iterii dispoziției de expediere a trenului de marfă nr. 83124Z-1 - lipsa verificării de către IDM Dispozitor al staţiei CFR Constanţa Oraş în condica de ordine și dispoziții din Regulatorul de Circulație în care era menționat trenul de marfă nr.83124Z -1; -"
+        },
+        {
+          "surface": "Constanţa Oraş",
+          "char_start": 19043,
+          "char_end": 19057,
+          "heading": "C.6.4. Analiză și concluzii privind modul de producere a incidentului",
+          "page": 13,
+          "evidence": "ii dispoziției de expediere a trenului de marfă nr. 83124Z-1 - lipsa verificării de către IDM Dispozitor al staţiei CFR Constanţa Oraş în condica de ordine și dispoziții din Regulatorul de Circulație în care era menționat trenul de marfă nr.83124Z -1; -"
+        },
+        {
+          "surface": "CFR Constanţa Oraş",
+          "char_start": 19259,
+          "char_end": 19277,
+          "heading": "C.6.4. Analiză și concluzii privind modul de producere a incidentului",
+          "page": 13,
+          "evidence": "ionat trenul de marfă nr.83124Z -1; - -neurmărirea parcursului de trecere a trenului de către IDM Dispozitor al staţiei CFR Constanţa Oraş - -neluarea măsurilor de oprire a trenului care se impuneau la observarea indicației indicatorului de direcție a semna"
+        },
+        {
+          "surface": "Constanţa Oraş",
+          "char_start": 19263,
+          "char_end": 19277,
+          "heading": "C.6.4. Analiză și concluzii privind modul de producere a incidentului",
+          "page": 13,
+          "evidence": "t trenul de marfă nr.83124Z -1; - -neurmărirea parcursului de trecere a trenului de către IDM Dispozitor al staţiei CFR Constanţa Oraş - -neluarea măsurilor de oprire a trenului care se impuneau la observarea indicației indicatorului de direcție a semna"
+        },
+        {
+          "surface": "Constanța",
+          "char_start": 19431,
+          "char_end": 19440,
+          "heading": "C.6.4. Analiză și concluzii privind modul de producere a incidentului",
+          "page": 13,
+          "evidence": "trenului care se impuneau la observarea indicației indicatorului de direcție a semnalului XIIB care era B spre stația Constanța Port B în loc de A spre stația Constanța Port Terminal Ferry-Boat așa cum era prevăzut pentru circulația tre"
+        },
+        {
+          "surface": "Constanța",
+          "char_start": 19474,
+          "char_end": 19483,
+          "heading": "C.6.4. Analiză și concluzii privind modul de producere a incidentului",
+          "page": 13,
+          "evidence": "dicației indicatorului de direcție a semnalului XIIB care era B spre stația Constanța Port B în loc de A spre stația Constanța Port Terminal Ferry-Boat așa cum era prevăzut pentru circulația trenului în direcția Constanța Port Termin"
+        },
+        {
+          "surface": "Constanța",
+          "char_start": 19581,
+          "char_end": 19590,
+          "heading": "C.6.4. Analiză și concluzii privind modul de producere a incidentului",
+          "page": 13,
+          "evidence": "spre stația Constanța Port Terminal Ferry-Boat așa cum era prevăzut pentru circulația trenului în direcția Constanța Port Terminal Ferry-Boat. . În aceste condiţii a fost posibilă executarea eronată a parcursului de trecere a trenului"
+        },
+        {
+          "surface": "Constanța",
+          "char_start": 19766,
+          "char_end": 19775,
+          "heading": "C.6.4. Analiză și concluzii privind modul de producere a incidentului",
+          "page": 13,
+          "evidence": "posibilă executarea eronată a parcursului de trecere a trenului de marfă nr.83124Z-1și circulația trenului în direcția Constanța Port Zona B în loc de Constanța Port Terminal Ferry-Boat. ## D. Safety recommendations. None. Prezentul Raport de Inve"
+        },
+        {
+          "surface": "Constanța",
+          "char_start": 19798,
+          "char_end": 19807,
+          "heading": "C.6.4. Analiză și concluzii privind modul de producere a incidentului",
+          "page": 13,
+          "evidence": "rcursului de trecere a trenului de marfă nr.83124Z-1și circulația trenului în direcția Constanța Port Zona B în loc de Constanța Port Terminal Ferry-Boat. ## D. Safety recommendations. None. Prezentul Raport de Investigare se va transmite către AS"
+        }
+      ]
+    },
+    {
+      "name": "schimbătorul de cale nr.8",
+      "surfaces": [
+        "schimbătorul de cale nr.8"
+      ],
+      "category": "switch",
+      "relation": "site",
+      "relation_detail": "switch set to wrong route",
+      "confidence": 1.0,
+      "mentions": [
+        {
+          "surface": "schimbătorul de cale nr.8",
+          "char_start": 6762,
+          "char_end": 6787,
+          "heading": "C.1. Descrierea incidentului",
+          "page": 7,
+          "evidence": "este trenul 83124-1 și fără a verifica dispoziția RC în care era menționat 83124-1-Z a efectuat parcurs peste schimbătorul de cale nr.8 în direcția Constanța Port Zona B și nu în direcția Constanța Port Terminal Ferry-Boat cum era prevăzut. Mecanicul a în"
+        }
+      ]
+    },
+    {
+      "name": "semnalul de intrare XPF",
+      "surfaces": [
+        "semnalul de intrare XPF",
+        "semnalul XPF",
+        "XPF"
+      ],
+      "category": "signal",
+      "relation": "site",
+      "relation_detail": "entry signal displaying clear",
+      "confidence": 1.0,
+      "mentions": [
+        {
+          "surface": "semnalul de intrare XPF",
+          "char_start": 6914,
+          "char_end": 6937,
+          "heading": "C.1. Descrierea incidentului",
+          "page": 7,
+          "evidence": "ecția Constanța Port Zona B și nu în direcția Constanța Port Terminal Ferry-Boat cum era prevăzut. Mecanicul a întâlnit semnalul de intrare XPF al stației Constanța Oraș cu indicația verde care prevestește indicația semnalului de ieșire XIIB, dar pentru direcția"
+        },
+        {
+          "surface": "XPF",
+          "char_start": 6934,
+          "char_end": 6937,
+          "heading": "C.1. Descrierea incidentului",
+          "page": 7,
+          "evidence": "Zona B și nu în direcția Constanța Port Terminal Ferry-Boat cum era prevăzut. Mecanicul a întâlnit semnalul de intrare XPF al stației Constanța Oraș cu indicația verde care prevestește indicația semnalului de ieșire XIIB, dar pentru direcția"
+        },
+        {
+          "surface": "semnalul de intrare XPF",
+          "char_start": 7116,
+          "char_end": 7139,
+          "heading": "C.1. Descrierea incidentului",
+          "page": 7,
+          "evidence": "ște indicația semnalului de ieșire XIIB, dar pentru direcția Constanța Port Terminal Ferry -Boat trebuia să întâlnească semnalul de intrare XPF al stației Constanța Oraș cu indicația verde clipitor și cifra 3 la indicatorul prevestitor de viteză. În continuare me"
+        },
+        {
+          "surface": "XPF",
+          "char_start": 7136,
+          "char_end": 7139,
+          "heading": "C.1. Descrierea incidentului",
+          "page": 7,
+          "evidence": "ului de ieșire XIIB, dar pentru direcția Constanța Port Terminal Ferry -Boat trebuia să întâlnească semnalul de intrare XPF al stației Constanța Oraș cu indicația verde clipitor și cifra 3 la indicatorul prevestitor de viteză. În continuare me"
+        },
+        {
+          "surface": "semnalul XPF",
+          "char_start": 11623,
+          "char_end": 11635,
+          "heading": "Referitor la activitatea de deservire și conducere a locomotivei ED 050, locomotiva de remorcare a trenului de marfa nr.83124-1",
+          "page": 10,
+          "evidence": "pedierea din statie de la linia 5 tranzit, cu semnalul X5 care indica o lumină verde, a circulat pe firul II, a depășit semnalul XPF cu indicația verde, următorul semnal XIIB, fiind verde cu indicator de direcție B. După depășirea semnalului XIIB, cu"
+        },
+        {
+          "surface": "XPF",
+          "char_start": 11632,
+          "char_end": 11635,
+          "heading": "Referitor la activitatea de deservire și conducere a locomotivei ED 050, locomotiva de remorcare a trenului de marfa nr.83124-1",
+          "page": 10,
+          "evidence": "din statie de la linia 5 tranzit, cu semnalul X5 care indica o lumină verde, a circulat pe firul II, a depășit semnalul XPF cu indicația verde, următorul semnal XIIB, fiind verde cu indicator de direcție B. După depășirea semnalului XIIB, cu"
+        }
+      ]
+    },
+    {
+      "name": "semnalul de ieșire XIIB",
+      "surfaces": [
+        "semnalul de ieșire XIIB",
+        "semnalul XIIB",
+        "XIIB"
+      ],
+      "category": "signal",
+      "relation": "site",
+      "relation_detail": "exit signal indicating wrong route",
+      "confidence": 1.0,
+      "mentions": [
+        {
+          "surface": "XIIB",
+          "char_start": 7031,
+          "char_end": 7035,
+          "heading": "C.1. Descrierea incidentului",
+          "page": 7,
+          "evidence": "it semnalul de intrare XPF al stației Constanța Oraș cu indicația verde care prevestește indicația semnalului de ieșire XIIB, dar pentru direcția Constanța Port Terminal Ferry -Boat trebuia să întâlnească semnalul de intrare XPF al stației Cons"
+        },
+        {
+          "surface": "semnalul de ieșire XIIB",
+          "char_start": 7292,
+          "char_end": 7315,
+          "heading": "C.1. Descrierea incidentului",
+          "page": 7,
+          "evidence": "icația verde clipitor și cifra 3 la indicatorul prevestitor de viteză. În continuare mecanicul de locomotivă a întâlnit semnalul de ieșire XIIB cu indicația verde și indicatorul de direcție afișa litera ,,B,, dar pentru direcţia Constanța Port Terminal Ferry-Boat"
+        },
+        {
+          "surface": "XIIB",
+          "char_start": 7311,
+          "char_end": 7315,
+          "heading": "C.1. Descrierea incidentului",
+          "page": 7,
+          "evidence": "or și cifra 3 la indicatorul prevestitor de viteză. În continuare mecanicul de locomotivă a întâlnit semnalul de ieșire XIIB cu indicația verde și indicatorul de direcție afișa litera ,,B,, dar pentru direcţia Constanța Port Terminal Ferry-Boat"
+        },
+        {
+          "surface": "semnalul de ieșire XIIB",
+          "char_start": 7459,
+          "char_end": 7482,
+          "heading": "C.1. Descrierea incidentului",
+          "page": 7,
+          "evidence": "ndicatorul de direcție afișa litera ,,B,, dar pentru direcţia Constanța Port Terminal Ferry-Boat trebuia să întâlnească semnalul de ieșire XIIB al stației Constanța Oraș cu indicația indicatorului luminos de viteză 3 și indicația galben și indicatorul de direcție"
+        },
+        {
+          "surface": "XIIB",
+          "char_start": 7478,
+          "char_end": 7482,
+          "heading": "C.1. Descrierea incidentului",
+          "page": 7,
+          "evidence": "ție afișa litera ,,B,, dar pentru direcţia Constanța Port Terminal Ferry-Boat trebuia să întâlnească semnalul de ieșire XIIB al stației Constanța Oraș cu indicația indicatorului luminos de viteză 3 și indicația galben și indicatorul de direcție"
+        },
+        {
+          "surface": "XIIB",
+          "char_start": 7787,
+          "char_end": 7791,
+          "heading": "C.1. Descrierea incidentului",
+          "page": 7,
+          "evidence": "intrare al stației Constanța Port (zona B), trenul a fost primit în stația Constanța Port (zona B). Semnalul de ieșire XIIB al stației Constanța Oraș cu indicator de direcție A și B. Nu s-au înregistrat victime omeneşti. Nu s-au înregistrat pa"
+        },
+        {
+          "surface": "XIIB",
+          "char_start": 11673,
+          "char_end": 11677,
+          "heading": "Referitor la activitatea de deservire și conducere a locomotivei ED 050, locomotiva de remorcare a trenului de marfa nr.83124-1",
+          "page": 10,
+          "evidence": "alul X5 care indica o lumină verde, a circulat pe firul II, a depășit semnalul XPF cu indicația verde, următorul semnal XIIB, fiind verde cu indicator de direcție B. După depășirea semnalului XIIB, cu indicația verde, cu indicatorul de direcți"
+        },
+        {
+          "surface": "XIIB",
+          "char_start": 11745,
+          "char_end": 11749,
+          "heading": "Referitor la activitatea de deservire și conducere a locomotivei ED 050, locomotiva de remorcare a trenului de marfa nr.83124-1",
+          "page": 10,
+          "evidence": "mnalul XPF cu indicația verde, următorul semnal XIIB, fiind verde cu indicator de direcție B. După depășirea semnalului XIIB, cu indicația verde, cu indicatorul de direcție B, mecanicul de locomotiva a redus viteza a luat legătura cu o"
+        },
+        {
+          "surface": "XIIB",
+          "char_start": 19403,
+          "char_end": 19407,
+          "heading": "C.6.4. Analiză și concluzii privind modul de producere a incidentului",
+          "page": 13,
+          "evidence": "luarea măsurilor de oprire a trenului care se impuneau la observarea indicației indicatorului de direcție a semnalului XIIB care era B spre stația Constanța Port B în loc de A spre stația Constanța Port Terminal Ferry-Boat așa cum era"
+        }
+      ]
+    },
+    {
+      "name": "semnalul X5",
+      "surfaces": [
+        "semnalul X5"
+      ],
+      "category": "signal",
+      "relation": "route_point",
+      "relation_detail": "departure signal passed by freight train",
+      "confidence": 1.0,
+      "mentions": [
+        {
+          "surface": "semnalul X5",
+          "char_start": 11549,
+          "char_end": 11560,
+          "heading": "Referitor la activitatea de deservire și conducere a locomotivei ED 050, locomotiva de remorcare a trenului de marfa nr.83124-1",
+          "page": 10,
+          "evidence": "rt Terminal Ferry-Boat în condițiile trenului de marfă nr.81003-Z. După expedierea din statie de la linia 5 tranzit, cu semnalul X5 care indica o lumină verde, a circulat pe firul II, a depășit semnalul XPF cu indicația verde, următorul semnal XIIB, f"
+        }
+      ]
+    },
+    {
+      "name": "linia 5 tranzit",
+      "surfaces": [
+        "linia 5 tranzit"
+      ],
+      "category": "track",
+      "relation": "route_point",
+      "relation_detail": "departure track at Palas",
+      "confidence": 1.0,
+      "mentions": [
+        {
+          "surface": "linia 5 tranzit",
+          "char_start": 9534,
+          "char_end": 9549,
+          "heading": "Referitor la activitatea personalului cu responsăbilități în așigurarea circulației feroviare",
+          "page": 10,
+          "evidence": "ația CFR Palas asupra faptului că trenul de marfă nr.83124-1 urmează să sosească în stația CFR Palas. Trenul a garat la linia 5 tranzit la ora 22.47. IDM de la cabina 4 din stația CFR Palas a fost informat de către IDM dispozitor al stației CFR Palas, asu"
+        },
+        {
+          "surface": "linia 5 tranzit",
+          "char_start": 9688,
+          "char_end": 9703,
+          "heading": "Referitor la activitatea personalului cu responsăbilități în așigurarea circulației feroviare",
+          "page": 10,
+          "evidence": "de la cabina 4 din stația CFR Palas a fost informat de către IDM dispozitor al stației CFR Palas, asupra faptului că la linia 5 tranzit din stație se află garat trenul de marfa nr.83124-1. După transmiterea analizei trenului către IDM localist din stația"
+        },
+        {
+          "surface": "linia 5 tranzit",
+          "char_start": 11529,
+          "char_end": 11544,
+          "heading": "Referitor la activitatea de deservire și conducere a locomotivei ED 050, locomotiva de remorcare a trenului de marfa nr.83124-1",
+          "page": 10,
+          "evidence": "irecția Constanța Port Terminal Ferry-Boat în condițiile trenului de marfă nr.81003-Z. După expedierea din statie de la linia 5 tranzit, cu semnalul X5 care indica o lumină verde, a circulat pe firul II, a depășit semnalul XPF cu indicația verde, următoru"
+        }
+      ]
+    },
+    {
+      "name": "firul II",
+      "surfaces": [
+        "firul II"
+      ],
+      "category": "track",
+      "relation": "site",
+      "relation_detail": "track used by train",
+      "confidence": 1.0,
+      "mentions": [
+        {
+          "surface": "firul II",
+          "char_start": 11603,
+          "char_end": 11611,
+          "heading": "Referitor la activitatea de deservire și conducere a locomotivei ED 050, locomotiva de remorcare a trenului de marfa nr.83124-1",
+          "page": 10,
+          "evidence": "nr.81003-Z. După expedierea din statie de la linia 5 tranzit, cu semnalul X5 care indica o lumină verde, a circulat pe firul II, a depășit semnalul XPF cu indicația verde, următorul semnal XIIB, fiind verde cu indicator de direcție B. După depășir"
+        }
+      ]
+    }
+  ]
+}

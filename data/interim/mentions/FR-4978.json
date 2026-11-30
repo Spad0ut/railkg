@@ -1,0 +1,140 @@
+{
+  "doc_id": "FR-4978",
+  "model_version": "gemini-3.7-flash",
+  "entities": [
+    {
+      "name": "passage à niveau n° 49",
+      "surfaces": [
+        "passage à niveau de Beuveille",
+        "passage à niveau n° 49"
+      ],
+      "category": "level crossing",
+      "relation": "site",
+      "relation_detail": "collision site",
+      "confidence": 1.0,
+      "mentions": [
+        {
+          "surface": "passage à niveau de Beuveille",
+          "char_start": 73,
+          "char_end": 102,
+          "heading": "Fiche de synthèse sur la collision survenue le 14 janvier 2016 sur le passage à niveau de Beuveille (54)",
+          "page": 1,
+          "evidence": "## Fiche de synthèse sur la collision survenue le 14 janvier 2016 sur le passage à niveau de Beuveille (54) Par décision en date du 14 janvier 2016, une enquête technique a été ouverte sur la collision survenue le même jou"
+        },
+        {
+          "surface": "passage à niveau n° 49",
+          "char_start": 278,
+          "char_end": 300,
+          "heading": "Fiche de synthèse sur la collision survenue le 14 janvier 2016 sur le passage à niveau de Beuveille (54)",
+          "page": 1,
+          "evidence": "te technique a été ouverte sur la collision survenue le même jour, vers 4h00, à Beuveille en Meurthe-et-Moselle, sur le passage à niveau n° 49, entre un train de marchandise circulant entre Longuyon et Hayange et un ensemble routier circulant sur la route départ"
+        },
+        {
+          "surface": "passage à niveau n° 49",
+          "char_start": 1365,
+          "char_end": 1387,
+          "heading": "Fiche de synthèse sur la collision survenue le 14 janvier 2016 sur le passage à niveau de Beuveille (54)",
+          "page": 1,
+          "evidence": "saison. La température de l'air est négative. Les chaussées sont humides et, par endroit, verglacées ; - le passage à niveau n° 49, est équipé de deux demi-barrières, de feux rouges clignotants et d'une sonnerie. Il est annoncé aux us"
+        }
+      ]
+    },
+    {
+      "name": "Beuveille",
+      "surfaces": [
+        "Beuveille"
+      ],
+      "category": "settlement",
+      "relation": "site",
+      "relation_detail": "accident location",
+      "confidence": 1.0,
+      "mentions": [
+        {
+          "surface": "Beuveille",
+          "char_start": 93,
+          "char_end": 102,
+          "heading": "Fiche de synthèse sur la collision survenue le 14 janvier 2016 sur le passage à niveau de Beuveille (54)",
+          "page": 1,
+          "evidence": "## Fiche de synthèse sur la collision survenue le 14 janvier 2016 sur le passage à niveau de Beuveille (54) Par décision en date du 14 janvier 2016, une enquête technique a été ouverte sur la collision survenue le même jou"
+        },
+        {
+          "surface": "Beuveille",
+          "char_start": 238,
+          "char_end": 247,
+          "heading": "Fiche de synthèse sur la collision survenue le 14 janvier 2016 sur le passage à niveau de Beuveille (54)",
+          "page": 1,
+          "evidence": "on en date du 14 janvier 2016, une enquête technique a été ouverte sur la collision survenue le même jour, vers 4h00, à Beuveille en Meurthe-et-Moselle, sur le passage à niveau n° 49, entre un train de marchandise circulant entre Longuyon et Hayange"
+        }
+      ]
+    },
+    {
+      "name": "route départementale n° 18",
+      "surfaces": [
+        "route départementale n° 18",
+        "route départementale n°18"
+      ],
+      "category": "road",
+      "relation": "site",
+      "relation_detail": "road involved in collision",
+      "confidence": 1.0,
+      "mentions": [
+        {
+          "surface": "route départementale n° 18",
+          "char_start": 408,
+          "char_end": 434,
+          "heading": "Fiche de synthèse sur la collision survenue le 14 janvier 2016 sur le passage à niveau de Beuveille (54)",
+          "page": 1,
+          "evidence": "niveau n° 49, entre un train de marchandise circulant entre Longuyon et Hayange et un ensemble routier circulant sur la route départementale n° 18. Les deux conducteurs ont été légèrement blessés. L'ensemble routier est détruit et 21 wagons ont déraillé. Les enquête"
+        },
+        {
+          "surface": "route départementale n°18",
+          "char_start": 1613,
+          "char_end": 1638,
+          "heading": "Fiche de synthèse sur la collision survenue le 14 janvier 2016 sur le passage à niveau de Beuveille (54)",
+          "page": 1,
+          "evidence": "ncé aux usagers routiers par la signalisation adéquate, un panneau de danger placé 150 mètres en amont ; - la route départementale n°18 y arrive après une courbe à droite en descente. Le passage à niveau est visible 120 mètres avant d'y arriver. Les 50 de"
+        }
+      ]
+    },
+    {
+      "name": "Longuyon",
+      "surfaces": [
+        "Longuyon"
+      ],
+      "category": "station",
+      "relation": "route_point",
+      "relation_detail": "origin of freight train",
+      "confidence": 1.0,
+      "mentions": [
+        {
+          "surface": "Longuyon",
+          "char_start": 348,
+          "char_end": 356,
+          "heading": "Fiche de synthèse sur la collision survenue le 14 janvier 2016 sur le passage à niveau de Beuveille (54)",
+          "page": 1,
+          "evidence": "s 4h00, à Beuveille en Meurthe-et-Moselle, sur le passage à niveau n° 49, entre un train de marchandise circulant entre Longuyon et Hayange et un ensemble routier circulant sur la route départementale n° 18. Les deux conducteurs ont été légèrement"
+        }
+      ]
+    },
+    {
+      "name": "Hayange",
+      "surfaces": [
+        "Hayange"
+      ],
+      "category": "station",
+      "relation": "route_point",
+      "relation_detail": "destination of freight train",
+      "confidence": 1.0,
+      "mentions": [
+        {
+          "surface": "Hayange",
+          "char_start": 360,
+          "char_end": 367,
+          "heading": "Fiche de synthèse sur la collision survenue le 14 janvier 2016 sur le passage à niveau de Beuveille (54)",
+          "page": 1,
+          "evidence": "uveille en Meurthe-et-Moselle, sur le passage à niveau n° 49, entre un train de marchandise circulant entre Longuyon et Hayange et un ensemble routier circulant sur la route départementale n° 18. Les deux conducteurs ont été légèrement blessés. L'"
+        }
+      ]
+    }
+  ]
+}

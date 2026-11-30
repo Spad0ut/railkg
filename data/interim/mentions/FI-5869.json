@@ -1,0 +1,1215 @@
+{
+  "doc_id": "FI-5869",
+  "model_version": "gemini-3.7-flash",
+  "entities": [
+    {
+      "name": "Kuusivaarantie",
+      "surfaces": [
+        "Kuusivaarantien",
+        "Kuusivaaran",
+        "Kuusivaarantie",
+        "Palojärvi",
+        "Palojärven"
+      ],
+      "category": "level crossing",
+      "relation": "site",
+      "relation_detail": "accident level crossing",
+      "confidence": 1.0,
+      "mentions": [
+        {
+          "surface": "Kuusivaarantien",
+          "char_start": 91,
+          "char_end": 106,
+          "heading": "1.1.1 Tapahtuma-aika ja paikka",
+          "page": 5,
+          "evidence": "## 1.1.1 Tapahtuma-aika ja paikka Onnettomuus tapahtui keskiviikkona 12.12.2018 kello 4.49 Kuusivaarantien tasoristeyksessä Kemijärvellä Rovaniemen ja Kemijärven välisellä rataosalla numero 542, ratakilometrillä 1038+856. Onne"
+        },
+        {
+          "surface": "Kuusivaarantien",
+          "char_start": 374,
+          "char_end": 389,
+          "heading": "1.1.1 Tapahtuma-aika ja paikka",
+          "page": 5,
+          "evidence": "ilometriä Kemijärven keskustasta lounaaseen. Kuva 1. Onnettomuus tapahtui Rovaniemen ja Kemijärven välisellä rataosalla Kuusivaarantien tasoristeyksessä. (Kuva: OTKES) ## 1.1.2 Tapahtumien kuvaus Tavarajuna T5155 lähti Kemistä kohti Kemijärven Patokangas"
+        },
+        {
+          "surface": "Kuusivaarantie",
+          "char_start": 3739,
+          "char_end": 3753,
+          "heading": "1.1.2 Tapahtumien kuvaus",
+          "page": 6,
+          "evidence": "imeiset Rovaniementien pisteet kerätyiksi. Rovaniementien pisteiden jälkeen seuraava keruupiste auton reitillä sijaitsi Kuusivaarantie 719:ssä, jonne matkaa oli noin 15 kilometriä. Auto kääntyi Rovaniementieltä Kuusivaarantielle kello 4.40 ja saapui keru"
+        },
+        {
+          "surface": "Kuusivaarantie",
+          "char_start": 4126,
+          "char_end": 4140,
+          "heading": "1.1.2 Tapahtumien kuvaus",
+          "page": 6,
+          "evidence": "vaa kohdetta, joka sijaitsi radan toisella puolella noin kahdeksan kilometrin ajomatkan päässä. Kuljettaja ei kuitannut Kuusivaarantie 719:n pistettä kerätyksi ennen liikkeellelähtöään. Ajettuaan noin kahden kilometrin matkan jätteenkeruuauto lähestyi Ku"
+        },
+        {
+          "surface": "Kuusivaaran",
+          "char_start": 4258,
+          "char_end": 4269,
+          "heading": "1.1.2 Tapahtumien kuvaus",
+          "page": 6,
+          "evidence": "ie 719:n pistettä kerätyksi ennen liikkeellelähtöään. Ajettuaan noin kahden kilometrin matkan jätteenkeruuauto lähestyi Kuusivaaran varoituslaitteetonta tasoristeystä. Auton nopeus kävi matkan aikana korkeimmillaan 80 km/h:ssä ja jätteenkeruutietojärj"
+        },
+        {
+          "surface": "Kuusivaarantien",
+          "char_start": 32021,
+          "char_end": 32036,
+          "heading": "2.1.5 Tasoristeys ja tie",
+          "page": 27,
+          "evidence": "en mukaisesti nostanut radan korkeutta onnettomuustasoristeyksessä mittausten mukaan 4 cm. ## 2.1.5 Tasoristeys ja tie Kuusivaarantien varoituslaitteeton tasoristeys sijaitsee Kemijärven kaupungissa ratakilometrillä 1038+0856. Tasoristeys oli aikaisemmal"
+        },
+        {
+          "surface": "Palojärvi",
+          "char_start": 32169,
+          "char_end": 32178,
+          "heading": "2.1.5 Tasoristeys ja tie",
+          "page": 27,
+          "evidence": "teeton tasoristeys sijaitsee Kemijärven kaupungissa ratakilometrillä 1038+0856. Tasoristeys oli aikaisemmalta nimeltään Palojärvi, mutta sen nimi muutettiin tasoristeyksen yli kulkevan tien mukaisesti Kuusivaarantieksi 15.11.2018. Nimenmuutos ei tap"
+        },
+        {
+          "surface": "Palojärvi",
+          "char_start": 32435,
+          "char_end": 32444,
+          "heading": "2.1.5 Tasoristeys ja tie",
+          "page": 27,
+          "evidence": "lut vielä päivittynyt kaikkiin järjestelmiin, sillä esimerkiksi tasoristeys.fi palvelussa tasoristeys oli vielä nimellä Palojärvi. Samoin liikenteenohjaus ja Rataliikennekeskus käyttivät tasoristeyksestä aiempaa nimeä onnettomuusviestinnässä. Tasori"
+        },
+        {
+          "surface": "Kuusivaarantie",
+          "char_start": 32885,
+          "char_end": 32899,
+          "heading": "2.1.5 Tasoristeys ja tie",
+          "page": 27,
+          "evidence": "n mukaan. Tasoristeyksessä ei ollut Väyläviraston tietojen mukaan tapahtunut onnettomuuksia edellisen 10 vuoden aikana. Kuusivaarantie, tienumero 19788, ylittää tasoristeyksessä radan 85 asteen kulmassa. Tie on sorapintainen ja sillä on 80 km/h-nopeusraj"
+        },
+        {
+          "surface": "Kuusivaarantien",
+          "char_start": 35748,
+          "char_end": 35763,
+          "heading": "2.1.5 Tasoristeys ja tie",
+          "page": 28,
+          "evidence": "un Misi-Kemijärvi-välisen rataosuuden päällysrakenteen vaihdon yhteydessä uusittiin 13 tasoristeyskantta, joista yhtenä Kuusivaarantien tasoristeyksen kansi. Lisäksi kaarteessa sijaitsevan Lepistöntien tasoristeykseen rakennettiin tien tasaus ohjeen RATO"
+        },
+        {
+          "surface": "Kuusivaarantie",
+          "char_start": 37166,
+          "char_end": 37180,
+          "heading": "2.1.5 Tasoristeys ja tie",
+          "page": 28,
+          "evidence": "anteiden kunnostusta siten, että maanlunastustoimenpiteitä ei tarvittaisi. Yhtenä tarjouksen käsittämistä kohteista oli Kuusivaarantie. Tarjouksen mukaan odotustasanteita olisi parannettu, mutta parannuksen jälkeenkään tasoristeysten odotustasanteet eivä"
+        },
+        {
+          "surface": "Kuusivaarantien",
+          "char_start": 37377,
+          "char_end": 37392,
+          "heading": "2.1.5 Tasoristeys ja tie",
+          "page": 28,
+          "evidence": "eenkään tasoristeysten odotustasanteet eivät olisi täyttäneet kaikilta osin RATOn vaatimuksia. Kuva 23. Kiinteistörajat Kuusivaarantien tasoristeyksessä. Liikenneviraston rata-alue on 20 m radan molemmin puolin. Kuusivaarantien tiealue on ELY-Keskuksen va"
+        },
+        {
+          "surface": "Kuusivaarantien",
+          "char_start": 37469,
+          "char_end": 37484,
+          "heading": "2.1.5 Tasoristeys ja tie",
+          "page": 28,
+          "evidence": "a. Kuva 23. Kiinteistörajat Kuusivaarantien tasoristeyksessä. Liikenneviraston rata-alue on 20 m radan molemmin puolin. Kuusivaarantien tiealue on ELY-Keskuksen vastuulla olevaa aluetta. (Pohjakartta: Peruskarttarasteri ©Maanmittauslaitos 2/2019, Merkinnä"
+        },
+        {
+          "surface": "Kuusivaarantien",
+          "char_start": 38563,
+          "char_end": 38578,
+          "heading": "2.2.2 Työskentelyolosuhteet",
+          "page": 29,
+          "evidence": "keruukierros selvästi aikaisemmin kuin autoa vakituisesti ajanut kuljettaja. Syytä tähän ei saatu tutkinnassa selville. Kuusivaarantien reitti, johon kuuluu tasoristeyksen ylitys, ajetaan kerran kuukaudessa ja muu osa reitistä parillisin viikoin. Tyhjenny"
+        },
+        {
+          "surface": "Kuusivaarantien",
+          "char_start": 42914,
+          "char_end": 42929,
+          "heading": "2.3.3 Liikenteenohjauksen puhetallenteet",
+          "page": 31,
+          "evidence": "ui lattialle. Toinen kuljettaja soittaa samanaikaisesti hätäkeskukseen. Liikenteenohjaaja määrittelee onnettomuuspaikan Kuusivaarantien tasoristeykseen. Liiken- teenohjaaja kertoo soittavansa myös hätäkeskukseen. 5.04.11, Kuka = VR Operaa- tiokeskus. 5.0"
+        },
+        {
+          "surface": "Kuusivaarantie",
+          "char_start": 43396,
+          "char_end": 43410,
+          "heading": "2.3.3 Liikenteenohjauksen puhetallenteet",
+          "page": 32,
+          "evidence": "eturi on suistunut. Operaatiokeskus toteaa, että IC265 jää sitten Rovaniemelle. Operaatiokeskus varmistaa paikan olevan Kuusivaarantie, Palojärven tasoristeys ja paikantamis- merkki on 1039. Operaatiokeskus sanoo ilmoittavansa VR Oulun raivaus- päälliköl"
+        },
+        {
+          "surface": "Palojärven",
+          "char_start": 43412,
+          "char_end": 43422,
+          "heading": "2.3.3 Liikenteenohjauksen puhetallenteet",
+          "page": 32,
+          "evidence": "ut. Operaatiokeskus toteaa, että IC265 jää sitten Rovaniemelle. Operaatiokeskus varmistaa paikan olevan Kuusivaarantie, Palojärven tasoristeys ja paikantamis- merkki on 1039. Operaatiokeskus sanoo ilmoittavansa VR Oulun raivaus- päällikölle.. 5.07.16"
+        },
+        {
+          "surface": "Kuusivaarantie",
+          "char_start": 49038,
+          "char_end": 49052,
+          "heading": "2.3.4 Auton tallenteet",
+          "page": 33,
+          "evidence": "t kerralla ja lähtenyt siten ajamaan Rovaniementietä länteen kohti Kuusivaarantietä. Viimeisen keruupisteen sijainnissa Kuusivaarantie 719:ssä auto oli ollut kello 4.47.20. Kuljettaja lähti ajamaan sieltä kohti radan toisella puolella sijaitsevaa keruupi"
+        },
+        {
+          "surface": "Kuusivaarantien",
+          "char_start": 52993,
+          "char_end": 53008,
+          "heading": "Misi-Kemijärvi-rataosuuden päällysrakenteen vaihtourakan suunnitteluperusteissa 13",
+          "page": 39,
+          "evidence": "radan korkeuteen ei tarkistettu eikä sitä kautta kumulatiivisia vaikutuksia. Mittausten mukaan radan korkeuslinja nousi Kuusivaarantien tasoristeyksen kohdalla 4 cm. Yksiselitteistä ohjeistusta siitä, millaisen radan korkeuslinjan muutoksen tulisi käynnis"
+        },
+        {
+          "surface": "Kuusivaarantien",
+          "char_start": 54953,
+          "char_end": 54968,
+          "heading": "Misi-Kemijärvi-rataosuuden päällysrakenteen vaihtourakan suunnitteluperusteissa 13",
+          "page": 40,
+          "evidence": "lisäksi Liikenteen turvallisuusviraston määräyksen mukainen tasoristeyksien riskiarvio. Liikennevirasto oli inventoinut Kuusivaarantien tasoristeyksen vuonna 2017. Inventoinnin fokus oli näkemissä eikä odotustasanteen kaltevuutta havaittu tai pidetty poik"
+        },
+        {
+          "surface": "Kuusivaarantien",
+          "char_start": 77501,
+          "char_end": 77516,
+          "heading": "3.2 Viranomaisten toiminnan analysointi",
+          "page": 57,
+          "evidence": "steyksestä neljän todettiin olevan määräysten mukaiset ja seitsemässä tasoristeyksessä todettiin turvallisuuspuutteita. Kuusivaarantien tasoristeys ja odotustasanteet todettiin määräysten mukaisiksi, vaikka tasoristeyksessä todellisuudessa oli puutteita."
+        },
+        {
+          "surface": "Kuusivaarantien",
+          "char_start": 84947,
+          "char_end": 84962,
+          "heading": "5.9 Toteutetut toimenpiteet",
+          "page": 62,
+          "evidence": "iden tasoristeysten nopeusrajoitusten korjaamisen ohjeistuksen mukaiselle tasolle. Korjaaminen valmistuu syksyllä 2019. Kuusivaarantien tasoristeykseen on asennettu 50 km/h nopeusrajoitusmerkit kesäkuussa 2019. ## YHTEENVETO TUTKINTASELOSTUSLUONNOKSESTA"
+        },
+        {
+          "surface": "Kuusivaarantien",
+          "char_start": 87857,
+          "char_end": 87872,
+          "heading": "YHTEENVETO TUTKINTASELOSTUSLUONNOKSESTA SAADUISTA LAUSUNNOISTA",
+          "page": 66,
+          "evidence": "nsäädännön täsmentäminen saattaisi olla ratkaisu asiassa. Väylävirasto toteaa lausunnossaan, että sen näkemyksen mukaan Kuusivaarantien tasoristeyksen näkemä oli asetuksen mukainen huomioiden radalla onnettomuusaikaan voimassa ollut tilapäinen 80 km/h nop"
+        }
+      ]
+    },
+    {
+      "name": "1038+0856",
+      "surfaces": [
+        "1038+856",
+        "1038+0856"
+      ],
+      "category": "kilometre post",
+      "relation": "site",
+      "relation_detail": "accident kilometre position",
+      "confidence": 1.0,
+      "mentions": [
+        {
+          "surface": "1038+856",
+          "char_start": 212,
+          "char_end": 220,
+          "heading": "1.1.1 Tapahtuma-aika ja paikka",
+          "page": 5,
+          "evidence": "uusivaarantien tasoristeyksessä Kemijärvellä Rovaniemen ja Kemijärven välisellä rataosalla numero 542, ratakilometrillä 1038+856. Onnettomuuspaikka sijaitsee 18 kilometriä Kemijärven keskustasta lounaaseen. Kuva 1. Onnettomuus tapahtui Rovaniemen j"
+        },
+        {
+          "surface": "1038+0856",
+          "char_start": 32118,
+          "char_end": 32127,
+          "heading": "2.1.5 Tasoristeys ja tie",
+          "page": 27,
+          "evidence": "1.5 Tasoristeys ja tie Kuusivaarantien varoituslaitteeton tasoristeys sijaitsee Kemijärven kaupungissa ratakilometrillä 1038+0856. Tasoristeys oli aikaisemmalta nimeltään Palojärvi, mutta sen nimi muutettiin tasoristeyksen yli kulkevan tien mukaises"
+        }
+      ]
+    },
+    {
+      "name": "1039",
+      "surfaces": [
+        "1039"
+      ],
+      "category": "kilometre post",
+      "relation": "site",
+      "relation_detail": "train stopping position",
+      "confidence": 0.95,
+      "mentions": [
+        {
+          "surface": "1039",
+          "char_start": 42457,
+          "char_end": 42461,
+          "heading": "2.3.3 Liikenteenohjauksen puhetallenteet",
+          "page": 31,
+          "evidence": "jaus Lappi. 4.52.55, Mitä = Koeajokuljettaja ilmoittaa RAILI -puhelimella, että juna on pysähtynyt paikantamismerkille 1039. Kuorma-auto tuli ylikäytävällä 'täysiä eteen' ja veturi on suistunut kiskoilta, auton kuljettajan kunnosta ei tietoa."
+        },
+        {
+          "surface": "1039",
+          "char_start": 43461,
+          "char_end": 43465,
+          "heading": "2.3.3 Liikenteenohjauksen puhetallenteet",
+          "page": 32,
+          "evidence": "Rovaniemelle. Operaatiokeskus varmistaa paikan olevan Kuusivaarantie, Palojärven tasoristeys ja paikantamis- merkki on 1039. Operaatiokeskus sanoo ilmoittavansa VR Oulun raivaus- päällikölle.. 5.07.16, Kuka = Junan T5155 kuljettaja. 5.07.16, K"
+        }
+      ]
+    },
+    {
+      "name": "542",
+      "surfaces": [
+        "542",
+        "numero 542",
+        "Rovaniemen ja Kemijärven välisellä rataosalla numero 542",
+        "Rovaniemi-Kemijärvi",
+        "Rovaniemeltä Kemijärvelle",
+        "Misi-Kemijärvi"
+      ],
+      "category": "line",
+      "relation": "site",
+      "relation_detail": "accident line",
+      "confidence": 1.0,
+      "mentions": [
+        {
+          "surface": "Rovaniemen ja Kemijärven välisellä rataosalla numero 542",
+          "char_start": 137,
+          "char_end": 193,
+          "heading": "1.1.1 Tapahtuma-aika ja paikka",
+          "page": 5,
+          "evidence": "a-aika ja paikka Onnettomuus tapahtui keskiviikkona 12.12.2018 kello 4.49 Kuusivaarantien tasoristeyksessä Kemijärvellä Rovaniemen ja Kemijärven välisellä rataosalla numero 542, ratakilometrillä 1038+856. Onnettomuuspaikka sijaitsee 18 kilometriä Kemijärven keskustasta lounaaseen. Kuva 1. Onnett"
+        },
+        {
+          "surface": "numero 542",
+          "char_start": 183,
+          "char_end": 193,
+          "heading": "1.1.1 Tapahtuma-aika ja paikka",
+          "page": 5,
+          "evidence": "kkona 12.12.2018 kello 4.49 Kuusivaarantien tasoristeyksessä Kemijärvellä Rovaniemen ja Kemijärven välisellä rataosalla numero 542, ratakilometrillä 1038+856. Onnettomuuspaikka sijaitsee 18 kilometriä Kemijärven keskustasta lounaaseen. Kuva 1. Onnett"
+        },
+        {
+          "surface": "542",
+          "char_start": 190,
+          "char_end": 193,
+          "heading": "1.1.1 Tapahtuma-aika ja paikka",
+          "page": 5,
+          "evidence": "2.12.2018 kello 4.49 Kuusivaarantien tasoristeyksessä Kemijärvellä Rovaniemen ja Kemijärven välisellä rataosalla numero 542, ratakilometrillä 1038+856. Onnettomuuspaikka sijaitsee 18 kilometriä Kemijärven keskustasta lounaaseen. Kuva 1. Onnett"
+        },
+        {
+          "surface": "Rovaniemi-Kemijärvi",
+          "char_start": 30438,
+          "char_end": 30457,
+          "heading": "2.1.2 Rata",
+          "page": 26,
+          "evidence": "istöön. Samoin auton lastina ollutta yhdyskuntajätettä levisi pieni määrä onnettomuuspaikalle. ## 2.1.2 Rata Rataosuus Rovaniemi-Kemijärvi on yksiraiteinen. Onnettomuusrataosuudella raidekilometriltä 1037+100 Kemijärven suuntaan raiteiston rataluokka on B1."
+        },
+        {
+          "surface": "Rovaniemeltä Kemijärvelle",
+          "char_start": 31055,
+          "char_end": 31080,
+          "heading": "2.1.2 Rata",
+          "page": 26,
+          "evidence": ".2014 alkaen ennakkoilmoituksella. Nopeusrajoituksen syynä oli raiteen kunto, tarkennuksena geometriavirheet. Rataosuus Rovaniemeltä Kemijärvelle oli sähköistetty vuonna 2014. Vuonna 2018 Misi-Kemijärvi-välille ratakilometreille 1020+868-1055+931uusittiin radan pää"
+        },
+        {
+          "surface": "Misi-Kemijärvi",
+          "char_start": 31123,
+          "char_end": 31137,
+          "heading": "2.1.2 Rata",
+          "page": 26,
+          "evidence": "en kunto, tarkennuksena geometriavirheet. Rataosuus Rovaniemeltä Kemijärvelle oli sähköistetty vuonna 2014. Vuonna 2018 Misi-Kemijärvi-välille ratakilometreille 1020+868-1055+931uusittiin radan päällysrakenne 5 . Liikenneviraston tilaamassa urakassa urak"
+        },
+        {
+          "surface": "Rovaniemi-Kemijärvi",
+          "char_start": 35504,
+          "char_end": 35523,
+          "heading": "2.1.5 Tasoristeys ja tie",
+          "page": 28,
+          "evidence": "uunnasta (pohjoisesta) oikealle junan tulosuuntaan (länteen) 8 metrin päässä kiskosta, kuvattu 12.12.2018 (KUVA: OTKES) Rovaniemi-Kemijärvi-rataosan sähköistyksen yhteydessä vuonna 2014 tasoristeyksiin ei tehty muutostöitä. Vuonna 2018 toteutetun Misi-Kemijär"
+        },
+        {
+          "surface": "Misi-Kemijärvi",
+          "char_start": 35631,
+          "char_end": 35645,
+          "heading": "2.1.5 Tasoristeys ja tie",
+          "page": 28,
+          "evidence": "mi-Kemijärvi-rataosan sähköistyksen yhteydessä vuonna 2014 tasoristeyksiin ei tehty muutostöitä. Vuonna 2018 toteutetun Misi-Kemijärvi-välisen rataosuuden päällysrakenteen vaihdon yhteydessä uusittiin 13 tasoristeyskantta, joista yhtenä Kuusivaarantien t"
+        },
+        {
+          "surface": "Misi-Kemijärvi",
+          "char_start": 36564,
+          "char_end": 36578,
+          "heading": "2.1.5 Tasoristeys ja tie",
+          "page": 28,
+          "evidence": "ttaja oli informoinut ongelmasta rataosuuden päällysrakenteen vaihdon urakoitsijaa ja Liikennevirastoa syyskuussa 2018. Misi-Kemijärvi-välin tasoristeyksille tehtiin katselmus 10.10.2018. Katselmuksen tekivät urakoitsija ja kohdevalvoja. Katselmuksen aik"
+        },
+        {
+          "surface": "Misi-Kemijärvi",
+          "char_start": 38145,
+          "char_end": 38159,
+          "heading": "2.1.5 Tasoristeys ja tie",
+          "page": 29,
+          "evidence": "lanteessa katsonut aiheelliseksi pyytää urakoitsijaa täydentämään tarjousta, vaan hylkäsi sen. Yleisesti tilaaja totesi Misi-Kemijärvi-välin tasoristeyksien kunnostamisen RATOn vaatimusten mukaiseksi edellyttävän tietoimituksia sekä maanlunastuksia, jotk"
+        },
+        {
+          "surface": "Misi-Kemijärvi",
+          "char_start": 43685,
+          "char_end": 43699,
+          "heading": "2.3.3 Liikenteenohjauksen puhetallenteet",
+          "page": 32,
+          "evidence": "ljettaja. 5.07.16, Kenelle = Sähköradan käyttökeskus Oulu. 5.07.16, Mitä = Koeajokuljettaja pyytää hätämaadoituslupaa Misi-Kemijärvi välille ja käyttökeskus antaa luvan. Kuljettaja varmistaa, että käyttökeskus on tie- toinen onnettomuudesta. Käyttökesk"
+        },
+        {
+          "surface": "Misi-Kemijärvi",
+          "char_start": 44828,
+          "char_end": 44842,
+          "heading": "2.3.3 Liikenteenohjauksen puhetallenteet",
+          "page": 32,
+          "evidence": "e = IC265 Kuljet- taja. 5.46.32, Mitä = Liikenteenohjaus ilmoittaa IC265:lle (Helsinki-Kemijärvi), että rata on poikki Misi-Kemijärvi välillä ja juna jää Rovaniemelle. Kuljettaja kertoo saaneensa asiasta jo tiedon Helsingistä.. 8.05.30, Kuka = Liikentee"
+        },
+        {
+          "surface": "Misi-Kemijärvi",
+          "char_start": 50296,
+          "char_end": 50310,
+          "heading": "Misi-Kemijärvi-rataosuuden päällysrakenteen vaihtourakan suunnitteluperusteissa 13",
+          "page": 39,
+          "evidence": "ä oli päättynyt kello 17.17. Onnettomuuspäivänä kuljettaja kirjasi järjestelmään työpäivänsä alkaneeksi kello 3.47. ## Misi-Kemijärvi-rataosuuden päällysrakenteen vaihtourakan suunnitteluperusteissa 13 oli esitetty vaatimuksena muun muassa tasoristeyste"
+        },
+        {
+          "surface": "Misi-Kemijärvi",
+          "char_start": 76541,
+          "char_end": 76555,
+          "heading": "3.2 Viranomaisten toiminnan analysointi",
+          "page": 57,
+          "evidence": "vallisuus- ja tekniset vaatimukset sekä ovatko tasoristeykset määräyksien ja ohjeiden mukaisia. Riskien arviointi koski Misi-Kemijärvi-rataosuuden päällysrakenneurakassa 11 tasoristeystä ja oli edellytys rakentamis- ja käyttöluvan myöntämiselle. Liikente"
+        }
+      ]
+    },
+    {
+      "name": "19788",
+      "surfaces": [
+        "Kuusivaarantie",
+        "19788",
+        "Kuusivaarantietä",
+        "Kuusivaarantiellä"
+      ],
+      "category": "road",
+      "relation": "site",
+      "relation_detail": "road intersecting the track",
+      "confidence": 0.95,
+      "mentions": [
+        {
+          "surface": "Kuusivaarantie",
+          "char_start": 3739,
+          "char_end": 3753,
+          "heading": "1.1.2 Tapahtumien kuvaus",
+          "page": 6,
+          "evidence": "imeiset Rovaniementien pisteet kerätyiksi. Rovaniementien pisteiden jälkeen seuraava keruupiste auton reitillä sijaitsi Kuusivaarantie 719:ssä, jonne matkaa oli noin 15 kilometriä. Auto kääntyi Rovaniementieltä Kuusivaarantielle kello 4.40 ja saapui keru"
+        },
+        {
+          "surface": "Kuusivaarantie",
+          "char_start": 4126,
+          "char_end": 4140,
+          "heading": "1.1.2 Tapahtumien kuvaus",
+          "page": 6,
+          "evidence": "vaa kohdetta, joka sijaitsi radan toisella puolella noin kahdeksan kilometrin ajomatkan päässä. Kuljettaja ei kuitannut Kuusivaarantie 719:n pistettä kerätyksi ennen liikkeellelähtöään. Ajettuaan noin kahden kilometrin matkan jätteenkeruuauto lähestyi Ku"
+        },
+        {
+          "surface": "Kuusivaarantiellä",
+          "char_start": 4652,
+          "char_end": 4669,
+          "heading": "1.1.2 Tapahtumien kuvaus",
+          "page": 7,
+          "evidence": "yt pisteet Hanhikoskentiellä (3), Rovaniementiellä, Sarriontiellä ja Vittalehdontiellä (4) sekä viimeinen kerätty piste Kuusivaarantiellä (5). Onnettomuuspaikka on merkitty karttaan punaisella pisteellä ja auton reitti punaisella viivalla. Junan kulku on me"
+        },
+        {
+          "surface": "Kuusivaarantietä",
+          "char_start": 13228,
+          "char_end": 13244,
+          "heading": "1.3.5 Raivaustoiminta",
+          "page": 15,
+          "evidence": "ottamaan kello 13.30 asti, koska autonostureilla oli vaikeuksia päästä paikalle. Autonostureiden tuloa hidasti se, että Kuusivaarantietä ei ollut hiekoitettu. Veturin ja vaunun nosto aloitettiin kokouksella kello 14.00. Kokouksessa RATA P51 ilmoitti, että"
+        },
+        {
+          "surface": "Kuusivaarantie",
+          "char_start": 32885,
+          "char_end": 32899,
+          "heading": "2.1.5 Tasoristeys ja tie",
+          "page": 27,
+          "evidence": "n mukaan. Tasoristeyksessä ei ollut Väyläviraston tietojen mukaan tapahtunut onnettomuuksia edellisen 10 vuoden aikana. Kuusivaarantie, tienumero 19788, ylittää tasoristeyksessä radan 85 asteen kulmassa. Tie on sorapintainen ja sillä on 80 km/h-nopeusraj"
+        },
+        {
+          "surface": "19788",
+          "char_start": 32911,
+          "char_end": 32916,
+          "heading": "2.1.5 Tasoristeys ja tie",
+          "page": 27,
+          "evidence": "ei ollut Väyläviraston tietojen mukaan tapahtunut onnettomuuksia edellisen 10 vuoden aikana. Kuusivaarantie, tienumero 19788, ylittää tasoristeyksessä radan 85 asteen kulmassa. Tie on sorapintainen ja sillä on 80 km/h-nopeusrajoitus. Tien levey"
+        },
+        {
+          "surface": "Kuusivaarantie",
+          "char_start": 37166,
+          "char_end": 37180,
+          "heading": "2.1.5 Tasoristeys ja tie",
+          "page": 28,
+          "evidence": "anteiden kunnostusta siten, että maanlunastustoimenpiteitä ei tarvittaisi. Yhtenä tarjouksen käsittämistä kohteista oli Kuusivaarantie. Tarjouksen mukaan odotustasanteita olisi parannettu, mutta parannuksen jälkeenkään tasoristeysten odotustasanteet eivä"
+        },
+        {
+          "surface": "Kuusivaarantiellä",
+          "char_start": 39937,
+          "char_end": 39954,
+          "heading": "2.2.2 Työskentelyolosuhteet",
+          "page": 30,
+          "evidence": "oreitistä, jos katsoo sen tarkoituksenmukaiseksi ja kuitata kohteet, kun on jälleen järjestelmän osoittamalla reitillä. Kuusivaarantiellä oli vain kaksi kohdetta, joista jälkimmäinen sijaitsi radan toisella puolella noin kahdeksan kilometrin ajomatkan pääss"
+        },
+        {
+          "surface": "Kuusivaarantie",
+          "char_start": 43396,
+          "char_end": 43410,
+          "heading": "2.3.3 Liikenteenohjauksen puhetallenteet",
+          "page": 32,
+          "evidence": "eturi on suistunut. Operaatiokeskus toteaa, että IC265 jää sitten Rovaniemelle. Operaatiokeskus varmistaa paikan olevan Kuusivaarantie, Palojärven tasoristeys ja paikantamis- merkki on 1039. Operaatiokeskus sanoo ilmoittavansa VR Oulun raivaus- päälliköl"
+        },
+        {
+          "surface": "Kuusivaarantiellä",
+          "char_start": 47680,
+          "char_end": 47697,
+          "heading": "2.3.4 Auton tallenteet",
+          "page": 33,
+          "evidence": "i lähes koko ajan 89-91 km/h. Kello 4.41.50 auto kääntyi Rovaniementieltä pienemmälle ja mutkaiselle Kuusivaarantielle. Kuusivaarantiellä auton nopeus kävi enimmillään 91 km/h:ssä ja sen Kuusivaarantiellä käyttämä keskinopeus ennen viimeiseksi jäänyttä keru"
+        },
+        {
+          "surface": "Kuusivaarantiellä",
+          "char_start": 47747,
+          "char_end": 47764,
+          "heading": "2.3.4 Auton tallenteet",
+          "page": 33,
+          "evidence": "tieltä pienemmälle ja mutkaiselle Kuusivaarantielle. Kuusivaarantiellä auton nopeus kävi enimmillään 91 km/h:ssä ja sen Kuusivaarantiellä käyttämä keskinopeus ennen viimeiseksi jäänyttä keruupaikkaa oli 74 km/h. JHL-Ajonohjaus-järjestelmää (Vitec Tietomitta"
+        },
+        {
+          "surface": "Kuusivaarantietä",
+          "char_start": 48985,
+          "char_end": 49001,
+          "heading": "2.3.4 Auton tallenteet",
+          "page": 33,
+          "evidence": "ntien pisteet, yhteensä 8 kpl, kuljettaja on kuitannut kerralla ja lähtenyt siten ajamaan Rovaniementietä länteen kohti Kuusivaarantietä. Viimeisen keruupisteen sijainnissa Kuusivaarantie 719:ssä auto oli ollut kello 4.47.20. Kuljettaja lähti ajamaan sielt"
+        },
+        {
+          "surface": "Kuusivaarantie",
+          "char_start": 49038,
+          "char_end": 49052,
+          "heading": "2.3.4 Auton tallenteet",
+          "page": 33,
+          "evidence": "t kerralla ja lähtenyt siten ajamaan Rovaniementietä länteen kohti Kuusivaarantietä. Viimeisen keruupisteen sijainnissa Kuusivaarantie 719:ssä auto oli ollut kello 4.47.20. Kuljettaja lähti ajamaan sieltä kohti radan toisella puolella sijaitsevaa keruupi"
+        },
+        {
+          "surface": "Kuusivaarantiellä",
+          "char_start": 71424,
+          "char_end": 71441,
+          "heading": "3.1.2 Lähestyminen",
+          "page": 53,
+          "evidence": "Kuljettaja ei kuitannut viimeistä keruupaikkaa vaan matka kohti seuraavaa keruupaikkaa jatkui välittömästi. Kuljettajan Kuusivaarantiellä käyttämä ajonopeus oli olosuhteisiin ja ajoneuvon kokoon nähden huomattavan suuri. Vertailu hälytysajossa olleen pelast"
+        }
+      ]
+    },
+    {
+      "name": "Misi",
+      "surfaces": [
+        "Misi",
+        "Misiä",
+        "Misin"
+      ],
+      "category": "small station",
+      "relation": "section_endpoint",
+      "relation_detail": "section endpoint",
+      "confidence": 1.0,
+      "mentions": [
+        {
+          "surface": "Misiä",
+          "char_start": 2051,
+          "char_end": 2056,
+          "heading": "1.1.2 Tapahtumien kuvaus",
+          "page": 6,
+          "evidence": "luujuna takaisin Rovaniemelle. Juna eteni Rovaniemeltä kohti Kemijärveä aikataulun mukaisella 90 km/h-nopeudella. Ennen Misiä ratakilometrillä 1020+0007 juna joutui hidastamaan raiteen kunnosta johtuvan tilapäisen nopeusrajoituksen sallimaan nop"
+        },
+        {
+          "surface": "Misin",
+          "char_start": 2249,
+          "char_end": 2254,
+          "heading": "1.1.2 Tapahtumien kuvaus",
+          "page": 6,
+          "evidence": "uvan tilapäisen nopeusrajoituksen sallimaan nopeuteen 80 km/h ja edelleen ratakilometrillä 1020+0847 nopeuteen 50 km/h. Misin liikennepaikan juna ohitti kello 4.34, ollen 27 minuuttia aikataulustaan jäljessä. Misin jälkeen ratakilometrillä 1021+"
+        },
+        {
+          "surface": "Misin",
+          "char_start": 2338,
+          "char_end": 2343,
+          "heading": "1.1.2 Tapahtumien kuvaus",
+          "page": 6,
+          "evidence": "ä 1020+0847 nopeuteen 50 km/h. Misin liikennepaikan juna ohitti kello 4.34, ollen 27 minuuttia aikataulustaan jäljessä. Misin jälkeen ratakilometrillä 1021+0783 radan tilapäinen nopeusrajoitus nousi takaisin 80 km/h:iin, jonka jälkeen juna eteni"
+        },
+        {
+          "surface": "Misi",
+          "char_start": 31123,
+          "char_end": 31127,
+          "heading": "2.1.2 Rata",
+          "page": 26,
+          "evidence": "en kunto, tarkennuksena geometriavirheet. Rataosuus Rovaniemeltä Kemijärvelle oli sähköistetty vuonna 2014. Vuonna 2018 Misi-Kemijärvi-välille ratakilometreille 1020+868-1055+931uusittiin radan päällysrakenne 5 . Liikenneviraston tilaamassa ura"
+        },
+        {
+          "surface": "Misi",
+          "char_start": 35631,
+          "char_end": 35635,
+          "heading": "2.1.5 Tasoristeys ja tie",
+          "page": 28,
+          "evidence": "mi-Kemijärvi-rataosan sähköistyksen yhteydessä vuonna 2014 tasoristeyksiin ei tehty muutostöitä. Vuonna 2018 toteutetun Misi-Kemijärvi-välisen rataosuuden päällysrakenteen vaihdon yhteydessä uusittiin 13 tasoristeyskantta, joista yhtenä Kuusiva"
+        },
+        {
+          "surface": "Misi",
+          "char_start": 36564,
+          "char_end": 36568,
+          "heading": "2.1.5 Tasoristeys ja tie",
+          "page": 28,
+          "evidence": "ttaja oli informoinut ongelmasta rataosuuden päällysrakenteen vaihdon urakoitsijaa ja Liikennevirastoa syyskuussa 2018. Misi-Kemijärvi-välin tasoristeyksille tehtiin katselmus 10.10.2018. Katselmuksen tekivät urakoitsija ja kohdevalvoja. Katsel"
+        },
+        {
+          "surface": "Misi",
+          "char_start": 38145,
+          "char_end": 38149,
+          "heading": "2.1.5 Tasoristeys ja tie",
+          "page": 29,
+          "evidence": "lanteessa katsonut aiheelliseksi pyytää urakoitsijaa täydentämään tarjousta, vaan hylkäsi sen. Yleisesti tilaaja totesi Misi-Kemijärvi-välin tasoristeyksien kunnostamisen RATOn vaatimusten mukaiseksi edellyttävän tietoimituksia sekä maanlunastu"
+        },
+        {
+          "surface": "Misi",
+          "char_start": 43685,
+          "char_end": 43689,
+          "heading": "2.3.3 Liikenteenohjauksen puhetallenteet",
+          "page": 32,
+          "evidence": "ljettaja. 5.07.16, Kenelle = Sähköradan käyttökeskus Oulu. 5.07.16, Mitä = Koeajokuljettaja pyytää hätämaadoituslupaa Misi-Kemijärvi välille ja käyttökeskus antaa luvan. Kuljettaja varmistaa, että käyttökeskus on tie- toinen onnettomuudesta."
+        },
+        {
+          "surface": "Misi",
+          "char_start": 44828,
+          "char_end": 44832,
+          "heading": "2.3.3 Liikenteenohjauksen puhetallenteet",
+          "page": 32,
+          "evidence": "e = IC265 Kuljet- taja. 5.46.32, Mitä = Liikenteenohjaus ilmoittaa IC265:lle (Helsinki-Kemijärvi), että rata on poikki Misi-Kemijärvi välillä ja juna jää Rovaniemelle. Kuljettaja kertoo saaneensa asiasta jo tiedon Helsingistä.. 8.05.30, Kuka ="
+        },
+        {
+          "surface": "Misi",
+          "char_start": 50296,
+          "char_end": 50300,
+          "heading": "Misi-Kemijärvi-rataosuuden päällysrakenteen vaihtourakan suunnitteluperusteissa 13",
+          "page": 39,
+          "evidence": "ä oli päättynyt kello 17.17. Onnettomuuspäivänä kuljettaja kirjasi järjestelmään työpäivänsä alkaneeksi kello 3.47. ## Misi-Kemijärvi-rataosuuden päällysrakenteen vaihtourakan suunnitteluperusteissa 13 oli esitetty vaatimuksena muun muassa tas"
+        },
+        {
+          "surface": "Misi",
+          "char_start": 76541,
+          "char_end": 76545,
+          "heading": "3.2 Viranomaisten toiminnan analysointi",
+          "page": 57,
+          "evidence": "vallisuus- ja tekniset vaatimukset sekä ovatko tasoristeykset määräyksien ja ohjeiden mukaisia. Riskien arviointi koski Misi-Kemijärvi-rataosuuden päällysrakenneurakassa 11 tasoristeystä ja oli edellytys rakentamis- ja käyttöluvan myöntämiselle"
+        }
+      ]
+    },
+    {
+      "name": "Kemijärvi",
+      "surfaces": [
+        "Kemijärvellä",
+        "Kemijärven",
+        "Kemijärveä",
+        "Kemijärvi",
+        "Kemijärveltä"
+      ],
+      "category": "station",
+      "relation": "section_endpoint",
+      "relation_detail": "section endpoint",
+      "confidence": 1.0,
+      "mentions": [
+        {
+          "surface": "Kemijärvellä",
+          "char_start": 124,
+          "char_end": 136,
+          "heading": "1.1.1 Tapahtuma-aika ja paikka",
+          "page": 5,
+          "evidence": ".1.1 Tapahtuma-aika ja paikka Onnettomuus tapahtui keskiviikkona 12.12.2018 kello 4.49 Kuusivaarantien tasoristeyksessä Kemijärvellä Rovaniemen ja Kemijärven välisellä rataosalla numero 542, ratakilometrillä 1038+856. Onnettomuuspaikka sijaitsee 18 kil"
+        },
+        {
+          "surface": "Kemijärven",
+          "char_start": 151,
+          "char_end": 161,
+          "heading": "1.1.1 Tapahtuma-aika ja paikka",
+          "page": 5,
+          "evidence": "ka Onnettomuus tapahtui keskiviikkona 12.12.2018 kello 4.49 Kuusivaarantien tasoristeyksessä Kemijärvellä Rovaniemen ja Kemijärven välisellä rataosalla numero 542, ratakilometrillä 1038+856. Onnettomuuspaikka sijaitsee 18 kilometriä Kemijärven keskus"
+        },
+        {
+          "surface": "Kemijärven",
+          "char_start": 264,
+          "char_end": 274,
+          "heading": "1.1.1 Tapahtuma-aika ja paikka",
+          "page": 5,
+          "evidence": "men ja Kemijärven välisellä rataosalla numero 542, ratakilometrillä 1038+856. Onnettomuuspaikka sijaitsee 18 kilometriä Kemijärven keskustasta lounaaseen. Kuva 1. Onnettomuus tapahtui Rovaniemen ja Kemijärven välisellä rataosalla Kuusivaarantien taso"
+        },
+        {
+          "surface": "Kemijärven",
+          "char_start": 342,
+          "char_end": 352,
+          "heading": "1.1.1 Tapahtuma-aika ja paikka",
+          "page": 5,
+          "evidence": "Onnettomuuspaikka sijaitsee 18 kilometriä Kemijärven keskustasta lounaaseen. Kuva 1. Onnettomuus tapahtui Rovaniemen ja Kemijärven välisellä rataosalla Kuusivaarantien tasoristeyksessä. (Kuva: OTKES) ## 1.1.2 Tapahtumien kuvaus Tavarajuna T5155 läht"
+        },
+        {
+          "surface": "Kemijärven",
+          "char_start": 488,
+          "char_end": 498,
+          "heading": "1.1.2 Tapahtumien kuvaus",
+          "page": 5,
+          "evidence": "salla Kuusivaarantien tasoristeyksessä. (Kuva: OTKES) ## 1.1.2 Tapahtumien kuvaus Tavarajuna T5155 lähti Kemistä kohti Kemijärven Patokangasta keskiviikkona 12.12.2018 kello 2.24. Junan suunniteltu aikataulun mukainen lähtöaika oli kello 1.25, mutta"
+        },
+        {
+          "surface": "Kemijärven",
+          "char_start": 1252,
+          "char_end": 1262,
+          "heading": "1.1.2 Tapahtumien kuvaus",
+          "page": 6,
+          "evidence": "Pohjois-Suomessa ja veturilla oli paluumatkalla tarkoitus kokeilla viisi vaunua normaalia pidemmän puutavarajunan vetoa Kemijärven Patokankaalta Kemiin. Tästä syystä veturissa oli veturinkuljettajan lisäksi Sr3-veturisarjaan erikoistunut Oulun vetopa"
+        },
+        {
+          "surface": "Kemijärven",
+          "char_start": 1901,
+          "char_end": 1911,
+          "heading": "1.1.2 Tapahtumien kuvaus",
+          "page": 6,
+          "evidence": "ksi vaihtui Rovaniemen vetopalvelupisteessä työskennellyt veturinkuljettaja, jonka tehtävänä oli ajaa juna Rovaniemeltä Kemijärven Patokankaalle ja paluujuna takaisin Rovaniemelle. Juna eteni Rovaniemeltä kohti Kemijärveä aikataulun mukaisella 90 km/"
+        },
+        {
+          "surface": "Kemijärveä",
+          "char_start": 1992,
+          "char_end": 2002,
+          "heading": "1.1.2 Tapahtumien kuvaus",
+          "page": 6,
+          "evidence": "ä oli ajaa juna Rovaniemeltä Kemijärven Patokankaalle ja paluujuna takaisin Rovaniemelle. Juna eteni Rovaniemeltä kohti Kemijärveä aikataulun mukaisella 90 km/h-nopeudella. Ennen Misiä ratakilometrillä 1020+0007 juna joutui hidastamaan raiteen kunnos"
+        },
+        {
+          "surface": "Kemijärveä",
+          "char_start": 2540,
+          "char_end": 2550,
+          "heading": "1.1.2 Tapahtumien kuvaus",
+          "page": 6,
+          "evidence": "aisin 80 km/h:iin, jonka jälkeen juna eteni veturin nopeudensäätöautomatiikan ohjaamana tasaista nopeutta 80 km/h kohti Kemijärveä. Kuljetusliike Lahtelan jätteenkeruuauto lähti Lapecon jätteenkeruukierrokselle kuljetusliikkeen talleilta Kemijärveltä"
+        },
+        {
+          "surface": "Kemijärveltä",
+          "char_start": 2658,
+          "char_end": 2670,
+          "heading": "1.1.2 Tapahtumien kuvaus",
+          "page": 6,
+          "evidence": "i Kemijärveä. Kuljetusliike Lahtelan jätteenkeruuauto lähti Lapecon jätteenkeruukierrokselle kuljetusliikkeen talleilta Kemijärveltä kello 3.53. Auto oli jäänyt edellisenä päivänä tankkaamatta, joten kuljettaja ajoi ensin talleilta läheiselle Napapiiri"
+        },
+        {
+          "surface": "Kemijärveltä",
+          "char_start": 2876,
+          "char_end": 2888,
+          "heading": "1.1.2 Tapahtumien kuvaus",
+          "page": 6,
+          "evidence": "sin talleilta läheiselle Napapiirin Kuljetuksen tankkausasemalle. Tankattuaan auton kuljettaja lähti kello 4.00 ajamaan Kemijärveltä länteen Rovaniementietä kohti ensimmäisiä keruupisteitä. Keruukierroksen ensimmäiset kolme kohdetta sijaitsivat Hanhiko"
+        },
+        {
+          "surface": "Kemijärvi",
+          "char_start": 30448,
+          "char_end": 30457,
+          "heading": "2.1.2 Rata",
+          "page": 26,
+          "evidence": "moin auton lastina ollutta yhdyskuntajätettä levisi pieni määrä onnettomuuspaikalle. ## 2.1.2 Rata Rataosuus Rovaniemi-Kemijärvi on yksiraiteinen. Onnettomuusrataosuudella raidekilometriltä 1037+100 Kemijärven suuntaan raiteiston rataluokka on B1."
+        },
+        {
+          "surface": "Kemijärven",
+          "char_start": 30528,
+          "char_end": 30538,
+          "heading": "2.1.2 Rata",
+          "page": 26,
+          "evidence": "lle. ## 2.1.2 Rata Rataosuus Rovaniemi-Kemijärvi on yksiraiteinen. Onnettomuusrataosuudella raidekilometriltä 1037+100 Kemijärven suuntaan raiteiston rataluokka on B1. Raiteen kiskotus on 60E1kiskoa. Radan tukikerros on raidesepeliä ja ratapölkyt ov"
+        },
+        {
+          "surface": "Kemijärvi",
+          "char_start": 31128,
+          "char_end": 31137,
+          "heading": "2.1.2 Rata",
+          "page": 26,
+          "evidence": "nto, tarkennuksena geometriavirheet. Rataosuus Rovaniemeltä Kemijärvelle oli sähköistetty vuonna 2014. Vuonna 2018 Misi-Kemijärvi-välille ratakilometreille 1020+868-1055+931uusittiin radan päällysrakenne 5 . Liikenneviraston tilaamassa urakassa urak"
+        },
+        {
+          "surface": "Kemijärven",
+          "char_start": 32078,
+          "char_end": 32088,
+          "heading": "2.1.5 Tasoristeys ja tie",
+          "page": 27,
+          "evidence": "teyksessä mittausten mukaan 4 cm. ## 2.1.5 Tasoristeys ja tie Kuusivaarantien varoituslaitteeton tasoristeys sijaitsee Kemijärven kaupungissa ratakilometrillä 1038+0856. Tasoristeys oli aikaisemmalta nimeltään Palojärvi, mutta sen nimi muutettiin ta"
+        },
+        {
+          "surface": "Kemijärvi",
+          "char_start": 35514,
+          "char_end": 35523,
+          "heading": "2.1.5 Tasoristeys ja tie",
+          "page": 28,
+          "evidence": "pohjoisesta) oikealle junan tulosuuntaan (länteen) 8 metrin päässä kiskosta, kuvattu 12.12.2018 (KUVA: OTKES) Rovaniemi-Kemijärvi-rataosan sähköistyksen yhteydessä vuonna 2014 tasoristeyksiin ei tehty muutostöitä. Vuonna 2018 toteutetun Misi-Kemijär"
+        },
+        {
+          "surface": "Kemijärvi",
+          "char_start": 35636,
+          "char_end": 35645,
+          "heading": "2.1.5 Tasoristeys ja tie",
+          "page": 28,
+          "evidence": "mijärvi-rataosan sähköistyksen yhteydessä vuonna 2014 tasoristeyksiin ei tehty muutostöitä. Vuonna 2018 toteutetun Misi-Kemijärvi-välisen rataosuuden päällysrakenteen vaihdon yhteydessä uusittiin 13 tasoristeyskantta, joista yhtenä Kuusivaarantien t"
+        },
+        {
+          "surface": "Kemijärvi",
+          "char_start": 36569,
+          "char_end": 36578,
+          "heading": "2.1.5 Tasoristeys ja tie",
+          "page": 28,
+          "evidence": "oli informoinut ongelmasta rataosuuden päällysrakenteen vaihdon urakoitsijaa ja Liikennevirastoa syyskuussa 2018. Misi-Kemijärvi-välin tasoristeyksille tehtiin katselmus 10.10.2018. Katselmuksen tekivät urakoitsija ja kohdevalvoja. Katselmuksen aik"
+        },
+        {
+          "surface": "Kemijärvi",
+          "char_start": 38150,
+          "char_end": 38159,
+          "heading": "2.1.5 Tasoristeys ja tie",
+          "page": 29,
+          "evidence": "essa katsonut aiheelliseksi pyytää urakoitsijaa täydentämään tarjousta, vaan hylkäsi sen. Yleisesti tilaaja totesi Misi-Kemijärvi-välin tasoristeyksien kunnostamisen RATOn vaatimusten mukaiseksi edellyttävän tietoimituksia sekä maanlunastuksia, jotk"
+        },
+        {
+          "surface": "Kemijärven",
+          "char_start": 39281,
+          "char_end": 39291,
+          "heading": "2.2.2 Työskentelyolosuhteet",
+          "page": 29,
+          "evidence": "t tulivat tyhjennetyiksi. Käytännössä aikatauluun vaikutti se, että auton tyhjennys oli tehtävä ennen kello 17, jolloin Kemijärven jäteasema sulkee ovensa. Käytäntö oli, että auto tyhjennetään keruun päätteeksi. JHL-Ajonohjaus-järjestelmä antaa kulje"
+        },
+        {
+          "surface": "Kemijärvi",
+          "char_start": 43690,
+          "char_end": 43699,
+          "heading": "2.3.3 Liikenteenohjauksen puhetallenteet",
+          "page": 32,
+          "evidence": "aja. 5.07.16, Kenelle = Sähköradan käyttökeskus Oulu. 5.07.16, Mitä = Koeajokuljettaja pyytää hätämaadoituslupaa Misi-Kemijärvi välille ja käyttökeskus antaa luvan. Kuljettaja varmistaa, että käyttökeskus on tie- toinen onnettomuudesta. Käyttökesk"
+        },
+        {
+          "surface": "Kemijärvi",
+          "char_start": 44795,
+          "char_end": 44804,
+          "heading": "2.3.3 Liikenteenohjauksen puhetallenteet",
+          "page": 32,
+          "evidence": "enoh- jaus Lappi. 5.46.32, Kenelle = IC265 Kuljet- taja. 5.46.32, Mitä = Liikenteenohjaus ilmoittaa IC265:lle (Helsinki-Kemijärvi), että rata on poikki Misi-Kemijärvi välillä ja juna jää Rovaniemelle. Kuljettaja kertoo saaneensa asiasta jo tiedon H"
+        },
+        {
+          "surface": "Kemijärvi",
+          "char_start": 44833,
+          "char_end": 44842,
+          "heading": "2.3.3 Liikenteenohjauksen puhetallenteet",
+          "page": 32,
+          "evidence": "C265 Kuljet- taja. 5.46.32, Mitä = Liikenteenohjaus ilmoittaa IC265:lle (Helsinki-Kemijärvi), että rata on poikki Misi-Kemijärvi välillä ja juna jää Rovaniemelle. Kuljettaja kertoo saaneensa asiasta jo tiedon Helsingistä.. 8.05.30, Kuka = Liikentee"
+        },
+        {
+          "surface": "Kemijärven",
+          "char_start": 45144,
+          "char_end": 45154,
+          "heading": "2.3.3 Liikenteenohjauksen puhetallenteet",
+          "page": 32,
+          "evidence": "itä = Liikenteenohjaus soittaa ja kysyy onnettomuuspaikalla olevaa palomesta- ria, pelastuslaitos antaa paikalla olevan Kemijärven P31 yhteystiedot.. 8.07.19, Kuka = Liikenteenoh- jaus Lappi. 8.07.19, Kenelle = Kemijärven P31. 8.07.19, Mitä = Liikent"
+        },
+        {
+          "surface": "Kemijärven",
+          "char_start": 45235,
+          "char_end": 45245,
+          "heading": "2.3.3 Liikenteenohjauksen puhetallenteet",
+          "page": 32,
+          "evidence": "laitos antaa paikalla olevan Kemijärven P31 yhteystiedot.. 8.07.19, Kuka = Liikenteenoh- jaus Lappi. 8.07.19, Kenelle = Kemijärven P31. 8.07.19, Mitä = Liikenteenohjaus tiedustelee tilannetta onnettomuuspaikalla. P31 luulee, että puhelu on mediasta,"
+        },
+        {
+          "surface": "Kemijärvi",
+          "char_start": 50301,
+          "char_end": 50310,
+          "heading": "Misi-Kemijärvi-rataosuuden päällysrakenteen vaihtourakan suunnitteluperusteissa 13",
+          "page": 39,
+          "evidence": "päättynyt kello 17.17. Onnettomuuspäivänä kuljettaja kirjasi järjestelmään työpäivänsä alkaneeksi kello 3.47. ## Misi-Kemijärvi-rataosuuden päällysrakenteen vaihtourakan suunnitteluperusteissa 13 oli esitetty vaatimuksena muun muassa tasoristeyste"
+        },
+        {
+          "surface": "Kemijärveä",
+          "char_start": 67479,
+          "char_end": 67489,
+          "heading": "3.1.1 Töiden aloittaminen",
+          "page": 52,
+          "evidence": "suosituksia tasoristeyksien turvallisuuden parantamiseksi. ## 3.1.1 Töiden aloittaminen Juna lähti Rovaniemeltä kohti Kemijärveä kello 3.55. Lähtö tapahtui 29 min aikataulustaan jäljessä, koska lähtö Kemistä oli viivästynyt ylimääräisten vaihtotöid"
+        },
+        {
+          "surface": "Kemijärvellä",
+          "char_start": 67920,
+          "char_end": 67932,
+          "heading": "3.1.1 Töiden aloittaminen",
+          "page": 52,
+          "evidence": "toida uuden veturityypin koeajoa. Kuljetusliike Lahtelan kuljettaja lähti jätteenkeruuautolla kuljetusliikkeen hallilta Kemijärvellä kello 3.53. Kuljettaja aloitti työt normaalista poiketen ajamalla Napapiirin Kuljetuksen tankkausasemalle tankkaamaan a"
+        },
+        {
+          "surface": "Kemijärvi",
+          "char_start": 76546,
+          "char_end": 76555,
+          "heading": "3.2 Viranomaisten toiminnan analysointi",
+          "page": 57,
+          "evidence": "suus- ja tekniset vaatimukset sekä ovatko tasoristeykset määräyksien ja ohjeiden mukaisia. Riskien arviointi koski Misi-Kemijärvi-rataosuuden päällysrakenneurakassa 11 tasoristeystä ja oli edellytys rakentamis- ja käyttöluvan myöntämiselle. Liikente"
+        }
+      ]
+    },
+    {
+      "name": "Kemi",
+      "surfaces": [
+        "Kemistä",
+        "Kemissä",
+        "Kemiin"
+      ],
+      "category": "station",
+      "relation": "route_point",
+      "relation_detail": "departure station",
+      "confidence": 1.0,
+      "mentions": [
+        {
+          "surface": "Kemistä",
+          "char_start": 474,
+          "char_end": 481,
+          "heading": "1.1.2 Tapahtumien kuvaus",
+          "page": 5,
+          "evidence": "älisellä rataosalla Kuusivaarantien tasoristeyksessä. (Kuva: OTKES) ## 1.1.2 Tapahtumien kuvaus Tavarajuna T5155 lähti Kemistä kohti Kemijärven Patokangasta keskiviikkona 12.12.2018 kello 2.24. Junan suunniteltu aikataulun mukainen lähtöaika oli"
+        },
+        {
+          "surface": "Kemissä",
+          "char_start": 639,
+          "char_end": 646,
+          "heading": "1.1.2 Tapahtumien kuvaus",
+          "page": 5,
+          "evidence": "ikkona 12.12.2018 kello 2.24. Junan suunniteltu aikataulun mukainen lähtöaika oli kello 1.25, mutta junan muodostaminen Kemissä viivästyi ja se lähti aikataulustaan 59 minuuttia myöhässä. Juna koostui Sr3-sähköveturista ja 22 tyhjästä Snps-puutava"
+        },
+        {
+          "surface": "Kemiin",
+          "char_start": 1277,
+          "char_end": 1283,
+          "heading": "1.1.2 Tapahtumien kuvaus",
+          "page": 6,
+          "evidence": "illa oli paluumatkalla tarkoitus kokeilla viisi vaunua normaalia pidemmän puutavarajunan vetoa Kemijärven Patokankaalta Kemiin. Tästä syystä veturissa oli veturinkuljettajan lisäksi Sr3-veturisarjaan erikoistunut Oulun vetopalvelupisteen koeajoku"
+        },
+        {
+          "surface": "Kemistä",
+          "char_start": 1700,
+          "char_end": 1707,
+          "heading": "1.1.2 Tapahtumien kuvaus",
+          "page": 6,
+          "evidence": "oli ollut mukana kahdella aiemmalla koeajolla, edellisen kerran onnettomuutta edeltävänä päivänä 11.12.2018. Junan ajoi Kemistä Rovaniemelle Kemin vetopalvelupisteen kuljettaja. Rovaniemellä kuljettajaksi vaihtui Rovaniemen vetopalvelupisteessä ty"
+        },
+        {
+          "surface": "Kemistä",
+          "char_start": 67561,
+          "char_end": 67568,
+          "heading": "3.1.1 Töiden aloittaminen",
+          "page": 52,
+          "evidence": "taminen Juna lähti Rovaniemeltä kohti Kemijärveä kello 3.55. Lähtö tapahtui 29 min aikataulustaan jäljessä, koska lähtö Kemistä oli viivästynyt ylimääräisten vaihtotöiden vuoksi. Junassa oli poikkeuksellisesti kaksi kuljettajaa, joista toinen vast"
+        }
+      ]
+    },
+    {
+      "name": "Rovaniemi",
+      "surfaces": [
+        "Rovaniemelle",
+        "Rovaniemeltä",
+        "Rovaniemellä",
+        "Rovaniemen"
+      ],
+      "category": "station",
+      "relation": "route_point",
+      "relation_detail": "intermediate stop",
+      "confidence": 1.0,
+      "mentions": [
+        {
+          "surface": "Rovaniemen",
+          "char_start": 137,
+          "char_end": 147,
+          "heading": "1.1.1 Tapahtuma-aika ja paikka",
+          "page": 5,
+          "evidence": "a-aika ja paikka Onnettomuus tapahtui keskiviikkona 12.12.2018 kello 4.49 Kuusivaarantien tasoristeyksessä Kemijärvellä Rovaniemen ja Kemijärven välisellä rataosalla numero 542, ratakilometrillä 1038+856. Onnettomuuspaikka sijaitsee 18 kilometriä Kem"
+        },
+        {
+          "surface": "Rovaniemen",
+          "char_start": 328,
+          "char_end": 338,
+          "heading": "1.1.1 Tapahtuma-aika ja paikka",
+          "page": 5,
+          "evidence": "llä 1038+856. Onnettomuuspaikka sijaitsee 18 kilometriä Kemijärven keskustasta lounaaseen. Kuva 1. Onnettomuus tapahtui Rovaniemen ja Kemijärven välisellä rataosalla Kuusivaarantien tasoristeyksessä. (Kuva: OTKES) ## 1.1.2 Tapahtumien kuvaus Tavaraj"
+        },
+        {
+          "surface": "Rovaniemelle",
+          "char_start": 895,
+          "char_end": 907,
+          "heading": "1.1.2 Tapahtumien kuvaus",
+          "page": 5,
+          "evidence": "a. Koska junassa oli tehokas veturi ja tyhjiä vaunuja, juna sai matkan aikana kirittyä aikatauluaan kiinni. Juna saapui Rovaniemelle kello 3.49, jolloin se oli 29 minuuttia aikataulustaan jäljessä. Rovaniemeltä juna jatkoi matkaansa kello 3.55. Junassa"
+        },
+        {
+          "surface": "Rovaniemeltä",
+          "char_start": 973,
+          "char_end": 985,
+          "heading": "1.1.2 Tapahtumien kuvaus",
+          "page": 5,
+          "evidence": "kirittyä aikatauluaan kiinni. Juna saapui Rovaniemelle kello 3.49, jolloin se oli 29 minuuttia aikataulustaan jäljessä. Rovaniemeltä juna jatkoi matkaansa kello 3.55. Junassa oli poikkeuksellisesti kaksi veturinkuljettajaa, sillä uutta Sr3-veturisarjaa"
+        },
+        {
+          "surface": "Rovaniemelle",
+          "char_start": 1708,
+          "char_end": 1720,
+          "heading": "1.1.2 Tapahtumien kuvaus",
+          "page": 6,
+          "evidence": "t mukana kahdella aiemmalla koeajolla, edellisen kerran onnettomuutta edeltävänä päivänä 11.12.2018. Junan ajoi Kemistä Rovaniemelle Kemin vetopalvelupisteen kuljettaja. Rovaniemellä kuljettajaksi vaihtui Rovaniemen vetopalvelupisteessä työskennellyt v"
+        },
+        {
+          "surface": "Rovaniemellä",
+          "char_start": 1758,
+          "char_end": 1770,
+          "heading": "1.1.2 Tapahtumien kuvaus",
+          "page": 6,
+          "evidence": "erran onnettomuutta edeltävänä päivänä 11.12.2018. Junan ajoi Kemistä Rovaniemelle Kemin vetopalvelupisteen kuljettaja. Rovaniemellä kuljettajaksi vaihtui Rovaniemen vetopalvelupisteessä työskennellyt veturinkuljettaja, jonka tehtävänä oli ajaa juna Ro"
+        },
+        {
+          "surface": "Rovaniemen",
+          "char_start": 1793,
+          "char_end": 1803,
+          "heading": "1.1.2 Tapahtumien kuvaus",
+          "page": 6,
+          "evidence": "änä 11.12.2018. Junan ajoi Kemistä Rovaniemelle Kemin vetopalvelupisteen kuljettaja. Rovaniemellä kuljettajaksi vaihtui Rovaniemen vetopalvelupisteessä työskennellyt veturinkuljettaja, jonka tehtävänä oli ajaa juna Rovaniemeltä Kemijärven Patokankaal"
+        },
+        {
+          "surface": "Rovaniemeltä",
+          "char_start": 1888,
+          "char_end": 1900,
+          "heading": "1.1.2 Tapahtumien kuvaus",
+          "page": 6,
+          "evidence": "lä kuljettajaksi vaihtui Rovaniemen vetopalvelupisteessä työskennellyt veturinkuljettaja, jonka tehtävänä oli ajaa juna Rovaniemeltä Kemijärven Patokankaalle ja paluujuna takaisin Rovaniemelle. Juna eteni Rovaniemeltä kohti Kemijärveä aikataulun mukais"
+        },
+        {
+          "surface": "Rovaniemelle",
+          "char_start": 1948,
+          "char_end": 1960,
+          "heading": "1.1.2 Tapahtumien kuvaus",
+          "page": 6,
+          "evidence": "skennellyt veturinkuljettaja, jonka tehtävänä oli ajaa juna Rovaniemeltä Kemijärven Patokankaalle ja paluujuna takaisin Rovaniemelle. Juna eteni Rovaniemeltä kohti Kemijärveä aikataulun mukaisella 90 km/h-nopeudella. Ennen Misiä ratakilometrillä 1020+0"
+        },
+        {
+          "surface": "Rovaniemeltä",
+          "char_start": 1973,
+          "char_end": 1985,
+          "heading": "1.1.2 Tapahtumien kuvaus",
+          "page": 6,
+          "evidence": "aja, jonka tehtävänä oli ajaa juna Rovaniemeltä Kemijärven Patokankaalle ja paluujuna takaisin Rovaniemelle. Juna eteni Rovaniemeltä kohti Kemijärveä aikataulun mukaisella 90 km/h-nopeudella. Ennen Misiä ratakilometrillä 1020+0007 juna joutui hidastama"
+        },
+        {
+          "surface": "Rovaniemelle",
+          "char_start": 14224,
+          "char_end": 14236,
+          "heading": "1.3.5 Raivaustoiminta",
+          "page": 15,
+          "evidence": "töä ja lähti kotimatkalle Ouluun maanantaina 17.12. aamuyöllä kello 1.00. Veturi kuljetettiin onnettomuuspaikalta ensin Rovaniemelle, jossa kuljetus yöpyi. Sen jälkeen kuljetus jatkoi matkaansa Oulun satamaan. Oulun satamassa veturi nostettiin kiskoill"
+        },
+        {
+          "surface": "Rovaniemi",
+          "char_start": 30438,
+          "char_end": 30447,
+          "heading": "2.1.2 Rata",
+          "page": 26,
+          "evidence": "istöön. Samoin auton lastina ollutta yhdyskuntajätettä levisi pieni määrä onnettomuuspaikalle. ## 2.1.2 Rata Rataosuus Rovaniemi-Kemijärvi on yksiraiteinen. Onnettomuusrataosuudella raidekilometriltä 1037+100 Kemijärven suuntaan raiteiston rataluok"
+        },
+        {
+          "surface": "Rovaniemeltä",
+          "char_start": 31055,
+          "char_end": 31067,
+          "heading": "2.1.2 Rata",
+          "page": 26,
+          "evidence": ".2014 alkaen ennakkoilmoituksella. Nopeusrajoituksen syynä oli raiteen kunto, tarkennuksena geometriavirheet. Rataosuus Rovaniemeltä Kemijärvelle oli sähköistetty vuonna 2014. Vuonna 2018 Misi-Kemijärvi-välille ratakilometreille 1020+868-1055+931uusitt"
+        },
+        {
+          "surface": "Rovaniemi",
+          "char_start": 35504,
+          "char_end": 35513,
+          "heading": "2.1.5 Tasoristeys ja tie",
+          "page": 28,
+          "evidence": "uunnasta (pohjoisesta) oikealle junan tulosuuntaan (länteen) 8 metrin päässä kiskosta, kuvattu 12.12.2018 (KUVA: OTKES) Rovaniemi-Kemijärvi-rataosan sähköistyksen yhteydessä vuonna 2014 tasoristeyksiin ei tehty muutostöitä. Vuonna 2018 toteutetun Mi"
+        },
+        {
+          "surface": "Rovaniemeltä",
+          "char_start": 41682,
+          "char_end": 41694,
+          "heading": "2.3.3 Liikenteenohjauksen puhetallenteet",
+          "page": 31,
+          "evidence": "eiden kellonajat. ## 2.3.3 Liikenteenohjauksen puhetallenteet Liikenteenohjauksen puhetallenteista selvisi junan lähtö Rovaniemeltä, toimet onnettomuustilanteessa ja radan kunnossapidon hälyttäminen onnettomuuspaikalle. Taulukossa on esitetty tapahtum"
+        },
+        {
+          "surface": "Rovaniemellä",
+          "char_start": 42032,
+          "char_end": 42044,
+          "heading": "2.3.3 Liikenteenohjauksen puhetallenteet",
+          "page": 31,
+          "evidence": "allenteet. 3.53.52, Kuka = Liikenteenoh- jaus Lappi. 3.53.52, Kenelle = Junan T5155 kuljettaja. 3.53.52, Mitä = Juna on Rovaniemellä. Liikenteenohjaus kysyy, onko kuljettaja vaihtunut. Kuljettaja ilmoittaa juuri tuleensa veturiin ja siirtyvänsä ajotila"
+        },
+        {
+          "surface": "Rovaniemelle",
+          "char_start": 43342,
+          "char_end": 43354,
+          "heading": "2.3.3 Liikenteenohjauksen puhetallenteet",
+          "page": 32,
+          "evidence": "lueohjaajan mukaan raivauksessa menee pitkään, koska veturi on suistunut. Operaatiokeskus toteaa, että IC265 jää sitten Rovaniemelle. Operaatiokeskus varmistaa paikan olevan Kuusivaarantie, Palojärven tasoristeys ja paikantamis- merkki on 1039. Operaat"
+        },
+        {
+          "surface": "Rovaniemelle",
+          "char_start": 44863,
+          "char_end": 44875,
+          "heading": "2.3.3 Liikenteenohjauksen puhetallenteet",
+          "page": 32,
+          "evidence": "tä = Liikenteenohjaus ilmoittaa IC265:lle (Helsinki-Kemijärvi), että rata on poikki Misi-Kemijärvi välillä ja juna jää Rovaniemelle. Kuljettaja kertoo saaneensa asiasta jo tiedon Helsingistä.. 8.05.30, Kuka = Liikenteenoh- jaus Lappi. 8.05.30, Kenelle"
+        },
+        {
+          "surface": "Rovaniemeltä",
+          "char_start": 67460,
+          "char_end": 67472,
+          "heading": "3.1.1 Töiden aloittaminen",
+          "page": 52,
+          "evidence": "ella antanut useita suosituksia tasoristeyksien turvallisuuden parantamiseksi. ## 3.1.1 Töiden aloittaminen Juna lähti Rovaniemeltä kohti Kemijärveä kello 3.55. Lähtö tapahtui 29 min aikataulustaan jäljessä, koska lähtö Kemistä oli viivästynyt ylimäär"
+        }
+      ]
+    },
+    {
+      "name": "Patokangas",
+      "surfaces": [
+        "Kemijärven Patokangasta",
+        "Kemijärven Patokankaalta",
+        "Kemijärven Patokankaalle",
+        "Patokangasta",
+        "Patokankaalle",
+        "Patokankaalta"
+      ],
+      "category": "freight terminal",
+      "relation": "route_point",
+      "relation_detail": "destination station",
+      "confidence": 0.95,
+      "mentions": [
+        {
+          "surface": "Kemijärven Patokangasta",
+          "char_start": 488,
+          "char_end": 511,
+          "heading": "1.1.2 Tapahtumien kuvaus",
+          "page": 5,
+          "evidence": "salla Kuusivaarantien tasoristeyksessä. (Kuva: OTKES) ## 1.1.2 Tapahtumien kuvaus Tavarajuna T5155 lähti Kemistä kohti Kemijärven Patokangasta keskiviikkona 12.12.2018 kello 2.24. Junan suunniteltu aikataulun mukainen lähtöaika oli kello 1.25, mutta junan muodos"
+        },
+        {
+          "surface": "Patokangasta",
+          "char_start": 499,
+          "char_end": 511,
+          "heading": "1.1.2 Tapahtumien kuvaus",
+          "page": 5,
+          "evidence": "vaarantien tasoristeyksessä. (Kuva: OTKES) ## 1.1.2 Tapahtumien kuvaus Tavarajuna T5155 lähti Kemistä kohti Kemijärven Patokangasta keskiviikkona 12.12.2018 kello 2.24. Junan suunniteltu aikataulun mukainen lähtöaika oli kello 1.25, mutta junan muodos"
+        },
+        {
+          "surface": "Kemijärven Patokankaalta",
+          "char_start": 1252,
+          "char_end": 1276,
+          "heading": "1.1.2 Tapahtumien kuvaus",
+          "page": 6,
+          "evidence": "Pohjois-Suomessa ja veturilla oli paluumatkalla tarkoitus kokeilla viisi vaunua normaalia pidemmän puutavarajunan vetoa Kemijärven Patokankaalta Kemiin. Tästä syystä veturissa oli veturinkuljettajan lisäksi Sr3-veturisarjaan erikoistunut Oulun vetopalvelupisteen k"
+        },
+        {
+          "surface": "Patokankaalta",
+          "char_start": 1263,
+          "char_end": 1276,
+          "heading": "1.1.2 Tapahtumien kuvaus",
+          "page": 6,
+          "evidence": "messa ja veturilla oli paluumatkalla tarkoitus kokeilla viisi vaunua normaalia pidemmän puutavarajunan vetoa Kemijärven Patokankaalta Kemiin. Tästä syystä veturissa oli veturinkuljettajan lisäksi Sr3-veturisarjaan erikoistunut Oulun vetopalvelupisteen k"
+        },
+        {
+          "surface": "Kemijärven Patokankaalle",
+          "char_start": 1901,
+          "char_end": 1925,
+          "heading": "1.1.2 Tapahtumien kuvaus",
+          "page": 6,
+          "evidence": "ksi vaihtui Rovaniemen vetopalvelupisteessä työskennellyt veturinkuljettaja, jonka tehtävänä oli ajaa juna Rovaniemeltä Kemijärven Patokankaalle ja paluujuna takaisin Rovaniemelle. Juna eteni Rovaniemeltä kohti Kemijärveä aikataulun mukaisella 90 km/h-nopeudella."
+        },
+        {
+          "surface": "Patokankaalle",
+          "char_start": 1912,
+          "char_end": 1925,
+          "heading": "1.1.2 Tapahtumien kuvaus",
+          "page": 6,
+          "evidence": "Rovaniemen vetopalvelupisteessä työskennellyt veturinkuljettaja, jonka tehtävänä oli ajaa juna Rovaniemeltä Kemijärven Patokankaalle ja paluujuna takaisin Rovaniemelle. Juna eteni Rovaniemeltä kohti Kemijärveä aikataulun mukaisella 90 km/h-nopeudella."
+        }
+      ]
+    },
+    {
+      "name": "1020+0007",
+      "surfaces": [
+        "1020+0007"
+      ],
+      "category": "kilometre post",
+      "relation": "route_point",
+      "relation_detail": "speed restriction location passed by train",
+      "confidence": 0.9,
+      "mentions": [
+        {
+          "surface": "1020+0007",
+          "char_start": 2074,
+          "char_end": 2083,
+          "heading": "1.1.2 Tapahtumien kuvaus",
+          "page": 6,
+          "evidence": "emelle. Juna eteni Rovaniemeltä kohti Kemijärveä aikataulun mukaisella 90 km/h-nopeudella. Ennen Misiä ratakilometrillä 1020+0007 juna joutui hidastamaan raiteen kunnosta johtuvan tilapäisen nopeusrajoituksen sallimaan nopeuteen 80 km/h ja edelleen"
+        }
+      ]
+    },
+    {
+      "name": "1020+0847",
+      "surfaces": [
+        "1020+0847"
+      ],
+      "category": "kilometre post",
+      "relation": "route_point",
+      "relation_detail": "speed restriction location passed by train",
+      "confidence": 0.9,
+      "mentions": [
+        {
+          "surface": "1020+0847",
+          "char_start": 2220,
+          "char_end": 2229,
+          "heading": "1.1.2 Tapahtumien kuvaus",
+          "page": 6,
+          "evidence": "stamaan raiteen kunnosta johtuvan tilapäisen nopeusrajoituksen sallimaan nopeuteen 80 km/h ja edelleen ratakilometrillä 1020+0847 nopeuteen 50 km/h. Misin liikennepaikan juna ohitti kello 4.34, ollen 27 minuuttia aikataulustaan jäljessä. Misin jälke"
+        }
+      ]
+    },
+    {
+      "name": "1021+0783",
+      "surfaces": [
+        "1021+0783"
+      ],
+      "category": "kilometre post",
+      "relation": "route_point",
+      "relation_detail": "speed restriction end location passed by train",
+      "confidence": 0.9,
+      "mentions": [
+        {
+          "surface": "1021+0783",
+          "char_start": 2369,
+          "char_end": 2378,
+          "heading": "1.1.2 Tapahtumien kuvaus",
+          "page": 6,
+          "evidence": "Misin liikennepaikan juna ohitti kello 4.34, ollen 27 minuuttia aikataulustaan jäljessä. Misin jälkeen ratakilometrillä 1021+0783 radan tilapäinen nopeusrajoitus nousi takaisin 80 km/h:iin, jonka jälkeen juna eteni veturin nopeudensäätöautomatiikan"
+        }
+      ]
+    }
+  ]
+}

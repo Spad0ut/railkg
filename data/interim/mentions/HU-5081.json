@@ -1,0 +1,1297 @@
+{
+  "doc_id": "HU-5081",
+  "model_version": "gemini-3.7-flash",
+  "entities": [
+    {
+      "name": "Tószeg",
+      "surfaces": [
+        "Tószeg",
+        "Tószeg állomás",
+        "Tószeg állomáshoz",
+        "állomás"
+      ],
+      "category": "station",
+      "relation": "site",
+      "relation_detail": "accident station",
+      "confidence": 1.0,
+      "mentions": [
+        {
+          "surface": "Tószeg",
+          "char_start": 2171,
+          "char_end": 2177,
+          "heading": "AZ ESET ÖSSZEFOGLALÁSA",
+          "page": 4,
+          "evidence": "Az eset jellege, 1 = Baleset vasúti átjáróban. Az eset időpontja, 1 = 2016. május 5.16 óra 45 perc. Az eset helye, 1 = Tószeg (Szolnok - Tószeg). Vasúti rendszer típusa, 1 = Országos. Mozgás típusa, 1 = Regionális személyszállító vonat. Az eset"
+        },
+        {
+          "surface": "Tószeg",
+          "char_start": 2189,
+          "char_end": 2195,
+          "heading": "AZ ESET ÖSSZEFOGLALÁSA",
+          "page": 4,
+          "evidence": "1 = Baleset vasúti átjáróban. Az eset időpontja, 1 = 2016. május 5.16 óra 45 perc. Az eset helye, 1 = Tószeg (Szolnok - Tószeg). Vasúti rendszer típusa, 1 = Országos. Mozgás típusa, 1 = Regionális személyszállító vonat. Az eset kapcsán elhunytak"
+        },
+        {
+          "surface": "Tószeg",
+          "char_start": 2601,
+          "char_end": 2607,
+          "heading": "1.1 Az esemény lefolyása",
+          "page": 7,
+          "evidence": "rtó állam, 1 = Magyarország ## 1.1 Az esemény lefolyása 2016. május 5-én 16 óra 45 perckor a 3723 sz. vonat Tószeg állomás felé közeledett, a menetrendben előírt sebességgel. Tószeg település Kölcsey utcáját átszelő vasúti - közú"
+        },
+        {
+          "surface": "Tószeg állomás",
+          "char_start": 2601,
+          "char_end": 2616,
+          "heading": "1.1 Az esemény lefolyása",
+          "page": 7,
+          "evidence": "rtó állam, 1 = Magyarország ## 1.1 Az esemény lefolyása 2016. május 5-én 16 óra 45 perckor a 3723 sz. vonat Tószeg állomás felé közeledett, a menetrendben előírt sebességgel. Tószeg település Kölcsey utcáját átszelő vasúti - közúti keres"
+        },
+        {
+          "surface": "állomás",
+          "char_start": 2609,
+          "char_end": 2616,
+          "heading": "1.1 Az esemény lefolyása",
+          "page": 7,
+          "evidence": "m, 1 = Magyarország ## 1.1 Az esemény lefolyása 2016. május 5-én 16 óra 45 perckor a 3723 sz. vonat Tószeg állomás felé közeledett, a menetrendben előírt sebességgel. Tószeg település Kölcsey utcáját átszelő vasúti - közúti keres"
+        },
+        {
+          "surface": "Tószeg",
+          "char_start": 2670,
+          "char_end": 2676,
+          "heading": "1.1 Az esemény lefolyása",
+          "page": 7,
+          "evidence": "5-én 16 óra 45 perckor a 3723 sz. vonat Tószeg állomás felé közeledett, a menetrendben előírt sebességgel. Tószeg település Kölcsey utcáját átszelő vasúti - közúti kereszteződés előtt a vontatójármű vezetője hosszasan 'Figye"
+        },
+        {
+          "surface": "állomás",
+          "char_start": 2872,
+          "char_end": 2879,
+          "heading": "1.1 Az esemény lefolyása",
+          "page": 7,
+          "evidence": "a vontatójármű vezetője hosszasan 'Figyelj!'-jelzést adott, majd körülbelül 60 km/h sebességgel érkezett az állomás 103+22 sz. szelvényben álló bejárati jelzőjéhez. A bejárati jelzőt meghaladva, a 103+81 sz. szelvényben lévő"
+        },
+        {
+          "surface": "Tószeg",
+          "char_start": 4253,
+          "char_end": 4259,
+          "heading": "1.8.1 Az útátjáró kialakítása",
+          "page": 9,
+          "evidence": "Sínek:. 60 km/h, 1 = Megengedett sebesség:. Megengedett 210 kN, 1 = tengelyterhelés: ## 1.8.1 Az útátjáró kialakítása Tószeg állomás 103+81 sz. szelvényben fekvő, műszaki biztosítás nélküli útátjárója az állomás kezdőpont felőli végén talá"
+        },
+        {
+          "surface": "Tószeg állomás",
+          "char_start": 4253,
+          "char_end": 4267,
+          "heading": "1.8.1 Az útátjáró kialakítása",
+          "page": 9,
+          "evidence": "Sínek:. 60 km/h, 1 = Megengedett sebesség:. Megengedett 210 kN, 1 = tengelyterhelés: ## 1.8.1 Az útátjáró kialakítása Tószeg állomás 103+81 sz. szelvényben fekvő, műszaki biztosítás nélküli útátjárója az állomás kezdőpont felőli végén található."
+        },
+        {
+          "surface": "állomás",
+          "char_start": 4260,
+          "char_end": 4267,
+          "heading": "1.8.1 Az útátjáró kialakítása",
+          "page": 9,
+          "evidence": ". 60 km/h, 1 = Megengedett sebesség:. Megengedett 210 kN, 1 = tengelyterhelés: ## 1.8.1 Az útátjáró kialakítása Tószeg állomás 103+81 sz. szelvényben fekvő, műszaki biztosítás nélküli útátjárója az állomás kezdőpont felőli végén található."
+        },
+        {
+          "surface": "állomás",
+          "char_start": 4340,
+          "char_end": 4347,
+          "heading": "1.8.1 Az útátjáró kialakítása",
+          "page": 9,
+          "evidence": "## 1.8.1 Az útátjáró kialakítása Tószeg állomás 103+81 sz. szelvényben fekvő, műszaki biztosítás nélküli útátjárója az állomás kezdőpont felőli végén található. Ezen a ponton keresztezi 83 fokos szögben a 4 méter szélességű, aszfal"
+        },
+        {
+          "surface": "állomás",
+          "char_start": 6493,
+          "char_end": 6500,
+          "heading": "1.8.4 A szomszédos útátjárók vizsgálata",
+          "page": 11,
+          "evidence": "a Parkoló téri, műszaki biztosítás nélküli útátjárók, melyek beláthatóságai szintén megvizsgálásra kerültek. Az állomás közvetlen közelében, a 100 sz. szelvényben lévő útátjáró esetében a rálátás a vasúti pályára szintén nem volt biztosíto"
+        },
+        {
+          "surface": "Tószeg",
+          "char_start": 8550,
+          "char_end": 8556,
+          "heading": "1.8.7 Az útátjáró felülvizsgálata",
+          "page": 12,
+          "evidence": "ain kívül részt vettek a Jász - Nagykun Szolnok Megyei Rendőr-főkapitányság, a Szolnoki Rendőrkapitányság, a MÁV Zrt., Tószeg Község Önkormányzata, valamint a Közlekedésbiztonsági Szervezet által delegált szakértők is. A felülvizsgálat során meg"
+        },
+        {
+          "surface": "Tószeg",
+          "char_start": 9059,
+          "char_end": 9065,
+          "heading": "1.8.9 Az állomási jelzőberendezések állapota",
+          "page": 13,
+          "evidence": "fel. ## 1.8.9 Az állomási jelzőberendezések állapota A baleset helyszíni vizsgálata során megállapítást nyert, hogy a Tószeg állomás kezdőpont felőli végén lévő bejárati jelző alak előjelzőjét működtető vonóvezetékek hiányoznak. Az előjelző em"
+        },
+        {
+          "surface": "Tószeg állomás",
+          "char_start": 9059,
+          "char_end": 9074,
+          "heading": "1.8.9 Az állomási jelzőberendezések állapota",
+          "page": 13,
+          "evidence": "fel. ## 1.8.9 Az állomási jelzőberendezések állapota A baleset helyszíni vizsgálata során megállapítást nyert, hogy a Tószeg állomás kezdőpont felőli végén lévő bejárati jelző alak előjelzőjét működtető vonóvezetékek hiányoznak. Az előjelző emiatt nem"
+        },
+        {
+          "surface": "állomás",
+          "char_start": 9067,
+          "char_end": 9074,
+          "heading": "1.8.9 Az állomási jelzőberendezések állapota",
+          "page": 13,
+          "evidence": "# 1.8.9 Az állomási jelzőberendezések állapota A baleset helyszíni vizsgálata során megállapítást nyert, hogy a Tószeg állomás kezdőpont felőli végén lévő bejárati jelző alak előjelzőjét működtető vonóvezetékek hiányoznak. Az előjelző emiatt nem"
+        },
+        {
+          "surface": "Tószeg",
+          "char_start": 11202,
+          "char_end": 11208,
+          "heading": "1.16.5 Tószeg állomás Állomási Végrehajtási Utasítása",
+          "page": 17,
+          "evidence": "yik irányból sem közeledik, és a (2) bekezdésben meghatározott folyamatos áthaladásra lehetőség van. ## 1.16.5 Tószeg állomás Állomási Végrehajtási Utasítása 'Az állomást mindkét irányból előjelzővel rendelkező , nem biztosított alak bej"
+        },
+        {
+          "surface": "Tószeg állomás",
+          "char_start": 11202,
+          "char_end": 11216,
+          "heading": "1.16.5 Tószeg állomás Állomási Végrehajtási Utasítása",
+          "page": 17,
+          "evidence": "yik irányból sem közeledik, és a (2) bekezdésben meghatározott folyamatos áthaladásra lehetőség van. ## 1.16.5 Tószeg állomás Állomási Végrehajtási Utasítása 'Az állomást mindkét irányból előjelzővel rendelkező , nem biztosított alak bejárati je"
+        },
+        {
+          "surface": "állomás",
+          "char_start": 11209,
+          "char_end": 11216,
+          "heading": "1.16.5 Tószeg állomás Állomási Végrehajtási Utasítása",
+          "page": 17,
+          "evidence": "nyból sem közeledik, és a (2) bekezdésben meghatározott folyamatos áthaladásra lehetőség van. ## 1.16.5 Tószeg állomás Állomási Végrehajtási Utasítása 'Az állomást mindkét irányból előjelzővel rendelkező , nem biztosított alak bejárati je"
+        },
+        {
+          "surface": "állomás",
+          "char_start": 11419,
+          "char_end": 11426,
+          "heading": "1.16.5 Tószeg állomás Állomási Végrehajtási Utasítása",
+          "page": 17,
+          "evidence": "ző , nem biztosított alak bejárati jelző fedezi. Az előjelzők előtt 1-1 db sávos távolságjelző tábla van elhelyezve. Az állomás Tiszakécske felőli végén fedezőjelzővel fedezett fénysorompó (SR1), az állomás Szolnok felőli végén pedig sorompó nélkü"
+        },
+        {
+          "surface": "állomás",
+          "char_start": 11498,
+          "char_end": 11505,
+          "heading": "1.16.5 Tószeg állomás Állomási Végrehajtási Utasítása",
+          "page": 17,
+          "evidence": "s távolságjelző tábla van elhelyezve. Az állomás Tiszakécske felőli végén fedezőjelzővel fedezett fénysorompó (SR1), az állomás Szolnok felőli végén pedig sorompó nélküli útátjáró van.' ## 2.1.2 Az esemény lefolyása A balesetet közvetlenül megelő"
+        },
+        {
+          "surface": "Tószeg",
+          "char_start": 11861,
+          "char_end": 11867,
+          "heading": "2.1.2 Az esemény lefolyása",
+          "page": 18,
+          "evidence": "A Szolnok -Lakitelek között közlekedő 37123 sz. vonat menetrend szerint közlekedett. A mozdonyvezető elmondása szerint Tószeg állomáshoz közeledve a 100 sz. szelvényben lévő útátjáró előtt figyelmeztető hangjelzést adott, és ezt követő"
+        },
+        {
+          "surface": "Tószeg állomáshoz",
+          "char_start": 11861,
+          "char_end": 11878,
+          "heading": "2.1.2 Az esemény lefolyása",
+          "page": 18,
+          "evidence": "A Szolnok -Lakitelek között közlekedő 37123 sz. vonat menetrend szerint közlekedett. A mozdonyvezető elmondása szerint Tószeg állomáshoz közeledve a 100 sz. szelvényben lévő útátjáró előtt figyelmeztető hangjelzést adott, és ezt követően kezdte a"
+        },
+        {
+          "surface": "Tószeg",
+          "char_start": 14303,
+          "char_end": 14309,
+          "heading": "2.3 Egyéb észrevételek",
+          "page": 19,
+          "evidence": "a baleset bekövetkezésének elkerülését a vasúti jármű részéről ekkor már lehetetlenné teszi. ## 2.3 Egyéb észrevételek Tószeg állomás mindkét végén lévő bejárati jelzőjére előjelzést adó 'Aej' és 'Bej' jelű előjelzők több mint tíz éve hasz"
+        },
+        {
+          "surface": "Tószeg állomás",
+          "char_start": 14303,
+          "char_end": 14317,
+          "heading": "2.3 Egyéb észrevételek",
+          "page": 19,
+          "evidence": "a baleset bekövetkezésének elkerülését a vasúti jármű részéről ekkor már lehetetlenné teszi. ## 2.3 Egyéb észrevételek Tószeg állomás mindkét végén lévő bejárati jelzőjére előjelzést adó 'Aej' és 'Bej' jelű előjelzők több mint tíz éve használhatat"
+        },
+        {
+          "surface": "állomás",
+          "char_start": 14310,
+          "char_end": 14317,
+          "heading": "2.3 Egyéb észrevételek",
+          "page": 19,
+          "evidence": "et bekövetkezésének elkerülését a vasúti jármű részéről ekkor már lehetetlenné teszi. ## 2.3 Egyéb észrevételek Tószeg állomás mindkét végén lévő bejárati jelzőjére előjelzést adó 'Aej' és 'Bej' jelű előjelzők több mint tíz éve használhatat"
+        },
+        {
+          "surface": "Tószeg",
+          "char_start": 15131,
+          "char_end": 15137,
+          "heading": "2.3 Egyéb észrevételek",
+          "page": 19,
+          "evidence": "kor is. A véletlenszerűen kiválasztott 7 db vonat esetében a 94 sz. szelvényben véget érő 40 km/h sebességkorlátozástól Tószeg állomás bejárati jelzőjéig a mozdonyfedélzeti berendezések 6 db vonatnál a sebesség folyamatos növelését rögzítették, é"
+        },
+        {
+          "surface": "Tószeg állomás",
+          "char_start": 15131,
+          "char_end": 15145,
+          "heading": "2.3 Egyéb észrevételek",
+          "page": 19,
+          "evidence": "kor is. A véletlenszerűen kiválasztott 7 db vonat esetében a 94 sz. szelvényben véget érő 40 km/h sebességkorlátozástól Tószeg állomás bejárati jelzőjéig a mozdonyfedélzeti berendezések 6 db vonatnál a sebesség folyamatos növelését rögzítették, és csak e"
+        },
+        {
+          "surface": "állomás",
+          "char_start": 15138,
+          "char_end": 15145,
+          "heading": "2.3 Egyéb észrevételek",
+          "page": 19,
+          "evidence": "A véletlenszerűen kiválasztott 7 db vonat esetében a 94 sz. szelvényben véget érő 40 km/h sebességkorlátozástól Tószeg állomás bejárati jelzőjéig a mozdonyfedélzeti berendezések 6 db vonatnál a sebesség folyamatos növelését rögzítették, és csak e"
+        },
+        {
+          "surface": "állomás",
+          "char_start": 15456,
+          "char_end": 15463,
+          "heading": "2.3 Egyéb észrevételek",
+          "page": 19,
+          "evidence": "megközelítése. Ezek alapján kijelenthető, hogy a vonatok mozdonyvezetői 'megszokás alapján' közelítik meg az állomás bejárati jelzőjét, biztosra véve azt, hogy a vonat odaérkezésekor a főjelző továbbhaladást engedélyező jelzést f"
+        },
+        {
+          "surface": "Tószeg",
+          "char_start": 15808,
+          "char_end": 15814,
+          "heading": "3.3 Az eset bekövetkezésével összefüggésbe nem hozható, kockázatnövelő tényezők",
+          "page": 20,
+          "evidence": "tatlan előjelzők vonatkozásában is. ## 3.3 Az eset bekövetkezésével összefüggésbe nem hozható, kockázatnövelő tényezők Tószeg állomás kezdőponti végén a 102+22 sz. szelvényben található 'A' jelű bejárati jelzőre a rálátás az Orszá"
+        },
+        {
+          "surface": "Tószeg állomás",
+          "char_start": 15808,
+          "char_end": 15823,
+          "heading": "3.3 Az eset bekövetkezésével összefüggésbe nem hozható, kockázatnövelő tényezők",
+          "page": 20,
+          "evidence": "tatlan előjelzők vonatkozásában is. ## 3.3 Az eset bekövetkezésével összefüggésbe nem hozható, kockázatnövelő tényezők Tószeg állomás kezdőponti végén a 102+22 sz. szelvényben található 'A' jelű bejárati jelzőre a rálátás az Országos Vasú"
+        },
+        {
+          "surface": "állomás",
+          "char_start": 15816,
+          "char_end": 15823,
+          "heading": "3.3 Az eset bekövetkezésével összefüggésbe nem hozható, kockázatnövelő tényezők",
+          "page": 20,
+          "evidence": "lőjelzők vonatkozásában is. ## 3.3 Az eset bekövetkezésével összefüggésbe nem hozható, kockázatnövelő tényezők Tószeg állomás kezdőponti végén a 102+22 sz. szelvényben található 'A' jelű bejárati jelzőre a rálátás az Országos Vasú"
+        },
+        {
+          "surface": "állomás",
+          "char_start": 15998,
+          "char_end": 16005,
+          "heading": "3.3 Az eset bekövetkezésével összefüggésbe nem hozható, kockázatnövelő tényezők",
+          "page": 20,
+          "evidence": "ható 'A' jelű bejárati jelzőre a rálátás az Országos Vasúti Szabályzatban előírt módon nem biztosított. Az állomás mindkét végén lévő bejárati jelzők előjelzői több mint tíz éve használhatatlanok. Az esemény közvetlen közelében ta"
+        },
+        {
+          "surface": "Tószeg",
+          "char_start": 17108,
+          "char_end": 17114,
+          "heading": "5. Megtett intézkedések",
+          "page": 21,
+          "evidence": "a pályasebesség 40 km/h sebességre történő csökkentésére, valamint a növényzet folyamatos irtására kötelezte. -  Tószeg Község Önkormányzatát a vasúti átjáróra utaló közúti jelzőtáblák folyamatosan felismerhető, jó állapotban való"
+        }
+      ]
+    },
+    {
+      "name": "Tószeg",
+      "surfaces": [
+        "Tószeg",
+        "Tószeg település",
+        "Tószeg Község"
+      ],
+      "category": "settlement",
+      "relation": "site",
+      "relation_detail": "accident municipality",
+      "confidence": 1.0,
+      "mentions": [
+        {
+          "surface": "Tószeg",
+          "char_start": 2171,
+          "char_end": 2177,
+          "heading": "AZ ESET ÖSSZEFOGLALÁSA",
+          "page": 4,
+          "evidence": "Az eset jellege, 1 = Baleset vasúti átjáróban. Az eset időpontja, 1 = 2016. május 5.16 óra 45 perc. Az eset helye, 1 = Tószeg (Szolnok - Tószeg). Vasúti rendszer típusa, 1 = Országos. Mozgás típusa, 1 = Regionális személyszállító vonat. Az eset"
+        },
+        {
+          "surface": "Tószeg",
+          "char_start": 2189,
+          "char_end": 2195,
+          "heading": "AZ ESET ÖSSZEFOGLALÁSA",
+          "page": 4,
+          "evidence": "1 = Baleset vasúti átjáróban. Az eset időpontja, 1 = 2016. május 5.16 óra 45 perc. Az eset helye, 1 = Tószeg (Szolnok - Tószeg). Vasúti rendszer típusa, 1 = Országos. Mozgás típusa, 1 = Regionális személyszállító vonat. Az eset kapcsán elhunytak"
+        },
+        {
+          "surface": "Tószeg",
+          "char_start": 2601,
+          "char_end": 2607,
+          "heading": "1.1 Az esemény lefolyása",
+          "page": 7,
+          "evidence": "rtó állam, 1 = Magyarország ## 1.1 Az esemény lefolyása 2016. május 5-én 16 óra 45 perckor a 3723 sz. vonat Tószeg állomás felé közeledett, a menetrendben előírt sebességgel. Tószeg település Kölcsey utcáját átszelő vasúti - közú"
+        },
+        {
+          "surface": "Tószeg",
+          "char_start": 2670,
+          "char_end": 2676,
+          "heading": "1.1 Az esemény lefolyása",
+          "page": 7,
+          "evidence": "5-én 16 óra 45 perckor a 3723 sz. vonat Tószeg állomás felé közeledett, a menetrendben előírt sebességgel. Tószeg település Kölcsey utcáját átszelő vasúti - közúti kereszteződés előtt a vontatójármű vezetője hosszasan 'Figye"
+        },
+        {
+          "surface": "Tószeg település",
+          "char_start": 2670,
+          "char_end": 2686,
+          "heading": "1.1 Az esemény lefolyása",
+          "page": 7,
+          "evidence": "5-én 16 óra 45 perckor a 3723 sz. vonat Tószeg állomás felé közeledett, a menetrendben előírt sebességgel. Tószeg település Kölcsey utcáját átszelő vasúti - közúti kereszteződés előtt a vontatójármű vezetője hosszasan 'Figyelj!'-jelzé"
+        },
+        {
+          "surface": "Tószeg",
+          "char_start": 4253,
+          "char_end": 4259,
+          "heading": "1.8.1 Az útátjáró kialakítása",
+          "page": 9,
+          "evidence": "Sínek:. 60 km/h, 1 = Megengedett sebesség:. Megengedett 210 kN, 1 = tengelyterhelés: ## 1.8.1 Az útátjáró kialakítása Tószeg állomás 103+81 sz. szelvényben fekvő, műszaki biztosítás nélküli útátjárója az állomás kezdőpont felőli végén talá"
+        },
+        {
+          "surface": "Tószeg",
+          "char_start": 8550,
+          "char_end": 8556,
+          "heading": "1.8.7 Az útátjáró felülvizsgálata",
+          "page": 12,
+          "evidence": "ain kívül részt vettek a Jász - Nagykun Szolnok Megyei Rendőr-főkapitányság, a Szolnoki Rendőrkapitányság, a MÁV Zrt., Tószeg Község Önkormányzata, valamint a Közlekedésbiztonsági Szervezet által delegált szakértők is. A felülvizsgálat során meg"
+        },
+        {
+          "surface": "Tószeg Község",
+          "char_start": 8550,
+          "char_end": 8563,
+          "heading": "1.8.7 Az útátjáró felülvizsgálata",
+          "page": 12,
+          "evidence": "ain kívül részt vettek a Jász - Nagykun Szolnok Megyei Rendőr-főkapitányság, a Szolnoki Rendőrkapitányság, a MÁV Zrt., Tószeg Község Önkormányzata, valamint a Közlekedésbiztonsági Szervezet által delegált szakértők is. A felülvizsgálat során megállapít"
+        },
+        {
+          "surface": "Tószeg",
+          "char_start": 9059,
+          "char_end": 9065,
+          "heading": "1.8.9 Az állomási jelzőberendezések állapota",
+          "page": 13,
+          "evidence": "fel. ## 1.8.9 Az állomási jelzőberendezések állapota A baleset helyszíni vizsgálata során megállapítást nyert, hogy a Tószeg állomás kezdőpont felőli végén lévő bejárati jelző alak előjelzőjét működtető vonóvezetékek hiányoznak. Az előjelző em"
+        },
+        {
+          "surface": "Tószeg",
+          "char_start": 11202,
+          "char_end": 11208,
+          "heading": "1.16.5 Tószeg állomás Állomási Végrehajtási Utasítása",
+          "page": 17,
+          "evidence": "yik irányból sem közeledik, és a (2) bekezdésben meghatározott folyamatos áthaladásra lehetőség van. ## 1.16.5 Tószeg állomás Állomási Végrehajtási Utasítása 'Az állomást mindkét irányból előjelzővel rendelkező , nem biztosított alak bej"
+        },
+        {
+          "surface": "Tószeg",
+          "char_start": 11861,
+          "char_end": 11867,
+          "heading": "2.1.2 Az esemény lefolyása",
+          "page": 18,
+          "evidence": "A Szolnok -Lakitelek között közlekedő 37123 sz. vonat menetrend szerint közlekedett. A mozdonyvezető elmondása szerint Tószeg állomáshoz közeledve a 100 sz. szelvényben lévő útátjáró előtt figyelmeztető hangjelzést adott, és ezt követő"
+        },
+        {
+          "surface": "Tószeg",
+          "char_start": 14303,
+          "char_end": 14309,
+          "heading": "2.3 Egyéb észrevételek",
+          "page": 19,
+          "evidence": "a baleset bekövetkezésének elkerülését a vasúti jármű részéről ekkor már lehetetlenné teszi. ## 2.3 Egyéb észrevételek Tószeg állomás mindkét végén lévő bejárati jelzőjére előjelzést adó 'Aej' és 'Bej' jelű előjelzők több mint tíz éve hasz"
+        },
+        {
+          "surface": "Tószeg",
+          "char_start": 15131,
+          "char_end": 15137,
+          "heading": "2.3 Egyéb észrevételek",
+          "page": 19,
+          "evidence": "kor is. A véletlenszerűen kiválasztott 7 db vonat esetében a 94 sz. szelvényben véget érő 40 km/h sebességkorlátozástól Tószeg állomás bejárati jelzőjéig a mozdonyfedélzeti berendezések 6 db vonatnál a sebesség folyamatos növelését rögzítették, é"
+        },
+        {
+          "surface": "Tószeg",
+          "char_start": 15808,
+          "char_end": 15814,
+          "heading": "3.3 Az eset bekövetkezésével összefüggésbe nem hozható, kockázatnövelő tényezők",
+          "page": 20,
+          "evidence": "tatlan előjelzők vonatkozásában is. ## 3.3 Az eset bekövetkezésével összefüggésbe nem hozható, kockázatnövelő tényezők Tószeg állomás kezdőponti végén a 102+22 sz. szelvényben található 'A' jelű bejárati jelzőre a rálátás az Orszá"
+        },
+        {
+          "surface": "Tószeg",
+          "char_start": 17108,
+          "char_end": 17114,
+          "heading": "5. Megtett intézkedések",
+          "page": 21,
+          "evidence": "a pályasebesség 40 km/h sebességre történő csökkentésére, valamint a növényzet folyamatos irtására kötelezte. -  Tószeg Község Önkormányzatát a vasúti átjáróra utaló közúti jelzőtáblák folyamatosan felismerhető, jó állapotban való"
+        },
+        {
+          "surface": "Tószeg Község",
+          "char_start": 17108,
+          "char_end": 17122,
+          "heading": "5. Megtett intézkedések",
+          "page": 21,
+          "evidence": "a pályasebesség 40 km/h sebességre történő csökkentésére, valamint a növényzet folyamatos irtására kötelezte. -  Tószeg Község Önkormányzatát a vasúti átjáróra utaló közúti jelzőtáblák folyamatosan felismerhető, jó állapotban való tartásár"
+        }
+      ]
+    },
+    {
+      "name": "Szolnok",
+      "surfaces": [
+        "Szolnok"
+      ],
+      "category": "station",
+      "relation": "route_point",
+      "relation_detail": "origin of involved train",
+      "confidence": 1.0,
+      "mentions": [
+        {
+          "surface": "Szolnok",
+          "char_start": 2179,
+          "char_end": 2186,
+          "heading": "AZ ESET ÖSSZEFOGLALÁSA",
+          "page": 4,
+          "evidence": "jellege, 1 = Baleset vasúti átjáróban. Az eset időpontja, 1 = 2016. május 5.16 óra 45 perc. Az eset helye, 1 = Tószeg (Szolnok - Tószeg). Vasúti rendszer típusa, 1 = Országos. Mozgás típusa, 1 = Regionális személyszállító vonat. Az eset kapcsán e"
+        },
+        {
+          "surface": "Szolnok",
+          "char_start": 3800,
+          "char_end": 3807,
+          "heading": "1.7 A vonat jellemzői",
+          "page": 8,
+          "evidence": "atszám:, 1 = 37123. Mozgástípus:, 1 = Regionális személyszállító vonat. Mozdony:, 1 = 55 1416 1416-024-6. Útvonal:, 1 = Szolnok - Kecskemét. Kocsik:, 1 = Iker motorkocsi. Hossz: 46 m, 1 = . 92 t, 1 = Elegytömeg:. Fékezett tömeg: 83 t, 1 = . Tényle"
+        },
+        {
+          "surface": "Szolnok",
+          "char_start": 8119,
+          "char_end": 8126,
+          "heading": "1.8.7 Az útátjáró felülvizsgálata",
+          "page": 12,
+          "evidence": "áró felülvizsgálata 2016. június 7-én a Vb által kiadott azonnali biztonsági ajánlás alapján, a JászNagykun -Szolnok Megyei Kormányhivatal Műszaki Engedélyezési és Fogyasztóvédelmi Főosztály Útügyi Osztályának kezdeményezésére, az"
+        },
+        {
+          "surface": "Szolnok",
+          "char_start": 8471,
+          "char_end": 8478,
+          "heading": "1.8.7 Az útátjáró felülvizsgálata",
+          "page": 12,
+          "evidence": "esnek ítélt útátjárók szemléje megtörtént. A szemlén a Kormányhivatal munkatársain kívül részt vettek a Jász - Nagykun Szolnok Megyei Rendőr-főkapitányság, a Szolnoki Rendőrkapitányság, a MÁV Zrt., Tószeg Község Önkormányzata, valamint a Közleked"
+        },
+        {
+          "surface": "Szolnok",
+          "char_start": 8812,
+          "char_end": 8819,
+          "heading": "1.8.7 Az útátjáró felülvizsgálata",
+          "page": 12,
+          "evidence": ", hogy a biztonsági ajánlás megállapításai helytállóak, így a szemlén megjelent intézményeket a Jász-Nagykun - Szolnok Megyei Kormányhivatal Műszaki Engedélyezési és Fogyasztóvédelmi Főosztály Útügyi Osztálya intézkedésre szólította"
+        },
+        {
+          "surface": "Szolnok",
+          "char_start": 11506,
+          "char_end": 11513,
+          "heading": "1.16.5 Tószeg állomás Állomási Végrehajtási Utasítása",
+          "page": 17,
+          "evidence": "ágjelző tábla van elhelyezve. Az állomás Tiszakécske felőli végén fedezőjelzővel fedezett fénysorompó (SR1), az állomás Szolnok felőli végén pedig sorompó nélküli útátjáró van.' ## 2.1.2 Az esemény lefolyása A balesetet közvetlenül megelőző időbe"
+        },
+        {
+          "surface": "Szolnok",
+          "char_start": 11744,
+          "char_end": 11751,
+          "heading": "2.1.2 Az esemény lefolyása",
+          "page": 18,
+          "evidence": "őző időben a mozdonyvezető a vonatnál alkalmazható legnagyobb sebesség körüli értékeket tartva vezette a motorkocsit. A Szolnok -Lakitelek között közlekedő 37123 sz. vonat menetrend szerint közlekedett. A mozdonyvezető elmondása szerint Tószeg áll"
+        },
+        {
+          "surface": "Szolnok",
+          "char_start": 16510,
+          "char_end": 16517,
+          "heading": "5. Megtett intézkedések",
+          "page": 21,
+          "evidence": "tbeli kereszteződéseinek forgalmi felülvizsgálata és biztonsági előírásainak meghatározása tárgyában a Jász - Nagykun - Szolnok Megyei Kormányhivatal a következő határozatot hozta: -  A MÁV Zrt. Budapesti Területi Igazgatóság, Távközlési, Erősár"
+        }
+      ]
+    },
+    {
+      "name": "Kecskemét",
+      "surfaces": [
+        "Kecskemét"
+      ],
+      "category": "station",
+      "relation": "route_point",
+      "relation_detail": "destination of involved train",
+      "confidence": 1.0,
+      "mentions": [
+        {
+          "surface": "Kecskemét",
+          "char_start": 3810,
+          "char_end": 3819,
+          "heading": "1.7 A vonat jellemzői",
+          "page": 8,
+          "evidence": "= 37123. Mozgástípus:, 1 = Regionális személyszállító vonat. Mozdony:, 1 = 55 1416 1416-024-6. Útvonal:, 1 = Szolnok - Kecskemét. Kocsik:, 1 = Iker motorkocsi. Hossz: 46 m, 1 = . 92 t, 1 = Elegytömeg:. Fékezett tömeg: 83 t, 1 = . Tényleges fékhatás"
+        }
+      ]
+    },
+    {
+      "name": "Lakitelek",
+      "surfaces": [
+        "Lakitelek"
+      ],
+      "category": "station",
+      "relation": "route_point",
+      "relation_detail": "destination of involved train",
+      "confidence": 1.0,
+      "mentions": [
+        {
+          "surface": "Lakitelek",
+          "char_start": 11753,
+          "char_end": 11762,
+          "heading": "2.1.2 Az esemény lefolyása",
+          "page": 18,
+          "evidence": "n a mozdonyvezető a vonatnál alkalmazható legnagyobb sebesség körüli értékeket tartva vezette a motorkocsit. A Szolnok -Lakitelek között közlekedő 37123 sz. vonat menetrend szerint közlekedett. A mozdonyvezető elmondása szerint Tószeg állomáshoz köz"
+        }
+      ]
+    },
+    {
+      "name": "145",
+      "surfaces": [
+        "145 sz. vasútvonalat",
+        "145 sz. vasútvonal",
+        "145"
+      ],
+      "category": "line",
+      "relation": "site",
+      "relation_detail": "accident line",
+      "confidence": 1.0,
+      "mentions": [
+        {
+          "surface": "145",
+          "char_start": 4504,
+          "char_end": 4507,
+          "heading": "1.8.1 Az útátjáró kialakítása",
+          "page": 9,
+          "evidence": ". Ezen a ponton keresztezi 83 fokos szögben a 4 méter szélességű, aszfalt burkolatú Gőgös Ignác utca a 145 sz. vasútvonalat. Maga az útátjáró 7 méter szélességű, 6 db beton elemmel fedett A közút - vasút kereszteződésére"
+        },
+        {
+          "surface": "145 sz. vasútvonalat",
+          "char_start": 4504,
+          "char_end": 4525,
+          "heading": "1.8.1 Az útátjáró kialakítása",
+          "page": 9,
+          "evidence": ". Ezen a ponton keresztezi 83 fokos szögben a 4 méter szélességű, aszfalt burkolatú Gőgös Ignác utca a 145 sz. vasútvonalat. Maga az útátjáró 7 méter szélességű, 6 db beton elemmel fedett A közút - vasút kereszteződésére mindkét oldalról"
+        },
+        {
+          "surface": "145",
+          "char_start": 16295,
+          "char_end": 16298,
+          "heading": "5. Megtett intézkedések",
+          "page": 21,
+          "evidence": "övelik egy baleset bekövetkezésének valószínűségét. ## 5. Megtett intézkedések A 2016. június 7-én megtartott, a 145 sz. vasútvonal 100 + 98 és 103 + 84 sz. szelvényeiben található közút -vasút szintbeli kereszteződéseinek for"
+        },
+        {
+          "surface": "145 sz. vasútvonal",
+          "char_start": 16295,
+          "char_end": 16315,
+          "heading": "5. Megtett intézkedések",
+          "page": 21,
+          "evidence": "övelik egy baleset bekövetkezésének valószínűségét. ## 5. Megtett intézkedések A 2016. június 7-én megtartott, a 145 sz. vasútvonal 100 + 98 és 103 + 84 sz. szelvényeiben található közút -vasút szintbeli kereszteződéseinek forgalmi felülvizsgá"
+        }
+      ]
+    },
+    {
+      "name": "Gőgös Ignác utca",
+      "surfaces": [
+        "Gőgös Ignác utca",
+        "Gőgös Ignác utcai útátjáró",
+        "Gőgös Ignác utcai útátjárótól",
+        "Gőgös Ignác u.",
+        "103+81 sz. szelvényben lévő útátjáróhoz",
+        "103+81 sz. szelvényben fekvő, műszaki biztosítás nélküli útátjárója",
+        "103 sz. szelvényben lévő állomási útátjáró",
+        "103 + 84 sz. szelvényeiben található közút -vasút szintbeli kereszteződéseinek"
+      ],
+      "category": "level crossing",
+      "relation": "site",
+      "relation_detail": "struck level crossing",
+      "confidence": 1.0,
+      "mentions": [
+        {
+          "surface": "103+81 sz. szelvényben lévő útátjáróhoz",
+          "char_start": 2971,
+          "char_end": 3011,
+          "heading": "1.1 Az esemény lefolyása",
+          "page": 7,
+          "evidence": "éggel érkezett az állomás 103+22 sz. szelvényben álló bejárati jelzőjéhez. A bejárati jelzőt meghaladva, a 103+81 sz. szelvényben lévő útátjáróhoz közeledve a mozdonyvezető egy segédmotoros kerékpárost észlelt, aki szemmel láthatóan megállás nélkül akart át"
+        },
+        {
+          "surface": "103+81 sz. szelvényben fekvő, műszaki biztosítás nélküli útátjárója",
+          "char_start": 4268,
+          "char_end": 4335,
+          "heading": "1.8.1 Az útátjáró kialakítása",
+          "page": 9,
+          "evidence": "h, 1 = Megengedett sebesség:. Megengedett 210 kN, 1 = tengelyterhelés: ## 1.8.1 Az útátjáró kialakítása Tószeg állomás 103+81 sz. szelvényben fekvő, műszaki biztosítás nélküli útátjárója az állomás kezdőpont felőli végén található. Ezen a ponton keresztezi 83 fokos szögben a 4 méter széless"
+        },
+        {
+          "surface": "Gőgös Ignác utca",
+          "char_start": 4481,
+          "char_end": 4499,
+          "heading": "1.8.1 Az útátjáró kialakítása",
+          "page": 9,
+          "evidence": "előli végén található. Ezen a ponton keresztezi 83 fokos szögben a 4 méter szélességű, aszfalt burkolatú Gőgös Ignác utca a 145 sz. vasútvonalat. Maga az útátjáró 7 méter szélességű, 6 db beton elemmel fedett A közút - vasút keresztező"
+        },
+        {
+          "surface": "Gőgös Ignác utcai útátjárótól",
+          "char_start": 6283,
+          "char_end": 6312,
+          "heading": "1.8.4 A szomszédos útátjárók vizsgálata",
+          "page": 11,
+          "evidence": "t környezeti és terepviszonyok miatt a vizsgálat kiterjedt az eseményben érintett helyszín szomszédos útátjáróira is. A Gőgös Ignác utcai útátjárótól a kezdőpont irányában találhatóak a Kölcsey Ferenc úti és a Parkoló téri, műszaki biztosítás nélküli útátjárók,"
+        },
+        {
+          "surface": "Gőgös Ignác u.",
+          "char_start": 7196,
+          "char_end": 7210,
+          "heading": "1.8.4 A szomszédos útátjárók vizsgálata",
+          "page": 11,
+          "evidence": "emzően nagy teherbírású gépjárművek és az ipari létesítményekben dolgozók gépjárművei veszik igénybe. 8. ábra: 1. Gőgös Ignác u. 2. Kölcsey F. u. 3. Parkoló tér ## 1.8.5 Az útátjárók rendszeres vizsgálata A balesetben érintett útátjáró a MÁV rés"
+        },
+        {
+          "surface": "103 sz. szelvényben lévő állomási útátjáró",
+          "char_start": 12055,
+          "char_end": 12097,
+          "heading": "2.1.2 Az esemény lefolyása",
+          "page": 18,
+          "evidence": "figyelmeztető hangjelzést adott, és ezt követően kezdte a vontatás megszüntetésével kifuttatni a vonatot. Ahogy a 103 sz. szelvényben lévő állomási útátjáró felé közeledett, az útátjárótól körülbelül 70 - 80 méterre látta meg a segédmotoros kerékpárost, aki szemmel lát"
+        },
+        {
+          "surface": "103 + 84 sz. szelvényeiben található közút -vasút szintbeli kereszteződéseinek",
+          "char_start": 16333,
+          "char_end": 16414,
+          "heading": "5. Megtett intézkedések",
+          "page": 21,
+          "evidence": "lószínűségét. ## 5. Megtett intézkedések A 2016. június 7-én megtartott, a 145 sz. vasútvonal 100 + 98 és 103 + 84 sz. szelvényeiben található közút -vasút szintbeli kereszteződéseinek forgalmi felülvizsgálata és biztonsági előírásainak meghatározása tárgyában a Jász - Nagykun - Szolnok Megyei Kormányhi"
+        }
+      ]
+    },
+    {
+      "name": "Gőgös Ignác utca",
+      "surfaces": [
+        "Gőgös Ignác utca",
+        "Gőgös Ignác u."
+      ],
+      "category": "road",
+      "relation": "site",
+      "relation_detail": "road at accident site",
+      "confidence": 0.95,
+      "mentions": [
+        {
+          "surface": "Gőgös Ignác utca",
+          "char_start": 4481,
+          "char_end": 4499,
+          "heading": "1.8.1 Az útátjáró kialakítása",
+          "page": 9,
+          "evidence": "előli végén található. Ezen a ponton keresztezi 83 fokos szögben a 4 méter szélességű, aszfalt burkolatú Gőgös Ignác utca a 145 sz. vasútvonalat. Maga az útátjáró 7 méter szélességű, 6 db beton elemmel fedett A közút - vasút keresztező"
+        },
+        {
+          "surface": "Gőgös Ignác u.",
+          "char_start": 7196,
+          "char_end": 7210,
+          "heading": "1.8.4 A szomszédos útátjárók vizsgálata",
+          "page": 11,
+          "evidence": "emzően nagy teherbírású gépjárművek és az ipari létesítményekben dolgozók gépjárművei veszik igénybe. 8. ábra: 1. Gőgös Ignác u. 2. Kölcsey F. u. 3. Parkoló tér ## 1.8.5 Az útátjárók rendszeres vizsgálata A balesetben érintett útátjáró a MÁV rés"
+        }
+      ]
+    },
+    {
+      "name": "103+81",
+      "surfaces": [
+        "103+81 sz. szelvényben",
+        "103+81",
+        "103 sz. szelvényben",
+        "103 + 84 sz. szelvényeiben",
+        "103 + 84"
+      ],
+      "category": "kilometre post",
+      "relation": "site",
+      "relation_detail": "accident location",
+      "confidence": 1.0,
+      "mentions": [
+        {
+          "surface": "103+81",
+          "char_start": 2971,
+          "char_end": 2977,
+          "heading": "1.1 Az esemény lefolyása",
+          "page": 7,
+          "evidence": "éggel érkezett az állomás 103+22 sz. szelvényben álló bejárati jelzőjéhez. A bejárati jelzőt meghaladva, a 103+81 sz. szelvényben lévő útátjáróhoz közeledve a mozdonyvezető egy segédmotoros kerékpárost észlelt, aki szemmel lá"
+        },
+        {
+          "surface": "103+81 sz. szelvényben",
+          "char_start": 2971,
+          "char_end": 2994,
+          "heading": "1.1 Az esemény lefolyása",
+          "page": 7,
+          "evidence": "éggel érkezett az állomás 103+22 sz. szelvényben álló bejárati jelzőjéhez. A bejárati jelzőt meghaladva, a 103+81 sz. szelvényben lévő útátjáróhoz közeledve a mozdonyvezető egy segédmotoros kerékpárost észlelt, aki szemmel láthatóan megállás"
+        },
+        {
+          "surface": "103+81",
+          "char_start": 4268,
+          "char_end": 4274,
+          "heading": "1.8.1 Az útátjáró kialakítása",
+          "page": 9,
+          "evidence": "h, 1 = Megengedett sebesség:. Megengedett 210 kN, 1 = tengelyterhelés: ## 1.8.1 Az útátjáró kialakítása Tószeg állomás 103+81 sz. szelvényben fekvő, műszaki biztosítás nélküli útátjárója az állomás kezdőpont felőli végén található. Ezen a"
+        },
+        {
+          "surface": "103+81 sz. szelvényben",
+          "char_start": 4268,
+          "char_end": 4290,
+          "heading": "1.8.1 Az útátjáró kialakítása",
+          "page": 9,
+          "evidence": "h, 1 = Megengedett sebesség:. Megengedett 210 kN, 1 = tengelyterhelés: ## 1.8.1 Az útátjáró kialakítása Tószeg állomás 103+81 sz. szelvényben fekvő, műszaki biztosítás nélküli útátjárója az állomás kezdőpont felőli végén található. Ezen a ponton keresz"
+        },
+        {
+          "surface": "103 sz. szelvényben",
+          "char_start": 12055,
+          "char_end": 12074,
+          "heading": "2.1.2 Az esemény lefolyása",
+          "page": 18,
+          "evidence": "figyelmeztető hangjelzést adott, és ezt követően kezdte a vontatás megszüntetésével kifuttatni a vonatot. Ahogy a 103 sz. szelvényben lévő állomási útátjáró felé közeledett, az útátjárótól körülbelül 70 - 80 méterre látta meg a segédmotoros kerékpá"
+        },
+        {
+          "surface": "103 + 84 sz. szelvényeiben",
+          "char_start": 16333,
+          "char_end": 16362,
+          "heading": "5. Megtett intézkedések",
+          "page": 21,
+          "evidence": "lószínűségét. ## 5. Megtett intézkedések A 2016. június 7-én megtartott, a 145 sz. vasútvonal 100 + 98 és 103 + 84 sz. szelvényeiben található közút -vasút szintbeli kereszteződéseinek forgalmi felülvizsgálata és biztonsági előírásainak meghatározása t"
+        },
+        {
+          "surface": "103 + 84",
+          "char_start": 16333,
+          "char_end": 16343,
+          "heading": "5. Megtett intézkedések",
+          "page": 21,
+          "evidence": "lószínűségét. ## 5. Megtett intézkedések A 2016. június 7-én megtartott, a 145 sz. vasútvonal 100 + 98 és 103 + 84 sz. szelvényeiben található közút -vasút szintbeli kereszteződéseinek forgalmi felülvizsgálata és biztonsági előírásai"
+        },
+        {
+          "surface": "103 + 84",
+          "char_start": 16963,
+          "char_end": 16971,
+          "heading": "5. Megtett intézkedések",
+          "page": 21,
+          "evidence": "ti területi Igazgatóság Budapest, Pályalétesítményi Osztályát a határozatot meghozó hatóság a 94+00 sz. szelvénytől a 103 + 84 sz. szelvényig a pályasebesség 40 km/h sebességre történő csökkentésére, valamint a növényzet folyamatos irtásár"
+        }
+      ]
+    },
+    {
+      "name": "105+10",
+      "surfaces": [
+        "105+10 sz. szelvényben",
+        "105+10"
+      ],
+      "category": "kilometre post",
+      "relation": "site",
+      "relation_detail": "train stopping position",
+      "confidence": 0.95,
+      "mentions": [
+        {
+          "surface": "105+10",
+          "char_start": 3268,
+          "char_end": 3274,
+          "heading": "1.1 Az esemény lefolyása",
+          "page": 7,
+          "evidence": "rón. Ekkor azonnal gyorsfékezett, de az ütközés elkerülésére már nem volt lehetőség. A vonat a gyorsfékezést követően a 105+10 sz. szelvényben állt meg. A mozdonyvezető a megállás után a mentők és a rendőrség, valamint a forgalmi vonalirányító ér"
+        },
+        {
+          "surface": "105+10 sz. szelvényben",
+          "char_start": 3268,
+          "char_end": 3290,
+          "heading": "1.1 Az esemény lefolyása",
+          "page": 7,
+          "evidence": "rón. Ekkor azonnal gyorsfékezett, de az ütközés elkerülésére már nem volt lehetőség. A vonat a gyorsfékezést követően a 105+10 sz. szelvényben állt meg. A mozdonyvezető a megállás után a mentők és a rendőrség, valamint a forgalmi vonalirányító értesítését azonna"
+        }
+      ]
+    },
+    {
+      "name": "'A' jelű bejárati jelző",
+      "surfaces": [
+        "'A' jelű bejárati jelző",
+        "bejárati jelzőjéhez",
+        "bejárati jelzőt",
+        "bejárati jelző",
+        "'A'"
+      ],
+      "category": "signal",
+      "relation": "route_point",
+      "relation_detail": "home signal passed before accident",
+      "confidence": 0.95,
+      "mentions": [
+        {
+          "surface": "bejárati jelzőjéhez",
+          "char_start": 2912,
+          "char_end": 2932,
+          "heading": "1.1 Az esemény lefolyása",
+          "page": 7,
+          "evidence": "igyelj!'-jelzést adott, majd körülbelül 60 km/h sebességgel érkezett az állomás 103+22 sz. szelvényben álló bejárati jelzőjéhez. A bejárati jelzőt meghaladva, a 103+81 sz. szelvényben lévő útátjáróhoz közeledve a mozdonyvezető egy segédmot"
+        },
+        {
+          "surface": "bejárati jelzőt",
+          "char_start": 2938,
+          "char_end": 2954,
+          "heading": "1.1 Az esemény lefolyása",
+          "page": 7,
+          "evidence": "ajd körülbelül 60 km/h sebességgel érkezett az állomás 103+22 sz. szelvényben álló bejárati jelzőjéhez. A bejárati jelzőt meghaladva, a 103+81 sz. szelvényben lévő útátjáróhoz közeledve a mozdonyvezető egy segédmotoros kerékpárost ész"
+        },
+        {
+          "surface": "bejárati jelző",
+          "char_start": 9103,
+          "char_end": 9117,
+          "heading": "1.8.9 Az állomási jelzőberendezések állapota",
+          "page": 13,
+          "evidence": "k állapota A baleset helyszíni vizsgálata során megállapítást nyert, hogy a Tószeg állomás kezdőpont felőli végén lévő bejárati jelző alak előjelzőjét működtető vonóvezetékek hiányoznak. Az előjelző emiatt nem kezelhető. 9. ábra: A hiányzó vonóvezetékek"
+        },
+        {
+          "surface": "bejárati jelző",
+          "char_start": 11325,
+          "char_end": 11339,
+          "heading": "1.16.5 Tószeg állomás Állomási Végrehajtási Utasítása",
+          "page": 17,
+          "evidence": "zeg állomás Állomási Végrehajtási Utasítása 'Az állomást mindkét irányból előjelzővel rendelkező , nem biztosított alak bejárati jelző fedezi. Az előjelzők előtt 1-1 db sávos távolságjelző tábla van elhelyezve. Az állomás Tiszakécske felőli végén fedezőj"
+        },
+        {
+          "surface": "bejárati jelzőt",
+          "char_start": 14841,
+          "char_end": 14856,
+          "heading": "2.3 Egyéb észrevételek",
+          "page": 19,
+          "evidence": "izsgálat során a mozdonyvezetők lassítás nélkül közelítették meg a számukra csak 120 - 140 méterről látható bejárati jelzőt. Ugyanez a jelenség volt tapasztalható a szúrópróba szerűen kiválasztott, különböző időpontokban közlekedő vonatok rögz"
+        },
+        {
+          "surface": "bejárati jelző",
+          "char_start": 15303,
+          "char_end": 15317,
+          "heading": "2.3 Egyéb észrevételek",
+          "page": 19,
+          "evidence": "berendezések 6 db vonatnál a sebesség folyamatos növelését rögzítették, és csak egyetlen esetben volt megállapítható a bejárati jelző viszonylag óvatos megközelítése. Ezek alapján kijelenthető, hogy a vonatok mozdonyvezetői 'megszokás alapján' k"
+        },
+        {
+          "surface": "'A'",
+          "char_start": 15884,
+          "char_end": 15887,
+          "heading": "3.3 Az eset bekövetkezésével összefüggésbe nem hozható, kockázatnövelő tényezők",
+          "page": 20,
+          "evidence": "ggésbe nem hozható, kockázatnövelő tényezők Tószeg állomás kezdőponti végén a 102+22 sz. szelvényben található 'A' jelű bejárati jelzőre a rálátás az Országos Vasúti Szabályzatban előírt módon nem biztosított. Az állomás"
+        }
+      ]
+    },
+    {
+      "name": "103+22",
+      "surfaces": [
+        "103+22 sz. szelvényben",
+        "103+22",
+        "102+22 sz. szelvényben",
+        "102+22"
+      ],
+      "category": "kilometre post",
+      "relation": "route_point",
+      "relation_detail": "kilometre post of home signal",
+      "confidence": 0.9,
+      "mentions": [
+        {
+          "surface": "103+22",
+          "char_start": 2880,
+          "char_end": 2886,
+          "heading": "1.1 Az esemény lefolyása",
+          "page": 7,
+          "evidence": "atójármű vezetője hosszasan 'Figyelj!'-jelzést adott, majd körülbelül 60 km/h sebességgel érkezett az állomás 103+22 sz. szelvényben álló bejárati jelzőjéhez. A bejárati jelzőt meghaladva, a 103+81 sz. szelvényben lévő útátjá"
+        },
+        {
+          "surface": "103+22 sz. szelvényben",
+          "char_start": 2880,
+          "char_end": 2904,
+          "heading": "1.1 Az esemény lefolyása",
+          "page": 7,
+          "evidence": "atójármű vezetője hosszasan 'Figyelj!'-jelzést adott, majd körülbelül 60 km/h sebességgel érkezett az állomás 103+22 sz. szelvényben álló bejárati jelzőjéhez. A bejárati jelzőt meghaladva, a 103+81 sz. szelvényben lévő útátjáróhoz közeledve a"
+        },
+        {
+          "surface": "102+22 sz. szelvényben",
+          "char_start": 15847,
+          "char_end": 15871,
+          "heading": "3.3 Az eset bekövetkezésével összefüggésbe nem hozható, kockázatnövelő tényezők",
+          "page": 20,
+          "evidence": "3.3 Az eset bekövetkezésével összefüggésbe nem hozható, kockázatnövelő tényezők Tószeg állomás kezdőponti végén a 102+22 sz. szelvényben található 'A' jelű bejárati jelzőre a rálátás az Országos Vasúti Szabályzatban előírt módon nem biztosítot"
+        },
+        {
+          "surface": "102+22",
+          "char_start": 15847,
+          "char_end": 15853,
+          "heading": "3.3 Az eset bekövetkezésével összefüggésbe nem hozható, kockázatnövelő tényezők",
+          "page": 20,
+          "evidence": "3.3 Az eset bekövetkezésével összefüggésbe nem hozható, kockázatnövelő tényezők Tószeg állomás kezdőponti végén a 102+22 sz. szelvényben található 'A' jelű bejárati jelzőre a rálátás az Országos Vasúti Szabályzatban előírt mód"
+        }
+      ]
+    },
+    {
+      "name": "Aej",
+      "surfaces": [
+        "Aej",
+        "'Aej'",
+        "alak előjelzőjét",
+        "előjelzők",
+        "előjelző"
+      ],
+      "category": "signal",
+      "relation": "route_point",
+      "relation_detail": "distant signal passed before accident",
+      "confidence": 0.9,
+      "mentions": [
+        {
+          "surface": "előjelző",
+          "char_start": 5257,
+          "char_end": 5265,
+          "heading": "1.8.1 Az útátjáró kialakítása",
+          "page": 9,
+          "evidence": "ak és elhelyezésének követelményeiről' című jogszabályban előírtak szerint a sorompó nélküli vasúti átjárót előjelző táblák találhatóak. 4. ábra. Az előjelző tábla. ## 1.8.3 Rálátás a vasúti átjáróra A baleset helyszíni vizsgálata"
+        },
+        {
+          "surface": "előjelző",
+          "char_start": 5299,
+          "char_end": 5307,
+          "heading": "1.8.1 Az útátjáró kialakítása",
+          "page": 9,
+          "evidence": "című jogszabályban előírtak szerint a sorompó nélküli vasúti átjárót előjelző táblák találhatóak. 4. ábra. Az előjelző tábla. ## 1.8.3 Rálátás a vasúti átjáróra A baleset helyszíni vizsgálata során a Vb az érkező vonat irányából"
+        },
+        {
+          "surface": "alak előjelzőjét",
+          "char_start": 9118,
+          "char_end": 9134,
+          "heading": "1.8.9 Az állomási jelzőberendezések állapota",
+          "page": 13,
+          "evidence": "leset helyszíni vizsgálata során megállapítást nyert, hogy a Tószeg állomás kezdőpont felőli végén lévő bejárati jelző alak előjelzőjét működtető vonóvezetékek hiányoznak. Az előjelző emiatt nem kezelhető. 9. ábra: A hiányzó vonóvezetékek. A Vb által b"
+        },
+        {
+          "surface": "előjelző",
+          "char_start": 9174,
+          "char_end": 9182,
+          "heading": "1.8.9 Az állomási jelzőberendezések állapota",
+          "page": 13,
+          "evidence": "gy a Tószeg állomás kezdőpont felőli végén lévő bejárati jelző alak előjelzőjét működtető vonóvezetékek hiányoznak. Az előjelző emiatt nem kezelhető. 9. ábra: A hiányzó vonóvezetékek. A Vb által beszerzett információk szerint az előjelzők"
+        },
+        {
+          "surface": "előjelzők",
+          "char_start": 9291,
+          "char_end": 9300,
+          "heading": "1.8.9 Az állomási jelzőberendezések állapota",
+          "page": 13,
+          "evidence": "Az előjelző emiatt nem kezelhető. 9. ábra: A hiányzó vonóvezetékek. A Vb által beszerzett információk szerint az előjelzők több mint 10 éve voltak használhatatlanok. ## 1.16.2 83/2004. (VI. 4.) GKM rendelet a közúti jelzőtáblák megterve"
+        },
+        {
+          "surface": "előjelzők",
+          "char_start": 11351,
+          "char_end": 11360,
+          "heading": "1.16.5 Tószeg állomás Állomási Végrehajtási Utasítása",
+          "page": 17,
+          "evidence": "hajtási Utasítása 'Az állomást mindkét irányból előjelzővel rendelkező , nem biztosított alak bejárati jelző fedezi. Az előjelzők előtt 1-1 db sávos távolságjelző tábla van elhelyezve. Az állomás Tiszakécske felőli végén fedezőjelzővel fedezett fény"
+        },
+        {
+          "surface": "'Aej'",
+          "char_start": 14371,
+          "char_end": 14376,
+          "heading": "2.3 Egyéb észrevételek",
+          "page": 19,
+          "evidence": "már lehetetlenné teszi. ## 2.3 Egyéb észrevételek Tószeg állomás mindkét végén lévő bejárati jelzőjére előjelzést adó 'Aej' és 'Bej' jelű előjelzők több mint tíz éve használhatatlanok. A továbbhaladást megtiltó jelzésre előjelzést a"
+        },
+        {
+          "surface": "Aej",
+          "char_start": 14372,
+          "char_end": 14375,
+          "heading": "2.3 Egyéb észrevételek",
+          "page": 19,
+          "evidence": "már lehetetlenné teszi. ## 2.3 Egyéb észrevételek Tószeg állomás mindkét végén lévő bejárati jelzőjére előjelzést adó 'Aej' és 'Bej' jelű előjelzők több mint tíz éve használhatatlanok. A továbbhaladást megtiltó jelzésre előjelzést"
+        },
+        {
+          "surface": "előjelzők",
+          "char_start": 14392,
+          "char_end": 14401,
+          "heading": "2.3 Egyéb észrevételek",
+          "page": 19,
+          "evidence": "zi. ## 2.3 Egyéb észrevételek Tószeg állomás mindkét végén lévő bejárati jelzőjére előjelzést adó 'Aej' és 'Bej' jelű előjelzők több mint tíz éve használhatatlanok. A továbbhaladást megtiltó jelzésre előjelzést adó jelző mellett elhal"
+        },
+        {
+          "surface": "előjelzők",
+          "char_start": 15695,
+          "char_end": 15704,
+          "heading": "2.3 Egyéb észrevételek",
+          "page": 19,
+          "evidence": "elzést fog mutatni. Hasonló 'megszokás' tapasztalható a forgalmi szolgálat részéről az évtizede használhatatlan előjelzők vonatkozásában is. ## 3.3 Az eset bekövetkezésével összefüggésbe nem hozható, kockázatnövelő tényezők Tószeg állomás"
+        }
+      ]
+    },
+    {
+      "name": "Kölcsey Ferenc út",
+      "surfaces": [
+        "Kölcsey utcáját átszelő vasúti - közúti kereszteződés",
+        "Kölcsey Ferenc úti",
+        "Kölcsey F. u.",
+        "Kölcsey utca",
+        "Kölcsey Ferenc út"
+      ],
+      "category": "level crossing",
+      "relation": "route_point",
+      "relation_detail": "level crossing passed before accident",
+      "confidence": 0.95,
+      "mentions": [
+        {
+          "surface": "Kölcsey utcáját átszelő vasúti - közúti kereszteződés",
+          "char_start": 2687,
+          "char_end": 2744,
+          "heading": "1.1 Az esemény lefolyása",
+          "page": 7,
+          "evidence": "45 perckor a 3723 sz. vonat Tószeg állomás felé közeledett, a menetrendben előírt sebességgel. Tószeg település Kölcsey utcáját átszelő vasúti - közúti kereszteződés előtt a vontatójármű vezetője hosszasan 'Figyelj!'-jelzést adott, majd körülbelül 60 km/h sebességgel érkeze"
+        },
+        {
+          "surface": "Kölcsey Ferenc úti",
+          "char_start": 6349,
+          "char_end": 6367,
+          "heading": "1.8.4 A szomszédos útátjárók vizsgálata",
+          "page": 11,
+          "evidence": "ényben érintett helyszín szomszédos útátjáróira is. A Gőgös Ignác utcai útátjárótól a kezdőpont irányában találhatóak a Kölcsey Ferenc úti és a Parkoló téri, műszaki biztosítás nélküli útátjárók, melyek beláthatóságai szintén megvizsgálásra kerülte"
+        },
+        {
+          "surface": "Kölcsey F. u.",
+          "char_start": 7214,
+          "char_end": 7227,
+          "heading": "1.8.4 A szomszédos útátjárók vizsgálata",
+          "page": 11,
+          "evidence": "rbírású gépjárművek és az ipari létesítményekben dolgozók gépjárművei veszik igénybe. 8. ábra: 1. Gőgös Ignác u. 2. Kölcsey F. u. 3. Parkoló tér ## 1.8.5 Az útátjárók rendszeres vizsgálata A balesetben érintett útátjáró a MÁV részéről 2016-ban há"
+        }
+      ]
+    },
+    {
+      "name": "Parkoló tér",
+      "surfaces": [
+        "Parkoló téri",
+        "Parkoló tér",
+        "100 sz. szelvényben lévő útátjáró",
+        "100+78 sz. vasúti szelvényben található útátjáró",
+        "100 + 98... szelvényeiben található közút -vasút szintbeli kereszteződéseinek"
+      ],
+      "category": "level crossing",
+      "relation": "route_point",
+      "relation_detail": "level crossing passed before accident",
+      "confidence": 0.95,
+      "mentions": [
+        {
+          "surface": "Parkoló téri",
+          "char_start": 6376,
+          "char_end": 6389,
+          "heading": "1.8.4 A szomszédos útátjárók vizsgálata",
+          "page": 11,
+          "evidence": "omszédos útátjáróira is. A Gőgös Ignác utcai útátjárótól a kezdőpont irányában találhatóak a Kölcsey Ferenc úti és a Parkoló téri, műszaki biztosítás nélküli útátjárók, melyek beláthatóságai szintén megvizsgálásra kerültek. Az állomás közvetle"
+        },
+        {
+          "surface": "100 sz. szelvényben lévő útátjáró",
+          "char_start": 6524,
+          "char_end": 6557,
+          "heading": "1.8.4 A szomszédos útátjárók vizsgálata",
+          "page": 11,
+          "evidence": "tosítás nélküli útátjárók, melyek beláthatóságai szintén megvizsgálásra kerültek. Az állomás közvetlen közelében, a 100 sz. szelvényben lévő útátjáró esetében a rálátás a vasúti pályára szintén nem volt biztosított. A vasúti pálya vonalvezetése és a vasúti pálya közvet"
+        },
+        {
+          "surface": "Parkoló téri",
+          "char_start": 6878,
+          "char_end": 6890,
+          "heading": "1.8.4 A szomszédos útátjárók vizsgálata",
+          "page": 11,
+          "evidence": "ság biztosítását lehetetlenné tették. 7. ábra: Rálátás a vasúti pályára a 100 sz. szelvényben lévő útátjáróból nézve. A Parkoló téri útátjáró rálátási távolságát a vasúti pálya mellett burjánzó növényzet csökkentette. Az útátjáró forgalma az itt találh"
+        },
+        {
+          "surface": "Parkoló tér",
+          "char_start": 7231,
+          "char_end": 7242,
+          "heading": "1.8.4 A szomszédos útátjárók vizsgálata",
+          "page": 11,
+          "evidence": "vek és az ipari létesítményekben dolgozók gépjárművei veszik igénybe. 8. ábra: 1. Gőgös Ignác u. 2. Kölcsey F. u. 3. Parkoló tér ## 1.8.5 Az útátjárók rendszeres vizsgálata A balesetben érintett útátjáró a MÁV részéről 2016-ban három alkalommal"
+        },
+        {
+          "surface": "100+78 sz. vasúti szelvényben található útátjáró",
+          "char_start": 7919,
+          "char_end": 7967,
+          "heading": "1.8.5 Az útátjárók rendszeres vizsgálata",
+          "page": 12,
+          "evidence": "rón javítási munkálatok nem lettek előírva. A vizsgálati adatlap adatai szerint ugyanez állapítható meg a szomszédos, a 100+78 sz. vasúti szelvényben található útátjáró esetében is. ## 1.8.7 Az útátjáró felülvizsgálata 2016. június 7-én a Vb által kiadott azonnali biztonsági ajá"
+        },
+        {
+          "surface": "100 sz. szelvényben lévő útátjáró",
+          "char_start": 11891,
+          "char_end": 11928,
+          "heading": "2.1.2 Az esemény lefolyása",
+          "page": 18,
+          "evidence": "özlekedő 37123 sz. vonat menetrend szerint közlekedett. A mozdonyvezető elmondása szerint Tószeg állomáshoz közeledve a 100 sz. szelvényben lévő útátjáró előtt figyelmeztető hangjelzést adott, és ezt követően kezdte a vontatás megszüntetésével kifuttatni a vonatot. A"
+        }
+      ]
+    },
+    {
+      "name": "100+78",
+      "surfaces": [
+        "100+78 sz. vasúti szelvényben",
+        "100+78",
+        "100 sz. szelvényben",
+        "100",
+        "100 + 98 sz. szelvényeiben",
+        "100 + 98"
+      ],
+      "category": "kilometre post",
+      "relation": "route_point",
+      "relation_detail": "kilometre post passed before accident",
+      "confidence": 0.9,
+      "mentions": [
+        {
+          "surface": "100 sz. szelvényben",
+          "char_start": 6524,
+          "char_end": 6543,
+          "heading": "1.8.4 A szomszédos útátjárók vizsgálata",
+          "page": 11,
+          "evidence": "tosítás nélküli útátjárók, melyek beláthatóságai szintén megvizsgálásra kerültek. Az állomás közvetlen közelében, a 100 sz. szelvényben lévő útátjáró esetében a rálátás a vasúti pályára szintén nem volt biztosított. A vasúti pálya vonalvezetése és a vasút"
+        },
+        {
+          "surface": "100",
+          "char_start": 6524,
+          "char_end": 6527,
+          "heading": "1.8.4 A szomszédos útátjárók vizsgálata",
+          "page": 11,
+          "evidence": "tosítás nélküli útátjárók, melyek beláthatóságai szintén megvizsgálásra kerültek. Az állomás közvetlen közelében, a 100 sz. szelvényben lévő útátjáró esetében a rálátás a vasúti pályára szintén nem volt biztosított. A vasúti pálya vonalvez"
+        },
+        {
+          "surface": "100 sz. szelvényben",
+          "char_start": 6832,
+          "char_end": 6851,
+          "heading": "1.8.4 A szomszédos útátjárók vizsgálata",
+          "page": 11,
+          "evidence": "an a 60 km/h sebességnél előírt rálátási távolság biztosítását lehetetlenné tették. 7. ábra: Rálátás a vasúti pályára a 100 sz. szelvényben lévő útátjáróból nézve. A Parkoló téri útátjáró rálátási távolságát a vasúti pálya mellett burjánzó növényzet csökkente"
+        },
+        {
+          "surface": "100",
+          "char_start": 6832,
+          "char_end": 6835,
+          "heading": "1.8.4 A szomszédos útátjárók vizsgálata",
+          "page": 11,
+          "evidence": "an a 60 km/h sebességnél előírt rálátási távolság biztosítását lehetetlenné tették. 7. ábra: Rálátás a vasúti pályára a 100 sz. szelvényben lévő útátjáróból nézve. A Parkoló téri útátjáró rálátási távolságát a vasúti pálya mellett burjánzó növ"
+        },
+        {
+          "surface": "100+78",
+          "char_start": 7919,
+          "char_end": 7925,
+          "heading": "1.8.5 Az útátjárók rendszeres vizsgálata",
+          "page": 12,
+          "evidence": "rón javítási munkálatok nem lettek előírva. A vizsgálati adatlap adatai szerint ugyanez állapítható meg a szomszédos, a 100+78 sz. vasúti szelvényben található útátjáró esetében is. ## 1.8.7 Az útátjáró felülvizsgálata 2016. június 7-én a Vb"
+        },
+        {
+          "surface": "100+78 sz. vasúti szelvényben",
+          "char_start": 7919,
+          "char_end": 7948,
+          "heading": "1.8.5 Az útátjárók rendszeres vizsgálata",
+          "page": 12,
+          "evidence": "rón javítási munkálatok nem lettek előírva. A vizsgálati adatlap adatai szerint ugyanez állapítható meg a szomszédos, a 100+78 sz. vasúti szelvényben található útátjáró esetében is. ## 1.8.7 Az útátjáró felülvizsgálata 2016. június 7-én a Vb által kiadott azonna"
+        },
+        {
+          "surface": "100",
+          "char_start": 7919,
+          "char_end": 7922,
+          "heading": "1.8.5 Az útátjárók rendszeres vizsgálata",
+          "page": 12,
+          "evidence": "rón javítási munkálatok nem lettek előírva. A vizsgálati adatlap adatai szerint ugyanez állapítható meg a szomszédos, a 100+78 sz. vasúti szelvényben található útátjáró esetében is. ## 1.8.7 Az útátjáró felülvizsgálata 2016. június 7-én a"
+        },
+        {
+          "surface": "100 sz. szelvényben",
+          "char_start": 11891,
+          "char_end": 11912,
+          "heading": "2.1.2 Az esemény lefolyása",
+          "page": 18,
+          "evidence": "özlekedő 37123 sz. vonat menetrend szerint közlekedett. A mozdonyvezető elmondása szerint Tószeg állomáshoz közeledve a 100 sz. szelvényben lévő útátjáró előtt figyelmeztető hangjelzést adott, és ezt követően kezdte a vontatás megszüntetésével kifutta"
+        },
+        {
+          "surface": "100",
+          "char_start": 11891,
+          "char_end": 11894,
+          "heading": "2.1.2 Az esemény lefolyása",
+          "page": 18,
+          "evidence": "özlekedő 37123 sz. vonat menetrend szerint közlekedett. A mozdonyvezető elmondása szerint Tószeg állomáshoz közeledve a 100 sz. szelvényben lévő útátjáró előtt figyelmeztető hangjelzést adott, és ezt követően kezdte a vontatás megszü"
+        },
+        {
+          "surface": "100",
+          "char_start": 16317,
+          "char_end": 16320,
+          "heading": "5. Megtett intézkedések",
+          "page": 21,
+          "evidence": "övetkezésének valószínűségét. ## 5. Megtett intézkedések A 2016. június 7-én megtartott, a 145 sz. vasútvonal 100 + 98 és 103 + 84 sz. szelvényeiben található közút -vasút szintbeli kereszteződéseinek forgalmi felülvizsgálata"
+        },
+        {
+          "surface": "100 + 98",
+          "char_start": 16317,
+          "char_end": 16327,
+          "heading": "5. Megtett intézkedések",
+          "page": 21,
+          "evidence": "övetkezésének valószínűségét. ## 5. Megtett intézkedések A 2016. június 7-én megtartott, a 145 sz. vasútvonal 100 + 98 és 103 + 84 sz. szelvényeiben található közút -vasút szintbeli kereszteződéseinek forgalmi felülvizsgálata és bizt"
+        }
+      ]
+    },
+    {
+      "name": "94+00",
+      "surfaces": [
+        "94+00 sz. szelvénytől",
+        "94+00",
+        "94 sz. szelvényben",
+        "94"
+      ],
+      "category": "kilometre post",
+      "relation": "route_point",
+      "relation_detail": "kilometre post passed before accident",
+      "confidence": 0.85,
+      "mentions": [
+        {
+          "surface": "94 sz. szelvényben",
+          "char_start": 15072,
+          "char_end": 15090,
+          "heading": "2.3 Egyéb észrevételek",
+          "page": 19,
+          "evidence": "n közlekedő vonatok rögzített sebesség-adatainak vizsgálatakor is. A véletlenszerűen kiválasztott 7 db vonat esetében a 94 sz. szelvényben véget érő 40 km/h sebességkorlátozástól Tószeg állomás bejárati jelzőjéig a mozdonyfedélzeti berendezések 6 db vonatnál"
+        },
+        {
+          "surface": "94",
+          "char_start": 15072,
+          "char_end": 15074,
+          "heading": "2.3 Egyéb észrevételek",
+          "page": 19,
+          "evidence": "n közlekedő vonatok rögzített sebesség-adatainak vizsgálatakor is. A véletlenszerűen kiválasztott 7 db vonat esetében a 94 sz. szelvényben véget érő 40 km/h sebességkorlátozástól Tószeg állomás bejárati jelzőjéig a mozdonyfedélzeti berendezés"
+        },
+        {
+          "surface": "94+00",
+          "char_start": 16939,
+          "char_end": 16944,
+          "heading": "5. Megtett intézkedések",
+          "page": 21,
+          "evidence": "A MÁV Zrt. Pályavasúti területi Igazgatóság Budapest, Pályalétesítményi Osztályát a határozatot meghozó hatóság a 94+00 sz. szelvénytől a 103 + 84 sz. szelvényig a pályasebesség 40 km/h sebességre történő csökkentésére, valamint a n"
+        },
+        {
+          "surface": "94+00 sz. szelvénytől",
+          "char_start": 16939,
+          "char_end": 16960,
+          "heading": "5. Megtett intézkedések",
+          "page": 21,
+          "evidence": "A MÁV Zrt. Pályavasúti területi Igazgatóság Budapest, Pályalétesítményi Osztályát a határozatot meghozó hatóság a 94+00 sz. szelvénytől a 103 + 84 sz. szelvényig a pályasebesség 40 km/h sebességre történő csökkentésére, valamint a növényzet folyama"
+        },
+        {
+          "surface": "94",
+          "char_start": 16939,
+          "char_end": 16941,
+          "heading": "5. Megtett intézkedések",
+          "page": 21,
+          "evidence": "A MÁV Zrt. Pályavasúti területi Igazgatóság Budapest, Pályalétesítményi Osztályát a határozatot meghozó hatóság a 94+00 sz. szelvénytől a 103 + 84 sz. szelvényig a pályasebesség 40 km/h sebességre történő csökkentésére, valamint"
+        }
+      ]
+    }
+  ]
+}

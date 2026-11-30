@@ -1,0 +1,134 @@
+{
+  "doc_id": "DK-10362",
+  "model_version": "gemini-3.7-flash",
+  "entities": [
+    {
+      "name": "Carlsberg",
+      "surfaces": [
+        "Carlsberg"
+      ],
+      "category": "station",
+      "relation": "site",
+      "relation_detail": "site of person struck",
+      "confidence": 1.0,
+      "mentions": [
+        {
+          "surface": "Carlsberg",
+          "char_start": 21,
+          "char_end": 30,
+          "heading": "Statement 2022-35",
+          "page": 1,
+          "evidence": "## Statement 2022-35 Carlsberg station, personpåkørsel d. 14-01-2022 ## FORORD Havarikommissionen undersøger ulykker og hændelser på jernbaneområdet"
+        },
+        {
+          "surface": "Carlsberg",
+          "char_start": 897,
+          "char_end": 906,
+          "heading": "GENERELT",
+          "page": 3,
+          "evidence": "g - er tilladt med tydelig kildeangivelse. ## GENERELT Sagsnummer: 2022-35 Dato: 14-01-2022 Tidspunkt: 22:38 Sted: Ved Carlsberg Station Uheldstype: Alvorlig ulykke Uheldskategori: Personpåkørsel Kørselskategori: Togkørsel Infrastrukturforvalter: B"
+        },
+        {
+          "surface": "Carlsberg",
+          "char_start": 1703,
+          "char_end": 1712,
+          "heading": "Underretning",
+          "page": 3,
+          "evidence": "ommissionen fik d. 14-01-2022 kl. 23:13 meddelelse fra DSB's undersøgelsesvagt om en personpåkørsel på fjernsporene ved Carlsberg Station, og at personen var omkommet. ## BESKRIVELSE Kort før Carlsberg S-togsstation omkring km. 2,7 hørte lokomotivf"
+        },
+        {
+          "surface": "Carlsberg",
+          "char_start": 1776,
+          "char_end": 1785,
+          "heading": "BESKRIVELSE",
+          "page": 4,
+          "evidence": "svagt om en personpåkørsel på fjernsporene ved Carlsberg Station, og at personen var omkommet. ## BESKRIVELSE Kort før Carlsberg S-togsstation omkring km. 2,7 hørte lokomotivføreren på regionaltog 2366 et kraftigt bump. Toget var på vej mod øst / K"
+        },
+        {
+          "surface": "Carlsberg",
+          "char_start": 2062,
+          "char_end": 2071,
+          "heading": "BESKRIVELSE",
+          "page": 4,
+          "evidence": "g sted hører lokomotivføreren på regional tog 2589, som var på vej mod Valby / vest, også et bump lige efter passage af Carlsberg S-togsstation, hvilket lokomotivføreren troede var en sten. Ingen af de to lokomotivførere, som kan have fokus rettet m"
+        },
+        {
+          "surface": "Carlsberg",
+          "char_start": 2375,
+          "char_end": 2384,
+          "heading": "BESKRIVELSE",
+          "page": 4,
+          "evidence": "følgende tog blev bedt om at køre med skærpet udkig, og tog 4391 konstaterede en påkørt person i sporet i vest enden af Carlsberg S-togsstation. Videoovervågning viser bl.a. at en person, tilsyneladende forfulgt af to andre personer, kom via rulletr"
+        },
+        {
+          "surface": "Carlsberg",
+          "char_start": 3505,
+          "char_end": 3514,
+          "heading": "BESKRIVELSE",
+          "page": 4,
+          "evidence": "kete i sporet uden for kameraernes synsvidde forud for påkørslen. Figur 1 Oversigt over ulykkessted og de fire spor ved Carlsberg Station Påkørslen skete på et jernbaneområde, der ikke er åbent for offentligheden. De fire tætliggende spor (to fjernt"
+        }
+      ]
+    },
+    {
+      "name": "km. 2,7",
+      "surfaces": [
+        "km. 2,7"
+      ],
+      "category": "kilometre post",
+      "relation": "site",
+      "relation_detail": "approximate site of collision",
+      "confidence": 1.0,
+      "mentions": [
+        {
+          "surface": "km. 2,7",
+          "char_start": 1808,
+          "char_end": 1815,
+          "heading": "BESKRIVELSE",
+          "page": 4,
+          "evidence": "ernsporene ved Carlsberg Station, og at personen var omkommet. ## BESKRIVELSE Kort før Carlsberg S-togsstation omkring km. 2,7 hørte lokomotivføreren på regionaltog 2366 et kraftigt bump. Toget var på vej mod øst / København H. Omkring samme tids"
+        }
+      ]
+    },
+    {
+      "name": "København H",
+      "surfaces": [
+        "København H"
+      ],
+      "category": "passenger terminal",
+      "relation": "route_point",
+      "relation_detail": "direction of train 2366",
+      "confidence": 1.0,
+      "mentions": [
+        {
+          "surface": "København H",
+          "char_start": 1904,
+          "char_end": 1915,
+          "heading": "BESKRIVELSE",
+          "page": 4,
+          "evidence": "g S-togsstation omkring km. 2,7 hørte lokomotivføreren på regionaltog 2366 et kraftigt bump. Toget var på vej mod øst / København H. Omkring samme tidspunkt og sted hører lokomotivføreren på regional tog 2589, som var på vej mod Valby / vest, også et"
+        }
+      ]
+    },
+    {
+      "name": "Valby",
+      "surfaces": [
+        "Valby"
+      ],
+      "category": "station",
+      "relation": "route_point",
+      "relation_detail": "direction of train 2589",
+      "confidence": 1.0,
+      "mentions": [
+        {
+          "surface": "Valby",
+          "char_start": 2013,
+          "char_end": 2018,
+          "heading": "BESKRIVELSE",
+          "page": 4,
+          "evidence": "mod øst / København H. Omkring samme tidspunkt og sted hører lokomotivføreren på regional tog 2589, som var på vej mod Valby / vest, også et bump lige efter passage af Carlsberg S-togsstation, hvilket lokomotivføreren troede var en sten. Ingen"
+        }
+      ]
+    }
+  ]
+}

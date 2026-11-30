@@ -1,0 +1,2179 @@
+{
+  "doc_id": "ES-5443",
+  "model_version": "gemini-3.7-flash",
+  "entities": [
+    {
+      "name": "Pla de Vilanoveta",
+      "surfaces": [
+        "Pla de Vilanoveta",
+        "Lérida"
+      ],
+      "category": "station",
+      "relation": "route_point",
+      "relation_detail": "departure station",
+      "confidence": 0.98,
+      "mentions": [
+        {
+          "surface": "Lérida",
+          "char_start": 2207,
+          "char_end": 2213,
+          "heading": "Informe final de la CIAF",
+          "page": 14,
+          "evidence": "tructura] del tren 90957, el día 28 de julio de 2017 en Madrid, se extracta lo siguiente: Que inician el viaje en Lérida y su destino era Sigüenza. Que iban en la cabina dos agentes [el maquinista y él]. Que antes de salir comp"
+        },
+        {
+          "surface": "Pla de Vilanoveta",
+          "char_start": 16384,
+          "char_end": 16401,
+          "heading": "1. RESUMEN",
+          "page": 5,
+          "evidence": "ó França, el tren 90957 (locomotora aislada UIC 937113340114) de la empresa Ferrovial Railway, procedente de Pla de Vilanoveta (Lérida) y con destino Sigüenza (Guadalajara), a su llegada a la estación mencionada encuentra la señal avanzada en ind"
+        },
+        {
+          "surface": "Lérida",
+          "char_start": 16403,
+          "char_end": 16409,
+          "heading": "1. RESUMEN",
+          "page": 5,
+          "evidence": "n 90957 (locomotora aislada UIC 937113340114) de la empresa Ferrovial Railway, procedente de Pla de Vilanoveta (Lérida) y con destino Sigüenza (Guadalajara), a su llegada a la estación mencionada encuentra la señal avanzada en indicación"
+        },
+        {
+          "surface": "Pla de Vilanoveta",
+          "char_start": 18654,
+          "char_end": 18671,
+          "heading": "2.1.2. Descripción del suceso",
+          "page": 7,
+          "evidence": "provincia de Soria. El tren 90957 (locomotora aislada UIC 937113340114) de la empresa Ferrovial Railway, procedente de Pla de Vilanoveta (Lérida) y con destino Sigüenza (Guadalajara), a su llegada a la estación de Torralba encuentra la señal avanzada E´1 ("
+        },
+        {
+          "surface": "Lérida",
+          "char_start": 18673,
+          "char_end": 18679,
+          "heading": "2.1.2. Descripción del suceso",
+          "page": 7,
+          "evidence": ". El tren 90957 (locomotora aislada UIC 937113340114) de la empresa Ferrovial Railway, procedente de Pla de Vilanoveta (Lérida) y con destino Sigüenza (Guadalajara), a su llegada a la estación de Torralba encuentra la señal avanzada E´1 (p k 160+"
+        },
+        {
+          "surface": "Lérida",
+          "char_start": 25221,
+          "char_end": 25227,
+          "heading": "3.1. RESUMEN DE LAS DECLARACIONES",
+          "page": 13,
+          "evidence": "e conducción B] del tren 90957, el día 28 de julio de 2017 en Madrid, se extracta lo siguiente: Que inician el viaje en Lérida y su destino era Sigüenza. Que iban en la cabina dos agentes [el OMI y él]. Que antes de salir comprobaron el freno de"
+        },
+        {
+          "surface": "Pla de Vilanoveta",
+          "char_start": 29233,
+          "char_end": 29250,
+          "heading": "4.1. DESCRIPCIÓN DEFINITIVA DE LOS ACONTECIMIENTOS",
+          "page": 30,
+          "evidence": "nça, en la provincia de Soria. El tren 90957 (locomotora aislada 334011) de la empresa Ferrovial Railway, procedente de Pla de Vilanoveta (Lérida) y con destino Sigüenza (Guadalajara), a su llegada a la estación de Torralba encuentra la señal"
+        },
+        {
+          "surface": "Lérida",
+          "char_start": 29253,
+          "char_end": 29259,
+          "heading": "4.1. DESCRIPCIÓN DEFINITIVA DE LOS ACONTECIMIENTOS",
+          "page": 30,
+          "evidence": "de Soria. El tren 90957 (locomotora aislada 334011) de la empresa Ferrovial Railway, procedente de Pla de Vilanoveta (Lérida) y con destino Sigüenza (Guadalajara), a su llegada a la estación de Torralba encuentra la señal avanzada"
+        }
+      ]
+    },
+    {
+      "name": "Sigüenza",
+      "surfaces": [
+        "Sigüenza"
+      ],
+      "category": "station",
+      "relation": "route_point",
+      "relation_detail": "destination station",
+      "confidence": 0.98,
+      "mentions": [
+        {
+          "surface": "Sigüenza",
+          "char_start": 2236,
+          "char_end": 2244,
+          "heading": "Informe final de la CIAF",
+          "page": 14,
+          "evidence": "l día 28 de julio de 2017 en Madrid, se extracta lo siguiente: Que inician el viaje en Lérida y su destino era Sigüenza. Que iban en la cabina dos agentes [el maquinista y él]. Que antes de salir comprobaron el freno de la locomoto"
+        },
+        {
+          "surface": "Sigüenza",
+          "char_start": 16425,
+          "char_end": 16433,
+          "heading": "1. RESUMEN",
+          "page": 5,
+          "evidence": "aislada UIC 937113340114) de la empresa Ferrovial Railway, procedente de Pla de Vilanoveta (Lérida) y con destino Sigüenza (Guadalajara), a su llegada a la estación mencionada encuentra la señal avanzada en indicación de anuncio de parada y,"
+        },
+        {
+          "surface": "Sigüenza",
+          "char_start": 18695,
+          "char_end": 18703,
+          "heading": "2.1.2. Descripción del suceso",
+          "page": 7,
+          "evidence": "otora aislada UIC 937113340114) de la empresa Ferrovial Railway, procedente de Pla de Vilanoveta (Lérida) y con destino Sigüenza (Guadalajara), a su llegada a la estación de Torralba encuentra la señal avanzada E´1 (p k 160+315) en indicación de an"
+        },
+        {
+          "surface": "Sigüenza",
+          "char_start": 25245,
+          "char_end": 25253,
+          "heading": "3.1. RESUMEN DE LAS DECLARACIONES",
+          "page": 13,
+          "evidence": "90957, el día 28 de julio de 2017 en Madrid, se extracta lo siguiente: Que inician el viaje en Lérida y su destino era Sigüenza. Que iban en la cabina dos agentes [el OMI y él]. Que antes de salir comprobaron el freno de la locomotora, el apriete"
+        },
+        {
+          "surface": "Sigüenza",
+          "char_start": 29279,
+          "char_end": 29287,
+          "heading": "4.1. DESCRIPCIÓN DEFINITIVA DE LOS ACONTECIMIENTOS",
+          "page": 30,
+          "evidence": "locomotora aislada 334011) de la empresa Ferrovial Railway, procedente de Pla de Vilanoveta (Lérida) y con destino Sigüenza (Guadalajara), a su llegada a la estación de Torralba encuentra la señal avanzada E´1 (p k 160+315) en"
+        }
+      ]
+    },
+    {
+      "name": "Torralba",
+      "surfaces": [
+        "Torralba",
+        "estación de Torralba"
+      ],
+      "category": "station",
+      "relation": "site",
+      "relation_detail": "station of SPAD and start of runaway",
+      "confidence": 1.0,
+      "mentions": [
+        {
+          "surface": "estación de Torralba",
+          "char_start": 1356,
+          "char_end": 1376,
+          "heading": "Informe final de la CIAF",
+          "page": 9,
+          "evidence": "iento de la locomotora. A A SUBSECRETARÍA COMISIÓN DE INVESTIGACIÓN DE ACCIDENTES FERROVIARIOS Señal de entrada E1 a la estación de Torralba. A SUBSECRETARÍA COMISIÓN DE INVESTIGACIÓN DE ACCIDENTES FERROVIARIOS Vista lateral de la locomotora A SUBSECRETARÍA C"
+        },
+        {
+          "surface": "Torralba",
+          "char_start": 1368,
+          "char_end": 1376,
+          "heading": "Informe final de la CIAF",
+          "page": 9,
+          "evidence": "locomotora. A A SUBSECRETARÍA COMISIÓN DE INVESTIGACIÓN DE ACCIDENTES FERROVIARIOS Señal de entrada E1 a la estación de Torralba. A SUBSECRETARÍA COMISIÓN DE INVESTIGACIÓN DE ACCIDENTES FERROVIARIOS Vista lateral de la locomotora A SUBSECRETARÍA C"
+        },
+        {
+          "surface": "Torralba",
+          "char_start": 1758,
+          "char_end": 1766,
+          "heading": "Informe final de la CIAF",
+          "page": 14,
+          "evidence": "en la estación de Medinaceli. Que él sigue apretando el freno y el OMI se baja y coloca los calces. Que en el trayecto [Torralba a Medinaceli] la pendiente media son 10 milésimas. Que entre el momento que se detecta el problema de freno y el de ini"
+        },
+        {
+          "surface": "estación de Torralba",
+          "char_start": 1938,
+          "char_end": 1958,
+          "heading": "Informe final de la CIAF",
+          "page": 14,
+          "evidence": "Que entre el momento que se detecta el problema de freno y el de inicio de la deriva pasaron unos 90 minutos. Que en la estación de Torralba no aseguraron la locomotora con calces De la toma de declaración realizada al OMI [operador de maquinaria de"
+        },
+        {
+          "surface": "Torralba",
+          "char_start": 1950,
+          "char_end": 1958,
+          "heading": "Informe final de la CIAF",
+          "page": 14,
+          "evidence": "momento que se detecta el problema de freno y el de inicio de la deriva pasaron unos 90 minutos. Que en la estación de Torralba no aseguraron la locomotora con calces De la toma de declaración realizada al OMI [operador de maquinaria de"
+        },
+        {
+          "surface": "Torralba",
+          "char_start": 2563,
+          "char_end": 2571,
+          "heading": "Informe final de la CIAF",
+          "page": 14,
+          "evidence": "cía el vehículo, pero la línea no. Que no notaron durante el viaje ninguna anormalidad en el freno. Que en la llegada a Torralba el maquinista le dice que el puesto de mando ordena que se detengan y esperen al personal de seguridad de Adif. Que est"
+        },
+        {
+          "surface": "Torralba",
+          "char_start": 2720,
+          "char_end": 2728,
+          "heading": "Informe final de la CIAF",
+          "page": 14,
+          "evidence": "puesto de mando ordena que se detengan y esperen al personal de seguridad de Adif. Que estando parados en la estación [Torralba] detecta la bajada de la presión en los manómetros de la locomotora y se lo comunica al maquinista. Que aprietan el fre"
+        },
+        {
+          "surface": "estación de Torralba",
+          "char_start": 3598,
+          "char_end": 3618,
+          "heading": "Informe final de la CIAF",
+          "page": 14,
+          "evidence": "omento que se detecta el problema de freno y el de inicio de la deriva pasaron unos 60 minutos, por lo menos. Que en la estación de Torralba no aseguraron la locomotora con calces y en Medinaceli sí. Que en Torralba pensaron que con el freno de mano era sufici"
+        },
+        {
+          "surface": "Torralba",
+          "char_start": 3610,
+          "char_end": 3618,
+          "heading": "Informe final de la CIAF",
+          "page": 14,
+          "evidence": "e detecta el problema de freno y el de inicio de la deriva pasaron unos 60 minutos, por lo menos. Que en la estación de Torralba no aseguraron la locomotora con calces y en Medinaceli sí. Que en Torralba pensaron que con el freno de mano era sufici"
+        },
+        {
+          "surface": "Torralba",
+          "char_start": 3685,
+          "char_end": 3693,
+          "heading": "Informe final de la CIAF",
+          "page": 14,
+          "evidence": "minutos, por lo menos. Que en la estación de Torralba no aseguraron la locomotora con calces y en Medinaceli sí. Que en Torralba pensaron que con el freno de mano era suficiente, pues la locomotora funcionaba y al no tener fugas no se quedaría sin"
+        },
+        {
+          "surface": "estación de Torralba",
+          "char_start": 6419,
+          "char_end": 6439,
+          "heading": "Informe final de la CIAF",
+          "page": 22,
+          "evidence": "rodujeron el día del suceso fugas en el circuito neumático detectadas durante el estacionamiento de la locomotora en la estación de Torralba y la rotura de la transmisión cardan del compresor de aire. SUBSECRETARÍA COMISIÓN DE INVESTIGACIÓN DE ACCIDENTES FERRO"
+        },
+        {
+          "surface": "Torralba",
+          "char_start": 6431,
+          "char_end": 6439,
+          "heading": "Informe final de la CIAF",
+          "page": 22,
+          "evidence": "día del suceso fugas en el circuito neumático detectadas durante el estacionamiento de la locomotora en la estación de Torralba y la rotura de la transmisión cardan del compresor de aire. SUBSECRETARÍA COMISIÓN DE INVESTIGACIÓN DE ACCIDENTES FERRO"
+        },
+        {
+          "surface": "Torralba",
+          "char_start": 8586,
+          "char_end": 8594,
+          "heading": "Informe final de la CIAF",
+          "page": 27,
+          "evidence": "6:26 horas se ocupa el circuito A3 después de rebasar la señal S2/1 hacia la estación de Medinaceli.  de Torralba. SUBSECRETARÍA COMISIÓN DE INVESTIGACIÓN DE ACCIDENTES FERROVIARIOS -  A las 22:39:17 horas el tren 90597 que sigue oc"
+        },
+        {
+          "surface": "Torralba",
+          "char_start": 9541,
+          "char_end": 9549,
+          "heading": "Informe final de la CIAF",
+          "page": 29,
+          "evidence": "Zaragoza se extracta lo siguiente: El CTC de Madrid llama al de Zaragoza y le comunica que el tren 90957, que estaba en Torralba, se ha quedado sin freno y está avanzando por la vía 1 en dirección Medinaceli. Que si pueden que aparten el regional e"
+        },
+        {
+          "surface": "estación de Torralba",
+          "char_start": 11238,
+          "char_end": 11258,
+          "heading": "Informe final de la CIAF",
+          "page": 31,
+          "evidence": "6) en indicación de parada, ha liberado el circuito de vía CV1 (en vía 1) y está ocupando el circuito de vía CVA3 de la estación de Torralba. Seguidamente, el maquinista del tren 90957 comunica al puesto de mando que circulan (están a bordo el OM"
+        },
+        {
+          "surface": "Torralba",
+          "char_start": 11250,
+          "char_end": 11258,
+          "heading": "Informe final de la CIAF",
+          "page": 31,
+          "evidence": "ción de parada, ha liberado el circuito de vía CV1 (en vía 1) y está ocupando el circuito de vía CVA3 de la estación de Torralba. Seguidamente, el maquinista del tren 90957 comunica al puesto de mando que circulan (están a bordo el OM"
+        },
+        {
+          "surface": "estación de Torralba",
+          "char_start": 11652,
+          "char_end": 11672,
+          "heading": "Informe final de la CIAF",
+          "page": 31,
+          "evidence": "l tren 90597 ha liberado el circuito de vía CVE1 y está ocupando el circuito de vía HXRT del trayecto, tras salir de la estación de Torralba. A las 22:35:43 horas el tren 90597 ha liberado el circuito de vía CVA4 y está ocupando el circuito de vía de estaciona"
+        },
+        {
+          "surface": "Torralba",
+          "char_start": 11664,
+          "char_end": 11672,
+          "heading": "Informe final de la CIAF",
+          "page": 31,
+          "evidence": "ha liberado el circuito de vía CVE1 y está ocupando el circuito de vía HXRT del trayecto, tras salir de la estación de Torralba. A las 22:35:43 horas el tren 90597 ha liberado el circuito de vía CVA4 y está ocupando el circuito de vía de estaciona"
+        },
+        {
+          "surface": "estación de Torralba",
+          "char_start": 12370,
+          "char_end": 12390,
+          "heading": "Informe final de la CIAF",
+          "page": 31,
+          "evidence": "nte la insistencia en el accionamiento del freno de estacionamiento. La locomotora desde que inicia el movimiento en la estación de Torralba hasta su detención en la de Medinaceli recorre aproximadamente 8.250 metros en unos 13 minutos. Según la dec"
+        },
+        {
+          "surface": "Torralba",
+          "char_start": 12382,
+          "char_end": 12390,
+          "heading": "Informe final de la CIAF",
+          "page": 31,
+          "evidence": "tencia en el accionamiento del freno de estacionamiento. La locomotora desde que inicia el movimiento en la estación de Torralba hasta su detención en la de Medinaceli recorre aproximadamente 8.250 metros en unos 13 minutos. Según la dec"
+        },
+        {
+          "surface": "estación de Torralba",
+          "char_start": 12885,
+          "char_end": 12907,
+          "heading": "Informe final de la CIAF",
+          "page": 33,
+          "evidence": "encia del incidente no se producen víctimas. SUBSECRETARÍA COMISIÓN DE INVESTIGACIÓN DE ACCIDENTES FERROVIARIOS En la estación de Torralba se actúa insuficientemente sobre el freno de estacionamiento. Desde el momento en que el tren 90957 (locomoto"
+        },
+        {
+          "surface": "Torralba",
+          "char_start": 12899,
+          "char_end": 12907,
+          "heading": "Informe final de la CIAF",
+          "page": 33,
+          "evidence": "dente no se producen víctimas. SUBSECRETARÍA COMISIÓN DE INVESTIGACIÓN DE ACCIDENTES FERROVIARIOS En la estación de Torralba se actúa insuficientemente sobre el freno de estacionamiento. Desde el momento en que el tren 90957 (locomoto"
+        },
+        {
+          "surface": "estación de Torralba",
+          "char_start": 14226,
+          "char_end": 14246,
+          "heading": "Informe final de la CIAF",
+          "page": 33,
+          "evidence": "día del suceso existieron fugas en el circuito neumático detectadas durante el estacionamiento de la locomotora en la estación de Torralba. En el plan de mantenimiento no se contemplaba ningún tipo de inspección sobre la transmisión cardan del compresor de a"
+        },
+        {
+          "surface": "Torralba",
+          "char_start": 14238,
+          "char_end": 14246,
+          "heading": "Informe final de la CIAF",
+          "page": 33,
+          "evidence": "so existieron fugas en el circuito neumático detectadas durante el estacionamiento de la locomotora en la estación de Torralba. En el plan de mantenimiento no se contemplaba ningún tipo de inspección sobre la transmisión cardan del compresor de a"
+        },
+        {
+          "surface": "estación de Torralba",
+          "char_start": 16173,
+          "char_end": 16195,
+          "heading": "1. RESUMEN",
+          "page": 5,
+          "evidence": "nvestigación del incidente nº 0043/2017 ocurrido el 25.07.2017 ## 1. RESUMEN El día 25 de julio de 2017 en la estación de Torralba (Soria) de la línea 200 Madrid Chamartín a Barcelona Estació França, el tren 90957 (locomotora aislada"
+        },
+        {
+          "surface": "Torralba",
+          "char_start": 16187,
+          "char_end": 16195,
+          "heading": "1. RESUMEN",
+          "page": 5,
+          "evidence": "el incidente nº 0043/2017 ocurrido el 25.07.2017 ## 1. RESUMEN El día 25 de julio de 2017 en la estación de Torralba (Soria) de la línea 200 Madrid Chamartín a Barcelona Estació França, el tren 90957 (locomotora aislada"
+        },
+        {
+          "surface": "estación de Torralba",
+          "char_start": 17204,
+          "char_end": 17224,
+          "heading": "1. RESUMEN",
+          "page": 5,
+          "evidence": "a llegada del personal de seguridad de Adif para iniciar el protocolo de seguridad. Durante la parada en la vía 1 de la estación de Torralba, se produce una disminución de la presión en los circuitos de aire comprimido por avería en el compresor, por lo que v"
+        },
+        {
+          "surface": "Torralba",
+          "char_start": 17216,
+          "char_end": 17224,
+          "heading": "1. RESUMEN",
+          "page": 5,
+          "evidence": "l personal de seguridad de Adif para iniciar el protocolo de seguridad. Durante la parada en la vía 1 de la estación de Torralba, se produce una disminución de la presión en los circuitos de aire comprimido por avería en el compresor, por lo que v"
+        },
+        {
+          "surface": "estación de Torralba",
+          "char_start": 18209,
+          "char_end": 18229,
+          "heading": "1. RESUMEN",
+          "page": 5,
+          "evidence": "nte la insistencia en el accionamiento del freno de estacionamiento. La locomotora desde que inicia el movimiento en la estación de Torralba hasta su detención en la de Medinaceli recorre unos 8.250 metros. Como consecuencia del incidente no se producen víctim"
+        },
+        {
+          "surface": "Torralba",
+          "char_start": 18221,
+          "char_end": 18229,
+          "heading": "1. RESUMEN",
+          "page": 5,
+          "evidence": "tencia en el accionamiento del freno de estacionamiento. La locomotora desde que inicia el movimiento en la estación de Torralba hasta su detención en la de Medinaceli recorre unos 8.250 metros. Como consecuencia del incidente no se producen víctim"
+        },
+        {
+          "surface": "estación de Torralba",
+          "char_start": 18446,
+          "char_end": 18466,
+          "heading": "2.1.2. Descripción del suceso",
+          "page": 7,
+          "evidence": "e no se producen víctimas. ## 2.1.2. Descripción del suceso Los hechos tuvieron lugar el día 25 de julio de 2017 en la estación de Torralba, en la línea 200 Madrid Chamartín a Barcelona Estació França, en la provincia de Soria. El tren 90957 (locomotora aisla"
+        },
+        {
+          "surface": "Torralba",
+          "char_start": 18458,
+          "char_end": 18466,
+          "heading": "2.1.2. Descripción del suceso",
+          "page": 7,
+          "evidence": "ucen víctimas. ## 2.1.2. Descripción del suceso Los hechos tuvieron lugar el día 25 de julio de 2017 en la estación de Torralba, en la línea 200 Madrid Chamartín a Barcelona Estació França, en la provincia de Soria. El tren 90957 (locomotora aisla"
+        },
+        {
+          "surface": "estación de Torralba",
+          "char_start": 18737,
+          "char_end": 18757,
+          "heading": "2.1.2. Descripción del suceso",
+          "page": 7,
+          "evidence": "esa Ferrovial Railway, procedente de Pla de Vilanoveta (Lérida) y con destino Sigüenza (Guadalajara), a su llegada a la estación de Torralba encuentra la señal avanzada E´1 (p k 160+315) en indicación de anuncio de parada y, seguidamente, rebasa la señal de en"
+        },
+        {
+          "surface": "Torralba",
+          "char_start": 18749,
+          "char_end": 18757,
+          "heading": "2.1.2. Descripción del suceso",
+          "page": 7,
+          "evidence": "l Railway, procedente de Pla de Vilanoveta (Lérida) y con destino Sigüenza (Guadalajara), a su llegada a la estación de Torralba encuentra la señal avanzada E´1 (p k 160+315) en indicación de anuncio de parada y, seguidamente, rebasa la señal de en"
+        },
+        {
+          "surface": "estación de Torralba",
+          "char_start": 19533,
+          "char_end": 19553,
+          "heading": "2.1.2. Descripción del suceso",
+          "page": 7,
+          "evidence": "nfraestructura (OMI), conocedor del vehículo, y por lo tanto era quien la manejaba. Durante la parada en la vía 1 de la estación de Torralba (p k 157+696), según declaración del OMI y del maquinista, se produce una disminución de la presión en los m"
+        },
+        {
+          "surface": "Torralba",
+          "char_start": 19545,
+          "char_end": 19553,
+          "heading": "2.1.2. Descripción del suceso",
+          "page": 7,
+          "evidence": "ra (OMI), conocedor del vehículo, y por lo tanto era quien la manejaba. Durante la parada en la vía 1 de la estación de Torralba (p k 157+696), según declaración del OMI y del maquinista, se produce una disminución de la presión en los m"
+        },
+        {
+          "surface": "estación de Torralba",
+          "char_start": 20771,
+          "char_end": 20791,
+          "heading": "2.1.2. Descripción del suceso",
+          "page": 7,
+          "evidence": "nte la insistencia en el accionamiento del freno de estacionamiento. La locomotora desde que inicia el movimiento en la estación de Torralba hasta su detención en la de Medinaceli recorre unos 8.250 metros. En sus declaraciones, el OMI y el maquinista indican"
+        },
+        {
+          "surface": "Torralba",
+          "char_start": 20783,
+          "char_end": 20791,
+          "heading": "2.1.2. Descripción del suceso",
+          "page": 7,
+          "evidence": "tencia en el accionamiento del freno de estacionamiento. La locomotora desde que inicia el movimiento en la estación de Torralba hasta su detención en la de Medinaceli recorre unos 8.250 metros. En sus declaraciones, el OMI y el maquinista indican"
+        },
+        {
+          "surface": "estación de Torralba",
+          "char_start": 21134,
+          "char_end": 21154,
+          "heading": "2.1.2. Descripción del suceso",
+          "page": 7,
+          "evidence": "ido fue como mínimo 60 minutos, según el OMI, y de menos de 90 minutos, según el maquinista. También declaran que en la estación de Torralba no aseguraron la locomotora con calces. A las 00:50 horas del día 26.07.2017 la locomotora queda apartada en"
+        },
+        {
+          "surface": "Torralba",
+          "char_start": 21146,
+          "char_end": 21154,
+          "heading": "2.1.2. Descripción del suceso",
+          "page": 7,
+          "evidence": "mínimo 60 minutos, según el OMI, y de menos de 90 minutos, según el maquinista. También declaran que en la estación de Torralba no aseguraron la locomotora con calces. A las 00:50 horas del día 26.07.2017 la locomotora queda apartada en"
+        },
+        {
+          "surface": "Torralba",
+          "char_start": 21528,
+          "char_end": 21536,
+          "heading": "2.1.2. Descripción del suceso",
+          "page": 7,
+          "evidence": "no se producen víctimas. Por lo tanto este suceso consta de dos partes: la primera un rebase de la señal de entrada de Torralba, que no es la de mayor transcendencia, y la segunda el escape de la locomotora, que es el más grave y el que se analiza"
+        },
+        {
+          "surface": "Torralba",
+          "char_start": 23607,
+          "char_end": 23615,
+          "heading": "2.2.3. Descripción de la infraestructura",
+          "page": 11,
+          "evidence": "l 25.07.2017 ## 2.2.3. Descripción de la infraestructura El tramo donde se produce el suceso, entre las estaciones de Torralba y Medinaceli, de la línea 200 Madrid Chamartín a Barcelona Estació França, es de vía doble, electrificada y"
+        },
+        {
+          "surface": "estación de Torralba",
+          "char_start": 23933,
+          "char_end": 23953,
+          "heading": "2.2.3. Descripción de la infraestructura",
+          "page": 11,
+          "evidence": "le (BLAD), con control de tráfico centralizado (CTC) gestionado desde el Puesto de Mando de Madrid Chamartín. La estación de Torralba se encuentra situada en la confluencia de las líneas 200 Madrid Chamartín Barcelona Estació de França y 202 Torralba -"
+        },
+        {
+          "surface": "Torralba",
+          "char_start": 23945,
+          "char_end": 23953,
+          "heading": "2.2.3. Descripción de la infraestructura",
+          "page": 11,
+          "evidence": "con control de tráfico centralizado (CTC) gestionado desde el Puesto de Mando de Madrid Chamartín. La estación de Torralba se encuentra situada en la confluencia de las líneas 200 Madrid Chamartín Barcelona Estació de França y 202 Torralba -"
+        },
+        {
+          "surface": "Torralba",
+          "char_start": 24063,
+          "char_end": 24071,
+          "heading": "2.2.3. Descripción de la infraestructura",
+          "page": 11,
+          "evidence": "e Torralba se encuentra situada en la confluencia de las líneas 200 Madrid Chamartín Barcelona Estació de França y 202 Torralba - Castejón de Ebro. Su situación kilométrica se corresponde con los PK. 00+000 de la línea 202 y el PK 157+696 de la lí"
+        },
+        {
+          "surface": "estación de Torralba",
+          "char_start": 24325,
+          "char_end": 24346,
+          "heading": "2.2.3. Descripción de la infraestructura",
+          "page": 11,
+          "evidence": "ne de 4 vías y se encontraba en mando centralizado en el momento del accidente. El suceso se inicia en la vía 1 de la estación de Torralba (p k 157+696) y finaliza en la estación de Medinaceli (p k 165+962) de la línea 200 Madrid Chamartín a Barcelona Estaci"
+        },
+        {
+          "surface": "Torralba",
+          "char_start": 24338,
+          "char_end": 24346,
+          "heading": "2.2.3. Descripción de la infraestructura",
+          "page": 11,
+          "evidence": "y se encontraba en mando centralizado en el momento del accidente. El suceso se inicia en la vía 1 de la estación de Torralba (p k 157+696) y finaliza en la estación de Medinaceli (p k 165+962) de la línea 200 Madrid Chamartín a Barcelona Estaci"
+        },
+        {
+          "surface": "Torralba",
+          "char_start": 24604,
+          "char_end": 24612,
+          "heading": "2.2.3. Descripción de la infraestructura",
+          "page": 11,
+          "evidence": "de un tramo de 8.266 metros con una pendiente media de 8,34 milésimas (máxima de 12 milésimas y mínima de 6), desde Torralba a Medinaceli. La velocidad máxima es de 150 km/h según el cuadro de velocidades máximas. ## 2.2.5. Obras"
+        },
+        {
+          "surface": "Torralba",
+          "char_start": 24954,
+          "char_end": 24962,
+          "heading": "Notificación",
+          "page": 12,
+          "evidence": "ción El maquinista informa al PM de Madrid Chamartín, a las 22:26:06 horas, que el tren 90957 circula a la deriva desde Torralba, dirección Medinaceli, por la vía 1. ## 3.1. RESUMEN DE LAS DECLARACIONES De la toma de declaración realizada al maqui"
+        },
+        {
+          "surface": "estación de Torralba",
+          "char_start": 25594,
+          "char_end": 25614,
+          "heading": "3.1. RESUMEN DE LAS DECLARACIONES",
+          "page": 13,
+          "evidence": "alidad en el freno. Que tras rebasar [indebidamente] la señal de entrada, el puesto de mando les ordena detenerse en la estación de Torralba. Que estando parados en la estación el OMI detecta bajada de presión en los manómetros y se lo comunica [al maquinista]"
+        },
+        {
+          "surface": "Torralba",
+          "char_start": 25606,
+          "char_end": 25614,
+          "heading": "3.1. RESUMEN DE LAS DECLARACIONES",
+          "page": 13,
+          "evidence": "freno. Que tras rebasar [indebidamente] la señal de entrada, el puesto de mando les ordena detenerse en la estación de Torralba. Que estando parados en la estación el OMI detecta bajada de presión en los manómetros y se lo comunica [al maquinista]"
+        },
+        {
+          "surface": "estación de Torralba",
+          "char_start": 27313,
+          "char_end": 27335,
+          "heading": "3.4.2.1. Señales",
+          "page": 25,
+          "evidence": "liza previa y de pie de señal. La locomotora circula de Este a Oeste, situándose la señal de entrada E1 de la estación de Torralba a una distancia de ## 3.4.2.2. Sistema de control de mando y señalización Las instalaciones técnicas funcionaron c"
+        },
+        {
+          "surface": "Torralba",
+          "char_start": 27327,
+          "char_end": 27335,
+          "heading": "3.4.2.1. Señales",
+          "page": 25,
+          "evidence": "de pie de señal. La locomotora circula de Este a Oeste, situándose la señal de entrada E1 de la estación de Torralba a una distancia de ## 3.4.2.2. Sistema de control de mando y señalización Las instalaciones técnicas funcionaron c"
+        },
+        {
+          "surface": "estación de Torralba",
+          "char_start": 27690,
+          "char_end": 27710,
+          "heading": "3.4.2.2. Sistema de control de mando y señalización",
+          "page": 26,
+          "evidence": "deriva. -  A las 20:27:37 horas el tren 90957 está ocupando el circuito de vía CV1 (en vía 1) de la estación de Torralba, con la aguja 5 orientada a vía 3 y a las 22:25:32 horas sigue ocupado dicho circuito. ## 3.5.1. Medidas tomadas por e"
+        },
+        {
+          "surface": "Torralba",
+          "char_start": 27702,
+          "char_end": 27710,
+          "heading": "3.4.2.2. Sistema de control de mando y señalización",
+          "page": 26,
+          "evidence": "A las 20:27:37 horas el tren 90957 está ocupando el circuito de vía CV1 (en vía 1) de la estación de Torralba, con la aguja 5 orientada a vía 3 y a las 22:25:32 horas sigue ocupado dicho circuito. ## 3.5.1. Medidas tomadas por e"
+        },
+        {
+          "surface": "estación de Torralba",
+          "char_start": 29029,
+          "char_end": 29051,
+          "heading": "4.1. DESCRIPCIÓN DEFINITIVA DE LOS ACONTECIMIENTOS",
+          "page": 30,
+          "evidence": ". DESCRIPCIÓN DEFINITIVA DE LOS ACONTECIMIENTOS Los hechos tuvieron lugar el día 25 de julio de 2017 en la estación de Torralba, en la línea 200 Madrid Chamartín a Barcelona Estació França, en la provincia de Soria. El tren 90957 (locomotora a"
+        },
+        {
+          "surface": "Torralba",
+          "char_start": 29043,
+          "char_end": 29051,
+          "heading": "4.1. DESCRIPCIÓN DEFINITIVA DE LOS ACONTECIMIENTOS",
+          "page": 30,
+          "evidence": "DEFINITIVA DE LOS ACONTECIMIENTOS Los hechos tuvieron lugar el día 25 de julio de 2017 en la estación de Torralba, en la línea 200 Madrid Chamartín a Barcelona Estació França, en la provincia de Soria. El tren 90957 (locomotora a"
+        },
+        {
+          "surface": "estación de Torralba",
+          "char_start": 29328,
+          "char_end": 29350,
+          "heading": "4.1. DESCRIPCIÓN DEFINITIVA DE LOS ACONTECIMIENTOS",
+          "page": 30,
+          "evidence": "l Railway, procedente de Pla de Vilanoveta (Lérida) y con destino Sigüenza (Guadalajara), a su llegada a la estación de Torralba encuentra la señal avanzada E´1 (p k 160+315) en indicación de anuncio de parada y, seguidamente, rebasa"
+        },
+        {
+          "surface": "Torralba",
+          "char_start": 29342,
+          "char_end": 29350,
+          "heading": "4.1. DESCRIPCIÓN DEFINITIVA DE LOS ACONTECIMIENTOS",
+          "page": 30,
+          "evidence": "cedente de Pla de Vilanoveta (Lérida) y con destino Sigüenza (Guadalajara), a su llegada a la estación de Torralba encuentra la señal avanzada E´1 (p k 160+315) en indicación de anuncio de parada y, seguidamente, rebasa"
+        },
+        {
+          "surface": "estación de Torralba",
+          "char_start": 30005,
+          "char_end": 30027,
+          "heading": "4.1. DESCRIPCIÓN DEFINITIVA DE LOS ACONTECIMIENTOS",
+          "page": 30,
+          "evidence": "e circulación de Adif se comunica con el maquinista y le ordena el estacionamiento en la vía 1 de la estación de Torralba, a la espera de la llegada del personal de seguridad de Adif para iniciar el protocolo de seguridad. A las 20:27"
+        },
+        {
+          "surface": "Torralba",
+          "char_start": 30019,
+          "char_end": 30027,
+          "heading": "4.1. DESCRIPCIÓN DEFINITIVA DE LOS ACONTECIMIENTOS",
+          "page": 30,
+          "evidence": "de Adif se comunica con el maquinista y le ordena el estacionamiento en la vía 1 de la estación de Torralba, a la espera de la llegada del personal de seguridad de Adif para iniciar el protocolo de seguridad. A las 20:27"
+        },
+        {
+          "surface": "estación de Torralba",
+          "char_start": 30225,
+          "char_end": 30245,
+          "heading": "4.1. DESCRIPCIÓN DEFINITIVA DE LOS ACONTECIMIENTOS",
+          "page": 30,
+          "evidence": "iar el protocolo de seguridad. A las 20:27:37 horas el tren 90957 está ocupando el circuito de vía CV1 (en vía 1) de la estación de Torralba, con la aguja 5 (p k 158+257) orientada a vía 1, la señal de salida S1/1 (p k 157+520) en indicación de parada y la señ"
+        },
+        {
+          "surface": "Torralba",
+          "char_start": 30237,
+          "char_end": 30245,
+          "heading": "4.1. DESCRIPCIÓN DEFINITIVA DE LOS ACONTECIMIENTOS",
+          "page": 30,
+          "evidence": "colo de seguridad. A las 20:27:37 horas el tren 90957 está ocupando el circuito de vía CV1 (en vía 1) de la estación de Torralba, con la aguja 5 (p k 158+257) orientada a vía 1, la señal de salida S1/1 (p k 157+520) en indicación de parada y la señ"
+        },
+        {
+          "surface": "estación de Torralba",
+          "char_start": 30458,
+          "char_end": 30478,
+          "heading": "4.1. DESCRIPCIÓN DEFINITIVA DE LOS ACONTECIMIENTOS",
+          "page": 30,
+          "evidence": "dicación de parada y la señal de salida S2/1 (p k 158+186) en indicación de parada. Durante la parada en la vía 1 de la estación de Torralba (p k 157+696), según declaración del OMI y del maquinista, se produce una depresión en los manómetros de la locomotora"
+        },
+        {
+          "surface": "Torralba",
+          "char_start": 30470,
+          "char_end": 30478,
+          "heading": "4.1. DESCRIPCIÓN DEFINITIVA DE LOS ACONTECIMIENTOS",
+          "page": 30,
+          "evidence": "parada y la señal de salida S2/1 (p k 158+186) en indicación de parada. Durante la parada en la vía 1 de la estación de Torralba (p k 157+696), según declaración del OMI y del maquinista, se produce una depresión en los manómetros de la locomotora"
+        },
+        {
+          "surface": "Torralba",
+          "char_start": 30991,
+          "char_end": 30999,
+          "heading": "4.1. DESCRIPCIÓN DEFINITIVA DE LOS ACONTECIMIENTOS",
+          "page": 30,
+          "evidence": "ra aislada) con calces antideriva. A las 22:25:32 horas el tren 90957 sigue ocupando el circuito de vía CV1 en vía 1 de Torralba. SUBSECRETARÍA COMISIÓN DE INVESTIGACIÓN DE ACCIDENTES FERROVIARIOS Investigación del incidente nº 0043/2017 ocurrido e"
+        },
+        {
+          "surface": "estación de Torralba",
+          "char_start": 32722,
+          "char_end": 32742,
+          "heading": "4.3.1. Causas directas e inmediatas del suceso, incluidos los factores coadyuvantes relacionados con las acciones de las personas implicadas o las condiciones del material rodante o de las instalaciones técnicas",
+          "page": 35,
+          "evidence": "las condiciones del material rodante o de las instalaciones técnicas El rebase indebido de la señal de entrada E1 de la estación de Torralba se produce por no mantener la debida atención al aspecto de dicha señal por parte del personal de conducción (maquinis"
+        },
+        {
+          "surface": "Torralba",
+          "char_start": 32734,
+          "char_end": 32742,
+          "heading": "4.3.1. Causas directas e inmediatas del suceso, incluidos los factores coadyuvantes relacionados con las acciones de las personas implicadas o las condiciones del material rodante o de las instalaciones técnicas",
+          "page": 35,
+          "evidence": "nes del material rodante o de las instalaciones técnicas El rebase indebido de la señal de entrada E1 de la estación de Torralba se produce por no mantener la debida atención al aspecto de dicha señal por parte del personal de conducción (maquinis"
+        },
+        {
+          "surface": "estación de Torralba",
+          "char_start": 33396,
+          "char_end": 33416,
+          "heading": "4.3.1. Causas directas e inmediatas del suceso, incluidos los factores coadyuvantes relacionados con las acciones de las personas implicadas o las condiciones del material rodante o de las instalaciones técnicas",
+          "page": 35,
+          "evidence": "2017-1). Como factor coadyuvante se apunta la existencia de una declividad superior a 3 milésimas en la vía impar de la estación de Torralba. ## 6. RECOMENDACIONES Agencia Estatal de Seguridad Ferroviaria (AESF), Implementador final = Empresa Ferrovial Railw"
+        },
+        {
+          "surface": "Torralba",
+          "char_start": 33408,
+          "char_end": 33416,
+          "heading": "4.3.1. Causas directas e inmediatas del suceso, incluidos los factores coadyuvantes relacionados con las acciones de las personas implicadas o las condiciones del material rodante o de las instalaciones técnicas",
+          "page": 35,
+          "evidence": "o factor coadyuvante se apunta la existencia de una declividad superior a 3 milésimas en la vía impar de la estación de Torralba. ## 6. RECOMENDACIONES Agencia Estatal de Seguridad Ferroviaria (AESF), Implementador final = Empresa Ferrovial Railw"
+        }
+      ]
+    },
+    {
+      "name": "Medinaceli",
+      "surfaces": [
+        "Medinaceli",
+        "estación de Medinaceli"
+      ],
+      "category": "station",
+      "relation": "site",
+      "relation_detail": "stopping station of runaway train",
+      "confidence": 1.0,
+      "mentions": [
+        {
+          "surface": "estación de Medinaceli",
+          "char_start": 1644,
+          "char_end": 1666,
+          "heading": "Informe final de la CIAF",
+          "page": 14,
+          "evidence": "ACCIDENTES FERROVIARIOS A SUBSECRETARÍA COMISIÓN DE INVESTIGACIÓN DE ACCIDENTES FERROVIARIOS locomotora se detuvo en la estación de Medinaceli. Que él sigue apretando el freno y el OMI se baja y coloca los calces. Que en el trayecto [Torralba a Medinaceli] la pe"
+        },
+        {
+          "surface": "Medinaceli",
+          "char_start": 1656,
+          "char_end": 1666,
+          "heading": "Informe final de la CIAF",
+          "page": 14,
+          "evidence": "ERROVIARIOS A SUBSECRETARÍA COMISIÓN DE INVESTIGACIÓN DE ACCIDENTES FERROVIARIOS locomotora se detuvo en la estación de Medinaceli. Que él sigue apretando el freno y el OMI se baja y coloca los calces. Que en el trayecto [Torralba a Medinaceli] la pe"
+        },
+        {
+          "surface": "Medinaceli",
+          "char_start": 1769,
+          "char_end": 1779,
+          "heading": "Informe final de la CIAF",
+          "page": 14,
+          "evidence": "ión de Medinaceli. Que él sigue apretando el freno y el OMI se baja y coloca los calces. Que en el trayecto [Torralba a Medinaceli] la pendiente media son 10 milésimas. Que entre el momento que se detecta el problema de freno y el de inicio de la der"
+        },
+        {
+          "surface": "Medinaceli",
+          "char_start": 3452,
+          "char_end": 3462,
+          "heading": "Informe final de la CIAF",
+          "page": 14,
+          "evidence": "idamente y ambos apretaban el freno de mano, empujaban con las manos y con los pies, hasta que la locomotora se paró en Medinaceli. Que entre el momento que se detecta el problema de freno y el de inicio de la deriva pasaron unos 60 minutos, por lo m"
+        },
+        {
+          "surface": "Medinaceli",
+          "char_start": 3663,
+          "char_end": 3673,
+          "heading": "Informe final de la CIAF",
+          "page": 14,
+          "evidence": "eriva pasaron unos 60 minutos, por lo menos. Que en la estación de Torralba no aseguraron la locomotora con calces y en Medinaceli sí. Que en Torralba pensaron que con el freno de mano era suficiente, pues la locomotora funcionaba y al no tener fugas"
+        },
+        {
+          "surface": "estación de Medinaceli",
+          "char_start": 8557,
+          "char_end": 8579,
+          "heading": "Informe final de la CIAF",
+          "page": 27,
+          "evidence": "FERROVIARIOS -  A las 22:26:26 horas se ocupa el circuito A3 después de rebasar la señal S2/1 hacia la estación de Medinaceli.  de Torralba. SUBSECRETARÍA COMISIÓN DE INVESTIGACIÓN DE ACCIDENTES FERROVIARIOS -  A las 22:39:17 horas el tren 905"
+        },
+        {
+          "surface": "Medinaceli",
+          "char_start": 8569,
+          "char_end": 8579,
+          "heading": "Informe final de la CIAF",
+          "page": 27,
+          "evidence": "-  A las 22:26:26 horas se ocupa el circuito A3 después de rebasar la señal S2/1 hacia la estación de Medinaceli.  de Torralba. SUBSECRETARÍA COMISIÓN DE INVESTIGACIÓN DE ACCIDENTES FERROVIARIOS -  A las 22:39:17 horas el tren 905"
+        },
+        {
+          "surface": "estación de Medinaceli",
+          "char_start": 8773,
+          "char_end": 8797,
+          "heading": "Informe final de la CIAF",
+          "page": 28,
+          "evidence": "ROVIARIOS -  A las 22:39:17 horas el tren 90597 que sigue ocupando el circuito de estacionamiento de la vía 1 de la estación de Medinaceli, y ocupa el CV A3. El tren queda detenido ocupando los dos mencionados circuitos de vía. SUBSECRETARÍA COMI"
+        },
+        {
+          "surface": "Medinaceli",
+          "char_start": 8787,
+          "char_end": 8797,
+          "heading": "Informe final de la CIAF",
+          "page": 28,
+          "evidence": "A las 22:39:17 horas el tren 90597 que sigue ocupando el circuito de estacionamiento de la vía 1 de la estación de Medinaceli, y ocupa el CV A3. El tren queda detenido ocupando los dos mencionados circuitos de vía. SUBSECRETARÍA COMI"
+        },
+        {
+          "surface": "Medinaceli",
+          "char_start": 9234,
+          "char_end": 9244,
+          "heading": "Informe final de la CIAF",
+          "page": 29,
+          "evidence": "tracta lo siguiente: El maquinista llama al PM y le comunica que se han quedado sin freno y que van retrocediendo hacia Medinaceli. El PM le confirma que no tienen ninguna circulación de frente. De la conversación mantenida a las 22:28:46 horas"
+        },
+        {
+          "surface": "Medinaceli",
+          "char_start": 9618,
+          "char_end": 9628,
+          "heading": "Informe final de la CIAF",
+          "page": 29,
+          "evidence": "comunica que el tren 90957, que estaba en Torralba, se ha quedado sin freno y está avanzando por la vía 1 en dirección Medinaceli. Que si pueden que aparten el regional en el lado par y el CTC de Zaragoza le contesta positivamente y le dice que está"
+        },
+        {
+          "surface": "Medinaceli",
+          "char_start": 10121,
+          "char_end": 10131,
+          "heading": "Informe final de la CIAF",
+          "page": 29,
+          "evidence": "a llama al PM y le comunica que van a 70/80 km/h y éste le dice que existen dos opciones. Una es pasar por desviada en Medinaceli, y a ver si se frena o descarrila por la declividad. Otra es hacerlo por desviada en alguna estación, entre Medinaceli"
+        },
+        {
+          "surface": "Medinaceli",
+          "char_start": 10240,
+          "char_end": 10250,
+          "heading": "Informe final de la CIAF",
+          "page": 29,
+          "evidence": "Medinaceli, y a ver si se frena o descarrila por la declividad. Otra es hacerlo por desviada en alguna estación, entre Medinaceli y Casetas, pero con el peligro de descarrilar y que ha avisado al PM de Zaragoza para que no mande nada en sentido has"
+        },
+        {
+          "surface": "Medinaceli",
+          "char_start": 10799,
+          "char_end": 10809,
+          "heading": "Informe final de la CIAF",
+          "page": 29,
+          "evidence": "e mano bajar la velocidad, que no tienen nada hasta Casetas. Al final el maquinista le comunica al PM que han parado en Medinaceli. A SUBSECRETARÍA COMISIÓN DE INVESTIGACIÓN DE ACCIDENTES FERROVIARIOS El tren 90957 (locomotora aislada) inicia m"
+        },
+        {
+          "surface": "estación de Medinaceli",
+          "char_start": 11448,
+          "char_end": 11470,
+          "heading": "Informe final de la CIAF",
+          "page": 31,
+          "evidence": "o de mando que circulan (están a bordo el OMI y el maquinista) sin control sobre el freno y la tracción, hacia la estación de Medinaceli y que no pueden detener la locomotora. A las 22:27:51 horas el tren 90597 ha liberado el circuito de vía CVE1 y está oc"
+        },
+        {
+          "surface": "Medinaceli",
+          "char_start": 11460,
+          "char_end": 11470,
+          "heading": "Informe final de la CIAF",
+          "page": 31,
+          "evidence": "que circulan (están a bordo el OMI y el maquinista) sin control sobre el freno y la tracción, hacia la estación de Medinaceli y que no pueden detener la locomotora. A las 22:27:51 horas el tren 90597 ha liberado el circuito de vía CVE1 y está oc"
+        },
+        {
+          "surface": "estación de Medinaceli",
+          "char_start": 11821,
+          "char_end": 11843,
+          "heading": "Informe final de la CIAF",
+          "page": 31,
+          "evidence": "n 90597 ha liberado el circuito de vía CVA4 y está ocupando el circuito de vía de estacionamiento CV1 de la vía 1 de la estación de Medinaceli. A las 22:39:17 horas el tren 90597, que sigue ocupando el circuito de vía de estacionamiento de la vía 1, ocupa el CVA"
+        },
+        {
+          "surface": "Medinaceli",
+          "char_start": 11833,
+          "char_end": 11843,
+          "heading": "Informe final de la CIAF",
+          "page": 31,
+          "evidence": "iberado el circuito de vía CVA4 y está ocupando el circuito de vía de estacionamiento CV1 de la vía 1 de la estación de Medinaceli. A las 22:39:17 horas el tren 90597, que sigue ocupando el circuito de vía de estacionamiento de la vía 1, ocupa el CVA"
+        },
+        {
+          "surface": "estación de Medinaceli",
+          "char_start": 12207,
+          "char_end": 12229,
+          "heading": "Informe final de la CIAF",
+          "page": 31,
+          "evidence": "ndo que han logrado detener la locomotora en el p k 166+040, en la zona de los cambios de salida (lado Barcelona) de la estación de Medinaceli (p k 165+962), mediante la insistencia en el accionamiento del freno de estacionamiento. La locomotora desde que inicia"
+        },
+        {
+          "surface": "Medinaceli",
+          "char_start": 12219,
+          "char_end": 12229,
+          "heading": "Informe final de la CIAF",
+          "page": 31,
+          "evidence": "logrado detener la locomotora en el p k 166+040, en la zona de los cambios de salida (lado Barcelona) de la estación de Medinaceli (p k 165+962), mediante la insistencia en el accionamiento del freno de estacionamiento. La locomotora desde que inicia"
+        },
+        {
+          "surface": "Medinaceli",
+          "char_start": 12419,
+          "char_end": 12429,
+          "heading": "Informe final de la CIAF",
+          "page": 31,
+          "evidence": "de estacionamiento. La locomotora desde que inicia el movimiento en la estación de Torralba hasta su detención en la de Medinaceli recorre aproximadamente 8.250 metros en unos 13 minutos. Según la declaración del maquinista llega a circul"
+        },
+        {
+          "surface": "estación de Medinaceli",
+          "char_start": 12673,
+          "char_end": 12695,
+          "heading": "Informe final de la CIAF",
+          "page": 31,
+          "evidence": "una velocidad máxima de 70 km/h. A las 00:50 horas del día 26.07.2017 la locomotora queda apartada en la vía III de la estación de Medinaceli y asegurada con la colocación de tres calces antideriva. Como consecuencia del incidente no se producen víctimas. SUBSE"
+        },
+        {
+          "surface": "Medinaceli",
+          "char_start": 12685,
+          "char_end": 12695,
+          "heading": "Informe final de la CIAF",
+          "page": 31,
+          "evidence": "ad máxima de 70 km/h. A las 00:50 horas del día 26.07.2017 la locomotora queda apartada en la vía III de la estación de Medinaceli y asegurada con la colocación de tres calces antideriva. Como consecuencia del incidente no se producen víctimas. SUBSE"
+        },
+        {
+          "surface": "estación de Medinaceli",
+          "char_start": 17818,
+          "char_end": 17840,
+          "heading": "1. RESUMEN",
+          "page": 5,
+          "evidence": "puesto de mando que circulan (están a bordo el OMI y el maquinista) sin control sobre el freno y la tracción, hacia la estación de Medinaceli, sin poder detener la locomotora. A las 22:40 horas el maquinista vuelve a comunicar con el puesto de mando y le comuni"
+        },
+        {
+          "surface": "Medinaceli",
+          "char_start": 17830,
+          "char_end": 17840,
+          "heading": "1. RESUMEN",
+          "page": 5,
+          "evidence": "ando que circulan (están a bordo el OMI y el maquinista) sin control sobre el freno y la tracción, hacia la estación de Medinaceli, sin poder detener la locomotora. A las 22:40 horas el maquinista vuelve a comunicar con el puesto de mando y le comuni"
+        },
+        {
+          "surface": "estación de Medinaceli",
+          "char_start": 18060,
+          "char_end": 18082,
+          "heading": "1. RESUMEN",
+          "page": 5,
+          "evidence": "de mando y le comunica que han logrado detener la locomotora en la zona de los cambios de salida (lado Barcelona) de la estación de Medinaceli, mediante la insistencia en el accionamiento del freno de estacionamiento. La locomotora desde que inicia el movimiento"
+        },
+        {
+          "surface": "Medinaceli",
+          "char_start": 18072,
+          "char_end": 18082,
+          "heading": "1. RESUMEN",
+          "page": 5,
+          "evidence": "e comunica que han logrado detener la locomotora en la zona de los cambios de salida (lado Barcelona) de la estación de Medinaceli, mediante la insistencia en el accionamiento del freno de estacionamiento. La locomotora desde que inicia el movimiento"
+        },
+        {
+          "surface": "Medinaceli",
+          "char_start": 18258,
+          "char_end": 18268,
+          "heading": "1. RESUMEN",
+          "page": 5,
+          "evidence": "de estacionamiento. La locomotora desde que inicia el movimiento en la estación de Torralba hasta su detención en la de Medinaceli recorre unos 8.250 metros. Como consecuencia del incidente no se producen víctimas. ## 2.1.2. Descripción del suceso L"
+        },
+        {
+          "surface": "estación de Medinaceli",
+          "char_start": 20342,
+          "char_end": 20364,
+          "heading": "2.1.2. Descripción del suceso",
+          "page": 7,
+          "evidence": "l puesto de mando que circulan (están a bordo el OMI y el maquinista) sin control sobre el freno y la tracción hacia la estación de Medinaceli y que no pueden detener la locomotora. A las 22:40 horas el maquinista vuelve a comunicar con el puesto de mando y le c"
+        },
+        {
+          "surface": "Medinaceli",
+          "char_start": 20354,
+          "char_end": 20364,
+          "heading": "2.1.2. Descripción del suceso",
+          "page": 7,
+          "evidence": "mando que circulan (están a bordo el OMI y el maquinista) sin control sobre el freno y la tracción hacia la estación de Medinaceli y que no pueden detener la locomotora. A las 22:40 horas el maquinista vuelve a comunicar con el puesto de mando y le c"
+        },
+        {
+          "surface": "estación de Medinaceli",
+          "char_start": 20608,
+          "char_end": 20630,
+          "heading": "2.1.2. Descripción del suceso",
+          "page": 7,
+          "evidence": "ica que han logrado detener la locomotora en el p k 166+040, en la zona de los cambios de salida (lado Barcelona) de la estación de Medinaceli (p k 165+962), mediante la insistencia en el accionamiento del freno de estacionamiento. La locomotora desde que inicia"
+        },
+        {
+          "surface": "Medinaceli",
+          "char_start": 20620,
+          "char_end": 20630,
+          "heading": "2.1.2. Descripción del suceso",
+          "page": 7,
+          "evidence": "logrado detener la locomotora en el p k 166+040, en la zona de los cambios de salida (lado Barcelona) de la estación de Medinaceli (p k 165+962), mediante la insistencia en el accionamiento del freno de estacionamiento. La locomotora desde que inicia"
+        },
+        {
+          "surface": "Medinaceli",
+          "char_start": 20820,
+          "char_end": 20830,
+          "heading": "2.1.2. Descripción del suceso",
+          "page": 7,
+          "evidence": "de estacionamiento. La locomotora desde que inicia el movimiento en la estación de Torralba hasta su detención en la de Medinaceli recorre unos 8.250 metros. En sus declaraciones, el OMI y el maquinista indican que entre el momento que se detecta el"
+        },
+        {
+          "surface": "estación de Medinaceli",
+          "char_start": 21296,
+          "char_end": 21319,
+          "heading": "2.1.2. Descripción del suceso",
+          "page": 7,
+          "evidence": "motora con calces. A las 00:50 horas del día 26.07.2017 la locomotora queda apartada en la vía 3 de la estación de Medinaceli y asegurada con la colocación de tres calces antideriva. Como consecuencia del incidente no se producen víctimas. Por l"
+        },
+        {
+          "surface": "Medinaceli",
+          "char_start": 21309,
+          "char_end": 21319,
+          "heading": "2.1.2. Descripción del suceso",
+          "page": 7,
+          "evidence": "lces. A las 00:50 horas del día 26.07.2017 la locomotora queda apartada en la vía 3 de la estación de Medinaceli y asegurada con la colocación de tres calces antideriva. Como consecuencia del incidente no se producen víctimas. Por l"
+        },
+        {
+          "surface": "Medinaceli",
+          "char_start": 23618,
+          "char_end": 23628,
+          "heading": "2.2.3. Descripción de la infraestructura",
+          "page": 11,
+          "evidence": "7 ## 2.2.3. Descripción de la infraestructura El tramo donde se produce el suceso, entre las estaciones de Torralba y Medinaceli, de la línea 200 Madrid Chamartín a Barcelona Estació França, es de vía doble, electrificada y de ancho i"
+        },
+        {
+          "surface": "estación de Medinaceli",
+          "char_start": 24378,
+          "char_end": 24400,
+          "heading": "2.2.3. Descripción de la infraestructura",
+          "page": 11,
+          "evidence": "el momento del accidente. El suceso se inicia en la vía 1 de la estación de Torralba (p k 157+696) y finaliza en la estación de Medinaceli (p k 165+962) de la línea 200 Madrid Chamartín a Barcelona Estació França. Se trata de un tramo de 8.266 metros con una"
+        },
+        {
+          "surface": "Medinaceli",
+          "char_start": 24390,
+          "char_end": 24400,
+          "heading": "2.2.3. Descripción de la infraestructura",
+          "page": 11,
+          "evidence": "del accidente. El suceso se inicia en la vía 1 de la estación de Torralba (p k 157+696) y finaliza en la estación de Medinaceli (p k 165+962) de la línea 200 Madrid Chamartín a Barcelona Estació França. Se trata de un tramo de 8.266 metros con una"
+        },
+        {
+          "surface": "Medinaceli",
+          "char_start": 24617,
+          "char_end": 24627,
+          "heading": "2.2.3. Descripción de la infraestructura",
+          "page": 11,
+          "evidence": "de 8.266 metros con una pendiente media de 8,34 milésimas (máxima de 12 milésimas y mínima de 6), desde Torralba a Medinaceli. La velocidad máxima es de 150 km/h según el cuadro de velocidades máximas. ## 2.2.5. Obras en el lugar o c"
+        },
+        {
+          "surface": "Medinaceli",
+          "char_start": 24974,
+          "char_end": 24984,
+          "heading": "Notificación",
+          "page": 12,
+          "evidence": "nforma al PM de Madrid Chamartín, a las 22:26:06 horas, que el tren 90957 circula a la deriva desde Torralba, dirección Medinaceli, por la vía 1. ## 3.1. RESUMEN DE LAS DECLARACIONES De la toma de declaración realizada al maquinista [con título de c"
+        },
+        {
+          "surface": "Medinaceli",
+          "char_start": 28217,
+          "char_end": 28227,
+          "heading": "3.5.1. Medidas tomadas por el personal de circulación",
+          "page": 28,
+          "evidence": "ea apartado en la estación de Arcos de Jalón para que su locomotora 253058 socorra a la locomotora 334011 en Medinaceli, donde ésta queda estacionada. El día 28 de julio de 2017 la Gerencia de Material de la Dirección de Seguridad en la"
+        },
+        {
+          "surface": "Medinaceli",
+          "char_start": 28460,
+          "char_end": 28470,
+          "heading": "3.5.1. Medidas tomadas por el personal de circulación",
+          "page": 28,
+          "evidence": "d en la Circulación de Adif proporciona al Jefe de Seguridad de Ferrovial Railway las condiciones de circulación, desde Medinaceli a los talleres de Fuencarral (Madrid). Para el traslado de la locomotora del suceso: se requiere que sea remolcada por"
+        }
+      ]
+    },
+    {
+      "name": "200",
+      "surfaces": [
+        "línea 200 Madrid Chamartín a Barcelona Estació França",
+        "línea 200 Madrid Chamartín  Barcelona Estació de França",
+        "línea 200",
+        "200"
+      ],
+      "category": "line",
+      "relation": "site",
+      "relation_detail": "line of occurrence",
+      "confidence": 0.99,
+      "mentions": [
+        {
+          "surface": "línea 200 Madrid Chamartín a Barcelona Estació França",
+          "char_start": 16214,
+          "char_end": 16273,
+          "heading": "1. RESUMEN",
+          "page": 5,
+          "evidence": "currido el 25.07.2017 ## 1. RESUMEN El día 25 de julio de 2017 en la estación de Torralba (Soria) de la línea 200 Madrid Chamartín a Barcelona Estació França, el tren 90957 (locomotora aislada UIC 937113340114) de la empresa Ferrovial Railway, procedente de Pla de Vi"
+        },
+        {
+          "surface": "línea 200",
+          "char_start": 16214,
+          "char_end": 16224,
+          "heading": "1. RESUMEN",
+          "page": 5,
+          "evidence": "currido el 25.07.2017 ## 1. RESUMEN El día 25 de julio de 2017 en la estación de Torralba (Soria) de la línea 200 Madrid Chamartín a Barcelona Estació França, el tren 90957 (locomotora aislada UIC 937113340114) de la e"
+        },
+        {
+          "surface": "200",
+          "char_start": 16221,
+          "char_end": 16224,
+          "heading": "1. RESUMEN",
+          "page": 5,
+          "evidence": "el 25.07.2017 ## 1. RESUMEN El día 25 de julio de 2017 en la estación de Torralba (Soria) de la línea 200 Madrid Chamartín a Barcelona Estació França, el tren 90957 (locomotora aislada UIC 937113340114) de la e"
+        },
+        {
+          "surface": "línea 200 Madrid Chamartín a Barcelona Estació França",
+          "char_start": 18474,
+          "char_end": 18527,
+          "heading": "2.1.2. Descripción del suceso",
+          "page": 7,
+          "evidence": "## 2.1.2. Descripción del suceso Los hechos tuvieron lugar el día 25 de julio de 2017 en la estación de Torralba, en la línea 200 Madrid Chamartín a Barcelona Estació França, en la provincia de Soria. El tren 90957 (locomotora aislada UIC 937113340114) de la empresa Ferrovial Railway, procede"
+        },
+        {
+          "surface": "línea 200",
+          "char_start": 18474,
+          "char_end": 18483,
+          "heading": "2.1.2. Descripción del suceso",
+          "page": 7,
+          "evidence": "## 2.1.2. Descripción del suceso Los hechos tuvieron lugar el día 25 de julio de 2017 en la estación de Torralba, en la línea 200 Madrid Chamartín a Barcelona Estació França, en la provincia de Soria. El tren 90957 (locomotora aislada UIC 9371133401"
+        },
+        {
+          "surface": "200",
+          "char_start": 18480,
+          "char_end": 18483,
+          "heading": "2.1.2. Descripción del suceso",
+          "page": 7,
+          "evidence": ".2. Descripción del suceso Los hechos tuvieron lugar el día 25 de julio de 2017 en la estación de Torralba, en la línea 200 Madrid Chamartín a Barcelona Estació França, en la provincia de Soria. El tren 90957 (locomotora aislada UIC 9371133401"
+        },
+        {
+          "surface": "línea 200 Madrid Chamartín a Barcelona Estació França",
+          "char_start": 23636,
+          "char_end": 23694,
+          "heading": "2.2.3. Descripción de la infraestructura",
+          "page": 11,
+          "evidence": "ipción de la infraestructura El tramo donde se produce el suceso, entre las estaciones de Torralba y Medinaceli, de la línea 200 Madrid Chamartín a Barcelona Estació França, es de vía doble, electrificada y de ancho ibérico. El bloqueo es de liberación automática en vía dobl"
+        },
+        {
+          "surface": "línea 200",
+          "char_start": 23636,
+          "char_end": 23645,
+          "heading": "2.2.3. Descripción de la infraestructura",
+          "page": 11,
+          "evidence": "ipción de la infraestructura El tramo donde se produce el suceso, entre las estaciones de Torralba y Medinaceli, de la línea 200 Madrid Chamartín a Barcelona Estació França, es de vía doble, electrificada y de ancho ibérico. El bloqu"
+        },
+        {
+          "surface": "200",
+          "char_start": 23642,
+          "char_end": 23645,
+          "heading": "2.2.3. Descripción de la infraestructura",
+          "page": 11,
+          "evidence": "de la infraestructura El tramo donde se produce el suceso, entre las estaciones de Torralba y Medinaceli, de la línea 200 Madrid Chamartín a Barcelona Estació França, es de vía doble, electrificada y de ancho ibérico. El bloqu"
+        },
+        {
+          "surface": "200",
+          "char_start": 24007,
+          "char_end": 24010,
+          "heading": "2.2.3. Descripción de la infraestructura",
+          "page": 11,
+          "evidence": "de el Puesto de Mando de Madrid Chamartín. La estación de Torralba se encuentra situada en la confluencia de las líneas 200 Madrid Chamartín Barcelona Estació de França y 202 Torralba - Castejón de Ebro. Su situación kilométrica se correspond"
+        },
+        {
+          "surface": "línea 200",
+          "char_start": 24189,
+          "char_end": 24198,
+          "heading": "2.2.3. Descripción de la infraestructura",
+          "page": 11,
+          "evidence": "ba - Castejón de Ebro. Su situación kilométrica se corresponde con los PK. 00+000 de la línea 202 y el PK 157+696 de la línea 200. Dispone de 4 vías y se encontraba en mando centralizado en el momento del accidente. El suceso se inicia en la vía 1"
+        },
+        {
+          "surface": "200",
+          "char_start": 24195,
+          "char_end": 24198,
+          "heading": "2.2.3. Descripción de la infraestructura",
+          "page": 11,
+          "evidence": "astejón de Ebro. Su situación kilométrica se corresponde con los PK. 00+000 de la línea 202 y el PK 157+696 de la línea 200. Dispone de 4 vías y se encontraba en mando centralizado en el momento del accidente. El suceso se inicia en la vía 1"
+        },
+        {
+          "surface": "línea 200 Madrid Chamartín a Barcelona Estació França",
+          "char_start": 24421,
+          "char_end": 24474,
+          "heading": "2.2.3. Descripción de la infraestructura",
+          "page": 11,
+          "evidence": "icia en la vía 1 de la estación de Torralba (p k 157+696) y finaliza en la estación de Medinaceli (p k 165+962) de la línea 200 Madrid Chamartín a Barcelona Estació França. Se trata de un tramo de 8.266 metros con una pendiente media de 8,34 milésimas (máxima de 12 milésimas y mínima de 6)"
+        },
+        {
+          "surface": "línea 200",
+          "char_start": 24421,
+          "char_end": 24430,
+          "heading": "2.2.3. Descripción de la infraestructura",
+          "page": 11,
+          "evidence": "icia en la vía 1 de la estación de Torralba (p k 157+696) y finaliza en la estación de Medinaceli (p k 165+962) de la línea 200 Madrid Chamartín a Barcelona Estació França. Se trata de un tramo de 8.266 metros con una pendiente media de 8,34 milés"
+        },
+        {
+          "surface": "200",
+          "char_start": 24427,
+          "char_end": 24430,
+          "heading": "2.2.3. Descripción de la infraestructura",
+          "page": 11,
+          "evidence": "n la vía 1 de la estación de Torralba (p k 157+696) y finaliza en la estación de Medinaceli (p k 165+962) de la línea 200 Madrid Chamartín a Barcelona Estació França. Se trata de un tramo de 8.266 metros con una pendiente media de 8,34 milés"
+        },
+        {
+          "surface": "línea 200 Madrid Chamartín a Barcelona Estació França",
+          "char_start": 29062,
+          "char_end": 29116,
+          "heading": "4.1. DESCRIPCIÓN DEFINITIVA DE LOS ACONTECIMIENTOS",
+          "page": 30,
+          "evidence": "CONTECIMIENTOS Los hechos tuvieron lugar el día 25 de julio de 2017 en la estación de Torralba, en la línea 200 Madrid Chamartín a Barcelona Estació França, en la provincia de Soria. El tren 90957 (locomotora aislada 334011) de la empresa Ferrovial Railway, procedente de Pla"
+        },
+        {
+          "surface": "línea 200",
+          "char_start": 29062,
+          "char_end": 29072,
+          "heading": "4.1. DESCRIPCIÓN DEFINITIVA DE LOS ACONTECIMIENTOS",
+          "page": 30,
+          "evidence": "CONTECIMIENTOS Los hechos tuvieron lugar el día 25 de julio de 2017 en la estación de Torralba, en la línea 200 Madrid Chamartín a Barcelona Estació França, en la provincia de Soria. El tren 90957 (locomotora aislada 334011) de la"
+        },
+        {
+          "surface": "200",
+          "char_start": 29069,
+          "char_end": 29072,
+          "heading": "4.1. DESCRIPCIÓN DEFINITIVA DE LOS ACONTECIMIENTOS",
+          "page": 30,
+          "evidence": "MIENTOS Los hechos tuvieron lugar el día 25 de julio de 2017 en la estación de Torralba, en la línea 200 Madrid Chamartín a Barcelona Estació França, en la provincia de Soria. El tren 90957 (locomotora aislada 334011) de la"
+        }
+      ]
+    },
+    {
+      "name": "vía 1",
+      "surfaces": [
+        "vía 1",
+        "vía 1, impar",
+        "vía impar"
+      ],
+      "category": "track",
+      "relation": "site",
+      "relation_detail": "track where SPAD and runaway occurred",
+      "confidence": 0.95,
+      "mentions": [
+        {
+          "surface": "vía 1",
+          "char_start": 8758,
+          "char_end": 8763,
+          "heading": "Informe final de la CIAF",
+          "page": 28,
+          "evidence": "ACCIDENTES FERROVIARIOS -  A las 22:39:17 horas el tren 90597 que sigue ocupando el circuito de estacionamiento de la vía 1 de la estación de Medinaceli, y ocupa el CV A3. El tren queda detenido ocupando los dos mencionados ci"
+        },
+        {
+          "surface": "vía 1",
+          "char_start": 9599,
+          "char_end": 9604,
+          "heading": "Informe final de la CIAF",
+          "page": 29,
+          "evidence": "al de Zaragoza y le comunica que el tren 90957, que estaba en Torralba, se ha quedado sin freno y está avanzando por la vía 1 en dirección Medinaceli. Que si pueden que aparten el regional en el lado par y el CTC de Zaragoza le contesta positiva"
+        },
+        {
+          "surface": "vía 1",
+          "char_start": 11185,
+          "char_end": 11190,
+          "heading": "Informe final de la CIAF",
+          "page": 31,
+          "evidence": "en 90957 ha rebasado la señal salida S2/1 (p k 158+186) en indicación de parada, ha liberado el circuito de vía CV1 (en vía 1) y está ocupando el circuito de vía CVA3 de la estación de Torralba. Seguidamente, el maquinista del tren 90957 c"
+        },
+        {
+          "surface": "vía 1",
+          "char_start": 11809,
+          "char_end": 11814,
+          "heading": "Informe final de la CIAF",
+          "page": 31,
+          "evidence": "horas el tren 90597 ha liberado el circuito de vía CVA4 y está ocupando el circuito de vía de estacionamiento CV1 de la vía 1 de la estación de Medinaceli. A las 22:39:17 horas el tren 90597, que sigue ocupando el circuito de vía de estacionamie"
+        },
+        {
+          "surface": "vía 1",
+          "char_start": 11944,
+          "char_end": 11949,
+          "heading": "Informe final de la CIAF",
+          "page": 31,
+          "evidence": "ación de Medinaceli. A las 22:39:17 horas el tren 90597, que sigue ocupando el circuito de vía de estacionamiento de la vía 1, ocupa el CVA3. El tren queda detenido ocupando los dos mencionados circuitos de vía. Seguidamente, el maquinista infor"
+        },
+        {
+          "surface": "vía 1",
+          "char_start": 17046,
+          "char_end": 17051,
+          "heading": "1. RESUMEN",
+          "page": 5,
+          "evidence": "base indebido, el responsable de circulación de Adif se comunica con el maquinista y le ordena el estacionamiento en la vía 1 de la estación, a la espera de la llegada del personal de seguridad de Adif para iniciar el protocolo de seguridad. Dur"
+        },
+        {
+          "surface": "vía 1",
+          "char_start": 17192,
+          "char_end": 17197,
+          "heading": "1. RESUMEN",
+          "page": 5,
+          "evidence": "espera de la llegada del personal de seguridad de Adif para iniciar el protocolo de seguridad. Durante la parada en la vía 1 de la estación de Torralba, se produce una disminución de la presión en los circuitos de aire comprimido por avería en"
+        },
+        {
+          "surface": "vía 1",
+          "char_start": 19075,
+          "char_end": 19080,
+          "heading": "2.1.2. Descripción del suceso",
+          "page": 7,
+          "evidence": "base indebido, el responsable de circulación de Adif se comunica con el maquinista y le ordena el estacionamiento en la vía 1, a la espera de la llegada del personal de seguridad de Adif para iniciar el protocolo de seguridad. La locomotora circ"
+        },
+        {
+          "surface": "vía 1",
+          "char_start": 19521,
+          "char_end": 19526,
+          "heading": "2.1.2. Descripción del suceso",
+          "page": 7,
+          "evidence": "uinaria de infraestructura (OMI), conocedor del vehículo, y por lo tanto era quien la manejaba. Durante la parada en la vía 1 de la estación de Torralba (p k 157+696), según declaración del OMI y del maquinista, se produce una disminución"
+        },
+        {
+          "surface": "vía 1",
+          "char_start": 24313,
+          "char_end": 24318,
+          "heading": "2.2.3. Descripción de la infraestructura",
+          "page": 11,
+          "evidence": "a 200. Dispone de 4 vías y se encontraba en mando centralizado en el momento del accidente. El suceso se inicia en la vía 1 de la estación de Torralba (p k 157+696) y finaliza en la estación de Medinaceli (p k 165+962) de la línea 200 Madrid"
+        },
+        {
+          "surface": "vía 1",
+          "char_start": 24993,
+          "char_end": 24998,
+          "heading": "Notificación",
+          "page": 12,
+          "evidence": "rid Chamartín, a las 22:26:06 horas, que el tren 90957 circula a la deriva desde Torralba, dirección Medinaceli, por la vía 1. ## 3.1. RESUMEN DE LAS DECLARACIONES De la toma de declaración realizada al maquinista [con título de conducción B] d"
+        },
+        {
+          "surface": "vía 1",
+          "char_start": 27674,
+          "char_end": 27680,
+          "heading": "3.4.2.2. Sistema de control de mando y señalización",
+          "page": 26,
+          "evidence": "ín del suceso de deriva. -  A las 20:27:37 horas el tren 90957 está ocupando el circuito de vía CV1 (en vía 1) de la estación de Torralba, con la aguja 5 orientada a vía 3 y a las 22:25:32 horas sigue ocupado dicho circuito. #"
+        },
+        {
+          "surface": "vía 1",
+          "char_start": 27962,
+          "char_end": 27967,
+          "heading": "3.5.1. Medidas tomadas por el personal de circulación",
+          "page": 28,
+          "evidence": "e circulación Desde el PM de Chamartín se coordina la operativa con el PM de Zaragoza para despejar de circulaciones la vía 1 hasta la estación de Casetas, debido a la declividad hasta esta estación. El PM determina que el tren 84533 de Renfe Me"
+        },
+        {
+          "surface": "vía 1",
+          "char_start": 29989,
+          "char_end": 29995,
+          "heading": "4.1. DESCRIPCIÓN DEFINITIVA DE LOS ACONTECIMIENTOS",
+          "page": 30,
+          "evidence": "responsable de circulación de Adif se comunica con el maquinista y le ordena el estacionamiento en la vía 1 de la estación de Torralba, a la espera de la llegada del personal de seguridad de Adif para iniciar el pro"
+        },
+        {
+          "surface": "vía 1",
+          "char_start": 30212,
+          "char_end": 30217,
+          "heading": "4.1. DESCRIPCIÓN DEFINITIVA DE LOS ACONTECIMIENTOS",
+          "page": 30,
+          "evidence": "dif para iniciar el protocolo de seguridad. A las 20:27:37 horas el tren 90957 está ocupando el circuito de vía CV1 (en vía 1) de la estación de Torralba, con la aguja 5 (p k 158+257) orientada a vía 1, la señal de salida S1/1 (p k 157+520) en i"
+        },
+        {
+          "surface": "vía 1",
+          "char_start": 30288,
+          "char_end": 30293,
+          "heading": "4.1. DESCRIPCIÓN DEFINITIVA DE LOS ACONTECIMIENTOS",
+          "page": 30,
+          "evidence": "57 está ocupando el circuito de vía CV1 (en vía 1) de la estación de Torralba, con la aguja 5 (p k 158+257) orientada a vía 1, la señal de salida S1/1 (p k 157+520) en indicación de parada y la señal de salida S2/1 (p k 158+186) en indicación de"
+        },
+        {
+          "surface": "vía 1",
+          "char_start": 30446,
+          "char_end": 30451,
+          "heading": "4.1. DESCRIPCIÓN DEFINITIVA DE LOS ACONTECIMIENTOS",
+          "page": 30,
+          "evidence": "7+520) en indicación de parada y la señal de salida S2/1 (p k 158+186) en indicación de parada. Durante la parada en la vía 1 de la estación de Torralba (p k 157+696), según declaración del OMI y del maquinista, se produce una depresión en los m"
+        },
+        {
+          "surface": "vía 1",
+          "char_start": 30982,
+          "char_end": 30987,
+          "heading": "4.1. DESCRIPCIÓN DEFINITIVA DE LOS ACONTECIMIENTOS",
+          "page": 30,
+          "evidence": "(locomotora aislada) con calces antideriva. A las 22:25:32 horas el tren 90957 sigue ocupando el circuito de vía CV1 en vía 1 de Torralba. SUBSECRETARÍA COMISIÓN DE INVESTIGACIÓN DE ACCIDENTES FERROVIARIOS Investigación del incidente nº 0043/201"
+        },
+        {
+          "surface": "vía impar",
+          "char_start": 33380,
+          "char_end": 33389,
+          "heading": "4.3.1. Causas directas e inmediatas del suceso, incluidos los factores coadyuvantes relacionados con las acciones de las personas implicadas o las condiciones del material rodante o de las instalaciones técnicas",
+          "page": 35,
+          "evidence": "ecomendación 43/2017-1). Como factor coadyuvante se apunta la existencia de una declividad superior a 3 milésimas en la vía impar de la estación de Torralba. ## 6. RECOMENDACIONES Agencia Estatal de Seguridad Ferroviaria (AESF), Implementador fina"
+        }
+      ]
+    },
+    {
+      "name": "señal de entrada E1",
+      "surfaces": [
+        "señal de entrada E1",
+        "Señal de entrada E1",
+        "señal de entrada",
+        "E1"
+      ],
+      "category": "signal",
+      "relation": "site",
+      "relation_detail": "passed at danger",
+      "confidence": 0.99,
+      "mentions": [
+        {
+          "surface": "Señal de entrada E1",
+          "char_start": 1331,
+          "char_end": 1350,
+          "heading": "Informe final de la CIAF",
+          "page": 9,
+          "evidence": "as en el plan de mantenimiento de la locomotora. A A SUBSECRETARÍA COMISIÓN DE INVESTIGACIÓN DE ACCIDENTES FERROVIARIOS Señal de entrada E1 a la estación de Torralba. A SUBSECRETARÍA COMISIÓN DE INVESTIGACIÓN DE ACCIDENTES FERROVIARIOS Vista lateral de la lo"
+        },
+        {
+          "surface": "E1",
+          "char_start": 1348,
+          "char_end": 1350,
+          "heading": "Informe final de la CIAF",
+          "page": 9,
+          "evidence": "mantenimiento de la locomotora. A A SUBSECRETARÍA COMISIÓN DE INVESTIGACIÓN DE ACCIDENTES FERROVIARIOS Señal de entrada E1 a la estación de Torralba. A SUBSECRETARÍA COMISIÓN DE INVESTIGACIÓN DE ACCIDENTES FERROVIARIOS Vista lateral de la lo"
+        },
+        {
+          "surface": "señal de entrada E1",
+          "char_start": 8344,
+          "char_end": 8363,
+          "heading": "Informe final de la CIAF",
+          "page": 26,
+          "evidence": "OVIARIOS - 1.092 metros y con una rampa media de 7,3 milésimas, en el sentido del tren. Respecto a la visibilidad de la señal de entrada E1 se considera buena SUBSECRETARÍA COMISIÓN DE INVESTIGACIÓN DE ACCIDENTES FERROVIARIOS -  A las 22:26:26 horas se"
+        },
+        {
+          "surface": "señal de entrada",
+          "char_start": 8344,
+          "char_end": 8360,
+          "heading": "Informe final de la CIAF",
+          "page": 26,
+          "evidence": "OVIARIOS - 1.092 metros y con una rampa media de 7,3 milésimas, en el sentido del tren. Respecto a la visibilidad de la señal de entrada E1 se considera buena SUBSECRETARÍA COMISIÓN DE INVESTIGACIÓN DE ACCIDENTES FERROVIARIOS -  A las 22:26:26 horas s"
+        },
+        {
+          "surface": "E1",
+          "char_start": 8361,
+          "char_end": 8363,
+          "heading": "Informe final de la CIAF",
+          "page": 26,
+          "evidence": "metros y con una rampa media de 7,3 milésimas, en el sentido del tren. Respecto a la visibilidad de la señal de entrada E1 se considera buena SUBSECRETARÍA COMISIÓN DE INVESTIGACIÓN DE ACCIDENTES FERROVIARIOS -  A las 22:26:26 horas se"
+        },
+        {
+          "surface": "señal de entrada",
+          "char_start": 16577,
+          "char_end": 16593,
+          "heading": "1. RESUMEN",
+          "page": 5,
+          "evidence": "gada a la estación mencionada encuentra la señal avanzada en indicación de anuncio de parada y, seguidamente, rebasa la señal de entrada, a las 20:25 horas, en indicación de parada. La locomotora circulaba con el sistema ASFA analógico desconectado desde o"
+        },
+        {
+          "surface": "señal de entrada E1",
+          "char_start": 18866,
+          "char_end": 18885,
+          "heading": "2.1.2. Descripción del suceso",
+          "page": 7,
+          "evidence": "de Torralba encuentra la señal avanzada E´1 (p k 160+315) en indicación de anuncio de parada y, seguidamente, rebasa la señal de entrada E1 (p k 158+788), a las 20:25 horas, en indicación de parada. Tras el rebase indebido, el responsable de circulación de Ad"
+        },
+        {
+          "surface": "señal de entrada",
+          "char_start": 18866,
+          "char_end": 18882,
+          "heading": "2.1.2. Descripción del suceso",
+          "page": 7,
+          "evidence": "de Torralba encuentra la señal avanzada E´1 (p k 160+315) en indicación de anuncio de parada y, seguidamente, rebasa la señal de entrada E1 (p k 158+788), a las 20:25 horas, en indicación de parada. Tras el rebase indebido, el responsable de circulación de"
+        },
+        {
+          "surface": "E1",
+          "char_start": 18883,
+          "char_end": 18885,
+          "heading": "2.1.2. Descripción del suceso",
+          "page": 7,
+          "evidence": "ntra la señal avanzada E´1 (p k 160+315) en indicación de anuncio de parada y, seguidamente, rebasa la señal de entrada E1 (p k 158+788), a las 20:25 horas, en indicación de parada. Tras el rebase indebido, el responsable de circulación de Ad"
+        },
+        {
+          "surface": "señal de entrada",
+          "char_start": 21508,
+          "char_end": 21524,
+          "heading": "2.1.2. Descripción del suceso",
+          "page": 7,
+          "evidence": "uencia del incidente no se producen víctimas. Por lo tanto este suceso consta de dos partes: la primera un rebase de la señal de entrada de Torralba, que no es la de mayor transcendencia, y la segunda el escape de la locomotora, que es el más grave y el qu"
+        },
+        {
+          "surface": "señal de entrada",
+          "char_start": 25530,
+          "char_end": 25546,
+          "heading": "3.1. RESUMEN DE LAS DECLARACIONES",
+          "page": 13,
+          "evidence": "de los manómetros. Que no notaron durante el viaje ninguna anormalidad en el freno. Que tras rebasar [indebidamente] la señal de entrada, el puesto de mando les ordena detenerse en la estación de Torralba. Que estando parados en la estación el OMI detecta"
+        },
+        {
+          "surface": "señal de entrada",
+          "char_start": 26754,
+          "char_end": 26770,
+          "heading": "3.4.1.4. Visibilidad desde la cabina de la locomotora de la señal rebasada indebidamente.",
+          "page": 25,
+          "evidence": "do con el morro largo, la visibilidad no es óptima, pero sí suficiente: El que hace de conductor tiene una visión de la señal de entrada (situada a la derecha) desde bastante lejos hasta la proximidad de la misma. Por el contrario, el maquinista conocedor"
+        },
+        {
+          "surface": "señal de entrada",
+          "char_start": 26976,
+          "char_end": 26992,
+          "heading": "3.4.1.4. Visibilidad desde la cabina de la locomotora de la señal rebasada indebidamente.",
+          "page": 25,
+          "evidence": "ontrario, el maquinista conocedor de la línea va situado en el lado opuesto (izquierdo), lo que le impide distinguir la señal de entrada. Visibilidad desde el puesto de conducción ## 3.4.2.1. Señales La señal de entrada E1 (p k 158+788) está situada en el"
+        },
+        {
+          "surface": "señal de entrada E1",
+          "char_start": 27060,
+          "char_end": 27079,
+          "heading": "3.4.2.1. Señales",
+          "page": 25,
+          "evidence": "do), lo que le impide distinguir la señal de entrada. Visibilidad desde el puesto de conducción ## 3.4.2.1. Señales La señal de entrada E1 (p k 158+788) está situada en el lado derecho de la vía. Es una señal alta de tres focos, estando dotada de baliza p"
+        },
+        {
+          "surface": "señal de entrada",
+          "char_start": 27060,
+          "char_end": 27076,
+          "heading": "3.4.2.1. Señales",
+          "page": 25,
+          "evidence": "do), lo que le impide distinguir la señal de entrada. Visibilidad desde el puesto de conducción ## 3.4.2.1. Señales La señal de entrada E1 (p k 158+788) está situada en el lado derecho de la vía. Es una señal alta de tres focos, estando dotada de baliz"
+        },
+        {
+          "surface": "E1",
+          "char_start": 27077,
+          "char_end": 27079,
+          "heading": "3.4.2.1. Señales",
+          "page": 25,
+          "evidence": "pide distinguir la señal de entrada. Visibilidad desde el puesto de conducción ## 3.4.2.1. Señales La señal de entrada E1 (p k 158+788) está situada en el lado derecho de la vía. Es una señal alta de tres focos, estando dotada de baliza p"
+        },
+        {
+          "surface": "señal de entrada E1",
+          "char_start": 27281,
+          "char_end": 27303,
+          "heading": "3.4.2.1. Señales",
+          "page": 25,
+          "evidence": "s focos, estando dotada de baliza previa y de pie de señal. La locomotora circula de Este a Oeste, situándose la señal de entrada E1 de la estación de Torralba a una distancia de ## 3.4.2.2. Sistema de control de mando y señalización Las inst"
+        },
+        {
+          "surface": "señal de entrada",
+          "char_start": 27281,
+          "char_end": 27299,
+          "heading": "3.4.2.1. Señales",
+          "page": 25,
+          "evidence": "s focos, estando dotada de baliza previa y de pie de señal. La locomotora circula de Este a Oeste, situándose la señal de entrada E1 de la estación de Torralba a una distancia de ## 3.4.2.2. Sistema de control de mando y señalización Las"
+        },
+        {
+          "surface": "E1",
+          "char_start": 27301,
+          "char_end": 27303,
+          "heading": "3.4.2.1. Señales",
+          "page": 25,
+          "evidence": "dotada de baliza previa y de pie de señal. La locomotora circula de Este a Oeste, situándose la señal de entrada E1 de la estación de Torralba a una distancia de ## 3.4.2.2. Sistema de control de mando y señalización Las inst"
+        },
+        {
+          "surface": "señal de entrada E1",
+          "char_start": 29474,
+          "char_end": 29496,
+          "heading": "4.1. DESCRIPCIÓN DEFINITIVA DE LOS ACONTECIMIENTOS",
+          "page": 30,
+          "evidence": "uentra la señal avanzada E´1 (p k 160+315) en indicación de anuncio de parada y, seguidamente, rebasa la señal de entrada E1 (p k 158+788) a las 20:25 horas en indicación de parada. La locomotora circulaba con el sistema ASFA a"
+        },
+        {
+          "surface": "señal de entrada",
+          "char_start": 29474,
+          "char_end": 29492,
+          "heading": "4.1. DESCRIPCIÓN DEFINITIVA DE LOS ACONTECIMIENTOS",
+          "page": 30,
+          "evidence": "uentra la señal avanzada E´1 (p k 160+315) en indicación de anuncio de parada y, seguidamente, rebasa la señal de entrada E1 (p k 158+788) a las 20:25 horas en indicación de parada. La locomotora circulaba con el sistema ASF"
+        },
+        {
+          "surface": "E1",
+          "char_start": 29494,
+          "char_end": 29496,
+          "heading": "4.1. DESCRIPCIÓN DEFINITIVA DE LOS ACONTECIMIENTOS",
+          "page": 30,
+          "evidence": "nzada E´1 (p k 160+315) en indicación de anuncio de parada y, seguidamente, rebasa la señal de entrada E1 (p k 158+788) a las 20:25 horas en indicación de parada. La locomotora circulaba con el sistema ASFA a"
+        },
+        {
+          "surface": "señal de entrada",
+          "char_start": 31877,
+          "char_end": 31895,
+          "heading": "4.2. DELIBERACIÓN",
+          "page": 32,
+          "evidence": "na del maquinista en su lado izquierdo y del OMI en el lado derecho pudo dificultar la visión de la señal de entrada por el maquinista, al estar situada ésta a la derecha de la vía y en una curva a derechas en el sentido de la marcha."
+        },
+        {
+          "surface": "señal de entrada E1",
+          "char_start": 32696,
+          "char_end": 32715,
+          "heading": "4.3.1. Causas directas e inmediatas del suceso, incluidos los factores coadyuvantes relacionados con las acciones de las personas implicadas o las condiciones del material rodante o de las instalaciones técnicas",
+          "page": 35,
+          "evidence": "las personas implicadas o las condiciones del material rodante o de las instalaciones técnicas El rebase indebido de la señal de entrada E1 de la estación de Torralba se produce por no mantener la debida atención al aspecto de dicha señal por parte del perso"
+        },
+        {
+          "surface": "señal de entrada",
+          "char_start": 32696,
+          "char_end": 32712,
+          "heading": "4.3.1. Causas directas e inmediatas del suceso, incluidos los factores coadyuvantes relacionados con las acciones de las personas implicadas o las condiciones del material rodante o de las instalaciones técnicas",
+          "page": 35,
+          "evidence": "las personas implicadas o las condiciones del material rodante o de las instalaciones técnicas El rebase indebido de la señal de entrada E1 de la estación de Torralba se produce por no mantener la debida atención al aspecto de dicha señal por parte del pe"
+        },
+        {
+          "surface": "E1",
+          "char_start": 32713,
+          "char_end": 32715,
+          "heading": "4.3.1. Causas directas e inmediatas del suceso, incluidos los factores coadyuvantes relacionados con las acciones de las personas implicadas o las condiciones del material rodante o de las instalaciones técnicas",
+          "page": 35,
+          "evidence": "icadas o las condiciones del material rodante o de las instalaciones técnicas El rebase indebido de la señal de entrada E1 de la estación de Torralba se produce por no mantener la debida atención al aspecto de dicha señal por parte del perso"
+        }
+      ]
+    },
+    {
+      "name": "señal avanzada E´1",
+      "surfaces": [
+        "señal avanzada E´1",
+        "señal avanzada",
+        "E´1"
+      ],
+      "category": "signal",
+      "relation": "site",
+      "relation_detail": "advance signal displaying caution",
+      "confidence": 0.97,
+      "mentions": [
+        {
+          "surface": "señal avanzada",
+          "char_start": 16500,
+          "char_end": 16514,
+          "heading": "1. RESUMEN",
+          "page": 5,
+          "evidence": "de Pla de Vilanoveta (Lérida) y con destino Sigüenza (Guadalajara), a su llegada a la estación mencionada encuentra la señal avanzada en indicación de anuncio de parada y, seguidamente, rebasa la señal de entrada, a las 20:25 horas, en indicación de par"
+        },
+        {
+          "surface": "señal avanzada E´1",
+          "char_start": 18771,
+          "char_end": 18789,
+          "heading": "2.1.2. Descripción del suceso",
+          "page": 7,
+          "evidence": "de Pla de Vilanoveta (Lérida) y con destino Sigüenza (Guadalajara), a su llegada a la estación de Torralba encuentra la señal avanzada E´1 (p k 160+315) en indicación de anuncio de parada y, seguidamente, rebasa la señal de entrada E1 (p k 158+788), a las 20"
+        },
+        {
+          "surface": "señal avanzada",
+          "char_start": 18771,
+          "char_end": 18785,
+          "heading": "2.1.2. Descripción del suceso",
+          "page": 7,
+          "evidence": "de Pla de Vilanoveta (Lérida) y con destino Sigüenza (Guadalajara), a su llegada a la estación de Torralba encuentra la señal avanzada E´1 (p k 160+315) en indicación de anuncio de parada y, seguidamente, rebasa la señal de entrada E1 (p k 158+788), a la"
+        },
+        {
+          "surface": "E´1",
+          "char_start": 18786,
+          "char_end": 18789,
+          "heading": "2.1.2. Descripción del suceso",
+          "page": 7,
+          "evidence": "oveta (Lérida) y con destino Sigüenza (Guadalajara), a su llegada a la estación de Torralba encuentra la señal avanzada E´1 (p k 160+315) en indicación de anuncio de parada y, seguidamente, rebasa la señal de entrada E1 (p k 158+788), a las 20"
+        },
+        {
+          "surface": "señal avanzada E´1",
+          "char_start": 29365,
+          "char_end": 29384,
+          "heading": "4.1. DESCRIPCIÓN DEFINITIVA DE LOS ACONTECIMIENTOS",
+          "page": 30,
+          "evidence": "oveta (Lérida) y con destino Sigüenza (Guadalajara), a su llegada a la estación de Torralba encuentra la señal avanzada E´1 (p k 160+315) en indicación de anuncio de parada y, seguidamente, rebasa la señal de entrada E1 (p k"
+        },
+        {
+          "surface": "señal avanzada",
+          "char_start": 29365,
+          "char_end": 29379,
+          "heading": "4.1. DESCRIPCIÓN DEFINITIVA DE LOS ACONTECIMIENTOS",
+          "page": 30,
+          "evidence": "oveta (Lérida) y con destino Sigüenza (Guadalajara), a su llegada a la estación de Torralba encuentra la señal avanzada E´1 (p k 160+315) en indicación de anuncio de parada y, seguidamente, rebasa la señal de entrada E1 ("
+        },
+        {
+          "surface": "E´1",
+          "char_start": 29381,
+          "char_end": 29384,
+          "heading": "4.1. DESCRIPCIÓN DEFINITIVA DE LOS ACONTECIMIENTOS",
+          "page": 30,
+          "evidence": "y con destino Sigüenza (Guadalajara), a su llegada a la estación de Torralba encuentra la señal avanzada E´1 (p k 160+315) en indicación de anuncio de parada y, seguidamente, rebasa la señal de entrada E1 (p k"
+        }
+      ]
+    },
+    {
+      "name": "señal salida S2/1",
+      "surfaces": [
+        "señal salida S2/1",
+        "señal S2/1",
+        "S2/1"
+      ],
+      "category": "signal",
+      "relation": "site",
+      "relation_detail": "exit signal passed during runaway",
+      "confidence": 0.96,
+      "mentions": [
+        {
+          "surface": "señal S2/1",
+          "char_start": 8534,
+          "char_end": 8545,
+          "heading": "Informe final de la CIAF",
+          "page": 27,
+          "evidence": "TIGACIÓN DE ACCIDENTES FERROVIARIOS -  A las 22:26:26 horas se ocupa el circuito A3 después de rebasar la señal S2/1 hacia la estación de Medinaceli.  de Torralba. SUBSECRETARÍA COMISIÓN DE INVESTIGACIÓN DE ACCIDENTES FERROVIARIOS -"
+        },
+        {
+          "surface": "S2/1",
+          "char_start": 8541,
+          "char_end": 8545,
+          "heading": "Informe final de la CIAF",
+          "page": 27,
+          "evidence": "N DE ACCIDENTES FERROVIARIOS -  A las 22:26:26 horas se ocupa el circuito A3 después de rebasar la señal S2/1 hacia la estación de Medinaceli.  de Torralba. SUBSECRETARÍA COMISIÓN DE INVESTIGACIÓN DE ACCIDENTES FERROVIARIOS -"
+        },
+        {
+          "surface": "señal salida S2/1",
+          "char_start": 11089,
+          "char_end": 11106,
+          "heading": "Informe final de la CIAF",
+          "page": 31,
+          "evidence": "vía (1, impar) al entrar en deriva por insuficiencia de freno, y a las 22:26:26 horas el tren 90957 ha rebasado la señal salida S2/1 (p k 158+186) en indicación de parada, ha liberado el circuito de vía CV1 (en vía 1) y está ocupando el circuito de vía"
+        },
+        {
+          "surface": "S2/1",
+          "char_start": 11102,
+          "char_end": 11106,
+          "heading": "Informe final de la CIAF",
+          "page": 31,
+          "evidence": "mpar) al entrar en deriva por insuficiencia de freno, y a las 22:26:26 horas el tren 90957 ha rebasado la señal salida S2/1 (p k 158+186) en indicación de parada, ha liberado el circuito de vía CV1 (en vía 1) y está ocupando el circuito de vía"
+        },
+        {
+          "surface": "S2/1",
+          "char_start": 30378,
+          "char_end": 30382,
+          "heading": "4.1. DESCRIPCIÓN DEFINITIVA DE LOS ACONTECIMIENTOS",
+          "page": 30,
+          "evidence": "a 5 (p k 158+257) orientada a vía 1, la señal de salida S1/1 (p k 157+520) en indicación de parada y la señal de salida S2/1 (p k 158+186) en indicación de parada. Durante la parada en la vía 1 de la estación de Torralba (p k 157+696), según de"
+        }
+      ]
+    },
+    {
+      "name": "señal de salida S1/1",
+      "surfaces": [
+        "señal de salida S1/1",
+        "S1/1"
+      ],
+      "category": "signal",
+      "relation": "site",
+      "relation_detail": "exit signal in stop position",
+      "confidence": 0.95,
+      "mentions": [
+        {
+          "surface": "señal de salida S1/1",
+          "char_start": 30298,
+          "char_end": 30318,
+          "heading": "4.1. DESCRIPCIÓN DEFINITIVA DE LOS ACONTECIMIENTOS",
+          "page": 30,
+          "evidence": "upando el circuito de vía CV1 (en vía 1) de la estación de Torralba, con la aguja 5 (p k 158+257) orientada a vía 1, la señal de salida S1/1 (p k 157+520) en indicación de parada y la señal de salida S2/1 (p k 158+186) en indicación de parada. Durante la parad"
+        },
+        {
+          "surface": "S1/1",
+          "char_start": 30314,
+          "char_end": 30318,
+          "heading": "4.1. DESCRIPCIÓN DEFINITIVA DE LOS ACONTECIMIENTOS",
+          "page": 30,
+          "evidence": "to de vía CV1 (en vía 1) de la estación de Torralba, con la aguja 5 (p k 158+257) orientada a vía 1, la señal de salida S1/1 (p k 157+520) en indicación de parada y la señal de salida S2/1 (p k 158+186) en indicación de parada. Durante la parad"
+        }
+      ]
+    },
+    {
+      "name": "aguja 5",
+      "surfaces": [
+        "aguja 5"
+      ],
+      "category": "switch",
+      "relation": "site",
+      "relation_detail": "switch at Torralba station",
+      "confidence": 0.95,
+      "mentions": [
+        {
+          "surface": "aguja 5",
+          "char_start": 27719,
+          "char_end": 27726,
+          "heading": "3.4.2.2. Sistema de control de mando y señalización",
+          "page": 26,
+          "evidence": "horas el tren 90957 está ocupando el circuito de vía CV1 (en vía 1) de la estación de Torralba, con la aguja 5 orientada a vía 3 y a las 22:25:32 horas sigue ocupado dicho circuito. ## 3.5.1. Medidas tomadas por el personal de ci"
+        },
+        {
+          "surface": "aguja 5",
+          "char_start": 30254,
+          "char_end": 30261,
+          "heading": "4.1. DESCRIPCIÓN DEFINITIVA DE LOS ACONTECIMIENTOS",
+          "page": 30,
+          "evidence": ". A las 20:27:37 horas el tren 90957 está ocupando el circuito de vía CV1 (en vía 1) de la estación de Torralba, con la aguja 5 (p k 158+257) orientada a vía 1, la señal de salida S1/1 (p k 157+520) en indicación de parada y la señal de salida S2/"
+        }
+      ]
+    },
+    {
+      "name": "160+315",
+      "surfaces": [
+        "160+315",
+        "p k 160+315"
+      ],
+      "category": "kilometre post",
+      "relation": "site",
+      "relation_detail": "location of advance signal",
+      "confidence": 0.95,
+      "mentions": [
+        {
+          "surface": "p k 160+315",
+          "char_start": 18791,
+          "char_end": 18802,
+          "heading": "2.1.2. Descripción del suceso",
+          "page": 7,
+          "evidence": "(Lérida) y con destino Sigüenza (Guadalajara), a su llegada a la estación de Torralba encuentra la señal avanzada E´1 (p k 160+315) en indicación de anuncio de parada y, seguidamente, rebasa la señal de entrada E1 (p k 158+788), a las 20:25 horas, en"
+        },
+        {
+          "surface": "160+315",
+          "char_start": 18795,
+          "char_end": 18802,
+          "heading": "2.1.2. Descripción del suceso",
+          "page": 7,
+          "evidence": "rida) y con destino Sigüenza (Guadalajara), a su llegada a la estación de Torralba encuentra la señal avanzada E´1 (p k 160+315) en indicación de anuncio de parada y, seguidamente, rebasa la señal de entrada E1 (p k 158+788), a las 20:25 horas, en"
+        },
+        {
+          "surface": "p k 160+315",
+          "char_start": 29387,
+          "char_end": 29400,
+          "heading": "4.1. DESCRIPCIÓN DEFINITIVA DE LOS ACONTECIMIENTOS",
+          "page": 30,
+          "evidence": "n destino Sigüenza (Guadalajara), a su llegada a la estación de Torralba encuentra la señal avanzada E´1 (p k 160+315) en indicación de anuncio de parada y, seguidamente, rebasa la señal de entrada E1 (p k 158+788) a la"
+        },
+        {
+          "surface": "160+315",
+          "char_start": 29393,
+          "char_end": 29400,
+          "heading": "4.1. DESCRIPCIÓN DEFINITIVA DE LOS ACONTECIMIENTOS",
+          "page": 30,
+          "evidence": "tino Sigüenza (Guadalajara), a su llegada a la estación de Torralba encuentra la señal avanzada E´1 (p k 160+315) en indicación de anuncio de parada y, seguidamente, rebasa la señal de entrada E1 (p k 158+788) a la"
+        }
+      ]
+    },
+    {
+      "name": "158+788",
+      "surfaces": [
+        "158+788",
+        "p k 158+788"
+      ],
+      "category": "kilometre post",
+      "relation": "site",
+      "relation_detail": "location of entry signal E1",
+      "confidence": 0.98,
+      "mentions": [
+        {
+          "surface": "p k 158+788",
+          "char_start": 18887,
+          "char_end": 18898,
+          "heading": "2.1.2. Descripción del suceso",
+          "page": 7,
+          "evidence": "la señal avanzada E´1 (p k 160+315) en indicación de anuncio de parada y, seguidamente, rebasa la señal de entrada E1 (p k 158+788), a las 20:25 horas, en indicación de parada. Tras el rebase indebido, el responsable de circulación de Adif se comunic"
+        },
+        {
+          "surface": "158+788",
+          "char_start": 18891,
+          "char_end": 18898,
+          "heading": "2.1.2. Descripción del suceso",
+          "page": 7,
+          "evidence": "señal avanzada E´1 (p k 160+315) en indicación de anuncio de parada y, seguidamente, rebasa la señal de entrada E1 (p k 158+788), a las 20:25 horas, en indicación de parada. Tras el rebase indebido, el responsable de circulación de Adif se comunic"
+        },
+        {
+          "surface": "p k 158+788",
+          "char_start": 27081,
+          "char_end": 27092,
+          "heading": "3.4.2.1. Señales",
+          "page": 25,
+          "evidence": "distinguir la señal de entrada. Visibilidad desde el puesto de conducción ## 3.4.2.1. Señales La señal de entrada E1 (p k 158+788) está situada en el lado derecho de la vía. Es una señal alta de tres focos, estando dotada de baliza previa y de pi"
+        },
+        {
+          "surface": "158+788",
+          "char_start": 27085,
+          "char_end": 27092,
+          "heading": "3.4.2.1. Señales",
+          "page": 25,
+          "evidence": "tinguir la señal de entrada. Visibilidad desde el puesto de conducción ## 3.4.2.1. Señales La señal de entrada E1 (p k 158+788) está situada en el lado derecho de la vía. Es una señal alta de tres focos, estando dotada de baliza previa y de pi"
+        },
+        {
+          "surface": "p k 158+788",
+          "char_start": 29499,
+          "char_end": 29512,
+          "heading": "4.1. DESCRIPCIÓN DEFINITIVA DE LOS ACONTECIMIENTOS",
+          "page": 30,
+          "evidence": "E´1 (p k 160+315) en indicación de anuncio de parada y, seguidamente, rebasa la señal de entrada E1 (p k 158+788) a las 20:25 horas en indicación de parada. La locomotora circulaba con el sistema ASFA analógico descon"
+        },
+        {
+          "surface": "158+788",
+          "char_start": 29505,
+          "char_end": 29512,
+          "heading": "4.1. DESCRIPCIÓN DEFINITIVA DE LOS ACONTECIMIENTOS",
+          "page": 30,
+          "evidence": "(p k 160+315) en indicación de anuncio de parada y, seguidamente, rebasa la señal de entrada E1 (p k 158+788) a las 20:25 horas en indicación de parada. La locomotora circulaba con el sistema ASFA analógico descon"
+        }
+      ]
+    },
+    {
+      "name": "158+257",
+      "surfaces": [
+        "158+257",
+        "p k 158+257"
+      ],
+      "category": "kilometre post",
+      "relation": "site",
+      "relation_detail": "location of switch 5",
+      "confidence": 0.95,
+      "mentions": [
+        {
+          "surface": "p k 158+257",
+          "char_start": 30263,
+          "char_end": 30274,
+          "heading": "4.1. DESCRIPCIÓN DEFINITIVA DE LOS ACONTECIMIENTOS",
+          "page": 30,
+          "evidence": "0:27:37 horas el tren 90957 está ocupando el circuito de vía CV1 (en vía 1) de la estación de Torralba, con la aguja 5 (p k 158+257) orientada a vía 1, la señal de salida S1/1 (p k 157+520) en indicación de parada y la señal de salida S2/1 (p k 158+18"
+        },
+        {
+          "surface": "158+257",
+          "char_start": 30267,
+          "char_end": 30274,
+          "heading": "4.1. DESCRIPCIÓN DEFINITIVA DE LOS ACONTECIMIENTOS",
+          "page": 30,
+          "evidence": ":37 horas el tren 90957 está ocupando el circuito de vía CV1 (en vía 1) de la estación de Torralba, con la aguja 5 (p k 158+257) orientada a vía 1, la señal de salida S1/1 (p k 157+520) en indicación de parada y la señal de salida S2/1 (p k 158+18"
+        }
+      ]
+    },
+    {
+      "name": "158+186",
+      "surfaces": [
+        "158+186",
+        "p k 158+186"
+      ],
+      "category": "kilometre post",
+      "relation": "site",
+      "relation_detail": "location of exit signal S2/1",
+      "confidence": 0.95,
+      "mentions": [
+        {
+          "surface": "p k 158+186",
+          "char_start": 11108,
+          "char_end": 11119,
+          "heading": "Informe final de la CIAF",
+          "page": 31,
+          "evidence": "al entrar en deriva por insuficiencia de freno, y a las 22:26:26 horas el tren 90957 ha rebasado la señal salida S2/1 (p k 158+186) en indicación de parada, ha liberado el circuito de vía CV1 (en vía 1) y está ocupando el circuito de vía CVA3 de la e"
+        },
+        {
+          "surface": "158+186",
+          "char_start": 11112,
+          "char_end": 11119,
+          "heading": "Informe final de la CIAF",
+          "page": 31,
+          "evidence": "entrar en deriva por insuficiencia de freno, y a las 22:26:26 horas el tren 90957 ha rebasado la señal salida S2/1 (p k 158+186) en indicación de parada, ha liberado el circuito de vía CV1 (en vía 1) y está ocupando el circuito de vía CVA3 de la e"
+        },
+        {
+          "surface": "p k 158+186",
+          "char_start": 30384,
+          "char_end": 30395,
+          "heading": "4.1. DESCRIPCIÓN DEFINITIVA DE LOS ACONTECIMIENTOS",
+          "page": 30,
+          "evidence": "k 158+257) orientada a vía 1, la señal de salida S1/1 (p k 157+520) en indicación de parada y la señal de salida S2/1 (p k 158+186) en indicación de parada. Durante la parada en la vía 1 de la estación de Torralba (p k 157+696), según declaración del"
+        },
+        {
+          "surface": "158+186",
+          "char_start": 30388,
+          "char_end": 30395,
+          "heading": "4.1. DESCRIPCIÓN DEFINITIVA DE LOS ACONTECIMIENTOS",
+          "page": 30,
+          "evidence": "58+257) orientada a vía 1, la señal de salida S1/1 (p k 157+520) en indicación de parada y la señal de salida S2/1 (p k 158+186) en indicación de parada. Durante la parada en la vía 1 de la estación de Torralba (p k 157+696), según declaración del"
+        }
+      ]
+    },
+    {
+      "name": "157+696",
+      "surfaces": [
+        "157+696",
+        "PK 157+696",
+        "p k 157+696"
+      ],
+      "category": "kilometre post",
+      "relation": "site",
+      "relation_detail": "kilometre post of Torralba station",
+      "confidence": 0.95,
+      "mentions": [
+        {
+          "surface": "p k 157+696",
+          "char_start": 19555,
+          "char_end": 19566,
+          "heading": "2.1.2. Descripción del suceso",
+          "page": 7,
+          "evidence": "conocedor del vehículo, y por lo tanto era quien la manejaba. Durante la parada en la vía 1 de la estación de Torralba (p k 157+696), según declaración del OMI y del maquinista, se produce una disminución de la presión en los manómetros de"
+        },
+        {
+          "surface": "157+696",
+          "char_start": 19559,
+          "char_end": 19566,
+          "heading": "2.1.2. Descripción del suceso",
+          "page": 7,
+          "evidence": "cedor del vehículo, y por lo tanto era quien la manejaba. Durante la parada en la vía 1 de la estación de Torralba (p k 157+696), según declaración del OMI y del maquinista, se produce una disminución de la presión en los manómetros de"
+        },
+        {
+          "surface": "PK 157+696",
+          "char_start": 24172,
+          "char_end": 24182,
+          "heading": "2.2.3. Descripción de la infraestructura",
+          "page": 11,
+          "evidence": "ança y 202 Torralba - Castejón de Ebro. Su situación kilométrica se corresponde con los PK. 00+000 de la línea 202 y el PK 157+696 de la línea 200. Dispone de 4 vías y se encontraba en mando centralizado en el momento del accidente. El suceso se ini"
+        },
+        {
+          "surface": "157+696",
+          "char_start": 24175,
+          "char_end": 24182,
+          "heading": "2.2.3. Descripción de la infraestructura",
+          "page": 11,
+          "evidence": "a y 202 Torralba - Castejón de Ebro. Su situación kilométrica se corresponde con los PK. 00+000 de la línea 202 y el PK 157+696 de la línea 200. Dispone de 4 vías y se encontraba en mando centralizado en el momento del accidente. El suceso se ini"
+        },
+        {
+          "surface": "p k 157+696",
+          "char_start": 24348,
+          "char_end": 24359,
+          "heading": "2.2.3. Descripción de la infraestructura",
+          "page": 11,
+          "evidence": "traba en mando centralizado en el momento del accidente. El suceso se inicia en la vía 1 de la estación de Torralba (p k 157+696) y finaliza en la estación de Medinaceli (p k 165+962) de la línea 200 Madrid Chamartín a Barcelona Estació França. Se"
+        },
+        {
+          "surface": "157+696",
+          "char_start": 24352,
+          "char_end": 24359,
+          "heading": "2.2.3. Descripción de la infraestructura",
+          "page": 11,
+          "evidence": "a en mando centralizado en el momento del accidente. El suceso se inicia en la vía 1 de la estación de Torralba (p k 157+696) y finaliza en la estación de Medinaceli (p k 165+962) de la línea 200 Madrid Chamartín a Barcelona Estació França. Se"
+        },
+        {
+          "surface": "p k 157+696",
+          "char_start": 30480,
+          "char_end": 30491,
+          "heading": "4.1. DESCRIPCIÓN DEFINITIVA DE LOS ACONTECIMIENTOS",
+          "page": 30,
+          "evidence": "a señal de salida S2/1 (p k 158+186) en indicación de parada. Durante la parada en la vía 1 de la estación de Torralba (p k 157+696), según declaración del OMI y del maquinista, se produce una depresión en los manómetros de la locomotora y contactan c"
+        },
+        {
+          "surface": "157+696",
+          "char_start": 30484,
+          "char_end": 30491,
+          "heading": "4.1. DESCRIPCIÓN DEFINITIVA DE LOS ACONTECIMIENTOS",
+          "page": 30,
+          "evidence": "ñal de salida S2/1 (p k 158+186) en indicación de parada. Durante la parada en la vía 1 de la estación de Torralba (p k 157+696), según declaración del OMI y del maquinista, se produce una depresión en los manómetros de la locomotora y contactan c"
+        }
+      ]
+    },
+    {
+      "name": "157+520",
+      "surfaces": [
+        "157+520",
+        "p k 157+520"
+      ],
+      "category": "kilometre post",
+      "relation": "site",
+      "relation_detail": "location of exit signal S1/1",
+      "confidence": 0.95,
+      "mentions": [
+        {
+          "surface": "p k 157+520",
+          "char_start": 30320,
+          "char_end": 30331,
+          "heading": "4.1. DESCRIPCIÓN DEFINITIVA DE LOS ACONTECIMIENTOS",
+          "page": 30,
+          "evidence": "vía CV1 (en vía 1) de la estación de Torralba, con la aguja 5 (p k 158+257) orientada a vía 1, la señal de salida S1/1 (p k 157+520) en indicación de parada y la señal de salida S2/1 (p k 158+186) en indicación de parada. Durante la parada en la vía 1"
+        },
+        {
+          "surface": "157+520",
+          "char_start": 30324,
+          "char_end": 30331,
+          "heading": "4.1. DESCRIPCIÓN DEFINITIVA DE LOS ACONTECIMIENTOS",
+          "page": 30,
+          "evidence": "CV1 (en vía 1) de la estación de Torralba, con la aguja 5 (p k 158+257) orientada a vía 1, la señal de salida S1/1 (p k 157+520) en indicación de parada y la señal de salida S2/1 (p k 158+186) en indicación de parada. Durante la parada en la vía 1"
+        }
+      ]
+    },
+    {
+      "name": "165+962",
+      "surfaces": [
+        "165+962",
+        "p k 165+962"
+      ],
+      "category": "kilometre post",
+      "relation": "site",
+      "relation_detail": "kilometre post of Medinaceli station",
+      "confidence": 0.95,
+      "mentions": [
+        {
+          "surface": "p k 165+962",
+          "char_start": 12231,
+          "char_end": 12242,
+          "heading": "Informe final de la CIAF",
+          "page": 31,
+          "evidence": "ner la locomotora en el p k 166+040, en la zona de los cambios de salida (lado Barcelona) de la estación de Medinaceli (p k 165+962), mediante la insistencia en el accionamiento del freno de estacionamiento. La locomotora desde que inicia el movimient"
+        },
+        {
+          "surface": "165+962",
+          "char_start": 12235,
+          "char_end": 12242,
+          "heading": "Informe final de la CIAF",
+          "page": 31,
+          "evidence": "la locomotora en el p k 166+040, en la zona de los cambios de salida (lado Barcelona) de la estación de Medinaceli (p k 165+962), mediante la insistencia en el accionamiento del freno de estacionamiento. La locomotora desde que inicia el movimient"
+        },
+        {
+          "surface": "p k 165+962",
+          "char_start": 20632,
+          "char_end": 20643,
+          "heading": "2.1.2. Descripción del suceso",
+          "page": 7,
+          "evidence": "ner la locomotora en el p k 166+040, en la zona de los cambios de salida (lado Barcelona) de la estación de Medinaceli (p k 165+962), mediante la insistencia en el accionamiento del freno de estacionamiento. La locomotora desde que inicia el movimient"
+        },
+        {
+          "surface": "165+962",
+          "char_start": 20636,
+          "char_end": 20643,
+          "heading": "2.1.2. Descripción del suceso",
+          "page": 7,
+          "evidence": "la locomotora en el p k 166+040, en la zona de los cambios de salida (lado Barcelona) de la estación de Medinaceli (p k 165+962), mediante la insistencia en el accionamiento del freno de estacionamiento. La locomotora desde que inicia el movimient"
+        },
+        {
+          "surface": "p k 165+962",
+          "char_start": 24402,
+          "char_end": 24413,
+          "heading": "2.2.3. Descripción de la infraestructura",
+          "page": 11,
+          "evidence": "e. El suceso se inicia en la vía 1 de la estación de Torralba (p k 157+696) y finaliza en la estación de Medinaceli (p k 165+962) de la línea 200 Madrid Chamartín a Barcelona Estació França. Se trata de un tramo de 8.266 metros con una pendiente me"
+        },
+        {
+          "surface": "165+962",
+          "char_start": 24406,
+          "char_end": 24413,
+          "heading": "2.2.3. Descripción de la infraestructura",
+          "page": 11,
+          "evidence": "l suceso se inicia en la vía 1 de la estación de Torralba (p k 157+696) y finaliza en la estación de Medinaceli (p k 165+962) de la línea 200 Madrid Chamartín a Barcelona Estació França. Se trata de un tramo de 8.266 metros con una pendiente me"
+        }
+      ]
+    },
+    {
+      "name": "166+040",
+      "surfaces": [
+        "166+040",
+        "p k 166+040"
+      ],
+      "category": "kilometre post",
+      "relation": "site",
+      "relation_detail": "location where runaway train stopped",
+      "confidence": 0.98,
+      "mentions": [
+        {
+          "surface": "p k 166+040",
+          "char_start": 12135,
+          "char_end": 12146,
+          "heading": "Informe final de la CIAF",
+          "page": 31,
+          "evidence": "os circuitos de vía. Seguidamente, el maquinista informa al puesto de mando que han logrado detener la locomotora en el p k 166+040, en la zona de los cambios de salida (lado Barcelona) de la estación de Medinaceli (p k 165+962), mediante la insistenc"
+        },
+        {
+          "surface": "166+040",
+          "char_start": 12139,
+          "char_end": 12146,
+          "heading": "Informe final de la CIAF",
+          "page": 31,
+          "evidence": "ircuitos de vía. Seguidamente, el maquinista informa al puesto de mando que han logrado detener la locomotora en el p k 166+040, en la zona de los cambios de salida (lado Barcelona) de la estación de Medinaceli (p k 165+962), mediante la insistenc"
+        },
+        {
+          "surface": "p k 166+040",
+          "char_start": 20536,
+          "char_end": 20547,
+          "heading": "2.1.2. Descripción del suceso",
+          "page": 7,
+          "evidence": "horas el maquinista vuelve a comunicar con el puesto de mando y le comunica que han logrado detener la locomotora en el p k 166+040, en la zona de los cambios de salida (lado Barcelona) de la estación de Medinaceli (p k 165+962), mediante la insistenc"
+        },
+        {
+          "surface": "166+040",
+          "char_start": 20540,
+          "char_end": 20547,
+          "heading": "2.1.2. Descripción del suceso",
+          "page": 7,
+          "evidence": "s el maquinista vuelve a comunicar con el puesto de mando y le comunica que han logrado detener la locomotora en el p k 166+040, en la zona de los cambios de salida (lado Barcelona) de la estación de Medinaceli (p k 165+962), mediante la insistenc"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,1702 @@
+{
+  "doc_id": "FR-10425",
+  "model_version": "gemini-3.7-flash",
+  "entities": [
+    {
+      "name": "830 000",
+      "surfaces": [
+        "830 000",
+        "ligne classique n° 830 000 de Paris Gare de Lyon vers Dijon",
+        "ligne classique reliant Paris à Dijon"
+      ],
+      "category": "line",
+      "relation": "site",
+      "relation_detail": "line of the occurrence",
+      "confidence": 1.0,
+      "mentions": [
+        {
+          "surface": "ligne classique reliant Paris à Dijon",
+          "char_start": 3209,
+          "char_end": 3246,
+          "heading": "1.1 Les circonstances de l'événement",
+          "page": 7,
+          "evidence": "art de Paris-Austerlitz à destination de Lyon Part Dieu. Il circule sur la voie 1 de la ligne classique reliant Paris à Dijon. Vers 20 h 20, peu après la gare de Tonnerre, le conducteur provoque à 2 reprises l'arrêt de son train pour gérer une a"
+        },
+        {
+          "surface": "ligne classique n° 830 000 de Paris Gare de Lyon vers Dijon",
+          "char_start": 5621,
+          "char_end": 5680,
+          "heading": "2.1.1 Le site de l'événement",
+          "page": 9,
+          "evidence": "ain à tout moment. Aucun blessé n'est à déplorer. ## 2.1.1 Le site de l'événement L'événement s'est produit sur la ligne classique n° 830 000 de Paris Gare de Lyon vers Dijon, en aval de la gare de Lézinnes, environ 1 km en amont de la gare nommée Nuits-sous-Ravières située dans l'Yonne sur la"
+        },
+        {
+          "surface": "830 000",
+          "char_start": 5640,
+          "char_end": 5647,
+          "heading": "2.1.1 Le site de l'événement",
+          "page": 9,
+          "evidence": "nt. Aucun blessé n'est à déplorer. ## 2.1.1 Le site de l'événement L'événement s'est produit sur la ligne classique n° 830 000 de Paris Gare de Lyon vers Dijon, en aval de la gare de Lézinnes, environ 1 km en amont de la gare nommée Nuits-sous-Ra"
+        }
+      ]
+    },
+    {
+      "name": "voie 1",
+      "surfaces": [
+        "voie 1"
+      ],
+      "category": "track",
+      "relation": "site",
+      "relation_detail": "track where train 5765 was stopped",
+      "confidence": 1.0,
+      "mentions": [
+        {
+          "surface": "voie 1",
+          "char_start": 300,
+          "char_end": 306,
+          "heading": "Synthèse",
+          "page": 4,
+          "evidence": "de Paris et à destination de Lyon s'arrête suite à une panne de la locomotive. Le point d'arrêt se situe sur la voie 1, 1 000 m en amont de la gare de Nuits-sous-Ravières dans l'Yonne (89). Sous l'effet d'un manque de climatisation depuis"
+        },
+        {
+          "surface": "voie 1",
+          "char_start": 3188,
+          "char_end": 3196,
+          "heading": "1.1 Les circonstances de l'événement",
+          "page": 7,
+          "evidence": "700 voyageurs part de Paris-Austerlitz à destination de Lyon Part Dieu. Il circule sur la voie 1 de la ligne classique reliant Paris à Dijon. Vers 20 h 20, peu après la gare de Tonnerre, le conducteur provoque"
+        },
+        {
+          "surface": "voie 1",
+          "char_start": 4102,
+          "char_end": 4108,
+          "heading": "1.1 Les circonstances de l'événement",
+          "page": 7,
+          "evidence": "22 h 08 des voyageurs du train en détresse, sous l'effet de la chaleur suffocante à bord, descendent sur la piste côté voie 1 sans autorisation. Sur ordre du conducteur du train 5 765, des mesures d'urgence sont prises pour arrêter et retenir le"
+        },
+        {
+          "surface": "voie 1",
+          "char_start": 5113,
+          "char_end": 5119,
+          "heading": "1.2 Le bilan de l'événement",
+          "page": 8,
+          "evidence": "en marche normale, sans restriction de vitesse, circulant en banalisation sur la voie 2 contiguë à la voie 1, alors que des personnes peuvent engager la zone dangereuse à tout moment. En effet, le dépassement par ces 3 trains du"
+        },
+        {
+          "surface": "voie 1",
+          "char_start": 30371,
+          "char_end": 30377,
+          "heading": "Reprise des circulations voie 2 :",
+          "page": 32,
+          "evidence": "Dans l'esprit des gestionnaires de crise, seules 2 circulations sur la voie 2 vont dépasser le train en détresse sur la voie 1. Ces derniers ne maîtrisent pas la procédure et ont une représentation erronée de la situation. 30 Aucune mention de la"
+        },
+        {
+          "surface": "voie 1",
+          "char_start": 79959,
+          "char_end": 79965,
+          "heading": "3.5 Passage du train Fret de l'EF CAPTRAIN en banalisation sur voie 2",
+          "page": 55,
+          "evidence": "Nuits-sous-Ravières mais ne dispose pas d'information plus précise. Il déclare qu'à l'approche du train arrêté sur la voie 1 le ciel était éclairé par des gyrophares et qu'il a ensuite constaté la présence de personnes portant des gilets orange"
+        },
+        {
+          "surface": "voie 1",
+          "char_start": 86527,
+          "char_end": 86533,
+          "heading": "Le conducteur du train",
+          "page": 75,
+          "evidence": "Alors qu'il passe la tête à l'extérieur de la locomotive, il s'aperçoit que des voyageurs se situent sur la piste côté voie 1, une courbe l'empêche de voir la queue du train. Il émet les signaux d'alerte. Le régulateur lui indique que"
+        },
+        {
+          "surface": "voie 1",
+          "char_start": 91305,
+          "char_end": 91313,
+          "heading": "Le Chef de train (CDT) du train n° 5 765",
+          "page": 76,
+          "evidence": "sur la voie les voyageurs. Le train circule sur voie 1bis, les portes donnant accès à l'extérieur du train coté voie 1 sont verrouillées à la clé de Berne jusqu'à la remise en mouvement. Préalablement à la remise en"
+        },
+        {
+          "surface": "voie 1",
+          "char_start": 92120,
+          "char_end": 92126,
+          "heading": "Le Chef de train (CDT) du train n° 5 765",
+          "page": 77,
+          "evidence": "rouiller à nouveau les portes donnant sur la voie les voyageurs sont informés de la situation. Le train se situe sur la voie 1, les portes donnant accès à l'extérieur du train côté voie 2 sont verrouillées à la clé de Berne. Les voyageurs commenc"
+        },
+        {
+          "surface": "voie 1",
+          "char_start": 94774,
+          "char_end": 94780,
+          "heading": "Secours du train",
+          "page": 80,
+          "evidence": "dépassement du train n° 5 765. ## Secours du train Après une manœuvre en gare de Nuits-sous-Ravières, pour être dirigé voie 1 sens pair, il reçoit un ordre de porter le secours et une autorisation de franchissement pour franchir le carré fermé p"
+        },
+        {
+          "surface": "voie 1",
+          "char_start": 94923,
+          "char_end": 94929,
+          "heading": "Secours du train",
+          "page": 80,
+          "evidence": "n ordre de porter le secours et une autorisation de franchissement pour franchir le carré fermé protégeant l'accès à la voie 1. Il effectue le mouvement jusqu'au train en détresse et effectue la mise en tête. Le conducteur du train n° 5 765 assur"
+        }
+      ]
+    },
+    {
+      "name": "voie 2",
+      "surfaces": [
+        "voie 2"
+      ],
+      "category": "track",
+      "relation": "site",
+      "relation_detail": "track where trains passed during emergency operation",
+      "confidence": 1.0,
+      "mentions": [
+        {
+          "surface": "voie 2",
+          "char_start": 991,
+          "char_end": 997,
+          "heading": "Synthèse",
+          "page": 4,
+          "evidence": "de protection n'aient été mises en place pour assurer la sécurité. La reprise des circulations en marche normale sur la voie 2 va conduire au passage de 3 trains mettant en danger les services de secours, de gendarmerie, et l'évacuation en cours"
+        },
+        {
+          "surface": "voie 2",
+          "char_start": 4816,
+          "char_end": 4822,
+          "heading": "1.1 Les circonstances de l'événement",
+          "page": 7,
+          "evidence": "isées sans mesure de protection vis-à-vis des risques ferroviaires. 3 trains vont passer en marche normale sur la voie 2 alors que les services de secours sont en intervention sur la zone. Figure 1 : train classique OUIGO photo SNCF ## 1.2"
+        },
+        {
+          "surface": "voie 2",
+          "char_start": 5092,
+          "char_end": 5098,
+          "heading": "1.2 Le bilan de l'événement",
+          "page": 8,
+          "evidence": "ge de 3 trains en marche normale, sans restriction de vitesse, circulant en banalisation sur la voie 2 contiguë à la voie 1, alors que des personnes peuvent engager la zone dangereuse à tout moment. En effet, le dépassemen"
+        },
+        {
+          "surface": "voie 2",
+          "char_start": 6127,
+          "char_end": 6133,
+          "heading": "2.1.1 Le site de l'événement",
+          "page": 9,
+          "evidence": "dans le sens de circulation du train, l'unique point d'accès à cette zone se fait par un chemin agricole surplombant la voie 2. Un accès à pied est toutefois possible en un point en dénivelé. La ligne est électrifiée en 1 500 V continu, exploi"
+        },
+        {
+          "surface": "voie 2",
+          "char_start": 25934,
+          "char_end": 25940,
+          "heading": "Les AC des gares de Lézinnes et de Nuits-sous-Ravières (gares encadrantes du point d'arrêt du train n° 5 765)",
+          "page": 31,
+          "evidence": "édiatement au régulateur l'intervention d'un CIL sur place. Ainsi, la reprise des circulations en marche normale sur la voie 2 n'aurait pas eu lieu avec des évacuations sanitaires en cours. Le BEA-TT distingue clairement que les canaux d'informat"
+        },
+        {
+          "surface": "voie 2",
+          "char_start": 27892,
+          "char_end": 27898,
+          "heading": "Reprise des circulations voie 2 :",
+          "page": 32,
+          "evidence": "nyme « RO » par les deux AC qui savent pertinemment que le transbordement n'aura pas lieu. ## Reprise des circulations voie 2 : Les AC sont convaincus qu'il s'agit d'un cadre d'astreinte de l'EIC BFC. Ceci les conforte dans l'aide que ce cadre v"
+        },
+        {
+          "surface": "voie 2",
+          "char_start": 30051,
+          "char_end": 30057,
+          "heading": "Reprise des circulations voie 2 :",
+          "page": 32,
+          "evidence": "pompiers comme les gendarmes sont encore en intervention dans les emprises. La situation est loin d'être stabilisée. La voie 2 est désormais circulable en marche normale, sans restriction de vitesse, pour tout train, quel que soit son sens de c"
+        },
+        {
+          "surface": "voie 2",
+          "char_start": 30322,
+          "char_end": 30328,
+          "heading": "Reprise des circulations voie 2 :",
+          "page": 32,
+          "evidence": "s agents circulation et le régulateur le savent. Dans l'esprit des gestionnaires de crise, seules 2 circulations sur la voie 2 vont dépasser le train en détresse sur la voie 1. Ces derniers ne maîtrisent pas la procédure et ont une représentation"
+        },
+        {
+          "surface": "voie 2",
+          "char_start": 31234,
+          "char_end": 31240,
+          "heading": "Reprise des circulations voie 2 :",
+          "page": 33,
+          "evidence": "h 35, l'AC de Lézinnes reçoit un appel du « RO » qui est paniqué par la circulation des trains en marche normale sur la voie 2. Il en avise immédiatement le Régulateur. Ce dernier fait reprendre les mesures de protection par les AC. A 2 h 15 le «"
+        },
+        {
+          "surface": "voie 2",
+          "char_start": 44007,
+          "char_end": 44013,
+          "heading": "3.2.2 La gestion de crise du train en détresse OSLO au niveau régional à la CCR",
+          "page": 36,
+          "evidence": "voyageurs à bord de voitures surchauffées pendant quasiment 2 heures pour permettre la reprise des circulations sur la voie 2. Une solution intermédiaire, prenant en compte en priorité l'inconfort des voyageurs aurait permis de rejoindre la gare"
+        },
+        {
+          "surface": "voie 2",
+          "char_start": 57326,
+          "char_end": 57332,
+          "heading": "3.2.2 La gestion de crise du train en détresse OSLO au niveau régional à la CCR",
+          "page": 38,
+          "evidence": "ésigné CIL le jour de l'événement. La non désignation d'un CIL est une des causes de la reprise des circulations sur la voie 2 alors que les pompiers interviennent dans les emprises sans mesure de protection. DTO : il assure, dans le respect des"
+        },
+        {
+          "surface": "voie 2",
+          "char_start": 64511,
+          "char_end": 64517,
+          "heading": "3.2.2 La gestion de crise du train en détresse OSLO au niveau régional à la CCR",
+          "page": 40,
+          "evidence": "tagée avec le régulateur aurait conduit à la prise des mesures attendues et interdit la reprise des circulations sur la voie 2 tant que la situation n'était pas sous le contrôle d'un CIL. À 1 h 30 le DTO apprend que des voyageurs ont été évacués"
+        },
+        {
+          "surface": "voie 2",
+          "char_start": 65469,
+          "char_end": 65475,
+          "heading": "3.2.2 La gestion de crise du train en détresse OSLO au niveau régional à la CCR",
+          "page": 40,
+          "evidence": "enir du cadre d'astreinte SNCF V l'envoi d'une dépêche à un des AC qui va conduire à la reprise des circulations sur la voie 2 et à la mise en danger des intervenants extérieurs et de voyageurs. Tout cela est révélateur de méthodes"
+        },
+        {
+          "surface": "voie 2",
+          "char_start": 67093,
+          "char_end": 67099,
+          "heading": "3.2.2 La gestion de crise du train en détresse OSLO au niveau régional à la CCR",
+          "page": 41,
+          "evidence": "isé. » Le DTO demande au cadre d'astreinte d'envoyer une dépêche à l'AC de Lézinnes pour permettre la réouverture de la voie 2 à la circulation. Dans l'esprit du DTO seul le train TER suivi de l'EMS circuleront. On voit là une méconnaissance de"
+        },
+        {
+          "surface": "voie 2",
+          "char_start": 72269,
+          "char_end": 72275,
+          "heading": "3.2.2 La gestion de crise du train en détresse OSLO au niveau régional à la CCR",
+          "page": 43,
+          "evidence": "s emprises ferroviaires implique la désignation d'un CIL et la prise de mesures de protection. Reprise des circulations voie 2 Le SECRI déclare que le CNOF sans préciser s'il s'agit du DNO ou DNC a demandé l'acheminement de la locomotive de secou"
+        },
+        {
+          "surface": "voie 2",
+          "char_start": 74691,
+          "char_end": 74697,
+          "heading": "3.2.2 La gestion de crise du train en détresse OSLO au niveau régional à la CCR",
+          "page": 43,
+          "evidence": "e les missions pour lesquelles je suis autorisé ». Le SECRI indique que seules deux circulations devaient passer sur la voie 2. Il reconnaît que la reprise des circulations en marche normale sur la voie 2 n'a pas été correctement identifiée et re"
+        },
+        {
+          "surface": "voie 2",
+          "char_start": 74769,
+          "char_end": 74775,
+          "heading": "3.2.2 La gestion de crise du train en détresse OSLO au niveau régional à la CCR",
+          "page": 43,
+          "evidence": "deux circulations devaient passer sur la voie 2. Il reconnaît que la reprise des circulations en marche normale sur la voie 2 n'a pas été correctement identifiée et regrette de ne pas avoir consulté le document DC 1503. Il est clair que l'object"
+        },
+        {
+          "surface": "voie 2",
+          "char_start": 74956,
+          "char_end": 74962,
+          "heading": "3.2.2 La gestion de crise du train en détresse OSLO au niveau régional à la CCR",
+          "page": 43,
+          "evidence": "oir consulté le document DC 1503. Il est clair que l'objectif du collectif régional de faire reprendre les circulations voie 2 se serait mieux passé si les acteurs maîtrisant la procédure avaient été amenés à s'exprimer. Comme on l'a bien compris"
+        },
+        {
+          "surface": "voie 2",
+          "char_start": 76761,
+          "char_end": 76767,
+          "heading": "Arrivée sur le train n° 5 765 en détresse",
+          "page": 49,
+          "evidence": "aire de faire passer un train TER avant l'engin moteur de secours. Il comprend qu'aucun autre train ne circulera sur la voie 2 en dehors de ces 2 circulations. À 22 h 22 en cours d'acheminement et reconfirmé à 22 h 58 le DCV lui fait part que la"
+        },
+        {
+          "surface": "voie 2",
+          "char_start": 77461,
+          "char_end": 77467,
+          "heading": "➢ Passage du train TER en banalisation sur voie 2",
+          "page": 51,
+          "evidence": "« aura la main sur tout » et lui demande s'il est en capacité de gérer. ## ➢ Passage du train TER en banalisation sur voie 2 La décision du conducteur de se mettre en marche prudente de lui-même a sans aucun doute évité un accident majeur. C'es"
+        },
+        {
+          "surface": "voie 2",
+          "char_start": 78780,
+          "char_end": 78786,
+          "heading": "➢ Passage de la locomotive de secours en banalisation sur voie 2",
+          "page": 52,
+          "evidence": "ation stricte de la fiche 10.5 de la DC 01503 par les AC. ## ➢ Passage de la locomotive de secours en banalisation sur voie 2 Il en est de même pour le conducteur de la locomotive de secours dont la vitesse limite était de 100 km/h soit un peu p"
+        },
+        {
+          "surface": "voie 2",
+          "char_start": 79605,
+          "char_end": 79611,
+          "heading": "3.5 Passage du train Fret de l'EF CAPTRAIN en banalisation sur voie 2",
+          "page": 55,
+          "evidence": "stricte de la fiche 10.5 de la DC 01503 par les AC. ## 3.5 Passage du train Fret de l'EF CAPTRAIN en banalisation sur voie 2 Le conducteur a une grande expérience de la conduite des trains de marchandises. Son train est en retard. Il circule en"
+        },
+        {
+          "surface": "voie 2",
+          "char_start": 82333,
+          "char_end": 82339,
+          "heading": "3.6.4.3 Reprise des circulations voie 2 et fin de l'événement",
+          "page": 63,
+          "evidence": "ef d'agrès lui apparaît persuadé que toutes les mesures de protection sont prises. ## 3.6.4.3 Reprise des circulations voie 2 et fin de l'événement Le maire se situait en queue de train. Il apprend que la voie 2 est « ré-ouverte » à la circula"
+        },
+        {
+          "surface": "voie 2",
+          "char_start": 82419,
+          "char_end": 82425,
+          "heading": "3.6.4.3 Reprise des circulations voie 2 et fin de l'événement",
+          "page": 63,
+          "evidence": "3.6.4.3 Reprise des circulations voie 2 et fin de l'événement Le maire se situait en queue de train. Il apprend que la voie 2 est « ré-ouverte » à la circulation pour un train de voyageurs. Le TER et l'engin de secours sont passés à une vitess"
+        },
+        {
+          "surface": "voie 2",
+          "char_start": 88341,
+          "char_end": 88347,
+          "heading": "Le conducteur du train",
+          "page": 75,
+          "evidence": "urs sur place pendant tout l'événement jusqu'à l'arrivée de l'EMS. Le régulateur l'avise de la reprise des circulations voie 2. Un TER passe en marche à vue en banalisation sur voie 2. Le train dépasseur fait usage du sifflet. Il met en véhicule"
+        },
+        {
+          "surface": "voie 2",
+          "char_start": 88398,
+          "char_end": 88404,
+          "heading": "Le conducteur du train",
+          "page": 75,
+          "evidence": "de l'EMS. Le régulateur l'avise de la reprise des circulations voie 2. Un TER passe en marche à vue en banalisation sur voie 2. Le train dépasseur fait usage du sifflet. Il met en véhicule la locomotive. L'EMS passe à vitesse réduite sur voie 2 b"
+        },
+        {
+          "surface": "voie 2",
+          "char_start": 88516,
+          "char_end": 88522,
+          "heading": "Le conducteur du train",
+          "page": 75,
+          "evidence": "r voie 2. Le train dépasseur fait usage du sifflet. Il met en véhicule la locomotive. L'EMS passe à vitesse réduite sur voie 2 banalisée. L'EMS est mis en tête sur le train, alors qu'il effectue les opérations d'attelage entre les deux locomotive"
+        },
+        {
+          "surface": "voie 2",
+          "char_start": 88717,
+          "char_end": 88723,
+          "heading": "Le conducteur du train",
+          "page": 75,
+          "evidence": "érations d'attelage entre les deux locomotives, un train de marchandises passe en banalisation à vitesse normale sur la voie 2. Le CDT l'avise qu'un pompier a manqué d'être heurté par le train. Après un essai de frein,il assure la conduite du tra"
+        },
+        {
+          "surface": "voie 2",
+          "char_start": 92181,
+          "char_end": 92187,
+          "heading": "Le Chef de train (CDT) du train n° 5 765",
+          "page": 77,
+          "evidence": "rs sont informés de la situation. Le train se situe sur la voie 1, les portes donnant accès à l'extérieur du train côté voie 2 sont verrouillées à la clé de Berne. Les voyageurs commencent à perdre leur calme. Il décide d'appliquer la procédure f"
+        },
+        {
+          "surface": "voie 2",
+          "char_start": 93118,
+          "char_end": 93124,
+          "heading": "Passage des trains en banalisation sur voie 2 :",
+          "page": 78,
+          "evidence": "aucun moment il constatera la présence de voyageurs dans la zone dangereuse. ## Passage des trains en banalisation sur voie 2 : Il a constaté que le TER et la locomotive de secours sont passés à basse vitesse, peut être en marche à vue. La vites"
+        },
+        {
+          "surface": "voie 2",
+          "char_start": 93725,
+          "char_end": 93731,
+          "heading": "Reprise de la marche du train",
+          "page": 79,
+          "evidence": "otive partira le premier. L'AC de Tonnerre l'informe qu'il partira devant l'engin moteur de secours en banalisation sur voie 2 en marche normale. La vitesse voie 2 en marche normale pour sa catégorie de train est de 150 km/h. Cette consigne"
+        },
+        {
+          "surface": "voie 2",
+          "char_start": 93762,
+          "char_end": 93768,
+          "heading": "Reprise de la marche du train",
+          "page": 79,
+          "evidence": "nerre l'informe qu'il partira devant l'engin moteur de secours en banalisation sur voie 2 en marche normale. La vitesse voie 2 en marche normale pour sa catégorie de train est de 150 km/h. Cette consigne le surprend, il demande con"
+        },
+        {
+          "surface": "voie 2",
+          "char_start": 94557,
+          "char_end": 94563,
+          "heading": "Acheminement de la locomotive de secours",
+          "page": 80,
+          "evidence": "qu'il est à destination de Dijon. Il est avisé par l'AC de la gare de Tonnerre qu'il va circuler en banalisation sur la voie 2. Il est surpris de ne pas avoir d'ordre de circuler en marche prudente à l'approche et au dépassement du train n° 5 765"
+        },
+        {
+          "surface": "voie 2",
+          "char_start": 96175,
+          "char_end": 96181,
+          "heading": "Reprise des circulations sur voie 2",
+          "page": 84,
+          "evidence": "gulateur prend la situation en charge. Les voyageurs descendus sont situés côté piste. ## Reprise des circulations sur voie 2 0 h 20, l'AC de la gare de Lézinnes transmet la dépêche reçue de l'astreinte. Levée des mesures de protection. - 0 h 45"
+        },
+        {
+          "surface": "voie 2",
+          "char_start": 96604,
+          "char_end": 96610,
+          "heading": "Reprise des circulations sur voie 2",
+          "page": 84,
+          "evidence": "anchissement). - 1 h 15, l'EMS se dirige vers le train n° 5 765. - 1 h 33, passage du Fret n° 71 343 en banalisé sur la voie 2. ## Passage des trains sur la voie 2 Le CIL l'avise du passage de 2 circulations sur la voie 2. Il ordonne aux sapeurs"
+        },
+        {
+          "surface": "voie 2",
+          "char_start": 96642,
+          "char_end": 96648,
+          "heading": "Passage des trains sur la voie 2",
+          "page": 97,
+          "evidence": "ge vers le train n° 5 765. - 1 h 33, passage du Fret n° 71 343 en banalisé sur la voie 2. ## Passage des trains sur la voie 2 Le CIL l'avise du passage de 2 circulations sur la voie 2. Il ordonne aux sapeurs pompiers que toute traversée des voie"
+        },
+        {
+          "surface": "voie 2",
+          "char_start": 96700,
+          "char_end": 96706,
+          "heading": "Passage des trains sur la voie 2",
+          "page": 97,
+          "evidence": "343 en banalisé sur la voie 2. ## Passage des trains sur la voie 2 Le CIL l'avise du passage de 2 circulations sur la voie 2. Il ordonne aux sapeurs pompiers que toute traversée des voies soit réalisée après autorisation de sa part. Une voyageu"
+        },
+        {
+          "surface": "voie 2",
+          "char_start": 97143,
+          "char_end": 97149,
+          "heading": "Passage des trains sur la voie 2",
+          "page": 97,
+          "evidence": "êtaient à traverser les voies avec un brancard ont vu arriver un train de marchandises vers eux à grande vitesse sur la voie 2. Il est avisé de la situation et appelle le « CIL » qui ne comprend pas ce qui se passe. Il lui indique qu'une personne"
+        }
+      ]
+    },
+    {
+      "name": "Nuits",
+      "surfaces": [
+        "Nuits"
+      ],
+      "category": "settlement",
+      "relation": "site",
+      "relation_detail": "municipality where train stopped",
+      "confidence": 0.95,
+      "mentions": [
+        {
+          "surface": "Nuits",
+          "char_start": 339,
+          "char_end": 344,
+          "heading": "Synthèse",
+          "page": 4,
+          "evidence": "on s'arrête suite à une panne de la locomotive. Le point d'arrêt se situe sur la voie 1, 1 000 m en amont de la gare de Nuits-sous-Ravières dans l'Yonne (89). Sous l'effet d'un manque de climatisation depuis le départ, la température à bord dépa"
+        },
+        {
+          "surface": "Nuits",
+          "char_start": 3520,
+          "char_end": 3525,
+          "heading": "1.1 Les circonstances de l'événement",
+          "page": 7,
+          "evidence": "nd sa marche et subit une nouvelle avarie technique. À la demande du régulateur, il tente en vain de rallier la gare de Nuits-sous-Ravières en marche sur l'erre. Le train s'arrête définitivement 1 km en amont de cette gare un peu avant 22 h. Les"
+        },
+        {
+          "surface": "Nuits",
+          "char_start": 4293,
+          "char_end": 4298,
+          "heading": "1.1 Les circonstances de l'événement",
+          "page": 7,
+          "evidence": "esures d'urgence sont prises pour arrêter et retenir les trains par les agents circulations des gares de Lézinnes et de Nuits-sous-Ravières qui se situent en amont et en aval du point d'arrêt. L'intervention d'une astreinte de SNCF Voyageurs con"
+        },
+        {
+          "surface": "Nuits",
+          "char_start": 5754,
+          "char_end": 5759,
+          "heading": "2.1.1 Le site de l'événement",
+          "page": 9,
+          "evidence": "ue n° 830 000 de Paris Gare de Lyon vers Dijon, en aval de la gare de Lézinnes, environ 1 km en amont de la gare nommée Nuits-sous-Ravières située dans l'Yonne sur la commune de Nuits. Le point d'arrêt du train se situe également sur la commune"
+        },
+        {
+          "surface": "Nuits",
+          "char_start": 5812,
+          "char_end": 5817,
+          "heading": "2.1.1 Le site de l'événement",
+          "page": 9,
+          "evidence": "la gare de Lézinnes, environ 1 km en amont de la gare nommée Nuits-sous-Ravières située dans l'Yonne sur la commune de Nuits. Le point d'arrêt du train se situe également sur la commune de Nuits (89), hors agglomération et n'est pas directement"
+        },
+        {
+          "surface": "Nuits",
+          "char_start": 5882,
+          "char_end": 5887,
+          "heading": "2.1.1 Le site de l'événement",
+          "page": 9,
+          "evidence": "us-Ravières située dans l'Yonne sur la commune de Nuits. Le point d'arrêt du train se situe également sur la commune de Nuits (89), hors agglomération et n'est pas directement accessible par la route. Il est dans une tranchée en courbe à droite"
+        },
+        {
+          "surface": "Nuits",
+          "char_start": 6926,
+          "char_end": 6931,
+          "heading": "2.1.1 Le site de l'événement",
+          "page": 9,
+          "evidence": "ue 219,99 qui est situé dans l'établissement de pleine ligne d'Ancy-le-Franc. Les gares encadrantes de Lézinnes et de Nuits-sous-Ravières dépendent donc d'Établissements Infra Circulation (EIC) différents (voir le plan ci-dessous).. Figure"
+        },
+        {
+          "surface": "Nuits",
+          "char_start": 12864,
+          "char_end": 12869,
+          "heading": "3.1.3 La gestion du train 5 765 de l'EF OSLO en opérationnel",
+          "page": 25,
+          "evidence": "in qui n'avait plus de traction avançait sur l'erre et s'est arrêté de lui-même à 1 000 m en amont de Nuits-sous-Ravières à 22 h 01. La demande de secours a été réalisée à 22 h 15 soit conformément moins de 15 minutes après l'a"
+        },
+        {
+          "surface": "Nuits",
+          "char_start": 13887,
+          "char_end": 13892,
+          "heading": "3.1.3 La gestion du train 5 765 de l'EF OSLO en opérationnel",
+          "page": 25,
+          "evidence": "il s'estimait sans raison « RO » (Responsable de l'Opération) et a voulu obstinément transmettre une dépêche à l'AC de Nuits-sous-Ravières qui n'en comprenait pas la teneur. Ceci n'apportait aucune solution pour le traitement de l'incident en c"
+        },
+        {
+          "surface": "Nuits",
+          "char_start": 17244,
+          "char_end": 17249,
+          "heading": "3.1.3 La gestion du train 5 765 de l'EF OSLO en opérationnel",
+          "page": 26,
+          "evidence": "t et son implication personnelle exemplaires furent appréciés par les voyageurs et les autres acteurs, dont le maire de Nuits. Le document OS OP 004 interroge le BEA-TT sur sa conception pour le traitement de certaines situations désignées et da"
+        },
+        {
+          "surface": "Nuits",
+          "char_start": 21207,
+          "char_end": 21212,
+          "heading": "3.2.1 La gestion opérationnelle du train OSLO en détresse au niveau local par les AC des gares encadrantes",
+          "page": 30,
+          "evidence": "urs et leurs accès, les plateformes des passages à niveau et les traversées des voies par le public. L'AC de la gare de Nuits-sous-Ravières est un agent de l'EIC BFC, l'AC de la gare de Lézinnes est un agent de l'EIC PSE. Ces deux AC ont en char"
+        },
+        {
+          "surface": "Nuits",
+          "char_start": 21535,
+          "char_end": 21540,
+          "heading": "Les AC des gares de Lézinnes et de Nuits-sous-Ravières (gares encadrantes du point d'arrêt du train n° 5 765)",
+          "page": 30,
+          "evidence": "nel de Gestion des Circulations (COGC) situé à Dijon et intégré à l'EIC de BFC . ## Les AC des gares de Lézinnes et de Nuits-sous-Ravières (gares encadrantes du point d'arrêt du train n° 5 765) Gestion du Signal d'Alerte Radio (SAR) émis par le"
+        },
+        {
+          "surface": "Nuits",
+          "char_start": 26574,
+          "char_end": 26579,
+          "heading": "Les AC des gares de Lézinnes et de Nuits-sous-Ravières (gares encadrantes du point d'arrêt du train n° 5 765)",
+          "page": 32,
+          "evidence": "RO » (Responsable d'Opérations) : une personne vêtue d'une tenue SNCF et d'un gros manteau orange se présente à l'AC de Nuits-sous-Ravières comme « Cadre d'astreinte » et l'avise qu'il va se rendre à pied sur le terrain. Sur la tenue aucun sigle"
+        },
+        {
+          "surface": "Nuits",
+          "char_start": 27383,
+          "char_end": 27388,
+          "heading": "Les AC des gares de Lézinnes et de Nuits-sous-Ravières (gares encadrantes du point d'arrêt du train n° 5 765)",
+          "page": 32,
+          "evidence": ". Comme on le verra par la suite, cette fonction n'était déjà plus de mise avant l'arrivée du cadre TER BFC à Nuits-sous-Ravières. La fonction de sécurité appelée « RO » est liée à des opérations comme un transbordement ou un"
+        },
+        {
+          "surface": "Nuits",
+          "char_start": 27642,
+          "char_end": 27647,
+          "heading": "Les AC des gares de Lézinnes et de Nuits-sous-Ravières (gares encadrantes du point d'arrêt du train n° 5 765)",
+          "page": 32,
+          "evidence": "Le recours à la procédure transbordement a été annulé avant même que le cadre d'astreinte TER BFC n'arrive à la gare de Nuits-sous-Ravières. Aussi, le terme « RO » pour le désigner n'était plus adapté. Cela pose question sur la connaissance de l"
+        },
+        {
+          "surface": "Nuits",
+          "char_start": 29622,
+          "char_end": 29627,
+          "heading": "Reprise des circulations voie 2 :",
+          "page": 32,
+          "evidence": "empressement. Il en réfère au régulateur. Sur l'avis du régulateur, il en prend acte et transmet la dépêche à l'AC de Nuits-sous-Ravières à 0 h 21. Les AC retirent les « DR » des boutons de commande, ouvrent les signaux. Le COGC est avisé de l"
+        },
+        {
+          "surface": "Nuits",
+          "char_start": 44137,
+          "char_end": 44142,
+          "heading": "3.2.2 La gestion de crise du train en détresse OSLO au niveau régional à la CCR",
+          "page": 36,
+          "evidence": "e solution intermédiaire, prenant en compte en priorité l'inconfort des voyageurs aurait permis de rejoindre la gare de Nuits-sous-Ravières beaucoup plus rapidement. Pour cela, il suffisait que les gestionnaires de crise déclench"
+        },
+        {
+          "surface": "Nuits",
+          "char_start": 45028,
+          "char_end": 45033,
+          "heading": "3.2.2 La gestion de crise du train en détresse OSLO au niveau régional à la CCR",
+          "page": 36,
+          "evidence": "la locomotive située en queue. Ce mouvement de manœuvre effectué pour acheminer le train en détresse jusqu'à la gare de Nuits-sous-Ravières et les voyageurs pouvant évoluer sur le quai en toute sécurité, les autres mouvements et vérifications ut"
+        },
+        {
+          "surface": "Nuits",
+          "char_start": 60248,
+          "char_end": 60253,
+          "heading": "3.2.2 La gestion de crise du train en détresse OSLO au niveau régional à la CCR",
+          "page": 40,
+          "evidence": "secours adéquats, etc. Le respect de ce point aurait évité l'événement. Détresse du train n° 5 765 1 000 m en amont de Nuits-sous-Ravières Le DTO prend la décision de transborder en pleine voie sans avoir plus d'informations précises sur la pos"
+        },
+        {
+          "surface": "Nuits",
+          "char_start": 79840,
+          "char_end": 79845,
+          "heading": "3.5 Passage du train Fret de l'EF CAPTRAIN en banalisation sur voie 2",
+          "page": 55,
+          "evidence": "circule en marche normale à la vitesse de 100 km/h. Il a entendu à la radio sol train qu'un train est en détresse vers Nuits-sous-Ravières mais ne dispose pas d'information plus précise. Il déclare qu'à l'approche du train arrêté sur la voie 1"
+        },
+        {
+          "surface": "Nuits",
+          "char_start": 81238,
+          "char_end": 81243,
+          "heading": "3.6.4.1 Arrivée sur le site de l'événement",
+          "page": 62,
+          "evidence": "ur le site de l'événement À 22 h 30, il est avisé de la détresse du train de voyageurs à 1 000 m en amont de la gare de Nuits-sous-Ravières par le SDIS 89 et par un ami qui intervient comme sapeur pompier. Il se rend sur place sans considérer qu"
+        },
+        {
+          "surface": "Nuits",
+          "char_start": 81650,
+          "char_end": 81655,
+          "heading": "3.6.4.1 Arrivée sur le site de l'événement",
+          "page": 63,
+          "evidence": "ompiers implique l'absence de risque vis-à-vis des circulations ferroviaires. Après avoir accompagné jusqu'à la gare de Nuits-sous-Ravières des voyageuses ayant quitté le train en détresse, il revient sur les lieux. Des gendarmes rétablissent l'"
+        },
+        {
+          "surface": "Nuits",
+          "char_start": 82820,
+          "char_end": 82825,
+          "heading": "3.6.4.3 Reprise des circulations voie 2 et fin de l'événement",
+          "page": 63,
+          "evidence": "Il a interdit aux sapeurs pompiers de traverser les voies. Après la remise en marche du train, il se rend à la gare de Nuits-sous-Ravières. Il est de retour à son domicile à 02 h 30. Le BEA-TT remarque qu'avant leurs échanges avec les enquêteur"
+        },
+        {
+          "surface": "Nuits",
+          "char_start": 86171,
+          "char_end": 86176,
+          "heading": "Le conducteur du train",
+          "page": 75,
+          "evidence": "e le refermer. Le régulateur est aussitôt avisé et lui demande de tenter d'atteindre la gare de Nuits-sous-Ravières en marche sur l'erre. Le conducteur informe le CDT de la situation. Le train s'arrête 1 000 m en amont de"
+        },
+        {
+          "surface": "Nuits",
+          "char_start": 86387,
+          "char_end": 86392,
+          "heading": "Le conducteur du train",
+          "page": 75,
+          "evidence": "s'arrête 1 000 m en amont de la gare. Le conducteur effectue la demande de secours (DDS) à l'Agent Circulation (AC) de Nuits-sous-Ravières. Alors qu'il passe la tête à l'extérieur de la locomotive, il s'aperçoit que des voyageurs se situent sur"
+        },
+        {
+          "surface": "Nuits",
+          "char_start": 87031,
+          "char_end": 87036,
+          "heading": "Le conducteur du train",
+          "page": 75,
+          "evidence": "l. Il applique la procédure F 7202 de l'OS OP 009 dont il dispose d'une version dématérialisée sur sa tablette. L'AC de Nuits-sous-Ravières ne connaît pas la procédure. Comme il disposait de la protection, il estime qu'il n'y a pas de risque."
+        },
+        {
+          "surface": "Nuits",
+          "char_start": 87390,
+          "char_end": 87395,
+          "heading": "Le conducteur du train",
+          "page": 75,
+          "evidence": "ou secours). A 23 h 15, il est informé que la solution du secours est retenue. Il est par la suite informé par l'AC de Nuits-sous-Ravières ou par le Régulateur de l'intervention des pompiers sur le train. Il transmet l'information au CDT. Vers"
+        },
+        {
+          "surface": "Nuits",
+          "char_start": 87630,
+          "char_end": 87635,
+          "heading": "Le conducteur du train",
+          "page": 75,
+          "evidence": "Vers 23 h 30, il a eu l'information que l'Engin Moteur de Secours (EMS n°518 491 ) est en cours d'acheminement. L'AC de Nuits-sous-Ravières lui demande de lui transmettre une dépêche en lui indiquant que les installations sont dégagées. Il refus"
+        },
+        {
+          "surface": "Nuits",
+          "char_start": 88017,
+          "char_end": 88022,
+          "heading": "Le conducteur du train",
+          "page": 75,
+          "evidence": "ain. Il en informe le CDT, « l'astreinte » se dirige à la rencontre du CDT. Les voyageurs remontent, il appelle l'AC de Nuits-sous-Ravières. Le conducteur reçoit l'avis par le CDT que les voyageurs sont tous remontés. Il en informe l'AC, qui tra"
+        },
+        {
+          "surface": "Nuits",
+          "char_start": 89416,
+          "char_end": 89421,
+          "heading": "Le Chef de train (CDT) du train n° 5 765",
+          "page": 76,
+          "evidence": "le de mise en double. Le CDT estime qu'il faisait très chaud à Paris, certainement plus de 30 °C. Lors de l'arrêt avant Nuits-sous-Ravières, la température extérieure demeurait élevée. L'agent « confort » chargé d'assurer le train avec lui ne s'"
+        },
+        {
+          "surface": "Nuits",
+          "char_start": 91559,
+          "char_end": 91564,
+          "heading": "Le Chef de train (CDT) du train n° 5 765",
+          "page": 76,
+          "evidence": "du train, toutes les portes donnant sur la voie sont déverrouillées par ses soins. Lors de l'ultime arrêt en amont de Nuits-sous-Ravières. La température dans le train augmente considérablement, les portes donnant sur la voie côté piste sont o"
+        },
+        {
+          "surface": "Nuits",
+          "char_start": 94736,
+          "char_end": 94741,
+          "heading": "Secours du train",
+          "page": 80,
+          "evidence": "en marche prudente à l'approche et au dépassement du train n° 5 765. ## Secours du train Après une manœuvre en gare de Nuits-sous-Ravières, pour être dirigé voie 1 sens pair, il reçoit un ordre de porter le secours et une autorisation de franch"
+        },
+        {
+          "surface": "Nuits",
+          "char_start": 95466,
+          "char_end": 95471,
+          "heading": "Ouverture de la gare",
+          "page": 81,
+          "evidence": "procédure pour reprendre le service de la circulation et rappelle le régulateur. Il communique avec l'AC de la gare de Nuits-sous-Ravières et avec celui de la gare de Tonnerre. Il s'étonne que la DDS ne soit pas formalisée alors que l'arrêt est"
+        },
+        {
+          "surface": "Nuits",
+          "char_start": 95975,
+          "char_end": 95980,
+          "heading": "Ouverture de la gare",
+          "page": 81,
+          "evidence": "are de Lézinnes. - 22 h 01, il apprend que le train n° 5 765 est arrêté 1 000 m en amont de Nuits-sous-Ravières 22 h 08, il perçoit le SAR émis par le train n° 5 765, le Régulateur prend la situation en charge. Les vo"
+        }
+      ]
+    },
+    {
+      "name": "Lézinnes",
+      "surfaces": [
+        "Lézinnes"
+      ],
+      "category": "station",
+      "relation": "section_endpoint",
+      "relation_detail": "upstream endpoint of incident section",
+      "confidence": 1.0,
+      "mentions": [
+        {
+          "surface": "Lézinnes",
+          "char_start": 4278,
+          "char_end": 4286,
+          "heading": "1.1 Les circonstances de l'événement",
+          "page": 7,
+          "evidence": "in 5 765, des mesures d'urgence sont prises pour arrêter et retenir les trains par les agents circulations des gares de Lézinnes et de Nuits-sous-Ravières qui se situent en amont et en aval du point d'arrêt. L'intervention d'une astreinte de SNCF V"
+        },
+        {
+          "surface": "Lézinnes",
+          "char_start": 5704,
+          "char_end": 5712,
+          "heading": "2.1.1 Le site de l'événement",
+          "page": 9,
+          "evidence": "ent L'événement s'est produit sur la ligne classique n° 830 000 de Paris Gare de Lyon vers Dijon, en aval de la gare de Lézinnes, environ 1 km en amont de la gare nommée Nuits-sous-Ravières située dans l'Yonne sur la commune de Nuits. Le point d'ar"
+        },
+        {
+          "surface": "Lézinnes",
+          "char_start": 6909,
+          "char_end": 6917,
+          "heading": "2.1.1 Le site de l'événement",
+          "page": 9,
+          "evidence": "point kilométrique 219,99 qui est situé dans l'établissement de pleine ligne d'Ancy-le-Franc. Les gares encadrantes de Lézinnes et de Nuits-sous-Ravières dépendent donc d'Établissements Infra Circulation (EIC) différents (voir le plan ci-des"
+        },
+        {
+          "surface": "Lézinnes",
+          "char_start": 21273,
+          "char_end": 21281,
+          "heading": "3.2.1 La gestion opérationnelle du train OSLO en détresse au niveau local par les AC des gares encadrantes",
+          "page": 30,
+          "evidence": "raversées des voies par le public. L'AC de la gare de Nuits-sous-Ravières est un agent de l'EIC BFC, l'AC de la gare de Lézinnes est un agent de l'EIC PSE. Ces deux AC ont en charge la circulation des trains sur un segment de ligne régulé par le Ce"
+        },
+        {
+          "surface": "Lézinnes",
+          "char_start": 21520,
+          "char_end": 21528,
+          "heading": "Les AC des gares de Lézinnes et de Nuits-sous-Ravières (gares encadrantes du point d'arrêt du train n° 5 765)",
+          "page": 30,
+          "evidence": "entre Opérationnel de Gestion des Circulations (COGC) situé à Dijon et intégré à l'EIC de BFC . ## Les AC des gares de Lézinnes et de Nuits-sous-Ravières (gares encadrantes du point d'arrêt du train n° 5 765) Gestion du Signal d'Alerte Radio (SAR)"
+        },
+        {
+          "surface": "Lézinnes",
+          "char_start": 27163,
+          "char_end": 27171,
+          "heading": "Les AC des gares de Lézinnes et de Nuits-sous-Ravières (gares encadrantes du point d'arrêt du train n° 5 765)",
+          "page": 32,
+          "evidence": "qu'il ne connaissait pas. C'est par conséquent avec une représentation mentale erronée qu'il va aviser son collègue de Lézinnes de l'arrivée d'un cadre de l'EIC sur le terrain. Ils vont ensuite le dénommer à tort « RO ». Comme on le verra par la s"
+        },
+        {
+          "surface": "Lézinnes",
+          "char_start": 28200,
+          "char_end": 28208,
+          "heading": "Reprise des circulations voie 2 :",
+          "page": 32,
+          "evidence": "Les communications avec le « RO » qui ne maîtrise pas le langage opérationnel du métier exploitation conduisent l'AC de Lézinnes à douter de ses capacités au fil des discussions et à exiger une dépêche avant de lever les mesures de protection alors"
+        },
+        {
+          "surface": "Lézinnes",
+          "char_start": 29006,
+          "char_end": 29014,
+          "heading": "Reprise des circulations voie 2 :",
+          "page": 32,
+          "evidence": "our l'AC, cette dépêche représentait l'assurance que la notion de présomption de danger avait disparu. À 0 h 09 l'AC de Lézinnes reçoit un appel du « RO » qui l'avise qu'il ne sait pas passer une dépêche. Cela sidère un peu plus l'AC de Lézinnes, i"
+        },
+        {
+          "surface": "Lézinnes",
+          "char_start": 29123,
+          "char_end": 29131,
+          "heading": "Reprise des circulations voie 2 :",
+          "page": 32,
+          "evidence": "de Lézinnes reçoit un appel du « RO » qui l'avise qu'il ne sait pas passer une dépêche. Cela sidère un peu plus l'AC de Lézinnes, il ne comprend pas la situation et n'a toujours pas identifié qui est exactement ce cadre et son rôle dans l'événement"
+        },
+        {
+          "surface": "Lézinnes",
+          "char_start": 30651,
+          "char_end": 30659,
+          "heading": "Reprise des circulations voie 2 :",
+          "page": 33,
+          "evidence": "eurs pompiers sur le terrain n'est faite par le « RO » lors des différents échanges avec l'AC de Lézinnes. Il est incompréhensible que cette information capitale ne soit jamais donnée aux AC tant par l'un des cadres en ch"
+        },
+        {
+          "surface": "Lézinnes",
+          "char_start": 31128,
+          "char_end": 31136,
+          "heading": "Reprise des circulations voie 2 :",
+          "page": 33,
+          "evidence": "oute la responsabilité « sécurité » des circulations dans le périmètre de sa gare. Fin de l'événement : 1 h 35, l'AC de Lézinnes reçoit un appel du « RO » qui est paniqué par la circulation des trains en marche normale sur la voie 2. Il en avise im"
+        },
+        {
+          "surface": "Lézinnes",
+          "char_start": 40010,
+          "char_end": 40018,
+          "heading": "Dans la liste non exhaustive de dangers on trouve : voyageurs descendus d'un train en dehors d'un quai (fiche 10.5).",
+          "page": 35,
+          "evidence": "chemin pour revenir à son domicile. À plusieurs reprises, il est en communication avec l'AC de Lézinnes qui lui rend compte de l'évolution de la situation. Il n'a pas cru nécessaire de se rendre au poste pour apporter son a"
+        },
+        {
+          "surface": "Lézinnes",
+          "char_start": 67048,
+          "char_end": 67056,
+          "heading": "3.2.2 La gestion de crise du train en détresse OSLO au niveau régional à la CCR",
+          "page": 40,
+          "evidence": "ue les missions pour lesquelles je suis autorisé. » Le DTO demande au cadre d'astreinte d'envoyer une dépêche à l'AC de Lézinnes pour permettre la réouverture de la voie 2 à la circulation. Dans l'esprit du DTO seul le train TER suivi de l'EMS circ"
+        },
+        {
+          "surface": "Lézinnes",
+          "char_start": 95862,
+          "char_end": 95870,
+          "heading": "Ouverture de la gare",
+          "page": 81,
+          "evidence": "E qui se déplace pour participer à un transbordement. 21 h 39, il constate le passage du train n° 5 765 dans la gare de Lézinnes. - 22 h 01, il apprend que le train n° 5 765 est arrêté 1 000 m en amont de Nuits-sous-Ravi"
+        },
+        {
+          "surface": "Lézinnes",
+          "char_start": 96209,
+          "char_end": 96217,
+          "heading": "Reprise des circulations sur voie 2",
+          "page": 84,
+          "evidence": "rge. Les voyageurs descendus sont situés côté piste. ## Reprise des circulations sur voie 2 0 h 20, l'AC de la gare de Lézinnes transmet la dépêche reçue de l'astreinte. Levée des mesures de protection. - 0 h 45, passage du TER n° 17 765. - 0 h 55"
+        }
+      ]
+    },
+    {
+      "name": "Nuits-sous-Ravières",
+      "surfaces": [
+        "Nuits-sous-Ravières"
+      ],
+      "category": "station",
+      "relation": "section_endpoint",
+      "relation_detail": "downstream endpoint of incident section",
+      "confidence": 1.0,
+      "mentions": [
+        {
+          "surface": "Nuits-sous-Ravières",
+          "char_start": 339,
+          "char_end": 358,
+          "heading": "Synthèse",
+          "page": 4,
+          "evidence": "on s'arrête suite à une panne de la locomotive. Le point d'arrêt se situe sur la voie 1, 1 000 m en amont de la gare de Nuits-sous-Ravières dans l'Yonne (89). Sous l'effet d'un manque de climatisation depuis le départ, la température à bord dépasse les 40 deg"
+        },
+        {
+          "surface": "Nuits-sous-Ravières",
+          "char_start": 3520,
+          "char_end": 3539,
+          "heading": "1.1 Les circonstances de l'événement",
+          "page": 7,
+          "evidence": "nd sa marche et subit une nouvelle avarie technique. À la demande du régulateur, il tente en vain de rallier la gare de Nuits-sous-Ravières en marche sur l'erre. Le train s'arrête définitivement 1 km en amont de cette gare un peu avant 22 h. Les cellules terr"
+        },
+        {
+          "surface": "Nuits-sous-Ravières",
+          "char_start": 4293,
+          "char_end": 4312,
+          "heading": "1.1 Les circonstances de l'événement",
+          "page": 7,
+          "evidence": "esures d'urgence sont prises pour arrêter et retenir les trains par les agents circulations des gares de Lézinnes et de Nuits-sous-Ravières qui se situent en amont et en aval du point d'arrêt. L'intervention d'une astreinte de SNCF Voyageurs conduit à faire r"
+        },
+        {
+          "surface": "Nuits-sous-Ravières",
+          "char_start": 5754,
+          "char_end": 5773,
+          "heading": "2.1.1 Le site de l'événement",
+          "page": 9,
+          "evidence": "ue n° 830 000 de Paris Gare de Lyon vers Dijon, en aval de la gare de Lézinnes, environ 1 km en amont de la gare nommée Nuits-sous-Ravières située dans l'Yonne sur la commune de Nuits. Le point d'arrêt du train se situe également sur la commune de Nuits (89),"
+        },
+        {
+          "surface": "Nuits-sous-Ravières",
+          "char_start": 6926,
+          "char_end": 6945,
+          "heading": "2.1.1 Le site de l'événement",
+          "page": 9,
+          "evidence": "ue 219,99 qui est situé dans l'établissement de pleine ligne d'Ancy-le-Franc. Les gares encadrantes de Lézinnes et de Nuits-sous-Ravières dépendent donc d'Établissements Infra Circulation (EIC) différents (voir le plan ci-dessous).. Figure 2 : les lieux"
+        },
+        {
+          "surface": "Nuits-sous-Ravières",
+          "char_start": 12864,
+          "char_end": 12883,
+          "heading": "3.1.3 La gestion du train 5 765 de l'EF OSLO en opérationnel",
+          "page": 25,
+          "evidence": "in qui n'avait plus de traction avançait sur l'erre et s'est arrêté de lui-même à 1 000 m en amont de Nuits-sous-Ravières à 22 h 01. La demande de secours a été réalisée à 22 h 15 soit conformément moins de 15 minutes après l'arrêt. En ce qu"
+        },
+        {
+          "surface": "Nuits-sous-Ravières",
+          "char_start": 13887,
+          "char_end": 13906,
+          "heading": "3.1.3 La gestion du train 5 765 de l'EF OSLO en opérationnel",
+          "page": 25,
+          "evidence": "il s'estimait sans raison « RO » (Responsable de l'Opération) et a voulu obstinément transmettre une dépêche à l'AC de Nuits-sous-Ravières qui n'en comprenait pas la teneur. Ceci n'apportait aucune solution pour le traitement de l'incident en cours et au con"
+        },
+        {
+          "surface": "Nuits-sous-Ravières",
+          "char_start": 21207,
+          "char_end": 21226,
+          "heading": "3.2.1 La gestion opérationnelle du train OSLO en détresse au niveau local par les AC des gares encadrantes",
+          "page": 30,
+          "evidence": "urs et leurs accès, les plateformes des passages à niveau et les traversées des voies par le public. L'AC de la gare de Nuits-sous-Ravières est un agent de l'EIC BFC, l'AC de la gare de Lézinnes est un agent de l'EIC PSE. Ces deux AC ont en charge la circulat"
+        },
+        {
+          "surface": "Nuits-sous-Ravières",
+          "char_start": 21535,
+          "char_end": 21554,
+          "heading": "Les AC des gares de Lézinnes et de Nuits-sous-Ravières (gares encadrantes du point d'arrêt du train n° 5 765)",
+          "page": 30,
+          "evidence": "nel de Gestion des Circulations (COGC) situé à Dijon et intégré à l'EIC de BFC . ## Les AC des gares de Lézinnes et de Nuits-sous-Ravières (gares encadrantes du point d'arrêt du train n° 5 765) Gestion du Signal d'Alerte Radio (SAR) émis par le train n° 5 7"
+        },
+        {
+          "surface": "Nuits-sous-Ravières",
+          "char_start": 26574,
+          "char_end": 26593,
+          "heading": "Les AC des gares de Lézinnes et de Nuits-sous-Ravières (gares encadrantes du point d'arrêt du train n° 5 765)",
+          "page": 32,
+          "evidence": "RO » (Responsable d'Opérations) : une personne vêtue d'une tenue SNCF et d'un gros manteau orange se présente à l'AC de Nuits-sous-Ravières comme « Cadre d'astreinte » et l'avise qu'il va se rendre à pied sur le terrain. Sur la tenue aucun sigle distinctif ou"
+        },
+        {
+          "surface": "Nuits-sous-Ravières",
+          "char_start": 27383,
+          "char_end": 27402,
+          "heading": "Les AC des gares de Lézinnes et de Nuits-sous-Ravières (gares encadrantes du point d'arrêt du train n° 5 765)",
+          "page": 32,
+          "evidence": ". Comme on le verra par la suite, cette fonction n'était déjà plus de mise avant l'arrivée du cadre TER BFC à Nuits-sous-Ravières. La fonction de sécurité appelée « RO » est liée à des opérations comme un transbordement ou une évacuation."
+        },
+        {
+          "surface": "Nuits-sous-Ravières",
+          "char_start": 27642,
+          "char_end": 27661,
+          "heading": "Les AC des gares de Lézinnes et de Nuits-sous-Ravières (gares encadrantes du point d'arrêt du train n° 5 765)",
+          "page": 32,
+          "evidence": "Le recours à la procédure transbordement a été annulé avant même que le cadre d'astreinte TER BFC n'arrive à la gare de Nuits-sous-Ravières. Aussi, le terme « RO » pour le désigner n'était plus adapté. Cela pose question sur la connaissance de l'acronyme « RO"
+        },
+        {
+          "surface": "Nuits-sous-Ravières",
+          "char_start": 29622,
+          "char_end": 29641,
+          "heading": "Reprise des circulations voie 2 :",
+          "page": 32,
+          "evidence": "empressement. Il en réfère au régulateur. Sur l'avis du régulateur, il en prend acte et transmet la dépêche à l'AC de Nuits-sous-Ravières à 0 h 21. Les AC retirent les « DR » des boutons de commande, ouvrent les signaux. Le COGC est avisé de la reprise des"
+        },
+        {
+          "surface": "Nuits-sous-Ravières",
+          "char_start": 44137,
+          "char_end": 44156,
+          "heading": "3.2.2 La gestion de crise du train en détresse OSLO au niveau régional à la CCR",
+          "page": 36,
+          "evidence": "e solution intermédiaire, prenant en compte en priorité l'inconfort des voyageurs aurait permis de rejoindre la gare de Nuits-sous-Ravières beaucoup plus rapidement. Pour cela, il suffisait que les gestionnaires de crise déclenchent le cadre d"
+        },
+        {
+          "surface": "Nuits-sous-Ravières",
+          "char_start": 45028,
+          "char_end": 45047,
+          "heading": "3.2.2 La gestion de crise du train en détresse OSLO au niveau régional à la CCR",
+          "page": 36,
+          "evidence": "la locomotive située en queue. Ce mouvement de manœuvre effectué pour acheminer le train en détresse jusqu'à la gare de Nuits-sous-Ravières et les voyageurs pouvant évoluer sur le quai en toute sécurité, les autres mouvements et vérifications utiles pour la m"
+        },
+        {
+          "surface": "Nuits-sous-Ravières",
+          "char_start": 60248,
+          "char_end": 60267,
+          "heading": "3.2.2 La gestion de crise du train en détresse OSLO au niveau régional à la CCR",
+          "page": 40,
+          "evidence": "secours adéquats, etc. Le respect de ce point aurait évité l'événement. Détresse du train n° 5 765 1 000 m en amont de Nuits-sous-Ravières Le DTO prend la décision de transborder en pleine voie sans avoir plus d'informations précises sur la possibilité de sa"
+        },
+        {
+          "surface": "Nuits-sous-Ravières",
+          "char_start": 79840,
+          "char_end": 79859,
+          "heading": "3.5 Passage du train Fret de l'EF CAPTRAIN en banalisation sur voie 2",
+          "page": 55,
+          "evidence": "circule en marche normale à la vitesse de 100 km/h. Il a entendu à la radio sol train qu'un train est en détresse vers Nuits-sous-Ravières mais ne dispose pas d'information plus précise. Il déclare qu'à l'approche du train arrêté sur la voie 1 le ciel était"
+        },
+        {
+          "surface": "Nuits-sous-Ravières",
+          "char_start": 81238,
+          "char_end": 81257,
+          "heading": "3.6.4.1 Arrivée sur le site de l'événement",
+          "page": 62,
+          "evidence": "ur le site de l'événement À 22 h 30, il est avisé de la détresse du train de voyageurs à 1 000 m en amont de la gare de Nuits-sous-Ravières par le SDIS 89 et par un ami qui intervient comme sapeur pompier. Il se rend sur place sans considérer qu'il n'est pas"
+        },
+        {
+          "surface": "Nuits-sous-Ravières",
+          "char_start": 81650,
+          "char_end": 81669,
+          "heading": "3.6.4.1 Arrivée sur le site de l'événement",
+          "page": 63,
+          "evidence": "ompiers implique l'absence de risque vis-à-vis des circulations ferroviaires. Après avoir accompagné jusqu'à la gare de Nuits-sous-Ravières des voyageuses ayant quitté le train en détresse, il revient sur les lieux. Des gendarmes rétablissent l'ordre, tous le"
+        },
+        {
+          "surface": "Nuits-sous-Ravières",
+          "char_start": 82820,
+          "char_end": 82839,
+          "heading": "3.6.4.3 Reprise des circulations voie 2 et fin de l'événement",
+          "page": 63,
+          "evidence": "Il a interdit aux sapeurs pompiers de traverser les voies. Après la remise en marche du train, il se rend à la gare de Nuits-sous-Ravières. Il est de retour à son domicile à 02 h 30. Le BEA-TT remarque qu'avant leurs échanges avec les enquêteurs du BEA-TT le"
+        },
+        {
+          "surface": "Nuits-sous-Ravières",
+          "char_start": 86171,
+          "char_end": 86190,
+          "heading": "Le conducteur du train",
+          "page": 75,
+          "evidence": "e le refermer. Le régulateur est aussitôt avisé et lui demande de tenter d'atteindre la gare de Nuits-sous-Ravières en marche sur l'erre. Le conducteur informe le CDT de la situation. Le train s'arrête 1 000 m en amont de la gare. Le c"
+        },
+        {
+          "surface": "Nuits-sous-Ravières",
+          "char_start": 86387,
+          "char_end": 86406,
+          "heading": "Le conducteur du train",
+          "page": 75,
+          "evidence": "s'arrête 1 000 m en amont de la gare. Le conducteur effectue la demande de secours (DDS) à l'Agent Circulation (AC) de Nuits-sous-Ravières. Alors qu'il passe la tête à l'extérieur de la locomotive, il s'aperçoit que des voyageurs se situent sur la piste côté"
+        },
+        {
+          "surface": "Nuits-sous-Ravières",
+          "char_start": 87031,
+          "char_end": 87050,
+          "heading": "Le conducteur du train",
+          "page": 75,
+          "evidence": "l. Il applique la procédure F 7202 de l'OS OP 009 dont il dispose d'une version dématérialisée sur sa tablette. L'AC de Nuits-sous-Ravières ne connaît pas la procédure. Comme il disposait de la protection, il estime qu'il n'y a pas de risque. Il est inf"
+        },
+        {
+          "surface": "Nuits-sous-Ravières",
+          "char_start": 87390,
+          "char_end": 87409,
+          "heading": "Le conducteur du train",
+          "page": 75,
+          "evidence": "ou secours). A 23 h 15, il est informé que la solution du secours est retenue. Il est par la suite informé par l'AC de Nuits-sous-Ravières ou par le Régulateur de l'intervention des pompiers sur le train. Il transmet l'information au CDT. Vers 23 h 30, il a"
+        },
+        {
+          "surface": "Nuits-sous-Ravières",
+          "char_start": 87630,
+          "char_end": 87649,
+          "heading": "Le conducteur du train",
+          "page": 75,
+          "evidence": "Vers 23 h 30, il a eu l'information que l'Engin Moteur de Secours (EMS n°518 491 ) est en cours d'acheminement. L'AC de Nuits-sous-Ravières lui demande de lui transmettre une dépêche en lui indiquant que les installations sont dégagées. Il refuse. Une personn"
+        },
+        {
+          "surface": "Nuits-sous-Ravières",
+          "char_start": 88017,
+          "char_end": 88036,
+          "heading": "Le conducteur du train",
+          "page": 75,
+          "evidence": "ain. Il en informe le CDT, « l'astreinte » se dirige à la rencontre du CDT. Les voyageurs remontent, il appelle l'AC de Nuits-sous-Ravières. Le conducteur reçoit l'avis par le CDT que les voyageurs sont tous remontés. Il en informe l'AC, qui traite avec le ré"
+        },
+        {
+          "surface": "Nuits-sous-Ravières",
+          "char_start": 89416,
+          "char_end": 89435,
+          "heading": "Le Chef de train (CDT) du train n° 5 765",
+          "page": 76,
+          "evidence": "le de mise en double. Le CDT estime qu'il faisait très chaud à Paris, certainement plus de 30 °C. Lors de l'arrêt avant Nuits-sous-Ravières, la température extérieure demeurait élevée. L'agent « confort » chargé d'assurer le train avec lui ne s'est pas présen"
+        },
+        {
+          "surface": "Nuits-sous-Ravières",
+          "char_start": 91559,
+          "char_end": 91578,
+          "heading": "Le Chef de train (CDT) du train n° 5 765",
+          "page": 76,
+          "evidence": "du train, toutes les portes donnant sur la voie sont déverrouillées par ses soins. Lors de l'ultime arrêt en amont de Nuits-sous-Ravières. La température dans le train augmente considérablement, les portes donnant sur la voie côté piste sont ouvertes. Des p"
+        },
+        {
+          "surface": "Nuits-sous-Ravières",
+          "char_start": 94736,
+          "char_end": 94755,
+          "heading": "Secours du train",
+          "page": 80,
+          "evidence": "en marche prudente à l'approche et au dépassement du train n° 5 765. ## Secours du train Après une manœuvre en gare de Nuits-sous-Ravières, pour être dirigé voie 1 sens pair, il reçoit un ordre de porter le secours et une autorisation de franchissement pour"
+        },
+        {
+          "surface": "Nuits-sous-Ravières",
+          "char_start": 95466,
+          "char_end": 95485,
+          "heading": "Ouverture de la gare",
+          "page": 81,
+          "evidence": "procédure pour reprendre le service de la circulation et rappelle le régulateur. Il communique avec l'AC de la gare de Nuits-sous-Ravières et avec celui de la gare de Tonnerre. Il s'étonne que la DDS ne soit pas formalisée alors que l'arrêt est supérieur à 1"
+        },
+        {
+          "surface": "Nuits-sous-Ravières",
+          "char_start": 95975,
+          "char_end": 95994,
+          "heading": "Ouverture de la gare",
+          "page": 81,
+          "evidence": "are de Lézinnes. - 22 h 01, il apprend que le train n° 5 765 est arrêté 1 000 m en amont de Nuits-sous-Ravières 22 h 08, il perçoit le SAR émis par le train n° 5 765, le Régulateur prend la situation en charge. Les voyageurs descen"
+        }
+      ]
+    },
+    {
+      "name": "Paris-Austerlitz",
+      "surfaces": [
+        "Paris",
+        "Paris-Austerlitz",
+        "Paris Austerlitz",
+        "PAZ"
+      ],
+      "category": "passenger terminal",
+      "relation": "route_point",
+      "relation_detail": "departure station of train 5765",
+      "confidence": 1.0,
+      "mentions": [
+        {
+          "surface": "Paris",
+          "char_start": 77,
+          "char_end": 82,
+          "heading": "Synthèse",
+          "page": 4,
+          "evidence": "## Synthèse Le 23 juin 2023 la température a dépassé les 34 degrés Celsius à Paris. Vers 22 h, un train de voyageurs de l'Entreprise Ferroviaire OSLO en provenance de Paris et à"
+        },
+        {
+          "surface": "Paris",
+          "char_start": 187,
+          "char_end": 192,
+          "heading": "Synthèse",
+          "page": 4,
+          "evidence": "Celsius à Paris. Vers 22 h, un train de voyageurs de l'Entreprise Ferroviaire OSLO en provenance de Paris et à destination de Lyon s'arrête suite à une panne de la locomotive. Le point d'arrêt se situe sur la voie 1, 1 00"
+        },
+        {
+          "surface": "Paris-Austerlitz",
+          "char_start": 3098,
+          "char_end": 3114,
+          "heading": "1.1 Les circonstances de l'événement",
+          "page": 7,
+          "evidence": "aires et particulièrement chaudes. Le train n° 5 765 de l'EF OSLO qui emporte 700 voyageurs part de Paris-Austerlitz à destination de Lyon Part Dieu. Il circule sur la voie 1 de la ligne classique reliant P"
+        },
+        {
+          "surface": "Paris",
+          "char_start": 3098,
+          "char_end": 3103,
+          "heading": "1.1 Les circonstances de l'événement",
+          "page": 7,
+          "evidence": "aires et particulièrement chaudes. Le train n° 5 765 de l'EF OSLO qui emporte 700 voyageurs part de Paris-Austerlitz à destination de Lyon Part Dieu. Il circule sur la voie 1 de la ligne classiqu"
+        },
+        {
+          "surface": "Paris",
+          "char_start": 3233,
+          "char_end": 3238,
+          "heading": "1.1 Les circonstances de l'événement",
+          "page": 7,
+          "evidence": "z à destination de Lyon Part Dieu. Il circule sur la voie 1 de la ligne classique reliant Paris à Dijon. Vers 20 h 20, peu après la gare de Tonnerre, le conducteur provoque à 2 reprises l'arrêt de son train pour gér"
+        },
+        {
+          "surface": "Paris",
+          "char_start": 5651,
+          "char_end": 5656,
+          "heading": "2.1.1 Le site de l'événement",
+          "page": 9,
+          "evidence": "lessé n'est à déplorer. ## 2.1.1 Le site de l'événement L'événement s'est produit sur la ligne classique n° 830 000 de Paris Gare de Lyon vers Dijon, en aval de la gare de Lézinnes, environ 1 km en amont de la gare nommée Nuits-sous-Ravières si"
+        },
+        {
+          "surface": "Paris",
+          "char_start": 6721,
+          "char_end": 6726,
+          "heading": "2.1.1 Le site de l'événement",
+          "page": 9,
+          "evidence": "Dijon, supervise la circulation des trains à ce point. Les zones d'action des deux Établissements Infra Circulation de Paris Sud Est (PSE) et Bourgogne-Franche-Comté (BFC) se partagent au point kilométrique 219,99 qui est situé dans l'établisse"
+        },
+        {
+          "surface": "Paris",
+          "char_start": 7777,
+          "char_end": 7782,
+          "heading": "2.1.2 Le train impliqué de l'EF OSLO",
+          "page": 10,
+          "evidence": "sous la marque OUIGO. Une nouvelle offre sur lignes classiques est dénommée OUIGO Train Classique . Les ≪ ≫ liaisons Paris-Lyon et Paris-Nantes sont assurées en ligne classique sous cette marque par l'EF OSLO. Le train n° 5 765 est au"
+        },
+        {
+          "surface": "Paris",
+          "char_start": 7791,
+          "char_end": 7796,
+          "heading": "2.1.2 Le train impliqué de l'EF OSLO",
+          "page": 10,
+          "evidence": "e OUIGO. Une nouvelle offre sur lignes classiques est dénommée OUIGO Train Classique . Les ≪ ≫ liaisons Paris-Lyon et Paris-Nantes sont assurées en ligne classique sous cette marque par l'EF OSLO. Le train n° 5 765 est au départ de"
+        },
+        {
+          "surface": "Paris",
+          "char_start": 7918,
+          "char_end": 7923,
+          "heading": "2.1.2 Le train impliqué de l'EF OSLO",
+          "page": 11,
+          "evidence": "antes sont assurées en ligne classique sous cette marque par l'EF OSLO. Le train n° 5 765 est au départ de Paris Austerlitz à 18 h 04 et à destination de Lyon Part Dieu à 22 h 57 via Juvisy, Corbeil, Melun, et Héricy."
+        },
+        {
+          "surface": "Paris Austerlitz",
+          "char_start": 7918,
+          "char_end": 7936,
+          "heading": "2.1.2 Le train impliqué de l'EF OSLO",
+          "page": 11,
+          "evidence": "antes sont assurées en ligne classique sous cette marque par l'EF OSLO. Le train n° 5 765 est au départ de Paris Austerlitz à 18 h 04 et à destination de Lyon Part Dieu à 22 h 57 via Juvisy, Corbeil, Melun, et Héricy. Sa vitesse li"
+        },
+        {
+          "surface": "Paris",
+          "char_start": 46850,
+          "char_end": 46855,
+          "heading": "3.2.2 La gestion de crise du train en détresse OSLO au niveau régional à la CCR",
+          "page": 37,
+          "evidence": "a eu lieu à proximité de l'établissement de pleine ligne de Villeneuve-Triage sur la région SNCF de Paris Sud Est. Une enquête technique avait été conduite sur cet événement par le Conseil Général des Ponts et Chaussées à la"
+        },
+        {
+          "surface": "Paris",
+          "char_start": 51492,
+          "char_end": 51497,
+          "heading": "3.2.2 La gestion de crise du train en détresse OSLO au niveau régional à la CCR",
+          "page": 38,
+          "evidence": "n n° 5 765 par le Régulateur et a immédiatement prévenu le DTO. Il a pris la décision de retenir le train n°17 765 (TER Paris-Dijon) en gare de Tonnerre au cas où un transbordement serait nécessaire. Ce point est en effet de sa compétence. Il dé"
+        },
+        {
+          "surface": "Paris",
+          "char_start": 89359,
+          "char_end": 89364,
+          "heading": "Le Chef de train (CDT) du train n° 5 765",
+          "page": 76,
+          "evidence": "ement il assure les fonctions de CDT sans période préalable de mise en double. Le CDT estime qu'il faisait très chaud à Paris, certainement plus de 30 °C. Lors de l'arrêt avant Nuits-sous-Ravières, la température extérieure demeurait élevée. L'a"
+        },
+        {
+          "surface": "PAZ",
+          "char_start": 90044,
+          "char_end": 90047,
+          "heading": "Le Chef de train (CDT) du train n° 5 765",
+          "page": 76,
+          "evidence": "nceintes. Une des femmes enceintes n'était pas bien installée, il l'a replacée plus confortablement. Avant le départ de PAZ, seule la voiture de queue n'a pas de climatisation, le « lumitex » situé à une des extrémités de la voiture indique la"
+        }
+      ]
+    },
+    {
+      "name": "Lyon Part-Dieu",
+      "surfaces": [
+        "Lyon",
+        "Lyon Part Dieu",
+        "Lyon Part-Dieu",
+        "Lyon Part Dieu"
+      ],
+      "category": "station",
+      "relation": "route_point",
+      "relation_detail": "destination of train 5765",
+      "confidence": 1.0,
+      "mentions": [
+        {
+          "surface": "Lyon",
+          "char_start": 217,
+          "char_end": 221,
+          "heading": "Synthèse",
+          "page": 4,
+          "evidence": "train de voyageurs de l'Entreprise Ferroviaire OSLO en provenance de Paris et à destination de Lyon s'arrête suite à une panne de la locomotive. Le point d'arrêt se situe sur la voie 1, 1 000 m en amont de la gare de Nu"
+        },
+        {
+          "surface": "Lyon",
+          "char_start": 3140,
+          "char_end": 3144,
+          "heading": "1.1 Les circonstances de l'événement",
+          "page": 7,
+          "evidence": "train n° 5 765 de l'EF OSLO qui emporte 700 voyageurs part de Paris-Austerlitz à destination de Lyon Part Dieu. Il circule sur la voie 1 de la ligne classique reliant Paris à Dijon. Vers 20 h 20, pe"
+        },
+        {
+          "surface": "Lyon Part Dieu",
+          "char_start": 3140,
+          "char_end": 3158,
+          "heading": "1.1 Les circonstances de l'événement",
+          "page": 7,
+          "evidence": "train n° 5 765 de l'EF OSLO qui emporte 700 voyageurs part de Paris-Austerlitz à destination de Lyon Part Dieu. Il circule sur la voie 1 de la ligne classique reliant Paris à Dijon. Vers 20 h 20, peu après la gar"
+        },
+        {
+          "surface": "Lyon Part Dieu",
+          "char_start": 3140,
+          "char_end": 3158,
+          "heading": "1.1 Les circonstances de l'événement",
+          "page": 7,
+          "evidence": "train n° 5 765 de l'EF OSLO qui emporte 700 voyageurs part de Paris-Austerlitz à destination de Lyon Part Dieu. Il circule sur la voie 1 de la ligne classique reliant Paris à Dijon. Vers 20 h 20, peu après la gar"
+        },
+        {
+          "surface": "Lyon",
+          "char_start": 5665,
+          "char_end": 5669,
+          "heading": "2.1.1 Le site de l'événement",
+          "page": 9,
+          "evidence": "déplorer. ## 2.1.1 Le site de l'événement L'événement s'est produit sur la ligne classique n° 830 000 de Paris Gare de Lyon vers Dijon, en aval de la gare de Lézinnes, environ 1 km en amont de la gare nommée Nuits-sous-Ravières située dans l'Y"
+        },
+        {
+          "surface": "Lyon",
+          "char_start": 7783,
+          "char_end": 7787,
+          "heading": "2.1.2 Le train impliqué de l'EF OSLO",
+          "page": 10,
+          "evidence": "la marque OUIGO. Une nouvelle offre sur lignes classiques est dénommée OUIGO Train Classique . Les ≪ ≫ liaisons Paris-Lyon et Paris-Nantes sont assurées en ligne classique sous cette marque par l'EF OSLO. Le train n° 5 765 est au dép"
+        },
+        {
+          "surface": "Lyon",
+          "char_start": 7979,
+          "char_end": 7983,
+          "heading": "2.1.2 Le train impliqué de l'EF OSLO",
+          "page": 11,
+          "evidence": "l'EF OSLO. Le train n° 5 765 est au départ de Paris Austerlitz à 18 h 04 et à destination de Lyon Part Dieu à 22 h 57 via Juvisy, Corbeil, Melun, et Héricy. Sa vitesse limite est de 160 km/h. Son équipage est composé"
+        },
+        {
+          "surface": "Lyon Part Dieu",
+          "char_start": 7979,
+          "char_end": 7993,
+          "heading": "2.1.2 Le train impliqué de l'EF OSLO",
+          "page": 11,
+          "evidence": "l'EF OSLO. Le train n° 5 765 est au départ de Paris Austerlitz à 18 h 04 et à destination de Lyon Part Dieu à 22 h 57 via Juvisy, Corbeil, Melun, et Héricy. Sa vitesse limite est de 160 km/h. Son équipage est composé d'un condu"
+        },
+        {
+          "surface": "Lyon Part Dieu",
+          "char_start": 7979,
+          "char_end": 7993,
+          "heading": "2.1.2 Le train impliqué de l'EF OSLO",
+          "page": 11,
+          "evidence": "l'EF OSLO. Le train n° 5 765 est au départ de Paris Austerlitz à 18 h 04 et à destination de Lyon Part Dieu à 22 h 57 via Juvisy, Corbeil, Melun, et Héricy. Sa vitesse limite est de 160 km/h. Son équipage est composé d'un condu"
+        },
+        {
+          "surface": "Lyon",
+          "char_start": 88905,
+          "char_end": 88909,
+          "heading": "Le conducteur du train",
+          "page": 75,
+          "evidence": "rain. Après un essai de frein,il assure la conduite du train avec la locomotive TER du type BB 7200 jusqu'au terminus à Lyon. ## Le Chef de train (CDT) du train n° 5 765 Intègre SNCF en 2008, débute sa carrière à Eurostar en gare comme agent d"
+        },
+        {
+          "surface": "Lyon",
+          "char_start": 94052,
+          "char_end": 94056,
+          "heading": "Acheminement de la locomotive de secours",
+          "page": 80,
+          "evidence": "## Acheminement de la locomotive de secours Le DCV (TER BFC) l'appelle pour lui demander s'il a la connaissance ligne Lyon (capacité à circuler jusqu'à cette gare tant par la connaissance des itinéraires que des modes d'exploitation). Il acc"
+        }
+      ]
+    },
+    {
+      "name": "Juvisy",
+      "surfaces": [
+        "Juvisy"
+      ],
+      "category": "station",
+      "relation": "route_point",
+      "relation_detail": "route point of train 5765",
+      "confidence": 1.0,
+      "mentions": [
+        {
+          "surface": "Juvisy",
+          "char_start": 8008,
+          "char_end": 8014,
+          "heading": "2.1.2 Le train impliqué de l'EF OSLO",
+          "page": 11,
+          "evidence": "765 est au départ de Paris Austerlitz à 18 h 04 et à destination de Lyon Part Dieu à 22 h 57 via Juvisy, Corbeil, Melun, et Héricy. Sa vitesse limite est de 160 km/h. Son équipage est composé d'un conducteur, d'un chef de t"
+        }
+      ]
+    },
+    {
+      "name": "Corbeil",
+      "surfaces": [
+        "Corbeil"
+      ],
+      "category": "station",
+      "relation": "route_point",
+      "relation_detail": "route point of train 5765",
+      "confidence": 1.0,
+      "mentions": [
+        {
+          "surface": "Corbeil",
+          "char_start": 8016,
+          "char_end": 8023,
+          "heading": "2.1.2 Le train impliqué de l'EF OSLO",
+          "page": 11,
+          "evidence": "au départ de Paris Austerlitz à 18 h 04 et à destination de Lyon Part Dieu à 22 h 57 via Juvisy, Corbeil, Melun, et Héricy. Sa vitesse limite est de 160 km/h. Son équipage est composé d'un conducteur, d'un chef de train (CDT"
+        }
+      ]
+    },
+    {
+      "name": "Melun",
+      "surfaces": [
+        "Melun"
+      ],
+      "category": "station",
+      "relation": "route_point",
+      "relation_detail": "route point of train 5765",
+      "confidence": 1.0,
+      "mentions": [
+        {
+          "surface": "Melun",
+          "char_start": 8025,
+          "char_end": 8030,
+          "heading": "2.1.2 Le train impliqué de l'EF OSLO",
+          "page": 11,
+          "evidence": "épart de Paris Austerlitz à 18 h 04 et à destination de Lyon Part Dieu à 22 h 57 via Juvisy, Corbeil, Melun, et Héricy. Sa vitesse limite est de 160 km/h. Son équipage est composé d'un conducteur, d'un chef de train (CDT) et d'"
+        },
+        {
+          "surface": "Melun",
+          "char_start": 90453,
+          "char_end": 90458,
+          "heading": "Le Chef de train (CDT) du train n° 5 765",
+          "page": 76,
+          "evidence": "voitures précédant la dernière vont tomber en panne de climatisation successivement entre la gare de départ et celle de Melun. Les impostes sont ouvertes dans ces voitures où il fait très chaud. Il n'est pas possible de replacer les voyageurs da"
+        }
+      ]
+    },
+    {
+      "name": "Héricy",
+      "surfaces": [
+        "Héricy"
+      ],
+      "category": "station",
+      "relation": "route_point",
+      "relation_detail": "route point of train 5765",
+      "confidence": 1.0,
+      "mentions": [
+        {
+          "surface": "Héricy",
+          "char_start": 8035,
+          "char_end": 8041,
+          "heading": "2.1.2 Le train impliqué de l'EF OSLO",
+          "page": 11,
+          "evidence": "Paris Austerlitz à 18 h 04 et à destination de Lyon Part Dieu à 22 h 57 via Juvisy, Corbeil, Melun, et Héricy. Sa vitesse limite est de 160 km/h. Son équipage est composé d'un conducteur, d'un chef de train (CDT) et d'un agent «"
+        }
+      ]
+    },
+    {
+      "name": "St-Florentin-Vergigny",
+      "surfaces": [
+        "St-Florentin-Vergigny"
+      ],
+      "category": "station",
+      "relation": "route_point",
+      "relation_detail": "station where train 5765 stopped initially",
+      "confidence": 1.0,
+      "mentions": [
+        {
+          "surface": "St-Florentin-Vergigny",
+          "char_start": 90781,
+          "char_end": 90802,
+          "heading": "Le Chef de train (CDT) du train n° 5 765",
+          "page": 76,
+          "evidence": "eilles d'eau, elles sont distribuées aux voyageurs. Le train s'arrête en ligne en amont de la gare de St-Florentin-Vergigny. C'est une plateforme à 4 voies. Lors de cet arrêt qui va durer 70mn, Il fait de plus en plus chaud dans le train,"
+        }
+      ]
+    },
+    {
+      "name": "Tonnerre",
+      "surfaces": [
+        "Tonnerre"
+      ],
+      "category": "station",
+      "relation": "route_point",
+      "relation_detail": "station passed by train 5765 and where train 17765 was held",
+      "confidence": 1.0,
+      "mentions": [
+        {
+          "surface": "Tonnerre",
+          "char_start": 3283,
+          "char_end": 3291,
+          "heading": "1.1 Les circonstances de l'événement",
+          "page": 7,
+          "evidence": "l circule sur la voie 1 de la ligne classique reliant Paris à Dijon. Vers 20 h 20, peu après la gare de Tonnerre, le conducteur provoque à 2 reprises l'arrêt de son train pour gérer une anomalie de la locomotive. Il reprend sa march"
+        },
+        {
+          "surface": "Tonnerre",
+          "char_start": 51516,
+          "char_end": 51524,
+          "heading": "3.2.2 La gestion de crise du train en détresse OSLO au niveau régional à la CCR",
+          "page": 38,
+          "evidence": "teur et a immédiatement prévenu le DTO. Il a pris la décision de retenir le train n°17 765 (TER Paris-Dijon) en gare de Tonnerre au cas où un transbordement serait nécessaire. Ce point est en effet de sa compétence. Il déclare n'avoir pas eu le réf"
+        },
+        {
+          "surface": "Tonnerre",
+          "char_start": 53060,
+          "char_end": 53068,
+          "heading": "3.2.2 La gestion de crise du train en détresse OSLO au niveau régional à la CCR",
+          "page": 38,
+          "evidence": "nt. On aurait pu se dispenser des réactions violentes de ses passagers ulcérés par le stationnement prolongé en gare de Tonnerre, de l'intervention de la police des chemins de fer, et de son retard considérable à Dijon. Le CRC a été informé qu'une"
+        },
+        {
+          "surface": "Tonnerre",
+          "char_start": 85164,
+          "char_end": 85172,
+          "heading": "Le conducteur du train",
+          "page": 75,
+          "evidence": "visé, peu après le départ, par le CDT, que 5 voitures du train ont leur système de climatisation en panne. Un peu avant Tonnerre, à la vitesse de 160 km/h, une disjonction se produit. Il effectue le sondage disjonction, le disjoncteur ne se ferme p"
+        },
+        {
+          "surface": "Tonnerre",
+          "char_start": 93639,
+          "char_end": 93647,
+          "heading": "Reprise de la marche du train",
+          "page": 79,
+          "evidence": "partie de Laroche et que l'interrogation est de savoir qui de son train ou de la locomotive partira le premier. L'AC de Tonnerre l'informe qu'il partira devant l'engin moteur de secours en banalisation sur voie 2 en marche normale. La vitesse voie"
+        },
+        {
+          "surface": "Tonnerre",
+          "char_start": 94309,
+          "char_end": 94317,
+          "heading": "Acheminement de la locomotive de secours",
+          "page": 80,
+          "evidence": "r la conduite du train jusqu'à son terminus. A 23 h 20, départ de l'EMS sous le numéro de marche 518 491. Il est garé à Tonnerre sur la voie 17, il arrive dans cette gare à 0 h 31. Il sait que devant lui il y a un TER retenu en gare de Tonnerre et"
+        },
+        {
+          "surface": "Tonnerre",
+          "char_start": 94425,
+          "char_end": 94433,
+          "heading": "Acheminement de la locomotive de secours",
+          "page": 80,
+          "evidence": "é à Tonnerre sur la voie 17, il arrive dans cette gare à 0 h 31. Il sait que devant lui il y a un TER retenu en gare de Tonnerre et qu'il est à destination de Dijon. Il est avisé par l'AC de la gare de Tonnerre qu'il va circuler en banalisation sur"
+        },
+        {
+          "surface": "Tonnerre",
+          "char_start": 94507,
+          "char_end": 94515,
+          "heading": "Acheminement de la locomotive de secours",
+          "page": 80,
+          "evidence": "t lui il y a un TER retenu en gare de Tonnerre et qu'il est à destination de Dijon. Il est avisé par l'AC de la gare de Tonnerre qu'il va circuler en banalisation sur la voie 2. Il est surpris de ne pas avoir d'ordre de circuler en marche prudente"
+        },
+        {
+          "surface": "Tonnerre",
+          "char_start": 95514,
+          "char_end": 95522,
+          "heading": "Ouverture de la gare",
+          "page": 81,
+          "evidence": "lation et rappelle le régulateur. Il communique avec l'AC de la gare de Nuits-sous-Ravières et avec celui de la gare de Tonnerre. Il s'étonne que la DDS ne soit pas formalisée alors que l'arrêt est supérieur à 15 min mais n'avertit personne. L'ult"
+        }
+      ]
+    },
+    {
+      "name": "Dijon",
+      "surfaces": [
+        "Dijon"
+      ],
+      "category": "station",
+      "relation": "route_point",
+      "relation_detail": "destination of train 17765",
+      "confidence": 1.0,
+      "mentions": [
+        {
+          "surface": "Dijon",
+          "char_start": 3241,
+          "char_end": 3246,
+          "heading": "1.1 Les circonstances de l'événement",
+          "page": 7,
+          "evidence": "destination de Lyon Part Dieu. Il circule sur la voie 1 de la ligne classique reliant Paris à Dijon. Vers 20 h 20, peu après la gare de Tonnerre, le conducteur provoque à 2 reprises l'arrêt de son train pour gérer une a"
+        },
+        {
+          "surface": "Dijon",
+          "char_start": 5675,
+          "char_end": 5680,
+          "heading": "2.1.1 Le site de l'événement",
+          "page": 9,
+          "evidence": "## 2.1.1 Le site de l'événement L'événement s'est produit sur la ligne classique n° 830 000 de Paris Gare de Lyon vers Dijon, en aval de la gare de Lézinnes, environ 1 km en amont de la gare nommée Nuits-sous-Ravières située dans l'Yonne sur la"
+        },
+        {
+          "surface": "Dijon",
+          "char_start": 6602,
+          "char_end": 6607,
+          "heading": "2.1.1 Le site de l'événement",
+          "page": 9,
+          "evidence": "e Centre Opérationnel de Gestion des Circulations (COGC) de SNCF Réseau pour la région Bourgogne-Franche-Comté, situé à Dijon, supervise la circulation des trains à ce point. Les zones d'action des deux Établissements Infra Circulation de Paris"
+        },
+        {
+          "surface": "Dijon",
+          "char_start": 21462,
+          "char_end": 21467,
+          "heading": "3.2.1 La gestion opérationnelle du train OSLO en détresse au niveau local par les AC des gares encadrantes",
+          "page": 30,
+          "evidence": "ulation des trains sur un segment de ligne régulé par le Centre Opérationnel de Gestion des Circulations (COGC) situé à Dijon et intégré à l'EIC de BFC . ## Les AC des gares de Lézinnes et de Nuits-sous-Ravières (gares encadrantes du point d'ar"
+        },
+        {
+          "surface": "Dijon",
+          "char_start": 40534,
+          "char_end": 40539,
+          "heading": "3.2.2 La gestion de crise du train en détresse OSLO au niveau régional à la CCR",
+          "page": 35,
+          "evidence": "crise du train en détresse OSLO au niveau régional à la CCR La CCR (Commande Centralisée du Réseau) de BFC est située à Dijon. Ce bâtiment climatisé regroupe les agents circulations (pour les gares et sections de lignes tél"
+        },
+        {
+          "surface": "Dijon",
+          "char_start": 48910,
+          "char_end": 48915,
+          "heading": "3.2.2 La gestion de crise du train en détresse OSLO au niveau régional à la CCR",
+          "page": 37,
+          "evidence": "e poste d'aide Régulateur n'est pas tenu. Cet agent est en charge de la gestion de l'occupation des voies de la gare de Dijon, où la production TER est quasi nulle la nuit.. A défaut d'aide, le Régulateur est contraint à passer une bonne partie"
+        },
+        {
+          "surface": "Dijon",
+          "char_start": 51498,
+          "char_end": 51503,
+          "heading": "3.2.2 La gestion de crise du train en détresse OSLO au niveau régional à la CCR",
+          "page": 38,
+          "evidence": "765 par le Régulateur et a immédiatement prévenu le DTO. Il a pris la décision de retenir le train n°17 765 (TER Paris-Dijon) en gare de Tonnerre au cas où un transbordement serait nécessaire. Ce point est en effet de sa compétence. Il déclare"
+        },
+        {
+          "surface": "Dijon",
+          "char_start": 52020,
+          "char_end": 52025,
+          "heading": "3.2.2 La gestion de crise du train en détresse OSLO au niveau régional à la CCR",
+          "page": 38,
+          "evidence": ". La capacité en places assises est de 328 par élément auto-moteur soient 656 places au total. Il y avait à l'arrivée à Dijon environ 100 voyageurs à bord. Un peu moins de 556 places assises étaient donc disponibles. Cette solution apparaît peu"
+        },
+        {
+          "surface": "Dijon",
+          "char_start": 53153,
+          "char_end": 53158,
+          "heading": "3.2.2 La gestion de crise du train en détresse OSLO au niveau régional à la CCR",
+          "page": 38,
+          "evidence": "nement prolongé en gare de Tonnerre, de l'intervention de la police des chemins de fer, et de son retard considérable à Dijon. Le CRC a été informé qu'une voyageuse était malade, mais il ne se rappelle pas par qui. Les informations capitales ne"
+        },
+        {
+          "surface": "Dijon",
+          "char_start": 58757,
+          "char_end": 58762,
+          "heading": "3.2.2 La gestion de crise du train en détresse OSLO au niveau régional à la CCR",
+          "page": 38,
+          "evidence": "tenu des postes majoritairement orientés « production », entre TER BFC de SNCF V et l'EIC BFC de SNCF R sur le site de Dijon. Il a notamment travaillé sous les ordres du DNO quand celui-ci était le directeur régional TER BFC de SNCF V. Il assur"
+        },
+        {
+          "surface": "Dijon",
+          "char_start": 94464,
+          "char_end": 94469,
+          "heading": "Acheminement de la locomotive de secours",
+          "page": 80,
+          "evidence": "dans cette gare à 0 h 31. Il sait que devant lui il y a un TER retenu en gare de Tonnerre et qu'il est à destination de Dijon. Il est avisé par l'AC de la gare de Tonnerre qu'il va circuler en banalisation sur la voie 2. Il est surpris de ne pas"
+        }
+      ]
+    },
+    {
+      "name": "Laroche",
+      "surfaces": [
+        "Laroche"
+      ],
+      "category": "station",
+      "relation": "route_point",
+      "relation_detail": "origin of rescue locomotive",
+      "confidence": 1.0,
+      "mentions": [
+        {
+          "surface": "Laroche",
+          "char_start": 76613,
+          "char_end": 76620,
+          "heading": "Arrivée sur le train n° 5 765 en détresse",
+          "page": 49,
+          "evidence": "able il lui était impossible de ne pas apporter son aide. Le DTO lui indique qu'une locomotive de secours est partie de Laroche et qu'il sera nécessaire de faire passer un train TER avant l'engin moteur de secours. Il comprend qu'aucun autre train"
+        },
+        {
+          "surface": "Laroche",
+          "char_start": 76958,
+          "char_end": 76965,
+          "heading": "Arrivée sur le train n° 5 765 en détresse",
+          "page": 85,
+          "evidence": "reconfirmé à 22 h 58 le DCV lui fait part que la solution de transbordement n'est plus d'actualité. Un EMS est parti de Laroche et qu'il sera nécessaire de faire passer un train TER avant l'EMS. Dans son esprit, il a l'"
+        },
+        {
+          "surface": "Laroche",
+          "char_start": 93529,
+          "char_end": 93536,
+          "heading": "Reprise de la marche du train",
+          "page": 79,
+          "evidence": "se normale. ## Reprise de la marche du train Il entend à la radio sol train qu'une locomotive de secours est partie de Laroche et que l'interrogation est de savoir qui de son train ou de la locomotive partira le premier. L'AC de Tonnerre l'inform"
+        }
+      ]
+    }
+  ]
+}

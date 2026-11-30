@@ -1,0 +1,1227 @@
+{
+  "doc_id": "SE-5922",
+  "model_version": "gemini-3.7-flash",
+  "entities": [
+    {
+      "name": "Helsingborgs central",
+      "surfaces": [
+        "Helsingborgs central",
+        "Driftplatsdelen Helsingborgs central",
+        "Helsingborg central",
+        "Knutpunkten"
+      ],
+      "category": "station",
+      "relation": "site",
+      "relation_detail": "accident site station",
+      "confidence": 1.0,
+      "mentions": [
+        {
+          "surface": "Driftplatsdelen Helsingborgs central",
+          "char_start": 1937,
+          "char_end": 1973,
+          "heading": "Slutrapport RJ 2020:01",
+          "page": 7,
+          "evidence": "ande ombord:, 1 = Ja. Hastighet vid händelsen:, 1 = 49 km/tim. Största tillåtna hastighet:, 1 = 70 km/tim. Plats:, 1 = Driftplatsdelen Helsingborgs central, Skåne län, 244+085 km-punkt i längdmätningen. Personskador:, 1 = Fyra resenärer skadades lindrigt. Skador på järnvägsf"
+        },
+        {
+          "surface": "Helsingborgs central",
+          "char_start": 1953,
+          "char_end": 1973,
+          "heading": "Slutrapport RJ 2020:01",
+          "page": 7,
+          "evidence": "= Ja. Hastighet vid händelsen:, 1 = 49 km/tim. Största tillåtna hastighet:, 1 = 70 km/tim. Plats:, 1 = Driftplatsdelen Helsingborgs central, Skåne län, 244+085 km-punkt i längdmätningen. Personskador:, 1 = Fyra resenärer skadades lindrigt. Skador på järnvägsf"
+        },
+        {
+          "surface": "Helsingborgs central",
+          "char_start": 2387,
+          "char_end": 2408,
+          "heading": "SAMMANFATTNING",
+          "page": 8,
+          "evidence": "llsyningsman för växling, tillika förare 3 , skulle växla undan ett fordonssätt som stod uppställt på spår 3B på Helsingborgs central till en uppställningsbangård. Tillsyningsmannen kontaktade tågklareraren och begärde att få inleda växling från spår"
+        },
+        {
+          "surface": "Helsingborgs central",
+          "char_start": 6487,
+          "char_end": 6508,
+          "heading": "1.1.1 Kollisionen",
+          "page": 12,
+          "evidence": "ngborgs driftplats söderifrån. Resandetåget hade tågväg in på spår 4, se figur 1. Figur 1. Skiss över driftplatsdelen Helsingborgs central. För att ytterligare förtydliga fordonssättens rörelser har SHK markerat växlingsrörelsens väg i rött och tå"
+        },
+        {
+          "surface": "Helsingborgs central",
+          "char_start": 10480,
+          "char_end": 10501,
+          "heading": "1.1.2 Åtgärderna efter händelsen",
+          "page": 14,
+          "evidence": "nen i Helsingborg På tågexpeditionen i Helsingborg arbetade två tågklarerare, tågklarerare 1 med ansvar för Helsingborgs central och tågklarerare 2 med ansvar för godsbangården, även kallad Ramlösa. Omedelbart efter händelsen kontaktade til"
+        },
+        {
+          "surface": "Helsingborgs central",
+          "char_start": 11080,
+          "char_end": 11100,
+          "heading": "1.1.2 Åtgärderna efter händelsen",
+          "page": 14,
+          "evidence": "opplade tågklarerare 1 kontaktledningen för Helsingborgs driftplats, vilket bl.a. innebar att det blev spänningslöst på Helsingborgs central och godsbangård. Även föraren på resandetåget ringde till tågexpeditionen i Helsingborg för att informera om kollisione"
+        },
+        {
+          "surface": "Knutpunkten",
+          "char_start": 11641,
+          "char_end": 11652,
+          "heading": "1.1.2 Åtgärderna efter händelsen",
+          "page": 15,
+          "evidence": "ringde klockan 18.51 upp eldriftingenjören i Göteborg och informerade denne om att de hade nödfrånkopplat spänningen på Knutpunkten och att det behövde vara spänningslöst fortsättningsvis. När kontaktledningen nödfrånkopplas från Helsingborgs tågexped"
+        },
+        {
+          "surface": "Knutpunkten",
+          "char_start": 19058,
+          "char_end": 19069,
+          "heading": "Hantering av och åtgärder för att säkra olycksplatsen",
+          "page": 17,
+          "evidence": "och 4 i syfte att kunna återuppta trafik på övriga delar av driftplatsen. Under samtalet använde tågklarerare 1 termen Knutpunkten för den aktuella platsen. Eldriftingenjören bad därför tågklarerare 1 att förtydliga vilken del av driftsplatsen som"
+        },
+        {
+          "surface": "Helsingborg central",
+          "char_start": 19290,
+          "char_end": 19309,
+          "heading": "Hantering av och åtgärder för att säkra olycksplatsen",
+          "page": 17,
+          "evidence": "riftsplatsen som sektioneringen skulle omfatta. Samtalet avslutades med att de båda var överens om att det var på Helsingborg central som det fortsättningsvis skulle vara spänningslöst, men att spänningen kunde återställas på godsbangården. Klocka"
+        },
+        {
+          "surface": "Helsingborg central",
+          "char_start": 19951,
+          "char_end": 19970,
+          "heading": "Hantering av och åtgärder för att säkra olycksplatsen",
+          "page": 17,
+          "evidence": "larerare 2 ringde tillbaka till eldriftingenjören i Göteborg och gav besked om att det skulle var helt spänningslöst på Helsingborg central, men att eldriftingenjören, om det gick, skulle återställa spänningen på godsbangården. Eldriftingenjören i Göteborg ri"
+        },
+        {
+          "surface": "Helsingborgs central",
+          "char_start": 21075,
+          "char_end": 21095,
+          "heading": "Hantering av och åtgärder för att säkra olycksplatsen",
+          "page": 18,
+          "evidence": "ch på godsbangården. Detta resulterade senare även i ett försök att sektionera 11 bort delar av driftplatsdelen Helsingborgs central. Spänningen skulle enligt denna plan vara fortsatt bortkopplad för spår 3 och 4 på driftplatsdelen Helsingborgs central"
+        },
+        {
+          "surface": "Helsingborgs central",
+          "char_start": 21195,
+          "char_end": 21215,
+          "heading": "Hantering av och åtgärder för att säkra olycksplatsen",
+          "page": 18,
+          "evidence": "Helsingborgs central. Spänningen skulle enligt denna plan vara fortsatt bortkopplad för spår 3 och 4 på driftplatsdelen Helsingborgs central, men återställas till spår 1 och 2 på driftplatsdelen Helsingborgs central och på driftplatsdelen Helsingborgs godsbang"
+        },
+        {
+          "surface": "Helsingborgs central",
+          "char_start": 21270,
+          "char_end": 21290,
+          "heading": "Hantering av och åtgärder för att säkra olycksplatsen",
+          "page": 18,
+          "evidence": "tkopplad för spår 3 och 4 på driftplatsdelen Helsingborgs central, men återställas till spår 1 och 2 på driftplatsdelen Helsingborgs central och på driftplatsdelen Helsingborgs godsbangård, som har ett hållställe 12 där det går att vända inkommande trafik. De"
+        },
+        {
+          "surface": "Helsingborgs central",
+          "char_start": 24133,
+          "char_end": 24154,
+          "heading": "1.4.3 Infrastruktur och signalsystem",
+          "page": 24,
+          "evidence": "Vehicle Number: 94 86 4314 393-6 (kolliderade och skadade sidan), 94 86 4314 793-7 (skadade sidan) och 94 86 4314 593-1 Helsingborgs central är en driftplatsdel inom Helsingborgs driftplats och styrs av ett ställverk av typen 65. Driftplatsen är lokalbev"
+        },
+        {
+          "surface": "Helsingborgs central",
+          "char_start": 24387,
+          "char_end": 24407,
+          "heading": "1.4.3 Infrastruktur och signalsystem",
+          "page": 24,
+          "evidence": "okalbevakad från en tågexpedition belägen vid den andra driftplatsdelen, Helsingborgs godsbangård, även kallad Ramlösa. Helsingborgs central har fyra plattformsspår i en tunnel under Knutpunkten som är en gemensam järnvägsstation och bussterminal i centrala He"
+        },
+        {
+          "surface": "Knutpunkten",
+          "char_start": 24450,
+          "char_end": 24461,
+          "heading": "1.4.3 Infrastruktur och signalsystem",
+          "page": 24,
+          "evidence": "atsdelen, Helsingborgs godsbangård, även kallad Ramlösa. Helsingborgs central har fyra plattformsspår i en tunnel under Knutpunkten som är en gemensam järnvägsstation och bussterminal i centrala Helsingborg. Utanför den södra tunnelmynningen finns,"
+        },
+        {
+          "surface": "Helsingborg central",
+          "char_start": 24787,
+          "char_end": 24806,
+          "heading": "1.4.3 Infrastruktur och signalsystem",
+          "page": 24,
+          "evidence": "gens toaletter. Från utdragspåret nås, efter riktningsbyte, fem spår för uppställning och städning. Figur 8. Skiss över Helsingborg central. Källa Transdev. Från mellansignal (msi) 173 in på spår 4 är den största tillåtna hastigheten för tåg 70 km/"
+        },
+        {
+          "surface": "Helsingborgs central",
+          "char_start": 28624,
+          "char_end": 28645,
+          "heading": "2.3.1 Signal- och trafikledningssystem",
+          "page": 26,
+          "evidence": "örelser, t.ex. en tågväg, eller områden. I det inledande skedet av händelsen var resandetåget på väg in till Helsingborgs central. I detta läge hade ännu inte växlingsrörelsen initierat sin rörelse mot dvsi 110. Figur 9. Klockan 18.46.10 stäl"
+        },
+        {
+          "surface": "Helsingborgs central",
+          "char_start": 28952,
+          "char_end": 28972,
+          "heading": "2.3.1 Signal- och trafikledningssystem",
+          "page": 27,
+          "evidence": "). Den blivande växlingsrörelsen stod då inne på spår 3B (blå ring). I nästa skede ställdes tågväg för tåg 1882 ut från Helsingborgs central. Figur 10. Klockan 18.48.05 ställdes tågväg för tåg 1882 söderut från spår 2 (gul pil). Dvärgsignalerna 1"
+        },
+        {
+          "surface": "Helsingborg central",
+          "char_start": 32975,
+          "char_end": 32994,
+          "heading": "Trafikverkets kontroller av ställverket och signaler",
+          "page": 31,
+          "evidence": "t en granskning av tillgängliga signalritningar och en teknisk undersökning av reläsatserna från signalanläggningen för Helsingborg central. Den tekniska undersökningen innebar bl.a. att de reläsatser som styr funktionen i dvsi 110 och växel 415 kontrollerade"
+        },
+        {
+          "surface": "Helsingborgs central",
+          "char_start": 49371,
+          "char_end": 49391,
+          "heading": "3.4 Ytterligare åtgärder vid upptäckt av fara",
+          "page": 55,
+          "evidence": "gett personalen på både tågexpeditionen i Helsingborg och på TC Malmö information om att en kollision hade inträffat på Helsingborgs central. Ett nödmeddelande hade dessutom på samma sätt kunnat ge betydelsefull information till andra rörelser i närområdet. En"
+        },
+        {
+          "surface": "Helsingborgs central",
+          "char_start": 51796,
+          "char_end": 51816,
+          "heading": "3.5 Möjliga tekniska barriärer för att förhindra en liknande händelse",
+          "page": 56,
+          "evidence": "ngården. Detta innebär att det dagligen finns potentiella konfliktsituationer mellan växlingsrörelser och tåg på Helsingborgs central. Haverikommissionen har under utredningens gång studerat olika möjliga barriärer som hade kunnat förhindra en lik"
+        }
+      ]
+    },
+    {
+      "name": "Helsingborgs driftplats",
+      "surfaces": [
+        "Helsingborgs driftplats",
+        "Helsingborg"
+      ],
+      "category": "station",
+      "relation": "site",
+      "relation_detail": "accident site operational point",
+      "confidence": 1.0,
+      "mentions": [
+        {
+          "surface": "Helsingborgs driftplats",
+          "char_start": 84,
+          "char_end": 107,
+          "heading": "Slutrapport RJ 2020:01",
+          "page": 1,
+          "evidence": "## Slutrapport RJ 2020:01 Kollision mellan en växlingsrörelse och ett resandetåg på Helsingborgs driftplats, Skåne län, den 7 februari 2019 Diarienr J-5/19 2020-01-22 SHK utreder olyckor och tillbud från säkerhetssynpunkt. Syft"
+        },
+        {
+          "surface": "Helsingborgs driftplats",
+          "char_start": 3346,
+          "char_end": 3369,
+          "heading": "SAMMANFATTNING",
+          "page": 8,
+          "evidence": "innan växlingsrörelsen passerade dvärgsignalen, hunnit passera den sista mellansignalen in mot plattformen på Helsingborgs driftplats. Resandetåget hade tågväg in till spår 4 via just den växel där växlingsrörelsen hade stannat. De två fordo"
+        },
+        {
+          "surface": "Helsingborgs driftplats",
+          "char_start": 5332,
+          "char_end": 5356,
+          "heading": "1.1.1 Kollisionen",
+          "page": 12,
+          "evidence": "sammans med en så kallad fekalieoperatör (operatör som tömmer toaletter) ombord på ett fordonssätt 6 på spår 3B på Helsingborgs driftplats. Fordonsättet skulle tas ur trafik för dagen och flyttas till en uppställningsbangård. När tillsyningsmannen var redo r"
+        },
+        {
+          "surface": "Helsingborgs driftplats",
+          "char_start": 6362,
+          "char_end": 6385,
+          "heading": "1.1.1 Kollisionen",
+          "page": 12,
+          "evidence": "å fortfarande visade 'stopp'. Samtidigt var resandetåg 11080, också med motorvagnar av typen X31K, på väg in på Helsingborgs driftplats söderifrån. Resandetåget hade tågväg in på spår 4, se figur 1. Figur 1. Skiss över driftplatsdelen Helsingborgs cent"
+        },
+        {
+          "surface": "Helsingborgs driftplats",
+          "char_start": 8713,
+          "char_end": 8736,
+          "heading": "1.1.1 Kollisionen",
+          "page": 13,
+          "evidence": "an växlingsrörelsen passerade dvärgsignalen i 'stopp' hunnit passera den sista mellansignalen in mot plattformen på Helsingborgs driftplats. Resandetåget var således på väg mot växeln där växlingsrörelsen hade stannat. När föraren av resandetåget närmade sig"
+        },
+        {
+          "surface": "Helsingborg",
+          "char_start": 10366,
+          "char_end": 10377,
+          "heading": "1.1.2 Åtgärderna efter händelsen",
+          "page": 14,
+          "evidence": "ick axeloch huvudsmärtor efter händelsen. ## 1.1.2 Åtgärderna efter händelsen Omedelbara åtgärder på tågexpeditionen i Helsingborg På tågexpeditionen i Helsingborg arbetade två tågklarerare, tågklarerare 1 med ansvar för Helsingborgs cen"
+        },
+        {
+          "surface": "Helsingborg",
+          "char_start": 10402,
+          "char_end": 10413,
+          "heading": "1.1.2 Åtgärderna efter händelsen",
+          "page": 14,
+          "evidence": "lsen. ## 1.1.2 Åtgärderna efter händelsen Omedelbara åtgärder på tågexpeditionen i Helsingborg På tågexpeditionen i Helsingborg arbetade två tågklarerare, tågklarerare 1 med ansvar för Helsingborgs central och tågklarerare 2 med ansv"
+        },
+        {
+          "surface": "Helsingborgs driftplats",
+          "char_start": 11004,
+          "char_end": 11027,
+          "heading": "1.1.2 Åtgärderna efter händelsen",
+          "page": 14,
+          "evidence": "åget var 'kört' men att det var bra med honom. Strax efter samtalet nödfrånkopplade tågklarerare 1 kontaktledningen för Helsingborgs driftplats, vilket bl.a. innebar att det blev spänningslöst på Helsingborgs central och godsbangård. Även föraren på resandetåget"
+        },
+        {
+          "surface": "Helsingborg",
+          "char_start": 11177,
+          "char_end": 11188,
+          "heading": "1.1.2 Åtgärderna efter händelsen",
+          "page": 14,
+          "evidence": "blev spänningslöst på Helsingborgs central och godsbangård. Även föraren på resandetåget ringde till tågexpeditionen i Helsingborg för att informera om kollisionen. Föraren fick då tala med tågklarerare 2. Tågklarerare 2 frågade föraren om det"
+        },
+        {
+          "surface": "Helsingborgs driftplats",
+          "char_start": 11808,
+          "char_end": 11831,
+          "heading": "1.1.2 Åtgärderna efter händelsen",
+          "page": 15,
+          "evidence": "öst fortsättningsvis. När kontaktledningen nödfrånkopplas från Helsingborgs tågexpedition blir ett större område utöver Helsingborgs driftplats spänningslöst. Det framgår av Trafikverkets rutinbeskrivning för hantering av olycka, tillbud och avvikelser,"
+        },
+        {
+          "surface": "Helsingborg",
+          "char_start": 12368,
+          "char_end": 12379,
+          "heading": "1.1.2 Åtgärderna efter händelsen",
+          "page": 15,
+          "evidence": "t tidigt skede kännedom om att en kollision hade inträffat, tack vare att kommunikatören på tågexpeditionen i Helsingborg skrev om händelsen i den gemensamma chatten för kommunikatörerna på trafikcentralerna. Informationen i chatten var dock"
+        },
+        {
+          "surface": "Helsingborg",
+          "char_start": 15101,
+          "char_end": 15112,
+          "heading": "Hantering av och åtgärder för att säkra olycksplatsen",
+          "page": 16,
+          "evidence": "de eldriftingenjören i Göteborg upp tågklarerare 1 och frågade om det fortsättningsvis skulle var spänningslöst i Helsingborg, vilket bekräftades av tågklareraren. En minut efter det samtalet, dvs. klockan 19.00, ringde en representant från jär"
+        },
+        {
+          "surface": "Helsingborgs driftplats",
+          "char_start": 16668,
+          "char_end": 16691,
+          "heading": "Hantering av och åtgärder för att säkra olycksplatsen",
+          "page": 16,
+          "evidence": "nnit ringa driftteknikern ännu. I samtalet konstaterade tågledaren att det fortsättningsvis skulle vara 'totalstopp' på Helsingborgs driftplats. I BOTA-systemets logg från händelsen framgår att tågklarerare 1 kl. 19.04 bekräftade att de avspärrande åtgärderna var"
+        },
+        {
+          "surface": "Helsingborgs driftplats",
+          "char_start": 18766,
+          "char_end": 18789,
+          "heading": "Hantering av och åtgärder för att säkra olycksplatsen",
+          "page": 17,
+          "evidence": "en om att ringa SOS Alarm. Klockan 19.16, ca 30 minuter efter händelsen, anlände den olycksplatsansvarige till Helsingborgs driftplats. Ungefär två minuter senare kontaktade tågklarerare 1 återigen eldriftingenjören i Göteborg för att undersöka om det gi"
+        },
+        {
+          "surface": "Helsingborg",
+          "char_start": 19290,
+          "char_end": 19301,
+          "heading": "Hantering av och åtgärder för att säkra olycksplatsen",
+          "page": 17,
+          "evidence": "riftsplatsen som sektioneringen skulle omfatta. Samtalet avslutades med att de båda var överens om att det var på Helsingborg central som det fortsättningsvis skulle vara spänningslöst, men att spänningen kunde återställas på godsbangården"
+        },
+        {
+          "surface": "Helsingborg",
+          "char_start": 19814,
+          "char_end": 19825,
+          "heading": "Hantering av och åtgärder för att säkra olycksplatsen",
+          "page": 17,
+          "evidence": "d 'strömmen'. Den olycksplatsansvarige svarade att det även fortsättningsvis skulle vara spänningslöst och totalstopp i Helsingborg. Tågklarerare 2 ringde tillbaka till eldriftingenjören i Göteborg och gav besked om att det skulle var helt spänningslö"
+        },
+        {
+          "surface": "Helsingborg",
+          "char_start": 19951,
+          "char_end": 19962,
+          "heading": "Hantering av och åtgärder för att säkra olycksplatsen",
+          "page": 17,
+          "evidence": "larerare 2 ringde tillbaka till eldriftingenjören i Göteborg och gav besked om att det skulle var helt spänningslöst på Helsingborg central, men att eldriftingenjören, om det gick, skulle återställa spänningen på godsbangården. Eldriftingenjören i Göt"
+        },
+        {
+          "surface": "Helsingborg",
+          "char_start": 20143,
+          "char_end": 20154,
+          "heading": "Hantering av och åtgärder för att säkra olycksplatsen",
+          "page": 18,
+          "evidence": "ställa spänningen på godsbangården. Eldriftingenjören i Göteborg ringde klockan 19.29 tillbaka till tågexpeditionen i Helsingborg. Vid detta tillfälle svarade tågklarerare 1. Samtalet handlade om mellan vilka signaler det skulle vara"
+        },
+        {
+          "surface": "Helsingborgs driftplats",
+          "char_start": 22807,
+          "char_end": 22830,
+          "heading": "1.4.3 Infrastruktur och signalsystem",
+          "page": 23,
+          "evidence": "ts andra vagn. Foto: ISS. Figur 6. Krossade glasrutor inne i tåget. Foto: ISS. ## 1.4.3 Infrastruktur och signalsystem Helsingborgs driftplats är en del av Trafikverkets infrastruktur och är utrustad med trafikeringssystem H. System H innefattar ett fullständigt"
+        },
+        {
+          "surface": "Helsingborgs driftplats",
+          "char_start": 24185,
+          "char_end": 24209,
+          "heading": "1.4.3 Infrastruktur och signalsystem",
+          "page": 24,
+          "evidence": "adade sidan), 94 86 4314 793-7 (skadade sidan) och 94 86 4314 593-1 Helsingborgs central är en driftplatsdel inom Helsingborgs driftplats och styrs av ett ställverk av typen 65. Driftplatsen är lokalbevakad från en tågexpedition belägen vid den andra driftp"
+        },
+        {
+          "surface": "Helsingborg",
+          "char_start": 24525,
+          "char_end": 24536,
+          "heading": "1.4.3 Infrastruktur och signalsystem",
+          "page": 24,
+          "evidence": "al har fyra plattformsspår i en tunnel under Knutpunkten som är en gemensam järnvägsstation och bussterminal i centrala Helsingborg. Utanför den södra tunnelmynningen finns, parallellt med de två spåren, ett utdragspår söderut med utrustning för tö"
+        },
+        {
+          "surface": "Helsingborg",
+          "char_start": 24787,
+          "char_end": 24798,
+          "heading": "1.4.3 Infrastruktur och signalsystem",
+          "page": 24,
+          "evidence": "gens toaletter. Från utdragspåret nås, efter riktningsbyte, fem spår för uppställning och städning. Figur 8. Skiss över Helsingborg central. Källa Transdev. Från mellansignal (msi) 173 in på spår 4 är den största tillåtna hastigheten för tå"
+        },
+        {
+          "surface": "Helsingborg",
+          "char_start": 25392,
+          "char_end": 25403,
+          "heading": "1.4.4 Kommunikationsmedel",
+          "page": 24,
+          "evidence": "la siktsträckan. ## 1.4.4 Kommunikationsmedel Trafikverket loggar alla inkommande samtal till tågexpeditionen i Helsingborg, vilket gör det möjligt att lyssna på samtalen i efterhand. Samtalen som fördes före, under och efter olyckan b"
+        },
+        {
+          "surface": "Helsingborg",
+          "char_start": 26001,
+          "char_end": 26012,
+          "heading": "1.4.4 Kommunikationsmedel",
+          "page": 24,
+          "evidence": "nde sätt ringa till den förarhytt som för tillfället finns registrerad på tågnummer och funktion. Växlingsförarna i Helsingborg använder inte MobiSIR-systemet. Eftersom växling inte går som tåg finns inga tågnummer för växlingsrörelserna. Detta"
+        },
+        {
+          "surface": "Helsingborg",
+          "char_start": 26270,
+          "char_end": 26281,
+          "heading": "1.4.4 Kommunikationsmedel",
+          "page": 24,
+          "evidence": "sa funktioner i MobiSIRsystemet inte kan användas. Därför kommunicerar förare av växling med tågklarerarna i Helsingborg via mobiltelefon, vilket också föraren av växlingsrörelsen gjorde i det aktuella fallet. Nöd- och larmfunktionen i"
+        },
+        {
+          "surface": "Helsingborg",
+          "char_start": 32975,
+          "char_end": 32986,
+          "heading": "Trafikverkets kontroller av ställverket och signaler",
+          "page": 31,
+          "evidence": "t en granskning av tillgängliga signalritningar och en teknisk undersökning av reläsatserna från signalanläggningen för Helsingborg central. Den tekniska undersökningen innebar bl.a. att de reläsatser som styr funktionen i dvsi 110 och växel 415 kontr"
+        },
+        {
+          "surface": "Helsingborgs driftplats",
+          "char_start": 48170,
+          "char_end": 48194,
+          "heading": "3.4 Ytterligare åtgärder vid upptäckt av fara",
+          "page": 55,
+          "evidence": "t, hade hunnit förmedlas i sin helhet i tid för att varna för kollisionsrisken. ISS:s tillsyningsmän för växling på Helsingborgs driftplats använder inte heller MobiSIR-systemet och ISS tillhandahåller ingen instruktion som beskriver hur de ska gå till väga"
+        },
+        {
+          "surface": "Helsingborg",
+          "char_start": 49293,
+          "char_end": 49304,
+          "heading": "3.4 Ytterligare åtgärder vid upptäckt av fara",
+          "page": 55,
+          "evidence": "av de första åtgärderna efter olyckan. Detta hade i ett tidigt skede gett personalen på både tågexpeditionen i Helsingborg och på TC Malmö information om att en kollision hade inträffat på Helsingborgs central. Ett nödmeddelande hade dessutom"
+        },
+        {
+          "surface": "Helsingborg",
+          "char_start": 52477,
+          "char_end": 52488,
+          "heading": "3.5 Möjliga tekniska barriärer för att förhindra en liknande händelse",
+          "page": 56,
+          "evidence": "att denna åtgärd skulle kräva ett större ingrepp i signalanläggningen och ytterligare utbildning för växlingsförarna i Helsingborg. En annan lösning är att installera andra barriärer som fysiskt hindrar rörelser, såsom spårspärrar på platsen. Då skul"
+        },
+        {
+          "surface": "Helsingborg",
+          "char_start": 54176,
+          "char_end": 54187,
+          "heading": "3.6.2 De avspärrande åtgärderna",
+          "page": 59,
+          "evidence": "med spänningsförande kontaktledningar undanröjs. Dessa åtgärder genomfördes i detta fall från tågexpeditionen i Helsingborg. Av manöverloggen för ställverket framgår dock att de avspärrande åtgärderna vidtogs stegvis och i flera omgång"
+        }
+      ]
+    },
+    {
+      "name": "244+085",
+      "surfaces": [
+        "244+085",
+        "244+085 km-punkt"
+      ],
+      "category": "kilometre post",
+      "relation": "site",
+      "relation_detail": "accident kilometre position",
+      "confidence": 1.0,
+      "mentions": [
+        {
+          "surface": "244+085",
+          "char_start": 1986,
+          "char_end": 1993,
+          "heading": "Slutrapport RJ 2020:01",
+          "page": 7,
+          "evidence": "= 49 km/tim. Största tillåtna hastighet:, 1 = 70 km/tim. Plats:, 1 = Driftplatsdelen Helsingborgs central, Skåne län, 244+085 km-punkt i längdmätningen. Personskador:, 1 = Fyra resenärer skadades lindrigt. Skador på järnvägsfordon:, 1 = Skador p"
+        },
+        {
+          "surface": "244+085 km-punkt",
+          "char_start": 1986,
+          "char_end": 2002,
+          "heading": "Slutrapport RJ 2020:01",
+          "page": 7,
+          "evidence": "= 49 km/tim. Största tillåtna hastighet:, 1 = 70 km/tim. Plats:, 1 = Driftplatsdelen Helsingborgs central, Skåne län, 244+085 km-punkt i längdmätningen. Personskador:, 1 = Fyra resenärer skadades lindrigt. Skador på järnvägsfordon:, 1 = Skador på förarhy"
+        }
+      ]
+    },
+    {
+      "name": "växel 415",
+      "surfaces": [
+        "växel 415",
+        "växeln mellan spår 3 och spår 4",
+        "växeln mellan spår 3 och 4"
+      ],
+      "category": "switch",
+      "relation": "site",
+      "relation_detail": "collision on switch",
+      "confidence": 1.0,
+      "mentions": [
+        {
+          "surface": "växel 415",
+          "char_start": 7679,
+          "char_end": 7689,
+          "heading": "1.1.1 Kollisionen",
+          "page": 13,
+          "evidence": "stopp' till 'rörelse tillåten, fri väg'. Tillsyningsmannen ökade hastigheten och riktade uppmärksamheten framåt mot växel 415 mellan spår 3 och spår 4. På spåret bredvid, dvs. på spår 2, stod ett annat tåg som före tillsyningsmannens och t"
+        },
+        {
+          "surface": "växeln mellan spår 3 och 4",
+          "char_start": 8110,
+          "char_end": 8136,
+          "heading": "1.1.1 Kollisionen",
+          "page": 13,
+          "evidence": "tidigt som tillsyningsmannen startade växlingsrörelsen. Något överraskad upptäckte tillsyningsmannen därefter att växeln mellan spår 3 och 4 låg till spår 4, det vill säga att den inte låg i rätt läge för växlingsrörelsen. Han såg därefter att även dvär"
+        },
+        {
+          "surface": "växeln mellan spår 3 och 4",
+          "char_start": 8438,
+          "char_end": 8469,
+          "heading": "1.1.1 Kollisionen",
+          "page": 13,
+          "evidence": "annade därför omedelbart växlingsrörelsen. Växlingsrörelsen hade då passerat dvsi 110 med 26 meter och stod nu i växeln mellan spår 3 och 4. Tillsyningsmannen ringde upp tågklareraren igen och informerade om att han hade kört mot 'stopp'. Resandetåget hade"
+        },
+        {
+          "surface": "växeln mellan spår 3 och 4",
+          "char_start": 30187,
+          "char_end": 30213,
+          "heading": "2.3.1 Signal- och trafikledningssystem",
+          "page": 28,
+          "evidence": "ra sekunder efter att tåget hade passerat msi 173, indikeras att växlingsrörelsen passerade dvsi 110 (spårledningen för växeln mellan spår 3 och 4 indikerar rött i den blå ringen). Den sista förändringen i manöverloggen före kollisionen är att resandetåget klocka"
+        },
+        {
+          "surface": "växel 415",
+          "char_start": 30486,
+          "char_end": 30495,
+          "heading": "2.3.1 Signal- och trafikledningssystem",
+          "page": 28,
+          "evidence": "gen visar inte när tåget passerar dvsi 185, eftersom spårledningen efter signalen redan är belagd av växlingsrörelsen i växel 415. Figur 14. Klockan 18.49.28 passerar resandetåget dvsi 177 (gul pil). Klockan 18.49.50 indikeras att de första hjulaxla"
+        },
+        {
+          "surface": "växel 415",
+          "char_start": 33091,
+          "char_end": 33100,
+          "heading": "Trafikverkets kontroller av ställverket och signaler",
+          "page": 31,
+          "evidence": "för Helsingborg central. Den tekniska undersökningen innebar bl.a. att de reläsatser som styr funktionen i dvsi 110 och växel 415 kontrollerades och undersöktes. Inga avvikelser eller tekniska fel kunnat påvisas vare sig i granskningen av signalritn"
+        },
+        {
+          "surface": "växel 415",
+          "char_start": 46192,
+          "char_end": 46201,
+          "heading": "3.4 Ytterligare åtgärder vid upptäckt av fara",
+          "page": 54,
+          "evidence": "ista sträckan mot växeln sluttar neråt vänster från resandetågets perspektiv, vilket medför en viss siktbegränsning mot växel 415 och den dvärgsignal som står i anslutning till växeln, är det sannolikt att en sådan signalering hade varit"
+        }
+      ]
+    },
+    {
+      "name": "spår 3B",
+      "surfaces": [
+        "spår 3B",
+        "spår 3"
+      ],
+      "category": "track",
+      "relation": "site",
+      "relation_detail": "initial track of shunting movement",
+      "confidence": 1.0,
+      "mentions": [
+        {
+          "surface": "spår 3B",
+          "char_start": 2373,
+          "char_end": 2381,
+          "heading": "SAMMANFATTNING",
+          "page": 8,
+          "evidence": "FATTNING En tillsyningsman för växling, tillika förare 3 , skulle växla undan ett fordonssätt som stod uppställt på spår 3B på Helsingborgs central till en uppställningsbangård. Tillsyningsmannen kontaktade tågklareraren och begärde att"
+        },
+        {
+          "surface": "spår 3B",
+          "char_start": 2524,
+          "char_end": 2531,
+          "heading": "SAMMANFATTNING",
+          "page": 8,
+          "evidence": "tral till en uppställningsbangård. Tillsyningsmannen kontaktade tågklareraren och begärde att få inleda växling från spår 3B till spår 8. Tågklareraren svarade '8, japp då lägger jag'. Tillsyningsmannen uppfattade samtalet som att tågklareraren"
+        },
+        {
+          "surface": "spår 3B",
+          "char_start": 5318,
+          "char_end": 5326,
+          "heading": "1.1.1 Kollisionen",
+          "page": 12,
+          "evidence": "uari 2019 tillsammans med en så kallad fekalieoperatör (operatör som tömmer toaletter) ombord på ett fordonssätt 6 på spår 3B på Helsingborgs driftplats. Fordonsättet skulle tas ur trafik för dagen och flyttas till en uppställningsbangård. Nä"
+        },
+        {
+          "surface": "spår 3B",
+          "char_start": 5629,
+          "char_end": 5636,
+          "heading": "1.1.1 Kollisionen",
+          "page": 12,
+          "evidence": "klarerare 1) på Helsingborgs tågexpedition och informerade tågklareraren om att han var redo att påbörja växlingen från spår 3B till spår 8 enligt den förbestämda växlingsplanen. Tågklareraren svarade '8, japp då lägger jag'. Uttrycket som tågklar"
+        },
+        {
+          "surface": "spår 3",
+          "char_start": 7699,
+          "char_end": 7706,
+          "heading": "1.1.1 Kollisionen",
+          "page": 13,
+          "evidence": "tillåten, fri väg'. Tillsyningsmannen ökade hastigheten och riktade uppmärksamheten framåt mot växel 415 mellan spår 3 och spår 4. På spåret bredvid, dvs. på spår 2, stod ett annat tåg som före tillsyningsmannens och tågklarerarens sa"
+        },
+        {
+          "surface": "spår 3",
+          "char_start": 8124,
+          "char_end": 8130,
+          "heading": "1.1.1 Kollisionen",
+          "page": 13,
+          "evidence": "lsyningsmannen startade växlingsrörelsen. Något överraskad upptäckte tillsyningsmannen därefter att växeln mellan spår 3 och 4 låg till spår 4, det vill säga att den inte låg i rätt läge för växlingsrörelsen. Han såg därefter att även"
+        },
+        {
+          "surface": "spår 3",
+          "char_start": 8454,
+          "char_end": 8461,
+          "heading": "1.1.1 Kollisionen",
+          "page": 13,
+          "evidence": "omedelbart växlingsrörelsen. Växlingsrörelsen hade då passerat dvsi 110 med 26 meter och stod nu i växeln mellan spår 3 och 4. Tillsyningsmannen ringde upp tågklareraren igen och informerade om att han hade kört mot 'stopp'. Resandetåge"
+        },
+        {
+          "surface": "spår 3B",
+          "char_start": 8903,
+          "char_end": 8910,
+          "heading": "1.1.1 Kollisionen",
+          "page": 13,
+          "evidence": "r växlingsrörelsen hade stannat. När föraren av resandetåget närmade sig växeln såg hon att det stod ett fordonssätt på spår 3B, men hon uppfattade inte att det hade kommit ut i växeln och därmed inte stod hinderfritt. Det var mörkt vid tillfället"
+        },
+        {
+          "surface": "spår 3",
+          "char_start": 18932,
+          "char_end": 18938,
+          "heading": "Hantering av och åtgärder för att säkra olycksplatsen",
+          "page": 17,
+          "evidence": "enare kontaktade tågklarerare 1 återigen eldriftingenjören i Göteborg för att undersöka om det gick att sektionera bort spår 3 och 4 i syfte att kunna återuppta trafik på övriga delar av driftplatsen. Under samtalet använde tågklarerare 1 termen"
+        },
+        {
+          "surface": "spår 3",
+          "char_start": 21163,
+          "char_end": 21169,
+          "heading": "Hantering av och åtgärder för att säkra olycksplatsen",
+          "page": 18,
+          "evidence": "1 bort delar av driftplatsdelen Helsingborgs central. Spänningen skulle enligt denna plan vara fortsatt bortkopplad för spår 3 och 4 på driftplatsdelen Helsingborgs central, men återställas till spår 1 och 2 på driftplatsdelen Helsingborgs centra"
+        },
+        {
+          "surface": "spår 3B",
+          "char_start": 28881,
+          "char_end": 28888,
+          "heading": "2.3.1 Signal- och trafikledningssystem",
+          "page": 27,
+          "evidence": "ställdes tågväg för resandetåget från msi 173 till spår 4 (gula pilarna). Den blivande växlingsrörelsen stod då inne på spår 3B (blå ring). I nästa skede ställdes tågväg för tåg 1882 ut från Helsingborgs central. Figur 10. Klockan 18.48.05 stä"
+        },
+        {
+          "surface": "spår 3",
+          "char_start": 29156,
+          "char_end": 29162,
+          "heading": "2.3.1 Signal- och trafikledningssystem",
+          "page": 27,
+          "evidence": "2 söderut från spår 2 (gul pil). Dvärgsignalerna 108 och 114 står parallellt med motsvarande dvsi 110 och 116 för spår 3. Ungefär 40 sekunder senare visar manöverloggen att en växlingsväg magasinerades för växlingsrörelsen på spår 3. Resand"
+        },
+        {
+          "surface": "spår 3",
+          "char_start": 29268,
+          "char_end": 29274,
+          "heading": "2.3.1 Signal- och trafikledningssystem",
+          "page": 27,
+          "evidence": "116 för spår 3. Ungefär 40 sekunder senare visar manöverloggen att en växlingsväg magasinerades för växlingsrörelsen på spår 3. Resandetåget visas som ett rött streck på sträckan före msi 173. Figur 11. Vid tidpunkten 18.48.45 visar manöverloggen"
+        },
+        {
+          "surface": "spår 3B",
+          "char_start": 29464,
+          "char_end": 29472,
+          "heading": "2.3.1 Signal- och trafikledningssystem",
+          "page": 27,
+          "evidence": "ur 11. Vid tidpunkten 18.48.45 visar manöverloggen att ställverket magasinerade (planerade för) en växlingsväg från spår 3B till spår 8 efter att resandetåget ankommit spår 4 (på videofilmen blinkar pilarna i de gula ringarna). Resan"
+        },
+        {
+          "surface": "spår 3",
+          "char_start": 30201,
+          "char_end": 30207,
+          "heading": "2.3.1 Signal- och trafikledningssystem",
+          "page": 28,
+          "evidence": "ter att tåget hade passerat msi 173, indikeras att växlingsrörelsen passerade dvsi 110 (spårledningen för växeln mellan spår 3 och 4 indikerar rött i den blå ringen). Den sista förändringen i manöverloggen före kollisionen är att resandetåget"
+        },
+        {
+          "surface": "spår 3B",
+          "char_start": 32224,
+          "char_end": 32232,
+          "heading": "Trafikverkets kontroller av ställverket och signaler",
+          "page": 30,
+          "evidence": "Vid denna kontroll ställdes en tågväg från msi 173 till spår 4 i kombination med en magasinerad växlingsväg från spår 3B till utdragsspåret, vilket motsvarar de förhållanden som rådde innan den berörda växlingen passerade dvsi"
+        }
+      ]
+    },
+    {
+      "name": "spår 4B",
+      "surfaces": [
+        "spår 4",
+        "spår 4B"
+      ],
+      "category": "track",
+      "relation": "route_point",
+      "relation_detail": "destination track of passenger train",
+      "confidence": 1.0,
+      "mentions": [
+        {
+          "surface": "spår 4",
+          "char_start": 3410,
+          "char_end": 3417,
+          "heading": "SAMMANFATTNING",
+          "page": 8,
+          "evidence": "den sista mellansignalen in mot plattformen på Helsingborgs driftplats. Resandetåget hade tågväg in till spår 4 via just den växel där växlingsrörelsen hade stannat. De två fordonssätten kolliderade kort därefter med varandras"
+        },
+        {
+          "surface": "spår 4",
+          "char_start": 6429,
+          "char_end": 6435,
+          "heading": "1.1.1 Kollisionen",
+          "page": 12,
+          "evidence": "ckså med motorvagnar av typen X31K, på väg in på Helsingborgs driftplats söderifrån. Resandetåget hade tågväg in på spår 4, se figur 1. Figur 1. Skiss över driftplatsdelen Helsingborgs central. För att ytterligare förtydliga fordonssätten"
+        },
+        {
+          "surface": "spår 4",
+          "char_start": 7190,
+          "char_end": 7197,
+          "heading": "1.1.1 Kollisionen",
+          "page": 13,
+          "evidence": "tälla dvärgsignalen till 'rörelse tillåten, fri väg' för växlingsrörelsen när resandetåget hade kommit in till spår 4 och därmed inte längre utgjorde ett hinder för växlingsrörelsen. Tillsyningsmannen har uppgett att han sedan ti"
+        },
+        {
+          "surface": "spår 4",
+          "char_start": 7712,
+          "char_end": 7718,
+          "heading": "1.1.1 Kollisionen",
+          "page": 13,
+          "evidence": "i väg'. Tillsyningsmannen ökade hastigheten och riktade uppmärksamheten framåt mot växel 415 mellan spår 3 och spår 4. På spåret bredvid, dvs. på spår 2, stod ett annat tåg som före tillsyningsmannens och tågklarerarens samtal hade"
+        },
+        {
+          "surface": "spår 4",
+          "char_start": 8146,
+          "char_end": 8152,
+          "heading": "1.1.1 Kollisionen",
+          "page": 13,
+          "evidence": "e växlingsrörelsen. Något överraskad upptäckte tillsyningsmannen därefter att växeln mellan spår 3 och 4 låg till spår 4, det vill säga att den inte låg i rätt läge för växlingsrörelsen. Han såg därefter att även dvärgsignalen efter"
+        },
+        {
+          "surface": "spår 4",
+          "char_start": 24864,
+          "char_end": 24871,
+          "heading": "1.4.3 Infrastruktur och signalsystem",
+          "page": 24,
+          "evidence": "tällning och städning. Figur 8. Skiss över Helsingborg central. Källa Transdev. Från mellansignal (msi) 173 in på spår 4 är den största tillåtna hastigheten för tåg 70 km/tim. Mellansignal 173 står ungefär 700 meter från olycksplatsen."
+        },
+        {
+          "surface": "spår 4",
+          "char_start": 28812,
+          "char_end": 28818,
+          "heading": "2.3.1 Signal- och trafikledningssystem",
+          "page": 27,
+          "evidence": "relsen initierat sin rörelse mot dvsi 110. Figur 9. Klockan 18.46.10 ställdes tågväg för resandetåget från msi 173 till spår 4 (gula pilarna). Den blivande växlingsrörelsen stod då inne på spår 3B (blå ring). I nästa skede ställdes tågväg för tåg"
+        },
+        {
+          "surface": "spår 4",
+          "char_start": 29525,
+          "char_end": 29532,
+          "heading": "2.3.1 Signal- och trafikledningssystem",
+          "page": 27,
+          "evidence": "erket magasinerade (planerade för) en växlingsväg från spår 3B till spår 8 efter att resandetåget ankommit spår 4 (på videofilmen blinkar pilarna i de gula ringarna). Resandetåget passerade strax därefter msi 173. Vid detta tillfäll"
+        },
+        {
+          "surface": "spår 4B",
+          "char_start": 30684,
+          "char_end": 30692,
+          "heading": "2.3.1 Signal- och trafikledningssystem",
+          "page": 28,
+          "evidence": ". Klockan 18.49.50 indikeras att de första hjulaxlarna på resandetåget har passerat den motriktade msi 112 in på spår 4B. Kollisionen har då inträffat några sekunder tidigare. Det går således inte i manöverloggen att se när kollisionen i"
+        },
+        {
+          "surface": "spår 4B",
+          "char_start": 30906,
+          "char_end": 30913,
+          "heading": "2.3.1 Signal- och trafikledningssystem",
+          "page": 28,
+          "evidence": "n att se när kollisionen inträffade. Figur 15. Klockan 18.49.50 belägger resandetåget spårledningen bakom msi 112 in på spår 4B (blå ring). ## Trafikverkets kontroller av ställverket och signaler I samband med händelsen utförde Trafikverket"
+        },
+        {
+          "surface": "spår 4",
+          "char_start": 31608,
+          "char_end": 31614,
+          "heading": "Trafikverkets kontroller av ställverket och signaler",
+          "page": 30,
+          "evidence": "olycksplatsen den 8 februari 2019 kontrollerade Infranord dvsi 185 i kombination med tågväg för 11080 från msi 173 till spår 4. Dvärgsignal 185 visade korrekt signalbild, det vill säga 'rörelse tillåten, fri väg'. När spårledning 726 kortslöts me"
+        },
+        {
+          "surface": "spår 4",
+          "char_start": 32163,
+          "char_end": 32169,
+          "heading": "Trafikverkets kontroller av ställverket och signaler",
+          "page": 30,
+          "evidence": "ompletterande kontroll av dvsi 110 den 16 april 2019. Vid denna kontroll ställdes en tågväg från msi 173 till spår 4 i kombination med en magasinerad växlingsväg från spår 3B till utdragsspåret, vilket motsvarar de förhållande"
+        }
+      ]
+    },
+    {
+      "name": "spår 8",
+      "surfaces": [
+        "spår 8"
+      ],
+      "category": "track",
+      "relation": "route_point",
+      "relation_detail": "destination track of shunting movement",
+      "confidence": 1.0,
+      "mentions": [
+        {
+          "surface": "spår 8",
+          "char_start": 2537,
+          "char_end": 2543,
+          "heading": "SAMMANFATTNING",
+          "page": 8,
+          "evidence": "n uppställningsbangård. Tillsyningsmannen kontaktade tågklareraren och begärde att få inleda växling från spår 3B till spår 8. Tågklareraren svarade '8, japp då lägger jag'. Tillsyningsmannen uppfattade samtalet som att tågklareraren omedelbart"
+        },
+        {
+          "surface": "spår 8",
+          "char_start": 5642,
+          "char_end": 5648,
+          "heading": "1.1.1 Kollisionen",
+          "page": 12,
+          "evidence": "på Helsingborgs tågexpedition och informerade tågklareraren om att han var redo att påbörja växlingen från spår 3B till spår 8 enligt den förbestämda växlingsplanen. Tågklareraren svarade '8, japp då lägger jag'. Uttrycket som tågklareraren använ"
+        },
+        {
+          "surface": "spår 8",
+          "char_start": 29480,
+          "char_end": 29487,
+          "heading": "2.3.1 Signal- och trafikledningssystem",
+          "page": 27,
+          "evidence": "nkten 18.48.45 visar manöverloggen att ställverket magasinerade (planerade för) en växlingsväg från spår 3B till spår 8 efter att resandetåget ankommit spår 4 (på videofilmen blinkar pilarna i de gula ringarna). Resandetåget passera"
+        },
+        {
+          "surface": "spår 8",
+          "char_start": 32674,
+          "char_end": 32680,
+          "heading": "Trafikverkets kontroller av ställverket och signaler",
+          "page": 31,
+          "evidence": "xel, och därmed visar att spåravsnittet är belagt. Figur 18. Dvärgsignal 110 i 'stopp' med magasinerad växlingsväg till spår 8. Foto: Infranord. Granskning av signalritningar och delar från signalanläggningen En signalteknisk expert på RM Si"
+        }
+      ]
+    },
+    {
+      "name": "dvärgsignal 110",
+      "surfaces": [
+        "dvärgsignal 110",
+        "dvsi 110",
+        "dvärgsignal (dvsi) 110"
+      ],
+      "category": "signal",
+      "relation": "site",
+      "relation_detail": "signal passed at danger",
+      "confidence": 1.0,
+      "mentions": [
+        {
+          "surface": "dvärgsignal 110",
+          "char_start": 3832,
+          "char_end": 3847,
+          "heading": "SAMMANFATTNING",
+          "page": 8,
+          "evidence": "igt haverikommissionen orsakades olyckan av att tillsyningsmannen uppfattade det som att han hade fått starttillstånd i dvärgsignal 110, vilket ledde till att växlingsrörelsen passerade signalen och kom ut i tågvägen för resandetåget 11080. En bidragande"
+        },
+        {
+          "surface": "dvärgsignal (dvsi) 110",
+          "char_start": 6213,
+          "char_end": 6235,
+          "heading": "1.1.1 Kollisionen",
+          "page": 12,
+          "evidence": "av avsnitt 2.3.3 är det sannolikt att tillsyningsmannen innan samtalet avslutades började köra i krypfart 7 mot dvärgsignal (dvsi) 110, som då fortfarande visade 'stopp'. Samtidigt var resandetåg 11080, också med motorvagnar av typen X31K, på väg"
+        },
+        {
+          "surface": "dvsi 110",
+          "char_start": 7330,
+          "char_end": 7338,
+          "heading": "1.1.1 Kollisionen",
+          "page": 13,
+          "evidence": "inte längre utgjorde ett hinder för växlingsrörelsen. Tillsyningsmannen har uppgett att han sedan tittade upp på dvsi 110 som han uppfattade stod 'lodrätt', det vill säga att han hade fått signalbeskedet 'rörelse tillåten, fri"
+        },
+        {
+          "surface": "dvsi 110",
+          "char_start": 7522,
+          "char_end": 7530,
+          "heading": "1.1.1 Kollisionen",
+          "page": 13,
+          "evidence": "an hade fått signalbeskedet 'rörelse tillåten, fri väg' och kunde påbörja rörelsen. Han iakttog dock inte när dvsi 110 skiftade från signalbilden 'stopp' till 'rörelse tillåten, fri väg'. Tillsyningsmannen ökade hastigheten och riktade u"
+        },
+        {
+          "surface": "dvsi 110",
+          "char_start": 8397,
+          "char_end": 8405,
+          "heading": "1.1.1 Kollisionen",
+          "page": 13,
+          "evidence": "ln, dvsi 116, visade 'stopp' och stannade därför omedelbart växlingsrörelsen. Växlingsrörelsen hade då passerat dvsi 110 med 26 meter och stod nu i växeln mellan spår 3 och 4. Tillsyningsmannen ringde upp tågklareraren igen och i"
+        },
+        {
+          "surface": "dvsi 110",
+          "char_start": 9511,
+          "char_end": 9519,
+          "heading": "1.1.1 Kollisionen",
+          "page": 14,
+          "evidence": "rån resandetåget passerade till höger om växlingsrörelsens front. Den högra bilden visar att växlingsrörelsen passerade dvsi 110 med ca 26 meter (motsvarande längden av en vagn). Foto: Polisen respektive ISS. Vid kollisionstillfället talade tågklar"
+        },
+        {
+          "surface": "dvsi 110",
+          "char_start": 27909,
+          "char_end": 27917,
+          "heading": "2.3.1 Signal- och trafikledningssystem",
+          "page": 26,
+          "evidence": "lla förloppet återges nedan. Manöverloggen visar inte på några fel eller avvikelser utöver växlingsrörelsens passage av dvsi 110. SHK har i förtydligande syfte markerat vissa tågvägar, rörelser och signalbesked i ställverksbilderna. 15 TDOK 2013:0"
+        },
+        {
+          "surface": "dvsi 110",
+          "char_start": 28725,
+          "char_end": 28733,
+          "heading": "2.3.1 Signal- och trafikledningssystem",
+          "page": 26,
+          "evidence": "på väg in till Helsingborgs central. I detta läge hade ännu inte växlingsrörelsen initierat sin rörelse mot dvsi 110. Figur 9. Klockan 18.46.10 ställdes tågväg för resandetåget från msi 173 till spår 4 (gula pilarna). Den blivande växli"
+        },
+        {
+          "surface": "dvsi 110",
+          "char_start": 29135,
+          "char_end": 29143,
+          "heading": "2.3.1 Signal- och trafikledningssystem",
+          "page": 27,
+          "evidence": "tågväg för tåg 1882 söderut från spår 2 (gul pil). Dvärgsignalerna 108 och 114 står parallellt med motsvarande dvsi 110 och 116 för spår 3. Ungefär 40 sekunder senare visar manöverloggen att en växlingsväg magasinerades för växlingsrörelse"
+        },
+        {
+          "surface": "dvsi 110",
+          "char_start": 29701,
+          "char_end": 29709,
+          "heading": "2.3.1 Signal- och trafikledningssystem",
+          "page": 27,
+          "evidence": "rna). Resandetåget passerade strax därefter msi 173. Vid detta tillfälle hade växlingsrörelsen ännu inte passerat förbi dvsi 110 och belagt spårledningen i växeln. Figur 12. Vid tidpunkten 18.48.58 indikerar manöverloggen att resandetåget passerade"
+        },
+        {
+          "surface": "dvsi 110",
+          "char_start": 29910,
+          "char_end": 29918,
+          "heading": "2.3.1 Signal- och trafikledningssystem",
+          "page": 27,
+          "evidence": "anöverloggen att resandetåget passerade msi 173 (gul pil). Växlingsrörelsen hade vid detta tillfälle ännu inte passerat dvsi 110. Fyra sekunder efter att tåget hade passerat msi 173 indikerar manöverloggen att växlingsrörelsen passerade dvsi 110. F"
+        },
+        {
+          "surface": "dvsi 110",
+          "char_start": 30027,
+          "char_end": 30035,
+          "heading": "2.3.1 Signal- och trafikledningssystem",
+          "page": 28,
+          "evidence": "at dvsi 110. Fyra sekunder efter att tåget hade passerat msi 173 indikerar manöverloggen att växlingsrörelsen passerade dvsi 110. Figur 13. Klockan 18.49.02, fyra sekunder efter att tåget hade passerat msi 173, indikeras att växlingsrörelsen passer"
+        },
+        {
+          "surface": "dvsi 110",
+          "char_start": 30159,
+          "char_end": 30167,
+          "heading": "2.3.1 Signal- och trafikledningssystem",
+          "page": 28,
+          "evidence": "gur 13. Klockan 18.49.02, fyra sekunder efter att tåget hade passerat msi 173, indikeras att växlingsrörelsen passerade dvsi 110 (spårledningen för växeln mellan spår 3 och 4 indikerar rött i den blå ringen). Den sista förändringen i manöverloggen"
+        },
+        {
+          "surface": "dvsi 110",
+          "char_start": 31264,
+          "char_end": 31272,
+          "heading": "Trafikverkets kontroller av ställverket och signaler",
+          "page": 30,
+          "evidence": "årledningsrelä 18 726 låg i rätt läge, det vill säga att spårledningsreläet indikerade närvaro av fordon mellan dvsi 110 och 185, vilket motsvarade situationen när den aktuella växlingsrörelsen stannade i växeln. Kontrollen visade at"
+        },
+        {
+          "surface": "dvsi 110",
+          "char_start": 32072,
+          "char_end": 32081,
+          "heading": "Trafikverkets kontroller av ställverket och signaler",
+          "page": 30,
+          "evidence": "ör. Foto: Infranord Trafikverket, genom Infranord, utförde på förfrågan av SHK en kompletterande kontroll av dvsi 110 den 16 april 2019. Vid denna kontroll ställdes en tågväg från msi 173 till spår 4 i kombination med en magasiner"
+        },
+        {
+          "surface": "dvsi 110",
+          "char_start": 32346,
+          "char_end": 32355,
+          "heading": "Trafikverkets kontroller av ställverket och signaler",
+          "page": 30,
+          "evidence": "år 3B till utdragsspåret, vilket motsvarar de förhållanden som rådde innan den berörda växlingen passerade dvsi 110 vid olyckstillfället. Dvärgsignal 110 visade i samband med kontrollen 'stopp' under hela förloppet. 18 Ett relä s"
+        },
+        {
+          "surface": "dvsi 110",
+          "char_start": 33078,
+          "char_end": 33086,
+          "heading": "Trafikverkets kontroller av ställverket och signaler",
+          "page": 31,
+          "evidence": "anläggningen för Helsingborg central. Den tekniska undersökningen innebar bl.a. att de reläsatser som styr funktionen i dvsi 110 och växel 415 kontrollerades och undersöktes. Inga avvikelser eller tekniska fel kunnat påvisas vare sig i granskningen"
+        }
+      ]
+    },
+    {
+      "name": "dvärgsignal 116",
+      "surfaces": [
+        "dvärgsignal 116",
+        "dvsi 116"
+      ],
+      "category": "signal",
+      "relation": "site",
+      "relation_detail": "signal showing stop",
+      "confidence": 1.0,
+      "mentions": [
+        {
+          "surface": "dvsi 116",
+          "char_start": 8282,
+          "char_end": 8291,
+          "heading": "1.1.1 Kollisionen",
+          "page": 13,
+          "evidence": "säga att den inte låg i rätt läge för växlingsrörelsen. Han såg därefter att även dvärgsignalen efter växeln, dvsi 116, visade 'stopp' och stannade därför omedelbart växlingsrörelsen. Växlingsrörelsen hade då passerat dvsi 110 med 2"
+        }
+      ]
+    },
+    {
+      "name": "mellansignal 173",
+      "surfaces": [
+        "mellansignal 173",
+        "msi 173",
+        "mellansignal (msi) 173"
+      ],
+      "category": "signal",
+      "relation": "route_point",
+      "relation_detail": "signal passed before collision",
+      "confidence": 1.0,
+      "mentions": [
+        {
+          "surface": "mellansignal (msi) 173",
+          "char_start": 24830,
+          "char_end": 24854,
+          "heading": "1.4.3 Infrastruktur och signalsystem",
+          "page": 24,
+          "evidence": "r riktningsbyte, fem spår för uppställning och städning. Figur 8. Skiss över Helsingborg central. Källa Transdev. Från mellansignal (msi) 173 in på spår 4 är den största tillåtna hastigheten för tåg 70 km/tim. Mellansignal 173 står ungefär 700 meter frå"
+        },
+        {
+          "surface": "msi 173",
+          "char_start": 24996,
+          "char_end": 25003,
+          "heading": "1.4.3 Infrastruktur och signalsystem",
+          "page": 24,
+          "evidence": "den största tillåtna hastigheten för tåg 70 km/tim. Mellansignal 173 står ungefär 700 meter från olycksplatsen. Före msi 173 begränsar tågskyddssystemet hastigheten till 50 km/tim av signaltekniska skäl. Den största tillåtna hastigheten för"
+        },
+        {
+          "surface": "msi 173",
+          "char_start": 28799,
+          "char_end": 28806,
+          "heading": "2.3.1 Signal- och trafikledningssystem",
+          "page": 27,
+          "evidence": "e växlingsrörelsen initierat sin rörelse mot dvsi 110. Figur 9. Klockan 18.46.10 ställdes tågväg för resandetåget från msi 173 till spår 4 (gula pilarna). Den blivande växlingsrörelsen stod då inne på spår 3B (blå ring). I nästa skede ställdes tå"
+        },
+        {
+          "surface": "msi 173",
+          "char_start": 29332,
+          "char_end": 29339,
+          "heading": "2.3.1 Signal- och trafikledningssystem",
+          "page": 27,
+          "evidence": "tt en växlingsväg magasinerades för växlingsrörelsen på spår 3. Resandetåget visas som ett rött streck på sträckan före msi 173. Figur 11. Vid tidpunkten 18.48.45 visar manöverloggen att ställverket magasinerade (planerade för) en växlingsväg f"
+        },
+        {
+          "surface": "msi 173",
+          "char_start": 29625,
+          "char_end": 29632,
+          "heading": "2.3.1 Signal- och trafikledningssystem",
+          "page": 27,
+          "evidence": "ndetåget ankommit spår 4 (på videofilmen blinkar pilarna i de gula ringarna). Resandetåget passerade strax därefter msi 173. Vid detta tillfälle hade växlingsrörelsen ännu inte passerat förbi dvsi 110 och belagt spårledningen i växeln. Figur 1"
+        },
+        {
+          "surface": "msi 173",
+          "char_start": 29830,
+          "char_end": 29837,
+          "heading": "2.3.1 Signal- och trafikledningssystem",
+          "page": 27,
+          "evidence": "och belagt spårledningen i växeln. Figur 12. Vid tidpunkten 18.48.58 indikerar manöverloggen att resandetåget passerade msi 173 (gul pil). Växlingsrörelsen hade vid detta tillfälle ännu inte passerat dvsi 110. Fyra sekunder efter att tåget hade pa"
+        },
+        {
+          "surface": "msi 173",
+          "char_start": 29964,
+          "char_end": 29971,
+          "heading": "2.3.1 Signal- och trafikledningssystem",
+          "page": 28,
+          "evidence": "il). Växlingsrörelsen hade vid detta tillfälle ännu inte passerat dvsi 110. Fyra sekunder efter att tåget hade passerat msi 173 indikerar manöverloggen att växlingsrörelsen passerade dvsi 110. Figur 13. Klockan 18.49.02, fyra sekunder efter att tå"
+        },
+        {
+          "surface": "msi 173",
+          "char_start": 30109,
+          "char_end": 30116,
+          "heading": "2.3.1 Signal- och trafikledningssystem",
+          "page": 28,
+          "evidence": "loggen att växlingsrörelsen passerade dvsi 110. Figur 13. Klockan 18.49.02, fyra sekunder efter att tåget hade passerat msi 173, indikeras att växlingsrörelsen passerade dvsi 110 (spårledningen för växeln mellan spår 3 och 4 indikerar rött i den b"
+        },
+        {
+          "surface": "msi 173",
+          "char_start": 31595,
+          "char_end": 31602,
+          "heading": "Trafikverkets kontroller av ställverket och signaler",
+          "page": 30,
+          "evidence": "lyttats från olycksplatsen den 8 februari 2019 kontrollerade Infranord dvsi 185 i kombination med tågväg för 11080 från msi 173 till spår 4. Dvärgsignal 185 visade korrekt signalbild, det vill säga 'rörelse tillåten, fri väg'. När spårledning 726"
+        },
+        {
+          "surface": "msi 173",
+          "char_start": 32150,
+          "char_end": 32157,
+          "heading": "Trafikverkets kontroller av ställverket och signaler",
+          "page": 30,
+          "evidence": "av SHK en kompletterande kontroll av dvsi 110 den 16 april 2019. Vid denna kontroll ställdes en tågväg från msi 173 till spår 4 i kombination med en magasinerad växlingsväg från spår 3B till utdragsspåret, vilket motsvarar de"
+        },
+        {
+          "surface": "msi 173",
+          "char_start": 33546,
+          "char_end": 33553,
+          "heading": "Utläsning av registrerad information i ATC för resandetåget",
+          "page": 32,
+          "evidence": "ringen framgår att föraren inför en kommande hastighetsnedsättning bromsade tåget till 50 km/tim strax före passagen av msi 173 och att tåget sedan passerade signalen i en hastighet av 49 km/tim. Efter msi 173 blir största tillåtna hastighet 70 km"
+        },
+        {
+          "surface": "msi 173",
+          "char_start": 33628,
+          "char_end": 33635,
+          "heading": "Utläsning av registrerad information i ATC för resandetåget",
+          "page": 32,
+          "evidence": "till 50 km/tim strax före passagen av msi 173 och att tåget sedan passerade signalen i en hastighet av 49 km/tim. Efter msi 173 blir största tillåtna hastighet 70 km/tim. Tågets hastighet ökade till som högst 56 km/tim. Cirka 100 meter f"
+        }
+      ]
+    },
+    {
+      "name": "dvärgsignal 177",
+      "surfaces": [
+        "dvärgsignal 177",
+        "dvsi 177"
+      ],
+      "category": "signal",
+      "relation": "route_point",
+      "relation_detail": "signal passed before collision",
+      "confidence": 1.0,
+      "mentions": [
+        {
+          "surface": "dvsi 177",
+          "char_start": 30353,
+          "char_end": 30361,
+          "heading": "2.3.1 Signal- och trafikledningssystem",
+          "page": 28,
+          "evidence": "n blå ringen). Den sista förändringen i manöverloggen före kollisionen är att resandetåget klockan 18.49.28 passerar dvsi 177. Loggen visar inte när tåget passerar dvsi 185, eftersom spårledningen efter signalen redan är belagd av växlingsrörels"
+        },
+        {
+          "surface": "dvsi 177",
+          "char_start": 30546,
+          "char_end": 30554,
+          "heading": "2.3.1 Signal- och trafikledningssystem",
+          "page": 28,
+          "evidence": "ningen efter signalen redan är belagd av växlingsrörelsen i växel 415. Figur 14. Klockan 18.49.28 passerar resandetåget dvsi 177 (gul pil). Klockan 18.49.50 indikeras att de första hjulaxlarna på resandetåget har passerat den motriktade msi 112"
+        }
+      ]
+    },
+    {
+      "name": "dvärgsignal 185",
+      "surfaces": [
+        "dvärgsignal 185",
+        "dvsi 185"
+      ],
+      "category": "signal",
+      "relation": "site",
+      "relation_detail": "signal showing proceed with caution",
+      "confidence": 1.0,
+      "mentions": [
+        {
+          "surface": "dvsi 185",
+          "char_start": 30400,
+          "char_end": 30408,
+          "heading": "2.3.1 Signal- och trafikledningssystem",
+          "page": 28,
+          "evidence": "rloggen före kollisionen är att resandetåget klockan 18.49.28 passerar dvsi 177. Loggen visar inte när tåget passerar dvsi 185, eftersom spårledningen efter signalen redan är belagd av växlingsrörelsen i växel 415. Figur 14. Klockan 18.49.28 pass"
+        },
+        {
+          "surface": "dvsi 185",
+          "char_start": 31546,
+          "char_end": 31554,
+          "heading": "Trafikverkets kontroller av ställverket och signaler",
+          "page": 30,
+          "evidence": "rvaro på ett korrekt sätt. När fordonen hade förflyttats från olycksplatsen den 8 februari 2019 kontrollerade Infranord dvsi 185 i kombination med tågväg för 11080 från msi 173 till spår 4. Dvärgsignal 185 visade korrekt signalbild, det vill säga '"
+        },
+        {
+          "surface": "dvsi 185",
+          "char_start": 31904,
+          "char_end": 31912,
+          "heading": "Trafikverkets kontroller av ställverket och signaler",
+          "page": 30,
+          "evidence": "'rörelse tillåten, hinder finns'. Figur 17. Spårledningsrelä 726 samt signalbild 'rörelse tillåten, hinder finns' i dvsi 185 med hänvisning till signalritning ovanför. Foto: Infranord Trafikverket, genom Infranord, utförde på förfrågan av"
+        }
+      ]
+    },
+    {
+      "name": "mellansignal 112",
+      "surfaces": [
+        "mellansignal 112",
+        "msi 112"
+      ],
+      "category": "signal",
+      "relation": "site",
+      "relation_detail": "signal passed during collision",
+      "confidence": 1.0,
+      "mentions": [
+        {
+          "surface": "msi 112",
+          "char_start": 30666,
+          "char_end": 30674,
+          "heading": "2.3.1 Signal- och trafikledningssystem",
+          "page": 28,
+          "evidence": "dvsi 177 (gul pil). Klockan 18.49.50 indikeras att de första hjulaxlarna på resandetåget har passerat den motriktade msi 112 in på spår 4B. Kollisionen har då inträffat några sekunder tidigare. Det går således inte i manöverloggen att se"
+        },
+        {
+          "surface": "msi 112",
+          "char_start": 30892,
+          "char_end": 30899,
+          "heading": "2.3.1 Signal- och trafikledningssystem",
+          "page": 28,
+          "evidence": "i manöverloggen att se när kollisionen inträffade. Figur 15. Klockan 18.49.50 belägger resandetåget spårledningen bakom msi 112 in på spår 4B (blå ring). ## Trafikverkets kontroller av ställverket och signaler I samband med händelsen utförde"
+        },
+        {
+          "surface": "msi 112",
+          "char_start": 34396,
+          "char_end": 34403,
+          "heading": "Utläsning av registrerad information i ATC för resandetåget",
+          "page": 32,
+          "evidence": "sen visar att tåget passerade kollisionspunkten med drygt två vagnskorgar, vilket motsvarar ungefär 53 meter, och förbi msi 112 med drygt en vagnslängd, det vill säga med ungefär 27 meter. Utdrag från registreringen finns i bilaga 2. ## Om tågkla"
+        }
+      ]
+    }
+  ]
+}

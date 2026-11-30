@@ -1,0 +1,19 @@
+# Section-of-line rows with source graph, canonical URI, endpoint uopids and national line id
+
+PREFIX era: <http://data.europa.eu/949/>
+PREFIX rdfs: <http://www.w3.org/2000/01/rdf-schema#>
+
+SELECT ?graph ?version_uri (STR(?label) AS ?name_raw) ?canonical ?start_uopid ?end_uopid ?line_id
+WHERE {
+  GRAPH ?graph {
+    ?version_uri a era:SectionOfLine ;
+                 rdfs:label ?label ;
+                 era:opStart ?start ;
+                 era:opEnd ?end ;
+                 era:nationalLine ?line .
+    OPTIONAL { ?version_uri era:canonicalURI ?canonical }
+  }
+  ?start era:uopid ?start_uopid .
+  ?end era:uopid ?end_uopid .
+  OPTIONAL { ?line era:lineId ?line_id }
+}

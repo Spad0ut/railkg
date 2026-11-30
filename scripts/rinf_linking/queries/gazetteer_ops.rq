@@ -1,0 +1,15 @@
+# Operational-point name rows with source graph, canonical URI and type code
+
+PREFIX era: <http://data.europa.eu/949/>
+
+SELECT ?graph ?version_uri ?uopid (STR(?name) AS ?name_raw) ?canonical
+       (REPLACE(STR(?type), "^.*/(\\d+)[^/]*$", "$1") AS ?op_type)
+WHERE {
+  GRAPH ?graph {
+    ?version_uri a era:OperationalPoint ;
+                 era:uopid ?uopid ;
+                 era:opName ?name ;
+                 era:opType ?type .
+    OPTIONAL { ?version_uri era:canonicalURI ?canonical }
+  }
+}

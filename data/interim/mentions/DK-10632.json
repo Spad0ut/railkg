@@ -1,0 +1,707 @@
+{
+  "doc_id": "DK-10632",
+  "model_version": "gemini-3.7-flash",
+  "entities": [
+    {
+      "name": "Kildebrønde",
+      "surfaces": [
+        "Kildebrønde"
+      ],
+      "category": "small station",
+      "relation": "section_endpoint",
+      "relation_detail": "endpoint of line section",
+      "confidence": 1.0,
+      "mentions": [
+        {
+          "surface": "Kildebrønde",
+          "char_start": 110,
+          "char_end": 121,
+          "heading": "Generelt",
+          "page": 2,
+          "evidence": "## Generelt Sagsnummer:, 1 = 2024-562. Dato:, 1 = 30-10-2024. Tidspunkt:, 1 = 8:57 og 9:53. Sted:, 1 = Mellem Kildebrønde og Jersie Fjern i km 24,6 samt på Storebæltsbroen i km 124,0. Uheldstype:, 1 = Hændelse. Uheldskategori:, 1 = Andet. Kø"
+        },
+        {
+          "surface": "Kildebrønde",
+          "char_start": 14493,
+          "char_end": 14504,
+          "heading": "Togcomputer",
+          "page": 19,
+          "evidence": "4, kl. 06:26 - D. 30-10-2024, kl. 06:28 - D. 30-10-2024, kl. 08:57 (det var her døren blev konstateret helt åben mellem Kildebrønde og Jersie Fjern i km 24,6) - D. 30-10-2024, kl. 09:53 (det var her døren blev konstateret helt åben på Storebæltsbroen"
+        }
+      ]
+    },
+    {
+      "name": "Jersie Fjern",
+      "surfaces": [
+        "Jersie Fjern"
+      ],
+      "category": "small station",
+      "relation": "section_endpoint",
+      "relation_detail": "endpoint of line section",
+      "confidence": 1.0,
+      "mentions": [
+        {
+          "surface": "Jersie Fjern",
+          "char_start": 125,
+          "char_end": 137,
+          "heading": "Generelt",
+          "page": 2,
+          "evidence": "nerelt Sagsnummer:, 1 = 2024-562. Dato:, 1 = 30-10-2024. Tidspunkt:, 1 = 8:57 og 9:53. Sted:, 1 = Mellem Kildebrønde og Jersie Fjern i km 24,6 samt på Storebæltsbroen i km 124,0. Uheldstype:, 1 = Hændelse. Uheldskategori:, 1 = Andet. Kørselskategori:,"
+        },
+        {
+          "surface": "Jersie Fjern",
+          "char_start": 14508,
+          "char_end": 14520,
+          "heading": "Togcomputer",
+          "page": 19,
+          "evidence": "D. 30-10-2024, kl. 06:28 - D. 30-10-2024, kl. 08:57 (det var her døren blev konstateret helt åben mellem Kildebrønde og Jersie Fjern i km 24,6) - D. 30-10-2024, kl. 09:53 (det var her døren blev konstateret helt åben på Storebæltsbroen i km 124,0) ##"
+        }
+      ]
+    },
+    {
+      "name": "km 24,6",
+      "surfaces": [
+        "km 24,6"
+      ],
+      "category": "kilometre post",
+      "relation": "site",
+      "relation_detail": "site of first incident",
+      "confidence": 1.0,
+      "mentions": [
+        {
+          "surface": "km 24,6",
+          "char_start": 140,
+          "char_end": 147,
+          "heading": "Generelt",
+          "page": 2,
+          "evidence": "er:, 1 = 2024-562. Dato:, 1 = 30-10-2024. Tidspunkt:, 1 = 8:57 og 9:53. Sted:, 1 = Mellem Kildebrønde og Jersie Fjern i km 24,6 samt på Storebæltsbroen i km 124,0. Uheldstype:, 1 = Hændelse. Uheldskategori:, 1 = Andet. Kørselskategori:, 1 = Togkør"
+        },
+        {
+          "surface": "km 24,6",
+          "char_start": 14523,
+          "char_end": 14530,
+          "heading": "Togcomputer",
+          "page": 19,
+          "evidence": "kl. 06:28 - D. 30-10-2024, kl. 08:57 (det var her døren blev konstateret helt åben mellem Kildebrønde og Jersie Fjern i km 24,6) - D. 30-10-2024, kl. 09:53 (det var her døren blev konstateret helt åben på Storebæltsbroen i km 124,0) ## Infrastruk"
+        }
+      ]
+    },
+    {
+      "name": "Storebæltsbroen",
+      "surfaces": [
+        "Storebæltsbroen"
+      ],
+      "category": "bridge",
+      "relation": "site",
+      "relation_detail": "site of second incident",
+      "confidence": 1.0,
+      "mentions": [
+        {
+          "surface": "Storebæltsbroen",
+          "char_start": 156,
+          "char_end": 171,
+          "heading": "Generelt",
+          "page": 2,
+          "evidence": "2. Dato:, 1 = 30-10-2024. Tidspunkt:, 1 = 8:57 og 9:53. Sted:, 1 = Mellem Kildebrønde og Jersie Fjern i km 24,6 samt på Storebæltsbroen i km 124,0. Uheldstype:, 1 = Hændelse. Uheldskategori:, 1 = Andet. Kørselskategori:, 1 = Togkørsel Infrastrukturforvalt"
+        },
+        {
+          "surface": "Storebæltsbroen",
+          "char_start": 913,
+          "char_end": 928,
+          "heading": "Underretning",
+          "page": 3,
+          "evidence": "l skade. Togets personale fik aflåst døren igen og fortsatte kørsel mod Fyn/Jylland. Døren sprang imidlertid op igen på Storebæltsbroen. På baggrund af oplysningerne om den gentagne fejl på en sikkerhedskritisk komponent, besluttede Havarikommissionen at"
+        },
+        {
+          "surface": "Storebæltsbroen",
+          "char_start": 2574,
+          "char_end": 2589,
+          "heading": "Beskrivelse af hændelsen",
+          "page": 5,
+          "evidence": "motivfører-kørelærer (P-Lkf-K) lukkede og aflåste døren, og toget kunne fortsætte sin kørsel. Senere, da toget kørte på Storebæltsbroen med 160 km/t, skete det samme igen. I begge tilfælde var der ingen personer så nær døren, at der var risiko for at fald"
+        },
+        {
+          "surface": "Storebæltsbroen",
+          "char_start": 5934,
+          "char_end": 5949,
+          "heading": "Togbetjent (Tb)",
+          "page": 7,
+          "evidence": ", for at holde øje med om den skulle springe op igen. Kørslen fortsatte uden yderligere begivenheder fra døren frem til Storebæltsbroen. Her oplevede Tb igen, at der blev bremset og tyfoneret. Tb skyndte sig frem til døren i FR 2308 i forventning om, at d"
+        },
+        {
+          "surface": "Storebæltsbroen",
+          "char_start": 7362,
+          "char_end": 7377,
+          "heading": "Lokomotivførerelev (Lkf-E)",
+          "page": 7,
+          "evidence": "at døren var lukket og låst igen, kaldte Lkf-E op til TKC og fik tilladelse til at genoptage kørslen. Da toget kørte på Storebæltsbroen modtog Lkf-E igen en fejlmeddelelse vedr. åben indstigningsdør. Lkf-E gentog samme proces som tidligere. Ved den videre"
+        },
+        {
+          "surface": "Storebæltsbroen",
+          "char_start": 8449,
+          "char_end": 8464,
+          "heading": "Pasrejsende lokomotivførerkørelærer",
+          "page": 8,
+          "evidence": "ke lås var gået i indgreb. Da alt så ud til at være i orden, gik P-Lkf-K tilbage til bagerste førerrum. Under kørsel på Storebæltsbroen bremsede toget igen, og PLkf-K bemærkede, at meldelamper i bagerste førerrum indikerede, at en dør var åben. PLkf-K gik"
+        },
+        {
+          "surface": "Storebæltsbroen",
+          "char_start": 14608,
+          "char_end": 14623,
+          "heading": "Togcomputer",
+          "page": 19,
+          "evidence": "llem Kildebrønde og Jersie Fjern i km 24,6) - D. 30-10-2024, kl. 09:53 (det var her døren blev konstateret helt åben på Storebæltsbroen i km 124,0) ## Infrastrukturforhold Hændelserne skete på Banedanmarks strækning 6 og 1. I begge tilfælde åbnede døren"
+        }
+      ]
+    },
+    {
+      "name": "km 124,0",
+      "surfaces": [
+        "km 124,0"
+      ],
+      "category": "kilometre post",
+      "relation": "site",
+      "relation_detail": "site of second incident",
+      "confidence": 1.0,
+      "mentions": [
+        {
+          "surface": "km 124,0",
+          "char_start": 174,
+          "char_end": 182,
+          "heading": "Generelt",
+          "page": 2,
+          "evidence": "0-2024. Tidspunkt:, 1 = 8:57 og 9:53. Sted:, 1 = Mellem Kildebrønde og Jersie Fjern i km 24,6 samt på Storebæltsbroen i km 124,0. Uheldstype:, 1 = Hændelse. Uheldskategori:, 1 = Andet. Kørselskategori:, 1 = Togkørsel Infrastrukturforvalter: Banedan"
+        },
+        {
+          "surface": "km 124,0",
+          "char_start": 14626,
+          "char_end": 14634,
+          "heading": "Togcomputer",
+          "page": 19,
+          "evidence": "g Jersie Fjern i km 24,6) - D. 30-10-2024, kl. 09:53 (det var her døren blev konstateret helt åben på Storebæltsbroen i km 124,0) ## Infrastrukturforhold Hændelserne skete på Banedanmarks strækning 6 og 1. I begge tilfælde åbnede døren ud mod et t"
+        }
+      ]
+    },
+    {
+      "name": "6",
+      "surfaces": [
+        "strækning 6",
+        "Strækning 6"
+      ],
+      "category": "line",
+      "relation": "site",
+      "relation_detail": "line where incident occurred",
+      "confidence": 1.0,
+      "mentions": [
+        {
+          "surface": "6",
+          "char_start": 146,
+          "char_end": 147,
+          "heading": "Generelt",
+          "page": 2,
+          "evidence": "= 2024-562. Dato:, 1 = 30-10-2024. Tidspunkt:, 1 = 8:57 og 9:53. Sted:, 1 = Mellem Kildebrønde og Jersie Fjern i km 24,6 samt på Storebæltsbroen i km 124,0. Uheldstype:, 1 = Hændelse. Uheldskategori:, 1 = Andet. Kørselskategori:, 1 = Togkør"
+        },
+        {
+          "surface": "6",
+          "char_start": 14529,
+          "char_end": 14530,
+          "heading": "Togcomputer",
+          "page": 19,
+          "evidence": ":28 - D. 30-10-2024, kl. 08:57 (det var her døren blev konstateret helt åben mellem Kildebrønde og Jersie Fjern i km 24,6) - D. 30-10-2024, kl. 09:53 (det var her døren blev konstateret helt åben på Storebæltsbroen i km 124,0) ## Infrastruk"
+        },
+        {
+          "surface": "strækning 6",
+          "char_start": 14695,
+          "char_end": 14706,
+          "heading": "Infrastrukturforhold",
+          "page": 19,
+          "evidence": "en blev konstateret helt åben på Storebæltsbroen i km 124,0) ## Infrastrukturforhold Hændelserne skete på Banedanmarks strækning 6 og 1. I begge tilfælde åbnede døren ud mod et trafikeret nabospor, hvor den tilladte hastighed var op til hhv. 200 og 1"
+        },
+        {
+          "surface": "6",
+          "char_start": 14705,
+          "char_end": 14706,
+          "heading": "Infrastrukturforhold",
+          "page": 19,
+          "evidence": "nstateret helt åben på Storebæltsbroen i km 124,0) ## Infrastrukturforhold Hændelserne skete på Banedanmarks strækning 6 og 1. I begge tilfælde åbnede døren ud mod et trafikeret nabospor, hvor den tilladte hastighed var op til hhv. 200 og 1"
+        },
+        {
+          "surface": "strækning 6",
+          "char_start": 15367,
+          "char_end": 15378,
+          "heading": "Trafiksikkerhedsforhold",
+          "page": 20,
+          "evidence": "var afhængigt af, om det var en strækning med det nye signalsystem (ETCS) eller det gamle signalsystem (SR 1975): - På strækning 6 (ETCS): Udkig under kørsel, lokomotivfører underrettet om at være særligt opmærksom, evt. med ordre om nedsat hastighed"
+        },
+        {
+          "surface": "6",
+          "char_start": 15377,
+          "char_end": 15378,
+          "heading": "Trafiksikkerhedsforhold",
+          "page": 20,
+          "evidence": "gigt af, om det var en strækning med det nye signalsystem (ETCS) eller det gamle signalsystem (SR 1975): - På strækning 6 (ETCS): Udkig under kørsel, lokomotivfører underrettet om at være særligt opmærksom, evt. med ordre om nedsat hastighed"
+        }
+      ]
+    },
+    {
+      "name": "1",
+      "surfaces": [
+        "strækning 1",
+        "Strækning 1"
+      ],
+      "category": "line",
+      "relation": "site",
+      "relation_detail": "line where incident occurred",
+      "confidence": 1.0,
+      "mentions": [
+        {
+          "surface": "1",
+          "char_start": 25,
+          "char_end": 26,
+          "heading": "Generelt",
+          "page": 2,
+          "evidence": "## Generelt Sagsnummer:, 1 = 2024-562. Dato:, 1 = 30-10-2024. Tidspunkt:, 1 = 8:57 og 9:53. Sted:, 1 = Mellem Kildebrønde og Jersie Fjern i km 24,"
+        },
+        {
+          "surface": "1",
+          "char_start": 46,
+          "char_end": 47,
+          "heading": "Generelt",
+          "page": 2,
+          "evidence": "## Generelt Sagsnummer:, 1 = 2024-562. Dato:, 1 = 30-10-2024. Tidspunkt:, 1 = 8:57 og 9:53. Sted:, 1 = Mellem Kildebrønde og Jersie Fjern i km 24,6 samt på Storebæltsb"
+        },
+        {
+          "surface": "1",
+          "char_start": 74,
+          "char_end": 75,
+          "heading": "Generelt",
+          "page": 2,
+          "evidence": "## Generelt Sagsnummer:, 1 = 2024-562. Dato:, 1 = 30-10-2024. Tidspunkt:, 1 = 8:57 og 9:53. Sted:, 1 = Mellem Kildebrønde og Jersie Fjern i km 24,6 samt på Storebæltsbroen i km 124,0. Uheldstype:"
+        },
+        {
+          "surface": "1",
+          "char_start": 99,
+          "char_end": 100,
+          "heading": "Generelt",
+          "page": 2,
+          "evidence": "## Generelt Sagsnummer:, 1 = 2024-562. Dato:, 1 = 30-10-2024. Tidspunkt:, 1 = 8:57 og 9:53. Sted:, 1 = Mellem Kildebrønde og Jersie Fjern i km 24,6 samt på Storebæltsbroen i km 124,0. Uheldstype:, 1 = Hændelse. Uheldskat"
+        },
+        {
+          "surface": "1",
+          "char_start": 197,
+          "char_end": 198,
+          "heading": "Generelt",
+          "page": 2,
+          "evidence": "8:57 og 9:53. Sted:, 1 = Mellem Kildebrønde og Jersie Fjern i km 24,6 samt på Storebæltsbroen i km 124,0. Uheldstype:, 1 = Hændelse. Uheldskategori:, 1 = Andet. Kørselskategori:, 1 = Togkørsel Infrastrukturforvalter: Banedanmark Jernbanevir"
+        },
+        {
+          "surface": "1",
+          "char_start": 228,
+          "char_end": 229,
+          "heading": "Generelt",
+          "page": 2,
+          "evidence": "m Kildebrønde og Jersie Fjern i km 24,6 samt på Storebæltsbroen i km 124,0. Uheldstype:, 1 = Hændelse. Uheldskategori:, 1 = Andet. Kørselskategori:, 1 = Togkørsel Infrastrukturforvalter: Banedanmark Jernbanevirksomheder: DSB ## Omkomne Alvo"
+        },
+        {
+          "surface": "1",
+          "char_start": 257,
+          "char_end": 258,
+          "heading": "Generelt",
+          "page": 2,
+          "evidence": "i km 24,6 samt på Storebæltsbroen i km 124,0. Uheldstype:, 1 = Hændelse. Uheldskategori:, 1 = Andet. Kørselskategori:, 1 = Togkørsel Infrastrukturforvalter: Banedanmark Jernbanevirksomheder: DSB ## Omkomne Alvorligt tilskadekomne Lettere t"
+        },
+        {
+          "surface": "1",
+          "char_start": 1189,
+          "char_end": 1190,
+          "heading": "1 Resumé",
+          "page": 4,
+          "evidence": "se jf. Jernbanelovens § 81, Stk. 2. Havarikommissionen undersøgte dørene på ER 2008 d. 11-11-2024 og d. 13-11-2024. ## 1 Resumé D. 30-10-2024 sprang en indstigningsdør op to gange under kørsel mellem Østerport Station og Odense. Ingen perso"
+        },
+        {
+          "surface": "1",
+          "char_start": 9724,
+          "char_end": 9725,
+          "heading": "Ansvarsfordeling",
+          "page": 9,
+          "evidence": "y undertaking - Keeper - Maintenance supplier DSB skulle på denne baggrund varetage følgende ECM-funktioner: ECM - F1, 1 = som overvågede og koordinerede de nævnte vedligeholdelsesfunktioner ECM- F2, ECM-F3 og ECM-F4, og sikrede at vedligeh"
+        },
+        {
+          "surface": "1",
+          "char_start": 9913,
+          "char_end": 9914,
+          "heading": "Ansvarsfordeling",
+          "page": 9,
+          "evidence": "er ECM- F2, ECM-F3 og ECM-F4, og sikrede at vedligeholdelsessystemet levede op til de gældende love og krav.. ECM - F2, 1 = som var ansvarlig for forvaltningen af vedligeholdelsesdokumentationen, udarbejdelsen og vedligeholdelsen af konfigur"
+        },
+        {
+          "surface": "1",
+          "char_start": 10144,
+          "char_end": 10145,
+          "heading": "Ansvarsfordeling",
+          "page": 9,
+          "evidence": "f konfigurationsstyringen, baseret på design og operationelle data, herunder sikkerhedskritiske komponenter.. ECM - F3, 1 = som styrede det rullende materiels vedligeholdelsesplanlægning, udtagelse af rullende materiel fra drift med henblik"
+        },
+        {
+          "surface": "1",
+          "char_start": 10375,
+          "char_end": 10376,
+          "heading": "Ansvarsfordeling",
+          "page": 9,
+          "evidence": "d henblik på vedligeholdelse, samt idriftsættelse af det rullende materiel til drift efter vedligeholdelse.. ECM - F4, 1 = som leverede den nødvendige tekniske vedligeholdelse af det rullende materiel samt dokumentation for vedligeholdelses"
+        },
+        {
+          "surface": "1",
+          "char_start": 14710,
+          "char_end": 14711,
+          "heading": "Infrastrukturforhold",
+          "page": 19,
+          "evidence": "eret helt åben på Storebæltsbroen i km 124,0) ## Infrastrukturforhold Hændelserne skete på Banedanmarks strækning 6 og 1. I begge tilfælde åbnede døren ud mod et trafikeret nabospor, hvor den tilladte hastighed var op til hhv. 200 og 180 km"
+        },
+        {
+          "surface": "strækning 1",
+          "char_start": 15524,
+          "char_end": 15535,
+          "heading": "Trafiksikkerhedsforhold",
+          "page": 20,
+          "evidence": "l, lokomotivfører underrettet om at være særligt opmærksom, evt. med ordre om nedsat hastighed (Driftsinstruks 5). - På strækning 1 (SR 1975): Skærpet udkig, lokomotivfører underrettet om årsag, ordre om nedsat hastighed, dog max. 60 km/t. Da der ikke"
+        },
+        {
+          "surface": "1",
+          "char_start": 15534,
+          "char_end": 15535,
+          "heading": "Trafiksikkerhedsforhold",
+          "page": 20,
+          "evidence": "ivfører underrettet om at være særligt opmærksom, evt. med ordre om nedsat hastighed (Driftsinstruks 5). - På strækning 1 (SR 1975): Skærpet udkig, lokomotivfører underrettet om årsag, ordre om nedsat hastighed, dog max. 60 km/t. Da der ikke"
+        },
+        {
+          "surface": "1",
+          "char_start": 18395,
+          "char_end": 18396,
+          "heading": "4 Analyse",
+          "page": 22,
+          "evidence": "rens overcentermekanisme, der var mindre end de, i dørproducentens installations og vedligeholdelsesvejledning angivne, 1,75 grader (+/- 0,5), og at indstigningsdørene ikke slog an mod dørrammens faste anslagspunkter (Hard points). Vinklen v"
+        },
+        {
+          "surface": "1",
+          "char_start": 18523,
+          "char_end": 18524,
+          "heading": "4 Analyse",
+          "page": 22,
+          "evidence": "der (+/- 0,5), og at indstigningsdørene ikke slog an mod dørrammens faste anslagspunkter (Hard points). Vinklen var ca. 1,00 grad, og uden kontakten med Hard points, kunne døren trykkes længere ind i døråbningen, hvor ved låsekraften i dørcy"
+        }
+      ]
+    },
+    {
+      "name": "Østerport",
+      "surfaces": [
+        "Østerport",
+        "Østerport Station"
+      ],
+      "category": "station",
+      "relation": "route_point",
+      "relation_detail": "departure station",
+      "confidence": 1.0,
+      "mentions": [
+        {
+          "surface": "Østerport",
+          "char_start": 1270,
+          "char_end": 1279,
+          "heading": "1 Resumé",
+          "page": 4,
+          "evidence": "08 d. 11-11-2024 og d. 13-11-2024. ## 1 Resumé D. 30-10-2024 sprang en indstigningsdør op to gange under kørsel mellem Østerport Station og Odense. Ingen personer kom til skade ved hændelserne. Efter den anden hændelse kørte togsættet med nedsat ha"
+        },
+        {
+          "surface": "Østerport Station",
+          "char_start": 1270,
+          "char_end": 1287,
+          "heading": "1 Resumé",
+          "page": 4,
+          "evidence": "08 d. 11-11-2024 og d. 13-11-2024. ## 1 Resumé D. 30-10-2024 sprang en indstigningsdør op to gange under kørsel mellem Østerport Station og Odense. Ingen personer kom til skade ved hændelserne. Efter den anden hændelse kørte togsættet med nedsat hastighed"
+        },
+        {
+          "surface": "Østerport",
+          "char_start": 2151,
+          "char_end": 2160,
+          "heading": "Beskrivelse af hændelsen",
+          "page": 4,
+          "evidence": "ger. Havarikommissionen har givet en anbefaling. ## Beskrivelse af hændelsen D. 30-10-2024 afgik ER 2008 kl. 08:18 fra Østerport Station som tog 70831. Kort før ankomst til Køge Nord Station, og med en hastighed på 170 kilometer i timen (km/t), spr"
+        },
+        {
+          "surface": "Østerport Station",
+          "char_start": 2151,
+          "char_end": 2168,
+          "heading": "Beskrivelse af hændelsen",
+          "page": 4,
+          "evidence": "ger. Havarikommissionen har givet en anbefaling. ## Beskrivelse af hændelsen D. 30-10-2024 afgik ER 2008 kl. 08:18 fra Østerport Station som tog 70831. Kort før ankomst til Køge Nord Station, og med en hastighed på 170 kilometer i timen (km/t), sprang en i"
+        },
+        {
+          "surface": "Østerport",
+          "char_start": 4057,
+          "char_end": 4066,
+          "heading": "Togbetjent (Tb)",
+          "page": 6,
+          "evidence": "på personer, materiel eller infrastruktur. ## Togbetjent (Tb) Tb kørte med tog 70831 mod Esbjerg fra udgangsstationen Østerport. Herfra var begge døre i mellemvogn FR 2308 aflåste, og der var gule skilte på dørene i begge sider som angav, at døren"
+        }
+      ]
+    },
+    {
+      "name": "Københavns Hovedbanegård",
+      "surfaces": [
+        "Københavns Hovedbanegård"
+      ],
+      "category": "passenger terminal",
+      "relation": "route_point",
+      "relation_detail": "scheduled stop",
+      "confidence": 1.0,
+      "mentions": [
+        {
+          "surface": "Københavns Hovedbanegård",
+          "char_start": 4261,
+          "char_end": 4285,
+          "heading": "Togbetjent (Tb)",
+          "page": 6,
+          "evidence": "e på dørene i begge sider som angav, at dørene var aflåste. Tb fik ikke information om, hvorfor dørene var aflåste. Fra Københavns Hovedbanegård skulle Tb billettere i det forreste af togets to togsæt, ER 2008. På et tidspunkt efter København Syd Station bemærkede"
+        },
+        {
+          "surface": "Københavns Hovedbanegård",
+          "char_start": 6731,
+          "char_end": 6755,
+          "heading": "Lokomotivførerelev (Lkf-E)",
+          "page": 7,
+          "evidence": "taget ud af drift. ## Lokomotivførerelev (Lkf-E) Lkf-E overtog sammen med Lokomotivførerkørelærer (Lkf-K) tog 70831 på Københavns Hovedbanegård og kørte herfra mod Esbjerg. Da toget nærmede sig Køge Nord Station registrerede Lkf-E, at der kom en fejlmeddelelse i"
+        }
+      ]
+    },
+    {
+      "name": "København Syd",
+      "surfaces": [
+        "København Syd",
+        "København Syd Station"
+      ],
+      "category": "station",
+      "relation": "route_point",
+      "relation_detail": "passed station",
+      "confidence": 1.0,
+      "mentions": [
+        {
+          "surface": "København Syd",
+          "char_start": 4374,
+          "char_end": 4387,
+          "heading": "Togbetjent (Tb)",
+          "page": 6,
+          "evidence": "e. Fra Københavns Hovedbanegård skulle Tb billettere i det forreste af togets to togsæt, ER 2008. På et tidspunkt efter København Syd Station bemærkede Tb, at toget bremsede kraftigt, og at der blev tyfoneret. Tb var klar over, at dette betød fare og sk"
+        },
+        {
+          "surface": "København Syd Station",
+          "char_start": 4374,
+          "char_end": 4395,
+          "heading": "Togbetjent (Tb)",
+          "page": 6,
+          "evidence": "e. Fra Københavns Hovedbanegård skulle Tb billettere i det forreste af togets to togsæt, ER 2008. På et tidspunkt efter København Syd Station bemærkede Tb, at toget bremsede kraftigt, og at der blev tyfoneret. Tb var klar over, at dette betød fare og skyndte si"
+        }
+      ]
+    },
+    {
+      "name": "Køge Nord",
+      "surfaces": [
+        "Køge Nord",
+        "Køge Nord Station"
+      ],
+      "category": "station",
+      "relation": "route_point",
+      "relation_detail": "scheduled stop",
+      "confidence": 1.0,
+      "mentions": [
+        {
+          "surface": "Køge Nord",
+          "char_start": 701,
+          "char_end": 710,
+          "heading": "Underretning",
+          "page": 3,
+          "evidence": "æret en hændelse med Intercitytog 70831, litra ER 2008. En aflåst indstigningsdør var sprunget helt op under kørsel fra Køge Nord mod Ringsted, imens der sad en passager i vestibulen. Ingen personer var kommet til skade. Togets personale fik aflåst"
+        },
+        {
+          "surface": "Køge Nord",
+          "char_start": 2205,
+          "char_end": 2214,
+          "heading": "Beskrivelse af hændelsen",
+          "page": 4,
+          "evidence": "eskrivelse af hændelsen D. 30-10-2024 afgik ER 2008 kl. 08:18 fra Østerport Station som tog 70831. Kort før ankomst til Køge Nord Station, og med en hastighed på 170 kilometer i timen (km/t), sprang en indstigningsdør op (se ). Lokomotivføreren (Lkf"
+        },
+        {
+          "surface": "Køge Nord Station",
+          "char_start": 2205,
+          "char_end": 2222,
+          "heading": "Beskrivelse af hændelsen",
+          "page": 4,
+          "evidence": "eskrivelse af hændelsen D. 30-10-2024 afgik ER 2008 kl. 08:18 fra Østerport Station som tog 70831. Kort før ankomst til Køge Nord Station, og med en hastighed på 170 kilometer i timen (km/t), sprang en indstigningsdør op (se ). Lokomotivføreren (Lkf) fik en"
+        },
+        {
+          "surface": "Køge Nord",
+          "char_start": 5600,
+          "char_end": 5609,
+          "heading": "Togbetjent (Tb)",
+          "page": 6,
+          "evidence": ". Der blev nu givet besked til togets Lkf om, at døren var lukket og at kørslen kunne genoptages. Da toget standsede på Køge Nord Station, gik P-Lkf-K ud og kontrollerede om indstigningstrinnet under den aflåste dør var klappet ind. Det var det, og"
+        },
+        {
+          "surface": "Køge Nord Station",
+          "char_start": 5600,
+          "char_end": 5617,
+          "heading": "Togbetjent (Tb)",
+          "page": 6,
+          "evidence": ". Der blev nu givet besked til togets Lkf om, at døren var lukket og at kørslen kunne genoptages. Da toget standsede på Køge Nord Station, gik P-Lkf-K ud og kontrollerede om indstigningstrinnet under den aflåste dør var klappet ind. Det var det, og kørslen"
+        },
+        {
+          "surface": "Køge Nord",
+          "char_start": 6806,
+          "char_end": 6815,
+          "heading": "Lokomotivførerelev (Lkf-E)",
+          "page": 7,
+          "evidence": "Lokomotivførerkørelærer (Lkf-K) tog 70831 på Københavns Hovedbanegård og kørte herfra mod Esbjerg. Da toget nærmede sig Køge Nord Station registrerede Lkf-E, at der kom en fejlmeddelelse i TC-skærmen [meldedisplay] om en åben indstigningsdør. Fejlen"
+        },
+        {
+          "surface": "Køge Nord Station",
+          "char_start": 6806,
+          "char_end": 6823,
+          "heading": "Lokomotivførerelev (Lkf-E)",
+          "page": 7,
+          "evidence": "Lokomotivførerkørelærer (Lkf-K) tog 70831 på Københavns Hovedbanegård og kørte herfra mod Esbjerg. Da toget nærmede sig Køge Nord Station registrerede Lkf-E, at der kom en fejlmeddelelse i TC-skærmen [meldedisplay] om en åben indstigningsdør. Fejlen blev fu"
+        },
+        {
+          "surface": "Køge Nord",
+          "char_start": 7962,
+          "char_end": 7971,
+          "heading": "Pasrejsende lokomotivførerkørelærer",
+          "page": 8,
+          "evidence": "srejsende lokomotivførerkørelærer P-Lkf-K sad i bagerste førerrum på tog 70831og bemærkede, at toget standsede kort før Køge Nord Station. Via togets intercom hørte P-Lkf-K, at standsningen skyldtes en melding om en åben dør i forreste togsæt. P-Lkf"
+        },
+        {
+          "surface": "Køge Nord Station",
+          "char_start": 7962,
+          "char_end": 7979,
+          "heading": "Pasrejsende lokomotivførerkørelærer",
+          "page": 8,
+          "evidence": "srejsende lokomotivførerkørelærer P-Lkf-K sad i bagerste førerrum på tog 70831og bemærkede, at toget standsede kort før Køge Nord Station. Via togets intercom hørte P-Lkf-K, at standsningen skyldtes en melding om en åben dør i forreste togsæt. P-Lkf-K gik h"
+        }
+      ]
+    },
+    {
+      "name": "Ringsted",
+      "surfaces": [
+        "Ringsted"
+      ],
+      "category": "station",
+      "relation": "route_point",
+      "relation_detail": "route point",
+      "confidence": 1.0,
+      "mentions": [
+        {
+          "surface": "Ringsted",
+          "char_start": 715,
+          "char_end": 723,
+          "heading": "Underretning",
+          "page": 3,
+          "evidence": "se med Intercitytog 70831, litra ER 2008. En aflåst indstigningsdør var sprunget helt op under kørsel fra Køge Nord mod Ringsted, imens der sad en passager i vestibulen. Ingen personer var kommet til skade. Togets personale fik aflåst døren igen og"
+        },
+        {
+          "surface": "Ringsted",
+          "char_start": 5806,
+          "char_end": 5814,
+          "heading": "Togbetjent (Tb)",
+          "page": 6,
+          "evidence": "låste dør var klappet ind. Det var det, og kørslen kunne fortsætte mod Esbjerg. P-Lkf-K blev stående ved døren frem til Ringsted, for at holde øje med om den skulle springe op igen. Kørslen fortsatte uden yderligere begivenheder fra døren frem til"
+        }
+      ]
+    },
+    {
+      "name": "Odense",
+      "surfaces": [
+        "Odense"
+      ],
+      "category": "station",
+      "relation": "route_point",
+      "relation_detail": "station where train was taken out of service",
+      "confidence": 1.0,
+      "mentions": [
+        {
+          "surface": "Odense",
+          "char_start": 1291,
+          "char_end": 1297,
+          "heading": "1 Resumé",
+          "page": 4,
+          "evidence": ". 13-11-2024. ## 1 Resumé D. 30-10-2024 sprang en indstigningsdør op to gange under kørsel mellem Østerport Station og Odense. Ingen personer kom til skade ved hændelserne. Efter den anden hændelse kørte togsættet med nedsat hastighed til Odense"
+        },
+        {
+          "surface": "Odense",
+          "char_start": 1411,
+          "char_end": 1417,
+          "heading": "1 Resumé",
+          "page": 4,
+          "evidence": "Odense. Ingen personer kom til skade ved hændelserne. Efter den anden hændelse kørte togsættet med nedsat hastighed til Odense, hvor det blev taget ud af drift. Døren havde været fejlramt og gennemgået reparation i dagene op til hændelserne. På h"
+        },
+        {
+          "surface": "Odense",
+          "char_start": 6583,
+          "char_end": 6589,
+          "heading": "Togbetjent (Tb)",
+          "page": 7,
+          "evidence": "-Lkf-K lukkede døren igen, på samme måde som tidligere. Denne gang blev P-Lkf-K stående og holdt øje med døren frem til Odense, hvor togsættet blev taget ud af drift. ## Lokomotivførerelev (Lkf-E) Lkf-E overtog sammen med Lokomotivførerkørelærer"
+        },
+        {
+          "surface": "Odense",
+          "char_start": 7615,
+          "char_end": 7621,
+          "heading": "Lokomotivførerelev (Lkf-E)",
+          "page": 7,
+          "evidence": "re kørsel blev det aftalt at holde hastigheden under 120 km/t, og at der skulle være personale ved døren hele vejen til Odense, hvor togsættet ville blive taget ud af drift. Lkf-E mente ikke, at hændelserne skete ifm. passage af modkørende tog. L"
+        },
+        {
+          "surface": "Odense",
+          "char_start": 8986,
+          "char_end": 8992,
+          "heading": "Pasrejsende lokomotivførerkørelærer",
+          "page": 8,
+          "evidence": "blev flyttet til andre vogne, og P-Lkf-K blev ved døren for at holde øje med den og evt. passagerer resten af vejen til Odense, hvor togsættet blev sat ud. ## Ansvarsfordeling DSB havde på ulykkestidspunktet et gyldigt EU-sikkerhedscertifikat, s"
+        }
+      ]
+    },
+    {
+      "name": "Esbjerg",
+      "surfaces": [
+        "Esbjerg"
+      ],
+      "category": "station",
+      "relation": "route_point",
+      "relation_detail": "destination station",
+      "confidence": 1.0,
+      "mentions": [
+        {
+          "surface": "Esbjerg",
+          "char_start": 4028,
+          "char_end": 4035,
+          "heading": "Togbetjent (Tb)",
+          "page": 6,
+          "evidence": "ndelsen medførte ingen skader på personer, materiel eller infrastruktur. ## Togbetjent (Tb) Tb kørte med tog 70831 mod Esbjerg fra udgangsstationen Østerport. Herfra var begge døre i mellemvogn FR 2308 aflåste, og der var gule skilte på dørene i"
+        },
+        {
+          "surface": "Esbjerg",
+          "char_start": 5757,
+          "char_end": 5764,
+          "heading": "Togbetjent (Tb)",
+          "page": 6,
+          "evidence": "kontrollerede om indstigningstrinnet under den aflåste dør var klappet ind. Det var det, og kørslen kunne fortsætte mod Esbjerg. P-Lkf-K blev stående ved døren frem til Ringsted, for at holde øje med om den skulle springe op igen. Kørslen fortsatt"
+        },
+        {
+          "surface": "Esbjerg",
+          "char_start": 6776,
+          "char_end": 6783,
+          "heading": "Lokomotivførerelev (Lkf-E)",
+          "page": 7,
+          "evidence": "f-E) Lkf-E overtog sammen med Lokomotivførerkørelærer (Lkf-K) tog 70831 på Københavns Hovedbanegård og kørte herfra mod Esbjerg. Da toget nærmede sig Køge Nord Station registrerede Lkf-E, at der kom en fejlmeddelelse i TC-skærmen [meldedisplay] om"
+        }
+      ]
+    }
+  ]
+}

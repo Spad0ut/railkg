@@ -1,0 +1,94 @@
+{
+  "doc_id": "HU-10336",
+  "model_version": "gemini-3.7-flash",
+  "entities": [
+    {
+      "name": "Komárom-Rendező",
+      "surfaces": [
+        "Komárom-Rendező"
+      ],
+      "category": "shunting yard",
+      "relation": "site",
+      "relation_detail": "derailment site",
+      "confidence": 1.0,
+      "mentions": [
+        {
+          "surface": "Komárom-Rendező",
+          "char_start": 82,
+          "char_end": 97,
+          "heading": "FINAL REPORT (EXTRACTION)",
+          "page": 1,
+          "evidence": "## FINAL REPORT (EXTRACTION) 2022-1289-5 (HU-10336) Railway accident / Derailment Komárom-Rendező, 19 th November 2022 ## Basic principles of the safety investigation The purpose of the safety investigation fulfilled"
+        },
+        {
+          "surface": "Komárom-Rendező",
+          "char_start": 3214,
+          "char_end": 3229,
+          "heading": "1. SUMMARY",
+          "page": 3,
+          "evidence": "locomotive driver, did not notice any anomaly there until after the train had moved on, so the train was pulled over at Komárom-Rendező, but on entering the station the defective wagon derailed between switches 52-56 and then backed onto the track. The ex"
+        }
+      ]
+    },
+    {
+      "name": "switches 52-56",
+      "surfaces": [
+        "switches 52-56"
+      ],
+      "category": "switch",
+      "relation": "site",
+      "relation_detail": "derailment location",
+      "confidence": 0.95,
+      "mentions": [
+        {
+          "surface": "switches 52-56",
+          "char_start": 3296,
+          "char_end": 3310,
+          "heading": "1. SUMMARY",
+          "page": 3,
+          "evidence": "d on, so the train was pulled over at Komárom-Rendező, but on entering the station the defective wagon derailed between switches 52-56 and then backed onto the track. The exact location, time and cause of the rim separation could not be determined during"
+        }
+      ]
+    },
+    {
+      "name": "Hegyeshalom",
+      "surfaces": [
+        "Hegyeshalom"
+      ],
+      "category": "station",
+      "relation": "route_point",
+      "relation_detail": "departure station",
+      "confidence": 1.0,
+      "mentions": [
+        {
+          "surface": "Hegyeshalom",
+          "char_start": 2846,
+          "char_end": 2857,
+          "heading": "1. SUMMARY",
+          "page": 3,
+          "evidence": "0:34 a.m., the rim slipped off from one of the wheels of the eleventh wagon of the freight train № 92759 departing from Hegyeshalom. While the train was passing through Ács station, the traffic manager noticed that the wagon had an anomaly, which"
+        }
+      ]
+    },
+    {
+      "name": "Ács",
+      "surfaces": [
+        "Ács"
+      ],
+      "category": "station",
+      "relation": "route_point",
+      "relation_detail": "station passed by train",
+      "confidence": 1.0,
+      "mentions": [
+        {
+          "surface": "Ács",
+          "char_start": 2895,
+          "char_end": 2898,
+          "heading": "1. SUMMARY",
+          "page": 3,
+          "evidence": "eels of the eleventh wagon of the freight train № 92759 departing from Hegyeshalom. While the train was passing through Ács station, the traffic manager noticed that the wagon had an anomaly, which he could not identify, and therefo"
+        }
+      ]
+    }
+  ]
+}

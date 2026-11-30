@@ -1,0 +1,890 @@
+{
+  "doc_id": "BE-5181",
+  "model_version": "gemini-3.7-flash",
+  "entities": [
+    {
+      "name": "Binche",
+      "surfaces": [
+        "Binche",
+        "gare de Binche"
+      ],
+      "category": "station",
+      "relation": "site",
+      "relation_detail": "collision station",
+      "confidence": 1.0,
+      "mentions": [
+        {
+          "surface": "gare de Binche",
+          "char_start": 1954,
+          "char_end": 1968,
+          "heading": "2.1. LOCALISATION",
+          "page": 5,
+          "evidence": "enté au SSICF et est actuellement en cours de réalisation. ## 2.1. LOCALISATION Les deux trains impliqués entraient en gare de Binche, en provenant de la gare de La LouvièreSud via la ligne 108. Cette ligne débute à la bifurcation de Mariemont et se ter"
+        },
+        {
+          "surface": "Binche",
+          "char_start": 1962,
+          "char_end": 1968,
+          "heading": "2.1. LOCALISATION",
+          "page": 5,
+          "evidence": "SSICF et est actuellement en cours de réalisation. ## 2.1. LOCALISATION Les deux trains impliqués entraient en gare de Binche, en provenant de la gare de La LouvièreSud via la ligne 108. Cette ligne débute à la bifurcation de Mariemont et se ter"
+        },
+        {
+          "surface": "gare de Binche",
+          "char_start": 2110,
+          "char_end": 2124,
+          "heading": "2.1. LOCALISATION",
+          "page": 5,
+          "evidence": "are de La LouvièreSud via la ligne 108. Cette ligne débute à la bifurcation de Mariemont et se termine en cul-de-sac en gare de Binche. (Sources : Infrabel et Google) ## 2.2. DÉROULEMENT DE L'ÉVÉNEMENT Le train E3440 entre en gare de Binche en voie I à"
+        },
+        {
+          "surface": "Binche",
+          "char_start": 2118,
+          "char_end": 2124,
+          "heading": "2.1. LOCALISATION",
+          "page": 5,
+          "evidence": "a LouvièreSud via la ligne 108. Cette ligne débute à la bifurcation de Mariemont et se termine en cul-de-sac en gare de Binche. (Sources : Infrabel et Google) ## 2.2. DÉROULEMENT DE L'ÉVÉNEMENT Le train E3440 entre en gare de Binche en voie I à"
+        },
+        {
+          "surface": "gare de Binche",
+          "char_start": 2217,
+          "char_end": 2231,
+          "heading": "2.2. DÉROULEMENT DE L'ÉVÉNEMENT",
+          "page": 6,
+          "evidence": "ul-de-sac en gare de Binche. (Sources : Infrabel et Google) ## 2.2. DÉROULEMENT DE L'ÉVÉNEMENT Le train E3440 entre en gare de Binche en voie I à 20:42; à 20:43, il libère un circuit de voie (CV 02U), ce qui permet une libération partielle de l'itinérai"
+        },
+        {
+          "surface": "Binche",
+          "char_start": 2225,
+          "char_end": 2231,
+          "heading": "2.2. DÉROULEMENT DE L'ÉVÉNEMENT",
+          "page": 6,
+          "evidence": "c en gare de Binche. (Sources : Infrabel et Google) ## 2.2. DÉROULEMENT DE L'ÉVÉNEMENT Le train E3440 entre en gare de Binche en voie I à 20:42; à 20:43, il libère un circuit de voie (CV 02U), ce qui permet une libération partielle de l'itinérai"
+        },
+        {
+          "surface": "Binche",
+          "char_start": 3523,
+          "char_end": 3529,
+          "heading": "2.5.2. TRAIN ME3421",
+          "page": 7,
+          "evidence": "voiture du train E3440 ## 2.5.2. TRAIN ME3421 Le train ME3421 est un train qui circule à vide de La Louvière Sud vers Binche pour assurer le E3421 (Binche → Turnhout). Composition du train : - Automotrices 748 + 829 ## 2.7.2. PERSONNEL DU GES"
+        },
+        {
+          "surface": "Binche",
+          "char_start": 3553,
+          "char_end": 3559,
+          "heading": "2.5.2. TRAIN ME3421",
+          "page": 7,
+          "evidence": "5.2. TRAIN ME3421 Le train ME3421 est un train qui circule à vide de La Louvière Sud vers Binche pour assurer le E3421 (Binche → Turnhout). Composition du train : - Automotrices 748 + 829 ## 2.7.2. PERSONNEL DU GESTIONNAIRE DE L'INFRASTRUCTURE"
+        },
+        {
+          "surface": "gare de Binche",
+          "char_start": 4083,
+          "char_end": 4097,
+          "heading": "3.2.1. TRAIN E3440 : ENTRÉE EN GARE DE BINCHE",
+          "page": 9,
+          "evidence": "signalisation et la réglementation. ## 3.2.1. TRAIN E3440 : ENTRÉE EN GARE DE BINCHE A 20:43, le train E3440, entré en gare de Binche, se trouve à l'arrêt en voie I (voie 801): - la tête du train se trouve au pied du signal DC-U.11, fermé - la queue d"
+        },
+        {
+          "surface": "Binche",
+          "char_start": 4091,
+          "char_end": 4097,
+          "heading": "3.2.1. TRAIN E3440 : ENTRÉE EN GARE DE BINCHE",
+          "page": 9,
+          "evidence": "ation et la réglementation. ## 3.2.1. TRAIN E3440 : ENTRÉE EN GARE DE BINCHE A 20:43, le train E3440, entré en gare de Binche, se trouve à l'arrêt en voie I (voie 801): - la tête du train se trouve au pied du signal DC-U.11, fermé - la queue d"
+        },
+        {
+          "surface": "gare de Binche",
+          "char_start": 4485,
+          "char_end": 4499,
+          "heading": "3.2.2. TRAIN ME3421 : LEVAL → BINCHE",
+          "page": 9,
+          "evidence": "CV 02U ayant été libéré, l'itinéraire du train ME3421 peut être tracé jusqu'au signal EC-U.11 de la voie II (802) de la gare de Binche. Sur l'écran EBP, le numéro du train s'inscrit en bleu sur la voie de destination. ## 3.2.3. ENTRÉE DU TRAIN ME3421 EN"
+        },
+        {
+          "surface": "Binche",
+          "char_start": 4493,
+          "char_end": 4499,
+          "heading": "3.2.2. TRAIN ME3421 : LEVAL → BINCHE",
+          "page": 9,
+          "evidence": "yant été libéré, l'itinéraire du train ME3421 peut être tracé jusqu'au signal EC-U.11 de la voie II (802) de la gare de Binche. Sur l'écran EBP, le numéro du train s'inscrit en bleu sur la voie de destination. ## 3.2.3. ENTRÉE DU TRAIN ME3421 EN"
+        },
+        {
+          "surface": "gare de Binche",
+          "char_start": 5220,
+          "char_end": 5234,
+          "heading": "3.2.5. ENTRÉE DU TRAIN E3440 VERS LE CUL-DE-SAC 804",
+          "page": 11,
+          "evidence": "VERS LE CUL-DE-SAC 804 Du fait de sa longueur, le train E3440 : - ne peut être reçu entièrement sur la voie 801 de la gare de Binche, et - ne libère pas entièrement son itinéraire (il doit pour cela libérer le CV et la pédale associés au signal DU.11)"
+        },
+        {
+          "surface": "Binche",
+          "char_start": 5228,
+          "char_end": 5234,
+          "heading": "3.2.5. ENTRÉE DU TRAIN E3440 VERS LE CUL-DE-SAC 804",
+          "page": 11,
+          "evidence": "CUL-DE-SAC 804 Du fait de sa longueur, le train E3440 : - ne peut être reçu entièrement sur la voie 801 de la gare de Binche, et - ne libère pas entièrement son itinéraire (il doit pour cela libérer le CV et la pédale associés au signal DU.11)"
+        },
+        {
+          "surface": "gare de Binche",
+          "char_start": 6289,
+          "char_end": 6303,
+          "heading": "20:43",
+          "page": 12,
+          "evidence": "lage 03U: l'aiguillage est positionné à gauche vers la voie II (802). C'est lors du passage des installations de la gare de Binche en EBP/PLP en 2011 (auparavant PLP commandé par TCO vidéo) que le transit souple 1 a été instauré. ## 3.3.2. POSITION"
+        },
+        {
+          "surface": "Binche",
+          "char_start": 6297,
+          "char_end": 6303,
+          "heading": "20:43",
+          "page": 12,
+          "evidence": "U: l'aiguillage est positionné à gauche vers la voie II (802). C'est lors du passage des installations de la gare de Binche en EBP/PLP en 2011 (auparavant PLP commandé par TCO vidéo) que le transit souple 1 a été instauré. ## 3.3.2. POSITION"
+        },
+        {
+          "surface": "gare de Binche",
+          "char_start": 6996,
+          "char_end": 7010,
+          "heading": "3.3.3. CONFLIT",
+          "page": 12,
+          "evidence": "3.3.3. CONFLIT Le jour de la collision, le train ME3421 aborde l'aiguillage 03U alors que le train E3440, stationné en gare de Binche, se trouve encore en amont de l'endroit 2 où l'entrevoie à hauteur de cet aiguillage est suffisante mais bien en aval"
+        },
+        {
+          "surface": "Binche",
+          "char_start": 7004,
+          "char_end": 7010,
+          "heading": "3.3.3. CONFLIT",
+          "page": 12,
+          "evidence": "CONFLIT Le jour de la collision, le train ME3421 aborde l'aiguillage 03U alors que le train E3440, stationné en gare de Binche, se trouve encore en amont de l'endroit 2 où l'entrevoie à hauteur de cet aiguillage est suffisante mais bien en aval"
+        },
+        {
+          "surface": "gare de Binche",
+          "char_start": 8153,
+          "char_end": 8167,
+          "heading": "4.1. ANALYSE DU PARAMÉTRAGE EBP",
+          "page": 13,
+          "evidence": "généralement peinte en blanc). ## 4.1. ANALYSE DU PARAMÉTRAGE EBP En 2002, une des deux voies de la ligne 108 entre la gare de Binche et Leval a été démantelée. A cette occasion, l'appareil de voie (aiguillage) AS 03 U a été posé. Depuis, la situation d"
+        },
+        {
+          "surface": "Binche",
+          "char_start": 8161,
+          "char_end": 8167,
+          "heading": "4.1. ANALYSE DU PARAMÉTRAGE EBP",
+          "page": 13,
+          "evidence": "ment peinte en blanc). ## 4.1. ANALYSE DU PARAMÉTRAGE EBP En 2002, une des deux voies de la ligne 108 entre la gare de Binche et Leval a été démantelée. A cette occasion, l'appareil de voie (aiguillage) AS 03 U a été posé. Depuis, la situation d"
+        },
+        {
+          "surface": "Binche",
+          "char_start": 8366,
+          "char_end": 8372,
+          "heading": "4.1. ANALYSE DU PARAMÉTRAGE EBP",
+          "page": 13,
+          "evidence": "S 03 U a été posé. Depuis, la situation de cet aiguillage sur le terrain n'a plus évolué. En 2011, les installations de Binche passent en EBP/PLP et un paramétrage doit être effectué. Selon les procédures en vigueur à l'époque, bien qu'il est pré"
+        },
+        {
+          "surface": "gare de Binche",
+          "char_start": 9913,
+          "char_end": 9927,
+          "heading": "4.1. ANALYSE DU PARAMÉTRAGE EBP",
+          "page": 13,
+          "evidence": "premier train. Cependant, au vu des longueurs respectives du premier train et de la longueur utile de la voie 801 de la gare de Binche, l'arrière de ce train stationné se trouve dans le gabarit de l'autre voie, parcourue par le second train entrant en vo"
+        },
+        {
+          "surface": "Binche",
+          "char_start": 9921,
+          "char_end": 9927,
+          "heading": "4.1. ANALYSE DU PARAMÉTRAGE EBP",
+          "page": 13,
+          "evidence": "train. Cependant, au vu des longueurs respectives du premier train et de la longueur utile de la voie 801 de la gare de Binche, l'arrière de ce train stationné se trouve dans le gabarit de l'autre voie, parcourue par le second train entrant en vo"
+        },
+        {
+          "surface": "gare de Binche",
+          "char_start": 11691,
+          "char_end": 11705,
+          "heading": "4.2. ANALYSE DES PROCÉDURES",
+          "page": 14,
+          "evidence": "rains sortant des voies I et III) n'est pas nécessaire. ## 4.2. ANALYSE DES PROCÉDURES Le paramétrage en EBP/PLP de la gare de Binche a été effectué selon l'expérience de l'époque, sans que des procédures écrites formalisées ne soient prévues et suivies"
+        },
+        {
+          "surface": "Binche",
+          "char_start": 11699,
+          "char_end": 11705,
+          "heading": "4.2. ANALYSE DES PROCÉDURES",
+          "page": 14,
+          "evidence": "rtant des voies I et III) n'est pas nécessaire. ## 4.2. ANALYSE DES PROCÉDURES Le paramétrage en EBP/PLP de la gare de Binche a été effectué selon l'expérience de l'époque, sans que des procédures écrites formalisées ne soient prévues et suivies"
+        },
+        {
+          "surface": "Binche",
+          "char_start": 12404,
+          "char_end": 12410,
+          "heading": "4.2. ANALYSE DES PROCÉDURES",
+          "page": 14,
+          "evidence": "à l'appréciation des risques. La Notice 22 a été publiée en septembre 2011, soit après le passage des installations de Binche en EBP/PLP. Elle est basée sur l'expérience acquise par le gestionnaire d'infrastructure. La Notice 22 est une \"checkli"
+        },
+        {
+          "surface": "Binche",
+          "char_start": 13120,
+          "char_end": 13126,
+          "heading": "4.2. ANALYSE DES PROCÉDURES",
+          "page": 14,
+          "evidence": "t le terrain ; - Essais à l'aide d'un train test : ils sont réalisés pour une ultime vérification. Appliqués au cas de Binche, les tests prévus dans la Notice 22 amènent cependant au constat suivant : l'essai à l'aide d'un train-test ne permet p"
+        }
+      ]
+    },
+    {
+      "name": "108",
+      "surfaces": [
+        "ligne 108",
+        "108"
+      ],
+      "category": "line",
+      "relation": "site",
+      "relation_detail": "line of occurrence",
+      "confidence": 1.0,
+      "mentions": [
+        {
+          "surface": "ligne 108",
+          "char_start": 2019,
+          "char_end": 2028,
+          "heading": "2.1. LOCALISATION",
+          "page": 5,
+          "evidence": "1. LOCALISATION Les deux trains impliqués entraient en gare de Binche, en provenant de la gare de La LouvièreSud via la ligne 108. Cette ligne débute à la bifurcation de Mariemont et se termine en cul-de-sac en gare de Binche. (Sources : Infrabel et"
+        },
+        {
+          "surface": "108",
+          "char_start": 2025,
+          "char_end": 2028,
+          "heading": "2.1. LOCALISATION",
+          "page": 5,
+          "evidence": "ALISATION Les deux trains impliqués entraient en gare de Binche, en provenant de la gare de La LouvièreSud via la ligne 108. Cette ligne débute à la bifurcation de Mariemont et se termine en cul-de-sac en gare de Binche. (Sources : Infrabel et"
+        },
+        {
+          "surface": "ligne 108",
+          "char_start": 8134,
+          "char_end": 8143,
+          "heading": "4.1. ANALYSE DU PARAMÉTRAGE EBP",
+          "page": 13,
+          "evidence": "bois ou en béton, généralement peinte en blanc). ## 4.1. ANALYSE DU PARAMÉTRAGE EBP En 2002, une des deux voies de la ligne 108 entre la gare de Binche et Leval a été démantelée. A cette occasion, l'appareil de voie (aiguillage) AS 03 U a été posé"
+        },
+        {
+          "surface": "108",
+          "char_start": 8140,
+          "char_end": 8143,
+          "heading": "4.1. ANALYSE DU PARAMÉTRAGE EBP",
+          "page": 13,
+          "evidence": "ou en béton, généralement peinte en blanc). ## 4.1. ANALYSE DU PARAMÉTRAGE EBP En 2002, une des deux voies de la ligne 108 entre la gare de Binche et Leval a été démantelée. A cette occasion, l'appareil de voie (aiguillage) AS 03 U a été posé"
+        }
+      ]
+    },
+    {
+      "name": "La Louvière Sud",
+      "surfaces": [
+        "La Louvière Sud",
+        "La LouvièreSud",
+        "gare de La LouvièreSud"
+      ],
+      "category": "station",
+      "relation": "route_point",
+      "relation_detail": "departure station of train ME3421",
+      "confidence": 1.0,
+      "mentions": [
+        {
+          "surface": "gare de La LouvièreSud",
+          "char_start": 1989,
+          "char_end": 2011,
+          "heading": "2.1. LOCALISATION",
+          "page": 5,
+          "evidence": "n cours de réalisation. ## 2.1. LOCALISATION Les deux trains impliqués entraient en gare de Binche, en provenant de la gare de La LouvièreSud via la ligne 108. Cette ligne débute à la bifurcation de Mariemont et se termine en cul-de-sac en gare de Binche. (Sour"
+        },
+        {
+          "surface": "La LouvièreSud",
+          "char_start": 1997,
+          "char_end": 2011,
+          "heading": "2.1. LOCALISATION",
+          "page": 5,
+          "evidence": "de réalisation. ## 2.1. LOCALISATION Les deux trains impliqués entraient en gare de Binche, en provenant de la gare de La LouvièreSud via la ligne 108. Cette ligne débute à la bifurcation de Mariemont et se termine en cul-de-sac en gare de Binche. (Sour"
+        },
+        {
+          "surface": "La Louvière Sud",
+          "char_start": 3502,
+          "char_end": 3517,
+          "heading": "2.5.2. TRAIN ME3421",
+          "page": 7,
+          "evidence": "gauche de la dernière voiture du train E3440 ## 2.5.2. TRAIN ME3421 Le train ME3421 est un train qui circule à vide de La Louvière Sud vers Binche pour assurer le E3421 (Binche → Turnhout). Composition du train : - Automotrices 748 + 829 ## 2.7.2. PERS"
+        }
+      ]
+    },
+    {
+      "name": "Leval",
+      "surfaces": [
+        "Leval"
+      ],
+      "category": "station",
+      "relation": "route_point",
+      "relation_detail": "point passed by train ME3421",
+      "confidence": 1.0,
+      "mentions": [
+        {
+          "surface": "Leval",
+          "char_start": 4355,
+          "char_end": 4360,
+          "heading": "3.2.2. TRAIN ME3421 : LEVAL → BINCHE",
+          "page": 9,
+          "evidence": "le joint isolé et a libéré le CV 02U ## 3.2.2. TRAIN ME3421 : LEVAL → BINCHE A 20:50, le train ME3421 est à hauteur de Leval. Le CV 02U ayant été libéré, l'itinéraire du train ME3421 peut être tracé jusqu'au signal EC-U.11 de la voie II (802) d"
+        },
+        {
+          "surface": "Leval",
+          "char_start": 8171,
+          "char_end": 8176,
+          "heading": "4.1. ANALYSE DU PARAMÉTRAGE EBP",
+          "page": 13,
+          "evidence": "e en blanc). ## 4.1. ANALYSE DU PARAMÉTRAGE EBP En 2002, une des deux voies de la ligne 108 entre la gare de Binche et Leval a été démantelée. A cette occasion, l'appareil de voie (aiguillage) AS 03 U a été posé. Depuis, la situation de cet aig"
+        }
+      ]
+    },
+    {
+      "name": "aiguillage AS 03 U",
+      "surfaces": [
+        "aiguillage 03U",
+        "03U",
+        "AS 03 U",
+        "aiguillage AS 03 U",
+        "appareil de voie (aiguillage) AS 03 U"
+      ],
+      "category": "switch",
+      "relation": "site",
+      "relation_detail": "switch fouled during collision",
+      "confidence": 1.0,
+      "mentions": [
+        {
+          "surface": "aiguillage 03U",
+          "char_start": 2809,
+          "char_end": 2823,
+          "heading": "2.2. DÉROULEMENT DE L'ÉVÉNEMENT",
+          "page": 6,
+          "evidence": "ec l'arrière gauche de la dernière voiture du train E3440 qui occupait toujours le gabarit de la voie II à hauteur de l'aiguillage 03U. ## 2.3. ENQUÊTE L'accident s'est produit le mercredi 13 janvier 2016 vers 20:53. Bien qu'il ne s'agisse pas d'un acci"
+        },
+        {
+          "surface": "03U",
+          "char_start": 2820,
+          "char_end": 2823,
+          "heading": "2.2. DÉROULEMENT DE L'ÉVÉNEMENT",
+          "page": 6,
+          "evidence": "e gauche de la dernière voiture du train E3440 qui occupait toujours le gabarit de la voie II à hauteur de l'aiguillage 03U. ## 2.3. ENQUÊTE L'accident s'est produit le mercredi 13 janvier 2016 vers 20:53. Bien qu'il ne s'agisse pas d'un acci"
+        },
+        {
+          "surface": "aiguillage 03U",
+          "char_start": 6078,
+          "char_end": 6092,
+          "heading": "20:43",
+          "page": 12,
+          "evidence": "sit souple 1 , lorsque le train E3440 libère le CV 02U vers 20:43, il est possible de tracer un itinéraire empruntant l'aiguillage 03U. Vers 20:50, l'itinéraire du train ME3421 est tracé, empruntant l'aiguillage 03U: l'aiguillage est positionné à"
+        },
+        {
+          "surface": "03U",
+          "char_start": 6089,
+          "char_end": 6092,
+          "heading": "20:43",
+          "page": 12,
+          "evidence": "1 , lorsque le train E3440 libère le CV 02U vers 20:43, il est possible de tracer un itinéraire empruntant l'aiguillage 03U. Vers 20:50, l'itinéraire du train ME3421 est tracé, empruntant l'aiguillage 03U: l'aiguillage est positionné à"
+        },
+        {
+          "surface": "aiguillage 03U",
+          "char_start": 6163,
+          "char_end": 6178,
+          "heading": "20:43",
+          "page": 12,
+          "evidence": "tracer un itinéraire empruntant l'aiguillage 03U. Vers 20:50, l'itinéraire du train ME3421 est tracé, empruntant l'aiguillage 03U: l'aiguillage est positionné à gauche vers la voie II (802). C'est lors du passage des installations de la gare de B"
+        },
+        {
+          "surface": "03U",
+          "char_start": 6175,
+          "char_end": 6178,
+          "heading": "20:43",
+          "page": 12,
+          "evidence": "tinéraire empruntant l'aiguillage 03U. Vers 20:50, l'itinéraire du train ME3421 est tracé, empruntant l'aiguillage 03U: l'aiguillage est positionné à gauche vers la voie II (802). C'est lors du passage des installations de la gare de B"
+        },
+        {
+          "surface": "aiguillage 03U",
+          "char_start": 6665,
+          "char_end": 6679,
+          "heading": "3.3.2. POSITION DU JOINT ISOLÉ",
+          "page": 12,
+          "evidence": "nforme aux exigences de sécurité : ce joint isolé se trouve en amont du point spécifique où l'entrevoie, à hauteur de l'aiguillage 03U, est suffisante. Il est donc possible qu'un véhicule ferroviaire se trouve à l'arrêt en aval du joint isolé mais en am"
+        },
+        {
+          "surface": "03U",
+          "char_start": 6676,
+          "char_end": 6679,
+          "heading": "3.3.2. POSITION DU JOINT ISOLÉ",
+          "page": 12,
+          "evidence": "exigences de sécurité : ce joint isolé se trouve en amont du point spécifique où l'entrevoie, à hauteur de l'aiguillage 03U, est suffisante. Il est donc possible qu'un véhicule ferroviaire se trouve à l'arrêt en aval du joint isolé mais en am"
+        },
+        {
+          "surface": "aiguillage 03U",
+          "char_start": 6942,
+          "char_end": 6956,
+          "heading": "3.3.3. CONFLIT",
+          "page": 12,
+          "evidence": "que, et donc dans le gabarit de la voie adjacente. ## 3.3.3. CONFLIT Le jour de la collision, le train ME3421 aborde l'aiguillage 03U alors que le train E3440, stationné en gare de Binche, se trouve encore en amont de l'endroit 2 où l'entrevoie à haut"
+        },
+        {
+          "surface": "03U",
+          "char_start": 6953,
+          "char_end": 6956,
+          "heading": "3.3.3. CONFLIT",
+          "page": 12,
+          "evidence": "c dans le gabarit de la voie adjacente. ## 3.3.3. CONFLIT Le jour de la collision, le train ME3421 aborde l'aiguillage 03U alors que le train E3440, stationné en gare de Binche, se trouve encore en amont de l'endroit 2 où l'entrevoie à haut"
+        },
+        {
+          "surface": "appareil de voie (aiguillage) AS 03 U",
+          "char_start": 8215,
+          "char_end": 8252,
+          "heading": "4.1. ANALYSE DU PARAMÉTRAGE EBP",
+          "page": 13,
+          "evidence": "EBP En 2002, une des deux voies de la ligne 108 entre la gare de Binche et Leval a été démantelée. A cette occasion, l'appareil de voie (aiguillage) AS 03 U a été posé. Depuis, la situation de cet aiguillage sur le terrain n'a plus évolué. En 2011, les installations de Binche"
+        },
+        {
+          "surface": "AS 03 U",
+          "char_start": 8245,
+          "char_end": 8252,
+          "heading": "4.1. ANALYSE DU PARAMÉTRAGE EBP",
+          "page": 13,
+          "evidence": "es de la ligne 108 entre la gare de Binche et Leval a été démantelée. A cette occasion, l'appareil de voie (aiguillage) AS 03 U a été posé. Depuis, la situation de cet aiguillage sur le terrain n'a plus évolué. En 2011, les installations de Binche"
+        },
+        {
+          "surface": "aiguillage 03U",
+          "char_start": 10463,
+          "char_end": 10477,
+          "heading": "4.1. ANALYSE DU PARAMÉTRAGE EBP",
+          "page": 13,
+          "evidence": "ignalisation. Les modifications réalisées dans le paramétrage de l'enclenchement consistent à empêcher la manœuvre de l'aiguillage 03U tant qu'un train entrant à la voie I ou à la voie III n'a pas libéré respectivement le CV DU ou le CV FU. Sur le plan,"
+        },
+        {
+          "surface": "03U",
+          "char_start": 10474,
+          "char_end": 10477,
+          "heading": "4.1. ANALYSE DU PARAMÉTRAGE EBP",
+          "page": 13,
+          "evidence": "n. Les modifications réalisées dans le paramétrage de l'enclenchement consistent à empêcher la manœuvre de l'aiguillage 03U tant qu'un train entrant à la voie I ou à la voie III n'a pas libéré respectivement le CV DU ou le CV FU. Sur le plan,"
+        },
+        {
+          "surface": "aiguillage 03U",
+          "char_start": 10863,
+          "char_end": 10877,
+          "heading": "4.1. ANALYSE DU PARAMÉTRAGE EBP",
+          "page": 13,
+          "evidence": "oies sont libérés mais que seul le dernier ne peut être parcouru. Lors de l'entrée en gare d'un train, le parcours de l'aiguillage 03U par un second train ne sera possible que lorsque le dernier essieu du premier train aura dépassé le joint isolé 21U et"
+        },
+        {
+          "surface": "03U",
+          "char_start": 10874,
+          "char_end": 10877,
+          "heading": "4.1. ANALYSE DU PARAMÉTRAGE EBP",
+          "page": 13,
+          "evidence": "ibérés mais que seul le dernier ne peut être parcouru. Lors de l'entrée en gare d'un train, le parcours de l'aiguillage 03U par un second train ne sera possible que lorsque le dernier essieu du premier train aura dépassé le joint isolé 21U et"
+        }
+      ]
+    },
+    {
+      "name": "voie 801",
+      "surfaces": [
+        "voie I",
+        "voie 801",
+        "voie I (voie 801)"
+      ],
+      "category": "track",
+      "relation": "site",
+      "relation_detail": "track occupied by train E3440",
+      "confidence": 1.0,
+      "mentions": [
+        {
+          "surface": "voie I",
+          "char_start": 2235,
+          "char_end": 2241,
+          "heading": "2.2. DÉROULEMENT DE L'ÉVÉNEMENT",
+          "page": 6,
+          "evidence": "de Binche. (Sources : Infrabel et Google) ## 2.2. DÉROULEMENT DE L'ÉVÉNEMENT Le train E3440 entre en gare de Binche en voie I à 20:42; à 20:43, il libère un circuit de voie (CV 02U), ce qui permet une libération partielle de l'itinéraire du trai"
+        },
+        {
+          "surface": "voie I",
+          "char_start": 4122,
+          "char_end": 4128,
+          "heading": "3.2.1. TRAIN E3440 : ENTRÉE EN GARE DE BINCHE",
+          "page": 9,
+          "evidence": "3.2.1. TRAIN E3440 : ENTRÉE EN GARE DE BINCHE A 20:43, le train E3440, entré en gare de Binche, se trouve à l'arrêt en voie I (voie 801): - la tête du train se trouve au pied du signal DC-U.11, fermé - la queue du train a dépassé le joint isol"
+        },
+        {
+          "surface": "voie I (voie 801)",
+          "char_start": 4122,
+          "char_end": 4139,
+          "heading": "3.2.1. TRAIN E3440 : ENTRÉE EN GARE DE BINCHE",
+          "page": 9,
+          "evidence": "3.2.1. TRAIN E3440 : ENTRÉE EN GARE DE BINCHE A 20:43, le train E3440, entré en gare de Binche, se trouve à l'arrêt en voie I (voie 801): - la tête du train se trouve au pied du signal DC-U.11, fermé - la queue du train a dépassé le joint isolé et a libé"
+        },
+        {
+          "surface": "voie 801",
+          "char_start": 4130,
+          "char_end": 4138,
+          "heading": "3.2.1. TRAIN E3440 : ENTRÉE EN GARE DE BINCHE",
+          "page": 9,
+          "evidence": "TRAIN E3440 : ENTRÉE EN GARE DE BINCHE A 20:43, le train E3440, entré en gare de Binche, se trouve à l'arrêt en voie I (voie 801): - la tête du train se trouve au pied du signal DC-U.11, fermé - la queue du train a dépassé le joint isolé et a lib"
+        },
+        {
+          "surface": "voie 801",
+          "char_start": 5205,
+          "char_end": 5213,
+          "heading": "3.2.5. ENTRÉE DU TRAIN E3440 VERS LE CUL-DE-SAC 804",
+          "page": 11,
+          "evidence": "DU TRAIN E3440 VERS LE CUL-DE-SAC 804 Du fait de sa longueur, le train E3440 : - ne peut être reçu entièrement sur la voie 801 de la gare de Binche, et - ne libère pas entièrement son itinéraire (il doit pour cela libérer le CV et la pédale asso"
+        },
+        {
+          "surface": "voie 801",
+          "char_start": 9898,
+          "char_end": 9906,
+          "heading": "4.1. ANALYSE DU PARAMÉTRAGE EBP",
+          "page": 13,
+          "evidence": "'itinéraire du premier train. Cependant, au vu des longueurs respectives du premier train et de la longueur utile de la voie 801 de la gare de Binche, l'arrière de ce train stationné se trouve dans le gabarit de l'autre voie, parcourue par le secon"
+        },
+        {
+          "surface": "voie I",
+          "char_start": 10508,
+          "char_end": 10514,
+          "heading": "4.1. ANALYSE DU PARAMÉTRAGE EBP",
+          "page": 13,
+          "evidence": "s le paramétrage de l'enclenchement consistent à empêcher la manœuvre de l'aiguillage 03U tant qu'un train entrant à la voie I ou à la voie III n'a pas libéré respectivement le CV DU ou le CV FU. Sur le plan, cela est indiqué au moyen d'une doubl"
+        },
+        {
+          "surface": "voie I",
+          "char_start": 11076,
+          "char_end": 11082,
+          "heading": "4.1. ANALYSE DU PARAMÉTRAGE EBP",
+          "page": 13,
+          "evidence": "train aura dépassé le joint isolé 21U et le joint isolé du CV suivant (le CV DU). De cette façon, le train stationné en voie I n'empiète plus dans le gabarit de la voie II. Une adaptation similaire a été effectuée pour l'aiguillage 02U et le join"
+        },
+        {
+          "surface": "voie I",
+          "char_start": 11505,
+          "char_end": 11511,
+          "heading": "4.1. ANALYSE DU PARAMÉTRAGE EBP",
+          "page": 14,
+          "evidence": "ue si les doubles flèches sont utiles pour une libération en sécurité des appareils de voies pour les trains entrant en voie I ou III, leur présence dans l'autre sens (c.-à-d. pour les trains sortant des voies I et III) n'est pas nécessaire. ##"
+        }
+      ]
+    },
+    {
+      "name": "voie 802",
+      "surfaces": [
+        "voie II",
+        "voie 802",
+        "voie II (802)"
+      ],
+      "category": "track",
+      "relation": "site",
+      "relation_detail": "track of train ME3421",
+      "confidence": 1.0,
+      "mentions": [
+        {
+          "surface": "voie II",
+          "char_start": 2487,
+          "char_end": 2494,
+          "heading": "2.2. DÉROULEMENT DE L'ÉVÉNEMENT",
+          "page": 6,
+          "evidence": "0. Les conditions sont remplies pour que le signal C-U.11 soit mis au passage pour l'itinéraire du train ME3421 vers la voie II: à 20:49, le signal C-U.11 est mis au passage. Vers 20:52, le train ME3421 franchit le signal C-U.11 et poursuit son it"
+        },
+        {
+          "surface": "voie II",
+          "char_start": 2631,
+          "char_end": 2638,
+          "heading": "2.2. DÉROULEMENT DE L'ÉVÉNEMENT",
+          "page": 6,
+          "evidence": "nal C-U.11 est mis au passage. Vers 20:52, le train ME3421 franchit le signal C-U.11 et poursuit son itinéraire vers la voie II. Vers 20:53, le train ME3421 entre en collision avec l'arrière gauche de la dernière voiture du train E3440 qui occupai"
+        },
+        {
+          "surface": "voie II",
+          "char_start": 2786,
+          "char_end": 2793,
+          "heading": "2.2. DÉROULEMENT DE L'ÉVÉNEMENT",
+          "page": 6,
+          "evidence": "1 entre en collision avec l'arrière gauche de la dernière voiture du train E3440 qui occupait toujours le gabarit de la voie II à hauteur de l'aiguillage 03U. ## 2.3. ENQUÊTE L'accident s'est produit le mercredi 13 janvier 2016 vers 20:53. Bien q"
+        },
+        {
+          "surface": "voie II",
+          "char_start": 4465,
+          "char_end": 4472,
+          "heading": "3.2.2. TRAIN ME3421 : LEVAL → BINCHE",
+          "page": 9,
+          "evidence": "auteur de Leval. Le CV 02U ayant été libéré, l'itinéraire du train ME3421 peut être tracé jusqu'au signal EC-U.11 de la voie II (802) de la gare de Binche. Sur l'écran EBP, le numéro du train s'inscrit en bleu sur la voie de destination. ## 3.2.3"
+        },
+        {
+          "surface": "voie II (802)",
+          "char_start": 4465,
+          "char_end": 4478,
+          "heading": "3.2.2. TRAIN ME3421 : LEVAL → BINCHE",
+          "page": 9,
+          "evidence": "auteur de Leval. Le CV 02U ayant été libéré, l'itinéraire du train ME3421 peut être tracé jusqu'au signal EC-U.11 de la voie II (802) de la gare de Binche. Sur l'écran EBP, le numéro du train s'inscrit en bleu sur la voie de destination. ## 3.2.3. ENTR"
+        },
+        {
+          "surface": "voie II",
+          "char_start": 4729,
+          "char_end": 4736,
+          "heading": "3.2.3. ENTRÉE DU TRAIN ME3421 EN GARE DE BINCHE",
+          "page": 10,
+          "evidence": "ME3421 EN GARE DE BINCHE Après avoir franchi le signal C-U.11 (20:52.03\"), le train ME3421 poursuit son trajet vers la voie II (802). ## 3.2.4. COLLISION DU TRAIN ME3421 AVEC LE TRAIN E3440 Selon l'analyse de la bande de vitesse du train ME3421,"
+        },
+        {
+          "surface": "voie II (802)",
+          "char_start": 4729,
+          "char_end": 4742,
+          "heading": "3.2.3. ENTRÉE DU TRAIN ME3421 EN GARE DE BINCHE",
+          "page": 10,
+          "evidence": "ME3421 EN GARE DE BINCHE Après avoir franchi le signal C-U.11 (20:52.03\"), le train ME3421 poursuit son trajet vers la voie II (802). ## 3.2.4. COLLISION DU TRAIN ME3421 AVEC LE TRAIN E3440 Selon l'analyse de la bande de vitesse du train ME3421, la co"
+        },
+        {
+          "surface": "voie 802",
+          "char_start": 4934,
+          "char_end": 4942,
+          "heading": "3.2.4. COLLISION DU TRAIN ME3421 AVEC LE TRAIN E3440",
+          "page": 10,
+          "evidence": "se de la bande de vitesse du train ME3421, la collision avec l'arrière du train E3440 se trouvant dans le gabarit de la voie 802 a lieu 55 secondes après le passage du signal C-U.11. Ceci ne donne pas lieu à une indication particulière sur l'image"
+        },
+        {
+          "surface": "voie II",
+          "char_start": 6228,
+          "char_end": 6235,
+          "heading": "20:43",
+          "page": 12,
+          "evidence": "itinéraire du train ME3421 est tracé, empruntant l'aiguillage 03U: l'aiguillage est positionné à gauche vers la voie II (802). C'est lors du passage des installations de la gare de Binche en EBP/PLP en 2011 (auparavant PLP commandé par TCO"
+        },
+        {
+          "surface": "voie II (802)",
+          "char_start": 6228,
+          "char_end": 6241,
+          "heading": "20:43",
+          "page": 12,
+          "evidence": "itinéraire du train ME3421 est tracé, empruntant l'aiguillage 03U: l'aiguillage est positionné à gauche vers la voie II (802). C'est lors du passage des installations de la gare de Binche en EBP/PLP en 2011 (auparavant PLP commandé par TCO vidéo"
+        },
+        {
+          "surface": "voie II",
+          "char_start": 10045,
+          "char_end": 10052,
+          "heading": "4.1. ANALYSE DU PARAMÉTRAGE EBP",
+          "page": 13,
+          "evidence": "he, l'arrière de ce train stationné se trouve dans le gabarit de l'autre voie, parcourue par le second train entrant en voie II. Suite à l'accident, le GI a pris des mesures immédiates, de sorte que la programmation des itinéraires des trains ne s"
+        },
+        {
+          "surface": "voie II",
+          "char_start": 11120,
+          "char_end": 11127,
+          "heading": "4.1. ANALYSE DU PARAMÉTRAGE EBP",
+          "page": 13,
+          "evidence": "joint isolé du CV suivant (le CV DU). De cette façon, le train stationné en voie I n'empiète plus dans le gabarit de la voie II. Une adaptation similaire a été effectuée pour l'aiguillage 02U et le joint isolé 23U : l'aiguillage ne sera libéré que"
+        }
+      ]
+    },
+    {
+      "name": "voie 804",
+      "surfaces": [
+        "voie 804",
+        "cul-de-sac 804"
+      ],
+      "category": "track",
+      "relation": "route_point",
+      "relation_detail": "destination track of train E3440",
+      "confidence": 0.95,
+      "mentions": [
+        {
+          "surface": "voie 804",
+          "char_start": 5436,
+          "char_end": 5445,
+          "heading": "3.2.5. ENTRÉE DU TRAIN E3440 VERS LE CUL-DE-SAC 804",
+          "page": 11,
+          "evidence": "et la pédale associés au signal DU.11). A cette fin, l'opérateur EBP du block 11 trace un itinéraire vers la voie 804 et ouvre le signal DC-U.11 en petit mouvement. Cette opération est effectuée à 20:53.47\". Le train E3440 démarre et"
+        }
+      ]
+    },
+    {
+      "name": "signal C-U.11",
+      "surfaces": [
+        "signal C-U.11",
+        "C-U.11"
+      ],
+      "category": "signal",
+      "relation": "site",
+      "relation_detail": "signal passed by train ME3421",
+      "confidence": 1.0,
+      "mentions": [
+        {
+          "surface": "signal C-U.11",
+          "char_start": 2411,
+          "char_end": 2424,
+          "heading": "2.2. DÉROULEMENT DE L'ÉVÉNEMENT",
+          "page": 6,
+          "evidence": "V 02U), ce qui permet une libération partielle de l'itinéraire du train E3440. Les conditions sont remplies pour que le signal C-U.11 soit mis au passage pour l'itinéraire du train ME3421 vers la voie II: à 20:49, le signal C-U.11 est mis au passage. Ve"
+        },
+        {
+          "surface": "C-U.11",
+          "char_start": 2418,
+          "char_end": 2424,
+          "heading": "2.2. DÉROULEMENT DE L'ÉVÉNEMENT",
+          "page": 6,
+          "evidence": "ce qui permet une libération partielle de l'itinéraire du train E3440. Les conditions sont remplies pour que le signal C-U.11 soit mis au passage pour l'itinéraire du train ME3421 vers la voie II: à 20:49, le signal C-U.11 est mis au passage. Ve"
+        },
+        {
+          "surface": "signal C-U.11",
+          "char_start": 2508,
+          "char_end": 2521,
+          "heading": "2.2. DÉROULEMENT DE L'ÉVÉNEMENT",
+          "page": 6,
+          "evidence": "t remplies pour que le signal C-U.11 soit mis au passage pour l'itinéraire du train ME3421 vers la voie II: à 20:49, le signal C-U.11 est mis au passage. Vers 20:52, le train ME3421 franchit le signal C-U.11 et poursuit son itinéraire vers la voie II. V"
+        },
+        {
+          "surface": "C-U.11",
+          "char_start": 2515,
+          "char_end": 2521,
+          "heading": "2.2. DÉROULEMENT DE L'ÉVÉNEMENT",
+          "page": 6,
+          "evidence": "ies pour que le signal C-U.11 soit mis au passage pour l'itinéraire du train ME3421 vers la voie II: à 20:49, le signal C-U.11 est mis au passage. Vers 20:52, le train ME3421 franchit le signal C-U.11 et poursuit son itinéraire vers la voie II. V"
+        },
+        {
+          "surface": "signal C-U.11",
+          "char_start": 2582,
+          "char_end": 2595,
+          "heading": "2.2. DÉROULEMENT DE L'ÉVÉNEMENT",
+          "page": 6,
+          "evidence": "du train ME3421 vers la voie II: à 20:49, le signal C-U.11 est mis au passage. Vers 20:52, le train ME3421 franchit le signal C-U.11 et poursuit son itinéraire vers la voie II. Vers 20:53, le train ME3421 entre en collision avec l'arrière gauche de la"
+        },
+        {
+          "surface": "C-U.11",
+          "char_start": 2589,
+          "char_end": 2595,
+          "heading": "2.2. DÉROULEMENT DE L'ÉVÉNEMENT",
+          "page": 6,
+          "evidence": "in ME3421 vers la voie II: à 20:49, le signal C-U.11 est mis au passage. Vers 20:52, le train ME3421 franchit le signal C-U.11 et poursuit son itinéraire vers la voie II. Vers 20:53, le train ME3421 entre en collision avec l'arrière gauche de la"
+        },
+        {
+          "surface": "signal C-U.11",
+          "char_start": 4658,
+          "char_end": 4671,
+          "heading": "3.2.3. ENTRÉE DU TRAIN ME3421 EN GARE DE BINCHE",
+          "page": 10,
+          "evidence": "'inscrit en bleu sur la voie de destination. ## 3.2.3. ENTRÉE DU TRAIN ME3421 EN GARE DE BINCHE Après avoir franchi le signal C-U.11 (20:52.03\"), le train ME3421 poursuit son trajet vers la voie II (802). ## 3.2.4. COLLISION DU TRAIN ME3421 AVEC LE TR"
+        },
+        {
+          "surface": "C-U.11",
+          "char_start": 4665,
+          "char_end": 4671,
+          "heading": "3.2.3. ENTRÉE DU TRAIN ME3421 EN GARE DE BINCHE",
+          "page": 10,
+          "evidence": "t en bleu sur la voie de destination. ## 3.2.3. ENTRÉE DU TRAIN ME3421 EN GARE DE BINCHE Après avoir franchi le signal C-U.11 (20:52.03\"), le train ME3421 poursuit son trajet vers la voie II (802). ## 3.2.4. COLLISION DU TRAIN ME3421 AVEC LE TR"
+        },
+        {
+          "surface": "signal C-U.11",
+          "char_start": 4982,
+          "char_end": 4995,
+          "heading": "3.2.4. COLLISION DU TRAIN ME3421 AVEC LE TRAIN E3440",
+          "page": 10,
+          "evidence": "llision avec l'arrière du train E3440 se trouvant dans le gabarit de la voie 802 a lieu 55 secondes après le passage du signal C-U.11. Ceci ne donne pas lieu à une indication particulière sur l'image EBP . ## 3.2.5. ENTRÉE DU TRAIN E3440 VERS LE CUL-DE"
+        },
+        {
+          "surface": "C-U.11",
+          "char_start": 4989,
+          "char_end": 4995,
+          "heading": "3.2.4. COLLISION DU TRAIN ME3421 AVEC LE TRAIN E3440",
+          "page": 10,
+          "evidence": "avec l'arrière du train E3440 se trouvant dans le gabarit de la voie 802 a lieu 55 secondes après le passage du signal C-U.11. Ceci ne donne pas lieu à une indication particulière sur l'image EBP . ## 3.2.5. ENTRÉE DU TRAIN E3440 VERS LE CUL-DE"
+        }
+      ]
+    },
+    {
+      "name": "signal DC-U.11",
+      "surfaces": [
+        "signal DC-U.11",
+        "DC-U.11"
+      ],
+      "category": "signal",
+      "relation": "site",
+      "relation_detail": "signal train E3440 stopped at",
+      "confidence": 1.0,
+      "mentions": [
+        {
+          "surface": "signal DC-U.11",
+          "char_start": 4182,
+          "char_end": 4196,
+          "heading": "3.2.1. TRAIN E3440 : ENTRÉE EN GARE DE BINCHE",
+          "page": 9,
+          "evidence": "rain E3440, entré en gare de Binche, se trouve à l'arrêt en voie I (voie 801): - la tête du train se trouve au pied du signal DC-U.11, fermé - la queue du train a dépassé le joint isolé et a libéré le CV 02U ## 3.2.2. TRAIN ME3421 : LEVAL → BINCHE A 2"
+        },
+        {
+          "surface": "DC-U.11",
+          "char_start": 4189,
+          "char_end": 4196,
+          "heading": "3.2.1. TRAIN E3440 : ENTRÉE EN GARE DE BINCHE",
+          "page": 9,
+          "evidence": "440, entré en gare de Binche, se trouve à l'arrêt en voie I (voie 801): - la tête du train se trouve au pied du signal DC-U.11, fermé - la queue du train a dépassé le joint isolé et a libéré le CV 02U ## 3.2.2. TRAIN ME3421 : LEVAL → BINCHE A 2"
+        },
+        {
+          "surface": "signal DC-U.11",
+          "char_start": 5462,
+          "char_end": 5476,
+          "heading": "3.2.5. ENTRÉE DU TRAIN E3440 VERS LE CUL-DE-SAC 804",
+          "page": 11,
+          "evidence": "ignal DU.11). A cette fin, l'opérateur EBP du block 11 trace un itinéraire vers la voie 804 et ouvre le signal DC-U.11 en petit mouvement. Cette opération est effectuée à 20:53.47\". Le train E3440 démarre et passe le signal DC-U.11 : il o"
+        },
+        {
+          "surface": "DC-U.11",
+          "char_start": 5469,
+          "char_end": 5476,
+          "heading": "3.2.5. ENTRÉE DU TRAIN E3440 VERS LE CUL-DE-SAC 804",
+          "page": 11,
+          "evidence": "U.11). A cette fin, l'opérateur EBP du block 11 trace un itinéraire vers la voie 804 et ouvre le signal DC-U.11 en petit mouvement. Cette opération est effectuée à 20:53.47\". Le train E3440 démarre et passe le signal DC-U.11 : il o"
+        },
+        {
+          "surface": "signal DC-U.11",
+          "char_start": 5575,
+          "char_end": 5589,
+          "heading": "3.2.5. ENTRÉE DU TRAIN E3440 VERS LE CUL-DE-SAC 804",
+          "page": 11,
+          "evidence": "e le signal DC-U.11 en petit mouvement. Cette opération est effectuée à 20:53.47\". Le train E3440 démarre et passe le signal DC-U.11 : il occupe le CV situé en aval de ce signal à 20:55.19\". ## 3.2.6. CONCLUSION DE L'ANALYSE DES DONNÉES DE SIGNALISATI"
+        },
+        {
+          "surface": "DC-U.11",
+          "char_start": 5582,
+          "char_end": 5589,
+          "heading": "3.2.5. ENTRÉE DU TRAIN E3440 VERS LE CUL-DE-SAC 804",
+          "page": 11,
+          "evidence": "signal DC-U.11 en petit mouvement. Cette opération est effectuée à 20:53.47\". Le train E3440 démarre et passe le signal DC-U.11 : il occupe le CV situé en aval de ce signal à 20:55.19\". ## 3.2.6. CONCLUSION DE L'ANALYSE DES DONNÉES DE SIGNALISATI"
+        }
+      ]
+    },
+    {
+      "name": "signal EC-U.11",
+      "surfaces": [
+        "signal EC-U.11",
+        "EC-U.11"
+      ],
+      "category": "signal",
+      "relation": "site",
+      "relation_detail": "destination signal for train ME3421",
+      "confidence": 0.95,
+      "mentions": [
+        {
+          "surface": "signal EC-U.11",
+          "char_start": 4444,
+          "char_end": 4458,
+          "heading": "3.2.2. TRAIN ME3421 : LEVAL → BINCHE",
+          "page": 9,
+          "evidence": "train ME3421 est à hauteur de Leval. Le CV 02U ayant été libéré, l'itinéraire du train ME3421 peut être tracé jusqu'au signal EC-U.11 de la voie II (802) de la gare de Binche. Sur l'écran EBP, le numéro du train s'inscrit en bleu sur la voie de destinat"
+        },
+        {
+          "surface": "EC-U.11",
+          "char_start": 4451,
+          "char_end": 4458,
+          "heading": "3.2.2. TRAIN ME3421 : LEVAL → BINCHE",
+          "page": 9,
+          "evidence": "ME3421 est à hauteur de Leval. Le CV 02U ayant été libéré, l'itinéraire du train ME3421 peut être tracé jusqu'au signal EC-U.11 de la voie II (802) de la gare de Binche. Sur l'écran EBP, le numéro du train s'inscrit en bleu sur la voie de destinat"
+        }
+      ]
+    }
+  ]
+}

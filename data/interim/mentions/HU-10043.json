@@ -1,0 +1,658 @@
+{
+  "doc_id": "HU-10043",
+  "model_version": "gemini-3.7-flash",
+  "entities": [
+    {
+      "name": "Nagykanizsa",
+      "surfaces": [
+        "Nagykanizsa állomáson",
+        "Nagykanizsa állomás",
+        "Nagykanizsa állomás vágányhálózatának",
+        "Nagykanizsa",
+        "Nagykanizsa állomásán",
+        "Nagykanizsán"
+      ],
+      "category": "station",
+      "relation": "site",
+      "relation_detail": "station where incident occurred",
+      "confidence": 1.0,
+      "mentions": [
+        {
+          "surface": "Nagykanizsa",
+          "char_start": 1709,
+          "char_end": 1720,
+          "heading": "1. ÖSSZEFOGLALÁS",
+          "page": 6,
+          "evidence": ".§ (1) és (6) bekezdése alapján ## 1. ÖSSZEFOGLALÁS 2021. április 5-én 13 óra 6 perckor a 8905 számú vonat vágányútját Nagykanizsa állomáson a szabad I. vágányra zárták le, de a vonat a foglalt II. vágányra járt be, ahol az indulásra várakozó 855"
+        },
+        {
+          "surface": "Nagykanizsa állomáson",
+          "char_start": 1709,
+          "char_end": 1730,
+          "heading": "1. ÖSSZEFOGLALÁS",
+          "page": 6,
+          "evidence": ".§ (1) és (6) bekezdése alapján ## 1. ÖSSZEFOGLALÁS 2021. április 5-én 13 óra 6 perckor a 8905 számú vonat vágányútját Nagykanizsa állomáson a szabad I. vágányra zárták le, de a vonat a foglalt II. vágányra járt be, ahol az indulásra várakozó 855 számú v"
+        },
+        {
+          "surface": "Nagykanizsa",
+          "char_start": 2115,
+          "char_end": 2126,
+          "heading": "1. ÖSSZEFOGLALÁS",
+          "page": 6,
+          "evidence": "vége előtt 68,2 méterrel sikerült megállítania. Az esemény következtében személyi sérülés nem történt. 2. ábra: Nagykanizsa állomás vágányhálózatának részlete, a 855 számú vonat fekete színű nyíllal, a 8905 számú vonat mozgása piros színű nyíl"
+        },
+        {
+          "surface": "Nagykanizsa állomás",
+          "char_start": 2115,
+          "char_end": 2134,
+          "heading": "1. ÖSSZEFOGLALÁS",
+          "page": 6,
+          "evidence": "vége előtt 68,2 méterrel sikerült megállítania. Az esemény következtében személyi sérülés nem történt. 2. ábra: Nagykanizsa állomás vágányhálózatának részlete, a 855 számú vonat fekete színű nyíllal, a 8905 számú vonat mozgása piros színű nyíllal van"
+        },
+        {
+          "surface": "Nagykanizsa állomás vágányhálózatának",
+          "char_start": 2115,
+          "char_end": 2152,
+          "heading": "1. ÖSSZEFOGLALÁS",
+          "page": 6,
+          "evidence": "vége előtt 68,2 méterrel sikerült megállítania. Az esemény következtében személyi sérülés nem történt. 2. ábra: Nagykanizsa állomás vágányhálózatának részlete, a 855 számú vonat fekete színű nyíllal, a 8905 számú vonat mozgása piros színű nyíllal van jelölve A vizsgála"
+        },
+        {
+          "surface": "Nagykanizsa",
+          "char_start": 4305,
+          "char_end": 4316,
+          "heading": "3.1 Az esemény leírása",
+          "page": 10,
+          "evidence": "rása 2021. április 5-én a 30 számú vasútvonalon közlekedett a 8905 számú személyvonat Pécs - Szombathely viszonylatban. Nagykanizsa állomáson a vonat részére a vágányút a szabad I. vágányra volt beállítva és lezárva. A vonat jelzőkezelés m"
+        },
+        {
+          "surface": "Nagykanizsa állomáson",
+          "char_start": 4305,
+          "char_end": 4326,
+          "heading": "3.1 Az esemény leírása",
+          "page": 10,
+          "evidence": "rása 2021. április 5-én a 30 számú vasútvonalon közlekedett a 8905 számú személyvonat Pécs - Szombathely viszonylatban. Nagykanizsa állomáson a vonat részére a vágányút a szabad I. vágányra volt beállítva és lezárva. A vonat jelzőkezelés mellett azo"
+        },
+        {
+          "surface": "Nagykanizsa",
+          "char_start": 4916,
+          "char_end": 4927,
+          "heading": "3.1.2 Az esemény időpontja és helye",
+          "page": 10,
+          "evidence": "a és helye Az esemény időpontja: 2021. április 5. 13 óra 6 perc Helye: országos vasúti pályahálózat 30 számú vasútvonal Nagykanizsa állomás II. vágány 3. ábra: az esemény helye (térkép: openrailwaymap.org) ## 3.1.3 Az esemény helyszíne Nagykanizsa á"
+        },
+        {
+          "surface": "Nagykanizsa állomás",
+          "char_start": 4916,
+          "char_end": 4935,
+          "heading": "3.1.2 Az esemény időpontja és helye",
+          "page": 10,
+          "evidence": "a és helye Az esemény időpontja: 2021. április 5. 13 óra 6 perc Helye: országos vasúti pályahálózat 30 számú vasútvonal Nagykanizsa állomás II. vágány 3. ábra: az esemény helye (térkép: openrailwaymap.org) ## 3.1.3 Az esemény helyszíne Nagykanizsa állomás"
+        },
+        {
+          "surface": "Nagykanizsa",
+          "char_start": 5033,
+          "char_end": 5044,
+          "heading": "3.1.3 Az esemény helyszíne",
+          "page": 10,
+          "evidence": "al Nagykanizsa állomás II. vágány 3. ábra: az esemény helye (térkép: openrailwaymap.org) ## 3.1.3 Az esemény helyszíne Nagykanizsa állomás a MÁV 30-as fővonal rendelkező, elágazó állomása. A vasútvonal Budapest Déli pályaudvar - Székesfehérv"
+        },
+        {
+          "surface": "Nagykanizsa állomás",
+          "char_start": 5033,
+          "char_end": 5053,
+          "heading": "3.1.3 Az esemény helyszíne",
+          "page": 10,
+          "evidence": "al Nagykanizsa állomás II. vágány 3. ábra: az esemény helye (térkép: openrailwaymap.org) ## 3.1.3 Az esemény helyszíne Nagykanizsa állomás a MÁV 30-as fővonal rendelkező, elágazó állomása. A vasútvonal Budapest Déli pályaudvar - Székesfehérvár-Szabad"
+        },
+        {
+          "surface": "Nagykanizsa",
+          "char_start": 6828,
+          "char_end": 6839,
+          "heading": "3.1.7 A vonatok",
+          "page": 12,
+          "evidence": "K szerinti főbb adatai: kocsiszám: 3 db hossz: 96 m elegytömeg: 208 t A vonat megfékezettsége megfelelő volt. A másik a Nagykanizsa - Budapest Déli - pályaudvar között közlekedő 855 számú távolsági személyszállító vonat, melynek a VTK szerinti főbb ad"
+        },
+        {
+          "surface": "Nagykanizsa",
+          "char_start": 7160,
+          "char_end": 7171,
+          "heading": "3.1.8 Az infrastruktúra",
+          "page": 12,
+          "evidence": "g: 404 t 4. ábra: a 8905 számú vonat MFB adatainak felhasználásával a regisztrátum részlete ## 3.1.8 Az infrastruktúra Nagykanizsa állomáson Siemens - Halske típusú fényjelzős - mechanikus, biztosítóberendezés üzemel. Az állomáson vonatbefoly"
+        },
+        {
+          "surface": "Nagykanizsa állomáson",
+          "char_start": 7160,
+          "char_end": 7182,
+          "heading": "3.1.8 Az infrastruktúra",
+          "page": 12,
+          "evidence": "g: 404 t 4. ábra: a 8905 számú vonat MFB adatainak felhasználásával a regisztrátum részlete ## 3.1.8 Az infrastruktúra Nagykanizsa állomáson Siemens - Halske típusú fényjelzős - mechanikus, biztosítóberendezés üzemel. Az állomáson vonatbefolyásolás ninc"
+        },
+        {
+          "surface": "Nagykanizsa",
+          "char_start": 9708,
+          "char_end": 9719,
+          "heading": "3.2.2 Az esemény lefolyása",
+          "page": 14,
+          "evidence": "n tartózkodó 855 számú vonat vége előtt 68,2 méterre megállt. A mozdonyvezető helyszíni meghallgatásakor elmondta, hogy Nagykanizsa állomás 'S' jelű második bejárati jelzőjén kettő sárga fénnyel továbbhaladást engedélyező jelzés volt. A vonatá"
+        },
+        {
+          "surface": "Nagykanizsa állomás",
+          "char_start": 9708,
+          "char_end": 9728,
+          "heading": "3.2.2 Az esemény lefolyása",
+          "page": 14,
+          "evidence": "n tartózkodó 855 számú vonat vége előtt 68,2 méterre megállt. A mozdonyvezető helyszíni meghallgatásakor elmondta, hogy Nagykanizsa állomás 'S' jelű második bejárati jelzőjén kettő sárga fénnyel továbbhaladást engedélyező jelzés volt. A vonatával kb. 4"
+        },
+        {
+          "surface": "Nagykanizsán",
+          "char_start": 13882,
+          "char_end": 13894,
+          "heading": "4.5 Korábbi hasonló események",
+          "page": 18,
+          "evidence": "bi hasonló események A hazai vasúttörténelem egyik jelentős balesetéhez vezető események láncolata hasonlóságot mutat a Nagykanizsán történt eseménnyel. Szajol állomáson 1994. december 2-án, a menetrend szerint áthaladó személyszállító vonat ráh"
+        }
+      ]
+    },
+    {
+      "name": "30",
+      "surfaces": [
+        "30 számú vasútvonalon",
+        "30 számú vasútvonal",
+        "30-as fővonal"
+      ],
+      "category": "line",
+      "relation": "site",
+      "relation_detail": "line where incident occurred",
+      "confidence": 1.0,
+      "mentions": [
+        {
+          "surface": "30",
+          "char_start": 4211,
+          "char_end": 4213,
+          "heading": "3.1 Az esemény leírása",
+          "page": 10,
+          "evidence": "a kék nyílhegy a 8905 számú vonat mozdonyának megállás helyét ábrázolja ## 3.1 Az esemény leírása 2021. április 5-én a 30 számú vasútvonalon közlekedett a 8905 számú személyvonat Pécs - Szombathely viszonylatban. Nagykanizsa állomáson a vona"
+        },
+        {
+          "surface": "30 számú vasútvonalon",
+          "char_start": 4211,
+          "char_end": 4232,
+          "heading": "3.1 Az esemény leírása",
+          "page": 10,
+          "evidence": "a kék nyílhegy a 8905 számú vonat mozdonyának megállás helyét ábrázolja ## 3.1 Az esemény leírása 2021. április 5-én a 30 számú vasútvonalon közlekedett a 8905 számú személyvonat Pécs - Szombathely viszonylatban. Nagykanizsa állomáson a vonat részére a vágán"
+        },
+        {
+          "surface": "30",
+          "char_start": 4896,
+          "char_end": 4898,
+          "heading": "3.1.2 Az esemény időpontja és helye",
+          "page": 10,
+          "evidence": "Az esemény időpontja és helye Az esemény időpontja: 2021. április 5. 13 óra 6 perc Helye: országos vasúti pályahálózat 30 számú vasútvonal Nagykanizsa állomás II. vágány 3. ábra: az esemény helye (térkép: openrailwaymap.org) ## 3.1.3 Az ese"
+        },
+        {
+          "surface": "30 számú vasútvonal",
+          "char_start": 4896,
+          "char_end": 4915,
+          "heading": "3.1.2 Az esemény időpontja és helye",
+          "page": 10,
+          "evidence": "Az esemény időpontja és helye Az esemény időpontja: 2021. április 5. 13 óra 6 perc Helye: országos vasúti pályahálózat 30 számú vasútvonal Nagykanizsa állomás II. vágány 3. ábra: az esemény helye (térkép: openrailwaymap.org) ## 3.1.3 Az esemény helyszíne Na"
+        },
+        {
+          "surface": "30",
+          "char_start": 5063,
+          "char_end": 5065,
+          "heading": "3.1.3 Az esemény helyszíne",
+          "page": 10,
+          "evidence": "ány 3. ábra: az esemény helye (térkép: openrailwaymap.org) ## 3.1.3 Az esemény helyszíne Nagykanizsa állomás a MÁV 30-as fővonal rendelkező, elágazó állomása. A vasútvonal Budapest Déli pályaudvar - Székesfehérvár-Szabadbattyán közö"
+        },
+        {
+          "surface": "30-as fővonal",
+          "char_start": 5063,
+          "char_end": 5077,
+          "heading": "3.1.3 Az esemény helyszíne",
+          "page": 10,
+          "evidence": "ány 3. ábra: az esemény helye (térkép: openrailwaymap.org) ## 3.1.3 Az esemény helyszíne Nagykanizsa állomás a MÁV 30-as fővonal rendelkező, elágazó állomása. A vasútvonal Budapest Déli pályaudvar - Székesfehérvár-Szabadbattyán között, és Szaba"
+        }
+      ]
+    },
+    {
+      "name": "67 számú váltó",
+      "surfaces": [
+        "67 számú válót",
+        "67 számú váltó",
+        "67 számú váltót",
+        "67 számú kitérőn",
+        "67 számú kitérő",
+        "67 számú kitérőt"
+      ],
+      "category": "switch",
+      "relation": "site",
+      "relation_detail": "switch forced open and misrouted train",
+      "confidence": 1.0,
+      "mentions": [
+        {
+          "surface": "67 számú válót",
+          "char_start": 2400,
+          "char_end": 2414,
+          "heading": "1. ÖSSZEFOGLALÁS",
+          "page": 6,
+          "evidence": "apította, hogy előzőleg az állomási tolatómozdony a II. vágányról a III. vágányra 2 db személykocsi átállítása közben a 67 számú válót felvágta, ennek következtében az íves csúcssín II. vágányra terelő állásában maradt. A tolatószemélyzet a váltófelvágás"
+        },
+        {
+          "surface": "67 számú váltó",
+          "char_start": 2756,
+          "char_end": 2770,
+          "heading": "1. ÖSSZEFOGLALÁS",
+          "page": 6,
+          "evidence": "el kapcsolatosan felmerült emberi tényezőre vezette vissza. A 8905 számú vonat részére, a vágányút beállításakor a 67 számú váltó használhatóságáról nem győződtek meg. Ha a próbaállítást elvégezték volna, a váltó nem lett volna állítható, é"
+        },
+        {
+          "surface": "67 számú váltót",
+          "char_start": 4667,
+          "char_end": 4684,
+          "heading": "3.1 Az esemény leírása",
+          "page": 10,
+          "evidence": "t vége előtt üzemi fékezéssel 68,2 méter távolságra állt meg. Az eseményt megelőzően az állomási tolatómozdony a 67 számú váltót kitérő irányból felvágta. Az esemény következtében személyi sérülés nem történt. ## 3.1.2 Az esemény időpontja és hel"
+        },
+        {
+          "surface": "67 számú kitérőn",
+          "char_start": 5535,
+          "char_end": 5551,
+          "heading": "3.1.3 Az esemény helyszíne",
+          "page": 10,
+          "evidence": "omásról ágazik ki a 17-es számú nem villamosított vasútvonal Szombathely irányába. Az esemény az állomás II. vágányán a 67 számú kitérőn történt. ## 8905 számú vonatnál -, Személyzet = -. -, Utas = -. -, Útátjáró használó = -. -, Idegen = -. -, Egyéb = Ha"
+        },
+        {
+          "surface": "67 számú kitérőt",
+          "char_start": 8847,
+          "char_end": 8863,
+          "heading": "3.2.1 Az esemény előtti történések",
+          "page": 13,
+          "evidence": "12:31:08 közlekedett, az I/a vágányról a személykocsi mosót kiszolgáló tolatómozdony a végpont felöli oldalon a 67 számú kitérőt érintve a gépészeti telephelyre - 12:40:33 az állomási tolatómozdony szintén a 67 számú váltót érintve, a II."
+        },
+        {
+          "surface": "67 számú váltót",
+          "char_start": 8948,
+          "char_end": 8965,
+          "heading": "3.2.1 Az esemény előtti történések",
+          "page": 13,
+          "evidence": "t felöli oldalon a 67 számú kitérőt érintve a gépészeti telephelyre - 12:40:33 az állomási tolatómozdony szintén a 67 számú váltót érintve, a II. vágányról 2 személykocsit a III. vágányra állította át. A váltófelvágása ekkor történt, a 8905 számú"
+        },
+        {
+          "surface": "67 számú váltó",
+          "char_start": 10898,
+          "char_end": 10912,
+          "heading": "4.2.2 Biztosítóberendezés",
+          "page": 15,
+          "evidence": "s megoldva. A Vb kiérkezésekor az V. váltóállító központ biztosítóberendezését az alábbi helyzetben találta. A 67 számú váltó állító emeltyűje alsó helyzetében volt (6. ábra). A vágányúti kallantyú az I. vágányra volt elfordítva, az elz"
+        },
+        {
+          "surface": "67 számú váltó",
+          "char_start": 11154,
+          "char_end": 11170,
+          "heading": "4.2.2 Biztosítóberendezés",
+          "page": 15,
+          "evidence": "ási táblázatnak megfelelően le volt zárva a vágányút. A blokkelemek a (7. ábrán) látható helyzetben voltak. A 67 számú váltó fel volt vágva, a felvágási plomba szakadt állapotban volt (8. ábra). Az emeltyű és a Soulavy-féle váltó"
+        },
+        {
+          "surface": "67 számú váltó",
+          "char_start": 11432,
+          "char_end": 11446,
+          "heading": "4.2.2 Biztosítóberendezés",
+          "page": 15,
+          "evidence": "helyzete alapján a váltó eredeti állása egyenes irányú volt, a váltófelvágás kitérő irányból történt. 6. ábra: a 67 számú váltó állítóemeltyűjének helyzete 7. ábra: a blokkelemek helyzete 8. ábra: Soulavy állítódob elemeinek helyzete ## A 8905 sz"
+        },
+        {
+          "surface": "67 számú váltó",
+          "char_start": 12660,
+          "char_end": 12674,
+          "heading": "A feladatok egymásközti megosztása a gyakorlatban:",
+          "page": 17,
+          "evidence": "technológiai sorrend ismeretlen ok miatt megszakadt, ezáltal a II. vágányról kihúzó tolató egység részére a 67 számú váltó állítását egyikük sem végezte el. A tolatóegység a részére helytelenül álló váltót felvágta. A 8905 számú vonat"
+        },
+        {
+          "surface": "67 számú váltó",
+          "char_start": 12878,
+          "char_end": 12892,
+          "heading": "A feladatok egymásközti megosztása a gyakorlatban:",
+          "page": 17,
+          "evidence": "felvágta. A 8905 számú vonat vágányútjának beállításakor szintén az általuk felállított kezelési sorrendből a 67 számú váltó próbaállítása elmaradt, ennek következtében a váltófelvágás rejtve maradt. ## 4.4 Biztonsági eljárások A vonóvezetékes"
+        },
+        {
+          "surface": "67 számú váltó",
+          "char_start": 15442,
+          "char_end": 15456,
+          "heading": "5.1.1 Ok-okozati tényezők",
+          "page": 19,
+          "evidence": "zínűség szerint meg lehetett volna előzni a baleset vagy a váratlan esemény bekövetkezését: - a) a 8905 vonat részére a 67 számú váltó helytelenül állt, ezt a biztosítóberendezés nem ismerte fel (4.2.2), - b) a váltókezelők a 8905 számú vonat vágányútján"
+        },
+        {
+          "surface": "67 számú váltó",
+          "char_start": 15595,
+          "char_end": 15609,
+          "heading": "5.1.1 Ok-okozati tényezők",
+          "page": 19,
+          "evidence": "ezt a biztosítóberendezés nem ismerte fel (4.2.2), - b) a váltókezelők a 8905 számú vonat vágányútjának beállításakor a 67 számú váltó használhatóságáról, próbaállítással nem győződtek meg (4.3.2)."
+        }
+      ]
+    },
+    {
+      "name": "II. vágány",
+      "surfaces": [
+        "II. vágányra",
+        "II. vágány",
+        "II. vágányán",
+        "II. vágányról"
+      ],
+      "category": "track",
+      "relation": "site",
+      "relation_detail": "occupied track entered by train",
+      "confidence": 1.0,
+      "mentions": [
+        {
+          "surface": "II. vágányra",
+          "char_start": 1784,
+          "char_end": 1796,
+          "heading": "1. ÖSSZEFOGLALÁS",
+          "page": 6,
+          "evidence": "óra 6 perckor a 8905 számú vonat vágányútját Nagykanizsa állomáson a szabad I. vágányra zárták le, de a vonat a foglalt II. vágányra járt be, ahol az indulásra várakozó 855 számú vonat tartózkodott. A 8905 számú vonat mozdonyvezetője időben"
+        },
+        {
+          "surface": "II. vágányról",
+          "char_start": 2332,
+          "char_end": 2345,
+          "heading": "1. ÖSSZEFOGLALÁS",
+          "page": 6,
+          "evidence": "ámú vonat mozgása piros színű nyíllal van jelölve A vizsgálat megállapította, hogy előzőleg az állomási tolatómozdony a II. vágányról a III. vágányra 2 db személykocsi átállítása közben a 67 számú válót felvágta, ennek következtében az íves csúcssín II."
+        },
+        {
+          "surface": "II. vágányra",
+          "char_start": 2462,
+          "char_end": 2474,
+          "heading": "1. ÖSSZEFOGLALÁS",
+          "page": 6,
+          "evidence": "ról a III. vágányra 2 db személykocsi átállítása közben a 67 számú válót felvágta, ennek következtében az íves csúcssín II. vágányra terelő állásában maradt. A tolatószemélyzet a váltófelvágást nem észlelte. A Vizsgálóbizottság az esemény bekövetkezés"
+        },
+        {
+          "surface": "II. vágányra",
+          "char_start": 4482,
+          "char_end": 4494,
+          "heading": "3.1 Az esemény leírása",
+          "page": 10,
+          "evidence": "abad I. vágányra volt beállítva és lezárva. A vonat jelzőkezelés mellett azonban az I. vágány helyett a foglalt II. vágányra járt be, ahol a 855 számú vonat tartózkodott, a vonat vége előtt üzemi fékezéssel 68,2 méter távolságra állt meg. Az e"
+        },
+        {
+          "surface": "II. vágány",
+          "char_start": 4936,
+          "char_end": 4946,
+          "heading": "3.1.2 Az esemény időpontja és helye",
+          "page": 10,
+          "evidence": "y időpontja: 2021. április 5. 13 óra 6 perc Helye: országos vasúti pályahálózat 30 számú vasútvonal Nagykanizsa állomás II. vágány 3. ábra: az esemény helye (térkép: openrailwaymap.org) ## 3.1.3 Az esemény helyszíne Nagykanizsa állomás a MÁV 30-"
+        },
+        {
+          "surface": "II. vágányán",
+          "char_start": 5520,
+          "char_end": 5532,
+          "heading": "3.1.3 Az esemény helyszíne",
+          "page": 10,
+          "evidence": "üzemel. Az állomásról ágazik ki a 17-es számú nem villamosított vasútvonal Szombathely irányába. Az esemény az állomás II. vágányán a 67 számú kitérőn történt. ## 8905 számú vonatnál -, Személyzet = -. -, Utas = -. -, Útátjáró használó = -. -, Idegen"
+        },
+        {
+          "surface": "II. vágány",
+          "char_start": 7335,
+          "char_end": 7345,
+          "heading": "3.1.8 Az infrastruktúra",
+          "page": 12,
+          "evidence": "yjelzős - mechanikus, biztosítóberendezés üzemel. Az állomáson vonatbefolyásolás nincs kiépítve. Az esemény helyén, a II. vágány vonatfogadásra - indításra kijelölt, a hossza 455 méter. A vágány mellett emelt utasperon került kialakításra, a magass"
+        },
+        {
+          "surface": "II. vágányra",
+          "char_start": 7980,
+          "char_end": 7992,
+          "heading": "3.2.1 Az esemény előtti történések",
+          "page": 13,
+          "evidence": "lőtti történések Az esemény bekövetkezése előtti technológiai folyamatok: A 855 számú vonat szerelvényét beállították a II. vágányra a végpont felöli oldalról. A szerelvény 9 kocsiból állt, ebből 2 kocsit a III. vágányra kellett átállítani. Mivel ott a"
+        },
+        {
+          "surface": "II. vágányról",
+          "char_start": 8457,
+          "char_end": 8470,
+          "heading": "3.2.1 Az esemény előtti történések",
+          "page": 13,
+          "evidence": "ágányon álló 855 számú vonat szerelvényére rájárt a mozdonya. Majd ezután az állomási tolatómozdony a 2 személykocsit a II. vágányról a III. vágányra állította át. 5. ábra: az állomási tolatómozdony menetadatai az MFB adatainak felhasználásával - 12:23"
+        },
+        {
+          "surface": "II. vágányra",
+          "char_start": 8620,
+          "char_end": 8632,
+          "heading": "3.2.1 Az esemény előtti történések",
+          "page": 13,
+          "evidence": "5. ábra: az állomási tolatómozdony menetadatai az MFB adatainak felhasználásával - 12:23 az I. vágányon keresztül, a II. vágányra összeállított 855 számú vonat szerelvényére rájárt a mozdonya, a kezdőpont felöli oldalon, - 12:31:08 közlekedett, az"
+        },
+        {
+          "surface": "II. vágányról",
+          "char_start": 8980,
+          "char_end": 8993,
+          "heading": "3.2.1 Az esemény előtti történések",
+          "page": 13,
+          "evidence": "rőt érintve a gépészeti telephelyre - 12:40:33 az állomási tolatómozdony szintén a 67 számú váltót érintve, a II. vágányról 2 személykocsit a III. vágányra állította át. A váltófelvágása ekkor történt, a 8905 számú vonat előtt ez a tolatási mo"
+        },
+        {
+          "surface": "II. vágányra",
+          "char_start": 9565,
+          "char_end": 9577,
+          "heading": "3.2.2 Az esemény lefolyása",
+          "page": 13,
+          "evidence": "tották és lezárták a vágányutat az I. vágányra, - 13:06:49 - a 8905 számú vonat jelzőkezelés mellett behaladt a foglalt II. vágányra, a vágányon tartózkodó 855 számú vonat vége előtt 68,2 méterre megállt. A mozdonyvezető helyszíni meghallgatásakor elmo"
+        },
+        {
+          "surface": "II. vágányra",
+          "char_start": 9879,
+          "char_end": 9891,
+          "heading": "3.2.2 Az esemény lefolyása",
+          "page": 14,
+          "evidence": "jelzőjén kettő sárga fénnyel továbbhaladást engedélyező jelzés volt. A vonatával kb. 40 km/h sebességgel haladt be a II. vágányra. A behaladás közben kb. 200 méter távolságról észlelte, hogy a vágány foglalt, üzemi fékezéssel megállította a vonatát,"
+        },
+        {
+          "surface": "II. vágányról",
+          "char_start": 12608,
+          "char_end": 12622,
+          "heading": "A feladatok egymásközti megosztása a gyakorlatban:",
+          "page": 17,
+          "evidence": "Az esemény bekövetkezésekor az általuk felállított technológiai sorrend ismeretlen ok miatt megszakadt, ezáltal a II. vágányról kihúzó tolató egység részére a 67 számú váltó állítását egyikük sem végezte el. A tolatóegység a részére helytele"
+        },
+        {
+          "surface": "II. vágányra",
+          "char_start": 14512,
+          "char_end": 14525,
+          "heading": "4.5.1 2015. július 1. Miskolc-Gömöri (2015-0655-5)",
+          "page": 18,
+          "evidence": "ett 15 km/h sebességgel meghaladt. A mozdonyvezető a 29 sz. váltó előtt megállt, mert észlelte, hogy az a foglalt II. vágányra terel. A III. őrhelyen szolgálatot teljesítő forgalmi szolgálattevővel megállapították, hogy a váltó kitérő irán"
+        }
+      ]
+    },
+    {
+      "name": "'S' jelű második bejárati jelző",
+      "surfaces": [
+        "'S' jelű második bejárati jelzőjén",
+        "'S' jelű második bejárati jelző"
+      ],
+      "category": "signal",
+      "relation": "route_point",
+      "relation_detail": "home signal passed before incident",
+      "confidence": 0.95,
+      "mentions": [
+        {
+          "surface": "'S' jelű második bejárati jelzőjén",
+          "char_start": 9730,
+          "char_end": 9768,
+          "heading": "3.2.2 Az esemény lefolyása",
+          "page": 14,
+          "evidence": "vonat vége előtt 68,2 méterre megállt. A mozdonyvezető helyszíni meghallgatásakor elmondta, hogy Nagykanizsa állomás 'S' jelű második bejárati jelzőjén kettő sárga fénnyel továbbhaladást engedélyező jelzés volt. A vonatával kb. 40 km/h sebességgel haladt be a II. vágán"
+        }
+      ]
+    },
+    {
+      "name": "Pécs",
+      "surfaces": [
+        "Pécs",
+        "Pécs állomáson",
+        "Pécs állomásról"
+      ],
+      "category": "station",
+      "relation": "route_point",
+      "relation_detail": "origin of train 8905",
+      "confidence": 1.0,
+      "mentions": [
+        {
+          "surface": "Pécs",
+          "char_start": 4271,
+          "char_end": 4275,
+          "heading": "3.1 Az esemény leírása",
+          "page": 10,
+          "evidence": "t ábrázolja ## 3.1 Az esemény leírása 2021. április 5-én a 30 számú vasútvonalon közlekedett a 8905 számú személyvonat Pécs - Szombathely viszonylatban. Nagykanizsa állomáson a vonat részére a vágányút a szabad I. vágányra volt beállít"
+        },
+        {
+          "surface": "Pécs",
+          "char_start": 6569,
+          "char_end": 6573,
+          "heading": "3.1.7 A vonatok",
+          "page": 12,
+          "evidence": "m sérült 4, Egyéb = - ## 3.1.7 A vonatok Az eseményben kettő személyszállító vonat volt érintett, az egyik a Pécs Szombathely viszonylatban közlekedő, 92 55 0418 308-6 pályaszámú mozdonnyal továbbított 8905 számú személyszállító von"
+        },
+        {
+          "surface": "Pécs",
+          "char_start": 11688,
+          "char_end": 11692,
+          "heading": "A 8905 számú vonat mozdonyvezetőjének tevékenysége:",
+          "page": 16,
+          "evidence": "ú vonat mozdonyvezetőjének tevékenysége: A mozdonyvezető a szolgálatát 2021. április 05-én 9 óra 47 perckor kezdete meg Pécs állomáson. A vezénylése szerinti feladata a 8905 számú személyszállító vonat továbbítása Pécs állomásról, Szombathely á"
+        },
+        {
+          "surface": "Pécs állomáson",
+          "char_start": 11688,
+          "char_end": 11702,
+          "heading": "A 8905 számú vonat mozdonyvezetőjének tevékenysége:",
+          "page": 16,
+          "evidence": "ú vonat mozdonyvezetőjének tevékenysége: A mozdonyvezető a szolgálatát 2021. április 05-én 9 óra 47 perckor kezdete meg Pécs állomáson. A vezénylése szerinti feladata a 8905 számú személyszállító vonat továbbítása Pécs állomásról, Szombathely állomásra."
+        },
+        {
+          "surface": "Pécs",
+          "char_start": 11782,
+          "char_end": 11786,
+          "heading": "A 8905 számú vonat mozdonyvezetőjének tevékenysége:",
+          "page": 16,
+          "evidence": "ra 47 perckor kezdete meg Pécs állomáson. A vezénylése szerinti feladata a 8905 számú személyszállító vonat továbbítása Pécs állomásról, Szombathely állomásra. Az Állomási Végrehajtási Utasítás szerint az V. számú váltókezelői őrhelyen szolgála"
+        },
+        {
+          "surface": "Pécs állomásról",
+          "char_start": 11782,
+          "char_end": 11797,
+          "heading": "A 8905 számú vonat mozdonyvezetőjének tevékenysége:",
+          "page": 16,
+          "evidence": "ra 47 perckor kezdete meg Pécs állomáson. A vezénylése szerinti feladata a 8905 számú személyszállító vonat továbbítása Pécs állomásról, Szombathely állomásra. Az Állomási Végrehajtási Utasítás szerint az V. számú váltókezelői őrhelyen szolgálatot teljesí"
+        }
+      ]
+    },
+    {
+      "name": "Szombathely",
+      "surfaces": [
+        "Szombathely",
+        "Szombathely állomásra"
+      ],
+      "category": "station",
+      "relation": "route_point",
+      "relation_detail": "destination of train 8905",
+      "confidence": 1.0,
+      "mentions": [
+        {
+          "surface": "Szombathely",
+          "char_start": 4278,
+          "char_end": 4289,
+          "heading": "3.1 Az esemény leírása",
+          "page": 10,
+          "evidence": "olja ## 3.1 Az esemény leírása 2021. április 5-én a 30 számú vasútvonalon közlekedett a 8905 számú személyvonat Pécs - Szombathely viszonylatban. Nagykanizsa állomáson a vonat részére a vágányút a szabad I. vágányra volt beállítva és lezárv"
+        },
+        {
+          "surface": "Szombathely",
+          "char_start": 5476,
+          "char_end": 5487,
+          "heading": "3.1.3 Az esemény helyszíne",
+          "page": 10,
+          "evidence": "Forgalomirányító Rendszer KÖFE állomásaként üzemel. Az állomásról ágazik ki a 17-es számú nem villamosított vasútvonal Szombathely irányába. Az esemény az állomás II. vágányán a 67 számú kitérőn történt. ## 8905 számú vonatnál -, Személyzet = -. -,"
+        },
+        {
+          "surface": "Szombathely",
+          "char_start": 6575,
+          "char_end": 6586,
+          "heading": "3.1.7 A vonatok",
+          "page": 12,
+          "evidence": "lt 4, Egyéb = - ## 3.1.7 A vonatok Az eseményben kettő személyszállító vonat volt érintett, az egyik a Pécs Szombathely viszonylatban közlekedő, 92 55 0418 308-6 pályaszámú mozdonnyal továbbított 8905 számú személyszállító vonat melynek a"
+        },
+        {
+          "surface": "Szombathely",
+          "char_start": 11799,
+          "char_end": 11810,
+          "heading": "A 8905 számú vonat mozdonyvezetőjének tevékenysége:",
+          "page": 16,
+          "evidence": "dete meg Pécs állomáson. A vezénylése szerinti feladata a 8905 számú személyszállító vonat továbbítása Pécs állomásról, Szombathely állomásra. Az Állomási Végrehajtási Utasítás szerint az V. számú váltókezelői őrhelyen szolgálatot teljesítők részletes"
+        },
+        {
+          "surface": "Szombathely állomásra",
+          "char_start": 11799,
+          "char_end": 11820,
+          "heading": "A 8905 számú vonat mozdonyvezetőjének tevékenysége:",
+          "page": 16,
+          "evidence": "dete meg Pécs állomáson. A vezénylése szerinti feladata a 8905 számú személyszállító vonat továbbítása Pécs állomásról, Szombathely állomásra. Az Állomási Végrehajtási Utasítás szerint az V. számú váltókezelői őrhelyen szolgálatot teljesítők részletes munkabeos"
+        }
+      ]
+    },
+    {
+      "name": "Budapest Déli",
+      "surfaces": [
+        "Budapest Déli pályaudvar",
+        "Budapest Déli - pályaudvar"
+      ],
+      "category": "passenger terminal",
+      "relation": "route_point",
+      "relation_detail": "destination of train 855",
+      "confidence": 1.0,
+      "mentions": [
+        {
+          "surface": "Budapest Déli",
+          "char_start": 5125,
+          "char_end": 5138,
+          "heading": "3.1.3 Az esemény helyszíne",
+          "page": 10,
+          "evidence": "3.1.3 Az esemény helyszíne Nagykanizsa állomás a MÁV 30-as fővonal rendelkező, elágazó állomása. A vasútvonal Budapest Déli pályaudvar - Székesfehérvár-Szabadbattyán között, és Szabadi fürdő - Zamárdi felső között kétvágányos, Szabadbattyán -"
+        },
+        {
+          "surface": "Budapest Déli pályaudvar",
+          "char_start": 5125,
+          "char_end": 5149,
+          "heading": "3.1.3 Az esemény helyszíne",
+          "page": 10,
+          "evidence": "3.1.3 Az esemény helyszíne Nagykanizsa állomás a MÁV 30-as fővonal rendelkező, elágazó állomása. A vasútvonal Budapest Déli pályaudvar - Székesfehérvár-Szabadbattyán között, és Szabadi fürdő - Zamárdi felső között kétvágányos, Szabadbattyán - Murakereszt"
+        },
+        {
+          "surface": "Budapest Déli",
+          "char_start": 6842,
+          "char_end": 6855,
+          "heading": "3.1.7 A vonatok",
+          "page": 12,
+          "evidence": "b adatai: kocsiszám: 3 db hossz: 96 m elegytömeg: 208 t A vonat megfékezettsége megfelelő volt. A másik a Nagykanizsa - Budapest Déli - pályaudvar között közlekedő 855 számú távolsági személyszállító vonat, melynek a VTK szerinti főbb adatai: mozdony pá"
+        },
+        {
+          "surface": "Budapest Déli - pályaudvar",
+          "char_start": 6842,
+          "char_end": 6868,
+          "heading": "3.1.7 A vonatok",
+          "page": 12,
+          "evidence": "b adatai: kocsiszám: 3 db hossz: 96 m elegytömeg: 208 t A vonat megfékezettsége megfelelő volt. A másik a Nagykanizsa - Budapest Déli - pályaudvar között közlekedő 855 számú távolsági személyszállító vonat, melynek a VTK szerinti főbb adatai: mozdony pályaszáma: 91"
+        }
+      ]
+    }
+  ]
+}

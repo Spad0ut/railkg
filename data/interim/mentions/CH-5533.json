@@ -1,0 +1,275 @@
+{
+  "doc_id": "CH-5533",
+  "model_version": "gemini-3.7-flash",
+  "entities": [
+    {
+      "name": "Basel SBB",
+      "surfaces": [
+        "Bahnhof Basel SBB",
+        "Basel SBB"
+      ],
+      "category": "station",
+      "relation": "site",
+      "relation_detail": "derailment during station entrance",
+      "confidence": 1.0,
+      "mentions": [
+        {
+          "surface": "Bahnhof Basel SBB",
+          "char_start": 89,
+          "char_end": 106,
+          "heading": "Kurzdarstellung",
+          "page": 5,
+          "evidence": "## Kurzdarstellung Am 29. November 2017 um 16:59 Uhr entgleisten bei der Einfahrt in den Bahnhof Basel SBB drei Zwischenwagen eines ICE-Zuges. Es wurden keine Personen verletzt. Der Sachschaden an der Infrastruktur und an den"
+        },
+        {
+          "surface": "Basel SBB",
+          "char_start": 97,
+          "char_end": 106,
+          "heading": "Kurzdarstellung",
+          "page": 5,
+          "evidence": "## Kurzdarstellung Am 29. November 2017 um 16:59 Uhr entgleisten bei der Einfahrt in den Bahnhof Basel SBB drei Zwischenwagen eines ICE-Zuges. Es wurden keine Personen verletzt. Der Sachschaden an der Infrastruktur und an den"
+        },
+        {
+          "surface": "Bahnhof Basel SBB",
+          "char_start": 318,
+          "char_end": 335,
+          "heading": "Ursache",
+          "page": 6,
+          "evidence": "er Infrastruktur und an den Fahrzeugen war beträchtlich. ## Ursache Die Entgleisung des ICE 75 bei der Einfahrt in den Bahnhof Basel SBB auf der versteilten Doppelkreuzungsweiche 317 ist darauf zurückzuführen, dass infolge des grossen Klaffmasses durch das"
+        },
+        {
+          "surface": "Basel SBB",
+          "char_start": 326,
+          "char_end": 335,
+          "heading": "Ursache",
+          "page": 6,
+          "evidence": "struktur und an den Fahrzeugen war beträchtlich. ## Ursache Die Entgleisung des ICE 75 bei der Einfahrt in den Bahnhof Basel SBB auf der versteilten Doppelkreuzungsweiche 317 ist darauf zurückzuführen, dass infolge des grossen Klaffmasses durch das"
+        },
+        {
+          "surface": "Bahnhof Basel SBB",
+          "char_start": 910,
+          "char_end": 927,
+          "heading": "1.1 Ort des Ereignisses",
+          "page": 8,
+          "evidence": "eichenzungen massgeblich zum Risiko beitragen kann. ## 1.1 Ort des Ereignisses Abbildungen 1 und 2: Ort des Unfalls im Bahnhof Basel SBB. (Quelle der Basiskarten: Bundesamt für Landestopografie). ## 1.3 Ablauf des Ereignisses Der ICE-Zug war mit ungef"
+        },
+        {
+          "surface": "Basel SBB",
+          "char_start": 918,
+          "char_end": 927,
+          "heading": "1.1 Ort des Ereignisses",
+          "page": 8,
+          "evidence": "ngen massgeblich zum Risiko beitragen kann. ## 1.1 Ort des Ereignisses Abbildungen 1 und 2: Ort des Unfalls im Bahnhof Basel SBB. (Quelle der Basiskarten: Bundesamt für Landestopografie). ## 1.3 Ablauf des Ereignisses Der ICE-Zug war mit ungef"
+        },
+        {
+          "surface": "Basel SBB",
+          "char_start": 1164,
+          "char_end": 1174,
+          "heading": "1.3 Ablauf des Ereignisses",
+          "page": 9,
+          "evidence": "gefähr 500 Passagieren besetzt. Er fuhr um etwa 16:53 Uhr im Bahnhof Basel Badischer Bahnhof ab, um nach Basel SBB ins Gleis 5 zu gelangen. Bei der Einfahrt im Bahnhof Basel SBB entgleiste der neunte Wagen auf der Doppelkreuzungsweic"
+        },
+        {
+          "surface": "Bahnhof Basel SBB",
+          "char_start": 1221,
+          "char_end": 1238,
+          "heading": "1.3 Ablauf des Ereignisses",
+          "page": 9,
+          "evidence": "53 Uhr im Bahnhof Basel Badischer Bahnhof ab, um nach Basel SBB ins Gleis 5 zu gelangen. Bei der Einfahrt im Bahnhof Basel SBB entgleiste der neunte Wagen auf der Doppelkreuzungsweiche 317. Als Folge entgleiste danach auch der vorausrollende acht"
+        },
+        {
+          "surface": "Basel SBB",
+          "char_start": 1229,
+          "char_end": 1238,
+          "heading": "1.3 Ablauf des Ereignisses",
+          "page": 9,
+          "evidence": "im Bahnhof Basel Badischer Bahnhof ab, um nach Basel SBB ins Gleis 5 zu gelangen. Bei der Einfahrt im Bahnhof Basel SBB entgleiste der neunte Wagen auf der Doppelkreuzungsweiche 317. Als Folge entgleiste danach auch der vorausrollende acht"
+        },
+        {
+          "surface": "Basel SBB",
+          "char_start": 1614,
+          "char_end": 1623,
+          "heading": "1.3 Ablauf des Ereignisses",
+          "page": 9,
+          "evidence": "wurde die Zugkomposition nicht getrennt. Abbildung 3: Die Fahrstrasse des ICE-Zuges 75 von Basel Badischer Bahnhof bis Basel SBB Gleis 5 ist grün eingezeichnet. Rot markiert ist die Entgleisungsstelle auf der Doppelkreuzungsweiche 317. Die blaue Ma"
+        }
+      ]
+    },
+    {
+      "name": "Doppelkreuzungsweiche 317",
+      "surfaces": [
+        "Doppelkreuzungsweiche 317",
+        "Doppelkreuzungsweiche (DKW) 317",
+        "DKW 317",
+        "Weichenzunge 317"
+      ],
+      "category": "switch",
+      "relation": "site",
+      "relation_detail": "derailment switch",
+      "confidence": 1.0,
+      "mentions": [
+        {
+          "surface": "Doppelkreuzungsweiche 317",
+          "char_start": 356,
+          "char_end": 381,
+          "heading": "Ursache",
+          "page": 6,
+          "evidence": "war beträchtlich. ## Ursache Die Entgleisung des ICE 75 bei der Einfahrt in den Bahnhof Basel SBB auf der versteilten Doppelkreuzungsweiche 317 ist darauf zurückzuführen, dass infolge des grossen Klaffmasses durch das Wegkippen der Stockschiene im Bereich der Wei"
+        },
+        {
+          "surface": "Doppelkreuzungsweiche 317",
+          "char_start": 1275,
+          "char_end": 1300,
+          "heading": "1.3 Ablauf des Ereignisses",
+          "page": 9,
+          "evidence": "m nach Basel SBB ins Gleis 5 zu gelangen. Bei der Einfahrt im Bahnhof Basel SBB entgleiste der neunte Wagen auf der Doppelkreuzungsweiche 317. Als Folge entgleiste danach auch der vorausrollende achte Wagen mit beiden Drehgestellen. Der nachlaufende, zehnte Wag"
+        },
+        {
+          "surface": "Doppelkreuzungsweiche 317",
+          "char_start": 1704,
+          "char_end": 1729,
+          "heading": "1.3 Ablauf des Ereignisses",
+          "page": 9,
+          "evidence": "n Basel Badischer Bahnhof bis Basel SBB Gleis 5 ist grün eingezeichnet. Rot markiert ist die Entgleisungsstelle auf der Doppelkreuzungsweiche 317. Die blaue Markierung zeigt die Endlage des Zuges nach der Entgleisung, in der Mitte die drei entgleisten Wagen. Abbild"
+        },
+        {
+          "surface": "Doppelkreuzungsweiche 317",
+          "char_start": 1982,
+          "char_end": 2007,
+          "heading": "1.3 Ablauf des Ereignisses",
+          "page": 9,
+          "evidence": "e des Zuges nach der Entgleisung. Grüner Pfeil: Fahrtrichtung nach Gleis 5. Entgleiste Wagen Nr. 8 bis 10. Abbildung 5: Doppelkreuzungsweiche 317. Legende: Grüne Pfeile: Fahrstrassenrichtung Gleis 5; Gelber Kreis: Entgleisungsstelle; - 1: Weichenzunge RL; - 2: Weic"
+        },
+        {
+          "surface": "Doppelkreuzungsweiche 317",
+          "char_start": 2681,
+          "char_end": 2706,
+          "heading": "1.7.1.1 Beschreibung der Doppelkreuzungsweiche 317",
+          "page": 11,
+          "evidence": "urch diese Wagen verlassen. ## 1.6.1 Infrastrukturbetreiberin SBB AG, Infrastruktur, Bern ## 1.7.1.1 Beschreibung der Doppelkreuzungsweiche 317 Die Doppelkreuzungsweiche (DKW) 317 ist eine sogenannte versteilte DKW, bei der in einem Strang der Bogenradius durch d"
+        },
+        {
+          "surface": "Doppelkreuzungsweiche (DKW) 317",
+          "char_start": 2711,
+          "char_end": 2742,
+          "heading": "1.7.1.1 Beschreibung der Doppelkreuzungsweiche 317",
+          "page": 11,
+          "evidence": "# 1.6.1 Infrastrukturbetreiberin SBB AG, Infrastruktur, Bern ## 1.7.1.1 Beschreibung der Doppelkreuzungsweiche 317 Die Doppelkreuzungsweiche (DKW) 317 ist eine sogenannte versteilte DKW, bei der in einem Strang der Bogenradius durch das Herzstück hindurch bis an das Wei"
+        },
+        {
+          "surface": "Doppelkreuzungsweiche 317",
+          "char_start": 3006,
+          "char_end": 3031,
+          "heading": "1.7.1.1 Beschreibung der Doppelkreuzungsweiche 317",
+          "page": 11,
+          "evidence": "pitze der Weichenzunge befindet sich 6.5 m hinter dem Beginn des Einfahrbogens mit einem Radius von 185 m. Abbildung 6: Doppelkreuzungsweiche 317. Legende: 1: Weichenzunge RL; 2: Weichenzunge RR; Gelber Pfeil: erste Entgleisungspuren ungefähr 50 cm hinter der Weich"
+        },
+        {
+          "surface": "Weichenzunge 317",
+          "char_start": 4960,
+          "char_end": 4976,
+          "heading": "1.7.1.4.2 Videoaufzeichnung Weichenzunge 317",
+          "page": 15,
+          "evidence": "enenoberkante BS: Stockschiene WZ: Weichenzunge Grün: Radprofil Blaue Pfeile: Klaffmass ## 1.7.1.4.2 Videoaufzeichnung Weichenzunge 317 Die SBB Infrastruktur hat nach dem Unfall mit einer Hochgeschwindigkeitskamera Aufnahmen während acht Überfahrten eines"
+        },
+        {
+          "surface": "Doppelkreuzungsweiche 317",
+          "char_start": 6321,
+          "char_end": 6346,
+          "heading": "1.10.1 Fahrdatenschreiber Zug ICE 75",
+          "page": 22,
+          "evidence": "hgestell MD 530 (Quelle: DB Fernverkehr) ## 1.10.1 Fahrdatenschreiber Zug ICE 75 Zum Zeitpunkt der Entgleisung auf der Doppelkreuzungsweiche 317 war der Zug mit einer Geschwindigkeit von 31 km/h unterwegs. ## 1.11.2.2 Simulationen Die DB Systemtechnik wurde beauf"
+        },
+        {
+          "surface": "Doppelkreuzungsweiche 317",
+          "char_start": 19494,
+          "char_end": 19519,
+          "heading": "2.3 Betriebliche Aspekte",
+          "page": 39,
+          "evidence": "ein Verschleiss der Spurkranzflanke im Bereich von qR-Mass ≤ 8 mm vorliegt. ## 2.3 Betriebliche Aspekte Im Bereich der Doppelkreuzungsweiche 317 ist die Geschwindigkeit auf maximal 40 km/h festgelegt. Zum Entgleisungszeitpunkt fuhr der Zug mit einer Geschwindigkei"
+        }
+      ]
+    },
+    {
+      "name": "Basel Badischer Bahnhof",
+      "surfaces": [
+        "Bahnhof Basel Badischer Bahnhof",
+        "Basel Badischer Bahnhof"
+      ],
+      "category": "station",
+      "relation": "route_point",
+      "relation_detail": "departure station",
+      "confidence": 1.0,
+      "mentions": [
+        {
+          "surface": "Bahnhof Basel Badischer Bahnhof",
+          "char_start": 1113,
+          "char_end": 1147,
+          "heading": "1.3 Ablauf des Ereignisses",
+          "page": 9,
+          "evidence": "3 Ablauf des Ereignisses Der ICE-Zug war mit ungefähr 500 Passagieren besetzt. Er fuhr um etwa 16:53 Uhr im Bahnhof Basel Badischer Bahnhof ab, um nach Basel SBB ins Gleis 5 zu gelangen. Bei der Einfahrt im Bahnhof Basel SBB entgleiste der neunte Wagen"
+        },
+        {
+          "surface": "Basel Badischer Bahnhof",
+          "char_start": 1122,
+          "char_end": 1147,
+          "heading": "1.3 Ablauf des Ereignisses",
+          "page": 9,
+          "evidence": "des Ereignisses Der ICE-Zug war mit ungefähr 500 Passagieren besetzt. Er fuhr um etwa 16:53 Uhr im Bahnhof Basel Badischer Bahnhof ab, um nach Basel SBB ins Gleis 5 zu gelangen. Bei der Einfahrt im Bahnhof Basel SBB entgleiste der neunte Wagen"
+        },
+        {
+          "surface": "Basel Badischer Bahnhof",
+          "char_start": 1586,
+          "char_end": 1609,
+          "heading": "1.3 Ablauf des Ereignisses",
+          "page": 9,
+          "evidence": "links. Durch die Entgleisung wurde die Zugkomposition nicht getrennt. Abbildung 3: Die Fahrstrasse des ICE-Zuges 75 von Basel Badischer Bahnhof bis Basel SBB Gleis 5 ist grün eingezeichnet. Rot markiert ist die Entgleisungsstelle auf der Doppelkreuzungsweiche 317"
+        }
+      ]
+    },
+    {
+      "name": "Gleis 5",
+      "surfaces": [
+        "Gleis 5"
+      ],
+      "category": "track",
+      "relation": "route_point",
+      "relation_detail": "destination track",
+      "confidence": 0.95,
+      "mentions": [
+        {
+          "surface": "Gleis 5",
+          "char_start": 1180,
+          "char_end": 1187,
+          "heading": "1.3 Ablauf des Ereignisses",
+          "page": 9,
+          "evidence": "agieren besetzt. Er fuhr um etwa 16:53 Uhr im Bahnhof Basel Badischer Bahnhof ab, um nach Basel SBB ins Gleis 5 zu gelangen. Bei der Einfahrt im Bahnhof Basel SBB entgleiste der neunte Wagen auf der Doppelkreuzungsweiche 317. Als F"
+        },
+        {
+          "surface": "Gleis 5",
+          "char_start": 1624,
+          "char_end": 1631,
+          "heading": "1.3 Ablauf des Ereignisses",
+          "page": 9,
+          "evidence": "Zugkomposition nicht getrennt. Abbildung 3: Die Fahrstrasse des ICE-Zuges 75 von Basel Badischer Bahnhof bis Basel SBB Gleis 5 ist grün eingezeichnet. Rot markiert ist die Entgleisungsstelle auf der Doppelkreuzungsweiche 317. Die blaue Markierung"
+        },
+        {
+          "surface": "Gleis 5",
+          "char_start": 1929,
+          "char_end": 1936,
+          "heading": "1.3 Ablauf des Ereignisses",
+          "page": 9,
+          "evidence": "Mitte die drei entgleisten Wagen. Abbildung 4: Endlage des Zuges nach der Entgleisung. Grüner Pfeil: Fahrtrichtung nach Gleis 5. Entgleiste Wagen Nr. 8 bis 10. Abbildung 5: Doppelkreuzungsweiche 317. Legende: Grüne Pfeile: Fahrstrassenrichtung Gle"
+        },
+        {
+          "surface": "Gleis 5",
+          "char_start": 2053,
+          "char_end": 2060,
+          "heading": "1.3 Ablauf des Ereignisses",
+          "page": 9,
+          "evidence": "s 5. Entgleiste Wagen Nr. 8 bis 10. Abbildung 5: Doppelkreuzungsweiche 317. Legende: Grüne Pfeile: Fahrstrassenrichtung Gleis 5; Gelber Kreis: Entgleisungsstelle; - 1: Weichenzunge RL; - 2: Weichenzunge RR; Die Stellung der Weiche entspricht nicht"
+        }
+      ]
+    }
+  ]
+}

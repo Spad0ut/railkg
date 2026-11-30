@@ -1,0 +1,28 @@
+# An ERAIL occurrence, the site entity its report names, its evidence text, and the operational point it links to
+
+PREFIX era: <http://data.europa.eu/949/>
+PREFIX railkg: <https://w3id.org/railkg/>
+
+SELECT DISTINCT ?occurrence ?occurrenceDate ?opName ?uopid
+                ?confidence ?evidenceText
+WHERE {
+  GRAPH <https://w3id.org/railkg/graph/accidents/entities> {
+    ?entity a railkg:ReportedEntity ;
+            railkg:occurrence ?occurrence ;
+            railkg:relation "site" ;
+            railkg:evidenceText ?evidenceText .
+    ?link a railkg:InfrastructureLink ;
+          railkg:entity ?entity ;
+          railkg:registerEntry ?entry ;
+          railkg:confidence ?confidence .
+  }
+  GRAPH <https://w3id.org/railkg/graph/accidents/erail> {
+    ?occurrence a railkg:Occurrence ;
+                railkg:occurrenceDate ?occurrenceDate .
+  }
+  # the linked entry's versions, or the entry itself where it has none
+  ?entry (^era:canonicalURI)? ?version .
+  ?version a era:OperationalPoint ;
+           era:uopid ?uopid ;
+           era:opName ?opName .
+}

@@ -1,0 +1,106 @@
+{
+  "doc_id": "DK-10615",
+  "model_version": "gemini-3.7-flash",
+  "entities": [
+    {
+      "name": "97.0",
+      "surfaces": [
+        "kilometer 97.0"
+      ],
+      "category": "kilometre post",
+      "relation": "site",
+      "relation_detail": "near miss site",
+      "confidence": 1.0,
+      "mentions": [
+        {
+          "surface": "kilometer 97.0",
+          "char_start": 417,
+          "char_end": 431,
+          "heading": "Summary",
+          "page": 1,
+          "evidence": "train, which had just been dispatched onto the right line from Slagelse towards Forlev, was at approximately 23:40 near kilometer 97.0, dangerously close to hitting two railway workers, who were walking on the track with their backs turned to the train."
+        },
+        {
+          "surface": "97.0",
+          "char_start": 427,
+          "char_end": 431,
+          "heading": "Summary",
+          "page": 1,
+          "evidence": "ch had just been dispatched onto the right line from Slagelse towards Forlev, was at approximately 23:40 near kilometer 97.0, dangerously close to hitting two railway workers, who were walking on the track with their backs turned to the train."
+        }
+      ]
+    },
+    {
+      "name": "Slagelse",
+      "surfaces": [
+        "Slagelse"
+      ],
+      "category": "station",
+      "relation": "section_endpoint",
+      "relation_detail": "line section endpoint",
+      "confidence": 1.0,
+      "mentions": [
+        {
+          "surface": "Slagelse",
+          "char_start": 104,
+          "char_end": 112,
+          "heading": "English translation of summary, conclusion and recommendation",
+          "page": 1,
+          "evidence": "## NOTE ## English translation of summary, conclusion and recommendation Near miss track workers near Slagelse on 13-09-2024, Occurrence ID ERA DK-10615 . ## Summary On the evening of Friday, September 13, 2024, a trackwork had b"
+        },
+        {
+          "surface": "Slagelse",
+          "char_start": 266,
+          "char_end": 274,
+          "heading": "Summary",
+          "page": 1,
+          "evidence": "DK-10615 . ## Summary On the evening of Friday, September 13, 2024, a trackwork had been initiated on the line between Slagelse and Forlev. A freight train, which had just been dispatched onto the right line from Slagelse towards Forlev, was at ap"
+        },
+        {
+          "surface": "Slagelse",
+          "char_start": 360,
+          "char_end": 368,
+          "heading": "Summary",
+          "page": 1,
+          "evidence": "iated on the line between Slagelse and Forlev. A freight train, which had just been dispatched onto the right line from Slagelse towards Forlev, was at approximately 23:40 near kilometer 97.0, dangerously close to hitting two railway workers, who w"
+        }
+      ]
+    },
+    {
+      "name": "Forlev",
+      "surfaces": [
+        "Forlev"
+      ],
+      "category": "station",
+      "relation": "section_endpoint",
+      "relation_detail": "line section endpoint",
+      "confidence": 1.0,
+      "mentions": [
+        {
+          "surface": "Forlev",
+          "char_start": 279,
+          "char_end": 285,
+          "heading": "Summary",
+          "page": 1,
+          "evidence": "# Summary On the evening of Friday, September 13, 2024, a trackwork had been initiated on the line between Slagelse and Forlev. A freight train, which had just been dispatched onto the right line from Slagelse towards Forlev, was at approximately"
+        },
+        {
+          "surface": "Forlev",
+          "char_start": 377,
+          "char_end": 383,
+          "heading": "Summary",
+          "page": 1,
+          "evidence": "between Slagelse and Forlev. A freight train, which had just been dispatched onto the right line from Slagelse towards Forlev, was at approximately 23:40 near kilometer 97.0, dangerously close to hitting two railway workers, who were walking on"
+        },
+        {
+          "surface": "Forlev",
+          "char_start": 1927,
+          "char_end": 1933,
+          "heading": "Conclusion",
+          "page": 1,
+          "evidence": "workers and the COSS, along with the fact that the railway workers had seen a train traveling on the left track towards Forlev just minutes earlier, reinforced their belief that the line was still blocked. The employees' focus on completing the t"
+        }
+      ]
+    }
+  ]
+}

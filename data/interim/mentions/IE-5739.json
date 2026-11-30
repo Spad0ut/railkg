@@ -1,0 +1,879 @@
+{
+  "doc_id": "IE-5739",
+  "model_version": "gemini-3.7-flash",
+  "entities": [
+    {
+      "name": "Dublin Pearse",
+      "surfaces": [
+        "Pearse",
+        "Dublin Pearse",
+        "Pearse Station"
+      ],
+      "category": "station",
+      "relation": "route_point",
+      "relation_detail": "origin and scheduled destination of train",
+      "confidence": 1.0,
+      "mentions": [
+        {
+          "surface": "Pearse",
+          "char_start": 93,
+          "char_end": 99,
+          "heading": "Report summary",
+          "page": 4,
+          "evidence": "## Report summary On the 12 th August 2018, the 19:43 hrs passenger service from Pearse to Maynooth was being operated by an eight-car 29000 Diesel Multiple Unit (DMU). At approximately 20:04 hrs while p"
+        },
+        {
+          "surface": "Pearse",
+          "char_start": 911,
+          "char_end": 917,
+          "heading": "Report summary",
+          "page": 4,
+          "evidence": "assenger doors have closed and locked. The wrongside door failures re-occurred on the return journey from Maynooth to Pearse, with the train being taken out of service at Connolly Station. The immediate cause of the wrongside door failure was a"
+        },
+        {
+          "surface": "Pearse",
+          "char_start": 4005,
+          "char_end": 4011,
+          "heading": "Summary of the incident",
+          "page": 9,
+          "evidence": "of the incident - 1 On the 12 th August 2018, the 19:43 hrs passenger service (train identification number D910) from Pearse to Maynooth was being operated by an eight-car 29000 DMU (two four-car 29000 DMUs coupled together), with car 29414 lea"
+        },
+        {
+          "surface": "Pearse",
+          "char_start": 5289,
+          "char_end": 5295,
+          "heading": "Summary of the incident",
+          "page": 9,
+          "evidence": "sa Bridge without the wrongside failure reoccurring. - 5 At Maynooth, while waiting to depart for the return journey to Pearse (train identification number P680), the Driver carried out a number of checks to try and recreate the wrongside failure"
+        },
+        {
+          "surface": "Pearse",
+          "char_start": 6286,
+          "char_end": 6292,
+          "heading": "Infrastructure",
+          "page": 10,
+          "evidence": "as taken out of service and taken to Drogheda Train Care Depot for investigation. ## Infrastructure - 8 The route from Pearse to Maynooth is a double line section of flat bottom continuously welded rail (CWR) track mounted on concrete sleepers i"
+        },
+        {
+          "surface": "Pearse",
+          "char_start": 6499,
+          "char_end": 6505,
+          "heading": "Infrastructure",
+          "page": 10,
+          "evidence": "ck mounted on concrete sleepers in ballast. - 9 Ashtown Station is a commuter railway station in Fingal (Dublin) on the Pearse to Maynooth and Docklands to M3 Parkway commuter services, see Figure 1. - 10 The infrastructure was not found to be c"
+        },
+        {
+          "surface": "Pearse",
+          "char_start": 6715,
+          "char_end": 6721,
+          "heading": "Infrastructure",
+          "page": 10,
+          "evidence": "tructure was not found to be contributory to the incident. Figure 1 - Section of route map for IÉ suburban service from Pearse to Maynooth ## Rolling Stock - 11 The train involved in the incident was an eight-car 29000 DMU manufactur"
+        },
+        {
+          "surface": "Pearse",
+          "char_start": 7271,
+          "char_end": 7277,
+          "heading": "Rolling Stock",
+          "page": 11,
+          "evidence": "of cars 29115, 29215, 29315, 29415 (Unit 15) and 29114, 29214, 29314 and 29414 (Unit 14). Car 29414 was leading for the Pearse to Maynooth service, and car 29115 was leading from Maynooth to Pearse (the train terminated in Connolly due to the doo"
+        },
+        {
+          "surface": "Pearse",
+          "char_start": 7342,
+          "char_end": 7348,
+          "heading": "Rolling Stock",
+          "page": 11,
+          "evidence": "d 29414 (Unit 14). Car 29414 was leading for the Pearse to Maynooth service, and car 29115 was leading from Maynooth to Pearse (the train terminated in Connolly due to the door fault), see Figure 2. - 13 An eight-car 29000 DMU train consist is 1"
+        },
+        {
+          "surface": "Dublin Pearse",
+          "char_start": 8580,
+          "char_end": 8593,
+          "heading": "Signalling and communications",
+          "page": 12,
+          "evidence": "ure 2 - Train consist with the directions of travel ## Signalling and communications - 17 The double track route from Dublin Pearse to Maynooth is signalled using three and four aspect colour light signals. This section of track from Pearse to Broombr"
+        },
+        {
+          "surface": "Pearse",
+          "char_start": 8587,
+          "char_end": 8593,
+          "heading": "Signalling and communications",
+          "page": 12,
+          "evidence": "Train consist with the directions of travel ## Signalling and communications - 17 The double track route from Dublin Pearse to Maynooth is signalled using three and four aspect colour light signals. This section of track from Pearse to Broombr"
+        },
+        {
+          "surface": "Pearse",
+          "char_start": 8696,
+          "char_end": 8702,
+          "heading": "Signalling and communications",
+          "page": 12,
+          "evidence": "rom Dublin Pearse to Maynooth is signalled using three and four aspect colour light signals. This section of track from Pearse to Broombridge is controlled by the CTC Central Signaller based in CTC, Connolly; and the section of track from Broombr"
+        },
+        {
+          "surface": "Pearse",
+          "char_start": 9392,
+          "char_end": 9398,
+          "heading": "Operations",
+          "page": 12,
+          "evidence": "th a Continuous Automatic Warning System (CAWS). - 21 The train service identification numbers involved were the D910 (Pearse to Maynooth) and P680 (Maynooth to Pearse). - 22 The competency of the Driver and the Suburban Regulator will be discu"
+        },
+        {
+          "surface": "Pearse",
+          "char_start": 9434,
+          "char_end": 9440,
+          "heading": "Operations",
+          "page": 12,
+          "evidence": "CAWS). - 21 The train service identification numbers involved were the D910 (Pearse to Maynooth) and P680 (Maynooth to Pearse). - 22 The competency of the Driver and the Suburban Regulator will be discussed in paragraphs 27 and 28. ## Parties"
+        },
+        {
+          "surface": "Pearse",
+          "char_start": 19631,
+          "char_end": 19637,
+          "heading": "Events during the incident",
+          "page": 29,
+          "evidence": "out the wrongside failure re-occurring. - 92 At Maynooth, while waiting to depart for the return journey to Pearse, the Driver carried out a number of checks to try and recreate the wrongside failure. The failure could not be re"
+        },
+        {
+          "surface": "Pearse",
+          "char_start": 20443,
+          "char_end": 20449,
+          "heading": "Events during the incident",
+          "page": 30,
+          "evidence": "C also contacted the CTC Duty Manager. - 93 At 20:46 hrs, the Driver departed Maynooth Station to travel to Pearse Station, with carriage 29115 now leading. The Driver continued to check the timing of the illumination of the blue D"
+        },
+        {
+          "surface": "Pearse Station",
+          "char_start": 20443,
+          "char_end": 20458,
+          "heading": "Events during the incident",
+          "page": 30,
+          "evidence": "C also contacted the CTC Duty Manager. - 93 At 20:46 hrs, the Driver departed Maynooth Station to travel to Pearse Station, with carriage 29115 now leading. The Driver continued to check the timing of the illumination of the blue DILs and"
+        }
+      ]
+    },
+    {
+      "name": "Ashtown",
+      "surfaces": [
+        "Ashtown Station",
+        "Ashtown"
+      ],
+      "category": "station",
+      "relation": "site",
+      "relation_detail": "initial wrongside door failure",
+      "confidence": 1.0,
+      "mentions": [
+        {
+          "surface": "Ashtown",
+          "char_start": 238,
+          "char_end": 245,
+          "heading": "Report summary",
+          "page": 4,
+          "evidence": "being operated by an eight-car 29000 Diesel Multiple Unit (DMU). At approximately 20:04 hrs while preparing to depart Ashtown Station the driver pressed the passenger doors close button on the driver's console when he saw that all passengers had"
+        },
+        {
+          "surface": "Ashtown Station",
+          "char_start": 238,
+          "char_end": 253,
+          "heading": "Report summary",
+          "page": 4,
+          "evidence": "being operated by an eight-car 29000 Diesel Multiple Unit (DMU). At approximately 20:04 hrs while preparing to depart Ashtown Station the driver pressed the passenger doors close button on the driver's console when he saw that all passengers had disemba"
+        },
+        {
+          "surface": "Ashtown",
+          "char_start": 4202,
+          "char_end": 4209,
+          "heading": "Summary of the incident",
+          "page": 9,
+          "evidence": "29000 DMUs coupled together), with car 29414 leading. - 2 At approximately 20:04 hrs while preparing to depart Ashtown Station the Driver pressed the passenger doors close button on the driver's console when he saw that a"
+        },
+        {
+          "surface": "Ashtown Station",
+          "char_start": 4202,
+          "char_end": 4218,
+          "heading": "Summary of the incident",
+          "page": 9,
+          "evidence": "29000 DMUs coupled together), with car 29414 leading. - 2 At approximately 20:04 hrs while preparing to depart Ashtown Station the Driver pressed the passenger doors close button on the driver's console when he saw that all passe"
+        },
+        {
+          "surface": "Ashtown",
+          "char_start": 4996,
+          "char_end": 5003,
+          "heading": "Summary of the incident",
+          "page": 9,
+          "evidence": "e DILs illuminated and the amber external lights extinguished, when the doors were closed, before departing Ashtown Station and continued on his journey. - 4 En route to Maynooth, the train served Navan Road Parkway, Castleknock, Coolm"
+        },
+        {
+          "surface": "Ashtown Station",
+          "char_start": 4996,
+          "char_end": 5011,
+          "heading": "Summary of the incident",
+          "page": 9,
+          "evidence": "e DILs illuminated and the amber external lights extinguished, when the doors were closed, before departing Ashtown Station and continued on his journey. - 4 En route to Maynooth, the train served Navan Road Parkway, Castleknock, Coolmine, Clo"
+        },
+        {
+          "surface": "Ashtown",
+          "char_start": 5867,
+          "char_end": 5874,
+          "heading": "Summary of the incident",
+          "page": 9,
+          "evidence": "the door off so it could not be opened by passengers, who remained on the train. - 6 On the approach to Ashtown Station, on the return journey, with car 29115 now leading, the Driver contacted the Suburban Regulator CTC"
+        },
+        {
+          "surface": "Ashtown Station",
+          "char_start": 5867,
+          "char_end": 5883,
+          "heading": "Summary of the incident",
+          "page": 9,
+          "evidence": "the door off so it could not be opened by passengers, who remained on the train. - 6 On the approach to Ashtown Station, on the return journey, with car 29115 now leading, the Driver contacted the Suburban Regulator CTC to advise"
+        },
+        {
+          "surface": "Ashtown",
+          "char_start": 6427,
+          "char_end": 6434,
+          "heading": "Infrastructure",
+          "page": 10,
+          "evidence": "a double line section of flat bottom continuously welded rail (CWR) track mounted on concrete sleepers in ballast. - 9 Ashtown Station is a commuter railway station in Fingal (Dublin) on the Pearse to Maynooth and Docklands to M3 Parkway commuter"
+        },
+        {
+          "surface": "Ashtown Station",
+          "char_start": 6427,
+          "char_end": 6442,
+          "heading": "Infrastructure",
+          "page": 10,
+          "evidence": "a double line section of flat bottom continuously welded rail (CWR) track mounted on concrete sleepers in ballast. - 9 Ashtown Station is a commuter railway station in Fingal (Dublin) on the Pearse to Maynooth and Docklands to M3 Parkway commuter service"
+        },
+        {
+          "surface": "Ashtown",
+          "char_start": 18552,
+          "char_end": 18559,
+          "heading": "Events during the incident",
+          "page": 29,
+          "evidence": ". ## Events during the incident - 88 At approximately 20:04 hrs, on the 12 th August 2018, while preparing to depart Ashtown Station the Driver pressed the passenger doors close button when he saw that all passengers had disembark"
+        },
+        {
+          "surface": "Ashtown Station",
+          "char_start": 18552,
+          "char_end": 18567,
+          "heading": "Events during the incident",
+          "page": 29,
+          "evidence": ". ## Events during the incident - 88 At approximately 20:04 hrs, on the 12 th August 2018, while preparing to depart Ashtown Station the Driver pressed the passenger doors close button when he saw that all passengers had disembarked and b"
+        },
+        {
+          "surface": "Ashtown",
+          "char_start": 19294,
+          "char_end": 19301,
+          "heading": "Events during the incident",
+          "page": 29,
+          "evidence": "er external lights extinguished, when the doors were closed; the fault did not re-occur. The Driver then departed Ashtown Station and continued on his journey with the passengers. - 91 En route to Maynooth, the train served Navan Ro"
+        },
+        {
+          "surface": "Ashtown Station",
+          "char_start": 19294,
+          "char_end": 19310,
+          "heading": "Events during the incident",
+          "page": 29,
+          "evidence": "er external lights extinguished, when the doors were closed; the fault did not re-occur. The Driver then departed Ashtown Station and continued on his journey with the passengers. - 91 En route to Maynooth, the train served Navan Road Parkwa"
+        }
+      ]
+    },
+    {
+      "name": "Navan Road Parkway",
+      "surfaces": [
+        "Navan Road Parkway",
+        "Navan Road Parkway Station"
+      ],
+      "category": "station",
+      "relation": "site",
+      "relation_detail": "wrongside door failure re-occurred",
+      "confidence": 1.0,
+      "mentions": [
+        {
+          "surface": "Navan Road Parkway",
+          "char_start": 5085,
+          "char_end": 5103,
+          "heading": "Summary of the incident",
+          "page": 9,
+          "evidence": "re closed, before departing Ashtown Station and continued on his journey. - 4 En route to Maynooth, the train served Navan Road Parkway, Castleknock, Coolmine, Clonsilla Leixlip Confey and Leixlip Louisa Bridge without the wrongside failure reoccurring. -"
+        },
+        {
+          "surface": "Navan Road Parkway",
+          "char_start": 19413,
+          "char_end": 19431,
+          "heading": "Events during the incident",
+          "page": 29,
+          "evidence": "Ashtown Station and continued on his journey with the passengers. - 91 En route to Maynooth, the train served Navan Road Parkway, Castleknock, Coolmine, Clonsilla Leixlip Confey and Leixlip Louisa Bridge without the wrongside failure re-occurring."
+        },
+        {
+          "surface": "Navan Road Parkway",
+          "char_start": 22035,
+          "char_end": 22053,
+          "heading": "Events during the incident",
+          "page": 30,
+          "evidence": "incident and his decision to terminate at Connolly. - 98 The Nexala telemetry identified that the fault re-occurred at Navan Road Parkway Station. ## Events after the incident - 99 The train was taken out of service at Connolly and transferred to CME Main"
+        },
+        {
+          "surface": "Navan Road Parkway Station",
+          "char_start": 22035,
+          "char_end": 22061,
+          "heading": "Events during the incident",
+          "page": 30,
+          "evidence": "incident and his decision to terminate at Connolly. - 98 The Nexala telemetry identified that the fault re-occurred at Navan Road Parkway Station. ## Events after the incident - 99 The train was taken out of service at Connolly and transferred to CME Maintenance"
+        }
+      ]
+    },
+    {
+      "name": "Castleknock",
+      "surfaces": [
+        "Castleknock",
+        "Castleknock Station"
+      ],
+      "category": "station",
+      "relation": "site",
+      "relation_detail": "wrongside door failure reoccurred",
+      "confidence": 1.0,
+      "mentions": [
+        {
+          "surface": "Castleknock",
+          "char_start": 5105,
+          "char_end": 5116,
+          "heading": "Summary of the incident",
+          "page": 9,
+          "evidence": "departing Ashtown Station and continued on his journey. - 4 En route to Maynooth, the train served Navan Road Parkway, Castleknock, Coolmine, Clonsilla Leixlip Confey and Leixlip Louisa Bridge without the wrongside failure reoccurring. - 5 At Maynoot"
+        },
+        {
+          "surface": "Castleknock",
+          "char_start": 19433,
+          "char_end": 19444,
+          "heading": "Events during the incident",
+          "page": 29,
+          "evidence": "nd continued on his journey with the passengers. - 91 En route to Maynooth, the train served Navan Road Parkway, Castleknock, Coolmine, Clonsilla Leixlip Confey and Leixlip Louisa Bridge without the wrongside failure re-occurring. - 92 At May"
+        },
+        {
+          "surface": "Castleknock",
+          "char_start": 20975,
+          "char_end": 20986,
+          "heading": "Events during the incident",
+          "page": 30,
+          "evidence": "oors were closing and the external lights were illuminated. - 95 The wrongside door failure reoccurred at Castleknock Station and the Driver tested the doors (while the Suburban Regulator CTC observed the rear two carriag"
+        },
+        {
+          "surface": "Castleknock Station",
+          "char_start": 20975,
+          "char_end": 20995,
+          "heading": "Events during the incident",
+          "page": 30,
+          "evidence": "oors were closing and the external lights were illuminated. - 95 The wrongside door failure reoccurred at Castleknock Station and the Driver tested the doors (while the Suburban Regulator CTC observed the rear two carriages from"
+        }
+      ]
+    },
+    {
+      "name": "Coolmine",
+      "surfaces": [
+        "Coolmine",
+        "Coolmine Station"
+      ],
+      "category": "station",
+      "relation": "site",
+      "relation_detail": "wrongside door failure reported",
+      "confidence": 1.0,
+      "mentions": [
+        {
+          "surface": "Coolmine",
+          "char_start": 5118,
+          "char_end": 5126,
+          "heading": "Summary of the incident",
+          "page": 9,
+          "evidence": "htown Station and continued on his journey. - 4 En route to Maynooth, the train served Navan Road Parkway, Castleknock, Coolmine, Clonsilla Leixlip Confey and Leixlip Louisa Bridge without the wrongside failure reoccurring. - 5 At Maynooth, while w"
+        },
+        {
+          "surface": "Coolmine",
+          "char_start": 19446,
+          "char_end": 19454,
+          "heading": "Events during the incident",
+          "page": 29,
+          "evidence": "on his journey with the passengers. - 91 En route to Maynooth, the train served Navan Road Parkway, Castleknock, Coolmine, Clonsilla Leixlip Confey and Leixlip Louisa Bridge without the wrongside failure re-occurring. - 92 At Maynooth, wh"
+        },
+        {
+          "surface": "Coolmine",
+          "char_start": 20708,
+          "char_end": 20716,
+          "heading": "Events during the incident",
+          "page": 30,
+          "evidence": "nal amber lights. Nexala telemetry identified that the wrongside failures occurred again at Leixlip. - 94 At Coolmine Station the Driver contacted the Suburban Regulator CTC to inform him that the blue DILs were illuminating while a"
+        },
+        {
+          "surface": "Coolmine Station",
+          "char_start": 20708,
+          "char_end": 20724,
+          "heading": "Events during the incident",
+          "page": 30,
+          "evidence": "nal amber lights. Nexala telemetry identified that the wrongside failures occurred again at Leixlip. - 94 At Coolmine Station the Driver contacted the Suburban Regulator CTC to inform him that the blue DILs were illuminating while a number"
+        }
+      ]
+    },
+    {
+      "name": "Clonsilla",
+      "surfaces": [
+        "Clonsilla"
+      ],
+      "category": "station",
+      "relation": "route_point",
+      "relation_detail": "scheduled stop",
+      "confidence": 1.0,
+      "mentions": [
+        {
+          "surface": "Clonsilla",
+          "char_start": 5128,
+          "char_end": 5137,
+          "heading": "Summary of the incident",
+          "page": 9,
+          "evidence": "ion and continued on his journey. - 4 En route to Maynooth, the train served Navan Road Parkway, Castleknock, Coolmine, Clonsilla Leixlip Confey and Leixlip Louisa Bridge without the wrongside failure reoccurring. - 5 At Maynooth, while waiting to d"
+        },
+        {
+          "surface": "Clonsilla",
+          "char_start": 8860,
+          "char_end": 8869,
+          "heading": "Signalling and communications",
+          "page": 12,
+          "evidence": "TC Central Signaller based in CTC, Connolly; and the section of track from Broombridge to Maynooth is controlled by the Clonsilla Signaller. Track Circuit Block regulations apply to this route. - 18 The means of communication between train drivers"
+        },
+        {
+          "surface": "Clonsilla",
+          "char_start": 19456,
+          "char_end": 19465,
+          "heading": "Events during the incident",
+          "page": 29,
+          "evidence": "journey with the passengers. - 91 En route to Maynooth, the train served Navan Road Parkway, Castleknock, Coolmine, Clonsilla Leixlip Confey and Leixlip Louisa Bridge without the wrongside failure re-occurring. - 92 At Maynooth, while waitin"
+        }
+      ]
+    },
+    {
+      "name": "Leixlip Confey",
+      "surfaces": [
+        "Leixlip Confey"
+      ],
+      "category": "station",
+      "relation": "route_point",
+      "relation_detail": "scheduled stop",
+      "confidence": 1.0,
+      "mentions": [
+        {
+          "surface": "Leixlip Confey",
+          "char_start": 5138,
+          "char_end": 5152,
+          "heading": "Summary of the incident",
+          "page": 9,
+          "evidence": "ntinued on his journey. - 4 En route to Maynooth, the train served Navan Road Parkway, Castleknock, Coolmine, Clonsilla Leixlip Confey and Leixlip Louisa Bridge without the wrongside failure reoccurring. - 5 At Maynooth, while waiting to depart for the r"
+        },
+        {
+          "surface": "Leixlip Confey",
+          "char_start": 19466,
+          "char_end": 19480,
+          "heading": "Events during the incident",
+          "page": 29,
+          "evidence": "with the passengers. - 91 En route to Maynooth, the train served Navan Road Parkway, Castleknock, Coolmine, Clonsilla Leixlip Confey and Leixlip Louisa Bridge without the wrongside failure re-occurring. - 92 At Maynooth, while waiting to depart"
+        }
+      ]
+    },
+    {
+      "name": "Leixlip Louisa Bridge",
+      "surfaces": [
+        "Leixlip Louisa Bridge"
+      ],
+      "category": "station",
+      "relation": "route_point",
+      "relation_detail": "scheduled stop",
+      "confidence": 1.0,
+      "mentions": [
+        {
+          "surface": "Leixlip Louisa Bridge",
+          "char_start": 5157,
+          "char_end": 5178,
+          "heading": "Summary of the incident",
+          "page": 9,
+          "evidence": "ney. - 4 En route to Maynooth, the train served Navan Road Parkway, Castleknock, Coolmine, Clonsilla Leixlip Confey and Leixlip Louisa Bridge without the wrongside failure reoccurring. - 5 At Maynooth, while waiting to depart for the return journey to Pearse (t"
+        },
+        {
+          "surface": "Leixlip Louisa Bridge",
+          "char_start": 19485,
+          "char_end": 19506,
+          "heading": "Events during the incident",
+          "page": 29,
+          "evidence": "s. - 91 En route to Maynooth, the train served Navan Road Parkway, Castleknock, Coolmine, Clonsilla Leixlip Confey and Leixlip Louisa Bridge without the wrongside failure re-occurring. - 92 At Maynooth, while waiting to depart for the return journey"
+        }
+      ]
+    },
+    {
+      "name": "Leixlip",
+      "surfaces": [
+        "Leixlip"
+      ],
+      "category": "station",
+      "relation": "site",
+      "relation_detail": "wrongside door failure reoccurred",
+      "confidence": 1.0,
+      "mentions": [
+        {
+          "surface": "Leixlip",
+          "char_start": 5138,
+          "char_end": 5145,
+          "heading": "Summary of the incident",
+          "page": 9,
+          "evidence": "ntinued on his journey. - 4 En route to Maynooth, the train served Navan Road Parkway, Castleknock, Coolmine, Clonsilla Leixlip Confey and Leixlip Louisa Bridge without the wrongside failure reoccurring. - 5 At Maynooth, while waiting to depart fo"
+        },
+        {
+          "surface": "Leixlip",
+          "char_start": 5157,
+          "char_end": 5164,
+          "heading": "Summary of the incident",
+          "page": 9,
+          "evidence": "ney. - 4 En route to Maynooth, the train served Navan Road Parkway, Castleknock, Coolmine, Clonsilla Leixlip Confey and Leixlip Louisa Bridge without the wrongside failure reoccurring. - 5 At Maynooth, while waiting to depart for the return journe"
+        },
+        {
+          "surface": "Leixlip",
+          "char_start": 19466,
+          "char_end": 19473,
+          "heading": "Events during the incident",
+          "page": 29,
+          "evidence": "with the passengers. - 91 En route to Maynooth, the train served Navan Road Parkway, Castleknock, Coolmine, Clonsilla Leixlip Confey and Leixlip Louisa Bridge without the wrongside failure re-occurring. - 92 At Maynooth, while waiting to d"
+        },
+        {
+          "surface": "Leixlip",
+          "char_start": 19485,
+          "char_end": 19492,
+          "heading": "Events during the incident",
+          "page": 29,
+          "evidence": "s. - 91 En route to Maynooth, the train served Navan Road Parkway, Castleknock, Coolmine, Clonsilla Leixlip Confey and Leixlip Louisa Bridge without the wrongside failure re-occurring. - 92 At Maynooth, while waiting to depart for the re"
+        },
+        {
+          "surface": "Leixlip",
+          "char_start": 20690,
+          "char_end": 20697,
+          "heading": "Events during the incident",
+          "page": 30,
+          "evidence": "Ls and the external amber lights. Nexala telemetry identified that the wrongside failures occurred again at Leixlip. - 94 At Coolmine Station the Driver contacted the Suburban Regulator CTC to inform him that the blue DILs were illu"
+        }
+      ]
+    },
+    {
+      "name": "Maynooth",
+      "surfaces": [
+        "Maynooth",
+        "Maynooth Station"
+      ],
+      "category": "station",
+      "relation": "site",
+      "relation_detail": "wrongside door failure recreated",
+      "confidence": 1.0,
+      "mentions": [
+        {
+          "surface": "Maynooth",
+          "char_start": 105,
+          "char_end": 113,
+          "heading": "Report summary",
+          "page": 4,
+          "evidence": "## Report summary On the 12 th August 2018, the 19:43 hrs passenger service from Pearse to Maynooth was being operated by an eight-car 29000 Diesel Multiple Unit (DMU). At approximately 20:04 hrs while preparing to de"
+        },
+        {
+          "surface": "Maynooth",
+          "char_start": 899,
+          "char_end": 907,
+          "heading": "Report summary",
+          "page": 4,
+          "evidence": "when the passenger doors have closed and locked. The wrongside door failures re-occurred on the return journey from Maynooth to Pearse, with the train being taken out of service at Connolly Station. The immediate cause of the wrongside door fai"
+        },
+        {
+          "surface": "Maynooth",
+          "char_start": 4015,
+          "char_end": 4023,
+          "heading": "Summary of the incident",
+          "page": 9,
+          "evidence": "cident - 1 On the 12 th August 2018, the 19:43 hrs passenger service (train identification number D910) from Pearse to Maynooth was being operated by an eight-car 29000 DMU (two four-car 29000 DMUs coupled together), with car 29414 leading. - 2 At"
+        },
+        {
+          "surface": "Maynooth",
+          "char_start": 5058,
+          "char_end": 5066,
+          "heading": "Summary of the incident",
+          "page": 9,
+          "evidence": "shed, when the doors were closed, before departing Ashtown Station and continued on his journey. - 4 En route to Maynooth, the train served Navan Road Parkway, Castleknock, Coolmine, Clonsilla Leixlip Confey and Leixlip Louisa Bridge without"
+        },
+        {
+          "surface": "Maynooth",
+          "char_start": 5229,
+          "char_end": 5237,
+          "heading": "Summary of the incident",
+          "page": 9,
+          "evidence": "leknock, Coolmine, Clonsilla Leixlip Confey and Leixlip Louisa Bridge without the wrongside failure reoccurring. - 5 At Maynooth, while waiting to depart for the return journey to Pearse (train identification number P680), the Driver carried out a"
+        },
+        {
+          "surface": "Maynooth",
+          "char_start": 6296,
+          "char_end": 6304,
+          "heading": "Infrastructure",
+          "page": 10,
+          "evidence": "ut of service and taken to Drogheda Train Care Depot for investigation. ## Infrastructure - 8 The route from Pearse to Maynooth is a double line section of flat bottom continuously welded rail (CWR) track mounted on concrete sleepers in ballast. -"
+        },
+        {
+          "surface": "Maynooth",
+          "char_start": 6509,
+          "char_end": 6517,
+          "heading": "Infrastructure",
+          "page": 10,
+          "evidence": "on concrete sleepers in ballast. - 9 Ashtown Station is a commuter railway station in Fingal (Dublin) on the Pearse to Maynooth and Docklands to M3 Parkway commuter services, see Figure 1. - 10 The infrastructure was not found to be contributory"
+        },
+        {
+          "surface": "Maynooth",
+          "char_start": 6725,
+          "char_end": 6733,
+          "heading": "Infrastructure",
+          "page": 10,
+          "evidence": "as not found to be contributory to the incident. Figure 1 - Section of route map for IÉ suburban service from Pearse to Maynooth ## Rolling Stock - 11 The train involved in the incident was an eight-car 29000 DMU manufactured by Span"
+        },
+        {
+          "surface": "Maynooth",
+          "char_start": 7281,
+          "char_end": 7289,
+          "heading": "Rolling Stock",
+          "page": 11,
+          "evidence": "115, 29215, 29315, 29415 (Unit 15) and 29114, 29214, 29314 and 29414 (Unit 14). Car 29414 was leading for the Pearse to Maynooth service, and car 29115 was leading from Maynooth to Pearse (the train terminated in Connolly due to the door fault), se"
+        },
+        {
+          "surface": "Maynooth",
+          "char_start": 7330,
+          "char_end": 7338,
+          "heading": "Rolling Stock",
+          "page": 11,
+          "evidence": "14, 29314 and 29414 (Unit 14). Car 29414 was leading for the Pearse to Maynooth service, and car 29115 was leading from Maynooth to Pearse (the train terminated in Connolly due to the door fault), see Figure 2. - 13 An eight-car 29000 DMU train co"
+        },
+        {
+          "surface": "Maynooth",
+          "char_start": 8597,
+          "char_end": 8605,
+          "heading": "Signalling and communications",
+          "page": 12,
+          "evidence": "sist with the directions of travel ## Signalling and communications - 17 The double track route from Dublin Pearse to Maynooth is signalled using three and four aspect colour light signals. This section of track from Pearse to Broombridge is cont"
+        },
+        {
+          "surface": "Maynooth",
+          "char_start": 8830,
+          "char_end": 8838,
+          "heading": "Signalling and communications",
+          "page": 12,
+          "evidence": "mbridge is controlled by the CTC Central Signaller based in CTC, Connolly; and the section of track from Broombridge to Maynooth is controlled by the Clonsilla Signaller. Track Circuit Block regulations apply to this route. - 18 The means of commu"
+        },
+        {
+          "surface": "Maynooth",
+          "char_start": 9402,
+          "char_end": 9410,
+          "heading": "Operations",
+          "page": 12,
+          "evidence": "nuous Automatic Warning System (CAWS). - 21 The train service identification numbers involved were the D910 (Pearse to Maynooth) and P680 (Maynooth to Pearse). - 22 The competency of the Driver and the Suburban Regulator will be discussed in para"
+        },
+        {
+          "surface": "Maynooth",
+          "char_start": 9422,
+          "char_end": 9430,
+          "heading": "Operations",
+          "page": 12,
+          "evidence": "ing System (CAWS). - 21 The train service identification numbers involved were the D910 (Pearse to Maynooth) and P680 (Maynooth to Pearse). - 22 The competency of the Driver and the Suburban Regulator will be discussed in paragraphs 27 and 28. #"
+        },
+        {
+          "surface": "Maynooth",
+          "char_start": 19386,
+          "char_end": 19394,
+          "heading": "Events during the incident",
+          "page": 29,
+          "evidence": "he Driver then departed Ashtown Station and continued on his journey with the passengers. - 91 En route to Maynooth, the train served Navan Road Parkway, Castleknock, Coolmine, Clonsilla Leixlip Confey and Leixlip Louisa Bridge without"
+        },
+        {
+          "surface": "Maynooth",
+          "char_start": 19561,
+          "char_end": 19569,
+          "heading": "Events during the incident",
+          "page": 29,
+          "evidence": "ock, Coolmine, Clonsilla Leixlip Confey and Leixlip Louisa Bridge without the wrongside failure re-occurring. - 92 At Maynooth, while waiting to depart for the return journey to Pearse, the Driver carried out a number of checks to"
+        },
+        {
+          "surface": "Maynooth",
+          "char_start": 20408,
+          "char_end": 20416,
+          "heading": "Events during the incident",
+          "page": 30,
+          "evidence": "recorded. The Suburban Regulator CTC also contacted the CTC Duty Manager. - 93 At 20:46 hrs, the Driver departed Maynooth Station to travel to Pearse Station, with carriage 29115 now leading. The Driver continued to check the timing"
+        },
+        {
+          "surface": "Maynooth Station",
+          "char_start": 20408,
+          "char_end": 20425,
+          "heading": "Events during the incident",
+          "page": 30,
+          "evidence": "recorded. The Suburban Regulator CTC also contacted the CTC Duty Manager. - 93 At 20:46 hrs, the Driver departed Maynooth Station to travel to Pearse Station, with carriage 29115 now leading. The Driver continued to check the timing of the il"
+        }
+      ]
+    },
+    {
+      "name": "Connolly",
+      "surfaces": [
+        "Connolly Station",
+        "Connolly"
+      ],
+      "category": "station",
+      "relation": "route_point",
+      "relation_detail": "service terminated early",
+      "confidence": 1.0,
+      "mentions": [
+        {
+          "surface": "Connolly",
+          "char_start": 964,
+          "char_end": 972,
+          "heading": "Report summary",
+          "page": 4,
+          "evidence": "e door failures re-occurred on the return journey from Maynooth to Pearse, with the train being taken out of service at Connolly Station. The immediate cause of the wrongside door failure was as a result of unwanted contact of the Door Interlock L"
+        },
+        {
+          "surface": "Connolly Station",
+          "char_start": 964,
+          "char_end": 980,
+          "heading": "Report summary",
+          "page": 4,
+          "evidence": "e door failures re-occurred on the return journey from Maynooth to Pearse, with the train being taken out of service at Connolly Station. The immediate cause of the wrongside door failure was as a result of unwanted contact of the Door Interlock Loop cri"
+        },
+        {
+          "surface": "Connolly",
+          "char_start": 6133,
+          "char_end": 6141,
+          "heading": "Summary of the incident",
+          "page": 9,
+          "evidence": "wrongside failure had reoccurred on additional doors. The Suburban Regulator CTC arranged for the train to terminate at Connolly Station. - 7 The train was taken out of service and taken to Drogheda Train Care Depot for investigation. ## Infrastru"
+        },
+        {
+          "surface": "Connolly Station",
+          "char_start": 6133,
+          "char_end": 6149,
+          "heading": "Summary of the incident",
+          "page": 9,
+          "evidence": "wrongside failure had reoccurred on additional doors. The Suburban Regulator CTC arranged for the train to terminate at Connolly Station. - 7 The train was taken out of service and taken to Drogheda Train Care Depot for investigation. ## Infrastructure -"
+        },
+        {
+          "surface": "Connolly",
+          "char_start": 7374,
+          "char_end": 7382,
+          "heading": "Rolling Stock",
+          "page": 11,
+          "evidence": "leading for the Pearse to Maynooth service, and car 29115 was leading from Maynooth to Pearse (the train terminated in Connolly due to the door fault), see Figure 2. - 13 An eight-car 29000 DMU train consist is 162.52 metres (m) in length with a"
+        },
+        {
+          "surface": "Connolly",
+          "char_start": 8775,
+          "char_end": 8783,
+          "heading": "Signalling and communications",
+          "page": 12,
+          "evidence": "ight signals. This section of track from Pearse to Broombridge is controlled by the CTC Central Signaller based in CTC, Connolly; and the section of track from Broombridge to Maynooth is controlled by the Clonsilla Signaller. Track Circuit Block re"
+        },
+        {
+          "surface": "Connolly",
+          "char_start": 21770,
+          "char_end": 21778,
+          "heading": "Events during the incident",
+          "page": 30,
+          "evidence": "; the fault did not reoccur. - 97 The Suburban Regulator CTC advised the Driver that he would terminate the service at Connolly Station and the Driver advised that he would be extra vigilant en route. The Suburban Regulator CTC advised the CTC Dut"
+        },
+        {
+          "surface": "Connolly Station",
+          "char_start": 21770,
+          "char_end": 21786,
+          "heading": "Events during the incident",
+          "page": 30,
+          "evidence": "; the fault did not reoccur. - 97 The Suburban Regulator CTC advised the Driver that he would terminate the service at Connolly Station and the Driver advised that he would be extra vigilant en route. The Suburban Regulator CTC advised the CTC Duty Manage"
+        },
+        {
+          "surface": "Connolly",
+          "char_start": 21957,
+          "char_end": 21965,
+          "heading": "Events during the incident",
+          "page": 30,
+          "evidence": "lant en route. The Suburban Regulator CTC advised the CTC Duty Manager of the incident and his decision to terminate at Connolly. - 98 The Nexala telemetry identified that the fault re-occurred at Navan Road Parkway Station. ## Events after the i"
+        },
+        {
+          "surface": "Connolly",
+          "char_start": 22137,
+          "char_end": 22145,
+          "heading": "Events after the incident",
+          "page": 30,
+          "evidence": "lt re-occurred at Navan Road Parkway Station. ## Events after the incident - 99 The train was taken out of service at Connolly and transferred to CME Maintenance Department (Drogheda), with the findings identified in paragraphs 41, 42 and 56 to 6"
+        }
+      ]
+    },
+    {
+      "name": "Drogheda Train Care Depot",
+      "surfaces": [
+        "Drogheda Train Care Depot",
+        "Drogheda"
+      ],
+      "category": "depot or workshop",
+      "relation": "route_point",
+      "relation_detail": "train transferred for investigation",
+      "confidence": 1.0,
+      "mentions": [
+        {
+          "surface": "Drogheda",
+          "char_start": 2687,
+          "char_end": 2695,
+          "heading": "Report summary",
+          "page": 4,
+          "evidence": "e notified to the RAIU; - AO-03 -Voice communications between Chief Mechanical Engineer (CME) Maintenance Department (Drogheda) and the Driver were not recorded as required in the Traffic Regulators' Manual. As a result of the investi"
+        },
+        {
+          "surface": "Drogheda Train Care Depot",
+          "char_start": 6203,
+          "char_end": 6228,
+          "heading": "Summary of the incident",
+          "page": 9,
+          "evidence": "ulator CTC arranged for the train to terminate at Connolly Station. - 7 The train was taken out of service and taken to Drogheda Train Care Depot for investigation. ## Infrastructure - 8 The route from Pearse to Maynooth is a double line section of flat bottom con"
+        },
+        {
+          "surface": "Drogheda",
+          "char_start": 6203,
+          "char_end": 6211,
+          "heading": "Summary of the incident",
+          "page": 9,
+          "evidence": "ulator CTC arranged for the train to terminate at Connolly Station. - 7 The train was taken out of service and taken to Drogheda Train Care Depot for investigation. ## Infrastructure - 8 The route from Pearse to Maynooth is a double line section o"
+        },
+        {
+          "surface": "Drogheda",
+          "char_start": 20197,
+          "char_end": 20205,
+          "heading": "Events during the incident",
+          "page": 29,
+          "evidence": "o it could not be opened by passengers. The Driver also requested contact with CME Maintenance Department (Drogheda), this was arranged by the Suburban Regulator CTC, but the conversations were not recorded. The Suburban Regulator CTC"
+        },
+        {
+          "surface": "Drogheda",
+          "char_start": 22193,
+          "char_end": 22201,
+          "heading": "Events after the incident",
+          "page": 30,
+          "evidence": "after the incident - 99 The train was taken out of service at Connolly and transferred to CME Maintenance Department (Drogheda), with the findings identified in paragraphs 41, 42 and 56 to 61. - 100 The CTC Duty Manager issued a text alert to the"
+        },
+        {
+          "surface": "Drogheda",
+          "char_start": 25024,
+          "char_end": 25032,
+          "heading": "Reporting Train Faults",
+          "page": 34,
+          "evidence": "ere complied with, in full, as the Driver reported to Suburban Regulator CTC and to CME Maintenance Department (Drogheda) that he was locking off the Door 4 (General Appendix, Section B, Part 1, 6.4.3); and, he suitably notified the appro"
+        },
+        {
+          "surface": "Drogheda",
+          "char_start": 26472,
+          "char_end": 26480,
+          "heading": "Train Fault Reporting",
+          "page": 37,
+          "evidence": ". - 132 An additional observation by the RAIU was that the phone calls between CME Maintenance Department (Drogheda) and the Driver were not recorded by the Suburban Regulator CTC as required by the Traffic Regulators' Manual ("
+        }
+      ]
+    }
+  ]
+}

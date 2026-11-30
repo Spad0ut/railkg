@@ -1,0 +1,14 @@
+# Kilometric-post rows with source graph, kilometre value and canonical URI
+
+PREFIX era: <http://data.europa.eu/949/>
+PREFIX rdfs: <http://www.w3.org/2000/01/rdf-schema#>
+
+SELECT ?graph ?version_uri (STR(?label) AS ?name_raw) ?kilometer ?canonical
+WHERE {
+  GRAPH ?graph {
+    ?version_uri a era:KilometricPost ;
+                 rdfs:label ?label ;
+                 era:kilometer ?kilometer .
+    OPTIONAL { ?version_uri era:canonicalURI ?canonical }
+  }
+}

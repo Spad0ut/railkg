@@ -1,0 +1,690 @@
+{
+  "doc_id": "DE-4976",
+  "model_version": "gemini-3.7-flash",
+  "entities": [
+    {
+      "name": "6078",
+      "surfaces": [
+        "6078",
+        "Berlin Wriezener Bahnhof -Strausberg -Küstrin -Kiez Grenzbahnhof (DB Grenze)",
+        "Berlin -Küstrin -Kiez Grenzbahnhof"
+      ],
+      "category": "line",
+      "relation": "site",
+      "relation_detail": "accident line",
+      "confidence": 1.0,
+      "mentions": [
+        {
+          "surface": "6078",
+          "char_start": 237,
+          "char_end": 241,
+          "heading": "Gefährliches Ereignis im Eisenbahnbetrieb",
+          "page": 1,
+          "evidence": "nachbarte Betriebsstellen:, Fahrzeugbrand = Biesdorfer Kreuz Ost - Berlin - Kaulsdorf. Streckennummer:, Fahrzeugbrand = 6078. Kilometer:, Fahrzeugbrand = 9,6 Veröffentlicht durch: Bundesstelle für Eisenbahnunfalluntersuchung Heinemannstraße 6 5"
+        },
+        {
+          "surface": "Berlin Wriezener Bahnhof -Strausberg -Küstrin -Kiez Grenzbahnhof (DB Grenze)",
+          "char_start": 16910,
+          "char_end": 16986,
+          "heading": "3.1 Lage und Beschreibung des Ereignisortes",
+          "page": 10,
+          "evidence": "# 3.1 Lage und Beschreibung des Ereignisortes Der Fahrzeugbrand ereignete sich auf der nicht elektrifizierten Hauptbahn Berlin Wriezener Bahnhof -Strausberg -Küstrin -Kiez Grenzbahnhof (DB Grenze), die im Verzeichnis der maximal zulässigen Geschwindigkeiten (VzG) mit der Streckennummer 6078 geführt wurde. Die Unfal"
+        },
+        {
+          "surface": "6078",
+          "char_start": 17077,
+          "char_end": 17081,
+          "heading": "3.1 Lage und Beschreibung des Ereignisortes",
+          "page": 10,
+          "evidence": "Kiez Grenzbahnhof (DB Grenze), die im Verzeichnis der maximal zulässigen Geschwindigkeiten (VzG) mit der Streckennummer 6078 geführt wurde. Die Unfallstelle befand sich auf der freien Strecke etwa in km 9,6 in einem eingleisigen Streckenabschni"
+        },
+        {
+          "surface": "6078",
+          "char_start": 17606,
+          "char_end": 17610,
+          "heading": "3.1 Lage und Beschreibung des Ereignisortes",
+          "page": 10,
+          "evidence": "Bahnhofsteil (Bft) Berlin Wuhletal der parallel verlaufenden S -Bahn -Strecke 6006. Abbildung 1: Lageplan 1 Die Strecke 6078 war mit dem digitalen Zugfunk Global System for Mobile Communications Rail (GSM -R) ausgerüstet. Als Zugsicherungssyste"
+        },
+        {
+          "surface": "Berlin -Küstrin -Kiez Grenzbahnhof",
+          "char_start": 22156,
+          "char_end": 22190,
+          "heading": "4.3 Untersuchung der bautechnischen Infrastruktur",
+          "page": 16,
+          "evidence": "ch konnte die Feuerwehr mit dem Löschen beginnen. ## 4.3 Untersuchung der bautechnischen Infrastruktur Die Bahnstrecke Berlin -Küstrin -Kiez Grenzbahnhof war im relevanten Streckenabschni Ʃ nicht Bestandteil der transeuropäischen Netze. Die Strecke war mit einem Scho Ʃ ero"
+        },
+        {
+          "surface": "6078",
+          "char_start": 23750,
+          "char_end": 23754,
+          "heading": "4.5 Untersuchung der betrieblichen Abläufe des Infrastrukturbetreibers",
+          "page": 17,
+          "evidence": "nicht. ## 4.5 Untersuchung der betrieblichen Abläufe des Infrastrukturbetreibers Die Betriebsdurchführung der Strecke 6078 des EIU DB Netz AG erfolgte nach den Vorgaben der Fahrdienstvorschri Ō Ril 408. Zum Zeitpunkt des Ereignisses wurde der"
+        }
+      ]
+    },
+    {
+      "name": "Biesdorfer Kreuz Ost",
+      "surfaces": [
+        "Biesdorfer Kreuz Ost",
+        "Abzw Biesdorfer Kreuz Ost",
+        "Abzweigstelle (Abzw) Biesdorfer Kreuz Ost"
+      ],
+      "category": "junction",
+      "relation": "section_endpoint",
+      "relation_detail": "section endpoint",
+      "confidence": 1.0,
+      "mentions": [
+        {
+          "surface": "Biesdorfer Kreuz Ost",
+          "char_start": 161,
+          "char_end": 181,
+          "heading": "Gefährliches Ereignis im Eisenbahnbetrieb",
+          "page": 1,
+          "evidence": "ieb Datum:, Fahrzeugbrand = 06.01.2016. Zeit:, Fahrzeugbrand = 20:00 Uhr. Benachbarte Betriebsstellen:, Fahrzeugbrand = Biesdorfer Kreuz Ost - Berlin - Kaulsdorf. Streckennummer:, Fahrzeugbrand = 6078. Kilometer:, Fahrzeugbrand = 9,6 Veröffentlicht durch: Bund"
+        },
+        {
+          "surface": "Biesdorfer Kreuz Ost",
+          "char_start": 3074,
+          "char_end": 3094,
+          "heading": "Fahrzeugbrand, 06.01.2016, Biesdorfer Kreuz Ost -Berlin -Kaulsdorf",
+          "page": 8,
+          "evidence": "r Vermeidung von Unfällen und Verbesserung der Sicherheit im Eisenbahnverkehr werden der ## Fahrzeugbrand, 06.01.2016, Biesdorfer Kreuz Ost -Berlin -Kaulsdorf Sicherheitsbehörde und, soweit erforderlich, anderen Stellen und Behörden oder anderen Mitgliedstaat"
+        },
+        {
+          "surface": "Abzw Biesdorfer Kreuz Ost",
+          "char_start": 3493,
+          "char_end": 3518,
+          "heading": "Fahrzeugbrand, 06.01.2016, Biesdorfer Kreuz Ost -Berlin -Kaulsdorf",
+          "page": 19,
+          "evidence": "gegen 19:45 Uhr vom Bf Berlin -Lichtenberg verlief die Fahrt zunächst ohne Besonderheiten. Zwischen den Betriebsstellen Abzw Biesdorfer Kreuz Ost und Bf Berlin -Kaulsdorf bekam der Tf eine 'Timeout' -Störung angezeigt, worau Ĭ in das Fahrzeug selbs Ʃ ä Ɵ g bis zum"
+        },
+        {
+          "surface": "Biesdorfer Kreuz Ost",
+          "char_start": 3498,
+          "char_end": 3518,
+          "heading": "Fahrzeugbrand, 06.01.2016, Biesdorfer Kreuz Ost -Berlin -Kaulsdorf",
+          "page": 19,
+          "evidence": "19:45 Uhr vom Bf Berlin -Lichtenberg verlief die Fahrt zunächst ohne Besonderheiten. Zwischen den Betriebsstellen Abzw Biesdorfer Kreuz Ost und Bf Berlin -Kaulsdorf bekam der Tf eine 'Timeout' -Störung angezeigt, worau Ĭ in das Fahrzeug selbs Ʃ ä Ɵ g bis zum"
+        },
+        {
+          "surface": "Abzweigstelle (Abzw) Biesdorfer Kreuz Ost",
+          "char_start": 16614,
+          "char_end": 16655,
+          "heading": "2.1 Kurzbeschreibung des Ereignisses",
+          "page": 9,
+          "evidence": "2016 um 20:00 Uhr entstand bei Zug DPN 5179 auf der Fahrt von Berlin -Lichtenberg nach Kostrzyn (Küstrin) Osop zwischen Abzweigstelle (Abzw) Biesdorfer Kreuz Ost und Bahnhof (Bf) Berlin -Kaulsdorf in km 9,6 ein Brand. Dieser ha Ʃ e seinen Ursprung im hinteren Teil des eingesetzten"
+        },
+        {
+          "surface": "Biesdorfer Kreuz Ost",
+          "char_start": 16635,
+          "char_end": 16655,
+          "heading": "2.1 Kurzbeschreibung des Ereignisses",
+          "page": 9,
+          "evidence": "stand bei Zug DPN 5179 auf der Fahrt von Berlin -Lichtenberg nach Kostrzyn (Küstrin) Osop zwischen Abzweigstelle (Abzw) Biesdorfer Kreuz Ost und Bahnhof (Bf) Berlin -Kaulsdorf in km 9,6 ein Brand. Dieser ha Ʃ e seinen Ursprung im hinteren Teil des eingesetzten"
+        },
+        {
+          "surface": "Abzw Biesdorfer Kreuz Ost",
+          "char_start": 17233,
+          "char_end": 17258,
+          "heading": "3.1 Lage und Beschreibung des Ereignisortes",
+          "page": 10,
+          "evidence": "befand sich auf der freien Strecke etwa in km 9,6 in einem eingleisigen Streckenabschnitt zwischen den Betriebsstellen Abzw Biesdorfer Kreuz Ost und Bf Berlin -Kaulsdorf. Dieser Abschnitt darf gemäß VzG mit einer maximalen Geschwindigkeit von 100 km/h befahren wer"
+        },
+        {
+          "surface": "Biesdorfer Kreuz Ost",
+          "char_start": 17238,
+          "char_end": 17258,
+          "heading": "3.1 Lage und Beschreibung des Ereignisortes",
+          "page": 10,
+          "evidence": "nd sich auf der freien Strecke etwa in km 9,6 in einem eingleisigen Streckenabschnitt zwischen den Betriebsstellen Abzw Biesdorfer Kreuz Ost und Bf Berlin -Kaulsdorf. Dieser Abschnitt darf gemäß VzG mit einer maximalen Geschwindigkeit von 100 km/h befahren wer"
+        },
+        {
+          "surface": "Abzw Biesdorfer Kreuz Ost",
+          "char_start": 19992,
+          "char_end": 20017,
+          "heading": "4.1.1 Stellungnahme des Triebfahrzeugführers (Tf) des DPN 5179",
+          "page": 15,
+          "evidence": "erlin -Lichtenberg, Gleis 15, etwas verspätet gegen 19:45 Uhr abgefahren. Hinter dem Bahnübergang Posten 5 zwischen der Abzw Biesdorfer Kreuz Ost und dem Bf Berlin -Kaulsdorf sei eine Zwangsbremsung erfolgt. Er habe die EVU -Leitstelle verständigt. Reisende hä Ʃ en"
+        },
+        {
+          "surface": "Biesdorfer Kreuz Ost",
+          "char_start": 19997,
+          "char_end": 20017,
+          "heading": "4.1.1 Stellungnahme des Triebfahrzeugführers (Tf) des DPN 5179",
+          "page": 15,
+          "evidence": "-Lichtenberg, Gleis 15, etwas verspätet gegen 19:45 Uhr abgefahren. Hinter dem Bahnübergang Posten 5 zwischen der Abzw Biesdorfer Kreuz Ost und dem Bf Berlin -Kaulsdorf sei eine Zwangsbremsung erfolgt. Er habe die EVU -Leitstelle verständigt. Reisende hä Ʃ en"
+        },
+        {
+          "surface": "Abzw Biesdorfer Kreuz Ost",
+          "char_start": 24002,
+          "char_end": 24027,
+          "heading": "4.5 Untersuchung der betrieblichen Abläufe des Infrastrukturbetreibers",
+          "page": 17,
+          "evidence": "ehr im Regelbetrieb durchgeführt. Der Zug befand sich zum Zeitpunkt des Ereigniseintri Ʃ s zwischen den Betriebsstellen Abzw Biesdorfer Kreuz Ost und Bf Berlin -Kaulsdorf. Die beiden für den relevanten Streckenabschni Ʃ zuständigen Fdl ha Ʃ en ihre Bedienplätze in"
+        },
+        {
+          "surface": "Biesdorfer Kreuz Ost",
+          "char_start": 24007,
+          "char_end": 24027,
+          "heading": "4.5 Untersuchung der betrieblichen Abläufe des Infrastrukturbetreibers",
+          "page": 17,
+          "evidence": "m Regelbetrieb durchgeführt. Der Zug befand sich zum Zeitpunkt des Ereigniseintri Ʃ s zwischen den Betriebsstellen Abzw Biesdorfer Kreuz Ost und Bf Berlin -Kaulsdorf. Die beiden für den relevanten Streckenabschni Ʃ zuständigen Fdl ha Ʃ en ihre Bedienplätze in"
+        },
+        {
+          "surface": "Abzw Biesdorfer Kreuz Ost",
+          "char_start": 24656,
+          "char_end": 24681,
+          "heading": "4.5 Untersuchung der betrieblichen Abläufe des Infrastrukturbetreibers",
+          "page": 17,
+          "evidence": "erk Kaulsdorf West die Informa Ɵ on, dass der Zug DPN 5179 wegen einer Störung am Triebzug zwischen den Betriebsstellen Abzw Biesdorfer Kreuz Ost und Bf Berlin -Kaulsdorf liegen geblieben war. Der Tf teilte dem Fdl in einem GSM -R Anruf weiterhin mit, dass er noch"
+        },
+        {
+          "surface": "Biesdorfer Kreuz Ost",
+          "char_start": 24661,
+          "char_end": 24681,
+          "heading": "4.5 Untersuchung der betrieblichen Abläufe des Infrastrukturbetreibers",
+          "page": 17,
+          "evidence": "aulsdorf West die Informa Ɵ on, dass der Zug DPN 5179 wegen einer Störung am Triebzug zwischen den Betriebsstellen Abzw Biesdorfer Kreuz Ost und Bf Berlin -Kaulsdorf liegen geblieben war. Der Tf teilte dem Fdl in einem GSM -R Anruf weiterhin mit, dass er noch"
+        }
+      ]
+    },
+    {
+      "name": "Berlin-Kaulsdorf",
+      "surfaces": [
+        "Berlin - Kaulsdorf",
+        "Berlin -Kaulsdorf",
+        "Bf Berlin -Kaulsdorf",
+        "Bahnhof (Bf) Berlin -Kaulsdorf"
+      ],
+      "category": "station",
+      "relation": "section_endpoint",
+      "relation_detail": "section endpoint",
+      "confidence": 1.0,
+      "mentions": [
+        {
+          "surface": "Berlin - Kaulsdorf",
+          "char_start": 184,
+          "char_end": 202,
+          "heading": "Gefährliches Ereignis im Eisenbahnbetrieb",
+          "page": 1,
+          "evidence": "nd = 06.01.2016. Zeit:, Fahrzeugbrand = 20:00 Uhr. Benachbarte Betriebsstellen:, Fahrzeugbrand = Biesdorfer Kreuz Ost - Berlin - Kaulsdorf. Streckennummer:, Fahrzeugbrand = 6078. Kilometer:, Fahrzeugbrand = 9,6 Veröffentlicht durch: Bundesstelle für Eisenbah"
+        },
+        {
+          "surface": "Berlin -Kaulsdorf",
+          "char_start": 3096,
+          "char_end": 3113,
+          "heading": "Fahrzeugbrand, 06.01.2016, Biesdorfer Kreuz Ost -Berlin -Kaulsdorf",
+          "page": 8,
+          "evidence": "len und Verbesserung der Sicherheit im Eisenbahnverkehr werden der ## Fahrzeugbrand, 06.01.2016, Biesdorfer Kreuz Ost -Berlin -Kaulsdorf Sicherheitsbehörde und, soweit erforderlich, anderen Stellen und Behörden oder anderen Mitgliedstaaten der EU in Form v"
+        },
+        {
+          "surface": "Bf Berlin -Kaulsdorf",
+          "char_start": 3523,
+          "char_end": 3543,
+          "heading": "Fahrzeugbrand, 06.01.2016, Biesdorfer Kreuz Ost -Berlin -Kaulsdorf",
+          "page": 19,
+          "evidence": "-Lichtenberg verlief die Fahrt zunächst ohne Besonderheiten. Zwischen den Betriebsstellen Abzw Biesdorfer Kreuz Ost und Bf Berlin -Kaulsdorf bekam der Tf eine 'Timeout' -Störung angezeigt, worau Ĭ in das Fahrzeug selbs Ʃ ä Ɵ g bis zum S Ɵ llstand abbremste und"
+        },
+        {
+          "surface": "Berlin -Kaulsdorf",
+          "char_start": 3526,
+          "char_end": 3543,
+          "heading": "Fahrzeugbrand, 06.01.2016, Biesdorfer Kreuz Ost -Berlin -Kaulsdorf",
+          "page": 19,
+          "evidence": "chtenberg verlief die Fahrt zunächst ohne Besonderheiten. Zwischen den Betriebsstellen Abzw Biesdorfer Kreuz Ost und Bf Berlin -Kaulsdorf bekam der Tf eine 'Timeout' -Störung angezeigt, worau Ĭ in das Fahrzeug selbs Ʃ ä Ɵ g bis zum S Ɵ llstand abbremste und"
+        },
+        {
+          "surface": "Berlin -Kaulsdorf",
+          "char_start": 4422,
+          "char_end": 4439,
+          "heading": "Fahrzeugbrand, 06.01.2016, Biesdorfer Kreuz Ost -Berlin -Kaulsdorf",
+          "page": 20,
+          "evidence": "nach dem S Ɵ llstand des Zuges aus. Abbildung 7: Tabellarische Darstellung des Fahrtverlaufs Der Tf informierte den Fdl Berlin -Kaulsdorf West per GSM -R Ruf über die Störung und das Andauern bis zum Fortsetzen der Fahrt. Die nachfolgende Störungssuche führ"
+        },
+        {
+          "surface": "Bahnhof (Bf) Berlin -Kaulsdorf",
+          "char_start": 16660,
+          "char_end": 16690,
+          "heading": "2.1 Kurzbeschreibung des Ereignisses",
+          "page": 9,
+          "evidence": "f der Fahrt von Berlin -Lichtenberg nach Kostrzyn (Küstrin) Osop zwischen Abzweigstelle (Abzw) Biesdorfer Kreuz Ost und Bahnhof (Bf) Berlin -Kaulsdorf in km 9,6 ein Brand. Dieser ha Ʃ e seinen Ursprung im hinteren Teil des eingesetzten Triebzuges. ## 3.1 Lage und Besch"
+        },
+        {
+          "surface": "Berlin -Kaulsdorf",
+          "char_start": 16673,
+          "char_end": 16690,
+          "heading": "2.1 Kurzbeschreibung des Ereignisses",
+          "page": 9,
+          "evidence": "on Berlin -Lichtenberg nach Kostrzyn (Küstrin) Osop zwischen Abzweigstelle (Abzw) Biesdorfer Kreuz Ost und Bahnhof (Bf) Berlin -Kaulsdorf in km 9,6 ein Brand. Dieser ha Ʃ e seinen Ursprung im hinteren Teil des eingesetzten Triebzuges. ## 3.1 Lage und Besch"
+        },
+        {
+          "surface": "Bf Berlin -Kaulsdorf",
+          "char_start": 17263,
+          "char_end": 17283,
+          "heading": "3.1 Lage und Beschreibung des Ereignisortes",
+          "page": 10,
+          "evidence": "recke etwa in km 9,6 in einem eingleisigen Streckenabschnitt zwischen den Betriebsstellen Abzw Biesdorfer Kreuz Ost und Bf Berlin -Kaulsdorf. Dieser Abschnitt darf gemäß VzG mit einer maximalen Geschwindigkeit von 100 km/h befahren werden und ist für einen Bre"
+        },
+        {
+          "surface": "Berlin -Kaulsdorf",
+          "char_start": 17266,
+          "char_end": 17283,
+          "heading": "3.1 Lage und Beschreibung des Ereignisortes",
+          "page": 10,
+          "evidence": "ke etwa in km 9,6 in einem eingleisigen Streckenabschnitt zwischen den Betriebsstellen Abzw Biesdorfer Kreuz Ost und Bf Berlin -Kaulsdorf. Dieser Abschnitt darf gemäß VzG mit einer maximalen Geschwindigkeit von 100 km/h befahren werden und ist für einen Bre"
+        },
+        {
+          "surface": "Bf Berlin -Kaulsdorf",
+          "char_start": 20026,
+          "char_end": 20046,
+          "heading": "4.1.1 Stellungnahme des Triebfahrzeugführers (Tf) des DPN 5179",
+          "page": 15,
+          "evidence": "s verspätet gegen 19:45 Uhr abgefahren. Hinter dem Bahnübergang Posten 5 zwischen der Abzw Biesdorfer Kreuz Ost und dem Bf Berlin -Kaulsdorf sei eine Zwangsbremsung erfolgt. Er habe die EVU -Leitstelle verständigt. Reisende hä Ʃ en dann Rauchentwicklung im EW"
+        },
+        {
+          "surface": "Berlin -Kaulsdorf",
+          "char_start": 20029,
+          "char_end": 20046,
+          "heading": "4.1.1 Stellungnahme des Triebfahrzeugführers (Tf) des DPN 5179",
+          "page": 15,
+          "evidence": "erspätet gegen 19:45 Uhr abgefahren. Hinter dem Bahnübergang Posten 5 zwischen der Abzw Biesdorfer Kreuz Ost und dem Bf Berlin -Kaulsdorf sei eine Zwangsbremsung erfolgt. Er habe die EVU -Leitstelle verständigt. Reisende hä Ʃ en dann Rauchentwicklung im EW"
+        },
+        {
+          "surface": "Bf Berlin -Kaulsdorf",
+          "char_start": 24032,
+          "char_end": 24052,
+          "heading": "4.5 Untersuchung der betrieblichen Abläufe des Infrastrukturbetreibers",
+          "page": 17,
+          "evidence": "rt. Der Zug befand sich zum Zeitpunkt des Ereigniseintri Ʃ s zwischen den Betriebsstellen Abzw Biesdorfer Kreuz Ost und Bf Berlin -Kaulsdorf. Die beiden für den relevanten Streckenabschni Ʃ zuständigen Fdl ha Ʃ en ihre Bedienplätze in den Stellwerken Biesdorfe"
+        },
+        {
+          "surface": "Berlin -Kaulsdorf",
+          "char_start": 24035,
+          "char_end": 24052,
+          "heading": "4.5 Untersuchung der betrieblichen Abläufe des Infrastrukturbetreibers",
+          "page": 17,
+          "evidence": "Der Zug befand sich zum Zeitpunkt des Ereigniseintri Ʃ s zwischen den Betriebsstellen Abzw Biesdorfer Kreuz Ost und Bf Berlin -Kaulsdorf. Die beiden für den relevanten Streckenabschni Ʃ zuständigen Fdl ha Ʃ en ihre Bedienplätze in den Stellwerken Biesdorfe"
+        },
+        {
+          "surface": "Bf Berlin -Kaulsdorf",
+          "char_start": 24686,
+          "char_end": 24706,
+          "heading": "4.5 Untersuchung der betrieblichen Abläufe des Infrastrukturbetreibers",
+          "page": 17,
+          "evidence": "Ɵ on, dass der Zug DPN 5179 wegen einer Störung am Triebzug zwischen den Betriebsstellen Abzw Biesdorfer Kreuz Ost und Bf Berlin -Kaulsdorf liegen geblieben war. Der Tf teilte dem Fdl in einem GSM -R Anruf weiterhin mit, dass er noch nicht abschätzen könne, w"
+        },
+        {
+          "surface": "Berlin -Kaulsdorf",
+          "char_start": 24689,
+          "char_end": 24706,
+          "heading": "4.5 Untersuchung der betrieblichen Abläufe des Infrastrukturbetreibers",
+          "page": 17,
+          "evidence": "on, dass der Zug DPN 5179 wegen einer Störung am Triebzug zwischen den Betriebsstellen Abzw Biesdorfer Kreuz Ost und Bf Berlin -Kaulsdorf liegen geblieben war. Der Tf teilte dem Fdl in einem GSM -R Anruf weiterhin mit, dass er noch nicht abschätzen könne, w"
+        }
+      ]
+    },
+    {
+      "name": "9,6",
+      "surfaces": [
+        "9,6",
+        "km 9,6"
+      ],
+      "category": "kilometre post",
+      "relation": "site",
+      "relation_detail": "accident site",
+      "confidence": 1.0,
+      "mentions": [
+        {
+          "surface": "9,6",
+          "char_start": 271,
+          "char_end": 274,
+          "heading": "Gefährliches Ereignis im Eisenbahnbetrieb",
+          "page": 1,
+          "evidence": "ugbrand = Biesdorfer Kreuz Ost - Berlin - Kaulsdorf. Streckennummer:, Fahrzeugbrand = 6078. Kilometer:, Fahrzeugbrand = 9,6 Veröffentlicht durch: Bundesstelle für Eisenbahnunfalluntersuchung Heinemannstraße 6 53175 Bonn ## IV. Abkürzungsverze"
+        },
+        {
+          "surface": "9,6",
+          "char_start": 6135,
+          "char_end": 6138,
+          "heading": "Fahrzeugbrand, 06.01.2016, Biesdorfer Kreuz Ost -Berlin -Kaulsdorf",
+          "page": 26,
+          "evidence": "8,3 A beaufschlagt. Am Kontakt 33 -34 für die Heizung Kondensatbehälter und Heizung Typhon lagen kalkulatorisch bis zu 9,6 A an. Diese Werte übertrafen Vorgaben des Schützherstellers hinsichtlich der Kontaktbelastbarkeit um 38,3 % bzw. um 60"
+        },
+        {
+          "surface": "9,6",
+          "char_start": 11604,
+          "char_end": 11607,
+          "heading": "Fahrzeugbrand, 06.01.2016, Biesdorfer Kreuz Ost -Berlin -Kaulsdorf",
+          "page": 36,
+          "evidence": "er angezeigten Heizleistung von 200 W (betri ŏ Kondensatbehälter, zzgl. der Heizung des Typhons mit 30 W würde in Summe 9,6 A auf dem Kontakt ergeben) und dem vom Betreiber ermi Ʃ elten Wert von 1,5 A ergibt sich hier ein mögliches Fehlerindiz"
+        },
+        {
+          "surface": "km 9,6",
+          "char_start": 16694,
+          "char_end": 16700,
+          "heading": "2.1 Kurzbeschreibung des Ereignisses",
+          "page": 9,
+          "evidence": "g nach Kostrzyn (Küstrin) Osop zwischen Abzweigstelle (Abzw) Biesdorfer Kreuz Ost und Bahnhof (Bf) Berlin -Kaulsdorf in km 9,6 ein Brand. Dieser ha Ʃ e seinen Ursprung im hinteren Teil des eingesetzten Triebzuges. ## 3.1 Lage und Beschreibung de"
+        },
+        {
+          "surface": "9,6",
+          "char_start": 16697,
+          "char_end": 16700,
+          "heading": "2.1 Kurzbeschreibung des Ereignisses",
+          "page": 9,
+          "evidence": "ach Kostrzyn (Küstrin) Osop zwischen Abzweigstelle (Abzw) Biesdorfer Kreuz Ost und Bahnhof (Bf) Berlin -Kaulsdorf in km 9,6 ein Brand. Dieser ha Ʃ e seinen Ursprung im hinteren Teil des eingesetzten Triebzuges. ## 3.1 Lage und Beschreibung de"
+        },
+        {
+          "surface": "km 9,6",
+          "char_start": 17157,
+          "char_end": 17163,
+          "heading": "3.1 Lage und Beschreibung des Ereignisortes",
+          "page": 10,
+          "evidence": "ndigkeiten (VzG) mit der Streckennummer 6078 geführt wurde. Die Unfallstelle befand sich auf der freien Strecke etwa in km 9,6 in einem eingleisigen Streckenabschnitt zwischen den Betriebsstellen Abzw Biesdorfer Kreuz Ost und Bf Berlin -Kaulsdorf"
+        },
+        {
+          "surface": "9,6",
+          "char_start": 17160,
+          "char_end": 17163,
+          "heading": "3.1 Lage und Beschreibung des Ereignisortes",
+          "page": 10,
+          "evidence": "gkeiten (VzG) mit der Streckennummer 6078 geführt wurde. Die Unfallstelle befand sich auf der freien Strecke etwa in km 9,6 in einem eingleisigen Streckenabschnitt zwischen den Betriebsstellen Abzw Biesdorfer Kreuz Ost und Bf Berlin -Kaulsdorf"
+        },
+        {
+          "surface": "km 9,6",
+          "char_start": 26687,
+          "char_end": 26693,
+          "heading": "4.6 Untersuchung der betrieblichen Abläufe des EVU",
+          "page": 18,
+          "evidence": "urde durch die BEU vorgenommen. Die Normierung erfolgte auf die Spitze des VT 643.20 nach dem ereignisbedingten Halt in km 9,6. Die folgende Abbildung zeigt die grafische Darstellung des Fahrtverlaufs mit dem Halt im Bf Berlin -Lichtenberg und de"
+        },
+        {
+          "surface": "9,6",
+          "char_start": 26690,
+          "char_end": 26693,
+          "heading": "4.6 Untersuchung der betrieblichen Abläufe des EVU",
+          "page": 18,
+          "evidence": "e durch die BEU vorgenommen. Die Normierung erfolgte auf die Spitze des VT 643.20 nach dem ereignisbedingten Halt in km 9,6. Die folgende Abbildung zeigt die grafische Darstellung des Fahrtverlaufs mit dem Halt im Bf Berlin -Lichtenberg und de"
+        },
+        {
+          "surface": "9,6",
+          "char_start": 29145,
+          "char_end": 29148,
+          "heading": "Lfd. Nr. 7",
+          "page": 31,
+          "evidence": "ils 6 A aus. Zwei Kontakte des Schützes 6K4 waren kalkulatorisch mit maximal 8,3 A, ein Kontakt rechnerisch mit maximal 9,6 A belastet. Das Datenbla Ʃ für die Schütze gibt für die Montage der Schütze in horizontaler Posi Ɵ on einen Abstand von"
+        }
+      ]
+    },
+    {
+      "name": "9,285",
+      "surfaces": [
+        "9,285",
+        "km 9,285"
+      ],
+      "category": "kilometre post",
+      "relation": "site",
+      "relation_detail": "braking initiation point",
+      "confidence": 0.95,
+      "mentions": [
+        {
+          "surface": "km 9,285",
+          "char_start": 3870,
+          "char_end": 3878,
+          "heading": "Fahrzeugbrand, 06.01.2016, Biesdorfer Kreuz Ost -Berlin -Kaulsdorf",
+          "page": 19,
+          "evidence": "keit betrug 100 km/h. Die maximal gefahrene Geschwindigkeit betrug 102 km/h. Der abrupte Geschwindigkeitsverlust ca. in km 9,285 bei einer Geschwindigkeit von 98 km/h markiert den Zeitpunkt des selbs Ʃ ä Ɵ g durch den Zug eingeleiteten Bremsvorgang"
+        },
+        {
+          "surface": "9,285",
+          "char_start": 3873,
+          "char_end": 3878,
+          "heading": "Fahrzeugbrand, 06.01.2016, Biesdorfer Kreuz Ost -Berlin -Kaulsdorf",
+          "page": 19,
+          "evidence": "t betrug 100 km/h. Die maximal gefahrene Geschwindigkeit betrug 102 km/h. Der abrupte Geschwindigkeitsverlust ca. in km 9,285 bei einer Geschwindigkeit von 98 km/h markiert den Zeitpunkt des selbs Ʃ ä Ɵ g durch den Zug eingeleiteten Bremsvorgang"
+        }
+      ]
+    },
+    {
+      "name": "Berlin-Lichtenberg",
+      "surfaces": [
+        "Berlin -Lichtenberg",
+        "Bf Berlin -Lichtenberg"
+      ],
+      "category": "station",
+      "relation": "route_point",
+      "relation_detail": "origin station",
+      "confidence": 1.0,
+      "mentions": [
+        {
+          "surface": "Bf Berlin -Lichtenberg",
+          "char_start": 3393,
+          "char_end": 3415,
+          "heading": "Fahrzeugbrand, 06.01.2016, Biesdorfer Kreuz Ost -Berlin -Kaulsdorf",
+          "page": 19,
+          "evidence": "bbildung 6: Grafische Darstellung des Fahrtverlaufs Nach der verspäteten Abfahrt des Zuges DPN 5179 gegen 19:45 Uhr vom Bf Berlin -Lichtenberg verlief die Fahrt zunächst ohne Besonderheiten. Zwischen den Betriebsstellen Abzw Biesdorfer Kreuz Ost und Bf Berlin -K"
+        },
+        {
+          "surface": "Berlin -Lichtenberg",
+          "char_start": 3396,
+          "char_end": 3415,
+          "heading": "Fahrzeugbrand, 06.01.2016, Biesdorfer Kreuz Ost -Berlin -Kaulsdorf",
+          "page": 19,
+          "evidence": "ldung 6: Grafische Darstellung des Fahrtverlaufs Nach der verspäteten Abfahrt des Zuges DPN 5179 gegen 19:45 Uhr vom Bf Berlin -Lichtenberg verlief die Fahrt zunächst ohne Besonderheiten. Zwischen den Betriebsstellen Abzw Biesdorfer Kreuz Ost und Bf Berlin -K"
+        },
+        {
+          "surface": "Berlin -Lichtenberg",
+          "char_start": 16556,
+          "char_end": 16575,
+          "heading": "2.1 Kurzbeschreibung des Ereignisses",
+          "page": 9,
+          "evidence": "halten. ## 2.1 Kurzbeschreibung des Ereignisses Am 06.01.2016 um 20:00 Uhr entstand bei Zug DPN 5179 auf der Fahrt von Berlin -Lichtenberg nach Kostrzyn (Küstrin) Osop zwischen Abzweigstelle (Abzw) Biesdorfer Kreuz Ost und Bahnhof (Bf) Berlin -Kaulsdorf in k"
+        },
+        {
+          "surface": "Bf Berlin -Lichtenberg",
+          "char_start": 19868,
+          "char_end": 19890,
+          "heading": "4.1.1 Stellungnahme des Triebfahrzeugführers (Tf) des DPN 5179",
+          "page": 15,
+          "evidence": "elle: Bundespolizei ## 4.1.1 Stellungnahme des Triebfahrzeugführers (Tf) des DPN 5179 Der Tf sagte aus, er sei aus dem Bf Berlin -Lichtenberg, Gleis 15, etwas verspätet gegen 19:45 Uhr abgefahren. Hinter dem Bahnübergang Posten 5 zwischen der Abzw Biesdorfer Kr"
+        },
+        {
+          "surface": "Berlin -Lichtenberg",
+          "char_start": 19871,
+          "char_end": 19890,
+          "heading": "4.1.1 Stellungnahme des Triebfahrzeugführers (Tf) des DPN 5179",
+          "page": 15,
+          "evidence": "e: Bundespolizei ## 4.1.1 Stellungnahme des Triebfahrzeugführers (Tf) des DPN 5179 Der Tf sagte aus, er sei aus dem Bf Berlin -Lichtenberg, Gleis 15, etwas verspätet gegen 19:45 Uhr abgefahren. Hinter dem Bahnübergang Posten 5 zwischen der Abzw Biesdorfer Kr"
+        },
+        {
+          "surface": "Bf Berlin -Lichtenberg",
+          "char_start": 23430,
+          "char_end": 23452,
+          "heading": "4.4 Untersuchung der Leit -und Sicherungstechnik",
+          "page": 17,
+          "evidence": "urch Komponenten der Bauform GS II DR ergänzt. Der Zug DPN 5179 fuhr mit Fahrtstellung des Ausfahrsignals M 15, aus dem Bf Berlin -Lichtenberg aus. Aufgrund des Ereignishergangs wurden ereignisursächliche Einflüsse aus der Leit -und Sicherungstechnik ausgeschlos"
+        },
+        {
+          "surface": "Berlin -Lichtenberg",
+          "char_start": 23433,
+          "char_end": 23452,
+          "heading": "4.4 Untersuchung der Leit -und Sicherungstechnik",
+          "page": 17,
+          "evidence": "h Komponenten der Bauform GS II DR ergänzt. Der Zug DPN 5179 fuhr mit Fahrtstellung des Ausfahrsignals M 15, aus dem Bf Berlin -Lichtenberg aus. Aufgrund des Ereignishergangs wurden ereignisursächliche Einflüsse aus der Leit -und Sicherungstechnik ausgeschlos"
+        },
+        {
+          "surface": "Bf Berlin -Lichtenberg",
+          "char_start": 24462,
+          "char_end": 24484,
+          "heading": "4.5 Untersuchung der betrieblichen Abläufe des Infrastrukturbetreibers",
+          "page": 17,
+          "evidence": "er Daten zu den involvierten Fdl verzichtet. Der Zug DPN 5179 fuhr mit ca. acht Minuten Verspätung um 19:43 Uhr aus dem Bf Berlin -Lichtenberg ab. Um ca. 19:50 Uhr erhielt der Fdl auf dem Stellwerk Kaulsdorf West die Informa Ɵ on, dass der Zug DPN 5179 wegen ein"
+        },
+        {
+          "surface": "Berlin -Lichtenberg",
+          "char_start": 24465,
+          "char_end": 24484,
+          "heading": "4.5 Untersuchung der betrieblichen Abläufe des Infrastrukturbetreibers",
+          "page": 17,
+          "evidence": "Daten zu den involvierten Fdl verzichtet. Der Zug DPN 5179 fuhr mit ca. acht Minuten Verspätung um 19:43 Uhr aus dem Bf Berlin -Lichtenberg ab. Um ca. 19:50 Uhr erhielt der Fdl auf dem Stellwerk Kaulsdorf West die Informa Ɵ on, dass der Zug DPN 5179 wegen ein"
+        },
+        {
+          "surface": "Berlin -Lichtenberg",
+          "char_start": 25185,
+          "char_end": 25204,
+          "heading": "4.6 Untersuchung der betrieblichen Abläufe des EVU",
+          "page": 18,
+          "evidence": "t. ## 4.6 Untersuchung der betrieblichen Abläufe des EVU Verantwortlich für die Durchführung der Zugfahrt DPN 5179 von Berlin -Lichtenberg nach Kostrzyn (Küstrin) Osop war das EVU NEB. Die Betriebsdurchführung erfolgte nach den Regeln der Ril 408 sowie des B"
+        },
+        {
+          "surface": "Bf Berlin -Lichtenberg",
+          "char_start": 26784,
+          "char_end": 26806,
+          "heading": "4.6 Untersuchung der betrieblichen Abläufe des EVU",
+          "page": 18,
+          "evidence": "ignisbedingten Halt in km 9,6. Die folgende Abbildung zeigt die grafische Darstellung des Fahrtverlaufs mit dem Halt im Bf Berlin -Lichtenberg und der weiteren Fahrt bis zur selbs Ʃ ä Ɵ gen Bremsung und dem letztendlichen Halt des Zuges. ## 4.7.2 Brandausgangsp"
+        },
+        {
+          "surface": "Berlin -Lichtenberg",
+          "char_start": 26787,
+          "char_end": 26806,
+          "heading": "4.6 Untersuchung der betrieblichen Abläufe des EVU",
+          "page": 18,
+          "evidence": "isbedingten Halt in km 9,6. Die folgende Abbildung zeigt die grafische Darstellung des Fahrtverlaufs mit dem Halt im Bf Berlin -Lichtenberg und der weiteren Fahrt bis zur selbs Ʃ ä Ɵ gen Bremsung und dem letztendlichen Halt des Zuges. ## 4.7.2 Brandausgangsp"
+        },
+        {
+          "surface": "Berlin -Lichtenberg",
+          "char_start": 31550,
+          "char_end": 31569,
+          "heading": "5.1 Ereignisrekonstruktion",
+          "page": 40,
+          "evidence": "konstruktion Am Nachmi Ʃ ag des Unfalltages sollte der Zug RB 5177 in Doppeltrak Ɵ on mit VT 643.20 und VT 735 zwischen Berlin -Lichtenberg und Kostrzyn (Küstrin) verkehren. Der Störspeicher ha Ʃ e während dieser Fahrt um 17:59 Uhr einen 'Zugabriss' registrie"
+        }
+      ]
+    },
+    {
+      "name": "Kostrzyn (Küstrin) Osop",
+      "surfaces": [
+        "Kostrzyn (Küstrin) Osop",
+        "Kostrzyn (Küstrin)"
+      ],
+      "category": "station",
+      "relation": "route_point",
+      "relation_detail": "destination station",
+      "confidence": 1.0,
+      "mentions": [
+        {
+          "surface": "Kostrzyn (Küstrin) Osop",
+          "char_start": 16581,
+          "char_end": 16604,
+          "heading": "2.1 Kurzbeschreibung des Ereignisses",
+          "page": 9,
+          "evidence": "reibung des Ereignisses Am 06.01.2016 um 20:00 Uhr entstand bei Zug DPN 5179 auf der Fahrt von Berlin -Lichtenberg nach Kostrzyn (Küstrin) Osop zwischen Abzweigstelle (Abzw) Biesdorfer Kreuz Ost und Bahnhof (Bf) Berlin -Kaulsdorf in km 9,6 ein Brand. Dieser ha Ʃ"
+        },
+        {
+          "surface": "Kostrzyn (Küstrin)",
+          "char_start": 16581,
+          "char_end": 16599,
+          "heading": "2.1 Kurzbeschreibung des Ereignisses",
+          "page": 9,
+          "evidence": "reibung des Ereignisses Am 06.01.2016 um 20:00 Uhr entstand bei Zug DPN 5179 auf der Fahrt von Berlin -Lichtenberg nach Kostrzyn (Küstrin) Osop zwischen Abzweigstelle (Abzw) Biesdorfer Kreuz Ost und Bahnhof (Bf) Berlin -Kaulsdorf in km 9,6 ein Brand. Dieser"
+        },
+        {
+          "surface": "Kostrzyn (Küstrin) Osop",
+          "char_start": 25210,
+          "char_end": 25233,
+          "heading": "4.6 Untersuchung der betrieblichen Abläufe des EVU",
+          "page": 18,
+          "evidence": "er betrieblichen Abläufe des EVU Verantwortlich für die Durchführung der Zugfahrt DPN 5179 von Berlin -Lichtenberg nach Kostrzyn (Küstrin) Osop war das EVU NEB. Die Betriebsdurchführung erfolgte nach den Regeln der Ril 408 sowie des Betriebsregelwerkes EVU. Der T"
+        },
+        {
+          "surface": "Kostrzyn (Küstrin)",
+          "char_start": 25210,
+          "char_end": 25228,
+          "heading": "4.6 Untersuchung der betrieblichen Abläufe des EVU",
+          "page": 18,
+          "evidence": "er betrieblichen Abläufe des EVU Verantwortlich für die Durchführung der Zugfahrt DPN 5179 von Berlin -Lichtenberg nach Kostrzyn (Küstrin) Osop war das EVU NEB. Die Betriebsdurchführung erfolgte nach den Regeln der Ril 408 sowie des Betriebsregelwerkes EVU."
+        },
+        {
+          "surface": "Kostrzyn (Küstrin)",
+          "char_start": 31574,
+          "char_end": 31592,
+          "heading": "5.1 Ereignisrekonstruktion",
+          "page": 40,
+          "evidence": "ag des Unfalltages sollte der Zug RB 5177 in Doppeltrak Ɵ on mit VT 643.20 und VT 735 zwischen Berlin -Lichtenberg und Kostrzyn (Küstrin) verkehren. Der Störspeicher ha Ʃ e während dieser Fahrt um 17:59 Uhr einen 'Zugabriss' registriert. Diese Diagnose ließ"
+        }
+      ]
+    },
+    {
+      "name": "Posten 5",
+      "surfaces": [
+        "Bahnübergang Posten 5",
+        "Posten 5"
+      ],
+      "category": "level crossing",
+      "relation": "route_point",
+      "relation_detail": "passed level crossing",
+      "confidence": 0.95,
+      "mentions": [
+        {
+          "surface": "Bahnübergang Posten 5",
+          "char_start": 19957,
+          "char_end": 19978,
+          "heading": "4.1.1 Stellungnahme des Triebfahrzeugführers (Tf) des DPN 5179",
+          "page": 15,
+          "evidence": "r Tf sagte aus, er sei aus dem Bf Berlin -Lichtenberg, Gleis 15, etwas verspätet gegen 19:45 Uhr abgefahren. Hinter dem Bahnübergang Posten 5 zwischen der Abzw Biesdorfer Kreuz Ost und dem Bf Berlin -Kaulsdorf sei eine Zwangsbremsung erfolgt. Er habe die EVU -L"
+        },
+        {
+          "surface": "Posten 5",
+          "char_start": 19970,
+          "char_end": 19978,
+          "heading": "4.1.1 Stellungnahme des Triebfahrzeugführers (Tf) des DPN 5179",
+          "page": 15,
+          "evidence": "s, er sei aus dem Bf Berlin -Lichtenberg, Gleis 15, etwas verspätet gegen 19:45 Uhr abgefahren. Hinter dem Bahnübergang Posten 5 zwischen der Abzw Biesdorfer Kreuz Ost und dem Bf Berlin -Kaulsdorf sei eine Zwangsbremsung erfolgt. Er habe die EVU -L"
+        }
+      ]
+    },
+    {
+      "name": "Gleis 15",
+      "surfaces": [
+        "Gleis 15"
+      ],
+      "category": "track",
+      "relation": "route_point",
+      "relation_detail": "departure track",
+      "confidence": 0.95,
+      "mentions": [
+        {
+          "surface": "Gleis 15",
+          "char_start": 19892,
+          "char_end": 19900,
+          "heading": "4.1.1 Stellungnahme des Triebfahrzeugführers (Tf) des DPN 5179",
+          "page": 15,
+          "evidence": "4.1.1 Stellungnahme des Triebfahrzeugführers (Tf) des DPN 5179 Der Tf sagte aus, er sei aus dem Bf Berlin -Lichtenberg, Gleis 15, etwas verspätet gegen 19:45 Uhr abgefahren. Hinter dem Bahnübergang Posten 5 zwischen der Abzw Biesdorfer Kreuz Ost un"
+        }
+      ]
+    },
+    {
+      "name": "Ausfahrsignal M 15",
+      "surfaces": [
+        "Ausfahrsignals M 15"
+      ],
+      "category": "signal",
+      "relation": "route_point",
+      "relation_detail": "departure signal",
+      "confidence": 0.95,
+      "mentions": [
+        {
+          "surface": "Ausfahrsignals M 15",
+          "char_start": 23401,
+          "char_end": 23420,
+          "heading": "4.4 Untersuchung der Leit -und Sicherungstechnik",
+          "page": 17,
+          "evidence": "nommen und zwischenzeitlich durch Komponenten der Bauform GS II DR ergänzt. Der Zug DPN 5179 fuhr mit Fahrtstellung des Ausfahrsignals M 15, aus dem Bf Berlin -Lichtenberg aus. Aufgrund des Ereignishergangs wurden ereignisursächliche Einflüsse aus der Leit -u"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,1443 @@
+{
+  "doc_id": "IT-10072",
+  "model_version": "gemini-3.7-flash",
+  "entities": [
+    {
+      "name": "Milano Centrale",
+      "surfaces": [
+        "Milano Centrale"
+      ],
+      "category": "station",
+      "relation": "route_point",
+      "relation_detail": "origin of train 2231",
+      "confidence": 1.0,
+      "mentions": [
+        {
+          "surface": "Milano Centrale",
+          "char_start": 170,
+          "char_end": 186,
+          "heading": "1. Sintesi",
+          "page": 7,
+          "evidence": "30 circa, il treno regionale 2231 dell'impresa ferroviaria TRENORD, composto da 7 elementi, viaggiante da Milano Centrale a Bergamo (via Treviglio Ovest) sulla infrastruttura del gestore RFI, giunto presso il Posto Movimento B"
+        },
+        {
+          "surface": "Milano Centrale",
+          "char_start": 7044,
+          "char_end": 7059,
+          "heading": "3.1.1. Descrizione e tipologia dell'evento",
+          "page": 10,
+          "evidence": "treno 2231 di TRENORD in concomitanza della posizione indefinita e in assenza di controllo di un deviatoio sulla linea Milano Centrale - Bergamo via Treviglio Ovest. Non si è verificato lo svio del materiale rotabile, come ipotizzato nei tempi immediatam"
+        },
+        {
+          "surface": "Milano Centrale",
+          "char_start": 8840,
+          "char_end": 8856,
+          "heading": "3.1.3. Descrizione del luogo dell'evento, condizioni metereologiche e geografiche, eventuali lavori in corso",
+          "page": 13,
+          "evidence": "amite Milano Lambrate (binari IV pari e V dispari), altrimenti individuata come 'VE LL' (linea convenzionale); - -da Milano Centrale tramite un tratto, individuato come linea 'VE DD' (direttissima), in comune con la linea Alta Velocità"
+        },
+        {
+          "surface": "Milano Centrale",
+          "char_start": 16233,
+          "char_end": 16248,
+          "heading": "3.2.1. Catena di avvenimenti che hanno determinato l'evento",
+          "page": 22,
+          "evidence": "to coinvolto il treno 2231 dell'Impresa Ferroviaria TRENORD. L'evento si è verificato dopo che il treno, proveniente da Milano Centrale attraverso il Bivio Casirate, era stato fermato al segnale di partenza n. 30 (pr. km 29+372 LL) di Bivio"
+        }
+      ]
+    },
+    {
+      "name": "Bergamo",
+      "surfaces": [
+        "Bergamo"
+      ],
+      "category": "station",
+      "relation": "route_point",
+      "relation_detail": "destination of train 2231",
+      "confidence": 1.0,
+      "mentions": [
+        {
+          "surface": "Bergamo",
+          "char_start": 191,
+          "char_end": 198,
+          "heading": "1. Sintesi",
+          "page": 7,
+          "evidence": "regionale 2231 dell'impresa ferroviaria TRENORD, composto da 7 elementi, viaggiante da Milano Centrale a Bergamo (via Treviglio Ovest) sulla infrastruttura del gestore RFI, giunto presso il Posto Movimento Bivio Adda,"
+        },
+        {
+          "surface": "Bergamo",
+          "char_start": 7062,
+          "char_end": 7069,
+          "heading": "3.1.1. Descrizione e tipologia dell'evento",
+          "page": 10,
+          "evidence": "NORD in concomitanza della posizione indefinita e in assenza di controllo di un deviatoio sulla linea Milano Centrale - Bergamo via Treviglio Ovest. Non si è verificato lo svio del materiale rotabile, come ipotizzato nei tempi immediatamente succe"
+        },
+        {
+          "surface": "Bergamo",
+          "char_start": 9417,
+          "char_end": 9424,
+          "heading": "3.1.3. Descrizione del luogo dell'evento, condizioni metereologiche e geografiche, eventuali lavori in corso",
+          "page": 13,
+          "evidence": "are) In partenza dal PM si diramano tre linee convenzionali che indirizzano rispettivamente: - -verso Treviglio Ovest - Bergamo, quale sdoppiamento dalla linea precedente 'VE LL'; - -verso Treviglio - Venezia, altrimenti individuata quale proseguo"
+        },
+        {
+          "surface": "Bergamo",
+          "char_start": 17872,
+          "char_end": 17879,
+          "heading": "3.2.1. Catena di avvenimenti che hanno determinato l'evento",
+          "page": 22,
+          "evidence": "prescrizioni per l'avanzamento in manovra verso Treviglio sul binario di sinistra della linea diretta a Bergamo, tramite un M40 Telec n. 63/64, ricevendone conferma di ricevuta da parte dell'AdC con n. 01/44; il modulo, parzialment"
+        },
+        {
+          "surface": "Bergamo",
+          "char_start": 20297,
+          "char_end": 20304,
+          "heading": "15. M40 TELEC (fonte RFI)",
+          "page": 23,
+          "evidence": "calcio e relative tratte di linea a monte e a valle dello stesso sul binario dispari della direttrice VE LL diramazione Bergamo. L'AdC inizialmente proseguiva la marcia con velocità crescente raggiungendo i 17 km/h alle ore 15:52:50, poi"
+        },
+        {
+          "surface": "Bergamo",
+          "char_start": 45221,
+          "char_end": 45228,
+          "heading": "lampeggiante blu",
+          "page": 36,
+          "evidence": "del deviatoio n. 6, che per l'appunto realizza l'instradamento verso l'uno o l'altro dei due binari della linea verso Bergamo, via Treviglio Ovest. Lo stesso AdC risulta abbia dichiarato al personale RFI, intervenuto per primo sul sito dell'even"
+        }
+      ]
+    },
+    {
+      "name": "Treviglio Ovest",
+      "surfaces": [
+        "Treviglio Ovest"
+      ],
+      "category": "station",
+      "relation": "route_point",
+      "relation_detail": "scheduled route point of train 2231",
+      "confidence": 1.0,
+      "mentions": [
+        {
+          "surface": "Treviglio Ovest",
+          "char_start": 206,
+          "char_end": 221,
+          "heading": "1. Sintesi",
+          "page": 7,
+          "evidence": "31 dell'impresa ferroviaria TRENORD, composto da 7 elementi, viaggiante da Milano Centrale a Bergamo (via Treviglio Ovest) sulla infrastruttura del gestore RFI, giunto presso il Posto Movimento Bivio Adda, si arrestava al segn"
+        },
+        {
+          "surface": "Treviglio Ovest",
+          "char_start": 665,
+          "char_end": 680,
+          "heading": "1. Sintesi",
+          "page": 7,
+          "evidence": "di disposizioni impartite con M40 Telec, superava il segnale a via impedita con movimento degradato di 2° livello verso Treviglio Ovest. Durante l'avanzamento in manovra il treno impegnava il deviatoio n. 6, posto alla progressiva chilometric"
+        },
+        {
+          "surface": "Treviglio Ovest",
+          "char_start": 3291,
+          "char_end": 3306,
+          "heading": "1. Sintesi",
+          "page": 7,
+          "evidence": "uito anche le pregresse esperienze maturate sulla linea, che derivavano dalla possibilità di essere instradati verso Treviglio Ovest sia sul binario dispari che su quello pari della linea. La relazione si conclude con le raccomandazioni di sicu"
+        },
+        {
+          "surface": "Treviglio Ovest",
+          "char_start": 7074,
+          "char_end": 7089,
+          "heading": "3.1.1. Descrizione e tipologia dell'evento",
+          "page": 10,
+          "evidence": "omitanza della posizione indefinita e in assenza di controllo di un deviatoio sulla linea Milano Centrale - Bergamo via Treviglio Ovest. Non si è verificato lo svio del materiale rotabile, come ipotizzato nei tempi immediatamente successivi all'evento. #"
+        },
+        {
+          "surface": "Treviglio Ovest",
+          "char_start": 7453,
+          "char_end": 7468,
+          "heading": "3.1.2. Data, ora e luogo dell'evento",
+          "page": 10,
+          "evidence": "spondenza del deviatoio n. 6, presso il PM Bivio Adda, sulla linea 02901 Milano Lambrate - Brescia (via Treviglio Ovest) e precisamente posto alle coordinate: - - - longitudine E 9° 33' 14.34' - latitudine N 45° 30' 47.03'. ## 3.1.3. De"
+        },
+        {
+          "surface": "Treviglio Ovest",
+          "char_start": 8472,
+          "char_end": 8487,
+          "heading": "3.1.3. Descrizione del luogo dell'evento, condizioni metereologiche e geografiche, eventuali lavori in corso",
+          "page": 12,
+          "evidence": "zona interessata dall'evento e (frecce di colore rosso) la direzione di circolazione del treno 2231 da Bivio Adda verso Treviglio Ovest. 4. Piano schematico PM Bivio Adda (fonte RFI, particolare) In arrivo al PM Bivio Adda confluiscono due linee convenzio"
+        },
+        {
+          "surface": "Treviglio Ovest",
+          "char_start": 9399,
+          "char_end": 9414,
+          "heading": "3.1.3. Descrizione del luogo dell'evento, condizioni metereologiche e geografiche, eventuali lavori in corso",
+          "page": 13,
+          "evidence": "onte RFI, particolare) In partenza dal PM si diramano tre linee convenzionali che indirizzano rispettivamente: - -verso Treviglio Ovest - Bergamo, quale sdoppiamento dalla linea precedente 'VE LL'; - -verso Treviglio - Venezia, altrimenti individuata qual"
+        },
+        {
+          "surface": "Treviglio Ovest",
+          "char_start": 9876,
+          "char_end": 9891,
+          "heading": "3.1.3. Descrizione del luogo dell'evento, condizioni metereologiche e geografiche, eventuali lavori in corso",
+          "page": 15,
+          "evidence": "colare) Per completezza si riporta un estratto del piano schematico che evidenziata la linea in ingresso a Treviglio Ovest. 7.a. Piano schematico Treviglio (fonte RFI) 7.b. Piano schematico Treviglio (fonte RFI, particolare) Tutte le linee"
+        },
+        {
+          "surface": "Treviglio Ovest",
+          "char_start": 33146,
+          "char_end": 33161,
+          "heading": "lampeggiante blu",
+          "page": 33,
+          "evidence": "dalle disposizioni ricevute dal DCO tramite l'M40 Telec. binario dispari della linea convenzionale VE LL in direzione Treviglio Ovest, 1 = individuate da n. 1, 2, 4, 6, 7. Deve trasmettere il testo all'AdC, che deve collazionare.. binario dispari della"
+        },
+        {
+          "surface": "Treviglio Ovest",
+          "char_start": 33320,
+          "char_end": 33335,
+          "heading": "lampeggiante blu",
+          "page": 33,
+          "evidence": "Deve trasmettere il testo all'AdC, che deve collazionare.. binario dispari della linea convenzionale VE LL in direzione Treviglio Ovest, 2 = frammentario, confuso, talvolta contraddittorio, nonché prolungata nel tempo (fino ore 15:50 circa). AdC omette la"
+        },
+        {
+          "surface": "Treviglio Ovest",
+          "char_start": 38212,
+          "char_end": 38227,
+          "heading": "lampeggiante blu",
+          "page": 34,
+          "evidence": "il deviatoio n. 6, fisicamente predisposto per la deviata verso sinistra in modo da instradarsi sul binario pari verso Treviglio Ovest (lo scambio si presentava in posizione indefinita e fuori controllo con segnalazioni spente), 1 = AdC, accertato che il"
+        },
+        {
+          "surface": "Treviglio Ovest",
+          "char_start": 38765,
+          "char_end": 38780,
+          "heading": "lampeggiante blu",
+          "page": 34,
+          "evidence": "il deviatoio n. 6, fisicamente predisposto per la deviata verso sinistra in modo da instradarsi sul binario pari verso Treviglio Ovest (lo scambio si presentava in posizione indefinita e fuori controllo con segnalazioni spente), 2 = AdC disattende le pr"
+        },
+        {
+          "surface": "Treviglio Ovest",
+          "char_start": 39068,
+          "char_end": 39083,
+          "heading": "lampeggiante blu",
+          "page": 34,
+          "evidence": "e; impegna il deviatoio che si presenta disposto per il corretto tracciato, instradando il treno sul binario pari verso Treviglio Ovest su un percorso diverso da quello stabilito CT non presente in cabina di guida. , 1 = . , 2 = AdC percorsi circa 130 met"
+        },
+        {
+          "surface": "Treviglio Ovest",
+          "char_start": 44869,
+          "char_end": 44885,
+          "heading": "lampeggiante blu",
+          "page": 36,
+          "evidence": "erifica in corrispondenza del PM Bivio Adda, fa sì che si ricorra da parte del DCO all'instradamento dei treni verso Treviglio Ovest indifferentemente sul binario pari o dispari. L'AdC, pertanto, avendo già vissuto più volte tale esperienz"
+        },
+        {
+          "surface": "Treviglio Ovest",
+          "char_start": 45234,
+          "char_end": 45249,
+          "heading": "lampeggiante blu",
+          "page": 36,
+          "evidence": "io n. 6, che per l'appunto realizza l'instradamento verso l'uno o l'altro dei due binari della linea verso Bergamo, via Treviglio Ovest. Lo stesso AdC risulta abbia dichiarato al personale RFI, intervenuto per primo sul sito dell'evento, di aspettarsi il"
+        },
+        {
+          "surface": "Treviglio Ovest",
+          "char_start": 45521,
+          "char_end": 45536,
+          "heading": "lampeggiante blu",
+          "page": 36,
+          "evidence": "o pari al binario dispari molto più avanti. In realtà il successivo deviatoio incontrato sul percorso verso Treviglio Ovest fa parte degli impianti di quest'ultimo PM e non più di quelli di Bivio Adda (vedasi piano schematico Treviglio Ovest);"
+        },
+        {
+          "surface": "Treviglio Ovest",
+          "char_start": 45639,
+          "char_end": 45654,
+          "heading": "lampeggiante blu",
+          "page": 36,
+          "evidence": "o Treviglio Ovest fa parte degli impianti di quest'ultimo PM e non più di quelli di Bivio Adda (vedasi piano schematico Treviglio Ovest); per completezza si precisa che il tratto di linea fra l'uscita da PM Bivio Adda e l'ingresso a Treviglio Ovest"
+        },
+        {
+          "surface": "Treviglio Ovest",
+          "char_start": 45758,
+          "char_end": 45774,
+          "heading": "lampeggiante blu",
+          "page": 36,
+          "evidence": "Treviglio Ovest); per completezza si precisa che il tratto di linea fra l'uscita da PM Bivio Adda e l'ingresso a Treviglio Ovest risulta abbastanza corto, e quindi percorso, in condizioni di circolazione regolare, in un tempo certamente brev"
+        },
+        {
+          "surface": "Treviglio Ovest",
+          "char_start": 62055,
+          "char_end": 62070,
+          "heading": "5.1. Sintesi dell'analisi e conclusioni in merito alle cause dell'evento",
+          "page": 57,
+          "evidence": "Adda a seguito della mancanza di controllo sul deviatoio n. 6 disposto sull'itinerario di partenza da Bivio Adda verso Treviglio Ovest. Nel dettaglio sono state disattese le seguenti prescrizioni e/o disposizioni: - l'AdC omette il collazionamento a"
+        },
+        {
+          "surface": "Treviglio Ovest",
+          "char_start": 65015,
+          "char_end": 65030,
+          "heading": "5.1. Sintesi dell'analisi e conclusioni in merito alle cause dell'evento",
+          "page": 58,
+          "evidence": "o che richiedono movimenti degradati; - assuefazione dell'AdC ad essere istradato frequentemente sul binario pari verso Treviglio Ovest in partenza da Bivio Adda; tali condizioni si erano frequentemente verificate nei giorni antecedenti al verificarsi del"
+        }
+      ]
+    },
+    {
+      "name": "Bivio Casirate",
+      "surfaces": [
+        "Bivio Casirate",
+        "PP Bivio Casirate"
+      ],
+      "category": "junction",
+      "relation": "route_point",
+      "relation_detail": "passed junction before Bivio Adda",
+      "confidence": 1.0,
+      "mentions": [
+        {
+          "surface": "PP Bivio Casirate",
+          "char_start": 9095,
+          "char_end": 9112,
+          "heading": "3.1.3. Descrizione del luogo dell'evento, condizioni metereologiche e geografiche, eventuali lavori in corso",
+          "page": 13,
+          "evidence": "per Venezia (poi individuata anche come linea 'VE AV/AC'); quest'ultima viene abbandonata in corrispondenza del PP Bivio Casirate, mentre la linea 'VE DD\" prosegue come 'linea interconnessione 1' verso PM Bivio Adda (binari I pari e II dispari). 5."
+        },
+        {
+          "surface": "Bivio Casirate",
+          "char_start": 9098,
+          "char_end": 9112,
+          "heading": "3.1.3. Descrizione del luogo dell'evento, condizioni metereologiche e geografiche, eventuali lavori in corso",
+          "page": 13,
+          "evidence": "r Venezia (poi individuata anche come linea 'VE AV/AC'); quest'ultima viene abbandonata in corrispondenza del PP Bivio Casirate, mentre la linea 'VE DD\" prosegue come 'linea interconnessione 1' verso PM Bivio Adda (binari I pari e II dispari). 5."
+        },
+        {
+          "surface": "Bivio Casirate",
+          "char_start": 16263,
+          "char_end": 16277,
+          "heading": "3.2.1. Catena di avvenimenti che hanno determinato l'evento",
+          "page": 22,
+          "evidence": "l'Impresa Ferroviaria TRENORD. L'evento si è verificato dopo che il treno, proveniente da Milano Centrale attraverso il Bivio Casirate, era stato fermato al segnale di partenza n. 30 (pr. km 29+372 LL) di Bivio Adda (ore 15:34:40) sul bi"
+        }
+      ]
+    },
+    {
+      "name": "Bivio Adda",
+      "surfaces": [
+        "Bivio Adda",
+        "Posto Movimento Bivio Adda",
+        "PM Bivio Adda"
+      ],
+      "category": "junction",
+      "relation": "site",
+      "relation_detail": "site of the occurrence",
+      "confidence": 1.0,
+      "mentions": [
+        {
+          "surface": "Posto Movimento Bivio Adda",
+          "char_start": 287,
+          "char_end": 316,
+          "heading": "1. Sintesi",
+          "page": 7,
+          "evidence": "a Milano Centrale a Bergamo (via Treviglio Ovest) sulla infrastruttura del gestore RFI, giunto presso il Posto Movimento Bivio Adda, si arrestava al segnale di partenza a via impedita. Alle ore 15:50 circa il treno, su disposizione de"
+        },
+        {
+          "surface": "Bivio Adda",
+          "char_start": 305,
+          "char_end": 316,
+          "heading": "1. Sintesi",
+          "page": 7,
+          "evidence": "e a Bergamo (via Treviglio Ovest) sulla infrastruttura del gestore RFI, giunto presso il Posto Movimento Bivio Adda, si arrestava al segnale di partenza a via impedita. Alle ore 15:50 circa il treno, su disposizione de"
+        },
+        {
+          "surface": "Bivio Adda",
+          "char_start": 1739,
+          "char_end": 1749,
+          "heading": "1. Sintesi",
+          "page": 7,
+          "evidence": "a danni. A seguito dell'evento si determinavano l'interruzione della circolazione totale o parziale dei treni in ambito Bivio Adda superiore alle 6 ore, nonché sensibili ritardi o soppressioni di treni. Sono state attivate e portate a termine le oper"
+        },
+        {
+          "surface": "PM Bivio Adda",
+          "char_start": 7379,
+          "char_end": 7394,
+          "heading": "3.1.2. Data, ora e luogo dell'evento",
+          "page": 10,
+          "evidence": "i è verificato in data 21 marzo 2021, alle ore 15:53, in corrispondenza del deviatoio n. 6, presso il PM Bivio Adda, sulla linea 02901 Milano Lambrate - Brescia (via Treviglio Ovest) e precisamente posto alle coordinate: - - -"
+        },
+        {
+          "surface": "Bivio Adda",
+          "char_start": 7383,
+          "char_end": 7394,
+          "heading": "3.1.2. Data, ora e luogo dell'evento",
+          "page": 10,
+          "evidence": "verificato in data 21 marzo 2021, alle ore 15:53, in corrispondenza del deviatoio n. 6, presso il PM Bivio Adda, sulla linea 02901 Milano Lambrate - Brescia (via Treviglio Ovest) e precisamente posto alle coordinate: - - -"
+        },
+        {
+          "surface": "PM Bivio Adda",
+          "char_start": 7710,
+          "char_end": 7723,
+          "heading": "3.1.3. Descrizione del luogo dell'evento, condizioni metereologiche e geografiche, eventuali lavori in corso",
+          "page": 11,
+          "evidence": "rizione del luogo dell'evento, condizioni metereologiche e geografiche, eventuali lavori in corso In corrispondenza del PM Bivio Adda l'infrastruttura ferroviaria si presenta con andamento plano-altimetrico pressoché pianeggiante e rettilineo. Non"
+        },
+        {
+          "surface": "Bivio Adda",
+          "char_start": 7713,
+          "char_end": 7723,
+          "heading": "3.1.3. Descrizione del luogo dell'evento, condizioni metereologiche e geografiche, eventuali lavori in corso",
+          "page": 11,
+          "evidence": "ione del luogo dell'evento, condizioni metereologiche e geografiche, eventuali lavori in corso In corrispondenza del PM Bivio Adda l'infrastruttura ferroviaria si presenta con andamento plano-altimetrico pressoché pianeggiante e rettilineo. Non"
+        },
+        {
+          "surface": "PM Bivio Adda",
+          "char_start": 8193,
+          "char_end": 8206,
+          "heading": "3.1.3. Descrizione del luogo dell'evento, condizioni metereologiche e geografiche, eventuali lavori in corso",
+          "page": 11,
+          "evidence": "el Fascicolo di Linea 29 che riproduce lo schema di interconnessione fra le linee, in arrivo e in partenza, di PM Bivio Adda. 3. Schematizzazione interconnessione (fonte TRENORD) Nel seguente particolare del piano schematico di Bivio Adda si ev"
+        },
+        {
+          "surface": "Bivio Adda",
+          "char_start": 8196,
+          "char_end": 8206,
+          "heading": "3.1.3. Descrizione del luogo dell'evento, condizioni metereologiche e geografiche, eventuali lavori in corso",
+          "page": 11,
+          "evidence": "Fascicolo di Linea 29 che riproduce lo schema di interconnessione fra le linee, in arrivo e in partenza, di PM Bivio Adda. 3. Schematizzazione interconnessione (fonte TRENORD) Nel seguente particolare del piano schematico di Bivio Adda si ev"
+        },
+        {
+          "surface": "Bivio Adda",
+          "char_start": 8310,
+          "char_end": 8320,
+          "heading": "3.1.3. Descrizione del luogo dell'evento, condizioni metereologiche e geografiche, eventuali lavori in corso",
+          "page": 12,
+          "evidence": "di PM Bivio Adda. 3. Schematizzazione interconnessione (fonte TRENORD) Nel seguente particolare del piano schematico di Bivio Adda si evidenziano in dettaglio la zona interessata dall'evento e (frecce di colore rosso) la direzione di circolazione del"
+        },
+        {
+          "surface": "Bivio Adda",
+          "char_start": 8455,
+          "char_end": 8465,
+          "heading": "3.1.3. Descrizione del luogo dell'evento, condizioni metereologiche e geografiche, eventuali lavori in corso",
+          "page": 12,
+          "evidence": "in dettaglio la zona interessata dall'evento e (frecce di colore rosso) la direzione di circolazione del treno 2231 da Bivio Adda verso Treviglio Ovest. 4. Piano schematico PM Bivio Adda (fonte RFI, particolare) In arrivo al PM Bivio Adda confluisco"
+        },
+        {
+          "surface": "PM Bivio Adda",
+          "char_start": 8509,
+          "char_end": 8522,
+          "heading": "3.1.3. Descrizione del luogo dell'evento, condizioni metereologiche e geografiche, eventuali lavori in corso",
+          "page": 12,
+          "evidence": "e di colore rosso) la direzione di circolazione del treno 2231 da Bivio Adda verso Treviglio Ovest. 4. Piano schematico PM Bivio Adda (fonte RFI, particolare) In arrivo al PM Bivio Adda confluiscono due linee convenzionali provenienti rispettivamente: -"
+        },
+        {
+          "surface": "Bivio Adda",
+          "char_start": 8512,
+          "char_end": 8522,
+          "heading": "3.1.3. Descrizione del luogo dell'evento, condizioni metereologiche e geografiche, eventuali lavori in corso",
+          "page": 12,
+          "evidence": "i colore rosso) la direzione di circolazione del treno 2231 da Bivio Adda verso Treviglio Ovest. 4. Piano schematico PM Bivio Adda (fonte RFI, particolare) In arrivo al PM Bivio Adda confluiscono due linee convenzionali provenienti rispettivamente: -"
+        },
+        {
+          "surface": "PM Bivio Adda",
+          "char_start": 8561,
+          "char_end": 8574,
+          "heading": "3.1.3. Descrizione del luogo dell'evento, condizioni metereologiche e geografiche, eventuali lavori in corso",
+          "page": 12,
+          "evidence": "treno 2231 da Bivio Adda verso Treviglio Ovest. 4. Piano schematico PM Bivio Adda (fonte RFI, particolare) In arrivo al PM Bivio Adda confluiscono due linee convenzionali provenienti rispettivamente: - -dal passante ferroviario che ha origine dall"
+        },
+        {
+          "surface": "Bivio Adda",
+          "char_start": 8564,
+          "char_end": 8574,
+          "heading": "3.1.3. Descrizione del luogo dell'evento, condizioni metereologiche e geografiche, eventuali lavori in corso",
+          "page": 12,
+          "evidence": "no 2231 da Bivio Adda verso Treviglio Ovest. 4. Piano schematico PM Bivio Adda (fonte RFI, particolare) In arrivo al PM Bivio Adda confluiscono due linee convenzionali provenienti rispettivamente: - -dal passante ferroviario che ha origine dall"
+        },
+        {
+          "surface": "PM Bivio Adda",
+          "char_start": 9185,
+          "char_end": 9198,
+          "heading": "3.1.3. Descrizione del luogo dell'evento, condizioni metereologiche e geografiche, eventuali lavori in corso",
+          "page": 13,
+          "evidence": "ndonata in corrispondenza del PP Bivio Casirate, mentre la linea 'VE DD\" prosegue come 'linea interconnessione 1' verso PM Bivio Adda (binari I pari e II dispari). 5. Piano schematico Bivio Adda: linee in arrivo (fonte RFI, particolare) In partenza dal"
+        },
+        {
+          "surface": "Bivio Adda",
+          "char_start": 9188,
+          "char_end": 9198,
+          "heading": "3.1.3. Descrizione del luogo dell'evento, condizioni metereologiche e geografiche, eventuali lavori in corso",
+          "page": 13,
+          "evidence": "nata in corrispondenza del PP Bivio Casirate, mentre la linea 'VE DD\" prosegue come 'linea interconnessione 1' verso PM Bivio Adda (binari I pari e II dispari). 5. Piano schematico Bivio Adda: linee in arrivo (fonte RFI, particolare) In partenza dal"
+        },
+        {
+          "surface": "Bivio Adda",
+          "char_start": 9249,
+          "char_end": 9259,
+          "heading": "3.1.3. Descrizione del luogo dell'evento, condizioni metereologiche e geografiche, eventuali lavori in corso",
+          "page": 13,
+          "evidence": "'VE DD\" prosegue come 'linea interconnessione 1' verso PM Bivio Adda (binari I pari e II dispari). 5. Piano schematico Bivio Adda: linee in arrivo (fonte RFI, particolare) In partenza dal PM si diramano tre linee convenzionali che indirizzano rispet"
+        },
+        {
+          "surface": "Bivio Adda",
+          "char_start": 9709,
+          "char_end": 9719,
+          "heading": "3.1.3. Descrizione del luogo dell'evento, condizioni metereologiche e geografiche, eventuali lavori in corso",
+          "page": 13,
+          "evidence": "viglio 'linea interconnessione 2', quale proseguimento della precedente linea 'interconnessione 1'. 6. Piano schematico Bivio Adda: linee in partenza (fonte RFI, particolare) Per completezza si riporta un estratto del piano schematico che e"
+        },
+        {
+          "surface": "PM Bivio Adda",
+          "char_start": 10222,
+          "char_end": 10237,
+          "heading": "3.1.3. Descrizione del luogo dell'evento, condizioni metereologiche e geografiche, eventuali lavori in corso",
+          "page": 16,
+          "evidence": "itazioni di velocità, risultando idonei per una velocità massima di percorrenza di 100 km/h (rango A). Il PM Bivio Adda è un Posto Periferico (PP) ACC che fa parte dell'Apparato Centrale Computerizzato Multistazione (ACCM) ubica"
+        },
+        {
+          "surface": "Bivio Adda",
+          "char_start": 10226,
+          "char_end": 10237,
+          "heading": "3.1.3. Descrizione del luogo dell'evento, condizioni metereologiche e geografiche, eventuali lavori in corso",
+          "page": 16,
+          "evidence": "ioni di velocità, risultando idonei per una velocità massima di percorrenza di 100 km/h (rango A). Il PM Bivio Adda è un Posto Periferico (PP) ACC che fa parte dell'Apparato Centrale Computerizzato Multistazione (ACCM) ubica"
+        },
+        {
+          "surface": "PM Bivio Adda",
+          "char_start": 10576,
+          "char_end": 10589,
+          "heading": "3.1.3. Descrizione del luogo dell'evento, condizioni metereologiche e geografiche, eventuali lavori in corso",
+          "page": 16,
+          "evidence": "operativo 'Presenziato a distanza' (PaD) dal DCO SCC sezione 6° 'Brescia', con sede a Milano Greco. 8. Postazione DCO - PM Bivio Adda 9. Linee controllate dal DCO sez. 6a (fonte RFI) La località di servizio è munita di doppio segnalamento di protezione"
+        },
+        {
+          "surface": "Bivio Adda",
+          "char_start": 10579,
+          "char_end": 10589,
+          "heading": "3.1.3. Descrizione del luogo dell'evento, condizioni metereologiche e geografiche, eventuali lavori in corso",
+          "page": 16,
+          "evidence": "rativo 'Presenziato a distanza' (PaD) dal DCO SCC sezione 6° 'Brescia', con sede a Milano Greco. 8. Postazione DCO - PM Bivio Adda 9. Linee controllate dal DCO sez. 6a (fonte RFI) La località di servizio è munita di doppio segnalamento di protezione"
+        },
+        {
+          "surface": "PM Bivio Adda",
+          "char_start": 11038,
+          "char_end": 11051,
+          "heading": "3.1.3. Descrizione del luogo dell'evento, condizioni metereologiche e geografiche, eventuali lavori in corso",
+          "page": 18,
+          "evidence": "BACC), in linea banalizzata, attrezzato con SST SCMT presente su tutte le linee in arrivo e in partenza da PM Bivio Adda. Ulteriori informazioni sono desumibili dalla FIANCATA DI LINEA di cui si riporta copia. 12. Fiancata di linea (fonte T"
+        },
+        {
+          "surface": "Bivio Adda",
+          "char_start": 11041,
+          "char_end": 11051,
+          "heading": "3.1.3. Descrizione del luogo dell'evento, condizioni metereologiche e geografiche, eventuali lavori in corso",
+          "page": 18,
+          "evidence": "C), in linea banalizzata, attrezzato con SST SCMT presente su tutte le linee in arrivo e in partenza da PM Bivio Adda. Ulteriori informazioni sono desumibili dalla FIANCATA DI LINEA di cui si riporta copia. 12. Fiancata di linea (fonte T"
+        },
+        {
+          "surface": "Posto Movimento Bivio Adda",
+          "char_start": 16027,
+          "char_end": 16053,
+          "heading": "3.2.1. Catena di avvenimenti che hanno determinato l'evento",
+          "page": 21,
+          "evidence": "alle ore 15:53 circa in corrispondenza del deviatoio n. 6 della linea Milano - Treviglio - Brescia (linea LL) presso il Posto Movimento Bivio Adda, alla progressiva chilometrica 29+628 LL. Nell'evento è stato coinvolto il treno 2231 dell'Impresa Ferroviaria TRENORD."
+        },
+        {
+          "surface": "Bivio Adda",
+          "char_start": 16043,
+          "char_end": 16053,
+          "heading": "3.2.1. Catena di avvenimenti che hanno determinato l'evento",
+          "page": 21,
+          "evidence": "irca in corrispondenza del deviatoio n. 6 della linea Milano - Treviglio - Brescia (linea LL) presso il Posto Movimento Bivio Adda, alla progressiva chilometrica 29+628 LL. Nell'evento è stato coinvolto il treno 2231 dell'Impresa Ferroviaria TRENORD."
+        },
+        {
+          "surface": "Bivio Adda",
+          "char_start": 16363,
+          "char_end": 16374,
+          "heading": "3.2.1. Catena di avvenimenti che hanno determinato l'evento",
+          "page": 22,
+          "evidence": "trale attraverso il Bivio Casirate, era stato fermato al segnale di partenza n. 30 (pr. km 29+372 LL) di Bivio Adda (ore 15:34:40) sul binario di precedenza individuato dal numero III sul piano schematico, occupandone a partire dalle"
+        },
+        {
+          "surface": "PM Bivio Adda",
+          "char_start": 22516,
+          "char_end": 22529,
+          "heading": "15. M40 TELEC (fonte RFI)",
+          "page": 25,
+          "evidence": "vedeva a diramare gli avvisi come da procedura RFI DCI P SE 09 1 0, nonché a sospendere la circolazione nell'ambito del PM Bivio Adda. Nella figura seguente è riportato uno stralcio del piano schematico di Bivio Adda con evidenziato lo scam"
+        },
+        {
+          "surface": "Bivio Adda",
+          "char_start": 22519,
+          "char_end": 22529,
+          "heading": "15. M40 TELEC (fonte RFI)",
+          "page": 25,
+          "evidence": "eva a diramare gli avvisi come da procedura RFI DCI P SE 09 1 0, nonché a sospendere la circolazione nell'ambito del PM Bivio Adda. Nella figura seguente è riportato uno stralcio del piano schematico di Bivio Adda con evidenziato lo scam"
+        },
+        {
+          "surface": "Bivio Adda",
+          "char_start": 22613,
+          "char_end": 22624,
+          "heading": "15. M40 TELEC (fonte RFI)",
+          "page": 25,
+          "evidence": "azione nell'ambito del PM Bivio Adda. Nella figura seguente è riportato uno stralcio del piano schematico di Bivio Adda con evidenziato lo scambio n. 6 e gli itinerari programmato (verde) ed effettivamente impegnato dalla vettura semipilo"
+        },
+        {
+          "surface": "PM Bivio Adda",
+          "char_start": 23261,
+          "char_end": 23274,
+          "heading": "3.2.2. Catena di avvenimenti a partire dal verificarsi dell'evento",
+          "page": 27,
+          "evidence": "i TRENORD, Reperibile Protezione Aziendale. Inoltre, il DCCM provvedeva a sospendere la circolazione nell'ambito del PM Bivio Adda e richiedeva alla SOP di Trenord di istituire un servizio automobilistico sostitutivo nella tratta Cassano"
+        },
+        {
+          "surface": "Bivio Adda",
+          "char_start": 23264,
+          "char_end": 23274,
+          "heading": "3.2.2. Catena di avvenimenti a partire dal verificarsi dell'evento",
+          "page": 27,
+          "evidence": "TRENORD, Reperibile Protezione Aziendale. Inoltre, il DCCM provvedeva a sospendere la circolazione nell'ambito del PM Bivio Adda e richiedeva alla SOP di Trenord di istituire un servizio automobilistico sostitutivo nella tratta Cassano"
+        },
+        {
+          "surface": "PM Bivio Adda",
+          "char_start": 24808,
+          "char_end": 24821,
+          "heading": "3.2.2. Catena di avvenimenti a partire dal verificarsi dell'evento",
+          "page": 28,
+          "evidence": "portune verifiche, autorizzava la ripresa della normale circolazione sui binari DD (direttissima MI/VE) nell'ambito del PM Bivio Adda, in transito sui binari I (pari) e II (dispari). ## 3.2.2.1. Misure adottate a protezione del luogo dell'evento A prot"
+        },
+        {
+          "surface": "Bivio Adda",
+          "char_start": 24811,
+          "char_end": 24821,
+          "heading": "3.2.2. Catena di avvenimenti a partire dal verificarsi dell'evento",
+          "page": 28,
+          "evidence": "tune verifiche, autorizzava la ripresa della normale circolazione sui binari DD (direttissima MI/VE) nell'ambito del PM Bivio Adda, in transito sui binari I (pari) e II (dispari). ## 3.2.2.1. Misure adottate a protezione del luogo dell'evento A prot"
+        },
+        {
+          "surface": "PM Bivio Adda",
+          "char_start": 25033,
+          "char_end": 25046,
+          "heading": "3.2.2.1. Misure adottate a protezione del luogo dell'evento",
+          "page": 28,
+          "evidence": "del luogo dell'evento A protezione del luogo dell'evento è stato istituito il blocco della circolazione nell'ambito del PM Bivio Adda. Sono stati istituiti servizi automobilistici sostitutivi a servizio dei viaggiatori. ## ➢ Soccorso al materiale rotab"
+        },
+        {
+          "surface": "Bivio Adda",
+          "char_start": 25036,
+          "char_end": 25046,
+          "heading": "3.2.2.1. Misure adottate a protezione del luogo dell'evento",
+          "page": 28,
+          "evidence": "luogo dell'evento A protezione del luogo dell'evento è stato istituito il blocco della circolazione nell'ambito del PM Bivio Adda. Sono stati istituiti servizi automobilistici sostitutivi a servizio dei viaggiatori. ## ➢ Soccorso al materiale rotab"
+        },
+        {
+          "surface": "PM Bivio Adda",
+          "char_start": 26008,
+          "char_end": 26023,
+          "heading": "➢ Soccorso al materiale rotabile.",
+          "page": 28,
+          "evidence": "tore del treno 2231 dalla vettura semipilota di testa. Veniva effettuato il treno straordinario 43574 da PM Bivio Adda a Milano Certosa per l'invio delle cinque vetture di coda, non coinvolte nell'evento, partito alle ore 23:43. Alle ore"
+        },
+        {
+          "surface": "Bivio Adda",
+          "char_start": 26012,
+          "char_end": 26023,
+          "heading": "➢ Soccorso al materiale rotabile.",
+          "page": 28,
+          "evidence": "del treno 2231 dalla vettura semipilota di testa. Veniva effettuato il treno straordinario 43574 da PM Bivio Adda a Milano Certosa per l'invio delle cinque vetture di coda, non coinvolte nell'evento, partito alle ore 23:43. Alle ore"
+        },
+        {
+          "surface": "PM Bivio Adda",
+          "char_start": 26341,
+          "char_end": 26354,
+          "heading": "➢ Soccorso al materiale rotabile.",
+          "page": 28,
+          "evidence": "ata dal carro soccorso sulla sede del binario pari della linea 'VE LL'. Il carro soccorso veniva trasferito con MdO dal PM Bivio Adda a Treviglio. Da quest'ultima località, dopo aver ricoverato la vettura semipilota, il carro soccorso ripartiva come tre"
+        },
+        {
+          "surface": "Bivio Adda",
+          "char_start": 26344,
+          "char_end": 26354,
+          "heading": "➢ Soccorso al materiale rotabile.",
+          "page": 28,
+          "evidence": "dal carro soccorso sulla sede del binario pari della linea 'VE LL'. Il carro soccorso veniva trasferito con MdO dal PM Bivio Adda a Treviglio. Da quest'ultima località, dopo aver ricoverato la vettura semipilota, il carro soccorso ripartiva come tre"
+        },
+        {
+          "surface": "Bivio Adda",
+          "char_start": 42011,
+          "char_end": 42021,
+          "heading": "lampeggiante blu",
+          "page": 35,
+          "evidence": "a manovra di retrocessione del materiale rotabile treno 2231 verso Cassano fino al segnale di protezione di Bivio Adda sul binario dispari della Interconnessione 1; successivamente il treno sarebbe stato inoltrato, adottati tutti i"
+        },
+        {
+          "surface": "PM Bivio Adda",
+          "char_start": 43457,
+          "char_end": 43472,
+          "heading": "lampeggiante blu",
+          "page": 35,
+          "evidence": "circolazione generale provocando rilevanti ritardi agli altri treni. Questa situazione è particolare grave nel caso del PM Bivio Adda, caratterizzato da una pluralità di itinerari e da un notevole traffico passeggeri. In linea di massima,"
+        },
+        {
+          "surface": "Bivio Adda",
+          "char_start": 43461,
+          "char_end": 43472,
+          "heading": "lampeggiante blu",
+          "page": 35,
+          "evidence": "olazione generale provocando rilevanti ritardi agli altri treni. Questa situazione è particolare grave nel caso del PM Bivio Adda, caratterizzato da una pluralità di itinerari e da un notevole traffico passeggeri. In linea di massima,"
+        },
+        {
+          "surface": "PM Bivio Adda",
+          "char_start": 44779,
+          "char_end": 44792,
+          "heading": "lampeggiante blu",
+          "page": 36,
+          "evidence": "si, avevano poca dimestichezza. - 2) La già evidenziata 'congestione di traffico' che si verifica in corrispondenza del PM Bivio Adda, fa sì che si ricorra da parte del DCO all'instradamento dei treni verso Treviglio Ovest indifferentemente sul bi"
+        },
+        {
+          "surface": "Bivio Adda",
+          "char_start": 44782,
+          "char_end": 44792,
+          "heading": "lampeggiante blu",
+          "page": 36,
+          "evidence": "avevano poca dimestichezza. - 2) La già evidenziata 'congestione di traffico' che si verifica in corrispondenza del PM Bivio Adda, fa sì che si ricorra da parte del DCO all'instradamento dei treni verso Treviglio Ovest indifferentemente sul bi"
+        },
+        {
+          "surface": "Bivio Adda",
+          "char_start": 45603,
+          "char_end": 45613,
+          "heading": "lampeggiante blu",
+          "page": 36,
+          "evidence": "oio incontrato sul percorso verso Treviglio Ovest fa parte degli impianti di quest'ultimo PM e non più di quelli di Bivio Adda (vedasi piano schematico Treviglio Ovest); per completezza si precisa che il tratto di linea fra l'uscita da PM Bivio"
+        },
+        {
+          "surface": "PM Bivio Adda",
+          "char_start": 45723,
+          "char_end": 45738,
+          "heading": "lampeggiante blu",
+          "page": 36,
+          "evidence": "Bivio Adda (vedasi piano schematico Treviglio Ovest); per completezza si precisa che il tratto di linea fra l'uscita da PM Bivio Adda e l'ingresso a Treviglio Ovest risulta abbastanza corto, e quindi percorso, in condizioni di circolazione r"
+        },
+        {
+          "surface": "Bivio Adda",
+          "char_start": 45727,
+          "char_end": 45738,
+          "heading": "lampeggiante blu",
+          "page": 36,
+          "evidence": "o Adda (vedasi piano schematico Treviglio Ovest); per completezza si precisa che il tratto di linea fra l'uscita da PM Bivio Adda e l'ingresso a Treviglio Ovest risulta abbastanza corto, e quindi percorso, in condizioni di circolazione r"
+        },
+        {
+          "surface": "PM Bivio Adda",
+          "char_start": 61927,
+          "char_end": 61940,
+          "heading": "5.1. Sintesi dell'analisi e conclusioni in merito alle cause dell'evento",
+          "page": 57,
+          "evidence": "parte del personale di TRENORD a bordo del treno 2231 nel corso di un movimento degradato di 2° livello nell'ambito del PM Bivio Adda a seguito della mancanza di controllo sul deviatoio n. 6 disposto sull'itinerario di partenza da Bivio Adda verso Trevi"
+        },
+        {
+          "surface": "Bivio Adda",
+          "char_start": 61930,
+          "char_end": 61940,
+          "heading": "5.1. Sintesi dell'analisi e conclusioni in merito alle cause dell'evento",
+          "page": 57,
+          "evidence": "te del personale di TRENORD a bordo del treno 2231 nel corso di un movimento degradato di 2° livello nell'ambito del PM Bivio Adda a seguito della mancanza di controllo sul deviatoio n. 6 disposto sull'itinerario di partenza da Bivio Adda verso Trevi"
+        },
+        {
+          "surface": "Bivio Adda",
+          "char_start": 62038,
+          "char_end": 62048,
+          "heading": "5.1. Sintesi dell'analisi e conclusioni in merito alle cause dell'evento",
+          "page": 57,
+          "evidence": "bito del PM Bivio Adda a seguito della mancanza di controllo sul deviatoio n. 6 disposto sull'itinerario di partenza da Bivio Adda verso Treviglio Ovest. Nel dettaglio sono state disattese le seguenti prescrizioni e/o disposizioni: - l'AdC omette"
+        },
+        {
+          "surface": "Bivio Adda",
+          "char_start": 65046,
+          "char_end": 65056,
+          "heading": "5.1. Sintesi dell'analisi e conclusioni in merito alle cause dell'evento",
+          "page": 58,
+          "evidence": "adati; - assuefazione dell'AdC ad essere istradato frequentemente sul binario pari verso Treviglio Ovest in partenza da Bivio Adda; tali condizioni si erano frequentemente verificate nei giorni antecedenti al verificarsi dell'evento; - insufficiente"
+        }
+      ]
+    },
+    {
+      "name": "02901",
+      "surfaces": [
+        "02901",
+        "02901 Milano Lambrate - Brescia",
+        "Milano Lambrate - Brescia",
+        "Milano - Treviglio - Brescia",
+        "linea LL",
+        "VE LL"
+      ],
+      "category": "line",
+      "relation": "site",
+      "relation_detail": "line of the incident",
+      "confidence": 1.0,
+      "mentions": [
+        {
+          "surface": "02901",
+          "char_start": 7411,
+          "char_end": 7416,
+          "heading": "3.1.2. Data, ora e luogo dell'evento",
+          "page": 10,
+          "evidence": "marzo 2021, alle ore 15:53, in corrispondenza del deviatoio n. 6, presso il PM Bivio Adda, sulla linea 02901 Milano Lambrate - Brescia (via Treviglio Ovest) e precisamente posto alle coordinate: - - - longitudine E 9° 33'"
+        },
+        {
+          "surface": "02901 Milano Lambrate - Brescia",
+          "char_start": 7411,
+          "char_end": 7446,
+          "heading": "3.1.2. Data, ora e luogo dell'evento",
+          "page": 10,
+          "evidence": "marzo 2021, alle ore 15:53, in corrispondenza del deviatoio n. 6, presso il PM Bivio Adda, sulla linea 02901 Milano Lambrate - Brescia (via Treviglio Ovest) e precisamente posto alle coordinate: - - - longitudine E 9° 33' 14.34' - latitudine N 45° 30'"
+        },
+        {
+          "surface": "Milano Lambrate - Brescia",
+          "char_start": 7418,
+          "char_end": 7446,
+          "heading": "3.1.2. Data, ora e luogo dell'evento",
+          "page": 10,
+          "evidence": "2021, alle ore 15:53, in corrispondenza del deviatoio n. 6, presso il PM Bivio Adda, sulla linea 02901 Milano Lambrate - Brescia (via Treviglio Ovest) e precisamente posto alle coordinate: - - - longitudine E 9° 33' 14.34' - latitudine N 45° 30'"
+        },
+        {
+          "surface": "VE LL",
+          "char_start": 8803,
+          "char_end": 8808,
+          "heading": "3.1.3. Descrizione del luogo dell'evento, condizioni metereologiche e geografiche, eventuali lavori in corso",
+          "page": 13,
+          "evidence": "igine dalla linea per Varese, tramite Milano Lambrate (binari IV pari e V dispari), altrimenti individuata come 'VE LL' (linea convenzionale); - -da Milano Centrale tramite un tratto, individuato come linea 'VE DD' (direttissim"
+        },
+        {
+          "surface": "VE LL",
+          "char_start": 9469,
+          "char_end": 9474,
+          "heading": "3.1.3. Descrizione del luogo dell'evento, condizioni metereologiche e geografiche, eventuali lavori in corso",
+          "page": 13,
+          "evidence": "zionali che indirizzano rispettivamente: - -verso Treviglio Ovest - Bergamo, quale sdoppiamento dalla linea precedente 'VE LL'; - -verso Treviglio - Venezia, altrimenti individuata quale proseguo della precedente linea 'VE LL'; - -verso Trevigli"
+        },
+        {
+          "surface": "VE LL",
+          "char_start": 9569,
+          "char_end": 9574,
+          "heading": "3.1.3. Descrizione del luogo dell'evento, condizioni metereologiche e geografiche, eventuali lavori in corso",
+          "page": 13,
+          "evidence": "a linea precedente 'VE LL'; - -verso Treviglio - Venezia, altrimenti individuata quale proseguo della precedente linea 'VE LL'; - -verso Treviglio 'linea interconnessione 2', quale proseguimento della precedente linea 'interconnessione 1'. 6. Pi"
+        },
+        {
+          "surface": "Milano - Treviglio - Brescia",
+          "char_start": 15977,
+          "char_end": 16005,
+          "heading": "3.2.1. Catena di avvenimenti che hanno determinato l'evento",
+          "page": 21,
+          "evidence": "ta, l'evento si è verificato il giorno 21.03.2021 alle ore 15:53 circa in corrispondenza del deviatoio n. 6 della linea Milano - Treviglio - Brescia (linea LL) presso il Posto Movimento Bivio Adda, alla progressiva chilometrica 29+628 LL. Nell'evento è stato coinvolto"
+        },
+        {
+          "surface": "linea LL",
+          "char_start": 16007,
+          "char_end": 16015,
+          "heading": "3.2.1. Catena di avvenimenti che hanno determinato l'evento",
+          "page": 21,
+          "evidence": "l giorno 21.03.2021 alle ore 15:53 circa in corrispondenza del deviatoio n. 6 della linea Milano - Treviglio - Brescia (linea LL) presso il Posto Movimento Bivio Adda, alla progressiva chilometrica 29+628 LL. Nell'evento è stato coinvolto il treno"
+        },
+        {
+          "surface": "VE LL",
+          "char_start": 20279,
+          "char_end": 20284,
+          "heading": "15. M40 TELEC (fonte RFI)",
+          "page": 23,
+          "evidence": "14 incontrato di calcio e relative tratte di linea a monte e a valle dello stesso sul binario dispari della direttrice VE LL diramazione Bergamo. L'AdC inizialmente proseguiva la marcia con velocità crescente raggiungendo i 17 km/h al"
+        },
+        {
+          "surface": "VE LL",
+          "char_start": 22245,
+          "char_end": 22250,
+          "heading": "15. M40 TELEC (fonte RFI)",
+          "page": 25,
+          "evidence": "44 - 234, rendendo così impedito il transito su entrambi i binari (pari IV e dispari V) della linea convenzionale VE LL; il circuito di binario n. 146 risulta essere stato liberato dal convoglio alle ore 15:52:55. Il DCO a sua volta inform"
+        },
+        {
+          "surface": "VE LL",
+          "char_start": 25442,
+          "char_end": 25448,
+          "heading": "➢ Soccorso al materiale rotabile.",
+          "page": 28,
+          "evidence": "rro soccorso partiva da Cremona alle ore 19:43. Dalle ore 20:27 veniva formalizzata l'interruzione della linea 'VE LL' fra Cassano d'Adda(e) e Treviglio(e), come da fonogramma n. 02/19 dell'AM Lavori. Alle ore 20:50 il treno 71326"
+        },
+        {
+          "surface": "VE LL",
+          "char_start": 25671,
+          "char_end": 25676,
+          "heading": "➢ Soccorso al materiale rotabile.",
+          "page": 28,
+          "evidence": "il treno 71326 giungeva a Treviglio e veniva autorizzato dal DCO a proseguire sul binario pari della linea 'VE LL' verso la testa del treno 2231. Alle ore 21:05 il carro soccorso giungeva sul posto e iniziava le operazioni di recupe"
+        },
+        {
+          "surface": "VE LL",
+          "char_start": 26285,
+          "char_end": 26290,
+          "heading": "➢ Soccorso al materiale rotabile.",
+          "page": 28,
+          "evidence": "ssivo, 22.03.2021, la vettura semipilota veniva posizionata dal carro soccorso sulla sede del binario pari della linea 'VE LL'. Il carro soccorso veniva trasferito con MdO dal PM Bivio Adda a Treviglio. Da quest'ultima località, dopo aver ricove"
+        },
+        {
+          "surface": "VE LL",
+          "char_start": 33127,
+          "char_end": 33132,
+          "heading": "lampeggiante blu",
+          "page": 33,
+          "evidence": "zioni di servizio e dalle disposizioni ricevute dal DCO tramite l'M40 Telec. binario dispari della linea convenzionale VE LL in direzione Treviglio Ovest, 1 = individuate da n. 1, 2, 4, 6, 7. Deve trasmettere il testo all'AdC, che deve collazio"
+        },
+        {
+          "surface": "VE LL",
+          "char_start": 33301,
+          "char_end": 33306,
+          "heading": "lampeggiante blu",
+          "page": 33,
+          "evidence": "n. 1, 2, 4, 6, 7. Deve trasmettere il testo all'AdC, che deve collazionare.. binario dispari della linea convenzionale VE LL in direzione Treviglio Ovest, 2 = frammentario, confuso, talvolta contraddittorio, nonché prolungata nel tempo (fino or"
+        }
+      ]
+    },
+    {
+      "name": "deviatoio n. 6",
+      "surfaces": [
+        "deviatoio n. 6",
+        "deviatoio n.6",
+        "scambio n. 6",
+        "punto 6"
+      ],
+      "category": "switch",
+      "relation": "site",
+      "relation_detail": "switch improperly traversed",
+      "confidence": 1.0,
+      "mentions": [
+        {
+          "surface": "deviatoio n. 6",
+          "char_start": 745,
+          "char_end": 761,
+          "heading": "1. Sintesi",
+          "page": 7,
+          "evidence": "movimento degradato di 2° livello verso Treviglio Ovest. Durante l'avanzamento in manovra il treno impegnava il deviatoio n. 6, posto alla progressiva chilometrica 29+628 LL, in posizione indefinita e in assenza di controllo (luci blu e segn"
+        },
+        {
+          "surface": "deviatoio n. 6",
+          "char_start": 7348,
+          "char_end": 7364,
+          "heading": "3.1.2. Data, ora e luogo dell'evento",
+          "page": 10,
+          "evidence": "e luogo dell'evento L'evento si è verificato in data 21 marzo 2021, alle ore 15:53, in corrispondenza del deviatoio n. 6, presso il PM Bivio Adda, sulla linea 02901 Milano Lambrate - Brescia (via Treviglio Ovest) e precisamente"
+        },
+        {
+          "surface": "deviatoio n.6",
+          "char_start": 14299,
+          "char_end": 14312,
+          "heading": "3.1.8. Infrastruttura e sistema di segnalamento",
+          "page": 20,
+          "evidence": "0 m. ## 3.1.8. Infrastruttura e sistema di segnalamento Tipo binario: UIC 60 Tipo linea: elettrificata a 3kV - CC Tipo deviatoio n.6: S60 UNI/1200/0,040 - -schema di posa: sinistra - -manovra: oleodinamica - -forma comunicazione: sdoppiata con il devia"
+        },
+        {
+          "surface": "deviatoio n. 6",
+          "char_start": 15950,
+          "char_end": 15964,
+          "heading": "3.2.1. Catena di avvenimenti che hanno determinato l'evento",
+          "page": 21,
+          "evidence": "dalla tabella sopra riportata, l'evento si è verificato il giorno 21.03.2021 alle ore 15:53 circa in corrispondenza del deviatoio n. 6 della linea Milano - Treviglio - Brescia (linea LL) presso il Posto Movimento Bivio Adda, alla progressiva chilometrica"
+        },
+        {
+          "surface": "deviatoio n. 6",
+          "char_start": 17097,
+          "char_end": 17111,
+          "heading": "3.2.1. Catena di avvenimenti che hanno determinato l'evento",
+          "page": 22,
+          "evidence": "nza) - 146 (dev. 3) - 245 (dev. 5) - 244 (dev. 6) 234 (dev. 14) - 233 (linea); - -la manovra non aveva esito, poiché il deviatoio n. 6 si predisponeva nello stato di indefinito e si disalimentava (ore 15:28:55); - -a partire dalle ore 15:28 fino al"
+        },
+        {
+          "surface": "deviatoio n. 6",
+          "char_start": 17300,
+          "char_end": 17316,
+          "heading": "3.2.1. Catena di avvenimenti che hanno determinato l'evento",
+          "page": 22,
+          "evidence": ":28:55); - -a partire dalle ore 15:28 fino alle ore 15:34 il DCO tentava di riprendere il controllo del deviatoio n. 6, rialimentandolo e manovrandolo, sia in posizione normale che rovescia, senza risultato (assenza controllo); -"
+        },
+        {
+          "surface": "deviatoio n. 6",
+          "char_start": 17483,
+          "char_end": 17497,
+          "heading": "3.2.1. Catena di avvenimenti che hanno determinato l'evento",
+          "page": 22,
+          "evidence": "posizione normale che rovescia, senza risultato (assenza controllo); - -alle 15:35:02 il DCO decideva di lasciare il deviatoio n. 6 disalimentato. Alle ore 15:44:58 il DCO comandava, agendo sull'ACCM, un movimento degradato di 2° livello, utilizzando"
+        },
+        {
+          "surface": "punto 6",
+          "char_start": 17642,
+          "char_end": 17649,
+          "heading": "3.2.1. Catena di avvenimenti che hanno determinato l'evento",
+          "page": 22,
+          "evidence": "15:44:58 il DCO comandava, agendo sull'ACCM, un movimento degradato di 2° livello, utilizzando la funzione 'Tx-Dev' sul punto 6 da punto origine 30. Dalle 15:44 alle ore 15:50 il DCO impartiva all'AdC del treno 2231 le prescrizioni p"
+        },
+        {
+          "surface": "deviatoio n. 6",
+          "char_start": 19214,
+          "char_end": 19230,
+          "heading": "15. M40 TELEC (fonte RFI)",
+          "page": 23,
+          "evidence": "e ore 15:51:48 e le ore 15:52:25, per poi ricominciare a ridursi; giunto a velocità ridotta (inferiore a 10 km/h) al deviatoio n. 6 (circuito di binario n. 244 occupato alle ore 15:52:25, dopo averne superato, con il primo assale, il"
+        },
+        {
+          "surface": "deviatoio n. 6",
+          "char_start": 19728,
+          "char_end": 19742,
+          "heading": "15. M40 TELEC (fonte RFI)",
+          "page": 23,
+          "evidence": "9 metri dall'ultima ripresa della marcia. Alla ripartenza, dopo circa 4 secondi (ore 15:52:38), il treno impegnava il deviatoio n. 6 (a velocità ridotta dell'ordine di 3/4 km/h) e il primo carrello della vettura semipilota di testa si in"
+        },
+        {
+          "surface": "deviatoio n. 6",
+          "char_start": 20748,
+          "char_end": 20762,
+          "heading": "15. M40 TELEC (fonte RFI)",
+          "page": 24,
+          "evidence": "ACCM) ad una velocità di 15 km/h dopo aver percorso un tratto di circa 60 m in 17,4 secondi dalla ripartenza al deviatoio n. 6. Alle ore 15:53:03 iniziava una nuova fase di rallentamento (d=90 m e t=24,6 s da ripartenza dev. n. 6). Il macchinist"
+        },
+        {
+          "surface": "scambio n. 6",
+          "char_start": 22645,
+          "char_end": 22657,
+          "heading": "15. M40 TELEC (fonte RFI)",
+          "page": 25,
+          "evidence": "Adda. Nella figura seguente è riportato uno stralcio del piano schematico di Bivio Adda con evidenziato lo scambio n. 6 e gli itinerari programmato (verde) ed effettivamente impegnato dalla vettura semipilota di testa (rosso). 22. Deviatoi"
+        },
+        {
+          "surface": "deviatoio n. 6",
+          "char_start": 26675,
+          "char_end": 26689,
+          "heading": "4. Analisi dell'evento",
+          "page": 29,
+          "evidence": "dell'indagine il GI RFI ha reso disponibile una serie di fotografie relative agli accertamenti condotti sul deviatoio n. 6 di seguito all'evento di cui trattasi (data del file immagine 24 marzo 2021). Le foto relative agli accertamenti effett"
+        },
+        {
+          "surface": "deviatoio n. 6",
+          "char_start": 27082,
+          "char_end": 27096,
+          "heading": "4. Analisi dell'evento",
+          "page": 29,
+          "evidence": "cia verde indica il senso di marcia del treno. 24. Deviatoio n. 6, posizione abrasione (fonte RFI) 25. Abrasione ago dx deviatoio n. 6 (fonte RFI) 26. Abrasione ago dx deviatoio n. 6 (fonte RFI) 27. Abrasione ago dx deviatoio n. 6 (fonte"
+        },
+        {
+          "surface": "deviatoio n. 6",
+          "char_start": 27130,
+          "char_end": 27144,
+          "heading": "4. Analisi dell'evento",
+          "page": 29,
+          "evidence": "4. Deviatoio n. 6, posizione abrasione (fonte RFI) 25. Abrasione ago dx deviatoio n. 6 (fonte RFI) 26. Abrasione ago dx deviatoio n. 6 (fonte RFI) 27. Abrasione ago dx deviatoio n. 6 (fonte RFI) 28. Abrasione ago sn deviatoio n. 6 (fonte"
+        },
+        {
+          "surface": "deviatoio n. 6",
+          "char_start": 27195,
+          "char_end": 27209,
+          "heading": "4. Analisi dell'evento",
+          "page": 29,
+          "evidence": "ago dx deviatoio n. 6 (fonte RFI) 26. Abrasione ago dx deviatoio n. 6 (fonte RFI) 27. Abrasione ago dx deviatoio n. 6 (fonte RFI) 28. Abrasione ago sn deviatoio n. 6 (fonte RFI) 29. Abrasione ago dx deviatoio n. 6 (fon"
+        },
+        {
+          "surface": "deviatoio n. 6",
+          "char_start": 27243,
+          "char_end": 27257,
+          "heading": "4. Analisi dell'evento",
+          "page": 30,
+          "evidence": "ago dx deviatoio n. 6 (fonte RFI) 27. Abrasione ago dx deviatoio n. 6 (fonte RFI) 28. Abrasione ago sn deviatoio n. 6 (fonte RFI) 29. Abrasione ago dx deviatoio n. 6 (fonte RFI) 30. Abrasione ago dx deviatoio n. 6 (fon"
+        },
+        {
+          "surface": "deviatoio n. 6",
+          "char_start": 27310,
+          "char_end": 27324,
+          "heading": "4. Analisi dell'evento",
+          "page": 30,
+          "evidence": "o dx deviatoio n. 6 (fonte RFI) 28. Abrasione ago sn deviatoio n. 6 (fonte RFI) 29. Abrasione ago dx deviatoio n. 6 (fonte RFI) 30. Abrasione ago dx deviatoio n. 6 (fonte RFI) La documentazione sopra riportata evidenzia una rilevante z"
+        },
+        {
+          "surface": "deviatoio n. 6",
+          "char_start": 27358,
+          "char_end": 27372,
+          "heading": "4. Analisi dell'evento",
+          "page": 30,
+          "evidence": "o sn deviatoio n. 6 (fonte RFI) 29. Abrasione ago dx deviatoio n. 6 (fonte RFI) 30. Abrasione ago dx deviatoio n. 6 (fonte RFI) La documentazione sopra riportata evidenzia una rilevante zona di abrasione che inizia sullo spigolo ester"
+        },
+        {
+          "surface": "deviatoio n. 6",
+          "char_start": 27519,
+          "char_end": 27535,
+          "heading": "4. Analisi dell'evento",
+          "page": 30,
+          "evidence": "one sopra riportata evidenzia una rilevante zona di abrasione che inizia sullo spigolo esterno dell'ago destro del deviatoio n. 6 e che progressivamente si estende al piano superiore dello stesso. L'abrasione si localizza all'incirca i"
+        },
+        {
+          "surface": "deviatoio n. 6",
+          "char_start": 28638,
+          "char_end": 28652,
+          "heading": "4. Analisi dell'evento",
+          "page": 31,
+          "evidence": "i di destra. La posizione e la natura dell'abrasione segnala che, in prossimità del quarto attuatore, l'ago destro del deviatoio n. 6 iniziava progressivamente ad accostarsi all'affacciata rotaia destra fino a chiudere l'interspazio necessario al passag"
+        },
+        {
+          "surface": "deviatoio n. 6",
+          "char_start": 31999,
+          "char_end": 32013,
+          "heading": "4. Analisi dell'evento",
+          "page": 32,
+          "evidence": "2231 sull'apparato ACCM dalle ore 15:28 alle ore 15:35, AZIONE ATTESA = DCO deve tentare di riottenere il controllo del deviatoio n. 6 con ripetute manovre. Alla fine, deve lasciare il deviatoio disalimentato e in posizione indefinita.. Impossibilità di"
+        },
+        {
+          "surface": "deviatoio n. 6",
+          "char_start": 36888,
+          "char_end": 36902,
+          "heading": "lampeggiante blu",
+          "page": 34,
+          "evidence": "ente funzionanti), 2 = avuto modo di valutarne il corretto funzionamento CT non presente in cabina di guida. Arresto al deviatoio n. 6 oltre il picchetto speciale e senza impegnarlo. Controllo della integrità e regolare disposizione dello stesso, anche t"
+        },
+        {
+          "surface": "deviatoio n. 6",
+          "char_start": 37478,
+          "char_end": 37492,
+          "heading": "lampeggiante blu",
+          "page": 34,
+          "evidence": "i in contatto con il DCO in attesa di nuove disposizioni CT deve sussidiare l'AdC nelle operazioni suddette. Arresto al deviatoio n. 6 oltre il picchetto speciale e senza impegnarlo. Controllo della integrità e regolare disposizione dello stesso, anche t"
+        },
+        {
+          "surface": "deviatoio n. 6",
+          "char_start": 38096,
+          "char_end": 38110,
+          "heading": "lampeggiante blu",
+          "page": 34,
+          "evidence": "annello indicatore luminoso e dalla luce blu, entrambi spenti CT non presente in cabina di guida. Il treno impegna il deviatoio n. 6, fisicamente predisposto per la deviata verso sinistra in modo da instradarsi sul binario pari verso Treviglio Ovest (l"
+        },
+        {
+          "surface": "deviatoio n. 6",
+          "char_start": 38348,
+          "char_end": 38362,
+          "heading": "lampeggiante blu",
+          "page": 34,
+          "evidence": "(lo scambio si presentava in posizione indefinita e fuori controllo con segnalazioni spente), 1 = AdC, accertato che il deviatoio n. 6 non si trova nella posizione voluta per l'instradamento comandato, non lo deve impegnare, e deve informare il DCO in at"
+        },
+        {
+          "surface": "deviatoio n. 6",
+          "char_start": 38649,
+          "char_end": 38663,
+          "heading": "lampeggiante blu",
+          "page": 34,
+          "evidence": "'AdC nelle operazioni suddette e, per la parte di competenza, deve attuare le disposizioni del DCO. Il treno impegna il deviatoio n. 6, fisicamente predisposto per la deviata verso sinistra in modo da instradarsi sul binario pari verso Treviglio Ovest (l"
+        },
+        {
+          "surface": "deviatoio n. 6",
+          "char_start": 39318,
+          "char_end": 39334,
+          "heading": "lampeggiante blu",
+          "page": 34,
+          "evidence": "0 metri arresta il treno azionando la RAPIDA In particolare, di maggiore gravità risultano l'aver impegnato il deviatoio n. 6 anche in assenza delle indicazioni di corretto posizionamento e fermascambiatura, e l'aver instradato il treno su un"
+        },
+        {
+          "surface": "deviatoio n. 6",
+          "char_start": 45107,
+          "char_end": 45121,
+          "heading": "lampeggiante blu",
+          "page": 36,
+          "evidence": "te tale esperienza, ha ritenuto plausibile il prosieguo della marcia sul binario pari in corrispondenza del deviatoio n. 6, che per l'appunto realizza l'instradamento verso l'uno o l'altro dei due binari della linea verso Bergamo, via Trevigl"
+        },
+        {
+          "surface": "deviatoio n. 6",
+          "char_start": 61983,
+          "char_end": 61997,
+          "heading": "5.1. Sintesi dell'analisi e conclusioni in merito alle cause dell'evento",
+          "page": 57,
+          "evidence": "l corso di un movimento degradato di 2° livello nell'ambito del PM Bivio Adda a seguito della mancanza di controllo sul deviatoio n. 6 disposto sull'itinerario di partenza da Bivio Adda verso Treviglio Ovest. Nel dettaglio sono state disattese le seguent"
+        },
+        {
+          "surface": "deviatoio n. 6",
+          "char_start": 62835,
+          "char_end": 62851,
+          "heading": "5.1. Sintesi dell'analisi e conclusioni in merito alle cause dell'evento",
+          "page": 57,
+          "evidence": "re la battuta d'arresto ai deviatoi n. 3 (di punta) e n. 5 (di calcio); - l'AdC effettua la battuta d'arresto al deviatoio n. 6 (di punta), in posizione indefinita e disalimentato; dopo circa 4 secondi riprende la marcia, impegnando il devia"
+        }
+      ]
+    },
+    {
+      "name": "29+628 LL",
+      "surfaces": [
+        "29+628 LL"
+      ],
+      "category": "kilometre post",
+      "relation": "site",
+      "relation_detail": "kilometre position of switch 6",
+      "confidence": 1.0,
+      "mentions": [
+        {
+          "surface": "29+628 LL",
+          "char_start": 802,
+          "char_end": 811,
+          "heading": "1. Sintesi",
+          "page": 7,
+          "evidence": "Durante l'avanzamento in manovra il treno impegnava il deviatoio n. 6, posto alla progressiva chilometrica 29+628 LL, in posizione indefinita e in assenza di controllo (luci blu e segnale indicatore spenti). Il carrello anteriore del"
+        },
+        {
+          "surface": "29+628 LL",
+          "char_start": 16085,
+          "char_end": 16094,
+          "heading": "3.2.1. Catena di avvenimenti che hanno determinato l'evento",
+          "page": 21,
+          "evidence": "della linea Milano - Treviglio - Brescia (linea LL) presso il Posto Movimento Bivio Adda, alla progressiva chilometrica 29+628 LL. Nell'evento è stato coinvolto il treno 2231 dell'Impresa Ferroviaria TRENORD. L'evento si è verificato dopo che il tre"
+        }
+      ]
+    },
+    {
+      "name": "segnale di partenza n. 30",
+      "surfaces": [
+        "segnale di partenza n. 30",
+        "segnale di partenza",
+        "punto origine 30"
+      ],
+      "category": "signal",
+      "relation": "site",
+      "relation_detail": "departure signal passed at danger",
+      "confidence": 1.0,
+      "mentions": [
+        {
+          "surface": "segnale di partenza",
+          "char_start": 337,
+          "char_end": 358,
+          "heading": "1. Sintesi",
+          "page": 7,
+          "evidence": "vest) sulla infrastruttura del gestore RFI, giunto presso il Posto Movimento Bivio Adda, si arrestava al segnale di partenza a via impedita. Alle ore 15:50 circa il treno, su disposizione del Dirigente Centrale Operativo tramite"
+        },
+        {
+          "surface": "segnale di partenza n. 30",
+          "char_start": 10737,
+          "char_end": 10762,
+          "heading": "3.1.3. Descrizione del luogo dell'evento, condizioni metereologiche e geografiche, eventuali lavori in corso",
+          "page": 16,
+          "evidence": "O sez. 6a (fonte RFI) La località di servizio è munita di doppio segnalamento di protezione e partenza. 10. Linea LL al segnale di partenza n. 30 11. Particolare segnale di partenza n. 30 La circolazione dei treni è gestita in regime di blocco a"
+        },
+        {
+          "surface": "segnale di partenza",
+          "char_start": 10737,
+          "char_end": 10756,
+          "heading": "3.1.3. Descrizione del luogo dell'evento, condizioni metereologiche e geografiche, eventuali lavori in corso",
+          "page": 16,
+          "evidence": "O sez. 6a (fonte RFI) La località di servizio è munita di doppio segnalamento di protezione e partenza. 10. Linea LL al segnale di partenza n. 30 11. Particolare segnale di partenza n. 30 La circolazione dei treni è gestita in regime di blo"
+        },
+        {
+          "surface": "segnale di partenza n. 30",
+          "char_start": 10789,
+          "char_end": 10814,
+          "heading": "3.1.3. Descrizione del luogo dell'evento, condizioni metereologiche e geografiche, eventuali lavori in corso",
+          "page": 16,
+          "evidence": "ta di doppio segnalamento di protezione e partenza. 10. Linea LL al segnale di partenza n. 30 11. Particolare segnale di partenza n. 30 La circolazione dei treni è gestita in regime di blocco automatico a correnti codificate (BACC), in linea"
+        },
+        {
+          "surface": "segnale di partenza",
+          "char_start": 10789,
+          "char_end": 10808,
+          "heading": "3.1.3. Descrizione del luogo dell'evento, condizioni metereologiche e geografiche, eventuali lavori in corso",
+          "page": 16,
+          "evidence": "ta di doppio segnalamento di protezione e partenza. 10. Linea LL al segnale di partenza n. 30 11. Particolare segnale di partenza n. 30 La circolazione dei treni è gestita in regime di blocco automatico a correnti codificate (BACC), in"
+        },
+        {
+          "surface": "segnale di partenza n. 30",
+          "char_start": 16305,
+          "char_end": 16334,
+          "heading": "3.2.1. Catena di avvenimenti che hanno determinato l'evento",
+          "page": 22,
+          "evidence": "è verificato dopo che il treno, proveniente da Milano Centrale attraverso il Bivio Casirate, era stato fermato al segnale di partenza n. 30 (pr. km 29+372 LL) di Bivio Adda (ore 15:34:40) sul binario di precedenza individuato dal numero III sul piano"
+        },
+        {
+          "surface": "segnale di partenza",
+          "char_start": 16305,
+          "char_end": 16326,
+          "heading": "3.2.1. Catena di avvenimenti che hanno determinato l'evento",
+          "page": 22,
+          "evidence": "è verificato dopo che il treno, proveniente da Milano Centrale attraverso il Bivio Casirate, era stato fermato al segnale di partenza n. 30 (pr. km 29+372 LL) di Bivio Adda (ore 15:34:40) sul binario di precedenza individuato dal numero III su"
+        },
+        {
+          "surface": "segnale di partenza",
+          "char_start": 16570,
+          "char_end": 16589,
+          "heading": "3.2.1. Catena di avvenimenti che hanno determinato l'evento",
+          "page": 22,
+          "evidence": "ano schematico, occupandone a partire dalle ore 15:33:41 il relativo circuito di binario n. 303. L'arresto del treno al segnale di partenza era stato la conseguenza dei seguenti fatti: - -alle ore 15:28:22 il DCO comandava sull'ACCM l'itinerario 30-03"
+        },
+        {
+          "surface": "punto origine 30",
+          "char_start": 17653,
+          "char_end": 17669,
+          "heading": "3.2.1. Catena di avvenimenti che hanno determinato l'evento",
+          "page": 22,
+          "evidence": "DCO comandava, agendo sull'ACCM, un movimento degradato di 2° livello, utilizzando la funzione 'Tx-Dev' sul punto 6 da punto origine 30. Dalle 15:44 alle ore 15:50 il DCO impartiva all'AdC del treno 2231 le prescrizioni per l'avanzamento in"
+        },
+        {
+          "surface": "segnale di partenza",
+          "char_start": 18743,
+          "char_end": 18762,
+          "heading": "15. M40 TELEC (fonte RFI)",
+          "page": 23,
+          "evidence": "15:51:35 (dopo ulteriori 21 secondi di sosta), impegnando alle ore 15:51:56 il circuito di binario n. 146, a valle del segnale di partenza a via impedita (superato alle ore 15:51:47, dopo 43 metri di marcia); successivamente il treno impegnava e"
+        },
+        {
+          "surface": "segnale di partenza",
+          "char_start": 32414,
+          "char_end": 32433,
+          "heading": "4. Analisi dell'evento",
+          "page": 32,
+          "evidence": "nza n. 30 a via impedita ore 15:35 circa, AZIONE ATTESA = AdC deve arrestare la marcia del treno 2231 in antecedenza al segnale di partenza a via impedita. Segnale di partenza n. 30 a via impedita ore 15:35 circa, AZIONE ADOTTATA = Coincide con l'azione atte"
+        },
+        {
+          "surface": "segnale di partenza",
+          "char_start": 62585,
+          "char_end": 62604,
+          "heading": "5.1. Sintesi dell'analisi e conclusioni in merito alle cause dell'evento",
+          "page": 57,
+          "evidence": "prescrizioni di movimento impartite dal DCO con M40 Telec; - il CT abbandona la cabina di guida, pur in presenza del segnale di partenza a via impedita, e non partecipa pertanto alle operazioni di controllo dei deviatoi; - l'AdC omette di effettuare la bat"
+        },
+        {
+          "surface": "segnale di partenza",
+          "char_start": 64697,
+          "char_end": 64716,
+          "heading": "5.1. Sintesi dell'analisi e conclusioni in merito alle cause dell'evento",
+          "page": 58,
+          "evidence": "lampeggianti non utilizzato o guasto) e con la successiva attivazione delle luci blu lampeggianti in corrispondenza del segnale di partenza; - mancata indicazione delle posizioni dei deviatoi da percorrere; - scarsa esperienza da parte dell'AdC e del CT (e pr"
+        }
+      ]
+    },
+    {
+      "name": "29+372 LL",
+      "surfaces": [
+        "29+372 LL",
+        "pr. km 29+372 LL"
+      ],
+      "category": "kilometre post",
+      "relation": "site",
+      "relation_detail": "kilometre position of departure signal 30",
+      "confidence": 1.0,
+      "mentions": [
+        {
+          "surface": "pr. km 29+372 LL",
+          "char_start": 16337,
+          "char_end": 16356,
+          "heading": "3.2.1. Catena di avvenimenti che hanno determinato l'evento",
+          "page": 22,
+          "evidence": "proveniente da Milano Centrale attraverso il Bivio Casirate, era stato fermato al segnale di partenza n. 30 (pr. km 29+372 LL) di Bivio Adda (ore 15:34:40) sul binario di precedenza individuato dal numero III sul piano schematico, occupandon"
+        },
+        {
+          "surface": "29+372 LL",
+          "char_start": 16346,
+          "char_end": 16356,
+          "heading": "3.2.1. Catena di avvenimenti che hanno determinato l'evento",
+          "page": 22,
+          "evidence": "nte da Milano Centrale attraverso il Bivio Casirate, era stato fermato al segnale di partenza n. 30 (pr. km 29+372 LL) di Bivio Adda (ore 15:34:40) sul binario di precedenza individuato dal numero III sul piano schematico, occupandon"
+        }
+      ]
+    },
+    {
+      "name": "binario III",
+      "surfaces": [
+        "binario III",
+        "binario di precedenza individuato dal numero III"
+      ],
+      "category": "track",
+      "relation": "site",
+      "relation_detail": "track where train stopped before departure signal",
+      "confidence": 0.95,
+      "mentions": [
+        {
+          "surface": "binario di precedenza individuato dal numero III",
+          "char_start": 16395,
+          "char_end": 16443,
+          "heading": "3.2.1. Catena di avvenimenti che hanno determinato l'evento",
+          "page": 22,
+          "evidence": "te, era stato fermato al segnale di partenza n. 30 (pr. km 29+372 LL) di Bivio Adda (ore 15:34:40) sul binario di precedenza individuato dal numero III sul piano schematico, occupandone a partire dalle ore 15:33:41 il relativo circuito di binario n. 303. L'arresto del tr"
+        },
+        {
+          "surface": "binario III",
+          "char_start": 16753,
+          "char_end": 16764,
+          "heading": "3.2.1. Catena di avvenimenti che hanno determinato l'evento",
+          "page": 22,
+          "evidence": ": - -alle ore 15:28:22 il DCO comandava sull'ACCM l'itinerario 30-03 per il treno 2231 per instradarlo dal binario III al binario V attraverso i deviatoi n. 3 (impegnato di punta), n. 5 (impegnato di calcio), n. 6 (impegnato di pun"
+        }
+      ]
+    },
+    {
+      "name": "deviatoio n. 3",
+      "surfaces": [
+        "deviatoio n. 3",
+        "deviatoi n. 3"
+      ],
+      "category": "switch",
+      "relation": "site",
+      "relation_detail": "switch traversed during degraded movement",
+      "confidence": 0.95,
+      "mentions": [
+        {
+          "surface": "deviatoi n. 3",
+          "char_start": 16791,
+          "char_end": 16804,
+          "heading": "3.2.1. Catena di avvenimenti che hanno determinato l'evento",
+          "page": 22,
+          "evidence": "andava sull'ACCM l'itinerario 30-03 per il treno 2231 per instradarlo dal binario III al binario V attraverso i deviatoi n. 3 (impegnato di punta), n. 5 (impegnato di calcio), n. 6 (impegnato di punta), n. 14 (impegnato di calcio),"
+        },
+        {
+          "surface": "deviatoi n. 3",
+          "char_start": 18894,
+          "char_end": 18907,
+          "heading": "15. M40 TELEC (fonte RFI)",
+          "page": 23,
+          "evidence": "ita (superato alle ore 15:51:47, dopo 43 metri di marcia); successivamente il treno impegnava e superava i deviatoi n. 3 (circuito di binario n. 146) e n. 5 (circuito di binario n. 245 occupato alle ore 15:52:08) senza fermarsi e procedendo"
+        },
+        {
+          "surface": "deviatoi n. 3",
+          "char_start": 35868,
+          "char_end": 35881,
+          "heading": "lampeggiante blu",
+          "page": 33,
+          "evidence": "petto della limitazione di velocità (Vmax effettiva circa 20 km/h); la ripartenza avviene alle ore 15:51:35. Arresto ai deviatoi n. 3 e n. 5 oltre ciascun picchetto speciale e senza impegnarli. Controllo della integrità e regolare disposizione degli ste"
+        },
+        {
+          "surface": "deviatoi n. 3",
+          "char_start": 36246,
+          "char_end": 36259,
+          "heading": "lampeggiante blu",
+          "page": 33,
+          "evidence": "rendere la marcia dopo le verifiche di integrità e regolare disposizione CT sussidia l'AdC nelle operazioni. Arresto ai deviatoi n. 3 e n. 5 oltre ciascun picchetto speciale e senza impegnarli. Controllo della integrità e regolare disposizione degli ste"
+        },
+        {
+          "surface": "deviatoi n. 3",
+          "char_start": 62742,
+          "char_end": 62755,
+          "heading": "5.1. Sintesi dell'analisi e conclusioni in merito alle cause dell'evento",
+          "page": 57,
+          "evidence": "non partecipa pertanto alle operazioni di controllo dei deviatoi; - l'AdC omette di effettuare la battuta d'arresto ai deviatoi n. 3 (di punta) e n. 5 (di calcio); - l'AdC effettua la battuta d'arresto al deviatoio n. 6 (di punta), in posi"
+        }
+      ]
+    },
+    {
+      "name": "deviatoio n. 14",
+      "surfaces": [
+        "deviatoio n. 14",
+        "deviatoio n.14"
+      ],
+      "category": "switch",
+      "relation": "site",
+      "relation_detail": "crossover switch paired with switch 6",
+      "confidence": 0.95,
+      "mentions": [
+        {
+          "surface": "deviatoio n.14",
+          "char_start": 14427,
+          "char_end": 14441,
+          "heading": "3.1.8. Infrastruttura e sistema di segnalamento",
+          "page": 20,
+          "evidence": "o n.6: S60 UNI/1200/0,040 - -schema di posa: sinistra - -manovra: oleodinamica - -forma comunicazione: sdoppiata con il deviatoio n.14, a cuore fisso - -aghi: elastici - -intallonabilità: permanente - -raggio: R=1200 m - -velocità massima: 100 km/h - - -"
+        },
+        {
+          "surface": "deviatoio n. 14",
+          "char_start": 20147,
+          "char_end": 20162,
+          "heading": "15. M40 TELEC (fonte RFI)",
+          "page": 23,
+          "evidence": "ece sul binario dispari di sinistra, occupando alle ore 15:53:04 il circuito di binario n. 234 che comprende il deviatoio n. 14 incontrato di calcio e relative tratte di linea a monte e a valle dello stesso sul binario dispari della direttrice VE"
+        }
+      ]
+    }
+  ]
+}

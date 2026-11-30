@@ -1,0 +1,1840 @@
+{
+  "doc_id": "SE-5108",
+  "model_version": "gemini-3.7-flash",
+  "entities": [
+    {
+      "name": "Västerås central",
+      "surfaces": [
+        "Västerås",
+        "Vå",
+        "Västerås central",
+        "Västerås C"
+      ],
+      "category": "station",
+      "relation": "site",
+      "relation_detail": "incident location",
+      "confidence": 1.0,
+      "mentions": [
+        {
+          "surface": "Västerås",
+          "char_start": 98,
+          "char_end": 106,
+          "heading": "Slutrapport RJ 2017:02",
+          "page": 1,
+          "evidence": "## Slutrapport RJ 2017:02 Tillbud till kollision mellan ett tåg och en växlingsrörelse i Västerås, Västmanlands län, den 7 juni 2016 Diarienr J-24/16 2017-03-30 SHK utreder olyckor och tillbud från säkerhetssynpunkt."
+        },
+        {
+          "surface": "Västerås",
+          "char_start": 1684,
+          "char_end": 1692,
+          "heading": "SAMMANFATTNING",
+          "page": 7,
+          "evidence": "örbi en dvärgsignal som visade beskedet 'Stopp' och kom ut i tågväg för ett ankommande tåg, med resande ombord, i Västerås. Båda rörelserna bromsades till stillastående och stannade med ca 1,6 m avstånd mellan fronterna. Det ankommande tå"
+        },
+        {
+          "surface": "Västerås",
+          "char_start": 2410,
+          "char_end": 2418,
+          "heading": "SUMMARY IN ENGLISH",
+          "page": 7,
+          "evidence": "e tåg 2169, fanns i synfältet och drog till sig uppmärksamhet. ## SUMMARY IN ENGLISH After the arrival of train 768 to Västerås (Vå), the vehicles (an X40 consist) were to be taken to the depot at Västerås Västra (Våv). This transport/movement was"
+        },
+        {
+          "surface": "Vå",
+          "char_start": 2420,
+          "char_end": 2422,
+          "heading": "SUMMARY IN ENGLISH",
+          "page": 7,
+          "evidence": ", fanns i synfältet och drog till sig uppmärksamhet. ## SUMMARY IN ENGLISH After the arrival of train 768 to Västerås (Vå), the vehicles (an X40 consist) were to be taken to the depot at Västerås Västra (Våv). This transport/movement was to"
+        },
+        {
+          "surface": "Västerås",
+          "char_start": 2488,
+          "char_end": 2496,
+          "heading": "SUMMARY IN ENGLISH",
+          "page": 7,
+          "evidence": "ENGLISH After the arrival of train 768 to Västerås (Vå), the vehicles (an X40 consist) were to be taken to the depot at Västerås Västra (Våv). This transport/movement was to be carried out as a shunting movement. Please refer to figure 3 for track"
+        },
+        {
+          "surface": "Vå",
+          "char_start": 3172,
+          "char_end": 3174,
+          "heading": "SUMMARY IN ENGLISH",
+          "page": 7,
+          "evidence": "he route would be prepared, and set in increments as conflicting train routes were dissolved. The signal Vå 136 was then changed to show a clear signal for shunting. The shunting route was set only to the next"
+        },
+        {
+          "surface": "Vå",
+          "char_start": 3397,
+          "char_end": 3399,
+          "heading": "SUMMARY IN ENGLISH",
+          "page": 7,
+          "evidence": "ly to the next shunting signal, which showed \"Stop\". The driver, however, did not stop at this signal (Vå 138), but proceeded. The shunting movement was then led to the left by the facing points in switch 438, towards swit"
+        },
+        {
+          "surface": "Vå",
+          "char_start": 3975,
+          "char_end": 3977,
+          "heading": "SUMMARY IN ENGLISH",
+          "page": 7,
+          "evidence": "distance of 1,6 metres between the couplers of the leading vehicles. In the instant the shunting movement passed Vå 138, the conditions for the train route for 2169 were no longer fulfilled, as a track circuit within the route or"
+        },
+        {
+          "surface": "Vå",
+          "char_start": 4154,
+          "char_end": 4156,
+          "heading": "SUMMARY IN ENGLISH",
+          "page": 7,
+          "evidence": "re no longer fulfilled, as a track circuit within the route or its protective zones became occupied, and signal Vå 123 should have changed aspect from \"Clear\" to \"Stop\" (Danger). However, as 2169 had already passed that s"
+        },
+        {
+          "surface": "Vå",
+          "char_start": 4499,
+          "char_end": 4501,
+          "heading": "SUMMARY IN ENGLISH",
+          "page": 8,
+          "evidence": "by the fact that the drivers noted the problem in time and acted accordingly. The transports of vehicles between Vå and Våv depot are carried out as shunting movements and not as \"proper trains\". In this case, the train route for 2169"
+        },
+        {
+          "surface": "Vå",
+          "char_start": 4669,
+          "char_end": 4671,
+          "heading": "SUMMARY IN ENGLISH",
+          "page": 8,
+          "evidence": "ents and not as \"proper trains\". In this case, the train route for 2169 needs protection from a shunting route set from Vå 136 to Vå 138. The object that gives protection is the shunting signal Vå 138, but the distance from the signal to a co"
+        },
+        {
+          "surface": "Vå",
+          "char_start": 4679,
+          "char_end": 4681,
+          "heading": "SUMMARY IN ENGLISH",
+          "page": 8,
+          "evidence": "ot as \"proper trains\". In this case, the train route for 2169 needs protection from a shunting route set from Vå 136 to Vå 138. The object that gives protection is the shunting signal Vå 138, but the distance from the signal to a conflict poi"
+        },
+        {
+          "surface": "Vå",
+          "char_start": 4743,
+          "char_end": 4745,
+          "heading": "SUMMARY IN ENGLISH",
+          "page": 8,
+          "evidence": "eds protection from a shunting route set from Vå 136 to Vå 138. The object that gives protection is the shunting signal Vå 138, but the distance from the signal to a conflict point is fairly short. Operational safety is realised through"
+        },
+        {
+          "surface": "Västerås",
+          "char_start": 6283,
+          "char_end": 6291,
+          "heading": "SUMMARY IN ENGLISH",
+          "page": 8,
+          "evidence": "both the IM and the RU. However, the number of movements (trains and shunting movements) in certain areas/places (e.g. Västerås) has increased considerably over time, which may indicate that the situation has developed into something a bit differe"
+        },
+        {
+          "surface": "Vå",
+          "char_start": 6551,
+          "char_end": 6553,
+          "heading": "SUMMARY IN ENGLISH",
+          "page": 8,
+          "evidence": "existed when rules and routines were formed. The immediate cause for the incident was that the \"Stop\" aspect in signal Vå 138 was not heeded by the driver of the shunting movement. A probable contributing factor was that the headlights of th"
+        },
+        {
+          "surface": "Västerås central",
+          "char_start": 6861,
+          "char_end": 6877,
+          "heading": "1.1 Händelseförloppet 1",
+          "page": 9,
+          "evidence": "unting movement, and that may have diverted his attention. ## 1.1 Händelseförloppet 1 Förare A kom in med tåg 768 till Västerås central (Västerås C) på spår 1A ca kl. 21.20 den 7 juni 2016. Vid den tiden var det mörkt ute. Efter att passagerarna hade släp"
+        },
+        {
+          "surface": "Västerås",
+          "char_start": 6861,
+          "char_end": 6869,
+          "heading": "1.1 Händelseförloppet 1",
+          "page": 9,
+          "evidence": "unting movement, and that may have diverted his attention. ## 1.1 Händelseförloppet 1 Förare A kom in med tåg 768 till Västerås central (Västerås C) på spår 1A ca kl. 21.20 den 7 juni 2016. Vid den tiden var det mörkt ute. Efter att passagerarna h"
+        },
+        {
+          "surface": "Västerås",
+          "char_start": 6879,
+          "char_end": 6887,
+          "heading": "1.1 Händelseförloppet 1",
+          "page": 9,
+          "evidence": "nd that may have diverted his attention. ## 1.1 Händelseförloppet 1 Förare A kom in med tåg 768 till Västerås central (Västerås C) på spår 1A ca kl. 21.20 den 7 juni 2016. Vid den tiden var det mörkt ute. Efter att passagerarna hade släppts av och"
+        },
+        {
+          "surface": "Västerås C",
+          "char_start": 6879,
+          "char_end": 6889,
+          "heading": "1.1 Händelseförloppet 1",
+          "page": 9,
+          "evidence": "nd that may have diverted his attention. ## 1.1 Händelseförloppet 1 Förare A kom in med tåg 768 till Västerås central (Västerås C) på spår 1A ca kl. 21.20 den 7 juni 2016. Vid den tiden var det mörkt ute. Efter att passagerarna hade släppts av och t"
+        },
+        {
+          "surface": "Västerås",
+          "char_start": 7084,
+          "char_end": 7092,
+          "heading": "1.1 Händelseförloppet 1",
+          "page": 9,
+          "evidence": "Efter att passagerarna hade släppts av och tågfärden avslutats begärde föraren att få utföra växling från spår 1A till Västerås västra för uppställning. Tåget stod då vid signal 186 på spår 1A. Fjärrtågklareraren ställde en växlingsväg från si"
+        },
+        {
+          "surface": "Västerås",
+          "char_start": 8917,
+          "char_end": 8925,
+          "heading": "1.1 Händelseförloppet 1",
+          "page": 9,
+          "evidence": "örelsen och tåg 2169 stannade ca 1,6 meter ifrån varandra, se figur 1. Situationen anmäldes till fjärrtågklareraren för Västerås och behandlades som en händelse av typen OSPA-A, vilket innebär en obehörig stoppsignalpassage där signalen inte va"
+        },
+        {
+          "surface": "Västerås",
+          "char_start": 11218,
+          "char_end": 11226,
+          "heading": "2.1.2 Normer för projektering och konstruktion",
+          "page": 12,
+          "evidence": "r. De skyddsavstånd som numera föreskrivs var emellertid inte krav när den befintliga signalsäkerhetsanläggningen i Västerås byggdes och togs i bruk. Kraven på skyddssträcka från slutpunkt av en växlingsväg till farlig punkt (tågväg i ko"
+        },
+        {
+          "surface": "Västerås",
+          "char_start": 11458,
+          "char_end": 11466,
+          "heading": "2.2.1 Signal- och trafikledningssystem",
+          "page": 12,
+          "evidence": "väg i konflikt eller hinder) är lägre än för tågvägar. ## 2.2.1 Signal- och trafikledningssystem Allmänt Driftplatsen Västerås (Vå) ligger på bandel 349, vilken trafikeras under \"system H\" och trafikleds från trafikledningscentralen i Stoc"
+        },
+        {
+          "surface": "Vå",
+          "char_start": 11469,
+          "char_end": 11471,
+          "heading": "2.2.1 Signal- och trafikledningssystem",
+          "page": 12,
+          "evidence": "ikt eller hinder) är lägre än för tågvägar. ## 2.2.1 Signal- och trafikledningssystem Allmänt Driftplatsen Västerås (Vå) ligger på bandel 349, vilken trafikeras under \"system H\" och trafikleds från trafikledningscentralen i Stockholm"
+        },
+        {
+          "surface": "Västerås",
+          "char_start": 11642,
+          "char_end": 11650,
+          "heading": "2.2.1 Signal- och trafikledningssystem",
+          "page": 12,
+          "evidence": "er \"system H\" och trafikleds från trafikledningscentralen i Stockholm. Signalsäkerhetsanläggningen är ett ställverk 65. Västerås består av driftplatsdelarna Västerås C (Vå) och Västerås Västra (Våv). Driftplatsdelar angränsar varandra utan"
+        },
+        {
+          "surface": "Västerås",
+          "char_start": 11681,
+          "char_end": 11689,
+          "heading": "2.2.1 Signal- och trafikledningssystem",
+          "page": 12,
+          "evidence": "kledningscentralen i Stockholm. Signalsäkerhetsanläggningen är ett ställverk 65. Västerås består av driftplatsdelarna Västerås C (Vå) och Västerås Västra (Våv). Driftplatsdelar angränsar varandra utan mellanliggande linjeavsnitt. Trafikledn"
+        },
+        {
+          "surface": "Västerås C",
+          "char_start": 11681,
+          "char_end": 11692,
+          "heading": "2.2.1 Signal- och trafikledningssystem",
+          "page": 12,
+          "evidence": "kledningscentralen i Stockholm. Signalsäkerhetsanläggningen är ett ställverk 65. Västerås består av driftplatsdelarna Västerås C (Vå) och Västerås Västra (Våv). Driftplatsdelar angränsar varandra utan mellanliggande linjeavsnitt. Trafikledning"
+        },
+        {
+          "surface": "Vå",
+          "char_start": 11695,
+          "char_end": 11697,
+          "heading": "2.2.1 Signal- och trafikledningssystem",
+          "page": 12,
+          "evidence": "alen i Stockholm. Signalsäkerhetsanläggningen är ett ställverk 65. Västerås består av driftplatsdelarna Västerås C (Vå) och Västerås Västra (Våv). Driftplatsdelar angränsar varandra utan mellanliggande linjeavsnitt. Trafikledningscent"
+        },
+        {
+          "surface": "Västerås",
+          "char_start": 11705,
+          "char_end": 11713,
+          "heading": "2.2.1 Signal- och trafikledningssystem",
+          "page": 12,
+          "evidence": "ckholm. Signalsäkerhetsanläggningen är ett ställverk 65. Västerås består av driftplatsdelarna Västerås C (Vå) och Västerås Västra (Våv). Driftplatsdelar angränsar varandra utan mellanliggande linjeavsnitt. Trafikledningscentralen i Stockhol"
+        },
+        {
+          "surface": "Vå",
+          "char_start": 12220,
+          "char_end": 12222,
+          "heading": "2.2.1 Signal- och trafikledningssystem",
+          "page": 12,
+          "evidence": "ar granskats. Inga tecken tyder på felfunktion eller tekniska problem i signalanläggningen. Växlingsdvärgsignal Vå 138 är högerplacerad, försedd med en pil och sitter monterad på en höjd av ungefär 150 cm, se fig. 2. I TTJ anges att s"
+        },
+        {
+          "surface": "Vå",
+          "char_start": 12780,
+          "char_end": 12782,
+          "heading": "2.2.1 Signal- och trafikledningssystem",
+          "page": 12,
+          "evidence": "lingsvägen för växlingen från tåg 768 kommer att låsas och att signalbeskedet \"rörelse tillåten\" visas i Vå 136, men växlingsvägens slutpunkt blir Vå 138, eftersom den signalen utgör skydd för den redan befintliga"
+        },
+        {
+          "surface": "Vå",
+          "char_start": 12827,
+          "char_end": 12829,
+          "heading": "2.2.1 Signal- och trafikledningssystem",
+          "page": 12,
+          "evidence": "mer att låsas och att signalbeskedet \"rörelse tillåten\" visas i Vå 136, men växlingsvägens slutpunkt blir Vå 138, eftersom den signalen utgör skydd för den redan befintliga tågvägen för tåg 2169. Om växlingsväg h"
+        },
+        {
+          "surface": "Vå",
+          "char_start": 13184,
+          "char_end": 13186,
+          "heading": "2.2.1 Signal- och trafikledningssystem",
+          "page": 12,
+          "evidence": "låsas över den \"bortre\" delen också. Se figur 3; växlingsvägen för växlingen från tåg 768 fortsätter från signal Vå 166 och vidare mot lokstallet (ett gult band mot signal 254, som ej syns på figurerna). Vå 166 visar \"rörelse tillåten\""
+        },
+        {
+          "surface": "Vå",
+          "char_start": 13275,
+          "char_end": 13277,
+          "heading": "2.2.1 Signal- och trafikledningssystem",
+          "page": 12,
+          "evidence": "g 768 fortsätter från signal Vå 166 och vidare mot lokstallet (ett gult band mot signal 254, som ej syns på figurerna). Vå 166 visar \"rörelse tillåten\". Figur 2. Växlingsdvärgsignal Vå 138. Signalbilden \"Stopp\" visas. Omedelbart efter signa"
+        },
+        {
+          "surface": "Vå",
+          "char_start": 13337,
+          "char_end": 13339,
+          "heading": "2.2.1 Signal- och trafikledningssystem",
+          "page": 12,
+          "evidence": "(ett gult band mot signal 254, som ej syns på figurerna). Vå 166 visar \"rörelse tillåten\". Figur 2. Växlingsdvärgsignal Vå 138. Signalbilden \"Stopp\" visas. Omedelbart efter signal 138 ligger växel 438. Avståndet från signal 138 till"
+        },
+        {
+          "surface": "Västerås",
+          "char_start": 14448,
+          "char_end": 14456,
+          "heading": "Ställverkslogg",
+          "page": 13,
+          "evidence": "na 138 och 125 är enligt ritning (TS 1050-001) ca 250 m. Fjärrställverkets spårplan, som delvis visas på figurerna, har Västerås V till höger om Västerås C, vilket inte överensstämmer med den geografiska situationen så som man vanligtvis"
+        },
+        {
+          "surface": "Västerås",
+          "char_start": 14477,
+          "char_end": 14485,
+          "heading": "Ställverkslogg",
+          "page": 13,
+          "evidence": "ing (TS 1050-001) ca 250 m. Fjärrställverkets spårplan, som delvis visas på figurerna, har Västerås V till höger om Västerås C, vilket inte överensstämmer med den geografiska situationen så som man vanligtvis föreställer sig den (med 2 OS"
+        },
+        {
+          "surface": "Västerås C",
+          "char_start": 14477,
+          "char_end": 14488,
+          "heading": "Ställverkslogg",
+          "page": 13,
+          "evidence": "ing (TS 1050-001) ca 250 m. Fjärrställverkets spårplan, som delvis visas på figurerna, har Västerås V till höger om Västerås C, vilket inte överensstämmer med den geografiska situationen så som man vanligtvis föreställer sig den (med 2 OSPA-"
+        },
+        {
+          "surface": "Västerås",
+          "char_start": 16618,
+          "char_end": 16626,
+          "heading": "2.3.1 Trafikstyrning och signalering",
+          "page": 16,
+          "evidence": "e signalbilder (växlingsläge). ATC-registreringen har inte granskats. ## 2.3.1 Trafikstyrning och signalering Inom Västerås driftplats, vilket omfattar driftplatsdelarna Västerås C (Vå) och Västerås V (Våv) 3 , kan växling signalregleras. 4 S"
+        },
+        {
+          "surface": "Västerås",
+          "char_start": 16673,
+          "char_end": 16681,
+          "heading": "2.3.1 Trafikstyrning och signalering",
+          "page": 16,
+          "evidence": "r inte granskats. ## 2.3.1 Trafikstyrning och signalering Inom Västerås driftplats, vilket omfattar driftplatsdelarna Västerås C (Vå) och Västerås V (Våv) 3 , kan växling signalregleras. 4 Signalering till rörelsen sker då med dvärgsignaler"
+        },
+        {
+          "surface": "Västerås C",
+          "char_start": 16673,
+          "char_end": 16683,
+          "heading": "2.3.1 Trafikstyrning och signalering",
+          "page": 16,
+          "evidence": "r inte granskats. ## 2.3.1 Trafikstyrning och signalering Inom Västerås driftplats, vilket omfattar driftplatsdelarna Västerås C (Vå) och Västerås V (Våv) 3 , kan växling signalregleras. 4 Signalering till rörelsen sker då med dvärgsignaler."
+        },
+        {
+          "surface": "Vå",
+          "char_start": 16685,
+          "char_end": 16687,
+          "heading": "2.3.1 Trafikstyrning och signalering",
+          "page": 16,
+          "evidence": "skats. ## 2.3.1 Trafikstyrning och signalering Inom Västerås driftplats, vilket omfattar driftplatsdelarna Västerås C (Vå) och Västerås V (Våv) 3 , kan växling signalregleras. 4 Signalering till rörelsen sker då med dvärgsignaler. Att"
+        },
+        {
+          "surface": "Västerås",
+          "char_start": 16693,
+          "char_end": 16701,
+          "heading": "2.3.1 Trafikstyrning och signalering",
+          "page": 16,
+          "evidence": "## 2.3.1 Trafikstyrning och signalering Inom Västerås driftplats, vilket omfattar driftplatsdelarna Västerås C (Vå) och Västerås V (Våv) 3 , kan växling signalregleras. 4 Signalering till rörelsen sker då med dvärgsignaler. Att växling ska"
+        },
+        {
+          "surface": "Västerås",
+          "char_start": 17167,
+          "char_end": 17175,
+          "heading": "2.3.1 Trafikstyrning och signalering",
+          "page": 16,
+          "evidence": "öregående signal visade. Det är praxis att fordon som ankommit i tåg och som endast ska förflyttas mellan Västerås C och Västerås V, går som växling hela vägen. Trafikverket har uppgett att detta är ett sätt att få mer kapacit"
+        },
+        {
+          "surface": "Västerås C",
+          "char_start": 17167,
+          "char_end": 17178,
+          "heading": "2.3.1 Trafikstyrning och signalering",
+          "page": 16,
+          "evidence": "öregående signal visade. Det är praxis att fordon som ankommit i tåg och som endast ska förflyttas mellan Västerås C och Västerås V, går som växling hela vägen. Trafikverket har uppgett att detta är ett sätt att få mer kapacitet"
+        },
+        {
+          "surface": "Västerås",
+          "char_start": 17185,
+          "char_end": 17193,
+          "heading": "2.3.1 Trafikstyrning och signalering",
+          "page": 16,
+          "evidence": "isade. Det är praxis att fordon som ankommit i tåg och som endast ska förflyttas mellan Västerås C och Västerås V, går som växling hela vägen. Trafikverket har uppgett att detta är ett sätt att få mer kapacitet och flexibilite"
+        },
+        {
+          "surface": "Västerås",
+          "char_start": 17511,
+          "char_end": 17519,
+          "heading": "2.3.1 Trafikstyrning och signalering",
+          "page": 16,
+          "evidence": "att genomföra fordonsförflyttningarna i fråga som växlingsrörelser. Dels är situationen vid ett visst tågs ankomst till Västerås inte fullständigt regelbunden, dvs. fordonen ska t.ex. inte alltid föras till samma plats efter avslutad tågtjänst och"
+        },
+        {
+          "surface": "Västerås",
+          "char_start": 18401,
+          "char_end": 18409,
+          "heading": "2.3.1 Trafikstyrning och signalering",
+          "page": 17,
+          "evidence": "elar, men tågvägar kan på grund av signalanläggningarnas utformning inte ställas hela vägen för en rörelse från Västerås C mot det aktuella uppställningsområdet inom Västerås V, utan endast till gränsen mellan driftplatsdelarna Vå"
+        },
+        {
+          "surface": "Västerås C",
+          "char_start": 18401,
+          "char_end": 18411,
+          "heading": "2.3.1 Trafikstyrning och signalering",
+          "page": 17,
+          "evidence": "elar, men tågvägar kan på grund av signalanläggningarnas utformning inte ställas hela vägen för en rörelse från Västerås C mot det aktuella uppställningsområdet inom Västerås V, utan endast till gränsen mellan driftplatsdelarna Vå oc"
+        },
+        {
+          "surface": "Västerås",
+          "char_start": 18458,
+          "char_end": 18466,
+          "heading": "2.3.1 Trafikstyrning och signalering",
+          "page": 17,
+          "evidence": "garnas utformning inte ställas hela vägen för en rörelse från Västerås C mot det aktuella uppställningsområdet inom Västerås V, utan endast till gränsen mellan driftplatsdelarna Vå och Våv. Detta innebär att en tågrörelse från Väster"
+        },
+        {
+          "surface": "Vå",
+          "char_start": 18525,
+          "char_end": 18527,
+          "heading": "2.3.1 Trafikstyrning och signalering",
+          "page": 17,
+          "evidence": "erås C mot det aktuella uppställningsområdet inom Västerås V, utan endast till gränsen mellan driftplatsdelarna Vå och Våv. Detta innebär att en tågrörelse från Västerås C (Vå) inte kan få tågväg längre än till gränsen mot Väs"
+        },
+        {
+          "surface": "Västerås",
+          "char_start": 18580,
+          "char_end": 18588,
+          "heading": "2.3.1 Trafikstyrning och signalering",
+          "page": 17,
+          "evidence": "sterås V, utan endast till gränsen mellan driftplatsdelarna Vå och Våv. Detta innebär att en tågrörelse från Västerås C (Vå) inte kan få tågväg längre än till gränsen mot Västerås västra; därmed vore tågrörelsen begränsad till a"
+        },
+        {
+          "surface": "Västerås C",
+          "char_start": 18580,
+          "char_end": 18590,
+          "heading": "2.3.1 Trafikstyrning och signalering",
+          "page": 17,
+          "evidence": "sterås V, utan endast till gränsen mellan driftplatsdelarna Vå och Våv. Detta innebär att en tågrörelse från Västerås C (Vå) inte kan få tågväg längre än till gränsen mot Västerås västra; därmed vore tågrörelsen begränsad till att"
+        },
+        {
+          "surface": "Vå",
+          "char_start": 18592,
+          "char_end": 18594,
+          "heading": "2.3.1 Trafikstyrning och signalering",
+          "page": 17,
+          "evidence": "utan endast till gränsen mellan driftplatsdelarna Vå och Våv. Detta innebär att en tågrörelse från Västerås C (Vå) inte kan få tågväg längre än till gränsen mot Västerås västra; därmed vore tågrörelsen begränsad till att fin"
+        },
+        {
+          "surface": "Västerås",
+          "char_start": 18644,
+          "char_end": 18652,
+          "heading": "2.3.1 Trafikstyrning och signalering",
+          "page": 17,
+          "evidence": "Vå och Våv. Detta innebär att en tågrörelse från Västerås C (Vå) inte kan få tågväg längre än till gränsen mot Västerås västra; därmed vore tågrörelsen begränsad till att finnas helt inom en driftplatsdel och sålunda inte möjlig att"
+        },
+        {
+          "surface": "Västerås",
+          "char_start": 19229,
+          "char_end": 19237,
+          "heading": "2.3.1 Trafikstyrning och signalering",
+          "page": 17,
+          "evidence": "dräkt anordnas efter muntlig överenskommelse med tågklareraren, i de fall den inte redan finns i en växlingsplan. Inom Västerås driftplats förekommer en blandning av tågfärder och växlingsrörelser. Växlingsrörelserna framförs på låsta"
+        },
+        {
+          "surface": "Västerås",
+          "char_start": 23278,
+          "char_end": 23286,
+          "heading": "3.4 Bakgrund till rörelseformen \"växling\" i detta sammanhang.",
+          "page": 19,
+          "evidence": "ll rörelseformen \"växling\" i detta sammanhang. Enligt praxis genomförs fordonsförflyttningar mellan personbangården i Västerås och depåområdet i Västerås västra som växling, eftersom det inte anses gå att anordna tågfärd enbart inom en dri"
+        },
+        {
+          "surface": "Västerås",
+          "char_start": 23309,
+          "char_end": 23317,
+          "heading": "3.4 Bakgrund till rörelseformen \"växling\" i detta sammanhang.",
+          "page": 19,
+          "evidence": "tta sammanhang. Enligt praxis genomförs fordonsförflyttningar mellan personbangården i Västerås och depåområdet i Västerås västra som växling, eftersom det inte anses gå att anordna tågfärd enbart inom en driftplats eller driftplatsdel."
+        },
+        {
+          "surface": "Västerås",
+          "char_start": 23460,
+          "char_end": 23468,
+          "heading": "3.4 Bakgrund till rörelseformen \"växling\" i detta sammanhang.",
+          "page": 19,
+          "evidence": "eftersom det inte anses gå att anordna tågfärd enbart inom en driftplats eller driftplatsdel. Att anordna tågfärd Västerås C - Västerås västra vore dock teoretiskt möjligt utifrån gällande regelverk, men rent tekniskt går det i"
+        },
+        {
+          "surface": "Västerås C",
+          "char_start": 23460,
+          "char_end": 23471,
+          "heading": "3.4 Bakgrund till rörelseformen \"växling\" i detta sammanhang.",
+          "page": 19,
+          "evidence": "eftersom det inte anses gå att anordna tågfärd enbart inom en driftplats eller driftplatsdel. Att anordna tågfärd Västerås C - Västerås västra vore dock teoretiskt möjligt utifrån gällande regelverk, men rent tekniskt går det inte"
+        },
+        {
+          "surface": "Västerås",
+          "char_start": 23476,
+          "char_end": 23484,
+          "heading": "3.4 Bakgrund till rörelseformen \"växling\" i detta sammanhang.",
+          "page": 19,
+          "evidence": "te anses gå att anordna tågfärd enbart inom en driftplats eller driftplatsdel. Att anordna tågfärd Västerås C - Västerås västra vore dock teoretiskt möjligt utifrån gällande regelverk, men rent tekniskt går det inte att ställa"
+        },
+        {
+          "surface": "Vå",
+          "char_start": 23714,
+          "char_end": 23716,
+          "heading": "3.4 Bakgrund till rörelseformen \"växling\" i detta sammanhang.",
+          "page": 19,
+          "evidence": "tt ställa tågväg hela vägen för de aktuella rörelserna. Sista biten från gränsen mellan driftplatsdelarna Vå/Våv till rörelsens slutpunkt är endast växlingsväg möjlig. Rörelser av den nämnda arten, som kan beskrivas som \"undanst"
+        }
+      ]
+    },
+    {
+      "name": "Västerås Västra",
+      "surfaces": [
+        "Västerås Västra",
+        "Våv",
+        "Västerås västra",
+        "Västerås V"
+      ],
+      "category": "depot or workshop",
+      "relation": "route_point",
+      "relation_detail": "destination of shunting movement",
+      "confidence": 1.0,
+      "mentions": [
+        {
+          "surface": "Västerås Västra",
+          "char_start": 2488,
+          "char_end": 2503,
+          "heading": "SUMMARY IN ENGLISH",
+          "page": 7,
+          "evidence": "ENGLISH After the arrival of train 768 to Västerås (Vå), the vehicles (an X40 consist) were to be taken to the depot at Västerås Västra (Våv). This transport/movement was to be carried out as a shunting movement. Please refer to figure 3 for track and sig"
+        },
+        {
+          "surface": "Våv",
+          "char_start": 2505,
+          "char_end": 2508,
+          "heading": "SUMMARY IN ENGLISH",
+          "page": 7,
+          "evidence": "arrival of train 768 to Västerås (Vå), the vehicles (an X40 consist) were to be taken to the depot at Västerås Västra (Våv). This transport/movement was to be carried out as a shunting movement. Please refer to figure 3 for track and signal l"
+        },
+        {
+          "surface": "Våv",
+          "char_start": 2753,
+          "char_end": 2756,
+          "heading": "SUMMARY IN ENGLISH",
+          "page": 7,
+          "evidence": "information. The driver contacted the traffic control centre and requested a route be set for the shunting movement to Våv. As there was a train approaching, the shunting was postponed to avoid delaying the train. After the train in"
+        },
+        {
+          "surface": "Våv",
+          "char_start": 4506,
+          "char_end": 4509,
+          "heading": "SUMMARY IN ENGLISH",
+          "page": 8,
+          "evidence": "fact that the drivers noted the problem in time and acted accordingly. The transports of vehicles between Vå and Våv depot are carried out as shunting movements and not as \"proper trains\". In this case, the train route for 2169 needs pr"
+        },
+        {
+          "surface": "Västerås västra",
+          "char_start": 7084,
+          "char_end": 7099,
+          "heading": "1.1 Händelseförloppet 1",
+          "page": 9,
+          "evidence": "Efter att passagerarna hade släppts av och tågfärden avslutats begärde föraren att få utföra växling från spår 1A till Västerås västra för uppställning. Tåget stod då vid signal 186 på spår 1A. Fjärrtågklareraren ställde en växlingsväg från signal 1"
+        },
+        {
+          "surface": "Västerås Västra",
+          "char_start": 11705,
+          "char_end": 11721,
+          "heading": "2.2.1 Signal- och trafikledningssystem",
+          "page": 12,
+          "evidence": "ckholm. Signalsäkerhetsanläggningen är ett ställverk 65. Västerås består av driftplatsdelarna Västerås C (Vå) och Västerås Västra (Våv). Driftplatsdelar angränsar varandra utan mellanliggande linjeavsnitt. Trafikledningscentralen i Stockholm överva"
+        },
+        {
+          "surface": "Våv",
+          "char_start": 11724,
+          "char_end": 11727,
+          "heading": "2.2.1 Signal- och trafikledningssystem",
+          "page": 12,
+          "evidence": "hetsanläggningen är ett ställverk 65. Västerås består av driftplatsdelarna Västerås C (Vå) och Västerås Västra (Våv). Driftplatsdelar angränsar varandra utan mellanliggande linjeavsnitt. Trafikledningscentralen i Stockholm övervakar de"
+        },
+        {
+          "surface": "Västerås V",
+          "char_start": 14448,
+          "char_end": 14458,
+          "heading": "Ställverkslogg",
+          "page": 13,
+          "evidence": "na 138 och 125 är enligt ritning (TS 1050-001) ca 250 m. Fjärrställverkets spårplan, som delvis visas på figurerna, har Västerås V till höger om Västerås C, vilket inte överensstämmer med den geografiska situationen så som man vanligtvis fö"
+        },
+        {
+          "surface": "Västerås V",
+          "char_start": 16693,
+          "char_end": 16703,
+          "heading": "2.3.1 Trafikstyrning och signalering",
+          "page": 16,
+          "evidence": "## 2.3.1 Trafikstyrning och signalering Inom Västerås driftplats, vilket omfattar driftplatsdelarna Västerås C (Vå) och Västerås V (Våv) 3 , kan växling signalregleras. 4 Signalering till rörelsen sker då med dvärgsignaler. Att växling ska"
+        },
+        {
+          "surface": "Våv",
+          "char_start": 16705,
+          "char_end": 16708,
+          "heading": "2.3.1 Trafikstyrning och signalering",
+          "page": 16,
+          "evidence": "fikstyrning och signalering Inom Västerås driftplats, vilket omfattar driftplatsdelarna Västerås C (Vå) och Västerås V (Våv) 3 , kan växling signalregleras. 4 Signalering till rörelsen sker då med dvärgsignaler. Att växling ska ske"
+        },
+        {
+          "surface": "Västerås V",
+          "char_start": 17185,
+          "char_end": 17196,
+          "heading": "2.3.1 Trafikstyrning och signalering",
+          "page": 16,
+          "evidence": "isade. Det är praxis att fordon som ankommit i tåg och som endast ska förflyttas mellan Västerås C och Västerås V, går som växling hela vägen. Trafikverket har uppgett att detta är ett sätt att få mer kapacitet och flexibilitet."
+        },
+        {
+          "surface": "Västerås V",
+          "char_start": 18458,
+          "char_end": 18469,
+          "heading": "2.3.1 Trafikstyrning och signalering",
+          "page": 17,
+          "evidence": "garnas utformning inte ställas hela vägen för en rörelse från Västerås C mot det aktuella uppställningsområdet inom Västerås V, utan endast till gränsen mellan driftplatsdelarna Vå och Våv. Detta innebär att en tågrörelse från Västerås"
+        },
+        {
+          "surface": "Våv",
+          "char_start": 18534,
+          "char_end": 18537,
+          "heading": "2.3.1 Trafikstyrning och signalering",
+          "page": 17,
+          "evidence": "t det aktuella uppställningsområdet inom Västerås V, utan endast till gränsen mellan driftplatsdelarna Vå och Våv. Detta innebär att en tågrörelse från Västerås C (Vå) inte kan få tågväg längre än till gränsen mot Västerås väs"
+        },
+        {
+          "surface": "Västerås västra",
+          "char_start": 18644,
+          "char_end": 18660,
+          "heading": "2.3.1 Trafikstyrning och signalering",
+          "page": 17,
+          "evidence": "Vå och Våv. Detta innebär att en tågrörelse från Västerås C (Vå) inte kan få tågväg längre än till gränsen mot Västerås västra; därmed vore tågrörelsen begränsad till att finnas helt inom en driftplatsdel och sålunda inte möjlig att anordna"
+        },
+        {
+          "surface": "Västerås västra",
+          "char_start": 23309,
+          "char_end": 23325,
+          "heading": "3.4 Bakgrund till rörelseformen \"växling\" i detta sammanhang.",
+          "page": 19,
+          "evidence": "tta sammanhang. Enligt praxis genomförs fordonsförflyttningar mellan personbangården i Västerås och depåområdet i Västerås västra som växling, eftersom det inte anses gå att anordna tågfärd enbart inom en driftplats eller driftplatsdel. Att ano"
+        },
+        {
+          "surface": "Västerås västra",
+          "char_start": 23476,
+          "char_end": 23492,
+          "heading": "3.4 Bakgrund till rörelseformen \"växling\" i detta sammanhang.",
+          "page": 19,
+          "evidence": "te anses gå att anordna tågfärd enbart inom en driftplats eller driftplatsdel. Att anordna tågfärd Västerås C - Västerås västra vore dock teoretiskt möjligt utifrån gällande regelverk, men rent tekniskt går det inte att ställa tågväg"
+        },
+        {
+          "surface": "Våv",
+          "char_start": 23717,
+          "char_end": 23720,
+          "heading": "3.4 Bakgrund till rörelseformen \"växling\" i detta sammanhang.",
+          "page": 19,
+          "evidence": "ställa tågväg hela vägen för de aktuella rörelserna. Sista biten från gränsen mellan driftplatsdelarna Vå/Våv till rörelsens slutpunkt är endast växlingsväg möjlig. Rörelser av den nämnda arten, som kan beskrivas som \"undanställn"
+        }
+      ]
+    },
+    {
+      "name": "349",
+      "surfaces": [
+        "bandel 349"
+      ],
+      "category": "line",
+      "relation": "site",
+      "relation_detail": "line of occurrence",
+      "confidence": 1.0,
+      "mentions": [
+        {
+          "surface": "bandel 349",
+          "char_start": 11486,
+          "char_end": 11497,
+          "heading": "2.2.1 Signal- och trafikledningssystem",
+          "page": 12,
+          "evidence": "är lägre än för tågvägar. ## 2.2.1 Signal- och trafikledningssystem Allmänt Driftplatsen Västerås (Vå) ligger på bandel 349, vilken trafikeras under \"system H\" och trafikleds från trafikledningscentralen i Stockholm. Signalsäkerhetsanläggnin"
+        },
+        {
+          "surface": "349",
+          "char_start": 11494,
+          "char_end": 11497,
+          "heading": "2.2.1 Signal- och trafikledningssystem",
+          "page": 12,
+          "evidence": "e än för tågvägar. ## 2.2.1 Signal- och trafikledningssystem Allmänt Driftplatsen Västerås (Vå) ligger på bandel 349, vilken trafikeras under \"system H\" och trafikleds från trafikledningscentralen i Stockholm. Signalsäkerhetsanläggnin"
+        }
+      ]
+    },
+    {
+      "name": "spår N",
+      "surfaces": [
+        "spår N"
+      ],
+      "category": "track",
+      "relation": "site",
+      "relation_detail": "track of near collision",
+      "confidence": 1.0,
+      "mentions": [
+        {
+          "surface": "spår N",
+          "char_start": 14245,
+          "char_end": 14252,
+          "heading": "Ställverkslogg",
+          "page": 13,
+          "evidence": "rån ljusskenen i dvärgsignalen, sett från förarplats i växlingssättet. Båda rörelserna befann sig i det ögonblicket på spår N, riktade mot varandra, se fig. 3 och 4. Avståndet mellan signalerna 138 och 125 är enligt ritning (TS 1050-00"
+        },
+        {
+          "surface": "spår N",
+          "char_start": 15206,
+          "char_end": 15213,
+          "heading": "Ställverkslogg",
+          "page": 14,
+          "evidence": "n fjärrställverkets logg vid 1h06'00''. Det går inte att avgöra vilken rörelse som först kom in på spårledning S 766 (spår N, mellan 125 och 138), eftersom indikeringssystemet presenterar den låsta tågvägen, när en sådan finns. Denna \"röd"
+        }
+      ]
+    },
+    {
+      "name": "spår 1A",
+      "surfaces": [
+        "spår 1A"
+      ],
+      "category": "track",
+      "relation": "route_point",
+      "relation_detail": "departure track of shunting movement",
+      "confidence": 1.0,
+      "mentions": [
+        {
+          "surface": "spår 1A",
+          "char_start": 6894,
+          "char_end": 6901,
+          "heading": "1.1 Händelseförloppet 1",
+          "page": 9,
+          "evidence": "e diverted his attention. ## 1.1 Händelseförloppet 1 Förare A kom in med tåg 768 till Västerås central (Västerås C) på spår 1A ca kl. 21.20 den 7 juni 2016. Vid den tiden var det mörkt ute. Efter att passagerarna hade släppts av och tågfärden avs"
+        },
+        {
+          "surface": "spår 1A",
+          "char_start": 7071,
+          "char_end": 7078,
+          "heading": "1.1 Händelseförloppet 1",
+          "page": 9,
+          "evidence": "et mörkt ute. Efter att passagerarna hade släppts av och tågfärden avslutats begärde föraren att få utföra växling från spår 1A till Västerås västra för uppställning. Tåget stod då vid signal 186 på spår 1A. Fjärrtågklareraren ställde en växling"
+        },
+        {
+          "surface": "spår 1A",
+          "char_start": 7150,
+          "char_end": 7157,
+          "heading": "1.1 Händelseförloppet 1",
+          "page": 9,
+          "evidence": "gärde föraren att få utföra växling från spår 1A till Västerås västra för uppställning. Tåget stod då vid signal 186 på spår 1A. Fjärrtågklareraren ställde en växlingsväg från signal 186 till signal 136, där växlingsrörelsen skulle var"
+        }
+      ]
+    },
+    {
+      "name": "spår 5",
+      "surfaces": [
+        "spår 5"
+      ],
+      "category": "track",
+      "relation": "route_point",
+      "relation_detail": "destination track of train 2169",
+      "confidence": 0.95,
+      "mentions": [
+        {
+          "surface": "spår 5",
+          "char_start": 16371,
+          "char_end": 16377,
+          "heading": "2.2.4 Rullande materiel",
+          "page": 16,
+          "evidence": "å nedre strålkastare nära fordonens ytterkanter. Tåg 2169 färdades på en låst tågväg och med körbesked i signal 123 mot spår 5 (signal 163). ATC-registreringen har inte granskats. Växlingsrörelsen från tåg 768 har inte haft ATC-övervakning avseen"
+        }
+      ]
+    },
+    {
+      "name": "signal Vå 138",
+      "surfaces": [
+        "signal 138",
+        "Vå 138",
+        "signal Vå 138",
+        "Växlingsdvärgsignal Vå 138",
+        "dvärgsignal 138",
+        "138"
+      ],
+      "category": "signal",
+      "relation": "site",
+      "relation_detail": "passed at danger",
+      "confidence": 1.0,
+      "mentions": [
+        {
+          "surface": "signal 138",
+          "char_start": 1993,
+          "char_end": 2004,
+          "heading": "SAMMANFATTNING",
+          "page": 7,
+          "evidence": "pptäcktes. Den direkta orsaken till tillbudet var att växlingsrörelsen med fordonen från tåg 768 inte stannades vid signal 138 på grund av att signalen inte uppmärksammades; därvid kom växlingsrörelsen att föras in i tågvägen för"
+        },
+        {
+          "surface": "138",
+          "char_start": 2001,
+          "char_end": 2004,
+          "heading": "SAMMANFATTNING",
+          "page": 7,
+          "evidence": "s. Den direkta orsaken till tillbudet var att växlingsrörelsen med fordonen från tåg 768 inte stannades vid signal 138 på grund av att signalen inte uppmärksammades; därvid kom växlingsrörelsen att föras in i tågvägen för"
+        },
+        {
+          "surface": "signal 138",
+          "char_start": 2166,
+          "char_end": 2177,
+          "heading": "SAMMANFATTNING",
+          "page": 7,
+          "evidence": "ärksammades; därvid kom växlingsrörelsen att föras in i tågvägen för ankommande tåg 2169. Orsaken till att signal 138 inte uppmärksammandes beror sannolikt på att annan optisk stimuli, framför allt strålkastarna på ankommande tåg 2"
+        },
+        {
+          "surface": "138",
+          "char_start": 2174,
+          "char_end": 2177,
+          "heading": "SAMMANFATTNING",
+          "page": 7,
+          "evidence": "des; därvid kom växlingsrörelsen att föras in i tågvägen för ankommande tåg 2169. Orsaken till att signal 138 inte uppmärksammandes beror sannolikt på att annan optisk stimuli, framför allt strålkastarna på ankommande tåg 2"
+        },
+        {
+          "surface": "Vå 138",
+          "char_start": 3397,
+          "char_end": 3404,
+          "heading": "SUMMARY IN ENGLISH",
+          "page": 7,
+          "evidence": "ly to the next shunting signal, which showed \"Stop\". The driver, however, did not stop at this signal (Vå 138), but proceeded. The shunting movement was then led to the left by the facing points in switch 438, towards switch 43"
+        },
+        {
+          "surface": "138",
+          "char_start": 3401,
+          "char_end": 3404,
+          "heading": "SUMMARY IN ENGLISH",
+          "page": 7,
+          "evidence": "to the next shunting signal, which showed \"Stop\". The driver, however, did not stop at this signal (Vå 138), but proceeded. The shunting movement was then led to the left by the facing points in switch 438, towards switch 43"
+        },
+        {
+          "surface": "Vå 138",
+          "char_start": 3975,
+          "char_end": 3982,
+          "heading": "SUMMARY IN ENGLISH",
+          "page": 7,
+          "evidence": "distance of 1,6 metres between the couplers of the leading vehicles. In the instant the shunting movement passed Vå 138, the conditions for the train route for 2169 were no longer fulfilled, as a track circuit within the route or its"
+        },
+        {
+          "surface": "138",
+          "char_start": 3979,
+          "char_end": 3982,
+          "heading": "SUMMARY IN ENGLISH",
+          "page": 7,
+          "evidence": "ance of 1,6 metres between the couplers of the leading vehicles. In the instant the shunting movement passed Vå 138, the conditions for the train route for 2169 were no longer fulfilled, as a track circuit within the route or its"
+        },
+        {
+          "surface": "Vå 138",
+          "char_start": 4679,
+          "char_end": 4685,
+          "heading": "SUMMARY IN ENGLISH",
+          "page": 8,
+          "evidence": "ot as \"proper trains\". In this case, the train route for 2169 needs protection from a shunting route set from Vå 136 to Vå 138. The object that gives protection is the shunting signal Vå 138, but the distance from the signal to a conflict point i"
+        },
+        {
+          "surface": "138",
+          "char_start": 4682,
+          "char_end": 4685,
+          "heading": "SUMMARY IN ENGLISH",
+          "page": 8,
+          "evidence": "as \"proper trains\". In this case, the train route for 2169 needs protection from a shunting route set from Vå 136 to Vå 138. The object that gives protection is the shunting signal Vå 138, but the distance from the signal to a conflict point i"
+        },
+        {
+          "surface": "signal Vå 138",
+          "char_start": 4736,
+          "char_end": 4749,
+          "heading": "SUMMARY IN ENGLISH",
+          "page": 8,
+          "evidence": "2169 needs protection from a shunting route set from Vå 136 to Vå 138. The object that gives protection is the shunting signal Vå 138, but the distance from the signal to a conflict point is fairly short. Operational safety is realised through the"
+        },
+        {
+          "surface": "Vå 138",
+          "char_start": 4743,
+          "char_end": 4749,
+          "heading": "SUMMARY IN ENGLISH",
+          "page": 8,
+          "evidence": "eds protection from a shunting route set from Vå 136 to Vå 138. The object that gives protection is the shunting signal Vå 138, but the distance from the signal to a conflict point is fairly short. Operational safety is realised through the"
+        },
+        {
+          "surface": "138",
+          "char_start": 4746,
+          "char_end": 4749,
+          "heading": "SUMMARY IN ENGLISH",
+          "page": 8,
+          "evidence": "protection from a shunting route set from Vå 136 to Vå 138. The object that gives protection is the shunting signal Vå 138, but the distance from the signal to a conflict point is fairly short. Operational safety is realised through the"
+        },
+        {
+          "surface": "signal Vå 138",
+          "char_start": 6544,
+          "char_end": 6557,
+          "heading": "SUMMARY IN ENGLISH",
+          "page": 8,
+          "evidence": "ne that existed when rules and routines were formed. The immediate cause for the incident was that the \"Stop\" aspect in signal Vå 138 was not heeded by the driver of the shunting movement. A probable contributing factor was that the headlights of the on"
+        },
+        {
+          "surface": "Vå 138",
+          "char_start": 6551,
+          "char_end": 6557,
+          "heading": "SUMMARY IN ENGLISH",
+          "page": 8,
+          "evidence": "existed when rules and routines were formed. The immediate cause for the incident was that the \"Stop\" aspect in signal Vå 138 was not heeded by the driver of the shunting movement. A probable contributing factor was that the headlights of the on"
+        },
+        {
+          "surface": "138",
+          "char_start": 6554,
+          "char_end": 6557,
+          "heading": "SUMMARY IN ENGLISH",
+          "page": 8,
+          "evidence": "isted when rules and routines were formed. The immediate cause for the incident was that the \"Stop\" aspect in signal Vå 138 was not heeded by the driver of the shunting movement. A probable contributing factor was that the headlights of the on"
+        },
+        {
+          "surface": "138",
+          "char_start": 7766,
+          "char_end": 7769,
+          "heading": "1.1 Händelseförloppet 1",
+          "page": 9,
+          "evidence": "signal 136 till signal 254. På grund av den redan lagda tågvägen för tåg 2169 låste växlingsvägen endast 136 - 138 och 166 - 254. Sträckan 138 - 166 var nämligen blockerad av den befintliga tågvägen, vilket innebar att \"rörelse"
+        },
+        {
+          "surface": "138",
+          "char_start": 7794,
+          "char_end": 7797,
+          "heading": "1.1 Händelseförloppet 1",
+          "page": 9,
+          "evidence": "254. På grund av den redan lagda tågvägen för tåg 2169 låste växlingsvägen endast 136 - 138 och 166 - 254. Sträckan 138 - 166 var nämligen blockerad av den befintliga tågvägen, vilket innebar att \"rörelse tillåten\" senare skulle g"
+        },
+        {
+          "surface": "signal 138",
+          "char_start": 7923,
+          "char_end": 7934,
+          "heading": "1.1 Händelseförloppet 1",
+          "page": 9,
+          "evidence": "var nämligen blockerad av den befintliga tågvägen, vilket innebar att \"rörelse tillåten\" senare skulle ges i signal 138 med automatik efter att tåget passerat och tågvägen låsts upp. Signal 138 är en växlingsdvärgsignal. Kort efte"
+        },
+        {
+          "surface": "138",
+          "char_start": 7931,
+          "char_end": 7934,
+          "heading": "1.1 Händelseförloppet 1",
+          "page": 9,
+          "evidence": "ligen blockerad av den befintliga tågvägen, vilket innebar att \"rörelse tillåten\" senare skulle ges i signal 138 med automatik efter att tåget passerat och tågvägen låsts upp. Signal 138 är en växlingsdvärgsignal. Kort efte"
+        },
+        {
+          "surface": "138",
+          "char_start": 8014,
+          "char_end": 8017,
+          "heading": "1.1 Händelseförloppet 1",
+          "page": 9,
+          "evidence": "ten\" senare skulle ges i signal 138 med automatik efter att tåget passerat och tågvägen låsts upp. Signal 138 är en växlingsdvärgsignal. Kort efter samtalet fick föraren besked \"rörelse tillåten\" i signal 136 och startade sin väx"
+        },
+        {
+          "surface": "signal 138",
+          "char_start": 8175,
+          "char_end": 8185,
+          "heading": "1.1 Händelseförloppet 1",
+          "page": 9,
+          "evidence": "samtalet fick föraren besked \"rörelse tillåten\" i signal 136 och startade sin växling. Växlingsrörelsen passerade även signal 138, som dock visade 'Stopp', utan att föraren noterade signalen. När han kom fram mot signal 138, såg han lysena på ett m"
+        },
+        {
+          "surface": "138",
+          "char_start": 8182,
+          "char_end": 8185,
+          "heading": "1.1 Händelseförloppet 1",
+          "page": 9,
+          "evidence": "et fick föraren besked \"rörelse tillåten\" i signal 136 och startade sin växling. Växlingsrörelsen passerade även signal 138, som dock visade 'Stopp', utan att föraren noterade signalen. När han kom fram mot signal 138, såg han lysena på ett m"
+        },
+        {
+          "surface": "signal 138",
+          "char_start": 8270,
+          "char_end": 8280,
+          "heading": "1.1 Händelseförloppet 1",
+          "page": 9,
+          "evidence": "srörelsen passerade även signal 138, som dock visade 'Stopp', utan att föraren noterade signalen. När han kom fram mot signal 138, såg han lysena på ett mötande tåg borta vid nästa huvudsignal och även signalbeskedet \"rörelse tillåten\" i sig"
+        },
+        {
+          "surface": "138",
+          "char_start": 8277,
+          "char_end": 8280,
+          "heading": "1.1 Händelseförloppet 1",
+          "page": 9,
+          "evidence": "en passerade även signal 138, som dock visade 'Stopp', utan att föraren noterade signalen. När han kom fram mot signal 138, såg han lysena på ett mötande tåg borta vid nästa huvudsignal och även signalbeskedet \"rörelse tillåten\" i sig"
+        },
+        {
+          "surface": "Växlingsdvärgsignal Vå 138",
+          "char_start": 12200,
+          "char_end": 12226,
+          "heading": "2.2.1 Signal- och trafikledningssystem",
+          "page": 12,
+          "evidence": "l tid och plats har granskats. Inga tecken tyder på felfunktion eller tekniska problem i signalanläggningen. Växlingsdvärgsignal Vå 138 är högerplacerad, försedd med en pil och sitter monterad på en höjd av ungefär 150 cm, se fig. 2. I TTJ anges att signa"
+        },
+        {
+          "surface": "Vå 138",
+          "char_start": 12220,
+          "char_end": 12226,
+          "heading": "2.2.1 Signal- och trafikledningssystem",
+          "page": 12,
+          "evidence": "ar granskats. Inga tecken tyder på felfunktion eller tekniska problem i signalanläggningen. Växlingsdvärgsignal Vå 138 är högerplacerad, försedd med en pil och sitter monterad på en höjd av ungefär 150 cm, se fig. 2. I TTJ anges att signa"
+        },
+        {
+          "surface": "138",
+          "char_start": 12223,
+          "char_end": 12226,
+          "heading": "2.2.1 Signal- och trafikledningssystem",
+          "page": 12,
+          "evidence": "granskats. Inga tecken tyder på felfunktion eller tekniska problem i signalanläggningen. Växlingsdvärgsignal Vå 138 är högerplacerad, försedd med en pil och sitter monterad på en höjd av ungefär 150 cm, se fig. 2. I TTJ anges att signa"
+        },
+        {
+          "surface": "Vå 138",
+          "char_start": 12827,
+          "char_end": 12834,
+          "heading": "2.2.1 Signal- och trafikledningssystem",
+          "page": 12,
+          "evidence": "mer att låsas och att signalbeskedet \"rörelse tillåten\" visas i Vå 136, men växlingsvägens slutpunkt blir Vå 138, eftersom den signalen utgör skydd för den redan befintliga tågvägen för tåg 2169. Om växlingsväg har b"
+        },
+        {
+          "surface": "138",
+          "char_start": 12831,
+          "char_end": 12834,
+          "heading": "2.2.1 Signal- och trafikledningssystem",
+          "page": 12,
+          "evidence": "att låsas och att signalbeskedet \"rörelse tillåten\" visas i Vå 136, men växlingsvägens slutpunkt blir Vå 138, eftersom den signalen utgör skydd för den redan befintliga tågvägen för tåg 2169. Om växlingsväg har b"
+        },
+        {
+          "surface": "Växlingsdvärgsignal Vå 138",
+          "char_start": 13317,
+          "char_end": 13343,
+          "heading": "2.2.1 Signal- och trafikledningssystem",
+          "page": 12,
+          "evidence": "dare mot lokstallet (ett gult band mot signal 254, som ej syns på figurerna). Vå 166 visar \"rörelse tillåten\". Figur 2. Växlingsdvärgsignal Vå 138. Signalbilden \"Stopp\" visas. Omedelbart efter signal 138 ligger växel 438. Avståndet från signal 138 till hind"
+        },
+        {
+          "surface": "Vå 138",
+          "char_start": 13337,
+          "char_end": 13343,
+          "heading": "2.2.1 Signal- och trafikledningssystem",
+          "page": 12,
+          "evidence": "(ett gult band mot signal 254, som ej syns på figurerna). Vå 166 visar \"rörelse tillåten\". Figur 2. Växlingsdvärgsignal Vå 138. Signalbilden \"Stopp\" visas. Omedelbart efter signal 138 ligger växel 438. Avståndet från signal 138 till hind"
+        },
+        {
+          "surface": "138",
+          "char_start": 13340,
+          "char_end": 13343,
+          "heading": "2.2.1 Signal- och trafikledningssystem",
+          "page": 12,
+          "evidence": "t gult band mot signal 254, som ej syns på figurerna). Vå 166 visar \"rörelse tillåten\". Figur 2. Växlingsdvärgsignal Vå 138. Signalbilden \"Stopp\" visas. Omedelbart efter signal 138 ligger växel 438. Avståndet från signal 138 till hind"
+        },
+        {
+          "surface": "signal 138",
+          "char_start": 13392,
+          "char_end": 13403,
+          "heading": "2.2.1 Signal- och trafikledningssystem",
+          "page": 12,
+          "evidence": "). Vå 166 visar \"rörelse tillåten\". Figur 2. Växlingsdvärgsignal Vå 138. Signalbilden \"Stopp\" visas. Omedelbart efter signal 138 ligger växel 438. Avståndet från signal 138 till hinderfria punkten för det spåret är ca 70 m. Intervjuad persona"
+        },
+        {
+          "surface": "138",
+          "char_start": 13400,
+          "char_end": 13403,
+          "heading": "2.2.1 Signal- och trafikledningssystem",
+          "page": 12,
+          "evidence": "6 visar \"rörelse tillåten\". Figur 2. Växlingsdvärgsignal Vå 138. Signalbilden \"Stopp\" visas. Omedelbart efter signal 138 ligger växel 438. Avståndet från signal 138 till hinderfria punkten för det spåret är ca 70 m. Intervjuad persona"
+        },
+        {
+          "surface": "signal 138",
+          "char_start": 13443,
+          "char_end": 13453,
+          "heading": "2.2.1 Signal- och trafikledningssystem",
+          "page": 12,
+          "evidence": "gsdvärgsignal Vå 138. Signalbilden \"Stopp\" visas. Omedelbart efter signal 138 ligger växel 438. Avståndet från signal 138 till hinderfria punkten för det spåret är ca 70 m. Intervjuad personal från SJ AB har uppgett, att den nationella OSPAg"
+        },
+        {
+          "surface": "138",
+          "char_start": 13450,
+          "char_end": 13453,
+          "heading": "2.2.1 Signal- och trafikledningssystem",
+          "page": 12,
+          "evidence": "signal Vå 138. Signalbilden \"Stopp\" visas. Omedelbart efter signal 138 ligger växel 438. Avståndet från signal 138 till hinderfria punkten för det spåret är ca 70 m. Intervjuad personal från SJ AB har uppgett, att den nationella OSPAg"
+        },
+        {
+          "surface": "138",
+          "char_start": 13637,
+          "char_end": 13640,
+          "heading": "2.2.1 Signal- och trafikledningssystem",
+          "page": 13,
+          "evidence": "ersonal från SJ AB har uppgett, att den nationella OSPAgruppen 2 gjort en observation att dvärgsignaler som likt 138 är placerade på \"mellanhöjd\", dvs. inte på marken eller i kontaktledningsstolpe/-brygga, är något överreprese"
+        },
+        {
+          "surface": "signal 138",
+          "char_start": 13897,
+          "char_end": 13907,
+          "heading": "2.2.1 Signal- och trafikledningssystem",
+          "page": 13,
+          "evidence": "iken över signaler som passeras i \"Stopp\" utan medgivande. Sedan 2001 har SJ AB information om fem tidigare passager av signal 138 i \"Stopp\" utan medgivande. ## Ställverkslogg Enligt ställverksloggen bör de två rörelserna, när växlingen nalkades dvä"
+        },
+        {
+          "surface": "138",
+          "char_start": 13904,
+          "char_end": 13907,
+          "heading": "2.2.1 Signal- och trafikledningssystem",
+          "page": 13,
+          "evidence": "er signaler som passeras i \"Stopp\" utan medgivande. Sedan 2001 har SJ AB information om fem tidigare passager av signal 138 i \"Stopp\" utan medgivande. ## Ställverkslogg Enligt ställverksloggen bör de två rörelserna, när växlingen nalkades dvä"
+        },
+        {
+          "surface": "dvärgsignal 138",
+          "char_start": 14024,
+          "char_end": 14039,
+          "heading": "Ställverkslogg",
+          "page": 13,
+          "evidence": "138 i \"Stopp\" utan medgivande. ## Ställverkslogg Enligt ställverksloggen bör de två rörelserna, när växlingen nalkades dvärgsignal 138, ha befunnit sig så att strålkastarna från tåg 2169 var inom en ganska liten vinkel från ljusskenen i dvärgsignalen, se"
+        },
+        {
+          "surface": "138",
+          "char_start": 14036,
+          "char_end": 14039,
+          "heading": "Ställverkslogg",
+          "page": 13,
+          "evidence": "\" utan medgivande. ## Ställverkslogg Enligt ställverksloggen bör de två rörelserna, när växlingen nalkades dvärgsignal 138, ha befunnit sig så att strålkastarna från tåg 2169 var inom en ganska liten vinkel från ljusskenen i dvärgsignalen, se"
+        },
+        {
+          "surface": "138",
+          "char_start": 14331,
+          "char_end": 14334,
+          "heading": "Ställverkslogg",
+          "page": 13,
+          "evidence": "befann sig i det ögonblicket på spår N, riktade mot varandra, se fig. 3 och 4. Avståndet mellan signalerna 138 och 125 är enligt ritning (TS 1050-001) ca 250 m. Fjärrställverkets spårplan, som delvis visas på figurerna, har Väster"
+        },
+        {
+          "surface": "signal 138",
+          "char_start": 15020,
+          "char_end": 15030,
+          "heading": "Ställverkslogg",
+          "page": 13,
+          "evidence": "grön färg indikerar låst tågväg. Figur 3. Ögonblicksbild från fjärrställverkets logg vid 1h05'59''. Det röda bandet vid signal 138 är väx-lingen från tåg 768. Figur 4. Ögonblicksbild från fjärrställverkets logg vid 1h06'00''. Det går inte att avgöra"
+        },
+        {
+          "surface": "138",
+          "char_start": 15027,
+          "char_end": 15030,
+          "heading": "Ställverkslogg",
+          "page": 13,
+          "evidence": "rg indikerar låst tågväg. Figur 3. Ögonblicksbild från fjärrställverkets logg vid 1h05'59''. Det röda bandet vid signal 138 är väx-lingen från tåg 768. Figur 4. Ögonblicksbild från fjärrställverkets logg vid 1h06'00''. Det går inte att avgöra"
+        },
+        {
+          "surface": "138",
+          "char_start": 15234,
+          "char_end": 15237,
+          "heading": "Ställverkslogg",
+          "page": 14,
+          "evidence": "1h06'00''. Det går inte att avgöra vilken rörelse som först kom in på spårledning S 766 (spår N, mellan 125 och 138), eftersom indikeringssystemet presenterar den låsta tågvägen, när en sådan finns. Denna \"rödfärgas\" oavsett i vilk"
+        },
+        {
+          "surface": "signal 138",
+          "char_start": 15619,
+          "char_end": 15629,
+          "heading": "Ställverkslogg",
+          "page": 14,
+          "evidence": "rättvisande bild av belagda spårledningar när en väg är låst. I fig. 5 kan man se att hela växlingssättet har passerat signal 138. Figur 5. Ögonblicksbild från fjärrställverkets logg vid 1h06'05''. Därefter har växel 439 körts upp och indikeringen v"
+        },
+        {
+          "surface": "138",
+          "char_start": 15626,
+          "char_end": 15629,
+          "heading": "Ställverkslogg",
+          "page": 14,
+          "evidence": "sande bild av belagda spårledningar när en väg är låst. I fig. 5 kan man se att hela växlingssättet har passerat signal 138. Figur 5. Ögonblicksbild från fjärrställverkets logg vid 1h06'05''. Därefter har växel 439 körts upp och indikeringen v"
+        },
+        {
+          "surface": "signal 138",
+          "char_start": 20975,
+          "char_end": 20986,
+          "heading": "3.2 Tekniska och regelbaserade barriärer",
+          "page": 18,
+          "evidence": "övervakning av signalpassager. Den tekniska barriären, i detta fall att växlingsvägen avslutas med en stoppsignal (i signal 138) på behörigt avstånd från tågvägen för tåg 2169, förverkligas genom ställverkets förreglingslogik. Barriären har"
+        },
+        {
+          "surface": "138",
+          "char_start": 20983,
+          "char_end": 20986,
+          "heading": "3.2 Tekniska och regelbaserade barriärer",
+          "page": 18,
+          "evidence": "ning av signalpassager. Den tekniska barriären, i detta fall att växlingsvägen avslutas med en stoppsignal (i signal 138) på behörigt avstånd från tågvägen för tåg 2169, förverkligas genom ställverkets förreglingslogik. Barriären har"
+        },
+        {
+          "surface": "signal 138",
+          "char_start": 21154,
+          "char_end": 21164,
+          "heading": "3.2 Tekniska och regelbaserade barriärer",
+          "page": 18,
+          "evidence": "åg 2169, förverkligas genom ställverkets förreglingslogik. Barriären har haft förutsättningar att fungera i och med att signal 138 faktiskt visat signalbeskedet \"Stopp\", men brutits igenom, eftersom signalen inte föranledde utförande av den"
+        },
+        {
+          "surface": "138",
+          "char_start": 21161,
+          "char_end": 21164,
+          "heading": "3.2 Tekniska och regelbaserade barriärer",
+          "page": 18,
+          "evidence": ", förverkligas genom ställverkets förreglingslogik. Barriären har haft förutsättningar att fungera i och med att signal 138 faktiskt visat signalbeskedet \"Stopp\", men brutits igenom, eftersom signalen inte föranledde utförande av den"
+        },
+        {
+          "surface": "138",
+          "char_start": 21569,
+          "char_end": 21572,
+          "heading": "3.3 Föraren och signalen",
+          "page": 19,
+          "evidence": "pphörde därmed. Några ytterligare barriärer fanns inte i den specifika situationen. ## 3.3 Föraren och signalen Signal 138 är en växlingsdvärgsignal, dvs. en signal med fyra ljusöppningar och enbart vita sken. Signalen sitter placerad på c"
+        },
+        {
+          "surface": "138",
+          "char_start": 21896,
+          "char_end": 21899,
+          "heading": "3.3 Föraren och signalen",
+          "page": 19,
+          "evidence": "raren av växlingssättet inom en ganska liten vinkel i sitt synfält sett flera olika \"vita\" ljuspunkter när han nalkades 138. Det var mörkt och i stadsmiljö med många olika ljuskällor. Dessutom nalkades på samma spår, dvs. rakt framifr"
+        },
+        {
+          "surface": "138",
+          "char_start": 22634,
+          "char_end": 22637,
+          "heading": "3.3 Föraren och signalen",
+          "page": 19,
+          "evidence": "ndelsen visar att ingen drogpåverkan kan misstänkas. Ändå utlöstes inte det förväntade beteendet av stoppsignalen i 138. Den troligaste förklaringen är att signal 138 helt enkelt förbisågs, genom att den \"drunknade' i annan optisk"
+        },
+        {
+          "surface": "signal 138",
+          "char_start": 22674,
+          "char_end": 22684,
+          "heading": "3.3 Föraren och signalen",
+          "page": 19,
+          "evidence": "kan misstänkas. Ändå utlöstes inte det förväntade beteendet av stoppsignalen i 138. Den troligaste förklaringen är att signal 138 helt enkelt förbisågs, genom att den \"drunknade' i annan optisk stimuli som förelåg i synfältet (framför allt"
+        },
+        {
+          "surface": "138",
+          "char_start": 22681,
+          "char_end": 22684,
+          "heading": "3.3 Föraren och signalen",
+          "page": 19,
+          "evidence": "sstänkas. Ändå utlöstes inte det förväntade beteendet av stoppsignalen i 138. Den troligaste förklaringen är att signal 138 helt enkelt förbisågs, genom att den \"drunknade' i annan optisk stimuli som förelåg i synfältet (framför allt"
+        },
+        {
+          "surface": "signal 138",
+          "char_start": 23044,
+          "char_end": 23054,
+          "heading": "3.3 Föraren och signalen",
+          "page": 19,
+          "evidence": "srörelser och inga baliser monteras i spåret vid växlingsdvärgsignaler, bryts den tekniska barriären - \"Stopp\" i signal 138 - omedelbart igenom när den inte utlöser rätt beteende, dvs. inbromsning. ## 3.4 Bakgrund till rörelseformen"
+        },
+        {
+          "surface": "138",
+          "char_start": 23051,
+          "char_end": 23054,
+          "heading": "3.3 Föraren och signalen",
+          "page": 19,
+          "evidence": "er och inga baliser monteras i spåret vid växlingsdvärgsignaler, bryts den tekniska barriären - \"Stopp\" i signal 138 - omedelbart igenom när den inte utlöser rätt beteende, dvs. inbromsning. ## 3.4 Bakgrund till rörelseformen"
+        },
+        {
+          "surface": "signal 138",
+          "char_start": 24943,
+          "char_end": 24954,
+          "heading": "5. ORSAKER",
+          "page": 20,
+          "evidence": "RSAKER Den direkta orsaken till tillbudet var att växlingsrörelsen med fordonen från tåg 768 inte stannades vid signal 138 på grund av att signalen inte uppmärksammades; därvid kom växlingsrörelsen att föras in i tågvägen för ankomm"
+        },
+        {
+          "surface": "138",
+          "char_start": 24951,
+          "char_end": 24954,
+          "heading": "5. ORSAKER",
+          "page": 20,
+          "evidence": "en direkta orsaken till tillbudet var att växlingsrörelsen med fordonen från tåg 768 inte stannades vid signal 138 på grund av att signalen inte uppmärksammades; därvid kom växlingsrörelsen att föras in i tågvägen för ankomm"
+        },
+        {
+          "surface": "signal 138",
+          "char_start": 25106,
+          "char_end": 25116,
+          "heading": "5. ORSAKER",
+          "page": 20,
+          "evidence": "nte uppmärksammades; därvid kom växlingsrörelsen att föras in i tågvägen för ankommande tåg 2169. Orsaken till att signal 138 inte uppmärksammandes beror sannolikt på att annan optisk stimuli, framför allt strålkastarna på ankommande tåg 2169, f"
+        },
+        {
+          "surface": "138",
+          "char_start": 25113,
+          "char_end": 25116,
+          "heading": "5. ORSAKER",
+          "page": 20,
+          "evidence": "pmärksammades; därvid kom växlingsrörelsen att föras in i tågvägen för ankommande tåg 2169. Orsaken till att signal 138 inte uppmärksammandes beror sannolikt på att annan optisk stimuli, framför allt strålkastarna på ankommande tåg 2169, f"
+        }
+      ]
+    },
+    {
+      "name": "signal Vå 136",
+      "surfaces": [
+        "signal 136",
+        "Vå 136",
+        "signal Vå 136",
+        "136"
+      ],
+      "category": "signal",
+      "relation": "route_point",
+      "relation_detail": "departure signal of shunting movement",
+      "confidence": 1.0,
+      "mentions": [
+        {
+          "surface": "signal Vå 136",
+          "char_start": 3164,
+          "char_end": 3179,
+          "heading": "SUMMARY IN ENGLISH",
+          "page": 7,
+          "evidence": "but the route would be prepared, and set in increments as conflicting train routes were dissolved. The signal Vå 136 was then changed to show a clear signal for shunting. The shunting route was set only to the next shu"
+        },
+        {
+          "surface": "Vå 136",
+          "char_start": 3172,
+          "char_end": 3179,
+          "heading": "SUMMARY IN ENGLISH",
+          "page": 7,
+          "evidence": "he route would be prepared, and set in increments as conflicting train routes were dissolved. The signal Vå 136 was then changed to show a clear signal for shunting. The shunting route was set only to the next shu"
+        },
+        {
+          "surface": "136",
+          "char_start": 3176,
+          "char_end": 3179,
+          "heading": "SUMMARY IN ENGLISH",
+          "page": 7,
+          "evidence": "route would be prepared, and set in increments as conflicting train routes were dissolved. The signal Vå 136 was then changed to show a clear signal for shunting. The shunting route was set only to the next shu"
+        },
+        {
+          "surface": "Vå 136",
+          "char_start": 4669,
+          "char_end": 4675,
+          "heading": "SUMMARY IN ENGLISH",
+          "page": 8,
+          "evidence": "ents and not as \"proper trains\". In this case, the train route for 2169 needs protection from a shunting route set from Vå 136 to Vå 138. The object that gives protection is the shunting signal Vå 138, but the distance from the signal to a confli"
+        },
+        {
+          "surface": "136",
+          "char_start": 4672,
+          "char_end": 4675,
+          "heading": "SUMMARY IN ENGLISH",
+          "page": 8,
+          "evidence": "s and not as \"proper trains\". In this case, the train route for 2169 needs protection from a shunting route set from Vå 136 to Vå 138. The object that gives protection is the shunting signal Vå 138, but the distance from the signal to a confli"
+        },
+        {
+          "surface": "signal 136",
+          "char_start": 7229,
+          "char_end": 7240,
+          "heading": "1.1 Händelseförloppet 1",
+          "page": 9,
+          "evidence": "ällning. Tåget stod då vid signal 186 på spår 1A. Fjärrtågklareraren ställde en växlingsväg från signal 186 till signal 136, där växlingsrörelsen skulle vara tvungen att invänta ett ankommande tåg. När föraren befann sig vid sig"
+        },
+        {
+          "surface": "136",
+          "char_start": 7237,
+          "char_end": 7240,
+          "heading": "1.1 Händelseförloppet 1",
+          "page": 9,
+          "evidence": "Tåget stod då vid signal 186 på spår 1A. Fjärrtågklareraren ställde en växlingsväg från signal 186 till signal 136, där växlingsrörelsen skulle vara tvungen att invänta ett ankommande tåg. När föraren befann sig vid sig"
+        },
+        {
+          "surface": "signal 136",
+          "char_start": 7357,
+          "char_end": 7368,
+          "heading": "1.1 Händelseförloppet 1",
+          "page": 9,
+          "evidence": "136, där växlingsrörelsen skulle vara tvungen att invänta ett ankommande tåg. När föraren befann sig vid signal 136, och det ankommande tåget hade passerat, kontaktade föraren fjärrtågklareraren på nytt och förhörde sig om växling"
+        },
+        {
+          "surface": "136",
+          "char_start": 7365,
+          "char_end": 7368,
+          "heading": "1.1 Händelseförloppet 1",
+          "page": 9,
+          "evidence": "r växlingsrörelsen skulle vara tvungen att invänta ett ankommande tåg. När föraren befann sig vid signal 136, och det ankommande tåget hade passerat, kontaktade föraren fjärrtågklareraren på nytt och förhörde sig om växling"
+        },
+        {
+          "surface": "signal 136",
+          "char_start": 7647,
+          "char_end": 7658,
+          "heading": "1.1 Händelseförloppet 1",
+          "page": 9,
+          "evidence": "att ytterligare ett tåg (2169) skulle passera. Därefter magasinerade fjärrtågklareraren en växlingsväg från signal 136 till signal 254. På grund av den redan lagda tågvägen för tåg 2169 låste växlingsvägen endast 136 - 138 och 166"
+        },
+        {
+          "surface": "136",
+          "char_start": 7655,
+          "char_end": 7658,
+          "heading": "1.1 Händelseförloppet 1",
+          "page": 9,
+          "evidence": "terligare ett tåg (2169) skulle passera. Därefter magasinerade fjärrtågklareraren en växlingsväg från signal 136 till signal 254. På grund av den redan lagda tågvägen för tåg 2169 låste växlingsvägen endast 136 - 138 och 166"
+        },
+        {
+          "surface": "136",
+          "char_start": 7760,
+          "char_end": 7763,
+          "heading": "1.1 Händelseförloppet 1",
+          "page": 9,
+          "evidence": "från signal 136 till signal 254. På grund av den redan lagda tågvägen för tåg 2169 låste växlingsvägen endast 136 - 138 och 166 - 254. Sträckan 138 - 166 var nämligen blockerad av den befintliga tågvägen, vilket innebar att \"rör"
+        },
+        {
+          "surface": "signal 136",
+          "char_start": 8106,
+          "char_end": 8116,
+          "heading": "1.1 Händelseförloppet 1",
+          "page": 9,
+          "evidence": "tågvägen låsts upp. Signal 138 är en växlingsdvärgsignal. Kort efter samtalet fick föraren besked \"rörelse tillåten\" i signal 136 och startade sin växling. Växlingsrörelsen passerade även signal 138, som dock visade 'Stopp', utan att föraren noterad"
+        },
+        {
+          "surface": "136",
+          "char_start": 8113,
+          "char_end": 8116,
+          "heading": "1.1 Händelseförloppet 1",
+          "page": 9,
+          "evidence": "n låsts upp. Signal 138 är en växlingsdvärgsignal. Kort efter samtalet fick föraren besked \"rörelse tillåten\" i signal 136 och startade sin växling. Växlingsrörelsen passerade även signal 138, som dock visade 'Stopp', utan att föraren noterad"
+        },
+        {
+          "surface": "Vå 136",
+          "char_start": 12780,
+          "char_end": 12787,
+          "heading": "2.2.1 Signal- och trafikledningssystem",
+          "page": 12,
+          "evidence": "lingsvägen för växlingen från tåg 768 kommer att låsas och att signalbeskedet \"rörelse tillåten\" visas i Vå 136, men växlingsvägens slutpunkt blir Vå 138, eftersom den signalen utgör skydd för den redan befintliga tåg"
+        },
+        {
+          "surface": "136",
+          "char_start": 12784,
+          "char_end": 12787,
+          "heading": "2.2.1 Signal- och trafikledningssystem",
+          "page": 12,
+          "evidence": "svägen för växlingen från tåg 768 kommer att låsas och att signalbeskedet \"rörelse tillåten\" visas i Vå 136, men växlingsvägens slutpunkt blir Vå 138, eftersom den signalen utgör skydd för den redan befintliga tåg"
+        }
+      ]
+    },
+    {
+      "name": "signal 186",
+      "surfaces": [
+        "signal 186",
+        "186"
+      ],
+      "category": "signal",
+      "relation": "route_point",
+      "relation_detail": "starting signal on track 1A",
+      "confidence": 0.95,
+      "mentions": [
+        {
+          "surface": "signal 186",
+          "char_start": 7136,
+          "char_end": 7146,
+          "heading": "1.1 Händelseförloppet 1",
+          "page": 9,
+          "evidence": "n avslutats begärde föraren att få utföra växling från spår 1A till Västerås västra för uppställning. Tåget stod då vid signal 186 på spår 1A. Fjärrtågklareraren ställde en växlingsväg från signal 186 till signal 136, där växlingsrörelsen"
+        },
+        {
+          "surface": "186",
+          "char_start": 7143,
+          "char_end": 7146,
+          "heading": "1.1 Händelseförloppet 1",
+          "page": 9,
+          "evidence": "tats begärde föraren att få utföra växling från spår 1A till Västerås västra för uppställning. Tåget stod då vid signal 186 på spår 1A. Fjärrtågklareraren ställde en växlingsväg från signal 186 till signal 136, där växlingsrörelsen"
+        },
+        {
+          "surface": "signal 186",
+          "char_start": 7210,
+          "char_end": 7221,
+          "heading": "1.1 Händelseförloppet 1",
+          "page": 9,
+          "evidence": "ås västra för uppställning. Tåget stod då vid signal 186 på spår 1A. Fjärrtågklareraren ställde en växlingsväg från signal 186 till signal 136, där växlingsrörelsen skulle vara tvungen att invänta ett ankommande tåg. När föraren be"
+        },
+        {
+          "surface": "186",
+          "char_start": 7218,
+          "char_end": 7221,
+          "heading": "1.1 Händelseförloppet 1",
+          "page": 9,
+          "evidence": "a för uppställning. Tåget stod då vid signal 186 på spår 1A. Fjärrtågklareraren ställde en växlingsväg från signal 186 till signal 136, där växlingsrörelsen skulle vara tvungen att invänta ett ankommande tåg. När föraren be"
+        }
+      ]
+    },
+    {
+      "name": "signal 254",
+      "surfaces": [
+        "signal 254",
+        "254"
+      ],
+      "category": "signal",
+      "relation": "route_point",
+      "relation_detail": "endpoint of stored shunting route",
+      "confidence": 0.95,
+      "mentions": [
+        {
+          "surface": "signal 254",
+          "char_start": 7666,
+          "char_end": 7677,
+          "heading": "1.1 Händelseförloppet 1",
+          "page": 9,
+          "evidence": "ett tåg (2169) skulle passera. Därefter magasinerade fjärrtågklareraren en växlingsväg från signal 136 till signal 254. På grund av den redan lagda tågvägen för tåg 2169 låste växlingsvägen endast 136 - 138 och 166 - 254. Sträckan 138"
+        },
+        {
+          "surface": "254",
+          "char_start": 7674,
+          "char_end": 7677,
+          "heading": "1.1 Händelseförloppet 1",
+          "page": 9,
+          "evidence": "(2169) skulle passera. Därefter magasinerade fjärrtågklareraren en växlingsväg från signal 136 till signal 254. På grund av den redan lagda tågvägen för tåg 2169 låste växlingsvägen endast 136 - 138 och 166 - 254. Sträckan 138"
+        },
+        {
+          "surface": "254",
+          "char_start": 7780,
+          "char_end": 7783,
+          "heading": "1.1 Händelseförloppet 1",
+          "page": 9,
+          "evidence": "till signal 254. På grund av den redan lagda tågvägen för tåg 2169 låste växlingsvägen endast 136 - 138 och 166 - 254. Sträckan 138 - 166 var nämligen blockerad av den befintliga tågvägen, vilket innebar att \"rörelse tillåten\" sen"
+        },
+        {
+          "surface": "signal 254",
+          "char_start": 13236,
+          "char_end": 13246,
+          "heading": "2.2.1 Signal- och trafikledningssystem",
+          "page": 12,
+          "evidence": "3; växlingsvägen för växlingen från tåg 768 fortsätter från signal Vå 166 och vidare mot lokstallet (ett gult band mot signal 254, som ej syns på figurerna). Vå 166 visar \"rörelse tillåten\". Figur 2. Växlingsdvärgsignal Vå 138. Signalbilden \"Stopp\""
+        },
+        {
+          "surface": "254",
+          "char_start": 13243,
+          "char_end": 13246,
+          "heading": "2.2.1 Signal- och trafikledningssystem",
+          "page": 12,
+          "evidence": "lingsvägen för växlingen från tåg 768 fortsätter från signal Vå 166 och vidare mot lokstallet (ett gult band mot signal 254, som ej syns på figurerna). Vå 166 visar \"rörelse tillåten\". Figur 2. Växlingsdvärgsignal Vå 138. Signalbilden \"Stopp\""
+        }
+      ]
+    },
+    {
+      "name": "signal Vå 166",
+      "surfaces": [
+        "signal 166",
+        "Vå 166",
+        "signal Vå 166",
+        "166"
+      ],
+      "category": "signal",
+      "relation": "route_point",
+      "relation_detail": "signal along shunting route",
+      "confidence": 0.95,
+      "mentions": [
+        {
+          "surface": "166",
+          "char_start": 7774,
+          "char_end": 7777,
+          "heading": "1.1 Händelseförloppet 1",
+          "page": 9,
+          "evidence": "136 till signal 254. På grund av den redan lagda tågvägen för tåg 2169 låste växlingsvägen endast 136 - 138 och 166 - 254. Sträckan 138 - 166 var nämligen blockerad av den befintliga tågvägen, vilket innebar att \"rörelse tillåten"
+        },
+        {
+          "surface": "166",
+          "char_start": 7800,
+          "char_end": 7803,
+          "heading": "1.1 Händelseförloppet 1",
+          "page": 9,
+          "evidence": "På grund av den redan lagda tågvägen för tåg 2169 låste växlingsvägen endast 136 - 138 och 166 - 254. Sträckan 138 - 166 var nämligen blockerad av den befintliga tågvägen, vilket innebar att \"rörelse tillåten\" senare skulle ges i"
+        },
+        {
+          "surface": "signal 166",
+          "char_start": 8397,
+          "char_end": 8407,
+          "heading": "1.1 Händelseförloppet 1",
+          "page": 9,
+          "evidence": "138, såg han lysena på ett mötande tåg borta vid nästa huvudsignal och även signalbeskedet \"rörelse tillåten\" i signal 166 en bit bort. Han trodde först att tåget var stillastående och blev lite förvånad över att han som växling fått g"
+        },
+        {
+          "surface": "166",
+          "char_start": 8404,
+          "char_end": 8407,
+          "heading": "1.1 Händelseförloppet 1",
+          "page": 9,
+          "evidence": "g han lysena på ett mötande tåg borta vid nästa huvudsignal och även signalbeskedet \"rörelse tillåten\" i signal 166 en bit bort. Han trodde först att tåget var stillastående och blev lite förvånad över att han som växling fått g"
+        },
+        {
+          "surface": "signal Vå 166",
+          "char_start": 13177,
+          "char_end": 13190,
+          "heading": "2.2.1 Signal- och trafikledningssystem",
+          "page": 12,
+          "evidence": "ingsväg låsas över den \"bortre\" delen också. Se figur 3; växlingsvägen för växlingen från tåg 768 fortsätter från signal Vå 166 och vidare mot lokstallet (ett gult band mot signal 254, som ej syns på figurerna). Vå 166 visar \"rörelse tillåten\". Fi"
+        },
+        {
+          "surface": "Vå 166",
+          "char_start": 13184,
+          "char_end": 13190,
+          "heading": "2.2.1 Signal- och trafikledningssystem",
+          "page": 12,
+          "evidence": "låsas över den \"bortre\" delen också. Se figur 3; växlingsvägen för växlingen från tåg 768 fortsätter från signal Vå 166 och vidare mot lokstallet (ett gult band mot signal 254, som ej syns på figurerna). Vå 166 visar \"rörelse tillåten\". Fi"
+        },
+        {
+          "surface": "166",
+          "char_start": 13187,
+          "char_end": 13190,
+          "heading": "2.2.1 Signal- och trafikledningssystem",
+          "page": 12,
+          "evidence": "åsas över den \"bortre\" delen också. Se figur 3; växlingsvägen för växlingen från tåg 768 fortsätter från signal Vå 166 och vidare mot lokstallet (ett gult band mot signal 254, som ej syns på figurerna). Vå 166 visar \"rörelse tillåten\". Fi"
+        },
+        {
+          "surface": "Vå 166",
+          "char_start": 13275,
+          "char_end": 13281,
+          "heading": "2.2.1 Signal- och trafikledningssystem",
+          "page": 12,
+          "evidence": "g 768 fortsätter från signal Vå 166 och vidare mot lokstallet (ett gult band mot signal 254, som ej syns på figurerna). Vå 166 visar \"rörelse tillåten\". Figur 2. Växlingsdvärgsignal Vå 138. Signalbilden \"Stopp\" visas. Omedelbart efter signal 1"
+        },
+        {
+          "surface": "166",
+          "char_start": 13278,
+          "char_end": 13281,
+          "heading": "2.2.1 Signal- och trafikledningssystem",
+          "page": 12,
+          "evidence": "68 fortsätter från signal Vå 166 och vidare mot lokstallet (ett gult band mot signal 254, som ej syns på figurerna). Vå 166 visar \"rörelse tillåten\". Figur 2. Växlingsdvärgsignal Vå 138. Signalbilden \"Stopp\" visas. Omedelbart efter signal 1"
+        }
+      ]
+    },
+    {
+      "name": "signal Vå 123",
+      "surfaces": [
+        "signal Vå 123",
+        "Vå 123",
+        "signal 123"
+      ],
+      "category": "signal",
+      "relation": "route_point",
+      "relation_detail": "signal passed by train 2169",
+      "confidence": 1.0,
+      "mentions": [
+        {
+          "surface": "signal Vå 123",
+          "char_start": 4146,
+          "char_end": 4161,
+          "heading": "SUMMARY IN ENGLISH",
+          "page": 7,
+          "evidence": "2169 were no longer fulfilled, as a track circuit within the route or its protective zones became occupied, and signal Vå 123 should have changed aspect from \"Clear\" to \"Stop\" (Danger). However, as 2169 had already passed that signal"
+        },
+        {
+          "surface": "Vå 123",
+          "char_start": 4154,
+          "char_end": 4161,
+          "heading": "SUMMARY IN ENGLISH",
+          "page": 7,
+          "evidence": "re no longer fulfilled, as a track circuit within the route or its protective zones became occupied, and signal Vå 123 should have changed aspect from \"Clear\" to \"Stop\" (Danger). However, as 2169 had already passed that signal"
+        },
+        {
+          "surface": "signal 123",
+          "char_start": 16356,
+          "char_end": 16366,
+          "heading": "2.2.4 Rullande materiel",
+          "page": 16,
+          "evidence": "astare och två nedre strålkastare nära fordonens ytterkanter. Tåg 2169 färdades på en låst tågväg och med körbesked i signal 123 mot spår 5 (signal 163). ATC-registreringen har inte granskats. Växlingsrörelsen från tåg 768 har inte haft ATC-övervak"
+        }
+      ]
+    },
+    {
+      "name": "signal 125",
+      "surfaces": [
+        "signal 125",
+        "125"
+      ],
+      "category": "signal",
+      "relation": "route_point",
+      "relation_detail": "signal approached by train 2169",
+      "confidence": 0.95,
+      "mentions": [
+        {
+          "surface": "125",
+          "char_start": 14339,
+          "char_end": 14342,
+          "heading": "Ställverkslogg",
+          "page": 13,
+          "evidence": "sig i det ögonblicket på spår N, riktade mot varandra, se fig. 3 och 4. Avståndet mellan signalerna 138 och 125 är enligt ritning (TS 1050-001) ca 250 m. Fjärrställverkets spårplan, som delvis visas på figurerna, har Västerås V ti"
+        },
+        {
+          "surface": "125",
+          "char_start": 15224,
+          "char_end": 15227,
+          "heading": "Ställverkslogg",
+          "page": 14,
+          "evidence": "s logg vid 1h06'00''. Det går inte att avgöra vilken rörelse som först kom in på spårledning S 766 (spår N, mellan 125 och 138), eftersom indikeringssystemet presenterar den låsta tågvägen, när en sådan finns. Denna \"rödfärgas\" oavset"
+        }
+      ]
+    },
+    {
+      "name": "signal 163",
+      "surfaces": [
+        "signal 163"
+      ],
+      "category": "signal",
+      "relation": "route_point",
+      "relation_detail": "destination signal of train 2169",
+      "confidence": 0.95,
+      "mentions": [
+        {
+          "surface": "signal 163",
+          "char_start": 16379,
+          "char_end": 16389,
+          "heading": "2.2.4 Rullande materiel",
+          "page": 16,
+          "evidence": "strålkastare nära fordonens ytterkanter. Tåg 2169 färdades på en låst tågväg och med körbesked i signal 123 mot spår 5 (signal 163). ATC-registreringen har inte granskats. Växlingsrörelsen från tåg 768 har inte haft ATC-övervakning avseende signalbi"
+        }
+      ]
+    },
+    {
+      "name": "växel 438",
+      "surfaces": [
+        "växel 438",
+        "switch 438",
+        "438"
+      ],
+      "category": "switch",
+      "relation": "site",
+      "relation_detail": "switch traversed by shunting movement",
+      "confidence": 1.0,
+      "mentions": [
+        {
+          "surface": "switch 438",
+          "char_start": 3495,
+          "char_end": 3505,
+          "heading": "SUMMARY IN ENGLISH",
+          "page": 7,
+          "evidence": "p at this signal (Vå 138), but proceeded. The shunting movement was then led to the left by the facing points in switch 438, towards switch 439 in the track that was used for the oncoming train 2169, an X12 EMU. The shunting movement proceeded"
+        },
+        {
+          "surface": "438",
+          "char_start": 3502,
+          "char_end": 3505,
+          "heading": "SUMMARY IN ENGLISH",
+          "page": 7,
+          "evidence": "this signal (Vå 138), but proceeded. The shunting movement was then led to the left by the facing points in switch 438, towards switch 439 in the track that was used for the oncoming train 2169, an X12 EMU. The shunting movement proceeded"
+        },
+        {
+          "surface": "växel 438",
+          "char_start": 13413,
+          "char_end": 13423,
+          "heading": "2.2.1 Signal- och trafikledningssystem",
+          "page": 12,
+          "evidence": "lse tillåten\". Figur 2. Växlingsdvärgsignal Vå 138. Signalbilden \"Stopp\" visas. Omedelbart efter signal 138 ligger växel 438. Avståndet från signal 138 till hinderfria punkten för det spåret är ca 70 m. Intervjuad personal från SJ AB har upp"
+        },
+        {
+          "surface": "438",
+          "char_start": 13420,
+          "char_end": 13423,
+          "heading": "2.2.1 Signal- och trafikledningssystem",
+          "page": 12,
+          "evidence": "låten\". Figur 2. Växlingsdvärgsignal Vå 138. Signalbilden \"Stopp\" visas. Omedelbart efter signal 138 ligger växel 438. Avståndet från signal 138 till hinderfria punkten för det spåret är ca 70 m. Intervjuad personal från SJ AB har upp"
+        }
+      ]
+    },
+    {
+      "name": "växel 439",
+      "surfaces": [
+        "växel 439",
+        "switch 439",
+        "439"
+      ],
+      "category": "switch",
+      "relation": "site",
+      "relation_detail": "switch trailed through by shunting movement",
+      "confidence": 1.0,
+      "mentions": [
+        {
+          "surface": "switch 439",
+          "char_start": 3515,
+          "char_end": 3525,
+          "heading": "SUMMARY IN ENGLISH",
+          "page": 7,
+          "evidence": "(Vå 138), but proceeded. The shunting movement was then led to the left by the facing points in switch 438, towards switch 439 in the track that was used for the oncoming train 2169, an X12 EMU. The shunting movement proceeded to force switch 439"
+        },
+        {
+          "surface": "439",
+          "char_start": 3522,
+          "char_end": 3525,
+          "heading": "SUMMARY IN ENGLISH",
+          "page": 7,
+          "evidence": "38), but proceeded. The shunting movement was then led to the left by the facing points in switch 438, towards switch 439 in the track that was used for the oncoming train 2169, an X12 EMU. The shunting movement proceeded to force switch 439"
+        },
+        {
+          "surface": "switch 439",
+          "char_start": 3635,
+          "char_end": 3645,
+          "heading": "SUMMARY IN ENGLISH",
+          "page": 7,
+          "evidence": "switch 439 in the track that was used for the oncoming train 2169, an X12 EMU. The shunting movement proceeded to force switch 439 open and continued heads-on with the approaching train 2169. At that point, both the drivers noted the"
+        },
+        {
+          "surface": "439",
+          "char_start": 3642,
+          "char_end": 3645,
+          "heading": "SUMMARY IN ENGLISH",
+          "page": 7,
+          "evidence": "439 in the track that was used for the oncoming train 2169, an X12 EMU. The shunting movement proceeded to force switch 439 open and continued heads-on with the approaching train 2169. At that point, both the drivers noted the"
+        },
+        {
+          "surface": "växel 439",
+          "char_start": 15711,
+          "char_end": 15720,
+          "heading": "Ställverkslogg",
+          "page": 14,
+          "evidence": "växlingssättet har passerat signal 138. Figur 5. Ögonblicksbild från fjärrställverkets logg vid 1h06'05''. Därefter har växel 439 körts upp och indikeringen visar att den inte är i kontroll i något läge, se fig. 6. Figur 6. Ögonblicksbild från fjärr"
+        },
+        {
+          "surface": "439",
+          "char_start": 15717,
+          "char_end": 15720,
+          "heading": "Ställverkslogg",
+          "page": 14,
+          "evidence": "gssättet har passerat signal 138. Figur 5. Ögonblicksbild från fjärrställverkets logg vid 1h06'05''. Därefter har växel 439 körts upp och indikeringen visar att den inte är i kontroll i något läge, se fig. 6. Figur 6. Ögonblicksbild från fjärr"
+        },
+        {
+          "surface": "växel 439",
+          "char_start": 15917,
+          "char_end": 15926,
+          "heading": "Ställverkslogg",
+          "page": 15,
+          "evidence": "fig. 6. Figur 6. Ögonblicksbild från fjärrställverkets logg vid 1h06'07''. Föraren av växlingssättet noterade inte att växel 439 kördes upp. ## 2.2.4 Rullande materiel De inblandade fordonen var elektriska motorvagnssätt av litt X40 (växli"
+        },
+        {
+          "surface": "439",
+          "char_start": 15923,
+          "char_end": 15926,
+          "heading": "Ställverkslogg",
+          "page": 15,
+          "evidence": "6. Figur 6. Ögonblicksbild från fjärrställverkets logg vid 1h06'07''. Föraren av växlingssättet noterade inte att växel 439 kördes upp. ## 2.2.4 Rullande materiel De inblandade fordonen var elektriska motorvagnssätt av litt X40 (växli"
+        }
+      ]
+    }
+  ]
+}

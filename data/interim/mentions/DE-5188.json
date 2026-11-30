@@ -1,0 +1,788 @@
+{
+  "doc_id": "DE-5188",
+  "model_version": "gemini-3.7-flash",
+  "entities": [
+    {
+      "name": "4760",
+      "surfaces": [
+        "4760",
+        "Hauptbahn von Aalen nach Ulm",
+        "von Aalen nach Ulm"
+      ],
+      "category": "line",
+      "relation": "site",
+      "relation_detail": "accident line",
+      "confidence": 1.0,
+      "mentions": [
+        {
+          "surface": "4760",
+          "char_start": 244,
+          "char_end": 248,
+          "heading": "Gefährliches Ereignis im Eisenbahnbetrieb",
+          "page": 1,
+          "evidence": "r. Benachbarte Betriebsstellen:, Bahnübergangsunfall = Oberkochen - Königsbronn. Streckennummer:, Bahnübergangsunfall = 4760. Kilometer:, Bahnübergangsunfall = 11,2 Bahnübergangsunfall, 21.10.2016, Oberkochen - Königsbronn Veröffentlicht durch:"
+        },
+        {
+          "surface": "von Aalen nach Ulm",
+          "char_start": 7215,
+          "char_end": 7233,
+          "heading": "2.1 Kurzbeschreibung des Ereignisses",
+          "page": 9,
+          "evidence": "reignis abzuwehren. ## 2.1 Kurzbeschreibung des Ereignisses Am 21.10.2016 gegen 09:16 Uhr prallte IRE 3225 auf dem Weg von Aalen nach Ulm Hbf auf dem Bahnübergang (BÜ) km 11,2 mit einem Lastkra Ō wagen (Lkw) zusammen. ## 2.3 Ursachen Ursächlich für das Ere"
+        },
+        {
+          "surface": "Hauptbahn von Aalen nach Ulm",
+          "char_start": 7811,
+          "char_end": 7839,
+          "heading": "3.1 Lage und Beschreibung des Ereignisortes",
+          "page": 10,
+          "evidence": "ich auf der von dem Eisenbahninfrastrukturunternehmen (EIU) DB Netz AG betriebenen eingleisigen, nicht elektrifizierten Hauptbahn von Aalen nach Ulm ca. in km 11,2. Die Strecke wurde laut dem Verzeichnis der örtlich zulässigen Geschwindigkeiten unter der Nummer 4760 g"
+        },
+        {
+          "surface": "von Aalen nach Ulm",
+          "char_start": 7821,
+          "char_end": 7839,
+          "heading": "3.1 Lage und Beschreibung des Ereignisortes",
+          "page": 10,
+          "evidence": "r von dem Eisenbahninfrastrukturunternehmen (EIU) DB Netz AG betriebenen eingleisigen, nicht elektrifizierten Hauptbahn von Aalen nach Ulm ca. in km 11,2. Die Strecke wurde laut dem Verzeichnis der örtlich zulässigen Geschwindigkeiten unter der Nummer 4760 g"
+        },
+        {
+          "surface": "4760",
+          "char_start": 7953,
+          "char_end": 7957,
+          "heading": "3.1 Lage und Beschreibung des Ereignisortes",
+          "page": 10,
+          "evidence": "ch Ulm ca. in km 11,2. Die Strecke wurde laut dem Verzeichnis der örtlich zulässigen Geschwindigkeiten unter der Nummer 4760 geführt. Im Bereich der Ereignisstelle betrug die maximal zulässige Streckenhöchstgeschwindigkeit 130 km/h bei einem Br"
+        },
+        {
+          "surface": "von Aalen nach Ulm",
+          "char_start": 11197,
+          "char_end": 11215,
+          "heading": "4.1.1 Stellungnahme des Tf",
+          "page": 15,
+          "evidence": "Der Tf gab in seiner Stellungnahme gegenüber seinem Arbeitgeber an, dass er um 09:07 Uhr fahrplanmäßig auf dem Rückweg von Aalen nach Ulm gewesen sei. Kurz bevor er Oberkochen erreicht habe, sei er vom Fahrdienstleiter (Fdl) Heidenheim über Zugfunk angerufe"
+        },
+        {
+          "surface": "von Aalen nach Ulm",
+          "char_start": 12917,
+          "char_end": 12935,
+          "heading": "4.1.3 Stellungnahme des Zugbegleiters",
+          "page": 16,
+          "evidence": "w gesehen und den Fdl hierüber informiert. ## 4.1.3 Stellungnahme des Zugbegleiters Am 21.10.2016 habe er den IRE 3225 von Aalen nach Ulm begleitet. Der Zug sei planmäßig in Aalen abgefahren, habe in Oberkochen gehalten und sei dann weiter in Richtung Heide"
+        }
+      ]
+    },
+    {
+      "name": "km 11,2",
+      "surfaces": [
+        "Bahnübergang (BÜ) km 11,2",
+        "BÜ km 11,2",
+        "BÜ in km 11,2",
+        "BÜ 11,2",
+        "km 11,2"
+      ],
+      "category": "level crossing",
+      "relation": "site",
+      "relation_detail": "struck level crossing",
+      "confidence": 1.0,
+      "mentions": [
+        {
+          "surface": "Bahnübergang (BÜ) km 11,2",
+          "char_start": 7246,
+          "char_end": 7271,
+          "heading": "2.1 Kurzbeschreibung des Ereignisses",
+          "page": 9,
+          "evidence": "zbeschreibung des Ereignisses Am 21.10.2016 gegen 09:16 Uhr prallte IRE 3225 auf dem Weg von Aalen nach Ulm Hbf auf dem Bahnübergang (BÜ) km 11,2 mit einem Lastkra Ō wagen (Lkw) zusammen. ## 2.3 Ursachen Ursächlich für das Ereignis war das Fehlverhalten des Straße"
+        },
+        {
+          "surface": "km 11,2",
+          "char_start": 7264,
+          "char_end": 7271,
+          "heading": "2.1 Kurzbeschreibung des Ereignisses",
+          "page": 9,
+          "evidence": "Ereignisses Am 21.10.2016 gegen 09:16 Uhr prallte IRE 3225 auf dem Weg von Aalen nach Ulm Hbf auf dem Bahnübergang (BÜ) km 11,2 mit einem Lastkra Ō wagen (Lkw) zusammen. ## 2.3 Ursachen Ursächlich für das Ereignis war das Fehlverhalten des Straße"
+        },
+        {
+          "surface": "km 11,2",
+          "char_start": 7847,
+          "char_end": 7854,
+          "heading": "3.1 Lage und Beschreibung des Ereignisortes",
+          "page": 10,
+          "evidence": "rukturunternehmen (EIU) DB Netz AG betriebenen eingleisigen, nicht elektrifizierten Hauptbahn von Aalen nach Ulm ca. in km 11,2. Die Strecke wurde laut dem Verzeichnis der örtlich zulässigen Geschwindigkeiten unter der Nummer 4760 geführt. Im Bere"
+        },
+        {
+          "surface": "BÜ km 11,2",
+          "char_start": 13635,
+          "char_end": 13645,
+          "heading": "4.3 Untersuchung der bautechnischen Infrastruktur",
+          "page": 18,
+          "evidence": "hluss habe er die Reisenden in den hinteren Zugteil geleitet. ## 4.3 Untersuchung der bautechnischen Infrastruktur Der BÜ km 11,2 war gemäß § 11 Abs. 6 Nr. 2 Eisenbahn-Bauund Betriebsordnung (EBO) technisch mit Lichtzeichen und Halbschranken gesiche"
+        },
+        {
+          "surface": "km 11,2",
+          "char_start": 13638,
+          "char_end": 13645,
+          "heading": "4.3 Untersuchung der bautechnischen Infrastruktur",
+          "page": 18,
+          "evidence": "ss habe er die Reisenden in den hinteren Zugteil geleitet. ## 4.3 Untersuchung der bautechnischen Infrastruktur Der BÜ km 11,2 war gemäß § 11 Abs. 6 Nr. 2 Eisenbahn-Bauund Betriebsordnung (EBO) technisch mit Lichtzeichen und Halbschranken gesiche"
+        },
+        {
+          "surface": "BÜ in km 11,2",
+          "char_start": 15293,
+          "char_end": 15306,
+          "heading": "4.3.1 Beschreibung des BÜ und des Straßenverlaufes",
+          "page": 19,
+          "evidence": "hr freigegeben. Nach dem Ergebnis der zuletzt durchgeführten Verkehrszählung, herrschte gemäß § 11 Abs. 13 Nr. 1 EBO am BÜ in km 11,2 schwacher Verkehr. Die Ankündigung des BÜ erfolgte für Straßenverkehrsteilnehmer an den zuführenden Straßen und Wegen j"
+        },
+        {
+          "surface": "km 11,2",
+          "char_start": 15299,
+          "char_end": 15306,
+          "heading": "4.3.1 Beschreibung des BÜ und des Straßenverlaufes",
+          "page": 19,
+          "evidence": "igegeben. Nach dem Ergebnis der zuletzt durchgeführten Verkehrszählung, herrschte gemäß § 11 Abs. 13 Nr. 1 EBO am BÜ in km 11,2 schwacher Verkehr. Die Ankündigung des BÜ erfolgte für Straßenverkehrsteilnehmer an den zuführenden Straßen und Wegen j"
+        },
+        {
+          "surface": "BÜ in km 11,2",
+          "char_start": 17315,
+          "char_end": 17328,
+          "heading": "4.4 Untersuchung der Leit -und Sicherungstechnik",
+          "page": 23,
+          "evidence": "Streckenabschni Ʃ zwischen Oberkochen und Königsbronn wurde vom ESTW Heidenheim ferngesteuert. Die Sicherungsanlage des BÜ in km 11,2 auf dieser Strecke war in der Bauform SIMIS LC-LzH-Fü ausgeführt. Es handelte sich um eine fernüberwachte BÜSA welche i"
+        },
+        {
+          "surface": "km 11,2",
+          "char_start": 17321,
+          "char_end": 17328,
+          "heading": "4.4 Untersuchung der Leit -und Sicherungstechnik",
+          "page": 23,
+          "evidence": "enabschni Ʃ zwischen Oberkochen und Königsbronn wurde vom ESTW Heidenheim ferngesteuert. Die Sicherungsanlage des BÜ in km 11,2 auf dieser Strecke war in der Bauform SIMIS LC-LzH-Fü ausgeführt. Es handelte sich um eine fernüberwachte BÜSA welche i"
+        },
+        {
+          "surface": "BÜ in km 11,2",
+          "char_start": 21715,
+          "char_end": 21728,
+          "heading": "4.6 Untersuchung der betrieblichen Abläufe des EVU",
+          "page": 26,
+          "evidence": "folgte über den Standort des Zuges nach dem Ereignis ca. in km 11,48, die zeitliche Normierung anhand der Befahrung des BÜ in km 11,2. Im betrachteten Zeitraum wurden die im Fahrplan vorgeschriebenen Höchstgeschwindigkeiten für den IRE 3225 nicht übersc"
+        },
+        {
+          "surface": "km 11,2",
+          "char_start": 21721,
+          "char_end": 21728,
+          "heading": "4.6 Untersuchung der betrieblichen Abläufe des EVU",
+          "page": 26,
+          "evidence": "über den Standort des Zuges nach dem Ereignis ca. in km 11,48, die zeitliche Normierung anhand der Befahrung des BÜ in km 11,2. Im betrachteten Zeitraum wurden die im Fahrplan vorgeschriebenen Höchstgeschwindigkeiten für den IRE 3225 nicht übersc"
+        },
+        {
+          "surface": "BÜ 11,2",
+          "char_start": 23610,
+          "char_end": 23617,
+          "heading": "5.1 Ereignisrekonstruktion",
+          "page": 30,
+          "evidence": "Verkehrshalt in Oberkochen in Richtung Königsbronn ab. Der Tf beschleunigte den Zug und befuhr den Einschaltkontakt des BÜ 11,2. Zeitgleich war ein Lkw mit Entladearbeiten für die Kabelbaustelle im Bereich des BÜ im Einsatz. Zur restlosen Entladun"
+        },
+        {
+          "surface": "BÜ 11,2",
+          "char_start": 24758,
+          "char_end": 24765,
+          "heading": "5.1 Ereignisrekonstruktion",
+          "page": 30,
+          "evidence": "stand. Durch die unfallbedingten Beschädigungen der BÜSA wurde um 09:16 Uhr im ESTW Heidenheim eine Störmeldung für den BÜ 11,2 angezeigt. Der zuständige Fdl 1 setzte unmi Ʃ elbar darauf einen Notruf über GSM-R ab, der den Tf nicht mehr erreichte."
+        }
+      ]
+    },
+    {
+      "name": "km 11,2",
+      "surfaces": [
+        "11,2",
+        "km 11,2"
+      ],
+      "category": "kilometre post",
+      "relation": "site",
+      "relation_detail": "accident site",
+      "confidence": 1.0,
+      "mentions": [
+        {
+          "surface": "11,2",
+          "char_start": 284,
+          "char_end": 288,
+          "heading": "Gefährliches Ereignis im Eisenbahnbetrieb",
+          "page": 1,
+          "evidence": "rgangsunfall = Oberkochen - Königsbronn. Streckennummer:, Bahnübergangsunfall = 4760. Kilometer:, Bahnübergangsunfall = 11,2 Bahnübergangsunfall, 21.10.2016, Oberkochen - Königsbronn Veröffentlicht durch: Bundesstelle für Eisenbahnunfalluntersu"
+        },
+        {
+          "surface": "km 11,2",
+          "char_start": 7264,
+          "char_end": 7271,
+          "heading": "2.1 Kurzbeschreibung des Ereignisses",
+          "page": 9,
+          "evidence": "Ereignisses Am 21.10.2016 gegen 09:16 Uhr prallte IRE 3225 auf dem Weg von Aalen nach Ulm Hbf auf dem Bahnübergang (BÜ) km 11,2 mit einem Lastkra Ō wagen (Lkw) zusammen. ## 2.3 Ursachen Ursächlich für das Ereignis war das Fehlverhalten des Straße"
+        },
+        {
+          "surface": "11,2",
+          "char_start": 7267,
+          "char_end": 7271,
+          "heading": "2.1 Kurzbeschreibung des Ereignisses",
+          "page": 9,
+          "evidence": "ignisses Am 21.10.2016 gegen 09:16 Uhr prallte IRE 3225 auf dem Weg von Aalen nach Ulm Hbf auf dem Bahnübergang (BÜ) km 11,2 mit einem Lastkra Ō wagen (Lkw) zusammen. ## 2.3 Ursachen Ursächlich für das Ereignis war das Fehlverhalten des Straße"
+        },
+        {
+          "surface": "km 11,2",
+          "char_start": 7847,
+          "char_end": 7854,
+          "heading": "3.1 Lage und Beschreibung des Ereignisortes",
+          "page": 10,
+          "evidence": "rukturunternehmen (EIU) DB Netz AG betriebenen eingleisigen, nicht elektrifizierten Hauptbahn von Aalen nach Ulm ca. in km 11,2. Die Strecke wurde laut dem Verzeichnis der örtlich zulässigen Geschwindigkeiten unter der Nummer 4760 geführt. Im Bere"
+        },
+        {
+          "surface": "11,2",
+          "char_start": 7850,
+          "char_end": 7854,
+          "heading": "3.1 Lage und Beschreibung des Ereignisortes",
+          "page": 10,
+          "evidence": "turunternehmen (EIU) DB Netz AG betriebenen eingleisigen, nicht elektrifizierten Hauptbahn von Aalen nach Ulm ca. in km 11,2. Die Strecke wurde laut dem Verzeichnis der örtlich zulässigen Geschwindigkeiten unter der Nummer 4760 geführt. Im Bere"
+        },
+        {
+          "surface": "km 11,2",
+          "char_start": 13638,
+          "char_end": 13645,
+          "heading": "4.3 Untersuchung der bautechnischen Infrastruktur",
+          "page": 18,
+          "evidence": "ss habe er die Reisenden in den hinteren Zugteil geleitet. ## 4.3 Untersuchung der bautechnischen Infrastruktur Der BÜ km 11,2 war gemäß § 11 Abs. 6 Nr. 2 Eisenbahn-Bauund Betriebsordnung (EBO) technisch mit Lichtzeichen und Halbschranken gesiche"
+        },
+        {
+          "surface": "11,2",
+          "char_start": 13641,
+          "char_end": 13645,
+          "heading": "4.3 Untersuchung der bautechnischen Infrastruktur",
+          "page": 18,
+          "evidence": "habe er die Reisenden in den hinteren Zugteil geleitet. ## 4.3 Untersuchung der bautechnischen Infrastruktur Der BÜ km 11,2 war gemäß § 11 Abs. 6 Nr. 2 Eisenbahn-Bauund Betriebsordnung (EBO) technisch mit Lichtzeichen und Halbschranken gesiche"
+        },
+        {
+          "surface": "km 11,2",
+          "char_start": 15299,
+          "char_end": 15306,
+          "heading": "4.3.1 Beschreibung des BÜ und des Straßenverlaufes",
+          "page": 19,
+          "evidence": "igegeben. Nach dem Ergebnis der zuletzt durchgeführten Verkehrszählung, herrschte gemäß § 11 Abs. 13 Nr. 1 EBO am BÜ in km 11,2 schwacher Verkehr. Die Ankündigung des BÜ erfolgte für Straßenverkehrsteilnehmer an den zuführenden Straßen und Wegen j"
+        },
+        {
+          "surface": "11,2",
+          "char_start": 15302,
+          "char_end": 15306,
+          "heading": "4.3.1 Beschreibung des BÜ und des Straßenverlaufes",
+          "page": 19,
+          "evidence": "geben. Nach dem Ergebnis der zuletzt durchgeführten Verkehrszählung, herrschte gemäß § 11 Abs. 13 Nr. 1 EBO am BÜ in km 11,2 schwacher Verkehr. Die Ankündigung des BÜ erfolgte für Straßenverkehrsteilnehmer an den zuführenden Straßen und Wegen j"
+        },
+        {
+          "surface": "km 11,2",
+          "char_start": 17321,
+          "char_end": 17328,
+          "heading": "4.4 Untersuchung der Leit -und Sicherungstechnik",
+          "page": 23,
+          "evidence": "enabschni Ʃ zwischen Oberkochen und Königsbronn wurde vom ESTW Heidenheim ferngesteuert. Die Sicherungsanlage des BÜ in km 11,2 auf dieser Strecke war in der Bauform SIMIS LC-LzH-Fü ausgeführt. Es handelte sich um eine fernüberwachte BÜSA welche i"
+        },
+        {
+          "surface": "11,2",
+          "char_start": 17324,
+          "char_end": 17328,
+          "heading": "4.4 Untersuchung der Leit -und Sicherungstechnik",
+          "page": 23,
+          "evidence": "bschni Ʃ zwischen Oberkochen und Königsbronn wurde vom ESTW Heidenheim ferngesteuert. Die Sicherungsanlage des BÜ in km 11,2 auf dieser Strecke war in der Bauform SIMIS LC-LzH-Fü ausgeführt. Es handelte sich um eine fernüberwachte BÜSA welche i"
+        },
+        {
+          "surface": "km 11,2",
+          "char_start": 21721,
+          "char_end": 21728,
+          "heading": "4.6 Untersuchung der betrieblichen Abläufe des EVU",
+          "page": 26,
+          "evidence": "über den Standort des Zuges nach dem Ereignis ca. in km 11,48, die zeitliche Normierung anhand der Befahrung des BÜ in km 11,2. Im betrachteten Zeitraum wurden die im Fahrplan vorgeschriebenen Höchstgeschwindigkeiten für den IRE 3225 nicht übersc"
+        },
+        {
+          "surface": "11,2",
+          "char_start": 21724,
+          "char_end": 21728,
+          "heading": "4.6 Untersuchung der betrieblichen Abläufe des EVU",
+          "page": 26,
+          "evidence": "er den Standort des Zuges nach dem Ereignis ca. in km 11,48, die zeitliche Normierung anhand der Befahrung des BÜ in km 11,2. Im betrachteten Zeitraum wurden die im Fahrplan vorgeschriebenen Höchstgeschwindigkeiten für den IRE 3225 nicht übersc"
+        },
+        {
+          "surface": "11,2",
+          "char_start": 23613,
+          "char_end": 23617,
+          "heading": "5.1 Ereignisrekonstruktion",
+          "page": 30,
+          "evidence": "kehrshalt in Oberkochen in Richtung Königsbronn ab. Der Tf beschleunigte den Zug und befuhr den Einschaltkontakt des BÜ 11,2. Zeitgleich war ein Lkw mit Entladearbeiten für die Kabelbaustelle im Bereich des BÜ im Einsatz. Zur restlosen Entladun"
+        },
+        {
+          "surface": "11,2",
+          "char_start": 24761,
+          "char_end": 24765,
+          "heading": "5.1 Ereignisrekonstruktion",
+          "page": 30,
+          "evidence": "nd. Durch die unfallbedingten Beschädigungen der BÜSA wurde um 09:16 Uhr im ESTW Heidenheim eine Störmeldung für den BÜ 11,2 angezeigt. Der zuständige Fdl 1 setzte unmi Ʃ elbar darauf einen Notruf über GSM-R ab, der den Tf nicht mehr erreichte."
+        }
+      ]
+    },
+    {
+      "name": "km 11,48",
+      "surfaces": [
+        "km 11,48",
+        "11,48"
+      ],
+      "category": "kilometre post",
+      "relation": "site",
+      "relation_detail": "train stopping position",
+      "confidence": 1.0,
+      "mentions": [
+        {
+          "surface": "km 11,48",
+          "char_start": 21655,
+          "char_end": 21663,
+          "heading": "4.6 Untersuchung der betrieblichen Abläufe des EVU",
+          "page": 26,
+          "evidence": ". Beide Werte waren daher zu normieren. Die Wegnormierung erfolgte über den Standort des Zuges nach dem Ereignis ca. in km 11,48, die zeitliche Normierung anhand der Befahrung des BÜ in km 11,2. Im betrachteten Zeitraum wurden die im Fahrplan vorge"
+        },
+        {
+          "surface": "11,48",
+          "char_start": 21658,
+          "char_end": 21663,
+          "heading": "4.6 Untersuchung der betrieblichen Abläufe des EVU",
+          "page": 26,
+          "evidence": "eide Werte waren daher zu normieren. Die Wegnormierung erfolgte über den Standort des Zuges nach dem Ereignis ca. in km 11,48, die zeitliche Normierung anhand der Befahrung des BÜ in km 11,2. Im betrachteten Zeitraum wurden die im Fahrplan vorge"
+        },
+        {
+          "surface": "km 11,48",
+          "char_start": 23391,
+          "char_end": 23399,
+          "heading": "4.6 Untersuchung der betrieblichen Abläufe des EVU",
+          "page": 27,
+          "evidence": "Verschieben des Lkw durch den Zug zugeordnet werden. Gegen 09:16:59 Uhr kam der Zug ca. 280 m nach dem Zusammenprall in km 11,48 zum S Ɵ llstand. ## 5.1 Ereignisrekonstruktion Um 09:14 Uhr fuhr der IRE 3225 nach einem Verkehrshalt in Oberkochen in"
+        },
+        {
+          "surface": "11,48",
+          "char_start": 23394,
+          "char_end": 23399,
+          "heading": "4.6 Untersuchung der betrieblichen Abläufe des EVU",
+          "page": 27,
+          "evidence": "schieben des Lkw durch den Zug zugeordnet werden. Gegen 09:16:59 Uhr kam der Zug ca. 280 m nach dem Zusammenprall in km 11,48 zum S Ɵ llstand. ## 5.1 Ereignisrekonstruktion Um 09:14 Uhr fuhr der IRE 3225 nach einem Verkehrshalt in Oberkochen in"
+        }
+      ]
+    },
+    {
+      "name": "Oberkochen",
+      "surfaces": [
+        "Oberkochen"
+      ],
+      "category": "station",
+      "relation": "section_endpoint",
+      "relation_detail": "section endpoint",
+      "confidence": 1.0,
+      "mentions": [
+        {
+          "surface": "Oberkochen",
+          "char_start": 179,
+          "char_end": 189,
+          "heading": "Gefährliches Ereignis im Eisenbahnbetrieb",
+          "page": 1,
+          "evidence": "ergangsunfall = 21.10.2016. Zeit:, Bahnübergangsunfall = 09:16 Uhr. Benachbarte Betriebsstellen:, Bahnübergangsunfall = Oberkochen - Königsbronn. Streckennummer:, Bahnübergangsunfall = 4760. Kilometer:, Bahnübergangsunfall = 11,2 Bahnübergangsunfall,"
+        },
+        {
+          "surface": "Oberkochen",
+          "char_start": 322,
+          "char_end": 332,
+          "heading": "Gefährliches Ereignis im Eisenbahnbetrieb",
+          "page": 1,
+          "evidence": "n. Streckennummer:, Bahnübergangsunfall = 4760. Kilometer:, Bahnübergangsunfall = 11,2 Bahnübergangsunfall, 21.10.2016, Oberkochen - Königsbronn Veröffentlicht durch: Bundesstelle für Eisenbahnunfalluntersuchung Heinemannstraße 6 53175 Bonn ## IV. A"
+        },
+        {
+          "surface": "Oberkochen",
+          "char_start": 3282,
+          "char_end": 3292,
+          "heading": "Bahnübergangsunfall, 21.10.2016, Oberkochen -Königsbronn",
+          "page": 8,
+          "evidence": "be von Sicherheitsempfehlungen. Die Vorschläge der Untersuchungsstelle zur Vermei- ## Bahnübergangsunfall, 21.10.2016, Oberkochen -Königsbronn dung von Unfällen und Verbesserung der Sicherheit im Eisenbahnverkehr werden der Sicherheitsbehörde und, s"
+        },
+        {
+          "surface": "Oberkochen",
+          "char_start": 10233,
+          "char_end": 10243,
+          "heading": "3.4 Todesopfer, Verletzte und Sachschäden",
+          "page": 13,
+          "evidence": "tzte Kosten in Euro = 200.000 Die nachfolgende Abbildung zeigt eine Nahaufnahme der Unfallstelle mit Blickrichtung nach Oberkochen, gegen die Fahrtrichtung des IRE 3225. Abbildung 3: Nahaufnahme Unfallstelle In der Abbildung ist erkennbar, dass die L"
+        },
+        {
+          "surface": "Oberkochen",
+          "char_start": 11243,
+          "char_end": 11253,
+          "heading": "4.1.1 Stellungnahme des Tf",
+          "page": 15,
+          "evidence": "seinem Arbeitgeber an, dass er um 09:07 Uhr fahrplanmäßig auf dem Rückweg von Aalen nach Ulm gewesen sei. Kurz bevor er Oberkochen erreicht habe, sei er vom Fahrdienstleiter (Fdl) Heidenheim über Zugfunk angerufen worden. Der Fdl habe ihn informiert,"
+        },
+        {
+          "surface": "Oberkochen",
+          "char_start": 11454,
+          "char_end": 11464,
+          "heading": "4.1.1 Stellungnahme des Tf",
+          "page": 15,
+          "evidence": "en worden. Der Fdl habe ihn informiert, dass die Zugkreuzung mit dem RE von Ulm nach Crailsheim nicht wie vorgesehen in Oberkochen, sondern aufgrund von Verspätungen in Königsbronn erfolgen werde. Er habe den Zug aus diesem Grund ab Oberkochen auf 12"
+        },
+        {
+          "surface": "Oberkochen",
+          "char_start": 11567,
+          "char_end": 11577,
+          "heading": "4.1.1 Stellungnahme des Tf",
+          "page": 15,
+          "evidence": "hen in Oberkochen, sondern aufgrund von Verspätungen in Königsbronn erfolgen werde. Er habe den Zug aus diesem Grund ab Oberkochen auf 120 km/h beschleunigt. Am Ortausgang von Oberkochen sei die Bahnstrecke in einem langgezogenen Rechtsbogen verlaufe"
+        },
+        {
+          "surface": "Oberkochen",
+          "char_start": 11623,
+          "char_end": 11633,
+          "heading": "4.1.1 Stellungnahme des Tf",
+          "page": 15,
+          "evidence": "Königsbronn erfolgen werde. Er habe den Zug aus diesem Grund ab Oberkochen auf 120 km/h beschleunigt. Am Ortausgang von Oberkochen sei die Bahnstrecke in einem langgezogenen Rechtsbogen verlaufen. Er habe von weitem gelbe Baufahrzeuge im Bereich eine"
+        },
+        {
+          "surface": "Oberkochen",
+          "char_start": 12998,
+          "char_end": 13008,
+          "heading": "4.1.3 Stellungnahme des Zugbegleiters",
+          "page": 16,
+          "evidence": "ers Am 21.10.2016 habe er den IRE 3225 von Aalen nach Ulm begleitet. Der Zug sei planmäßig in Aalen abgefahren, habe in Oberkochen gehalten und sei dann weiter in Richtung Heidenheim gefahren. Plötzlich sei durch den Tf eine Schnellbremsung eingeleit"
+        },
+        {
+          "surface": "Oberkochen",
+          "char_start": 15017,
+          "char_end": 15027,
+          "heading": "4.3.1 Beschreibung des BÜ und des Straßenverlaufes",
+          "page": 18,
+          "evidence": "h BEU Unmi Ʃ elbar nach dem BÜ mündete die Straße in einen parallel zur Bahnstrecke verlaufenden asphal Ɵ erten Weg von Oberkochen nach Königsbronn. Der BÜ verband mehrere landwirtscha Ō liche Betriebe und war entsprechend der Beschilderung nur für l"
+        },
+        {
+          "surface": "Oberkochen",
+          "char_start": 15999,
+          "char_end": 16009,
+          "heading": "Detailbetrachtung des BÜ rechts der Bahn (Quadranten I und IV)",
+          "page": 19,
+          "evidence": "die asphal Ɵ erte Straße nach links in Richtung Königsbronn und der ebenfalls asphal Ɵ erte Weg nach rechts in Richtung Oberkochen befahren werden. Bei der Straßenführung in Richtung Königsbronn handelte es sich um eine abknickende Vorfahrtsstraße, w"
+        },
+        {
+          "surface": "Oberkochen",
+          "char_start": 16522,
+          "char_end": 16532,
+          "heading": "Detailbetrachtung des BÜ rechts der Bahn (Quadranten I und IV)",
+          "page": 19,
+          "evidence": "te gemäß dem üblich fahrenden größten Straßenfahrzeug bemessen. Weiter in Richtung Königsbronn sowie weiter in Richtung Oberkochen befanden sich innerhalb der Räumstrecke bis mindestens 25 m nach dem BÜ keine weiteren Einmündungen. Auf beiden Seiten"
+        },
+        {
+          "surface": "Oberkochen",
+          "char_start": 16752,
+          "char_end": 16762,
+          "heading": "Detailbetrachtung des BÜ rechts der Bahn (Quadranten I und IV)",
+          "page": 19,
+          "evidence": ". Auf beiden Seiten der rechtssei Ɵ g zuführenden Straße aus Richtung Königsbronn sowie am zuführenden Weg aus Richtung Oberkochen waren jeweils ein Andreaskreuz mit zwei Lichtzeichen angebracht. Zusätzlich war ein akus Ɵ scher Signalgeber vorhanden."
+        },
+        {
+          "surface": "Oberkochen",
+          "char_start": 17222,
+          "char_end": 17232,
+          "heading": "4.4 Untersuchung der Leit -und Sicherungstechnik",
+          "page": 23,
+          "evidence": "rechenden Richtungspfeilen ergänzt. ## 4.4 Untersuchung der Leit -und Sicherungstechnik Der Streckenabschni Ʃ zwischen Oberkochen und Königsbronn wurde vom ESTW Heidenheim ferngesteuert. Die Sicherungsanlage des BÜ in km 11,2 auf dieser Strecke war"
+        },
+        {
+          "surface": "Oberkochen",
+          "char_start": 18168,
+          "char_end": 18178,
+          "heading": "4.4 Untersuchung der Leit -und Sicherungstechnik",
+          "page": 23,
+          "evidence": "sich annähernde Zugfahrt selbs Ʃ ä Ɵ g eingeleitet. Der Einschaltkontakt für die BÜSA befand sich in Fahrtrichtung von Oberkochen nach Königsbronn in km 9,936. Entsprechend der vorgelegten Einschaltstreckenberechnung nach Ril 815 betrug die Einschal"
+        },
+        {
+          "surface": "Oberkochen",
+          "char_start": 18320,
+          "char_end": 18330,
+          "heading": "4.4 Untersuchung der Leit -und Sicherungstechnik",
+          "page": 23,
+          "evidence": "m 9,936. Entsprechend der vorgelegten Einschaltstreckenberechnung nach Ril 815 betrug die Einschaltstrecke aus Richtung Oberkochen 1.264 m. Die in Ansatz gebrachten Berechnungsparameter entsprachen den Regelwerksvorgaben. Die Ausschaltung erfolgte eb"
+        },
+        {
+          "surface": "Oberkochen",
+          "char_start": 21887,
+          "char_end": 21897,
+          "heading": "4.6 Untersuchung der betrieblichen Abläufe des EVU",
+          "page": 26,
+          "evidence": "m Fahrplan vorgeschriebenen Höchstgeschwindigkeiten für den IRE 3225 nicht überschri Ʃ en. Nach dem planmäßigen Halt in Oberkochen wurde die Fahrt um 09:14 Uhr fortgesetzt. Der Tf beschleunigte den Zug rela Ɵ v konstant. Mit einer Geschwindigkeit von"
+        },
+        {
+          "surface": "Oberkochen",
+          "char_start": 23506,
+          "char_end": 23516,
+          "heading": "5.1 Ereignisrekonstruktion",
+          "page": 30,
+          "evidence": "l in km 11,48 zum S Ɵ llstand. ## 5.1 Ereignisrekonstruktion Um 09:14 Uhr fuhr der IRE 3225 nach einem Verkehrshalt in Oberkochen in Richtung Königsbronn ab. Der Tf beschleunigte den Zug und befuhr den Einschaltkontakt des BÜ 11,2. Zeitgleich war ei"
+        }
+      ]
+    },
+    {
+      "name": "Königsbronn",
+      "surfaces": [
+        "Königsbronn"
+      ],
+      "category": "station",
+      "relation": "section_endpoint",
+      "relation_detail": "section endpoint",
+      "confidence": 1.0,
+      "mentions": [
+        {
+          "surface": "Königsbronn",
+          "char_start": 192,
+          "char_end": 203,
+          "heading": "Gefährliches Ereignis im Eisenbahnbetrieb",
+          "page": 1,
+          "evidence": "= 21.10.2016. Zeit:, Bahnübergangsunfall = 09:16 Uhr. Benachbarte Betriebsstellen:, Bahnübergangsunfall = Oberkochen - Königsbronn. Streckennummer:, Bahnübergangsunfall = 4760. Kilometer:, Bahnübergangsunfall = 11,2 Bahnübergangsunfall, 21.10.2016, O"
+        },
+        {
+          "surface": "Königsbronn",
+          "char_start": 335,
+          "char_end": 346,
+          "heading": "Gefährliches Ereignis im Eisenbahnbetrieb",
+          "page": 1,
+          "evidence": "mmer:, Bahnübergangsunfall = 4760. Kilometer:, Bahnübergangsunfall = 11,2 Bahnübergangsunfall, 21.10.2016, Oberkochen - Königsbronn Veröffentlicht durch: Bundesstelle für Eisenbahnunfalluntersuchung Heinemannstraße 6 53175 Bonn ## IV. Abkürzungsverze"
+        },
+        {
+          "surface": "Königsbronn",
+          "char_start": 3294,
+          "char_end": 3305,
+          "heading": "Bahnübergangsunfall, 21.10.2016, Oberkochen -Königsbronn",
+          "page": 8,
+          "evidence": "rheitsempfehlungen. Die Vorschläge der Untersuchungsstelle zur Vermei- ## Bahnübergangsunfall, 21.10.2016, Oberkochen -Königsbronn dung von Unfällen und Verbesserung der Sicherheit im Eisenbahnverkehr werden der Sicherheitsbehörde und, soweit erforde"
+        },
+        {
+          "surface": "Königsbronn",
+          "char_start": 10757,
+          "char_end": 10768,
+          "heading": "3.4 Todesopfer, Verletzte und Sachschäden",
+          "page": 14,
+          "evidence": "dig einsehbar. Der hintere Teil des Lkw kam mit seinem Fahrwerk an dem Bahndamm zum Liegen. Das Heck zeigte in Richtung Königsbronn. Unter der Mulde, am Fahrzeugheck befand sich die herausgerissene Außentür vorne rechts des zweiten Teils des Triebzuge"
+        },
+        {
+          "surface": "Königsbronn",
+          "char_start": 11503,
+          "char_end": 11514,
+          "heading": "4.1.1 Stellungnahme des Tf",
+          "page": 15,
+          "evidence": "Zugkreuzung mit dem RE von Ulm nach Crailsheim nicht wie vorgesehen in Oberkochen, sondern aufgrund von Verspätungen in Königsbronn erfolgen werde. Er habe den Zug aus diesem Grund ab Oberkochen auf 120 km/h beschleunigt. Am Ortausgang von Oberkochen"
+        },
+        {
+          "surface": "Königsbronn",
+          "char_start": 15033,
+          "char_end": 15044,
+          "heading": "4.3.1 Beschreibung des BÜ und des Straßenverlaufes",
+          "page": 18,
+          "evidence": "ar nach dem BÜ mündete die Straße in einen parallel zur Bahnstrecke verlaufenden asphal Ɵ erten Weg von Oberkochen nach Königsbronn. Der BÜ verband mehrere landwirtscha Ō liche Betriebe und war entsprechend der Beschilderung nur für landwirtscha Ō lic"
+        },
+        {
+          "surface": "Königsbronn",
+          "char_start": 15927,
+          "char_end": 15938,
+          "heading": "Detailbetrachtung des BÜ rechts der Bahn (Quadranten I und IV)",
+          "page": 19,
+          "evidence": "tung des BÜ rechts der Bahn (Quadranten I und IV) Vom BÜ kommend konnte die asphal Ɵ erte Straße nach links in Richtung Königsbronn und der ebenfalls asphal Ɵ erte Weg nach rechts in Richtung Oberkochen befahren werden. Bei der Straßenführung in Richt"
+        },
+        {
+          "surface": "Königsbronn",
+          "char_start": 16062,
+          "char_end": 16073,
+          "heading": "Detailbetrachtung des BÜ rechts der Bahn (Quadranten I und IV)",
+          "page": 19,
+          "evidence": "der ebenfalls asphal Ɵ erte Weg nach rechts in Richtung Oberkochen befahren werden. Bei der Straßenführung in Richtung Königsbronn handelte es sich um eine abknickende Vorfahrtsstraße, welche als solche beiderseits des BÜ durch entsprechende Vz sowie"
+        },
+        {
+          "surface": "Königsbronn",
+          "char_start": 16485,
+          "char_end": 16496,
+          "heading": "Detailbetrachtung des BÜ rechts der Bahn (Quadranten I und IV)",
+          "page": 19,
+          "evidence": "Im Kurvenbereich war die Straßenbreite gemäß dem üblich fahrenden größten Straßenfahrzeug bemessen. Weiter in Richtung Königsbronn sowie weiter in Richtung Oberkochen befanden sich innerhalb der Räumstrecke bis mindestens 25 m nach dem BÜ keine weite"
+        },
+        {
+          "surface": "Königsbronn",
+          "char_start": 16702,
+          "char_end": 16713,
+          "heading": "Detailbetrachtung des BÜ rechts der Bahn (Quadranten I und IV)",
+          "page": 19,
+          "evidence": "stens 25 m nach dem BÜ keine weiteren Einmündungen. Auf beiden Seiten der rechtssei Ɵ g zuführenden Straße aus Richtung Königsbronn sowie am zuführenden Weg aus Richtung Oberkochen waren jeweils ein Andreaskreuz mit zwei Lichtzeichen angebracht. Zusät"
+        },
+        {
+          "surface": "Königsbronn",
+          "char_start": 17237,
+          "char_end": 17248,
+          "heading": "4.4 Untersuchung der Leit -und Sicherungstechnik",
+          "page": 23,
+          "evidence": "ungspfeilen ergänzt. ## 4.4 Untersuchung der Leit -und Sicherungstechnik Der Streckenabschni Ʃ zwischen Oberkochen und Königsbronn wurde vom ESTW Heidenheim ferngesteuert. Die Sicherungsanlage des BÜ in km 11,2 auf dieser Strecke war in der Bauform S"
+        },
+        {
+          "surface": "Königsbronn",
+          "char_start": 18184,
+          "char_end": 18195,
+          "heading": "4.4 Untersuchung der Leit -und Sicherungstechnik",
+          "page": 23,
+          "evidence": "Zugfahrt selbs Ʃ ä Ɵ g eingeleitet. Der Einschaltkontakt für die BÜSA befand sich in Fahrtrichtung von Oberkochen nach Königsbronn in km 9,936. Entsprechend der vorgelegten Einschaltstreckenberechnung nach Ril 815 betrug die Einschaltstrecke aus Rich"
+        },
+        {
+          "surface": "Königsbronn",
+          "char_start": 23529,
+          "char_end": 23540,
+          "heading": "5.1 Ereignisrekonstruktion",
+          "page": 30,
+          "evidence": "lstand. ## 5.1 Ereignisrekonstruktion Um 09:14 Uhr fuhr der IRE 3225 nach einem Verkehrshalt in Oberkochen in Richtung Königsbronn ab. Der Tf beschleunigte den Zug und befuhr den Einschaltkontakt des BÜ 11,2. Zeitgleich war ein Lkw mit Entladearbeite"
+        }
+      ]
+    },
+    {
+      "name": "Aalen",
+      "surfaces": [
+        "Aalen"
+      ],
+      "category": "station",
+      "relation": "route_point",
+      "relation_detail": "departure station of IRE 3225",
+      "confidence": 1.0,
+      "mentions": [
+        {
+          "surface": "Aalen",
+          "char_start": 7219,
+          "char_end": 7224,
+          "heading": "2.1 Kurzbeschreibung des Ereignisses",
+          "page": 9,
+          "evidence": "nis abzuwehren. ## 2.1 Kurzbeschreibung des Ereignisses Am 21.10.2016 gegen 09:16 Uhr prallte IRE 3225 auf dem Weg von Aalen nach Ulm Hbf auf dem Bahnübergang (BÜ) km 11,2 mit einem Lastkra Ō wagen (Lkw) zusammen. ## 2.3 Ursachen Ursächlich fü"
+        },
+        {
+          "surface": "Aalen",
+          "char_start": 7825,
+          "char_end": 7830,
+          "heading": "3.1 Lage und Beschreibung des Ereignisortes",
+          "page": 10,
+          "evidence": "n dem Eisenbahninfrastrukturunternehmen (EIU) DB Netz AG betriebenen eingleisigen, nicht elektrifizierten Hauptbahn von Aalen nach Ulm ca. in km 11,2. Die Strecke wurde laut dem Verzeichnis der örtlich zulässigen Geschwindigkeiten unter der Numm"
+        },
+        {
+          "surface": "Aalen",
+          "char_start": 11201,
+          "char_end": 11206,
+          "heading": "4.1.1 Stellungnahme des Tf",
+          "page": 15,
+          "evidence": "Tf gab in seiner Stellungnahme gegenüber seinem Arbeitgeber an, dass er um 09:07 Uhr fahrplanmäßig auf dem Rückweg von Aalen nach Ulm gewesen sei. Kurz bevor er Oberkochen erreicht habe, sei er vom Fahrdienstleiter (Fdl) Heidenheim über Zugfunk"
+        },
+        {
+          "surface": "Aalen",
+          "char_start": 12921,
+          "char_end": 12926,
+          "heading": "4.1.3 Stellungnahme des Zugbegleiters",
+          "page": 16,
+          "evidence": "sehen und den Fdl hierüber informiert. ## 4.1.3 Stellungnahme des Zugbegleiters Am 21.10.2016 habe er den IRE 3225 von Aalen nach Ulm begleitet. Der Zug sei planmäßig in Aalen abgefahren, habe in Oberkochen gehalten und sei dann weiter in Richt"
+        },
+        {
+          "surface": "Aalen",
+          "char_start": 12972,
+          "char_end": 12977,
+          "heading": "4.1.3 Stellungnahme des Zugbegleiters",
+          "page": 16,
+          "evidence": "ellungnahme des Zugbegleiters Am 21.10.2016 habe er den IRE 3225 von Aalen nach Ulm begleitet. Der Zug sei planmäßig in Aalen abgefahren, habe in Oberkochen gehalten und sei dann weiter in Richtung Heidenheim gefahren. Plötzlich sei durch den Tf"
+        }
+      ]
+    },
+    {
+      "name": "Ulm Hbf",
+      "surfaces": [
+        "Ulm Hbf",
+        "Ulm"
+      ],
+      "category": "station",
+      "relation": "route_point",
+      "relation_detail": "destination of IRE 3225",
+      "confidence": 1.0,
+      "mentions": [
+        {
+          "surface": "Ulm Hbf",
+          "char_start": 7230,
+          "char_end": 7237,
+          "heading": "2.1 Kurzbeschreibung des Ereignisses",
+          "page": 9,
+          "evidence": "ren. ## 2.1 Kurzbeschreibung des Ereignisses Am 21.10.2016 gegen 09:16 Uhr prallte IRE 3225 auf dem Weg von Aalen nach Ulm Hbf auf dem Bahnübergang (BÜ) km 11,2 mit einem Lastkra Ō wagen (Lkw) zusammen. ## 2.3 Ursachen Ursächlich für das Ereigni"
+        },
+        {
+          "surface": "Ulm",
+          "char_start": 7230,
+          "char_end": 7233,
+          "heading": "2.1 Kurzbeschreibung des Ereignisses",
+          "page": 9,
+          "evidence": "ren. ## 2.1 Kurzbeschreibung des Ereignisses Am 21.10.2016 gegen 09:16 Uhr prallte IRE 3225 auf dem Weg von Aalen nach Ulm Hbf auf dem Bahnübergang (BÜ) km 11,2 mit einem Lastkra Ō wagen (Lkw) zusammen. ## 2.3 Ursachen Ursächlich für das Ere"
+        },
+        {
+          "surface": "Ulm",
+          "char_start": 7836,
+          "char_end": 7839,
+          "heading": "3.1 Lage und Beschreibung des Ereignisortes",
+          "page": 10,
+          "evidence": "bahninfrastrukturunternehmen (EIU) DB Netz AG betriebenen eingleisigen, nicht elektrifizierten Hauptbahn von Aalen nach Ulm ca. in km 11,2. Die Strecke wurde laut dem Verzeichnis der örtlich zulässigen Geschwindigkeiten unter der Nummer 4760 g"
+        },
+        {
+          "surface": "Ulm",
+          "char_start": 11212,
+          "char_end": 11215,
+          "heading": "4.1.1 Stellungnahme des Tf",
+          "page": 15,
+          "evidence": "seiner Stellungnahme gegenüber seinem Arbeitgeber an, dass er um 09:07 Uhr fahrplanmäßig auf dem Rückweg von Aalen nach Ulm gewesen sei. Kurz bevor er Oberkochen erreicht habe, sei er vom Fahrdienstleiter (Fdl) Heidenheim über Zugfunk angerufe"
+        },
+        {
+          "surface": "Ulm",
+          "char_start": 11410,
+          "char_end": 11413,
+          "heading": "4.1.1 Stellungnahme des Tf",
+          "page": 15,
+          "evidence": "leiter (Fdl) Heidenheim über Zugfunk angerufen worden. Der Fdl habe ihn informiert, dass die Zugkreuzung mit dem RE von Ulm nach Crailsheim nicht wie vorgesehen in Oberkochen, sondern aufgrund von Verspätungen in Königsbronn erfolgen werde. Er"
+        },
+        {
+          "surface": "Ulm",
+          "char_start": 12932,
+          "char_end": 12935,
+          "heading": "4.1.3 Stellungnahme des Zugbegleiters",
+          "page": 16,
+          "evidence": "en Fdl hierüber informiert. ## 4.1.3 Stellungnahme des Zugbegleiters Am 21.10.2016 habe er den IRE 3225 von Aalen nach Ulm begleitet. Der Zug sei planmäßig in Aalen abgefahren, habe in Oberkochen gehalten und sei dann weiter in Richtung Heide"
+        }
+      ]
+    },
+    {
+      "name": "km 9,936",
+      "surfaces": [
+        "km 9,936",
+        "km 9,93"
+      ],
+      "category": "kilometre post",
+      "relation": "route_point",
+      "relation_detail": "passed switching contact",
+      "confidence": 0.95,
+      "mentions": [
+        {
+          "surface": "km 9,936",
+          "char_start": 18199,
+          "char_end": 18207,
+          "heading": "4.4 Untersuchung der Leit -und Sicherungstechnik",
+          "page": 23,
+          "evidence": "Ʃ ä Ɵ g eingeleitet. Der Einschaltkontakt für die BÜSA befand sich in Fahrtrichtung von Oberkochen nach Königsbronn in km 9,936. Entsprechend der vorgelegten Einschaltstreckenberechnung nach Ril 815 betrug die Einschaltstrecke aus Richtung Oberkoc"
+        },
+        {
+          "surface": "km 9,93",
+          "char_start": 22111,
+          "char_end": 22118,
+          "heading": "4.6 Untersuchung der betrieblichen Abläufe des EVU",
+          "page": 26,
+          "evidence": "einer Geschwindigkeit von ca. 98 km/h passierte der Zug in der Beschleunigungsphase den Einschaltkontakt für den BÜ in km 9,93. Anschließend wurde der Zug bis auf eine Geschwindigkeit von 122 km/h weiter beschleunigt. Die nachfolgende Abbildung z"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,1226 @@
+{
+  "doc_id": "FI-10522",
+  "model_version": "gemini-3.7-flash",
+  "entities": [
+    {
+      "name": "Kurkimäki",
+      "surfaces": [
+        "Kurkimäen",
+        "Kurkimäelle",
+        "Kurkimäessä",
+        "Kurkimäki",
+        "Kurkimäen liikennepaikalla",
+        "Kurkimäen liikennepaikalle"
+      ],
+      "category": "small station",
+      "relation": "site",
+      "relation_detail": "accident location",
+      "confidence": 1.0,
+      "mentions": [
+        {
+          "surface": "Kurkimäen",
+          "char_start": 87,
+          "char_end": 96,
+          "heading": "1.1.1 Tapahtuma-aika ja -paikka",
+          "page": 5,
+          "evidence": "## 1.1.1 Tapahtuma-aika ja -paikka Onnettomuus tapahtui tiistaina 6.2.2024 kello 13.49 Kurkimäen raakapuun kuormauspaikalla Kurkimäen lastaustie -tasoristeyksessä, Suonenjoen ja Kuopion välisellä rataosalla numero 18"
+        },
+        {
+          "surface": "Kurkimäen",
+          "char_start": 124,
+          "char_end": 133,
+          "heading": "1.1.1 Tapahtuma-aika ja -paikka",
+          "page": 5,
+          "evidence": ".1.1 Tapahtuma-aika ja -paikka Onnettomuus tapahtui tiistaina 6.2.2024 kello 13.49 Kurkimäen raakapuun kuormauspaikalla Kurkimäen lastaustie -tasoristeyksessä, Suonenjoen ja Kuopion välisellä rataosalla numero 1804, ratakilometrillä 0444+0392. Kuva"
+        },
+        {
+          "surface": "Kurkimäen",
+          "char_start": 313,
+          "char_end": 322,
+          "heading": "1.1.1 Tapahtuma-aika ja -paikka",
+          "page": 5,
+          "evidence": "lä rataosalla numero 1804, ratakilometrillä 0444+0392. Kuva 1. Onnettomuus tapahtui Kuopion eteläpuolella sijaitsevalla Kurkimäen raakapuun kuormauspaikalla. (Pohjakartta: Väylävirasto, Merkinnät: OTKES) ## 1.1.2 Tapahtumien kuvaus Veturinkuljettaj"
+        },
+        {
+          "surface": "Kurkimäelle",
+          "char_start": 616,
+          "char_end": 627,
+          "heading": "1.1.2 Tapahtumien kuvaus",
+          "page": 5,
+          "evidence": "00. Hänen tehtävänään oli kuljettaa Sr3-sähköveturista ja 24 tyhjästä raakapuuvaunusta koostuva juna T4215 Pieksämäeltä Kurkimäelle. Kurkimäessä veturinkuljettajan oli tarkoitus yhteistyössä vaihtotyönjohtajan kanssa siirtää ensin lastatut raakapuuvau"
+        },
+        {
+          "surface": "Kurkimäessä",
+          "char_start": 629,
+          "char_end": 640,
+          "heading": "1.1.2 Tapahtumien kuvaus",
+          "page": 5,
+          "evidence": "tävänään oli kuljettaa Sr3-sähköveturista ja 24 tyhjästä raakapuuvaunusta koostuva juna T4215 Pieksämäeltä Kurkimäelle. Kurkimäessä veturinkuljettajan oli tarkoitus yhteistyössä vaihtotyönjohtajan kanssa siirtää ensin lastatut raakapuuvaunut raakapuun"
+        },
+        {
+          "surface": "Kurkimäen",
+          "char_start": 876,
+          "char_end": 885,
+          "heading": "1.1.2 Tapahtumien kuvaus",
+          "page": 5,
+          "evidence": "puun kuormauspaikan raiteelta 005 raiteelle 006 ja sen jälkeen siirtää tyhjät raakapuuvaunut raiteelle 005. Juna saapui Kurkimäen raiteelle 003 kello 12.43. Vaihtotyönjohtaja saapui Kurkimäkeen autolla. Kuva 2. Juna T4215 saapui raiteelle 003. (Piir"
+        },
+        {
+          "surface": "Kurkimäessä",
+          "char_start": 3320,
+          "char_end": 3331,
+          "heading": "1.1.2 Tapahtumien kuvaus",
+          "page": 7,
+          "evidence": "uljettaja aloitti työntöliikkeen kohti raidetta 005 käskyn mukaisesti, ja yksikkö lähti liikkeelle. Vaihtotöiden aikaan Kurkimäessä oli myös kaksi puutavara-autonkuljettajaksi opiskelevaa oppilasta kahdella oppilaitoksen ajoneuvoyhdistelmällä harjoitt"
+        },
+        {
+          "surface": "Kurkimäen",
+          "char_start": 12978,
+          "char_end": 12987,
+          "heading": "2.1.2 Rata ja tasoristeys",
+          "page": 15,
+          "evidence": "niissä on Sa-3 keskuspuskimet. ## 2.1.2 Rata ja tasoristeys Rataosuus Pieksämäeltä Kuopioon on pääosin yksiraiteinen. Kurkimäen liikennepaikalla rata on 734 metrin matkalta kolmeraiteinen. Raide 001 on pääraide, ja siihen vaihteilla liittyvät rait"
+        },
+        {
+          "surface": "Kurkimäen liikennepaikalla",
+          "char_start": 12978,
+          "char_end": 13004,
+          "heading": "2.1.2 Rata ja tasoristeys",
+          "page": 15,
+          "evidence": "niissä on Sa-3 keskuspuskimet. ## 2.1.2 Rata ja tasoristeys Rataosuus Pieksämäeltä Kuopioon on pääosin yksiraiteinen. Kurkimäen liikennepaikalla rata on 734 metrin matkalta kolmeraiteinen. Raide 001 on pääraide, ja siihen vaihteilla liittyvät raiteet 002 ja 003 ov"
+        },
+        {
+          "surface": "Kurkimäen",
+          "char_start": 13652,
+          "char_end": 13661,
+          "heading": "2.1.2 Rata ja tasoristeys",
+          "page": 15,
+          "evidence": "hde V007. Raiteet 005 ja 006 on suojattu raiteensuluilla Sp001. Suurin sallittu nopeus raiteilla 005 ja 006 on 35 km/h. Kurkimäen raiteen 001 kiskotus on 60E1-kiskoa ja raiteiden 002 -006 kiskotus 54E1-kiskoa. Ratapölkyt ovat betonia ja tukikerros s"
+        },
+        {
+          "surface": "Kurkimäen",
+          "char_start": 14048,
+          "char_end": 14057,
+          "heading": "2.1.2 Rata ja tasoristeys",
+          "page": 15,
+          "evidence": "ja hakea sähköveturilla. Vaunujen kohdistuspaikka ja ajojohtimen päättyminen on osoitettu merkein (kuva 14.). Kuva 13. Kurkimäen raiteistokaavio. Alueelle johtavan tien linjaus ei vastaa onnettomuushetken tilannetta. (Kuva: Väylävirasto) Väyläviras"
+        },
+        {
+          "surface": "Kurkimäen",
+          "char_start": 14217,
+          "char_end": 14226,
+          "heading": "2.1.2 Rata ja tasoristeys",
+          "page": 16,
+          "evidence": "linjaus ei vastaa onnettomuushetken tilannetta. (Kuva: Väylävirasto) Väyläviraston julkisen tasoristeyspalvelun mukaan Kurkimäen raakapuun kuormauspaikalla on kaksi varoituslaitteetonta tasoristeystä. Raiteen 005 tasoristeyksen tunnus on KRM/09 ja"
+        },
+        {
+          "surface": "Kurkimäen",
+          "char_start": 15214,
+          "char_end": 15223,
+          "heading": "2.1.3 Turvalaitteet",
+          "page": 16,
+          "evidence": "mä näyttää raiteiden varattuna olon liikenneohjaajille värjäämällä varatut raideosat järjestelmän näytöillä punaisella. Kurkimäen liikennepaikalla valvonnan piirissä ovat raiteet 001, 002 ja 003 sekä vaihteet V001-V004. Raakapuun kuormauspaikan rait"
+        },
+        {
+          "surface": "Kurkimäen liikennepaikalla",
+          "char_start": 15214,
+          "char_end": 15240,
+          "heading": "2.1.3 Turvalaitteet",
+          "page": 16,
+          "evidence": "mä näyttää raiteiden varattuna olon liikenneohjaajille värjäämällä varatut raideosat järjestelmän näytöillä punaisella. Kurkimäen liikennepaikalla valvonnan piirissä ovat raiteet 001, 002 ja 003 sekä vaihteet V001-V004. Raakapuun kuormauspaikan raiteet 005 ja 006 se"
+        },
+        {
+          "surface": "Kurkimäen",
+          "char_start": 15923,
+          "char_end": 15932,
+          "heading": "2.1.3 Turvalaitteet",
+          "page": 17,
+          "evidence": "teille luvatta liikkuva kalusto. Vaihtotöitä tehdessään vaihtotyöhenkilöstö pyytää liikenteenohjaukselta paikallisluvat Kurkimäen liikennepaikalle ja raakapuun kuormauspaikalle. Luvat saatuaan vaihtotyöhenkilöstö voi ohjata liikennepaikan vaihteita"
+        },
+        {
+          "surface": "Kurkimäen liikennepaikalle",
+          "char_start": 15923,
+          "char_end": 15949,
+          "heading": "2.1.3 Turvalaitteet",
+          "page": 17,
+          "evidence": "teille luvatta liikkuva kalusto. Vaihtotöitä tehdessään vaihtotyöhenkilöstö pyytää liikenteenohjaukselta paikallisluvat Kurkimäen liikennepaikalle ja raakapuun kuormauspaikalle. Luvat saatuaan vaihtotyöhenkilöstö voi ohjata liikennepaikan vaihteita paikalliskääntöpa"
+        },
+        {
+          "surface": "Kurkimäen",
+          "char_start": 16130,
+          "char_end": 16139,
+          "heading": "2.1.3 Turvalaitteet",
+          "page": 17,
+          "evidence": "löstö voi ohjata liikennepaikan vaihteita paikalliskääntöpainikkeilla. Paikallislupien ollessa käytössä on muu liikenne Kurkimäen liikennepaikalla keskeytetty. Vaihtotöiden päätyttyä vaihtotyöhenkilöstö palauttaa raiteensulun ja vaihteet V005 ja V00"
+        },
+        {
+          "surface": "Kurkimäen liikennepaikalla",
+          "char_start": 16130,
+          "char_end": 16156,
+          "heading": "2.1.3 Turvalaitteet",
+          "page": 17,
+          "evidence": "löstö voi ohjata liikennepaikan vaihteita paikalliskääntöpainikkeilla. Paikallislupien ollessa käytössä on muu liikenne Kurkimäen liikennepaikalla keskeytetty. Vaihtotöiden päätyttyä vaihtotyöhenkilöstö palauttaa raiteensulun ja vaihteet V005 ja V007 perustilaansa,"
+        },
+        {
+          "surface": "Kurkimäen",
+          "char_start": 16450,
+          "char_end": 16459,
+          "heading": "2.2.2 Työskentelyolosuhteet",
+          "page": 17,
+          "evidence": "emisen pois päältä. Tämän jälkeen rataosuus siirtyy takaisin kauko-ohjauksen vastuulle. ## 2.2.2 Työskentelyolosuhteet Kurkimäen raakapuun kuormauspaikka on uudistettu nykymuotoiseksi vuonna 2017, jolloin muun muassa alueella pidennettiin kahta kuo"
+        },
+        {
+          "surface": "Kurkimäen",
+          "char_start": 16833,
+          "char_end": 16842,
+          "heading": "2.2.2 Työskentelyolosuhteet",
+          "page": 17,
+          "evidence": "kapuu lastataan junavaunuihin kuljetettavaksi edelleen metsäteollisuuden tuotantolaitoksille ympäri Suomea. Vuonna 2021 Kurkimäen alueen puutavaran hankintamäärät olivat yhteensä 192 600 kuutiota. Määrä autoliikenteenä vastaa noin 3 000 ajoneuvoyhdi"
+        },
+        {
+          "surface": "Kurkimäen",
+          "char_start": 18199,
+          "char_end": 18208,
+          "heading": "2.2.2 Työskentelyolosuhteet",
+          "page": 18,
+          "evidence": "raakapuun kuormauspaikan alueesta käyttösopimuksiin perustuvia oikeuksia puutavaran varastointiin. Sopimusmetsäyhtiöitä Kurkimäen raakapuun kuormauspaikalla olivat onnettomuushetkellä Metsä Group, UPM Metsä, Stora Enso ja Kalla Forest Oy. Raakapuun"
+        },
+        {
+          "surface": "Kurkimäessä",
+          "char_start": 18830,
+          "char_end": 18841,
+          "heading": "2.2.2 Työskentelyolosuhteet",
+          "page": 18,
+          "evidence": "illä liikkuvalla, kaivukoneen kaltaisella, pitkäpuomisella materiaalinkäsittelykoneella. Rautatieliikenteen vaihtotöitä Kurkimäessä tekee kaksi rautatieliikenteen harjoittajaa; VRYhtymä Oyj ja Fenniarail Oy. Vaihtotöitä tehdään kuljetustarpeiden mukaa"
+        },
+        {
+          "surface": "Kurkimäessä",
+          "char_start": 19105,
+          "char_end": 19116,
+          "heading": "2.2.2 Työskentelyolosuhteet",
+          "page": 18,
+          "evidence": "ntamallissa veturinkuljettaja tekee vaihtotyöt radio-ohjauksella yksintyöskentelynä. VRYhtymä Oyj toteuttaa vaihtotöitä Kurkimäessä pääsääntöisesti parityöskentelynä, jossa veturinkuljettaja tekee vaihtotyöliikkeet veturista ajamalla, ja vaihtotyönjoh"
+        },
+        {
+          "surface": "Kurkimäessä",
+          "char_start": 20762,
+          "char_end": 20773,
+          "heading": "2.2.2 Työskentelyolosuhteet",
+          "page": 18,
+          "evidence": "ljettajille, että vaihtotyö on käynnissä. Vaihtotöissä oli siirrytty käyttämään dieselvetureiden sijaan sähkövetureita. Kurkimäessä ajojohto ulottuu juuri tasoristeykselle saakka, ja vaunujen kohdistuspaikka -merkki sijaitsee tasoristeyksen jälkeen. S"
+        },
+        {
+          "surface": "Kurkimäen",
+          "char_start": 21164,
+          "char_end": 21173,
+          "heading": "2.2.2 Työskentelyolosuhteet",
+          "page": 19,
+          "evidence": "mahdollisten syntyvien virroitinvaurioiden vuoksi. Kuva 14. Havainnekuva, jossa Sr1-sähköveturi työntää raakapuuvaunuja Kurkimäen raiteelle 006. Kuvassa näkyy ajojohtimen päättyminen sekä veturin ohjaamon ja vaunujen kohdistuspaikka-merkit. (Kuva: O"
+        },
+        {
+          "surface": "Kurkimäessä",
+          "char_start": 22525,
+          "char_end": 22536,
+          "heading": "2.2.2 Työskentelyolosuhteet",
+          "page": 19,
+          "evidence": "män ja pölyn vaikutuksille. Lisäksi viestilaitteiden käyttäminen on haastavampaa ilmavirran aiheuttaman kohinan vuoksi. Kurkimäessä vaihtotyönjohtaja seisoi astimella kameratallenteiden mukaan ainakin onnettomuutta edeltävinä hetkinä selin junan kulku"
+        },
+        {
+          "surface": "Kurkimäen",
+          "char_start": 23145,
+          "char_end": 23154,
+          "heading": "2.2.2 Työskentelyolosuhteet",
+          "page": 19,
+          "evidence": "tajan kanssa ovat keinoja varmistaa, että yksikkö on havaittu. Puutavara-autonkuljettajakoulutuksen nosturiharjoitukset Kurkimäen raakapuun kuormauspaikalla olivat alkaneet vuosien 2015 -2016 välisenä aikana. Harjoitukset sisälsivät ajoneuvoyhdistel"
+        },
+        {
+          "surface": "Kurkimäki",
+          "char_start": 24251,
+          "char_end": 24260,
+          "heading": "2.2.2 Työskentelyolosuhteet",
+          "page": 20,
+          "evidence": "suoritusten palautteen antamiseen ja harjoitusten arviointiin kuin varsinaiseen opiskelijan reaaliaikaiseen ohjaukseen. Kurkimäki on koettu harjoittelupaikkana hyväksi, koska työskentelyolosuhteet vastaavat niitä olosuhteita, joita opiskelijat tulev"
+        },
+        {
+          "surface": "Kurkimäen",
+          "char_start": 25133,
+          "char_end": 25142,
+          "heading": "2.2.2 Työskentelyolosuhteet",
+          "page": 20,
+          "evidence": "ijoille. Ajoneuvoyhdistelmää kuljettanut opiskelija ei kertomansa mukaan ollut nähnyt vaihtotyötoimintaa päivän aikana. Kurkimäen raakapuun kuormauspaikan kunnossapito on jaettu kahteen osaan. Niistä ensimmäinen kattaa alueen raiteiden kunnossapidon"
+        },
+        {
+          "surface": "Kurkimäessä",
+          "char_start": 25760,
+          "char_end": 25771,
+          "heading": "2.2.2 Työskentelyolosuhteet",
+          "page": 20,
+          "evidence": "Erikseen sovittavana työnä sopimuksen mukaan on myös lumen pois kuljettaminen. Onnettomuushetkeä edeltävänä aikana oli Kurkimäessä satanut runsaasti lunta. Ajoväyliä oli pyritty auraamaan runsaan lumentulon vuoksi. Auraamisen seurauksena raakapuun ku"
+        },
+        {
+          "surface": "Kurkimäen",
+          "char_start": 26398,
+          "char_end": 26407,
+          "heading": "2.2.2 Työskentelyolosuhteet",
+          "page": 20,
+          "evidence": "utta niissä ei huomioida lumivalleja ja niiden poistoa. Lumen pois kuljettamisesta sovitaan tapauskohtaisesti. Kuva 15. Kurkimäen raakapuun kuormauspaikan lumitilanne onnettomuuspäivänä. Alueen eteläpäädyssä näkyy lumikasa. (Kuva: Poliisi) Raakapuu"
+        },
+        {
+          "surface": "Kurkimäen",
+          "char_start": 28392,
+          "char_end": 28401,
+          "heading": "2.3.2 Asetin- ja turvalaitetallenne",
+          "page": 22,
+          "evidence": "oli 6 km/h. ## 2.3.2 Asetin- ja turvalaitetallenne Liikenteenohjauksen play-back-tallenteesta nähtiin junan saapuminen Kurkimäen raiteelle 003 ja raakapuun kuormauspaikalle tehdyt vaihtoliikkeet. Raiteet 005 ja 006 eivät ole liikenteenohjauksen val"
+        },
+        {
+          "surface": "Kurkimäessä",
+          "char_start": 28830,
+          "char_end": 28841,
+          "heading": "2.4.3 Turvallisuudenhallinta",
+          "page": 26,
+          "evidence": "teensä 81 raakapuun kuormauspaikkaa. Näistä 16:sta oli yksi tasoristeys ja 30:ssä oli tasoristeyksiä kaksi tai useampi. Kurkimäessä tasoristeyksiä oli kaksi. Väylävirasto käsittelee raakapuun kuormauspaikkoja suljettuina ratapihoina. Suljetun ratapiha"
+        },
+        {
+          "surface": "Kurkimäessä",
+          "char_start": 29666,
+          "char_end": 29677,
+          "heading": "2.4.3 Turvallisuudenhallinta",
+          "page": 26,
+          "evidence": "neuvoliikennettä. Työturvallisuuden hallinta ja toimintojen yhteensovittaminen on raakapuun kuormauspaikoilla vaativaa. Kurkimäessä ja yleisesti muissakin raakapuun kuormauspaikoissa toimii samanaikaisesti useiden eri organisaatioiden työntekijöitä. K"
+        },
+        {
+          "surface": "Kurkimäen",
+          "char_start": 30215,
+          "char_end": 30224,
+          "heading": "2.4.3 Turvallisuudenhallinta",
+          "page": 26,
+          "evidence": "ottaminen. Tutkitussa tapauksessa yhtälössä olivat lisäksi mukana ammatillisen oppilaitoksen käytännöt ja ohjeistukset. Kurkimäen kuormauspaikalla pääasiallinen määräysvallan käyttäjä on alueen käyttöoikeuksien myöntäjä, sen kunnossapidosta vastaava"
+        },
+        {
+          "surface": "Kurkimäessä",
+          "char_start": 32024,
+          "char_end": 32035,
+          "heading": "2.4.3 Turvallisuudenhallinta",
+          "page": 27,
+          "evidence": "rvallisuuskatselmuksia ja riskienarviointia raakapuun kuormauspaikoilla. Viimeisin riskienhallintasuunnitelman päivitys Kurkimäessä tehtiin 4.3.2021. Merkittäväksi riskiksi tunnistettiin silloin muun muassa ajoneuvoyhdistelmän ja vaihtotyöyksikön törm"
+        },
+        {
+          "surface": "Kurkimäen",
+          "char_start": 33435,
+          "char_end": 33444,
+          "heading": "2.4.3 Turvallisuudenhallinta",
+          "page": 27,
+          "evidence": "eisohjeita täydennetään myös paikallisilla Rautatieliikennepaikkakohtaisilla rautatieturvallisuusohjeilla, mikä tehtiin Kurkimäen osalta viimeksi 15.6.2020. Aloite ohjeiden muutoksiin tulee turvallisuuskatselmusten kautta, mutta myös paikallisilta t"
+        },
+        {
+          "surface": "Kurkimäessä",
+          "char_start": 33982,
+          "char_end": 33993,
+          "heading": "2.4.3 Turvallisuudenhallinta",
+          "page": 27,
+          "evidence": "katselmuksia kuormauspaikoille tehdään niin sanottuina kävelytarkastuksina kaksi kertaa vuodessa: keväällä ja syksyllä. Kurkimäessä viimeisin turvallisuuskatselmus ennen onnettomuutta oli 2.11.2023, ja sitä edeltävä 23.5.2023. Katselmusten pääpaino on"
+        },
+        {
+          "surface": "Kurkimäessä",
+          "char_start": 34302,
+          "char_end": 34313,
+          "heading": "2.4.3 Turvallisuudenhallinta",
+          "page": 27,
+          "evidence": "ja valaistus. Katselmuksissa havaitut puutteet kirjataan pöytäkirjaan, ja seuranta tapahtuu seuraavassa katselmuksessa. Kurkimäessä on myös esimiesvalvontaa ympäri vuoden, mikä täydentää katselmuksia. Katselmuksissa on pyrkimyksenä, että myös alueen t"
+        },
+        {
+          "surface": "Kurkimäen",
+          "char_start": 35226,
+          "char_end": 35235,
+          "heading": "2.4.3 Turvallisuudenhallinta",
+          "page": 28,
+          "evidence": "iittyy kuittausvelvollisuus. Ohjeiden toimivuus arvioidaan turvallisuuskatselmusten yhteydessä. SAKKY ryhtyi käyttämään Kurkimäen kuormauspaikkaa harjoittelualueena EU-rahoitteisten hankkeiden myötä, joita toteutettiin yhteistyössä metsäalan yrityst"
+        },
+        {
+          "surface": "Kurkimäki",
+          "char_start": 43697,
+          "char_end": 43706,
+          "heading": "Väyläviraston ohjeissa 21/2021 ohjeistetaan rataverkon raakapuun",
+          "page": 31,
+          "evidence": "ta kalustosta laskeutuminen on tarkoittaa, että liike on pysäytettävä. 8 Väyläviraston ohjeita 15/2022. VR-Yhtymä Oyj:n Kurkimäki RT-ohjeen mukaan raiteilla 005 ja 006 on huomioitava ajojohtimien päättyminen ja vaunut on jätettävä vaunujen kohdistus"
+        },
+        {
+          "surface": "Kurkimäen",
+          "char_start": 57805,
+          "char_end": 57814,
+          "heading": "5.3 Toteutetut toimenpiteet",
+          "page": 46,
+          "evidence": "ttejä sekä ajoneuvoliikenteelle 15 km/h nopeusrajoituksen osoittavia merkkejä. Kyltti ja nopeusmerkki on asennettu myös Kurkimäen kuormauspaikalle. Väylävirasto järjesti Kurkimäen kuormauspaikalla katselmuksen ja riskien arvioinnin, johon osallistui"
+        },
+        {
+          "surface": "Kurkimäen",
+          "char_start": 57855,
+          "char_end": 57864,
+          "heading": "5.3 Toteutetut toimenpiteet",
+          "page": 46,
+          "evidence": "ituksen osoittavia merkkejä. Kyltti ja nopeusmerkki on asennettu myös Kurkimäen kuormauspaikalle. Väylävirasto järjesti Kurkimäen kuormauspaikalla katselmuksen ja riskien arvioinnin, johon osallistuivat laajasti kaikki alueen toimijat. Riskien arvio"
+        },
+        {
+          "surface": "Kurkimäen",
+          "char_start": 58356,
+          "char_end": 58365,
+          "heading": "5.3 Toteutetut toimenpiteet",
+          "page": 46,
+          "evidence": "teuttamaan turvallisuutta parantavia toimenpiteitä. Savon ammattiopisto (Sakky) toteutti riskien ja vaarojen arvioinnin Kurkimäen raakapuun kuormauspaikalla 28.5.2024 ja laati sen perusteella ohjeistukset alueella toimimiseen. 14 www.koulutukset."
+        },
+        {
+          "surface": "Kurkimäessä",
+          "char_start": 61292,
+          "char_end": 61303,
+          "heading": "YHTEENVETO TUTKINTASELOSTUSLUONNOKSESTA SAADUISTA LAUSUNNOISTA",
+          "page": 48,
+          "evidence": "suunnittelun yleinen ongelma on, ettei suunnittelussa ole huomioitu aurauksesta kertyvän lumen sijoittelua. Esimerkiksi Kurkimäessä lumikasojen sijoittelu saattoi olla osatekijänä onnettomuuteen. Lausunnon mukaan raakapuuterminaalien kunnossapito on y"
+        },
+        {
+          "surface": "Kurkimäen",
+          "char_start": 62142,
+          "char_end": 62151,
+          "heading": "YHTEENVETO TUTKINTASELOSTUSLUONNOKSESTA SAADUISTA LAUSUNNOISTA",
+          "page": 49,
+          "evidence": "ja tuo esille turvallisuuden parantamiseksi toteuttamiaan toimenpiteitä. Itä-Suomen poliisilaitos esittää lausunnossaan Kurkimäen raideliikenneonnettomuudesta kaksi havaintoa liittyen kuvien selityksiin. Savon ammattiopisto (Sakky) tuo lausunnossaan"
+        }
+      ]
+    },
+    {
+      "name": "1804",
+      "surfaces": [
+        "1804",
+        "rataosalla numero 1804",
+        "Suonenjoen ja Kuopion välisellä rataosalla numero 1804"
+      ],
+      "category": "line",
+      "relation": "site",
+      "relation_detail": "line of the accident location",
+      "confidence": 1.0,
+      "mentions": [
+        {
+          "surface": "Suonenjoen ja Kuopion välisellä rataosalla numero 1804",
+          "char_start": 164,
+          "char_end": 218,
+          "heading": "1.1.1 Tapahtuma-aika ja -paikka",
+          "page": 5,
+          "evidence": "us tapahtui tiistaina 6.2.2024 kello 13.49 Kurkimäen raakapuun kuormauspaikalla Kurkimäen lastaustie -tasoristeyksessä, Suonenjoen ja Kuopion välisellä rataosalla numero 1804, ratakilometrillä 0444+0392. Kuva 1. Onnettomuus tapahtui Kuopion eteläpuolella sijaitsevalla Kurkimäen raakapuun kuorm"
+        },
+        {
+          "surface": "rataosalla numero 1804",
+          "char_start": 196,
+          "char_end": 218,
+          "heading": "1.1.1 Tapahtuma-aika ja -paikka",
+          "page": 5,
+          "evidence": "ello 13.49 Kurkimäen raakapuun kuormauspaikalla Kurkimäen lastaustie -tasoristeyksessä, Suonenjoen ja Kuopion välisellä rataosalla numero 1804, ratakilometrillä 0444+0392. Kuva 1. Onnettomuus tapahtui Kuopion eteläpuolella sijaitsevalla Kurkimäen raakapuun kuorm"
+        },
+        {
+          "surface": "1804",
+          "char_start": 214,
+          "char_end": 218,
+          "heading": "1.1.1 Tapahtuma-aika ja -paikka",
+          "page": 5,
+          "evidence": "en raakapuun kuormauspaikalla Kurkimäen lastaustie -tasoristeyksessä, Suonenjoen ja Kuopion välisellä rataosalla numero 1804, ratakilometrillä 0444+0392. Kuva 1. Onnettomuus tapahtui Kuopion eteläpuolella sijaitsevalla Kurkimäen raakapuun kuorm"
+        }
+      ]
+    },
+    {
+      "name": "Suonenjoki",
+      "surfaces": [
+        "Suonenjoen"
+      ],
+      "category": "station",
+      "relation": "section_endpoint",
+      "relation_detail": "section endpoint",
+      "confidence": 1.0,
+      "mentions": [
+        {
+          "surface": "Suonenjoen",
+          "char_start": 164,
+          "char_end": 174,
+          "heading": "1.1.1 Tapahtuma-aika ja -paikka",
+          "page": 5,
+          "evidence": "us tapahtui tiistaina 6.2.2024 kello 13.49 Kurkimäen raakapuun kuormauspaikalla Kurkimäen lastaustie -tasoristeyksessä, Suonenjoen ja Kuopion välisellä rataosalla numero 1804, ratakilometrillä 0444+0392. Kuva 1. Onnettomuus tapahtui Kuopion eteläpuol"
+        }
+      ]
+    },
+    {
+      "name": "Kuopio",
+      "surfaces": [
+        "Kuopion",
+        "Kuopioon"
+      ],
+      "category": "station",
+      "relation": "section_endpoint",
+      "relation_detail": "section endpoint",
+      "confidence": 1.0,
+      "mentions": [
+        {
+          "surface": "Kuopion",
+          "char_start": 178,
+          "char_end": 185,
+          "heading": "1.1.1 Tapahtuma-aika ja -paikka",
+          "page": 5,
+          "evidence": "istaina 6.2.2024 kello 13.49 Kurkimäen raakapuun kuormauspaikalla Kurkimäen lastaustie -tasoristeyksessä, Suonenjoen ja Kuopion välisellä rataosalla numero 1804, ratakilometrillä 0444+0392. Kuva 1. Onnettomuus tapahtui Kuopion eteläpuolella sijait"
+        },
+        {
+          "surface": "Kuopion",
+          "char_start": 277,
+          "char_end": 284,
+          "heading": "1.1.1 Tapahtuma-aika ja -paikka",
+          "page": 5,
+          "evidence": "sessä, Suonenjoen ja Kuopion välisellä rataosalla numero 1804, ratakilometrillä 0444+0392. Kuva 1. Onnettomuus tapahtui Kuopion eteläpuolella sijaitsevalla Kurkimäen raakapuun kuormauspaikalla. (Pohjakartta: Väylävirasto, Merkinnät: OTKES) ## 1.1"
+        },
+        {
+          "surface": "Kuopion",
+          "char_start": 4058,
+          "char_end": 4065,
+          "heading": "1.1.2 Tapahtumien kuvaus",
+          "page": 8,
+          "evidence": "aan kohti raiteen 006 tasoristeystä ja poistumistietä. Toinen ajoneuvoyhdistelmä oli puolestaan kääntyneenä pohjoiseen, Kuopion suuntaan, joten sitä kuljettanut opiskelija ajoi ensin kohti raakapuun kuormauspaikan pohjoispäätä. Siellä hän kiersi p"
+        },
+        {
+          "surface": "Kuopioon",
+          "char_start": 12943,
+          "char_end": 12951,
+          "heading": "2.1.2 Rata ja tasoristeys",
+          "page": 15,
+          "evidence": "n suuremman omapainon osalta, koska niissä on Sa-3 keskuspuskimet. ## 2.1.2 Rata ja tasoristeys Rataosuus Pieksämäeltä Kuopioon on pääosin yksiraiteinen. Kurkimäen liikennepaikalla rata on 734 metrin matkalta kolmeraiteinen. Raide 001 on pääraide,"
+        }
+      ]
+    },
+    {
+      "name": "Pieksämäki",
+      "surfaces": [
+        "Pieksämäeltä",
+        "Pieksämäen"
+      ],
+      "category": "station",
+      "relation": "route_point",
+      "relation_detail": "origin station of train T4215",
+      "confidence": 1.0,
+      "mentions": [
+        {
+          "surface": "Pieksämäen",
+          "char_start": 457,
+          "char_end": 467,
+          "heading": "1.1.2 Tapahtumien kuvaus",
+          "page": 5,
+          "evidence": "mauspaikalla. (Pohjakartta: Väylävirasto, Merkinnät: OTKES) ## 1.1.2 Tapahtumien kuvaus Veturinkuljettaja aloitti työt Pieksämäen varikolla 6.2.2024 kello 10.00. Hänen tehtävänään oli kuljettaa Sr3-sähköveturista ja 24 tyhjästä raakapuuvaunusta koos"
+        },
+        {
+          "surface": "Pieksämäeltä",
+          "char_start": 603,
+          "char_end": 615,
+          "heading": "1.1.2 Tapahtumien kuvaus",
+          "page": 5,
+          "evidence": "024 kello 10.00. Hänen tehtävänään oli kuljettaa Sr3-sähköveturista ja 24 tyhjästä raakapuuvaunusta koostuva juna T4215 Pieksämäeltä Kurkimäelle. Kurkimäessä veturinkuljettajan oli tarkoitus yhteistyössä vaihtotyönjohtajan kanssa siirtää ensin lastatut"
+        },
+        {
+          "surface": "Pieksämäeltä",
+          "char_start": 12930,
+          "char_end": 12942,
+          "heading": "2.1.2 Rata ja tasoristeys",
+          "page": 15,
+          "evidence": "unuista hiukan suuremman omapainon osalta, koska niissä on Sa-3 keskuspuskimet. ## 2.1.2 Rata ja tasoristeys Rataosuus Pieksämäeltä Kuopioon on pääosin yksiraiteinen. Kurkimäen liikennepaikalla rata on 734 metrin matkalta kolmeraiteinen. Raide 001 on"
+        }
+      ]
+    },
+    {
+      "name": "0444+0392",
+      "surfaces": [
+        "0444+0392",
+        "ratakilometrillä 0444+0392"
+      ],
+      "category": "kilometre post",
+      "relation": "site",
+      "relation_detail": "kilometre position of the accident",
+      "confidence": 1.0,
+      "mentions": [
+        {
+          "surface": "ratakilometrillä 0444+0392",
+          "char_start": 220,
+          "char_end": 246,
+          "heading": "1.1.1 Tapahtuma-aika ja -paikka",
+          "page": 5,
+          "evidence": "kapuun kuormauspaikalla Kurkimäen lastaustie -tasoristeyksessä, Suonenjoen ja Kuopion välisellä rataosalla numero 1804, ratakilometrillä 0444+0392. Kuva 1. Onnettomuus tapahtui Kuopion eteläpuolella sijaitsevalla Kurkimäen raakapuun kuormauspaikalla. (Pohjakartta: V"
+        },
+        {
+          "surface": "0444+0392",
+          "char_start": 237,
+          "char_end": 246,
+          "heading": "1.1.1 Tapahtuma-aika ja -paikka",
+          "page": 5,
+          "evidence": "ikalla Kurkimäen lastaustie -tasoristeyksessä, Suonenjoen ja Kuopion välisellä rataosalla numero 1804, ratakilometrillä 0444+0392. Kuva 1. Onnettomuus tapahtui Kuopion eteläpuolella sijaitsevalla Kurkimäen raakapuun kuormauspaikalla. (Pohjakartta: V"
+        },
+        {
+          "surface": "ratakilometrillä 0444+0392",
+          "char_start": 14362,
+          "char_end": 14388,
+          "heading": "2.1.2 Rata ja tasoristeys",
+          "page": 16,
+          "evidence": "auspaikalla on kaksi varoituslaitteetonta tasoristeystä. Raiteen 005 tasoristeyksen tunnus on KRM/09 ja sen sijainti on ratakilometrillä 0444+0392. Raiteen 006 tasoristeyksen tunnus on KRM/08 ja sijainti ratakilometri 0444+0351. Tasoristeysten kannet ovat puuta. Tas"
+        },
+        {
+          "surface": "0444+0392",
+          "char_start": 14379,
+          "char_end": 14388,
+          "heading": "2.1.2 Rata ja tasoristeys",
+          "page": 16,
+          "evidence": "ksi varoituslaitteetonta tasoristeystä. Raiteen 005 tasoristeyksen tunnus on KRM/09 ja sen sijainti on ratakilometrillä 0444+0392. Raiteen 006 tasoristeyksen tunnus on KRM/08 ja sijainti ratakilometri 0444+0351. Tasoristeysten kannet ovat puuta. Tas"
+        }
+      ]
+    },
+    {
+      "name": "Kurkimäen lastaustie",
+      "surfaces": [
+        "Kurkimäen lastaustie",
+        "KRM/09",
+        "raiteen 005 tasoristeys",
+        "raiteen 005 tasoristeyksen",
+        "raiteen 005 tasoristeykseen",
+        "raiteen 005 tasoristeystä"
+      ],
+      "category": "level crossing",
+      "relation": "site",
+      "relation_detail": "struck level crossing",
+      "confidence": 1.0,
+      "mentions": [
+        {
+          "surface": "Kurkimäen lastaustie",
+          "char_start": 124,
+          "char_end": 144,
+          "heading": "1.1.1 Tapahtuma-aika ja -paikka",
+          "page": 5,
+          "evidence": ".1.1 Tapahtuma-aika ja -paikka Onnettomuus tapahtui tiistaina 6.2.2024 kello 13.49 Kurkimäen raakapuun kuormauspaikalla Kurkimäen lastaustie -tasoristeyksessä, Suonenjoen ja Kuopion välisellä rataosalla numero 1804, ratakilometrillä 0444+0392. Kuva 1. Onnettom"
+        },
+        {
+          "surface": "raiteen 005 tasoristeyksen",
+          "char_start": 4721,
+          "char_end": 4747,
+          "heading": "1.1.2 Tapahtumien kuvaus",
+          "page": 8,
+          "evidence": "a. Toista ajoneuvoyhdistelmää kuljettanut opiskelija jatkoi puolestaan etelään tasoristeysten suuntaan. Hän tiesi, että raiteen 005 tasoristeyksen kautta pääsee raiteen vieressä kulkevalle, pohjoisen suuntaan vievälle tielle, jota hän voisi käyttää vaihtoehtoisena p"
+        },
+        {
+          "surface": "KRM/09",
+          "char_start": 14336,
+          "char_end": 14342,
+          "heading": "2.1.2 Rata ja tasoristeys",
+          "page": 16,
+          "evidence": "Kurkimäen raakapuun kuormauspaikalla on kaksi varoituslaitteetonta tasoristeystä. Raiteen 005 tasoristeyksen tunnus on KRM/09 ja sen sijainti on ratakilometrillä 0444+0392. Raiteen 006 tasoristeyksen tunnus on KRM/08 ja sijainti ratakilometri 04"
+        },
+        {
+          "surface": "raiteen 005 tasoristeystä",
+          "char_start": 14738,
+          "char_end": 14763,
+          "heading": "2.1.2 Rata ja tasoristeys",
+          "page": 16,
+          "evidence": "soristeyksen vasemmalla puolella on rautatien kaksi- tai useampiraiteisen tasoristeyksen varoitusmerkki. Lähestyttäessä raiteen 005 tasoristeystä raiteen 003 puolelta, on vastaava varoitusmerkki oikealla puolella. Raiteiden 005 ja 006 välissä ei ole varoitusmerkkej"
+        },
+        {
+          "surface": "raiteen 005 tasoristeyksen",
+          "char_start": 26925,
+          "char_end": 26951,
+          "heading": "2.2.2 Työskentelyolosuhteet",
+          "page": 21,
+          "evidence": "ie) pitkin. Tie kulkee ensin raiteen 006 tasoristeyksen kautta kuormauspaikalle ja jatkuu noin 60 metrin jälkeen toisen raiteen 005 tasoristeyksen kautta ajotielle, joka kulkee pohjoisen suuntaan kiertäen kuormauspaikan. Ajotie jatkuu päättyvien kuormausraiteiden ym"
+        },
+        {
+          "surface": "raiteen 005 tasoristeystä",
+          "char_start": 48841,
+          "char_end": 48866,
+          "heading": "3.1.3 Puutavara-autonkuljettajan toiminta tasoristeykseen tultaessa",
+          "page": 40,
+          "evidence": "eri suuntiin. Raiteen R006 tasoristeyksen ollessa tukkiutuneena onnettomuusajoneuvon kuljettaja teki ratkaisun käyttää raiteen 005 tasoristeystä poistuessaan alueelta, vaikka alueelta oli mahdollisuus poistua myös ylittämättä tasoristeystä. Ratkaisuun saattoi vaik"
+        },
+        {
+          "surface": "raiteen 005 tasoristeystä",
+          "char_start": 49639,
+          "char_end": 49664,
+          "heading": "3.1.3 Puutavara-autonkuljettajan toiminta tasoristeykseen tultaessa",
+          "page": 40,
+          "evidence": "sen merkinnät olivat osin puutteelliset eikä siinä ollut varoitusvaloja tai puomeja. Lähestyttäessä puupinojen välistä raiteen 005 tasoristeystä oli tehtävä tiukka, lähes 90 asteen käännös oikealle tasoristeyksen tasolle yltävän puutavarapinon takia. Ahtaalla rist"
+        }
+      ]
+    },
+    {
+      "name": "raide 005",
+      "surfaces": [
+        "raiteelta 005",
+        "raiteelle 005",
+        "raiteen 005",
+        "raiteilla 005",
+        "raiteet 005",
+        "raiteista 005",
+        "vitosen"
+      ],
+      "category": "track",
+      "relation": "site",
+      "relation_detail": "track where the accident occurred",
+      "confidence": 1.0,
+      "mentions": [
+        {
+          "surface": "raiteelta 005",
+          "char_start": 776,
+          "char_end": 789,
+          "heading": "1.1.2 Tapahtumien kuvaus",
+          "page": 5,
+          "evidence": "jan oli tarkoitus yhteistyössä vaihtotyönjohtajan kanssa siirtää ensin lastatut raakapuuvaunut raakapuun kuormauspaikan raiteelta 005 raiteelle 006 ja sen jälkeen siirtää tyhjät raakapuuvaunut raiteelle 005. Juna saapui Kurkimäen raiteelle 003 kello 12."
+        },
+        {
+          "surface": "raiteelle 005",
+          "char_start": 849,
+          "char_end": 862,
+          "heading": "1.1.2 Tapahtumien kuvaus",
+          "page": 5,
+          "evidence": "statut raakapuuvaunut raakapuun kuormauspaikan raiteelta 005 raiteelle 006 ja sen jälkeen siirtää tyhjät raakapuuvaunut raiteelle 005. Juna saapui Kurkimäen raiteelle 003 kello 12.43. Vaihtotyönjohtaja saapui Kurkimäkeen autolla. Kuva 2. Juna T4215 saap"
+        },
+        {
+          "surface": "raiteelle 005",
+          "char_start": 1437,
+          "char_end": 1450,
+          "heading": "1.1.2 Tapahtumien kuvaus",
+          "page": 6,
+          "evidence": "uvan saatuaan hän käänsi vaihteen V005 raakapuun kuormauspaikan suuntaan ja antoi kuljettajalle luvan siirtyä veturilla raiteelle 005 kiinni kuormattuihin raakapuuvaunuihin. Veturin ja vaunun välin kytkennän jälkeen vaihtotyönjohtaja poisti vaunun pysäy"
+        },
+        {
+          "surface": "raiteelta 005",
+          "char_start": 1707,
+          "char_end": 1720,
+          "heading": "1.1.2 Tapahtumien kuvaus",
+          "page": 6,
+          "evidence": "ohdon latautumisen jälkeen hän ja veturinkuljettaja suorittivat jarrujen testauksen. Kuva 3. Kuormatut vaunut vedettiin raiteelta 005 Airakselan suuntaan vaihteen V007 taakse. (Piirros: OTKES) Vaihtotyönjohtaja ilmoitti veturinkuljettajalle radiolla, et"
+        },
+        {
+          "surface": "raiteelta 005",
+          "char_start": 1938,
+          "char_end": 1951,
+          "heading": "1.1.2 Tapahtumien kuvaus",
+          "page": 7,
+          "evidence": "ettajalle radiolla, että heillä on lupa ohi pääopastimen Airakselan liikennepaikan suuntaan. Kuormatut vaunut vedettiin raiteelta 005 vaihteen V007 taakse ja työnnettiin sen jälkeen raiteelle 006. Koska vaihtotyöt tehtiin sähköveturilla, veturi pysäytet"
+        },
+        {
+          "surface": "raiteelle 005",
+          "char_start": 2497,
+          "char_end": 2510,
+          "heading": "1.1.2 Tapahtumien kuvaus",
+          "page": 7,
+          "evidence": "yönjohtaja siirsivät veturin raiteelle 003 ja kytkivät sen tyhjiin raakapuuvaunuihin. Tyhjät vaunut oli tarkoitus viedä raiteelle 005 ja jättää välittömästi tasoristeyksen taakse. Kuva 5. Tyhjät vaunut vedettiin raiteelta 003 vaihteen V005 taakse. (Piir"
+        },
+        {
+          "surface": "raiteelle 005",
+          "char_start": 2846,
+          "char_end": 2859,
+          "heading": "1.1.2 Tapahtumien kuvaus",
+          "page": 7,
+          "evidence": "stauksen, minkä jälkeen vaunusto vedettiin vaihteen V005 taakse, ja vaihtotyönjohtaja käänsi vaihteen johtamaan yksikön raiteelle 005. Vaihtotyönjohtaja asettui seisomaan yksikön kulkusuunnassa ensimmäisen vaunun astimelle ja ohjasi yksikön liikettä rad"
+        },
+        {
+          "surface": "raiteen 005",
+          "char_start": 4721,
+          "char_end": 4732,
+          "heading": "1.1.2 Tapahtumien kuvaus",
+          "page": 8,
+          "evidence": "a. Toista ajoneuvoyhdistelmää kuljettanut opiskelija jatkoi puolestaan etelään tasoristeysten suuntaan. Hän tiesi, että raiteen 005 tasoristeyksen kautta pääsee raiteen vieressä kulkevalle, pohjoisen suuntaan vievälle tielle, jota hän voisi käyttää va"
+        },
+        {
+          "surface": "vitosen",
+          "char_start": 6366,
+          "char_end": 6373,
+          "heading": "1.1.2 Tapahtumien kuvaus",
+          "page": 9,
+          "evidence": "estä. Vaihtotyönjohtaja totesi veturinkuljettajalle rauhallisesti radiolla: ' Joo nythän tuo auto mänössa varmaan tonne vitosen varteen, otti vähän lähelle otappas, otappas punanen 1 vaikka. ' Veturin kulunrekisteröintilaitteen tallenteen mukaan"
+        },
+        {
+          "surface": "raiteista 005",
+          "char_start": 13322,
+          "char_end": 13335,
+          "heading": "2.1.2 Rata ja tasoristeys",
+          "page": 15,
+          "evidence": "ukaan välille 100 -140 km/h. Raiteilla 002 ja 003 suurin sallittu nopeus on 60 km/h. Raakapuun kuormauspaikka muodostuu raiteista 005 ja 006. Raakapuun kuormauspaikalle vievä raide haarautuu raiteesta 003 vaihteella V005, joka on paikallisesti ohjattu j"
+        },
+        {
+          "surface": "raiteilla 005",
+          "char_start": 13619,
+          "char_end": 13632,
+          "heading": "2.1.2 Rata ja tasoristeys",
+          "page": 15,
+          "evidence": "hdistää paikallisesti ohjattu vaihde V007. Raiteet 005 ja 006 on suojattu raiteensuluilla Sp001. Suurin sallittu nopeus raiteilla 005 ja 006 on 35 km/h. Kurkimäen raiteen 001 kiskotus on 60E1-kiskoa ja raiteiden 002 -006 kiskotus 54E1-kiskoa. Ratapölkyt"
+        },
+        {
+          "surface": "raiteen 005",
+          "char_start": 14738,
+          "char_end": 14749,
+          "heading": "2.1.2 Rata ja tasoristeys",
+          "page": 16,
+          "evidence": "soristeyksen vasemmalla puolella on rautatien kaksi- tai useampiraiteisen tasoristeyksen varoitusmerkki. Lähestyttäessä raiteen 005 tasoristeystä raiteen 003 puolelta, on vastaava varoitusmerkki oikealla puolella. Raiteiden 005 ja 006 välissä ei ole v"
+        },
+        {
+          "surface": "raiteet 005",
+          "char_start": 15339,
+          "char_end": 15350,
+          "heading": "2.1.3 Turvalaitteet",
+          "page": 16,
+          "evidence": "mäen liikennepaikalla valvonnan piirissä ovat raiteet 001, 002 ja 003 sekä vaihteet V001-V004. Raakapuun kuormauspaikan raiteet 005 ja 006 sekä vaihteet V007 ja V005 ja raiteensulku Sp001 eivät ole liikenteenohjauksen valvonnassa. Raakapuun kuormauspa"
+        },
+        {
+          "surface": "raiteet 005",
+          "char_start": 15475,
+          "char_end": 15486,
+          "heading": "2.1.3 Turvalaitteet",
+          "page": 16,
+          "evidence": "06 sekä vaihteet V007 ja V005 ja raiteensulku Sp001 eivät ole liikenteenohjauksen valvonnassa. Raakapuun kuormauspaikan raiteet 005 ja 006 on varustettu raiteensuluilla, jotka on sijoitettu vaihteen V007 jälkeen. Raiteensulut ovat mekaanisesti yhteen"
+        },
+        {
+          "surface": "raiteelta 005",
+          "char_start": 19528,
+          "char_end": 19541,
+          "heading": "2.2.2 Työskentelyolosuhteet",
+          "page": 18,
+          "evidence": "assa raiteiden käytössä poikkeavat toisistaan. Yksi käytäntö on, että vaihtotyönjohtaja voi siirrättää kuormatut vaunut raiteelta 005 tai 006 lähtevän junan raiteelle 002, jolloin vaunut eivät aiheuta häiriötä raakapuun kuormauspaikan ajoneuvoliikenteel"
+        },
+        {
+          "surface": "raiteen 005",
+          "char_start": 26925,
+          "char_end": 26936,
+          "heading": "2.2.2 Työskentelyolosuhteet",
+          "page": 21,
+          "evidence": "ie) pitkin. Tie kulkee ensin raiteen 006 tasoristeyksen kautta kuormauspaikalle ja jatkuu noin 60 metrin jälkeen toisen raiteen 005 tasoristeyksen kautta ajotielle, joka kulkee pohjoisen suuntaan kiertäen kuormauspaikan. Ajotie jatkuu päättyvien kuorm"
+        },
+        {
+          "surface": "raiteilla 005",
+          "char_start": 43724,
+          "char_end": 43737,
+          "heading": "Väyläviraston ohjeissa 21/2021 ohjeistetaan rataverkon raakapuun",
+          "page": 31,
+          "evidence": "on tarkoittaa, että liike on pysäytettävä. 8 Väyläviraston ohjeita 15/2022. VR-Yhtymä Oyj:n Kurkimäki RT-ohjeen mukaan raiteilla 005 ja 006 on huomioitava ajojohtimien päättyminen ja vaunut on jätettävä vaunujen kohdistuspaikka -merkinnän kohdalle. ##"
+        },
+        {
+          "surface": "raiteen 005",
+          "char_start": 48841,
+          "char_end": 48852,
+          "heading": "3.1.3 Puutavara-autonkuljettajan toiminta tasoristeykseen tultaessa",
+          "page": 40,
+          "evidence": "eri suuntiin. Raiteen R006 tasoristeyksen ollessa tukkiutuneena onnettomuusajoneuvon kuljettaja teki ratkaisun käyttää raiteen 005 tasoristeystä poistuessaan alueelta, vaikka alueelta oli mahdollisuus poistua myös ylittämättä tasoristeystä. Ratkaisuu"
+        },
+        {
+          "surface": "raiteen 005",
+          "char_start": 49639,
+          "char_end": 49650,
+          "heading": "3.1.3 Puutavara-autonkuljettajan toiminta tasoristeykseen tultaessa",
+          "page": 40,
+          "evidence": "sen merkinnät olivat osin puutteelliset eikä siinä ollut varoitusvaloja tai puomeja. Lähestyttäessä puupinojen välistä raiteen 005 tasoristeystä oli tehtävä tiukka, lähes 90 asteen käännös oikealle tasoristeyksen tasolle yltävän puutavarapinon takia."
+        }
+      ]
+    },
+    {
+      "name": "raide 003",
+      "surfaces": [
+        "raiteelle 003",
+        "raiteen 003",
+        "raiteelta 003",
+        "raiteella 003"
+      ],
+      "category": "track",
+      "relation": "route_point",
+      "relation_detail": "arrival track of train T4215",
+      "confidence": 0.95,
+      "mentions": [
+        {
+          "surface": "raiteelle 003",
+          "char_start": 886,
+          "char_end": 899,
+          "heading": "1.1.2 Tapahtumien kuvaus",
+          "page": 5,
+          "evidence": "auspaikan raiteelta 005 raiteelle 006 ja sen jälkeen siirtää tyhjät raakapuuvaunut raiteelle 005. Juna saapui Kurkimäen raiteelle 003 kello 12.43. Vaihtotyönjohtaja saapui Kurkimäkeen autolla. Kuva 2. Juna T4215 saapui raiteelle 003. (Piirros: OTKES, ei"
+        },
+        {
+          "surface": "raiteelle 003",
+          "char_start": 985,
+          "char_end": 998,
+          "heading": "1.1.2 Tapahtumien kuvaus",
+          "page": 6,
+          "evidence": "una saapui Kurkimäen raiteelle 003 kello 12.43. Vaihtotyönjohtaja saapui Kurkimäkeen autolla. Kuva 2. Juna T4215 saapui raiteelle 003. (Piirros: OTKES, ei mittakaavassa) Veturinkuljettaja pyysi Savon alueen liikenneohjaajalta luvan veturin siirtämiseen,"
+        },
+        {
+          "surface": "raiteen 003",
+          "char_start": 1152,
+          "char_end": 1163,
+          "heading": "1.1.2 Tapahtumien kuvaus",
+          "page": 6,
+          "evidence": "a) Veturinkuljettaja pyysi Savon alueen liikenneohjaajalta luvan veturin siirtämiseen, minkä jälkeen hän siirsi veturin raiteen 003 toiseen päähän, juuri tuotujen tyhjien vaunujen taakse, vaihteen V005 eteen. Vaihtotyönjohtaja pyysi liikenneohjaajalta"
+        },
+        {
+          "surface": "raiteelle 003",
+          "char_start": 2406,
+          "char_end": 2419,
+          "heading": "1.1.2 Tapahtumien kuvaus",
+          "page": 7,
+          "evidence": "n ajaksi tasoristeyksen päälle. (Piirros: OTKES) Tämän jälkeen veturinkuljettaja ja vaihtotyönjohtaja siirsivät veturin raiteelle 003 ja kytkivät sen tyhjiin raakapuuvaunuihin. Tyhjät vaunut oli tarkoitus viedä raiteelle 005 ja jättää välittömästi tasor"
+        },
+        {
+          "surface": "raiteelta 003",
+          "char_start": 2589,
+          "char_end": 2602,
+          "heading": "1.1.2 Tapahtumien kuvaus",
+          "page": 7,
+          "evidence": "vaunut oli tarkoitus viedä raiteelle 005 ja jättää välittömästi tasoristeyksen taakse. Kuva 5. Tyhjät vaunut vedettiin raiteelta 003 vaihteen V005 taakse. (Piirros: OTKES) Jarrujohdon latautumisen jälkeen kuljettaja ja vaihtotyönjohtaja tekivät jarruje"
+        },
+        {
+          "surface": "raiteen 003",
+          "char_start": 14764,
+          "char_end": 14775,
+          "heading": "2.1.2 Rata ja tasoristeys",
+          "page": 16,
+          "evidence": "olella on rautatien kaksi- tai useampiraiteisen tasoristeyksen varoitusmerkki. Lähestyttäessä raiteen 005 tasoristeystä raiteen 003 puolelta, on vastaava varoitusmerkki oikealla puolella. Raiteiden 005 ja 006 välissä ei ole varoitusmerkkejä. ## 2.1.3"
+        },
+        {
+          "surface": "raiteelle 003",
+          "char_start": 28402,
+          "char_end": 28415,
+          "heading": "2.3.2 Asetin- ja turvalaitetallenne",
+          "page": 22,
+          "evidence": ". ## 2.3.2 Asetin- ja turvalaitetallenne Liikenteenohjauksen play-back-tallenteesta nähtiin junan saapuminen Kurkimäen raiteelle 003 ja raakapuun kuormauspaikalle tehdyt vaihtoliikkeet. Raiteet 005 ja 006 eivät ole liikenteenohjauksen valvonnassa ja ni"
+        }
+      ]
+    },
+    {
+      "name": "raide 006",
+      "surfaces": [
+        "raiteelle 006",
+        "raiteen 006",
+        "raiteilla 006",
+        "raiteista 006",
+        "raiteet 006"
+      ],
+      "category": "track",
+      "relation": "route_point",
+      "relation_detail": "track used during shunting movement",
+      "confidence": 0.9,
+      "mentions": [
+        {
+          "surface": "raiteelle 006",
+          "char_start": 790,
+          "char_end": 803,
+          "heading": "1.1.2 Tapahtumien kuvaus",
+          "page": 5,
+          "evidence": "tus yhteistyössä vaihtotyönjohtajan kanssa siirtää ensin lastatut raakapuuvaunut raakapuun kuormauspaikan raiteelta 005 raiteelle 006 ja sen jälkeen siirtää tyhjät raakapuuvaunut raiteelle 005. Juna saapui Kurkimäen raiteelle 003 kello 12.43. Vaihtotyön"
+        },
+        {
+          "surface": "raiteelle 006",
+          "char_start": 2000,
+          "char_end": 2013,
+          "heading": "1.1.2 Tapahtumien kuvaus",
+          "page": 7,
+          "evidence": "selan liikennepaikan suuntaan. Kuormatut vaunut vedettiin raiteelta 005 vaihteen V007 taakse ja työnnettiin sen jälkeen raiteelle 006. Koska vaihtotyöt tehtiin sähköveturilla, veturi pysäytettiin riittävän etäälle ajojohdon päätekohdasta. Kuormatut vaun"
+        },
+        {
+          "surface": "raiteen 006",
+          "char_start": 2166,
+          "char_end": 2177,
+          "heading": "1.1.2 Tapahtumien kuvaus",
+          "page": 7,
+          "evidence": "eturilla, veturi pysäytettiin riittävän etäälle ajojohdon päätekohdasta. Kuormatut vaunut jätettiin vaihtotöiden ajaksi raiteen 006 ylittävän tasoristeyksen päälle. Kuva 4. Kuormatut vaunut työnnettiin raiteelle 006 ja jätettiin vaihtotöiden ajaksi ta"
+        },
+        {
+          "surface": "raiteelle 006",
+          "char_start": 2248,
+          "char_end": 2261,
+          "heading": "1.1.2 Tapahtumien kuvaus",
+          "page": 7,
+          "evidence": "vaunut jätettiin vaihtotöiden ajaksi raiteen 006 ylittävän tasoristeyksen päälle. Kuva 4. Kuormatut vaunut työnnettiin raiteelle 006 ja jätettiin vaihtotöiden ajaksi tasoristeyksen päälle. (Piirros: OTKES) Tämän jälkeen veturinkuljettaja ja vaihtotyönj"
+        },
+        {
+          "surface": "raiteen 006",
+          "char_start": 3694,
+          "char_end": 3705,
+          "heading": "1.1.2 Tapahtumien kuvaus",
+          "page": 7,
+          "evidence": "iin kuormat takaisin pinoihin. Harjoitusten päätyttyä opiskelijoiden aikomuksena oli poistua raakapuun kuormauspaikalta raiteen 006 tasoristeyksen kautta poistumistielle. Ajoneuvoyhdistelmät lähtivät liikkeelle kello 13.45. Ensimmäisen ajoneuvoyhdiste"
+        },
+        {
+          "surface": "raiteen 006",
+          "char_start": 3948,
+          "char_end": 3959,
+          "heading": "1.1.2 Tapahtumien kuvaus",
+          "page": 8,
+          "evidence": "n keula osoitti jo lähtötilanteessa etelään, Airakselan suuntaan, joten sitä kuljettanut opiskelija lähti ajamaan kohti raiteen 006 tasoristeystä ja poistumistietä. Toinen ajoneuvoyhdistelmä oli puolestaan kääntyneenä pohjoiseen, Kuopion suuntaan, jot"
+        },
+        {
+          "surface": "raiteen 006",
+          "char_start": 4248,
+          "char_end": 4259,
+          "heading": "1.1.2 Tapahtumien kuvaus",
+          "page": 8,
+          "evidence": "aakapuun kuormauspaikan pohjoispäätä. Siellä hän kiersi puutavarapinon päädyn ja kääntyi takaisin etelän suuntaan kohti raiteen 006 tasoristeystä. Kun toinen opiskelija oli ajanut kahden puutavarapinon välissä noin minuutin, tuli ensimmäinen ajoneuvoy"
+        },
+        {
+          "surface": "raiteen 006",
+          "char_start": 4433,
+          "char_end": 4444,
+          "heading": "1.1.2 Tapahtumien kuvaus",
+          "page": 8,
+          "evidence": "n puutavarapinon välissä noin minuutin, tuli ensimmäinen ajoneuvoyhdistelmä vastaan. Tätä kuljettanut opiskelija kertoi raiteen 006 tasoristeyksen olevan tukossa siinä seisovien vaunujen takia. Tämän jälkeen hän jatkoi pohjoisen suuntaan ja edelleen a"
+        },
+        {
+          "surface": "raiteen 006",
+          "char_start": 14571,
+          "char_end": 14582,
+          "heading": "2.1.2 Rata ja tasoristeys",
+          "page": 16,
+          "evidence": "ilometri 0444+0351. Tasoristeysten kannet ovat puuta. Tasoristeysten välinen etäisyys on noin 60 metriä. Lähestyttäessä raiteen 006 tasoristeystä maantien suunnasta tasoristeyksen vasemmalla puolella on rautatien kaksi- tai useampiraiteisen tasoristey"
+        },
+        {
+          "surface": "raiteelle 006",
+          "char_start": 20063,
+          "char_end": 20076,
+          "heading": "2.2.2 Työskentelyolosuhteet",
+          "page": 18,
+          "evidence": "u nopeammaksi sekä mahdollisesti myös vähemmän pääraiteen liikennettä häiritseväksi. Vaihtoehtoisen toimintatavan myötä raiteelle 006 siirretyt kuormatut vaunut on mahdollista jättää tasoristeyksen päälle. Eroja vaihtotyökäytänteiden välillä saattaa aih"
+        },
+        {
+          "surface": "raiteen 006",
+          "char_start": 20929,
+          "char_end": 20940,
+          "heading": "2.2.2 Työskentelyolosuhteet",
+          "page": 18,
+          "evidence": "elle saakka, ja vaunujen kohdistuspaikka -merkki sijaitsee tasoristeyksen jälkeen. Sähkövetureilla vaunujen työntäminen raiteen 006 vaunujen kohdistuspaikka -merkille saakka oli tunnistettu hitaaksi sekä riskialttiiksi toimintatavaksi mahdollisten syn"
+        },
+        {
+          "surface": "raiteelle 006",
+          "char_start": 21174,
+          "char_end": 21187,
+          "heading": "2.2.2 Työskentelyolosuhteet",
+          "page": 19,
+          "evidence": "en syntyvien virroitinvaurioiden vuoksi. Kuva 14. Havainnekuva, jossa Sr1-sähköveturi työntää raakapuuvaunuja Kurkimäen raiteelle 006. Kuvassa näkyy ajojohtimen päättyminen sekä veturin ohjaamon ja vaunujen kohdistuspaikka-merkit. (Kuva: OTKES) Vaihtoty"
+        },
+        {
+          "surface": "raiteen 006",
+          "char_start": 26834,
+          "char_end": 26845,
+          "heading": "2.2.2 Työskentelyolosuhteet",
+          "page": 21,
+          "evidence": "oliikenne kulkee yhdystieltä (Kurkimäentie, tienumero 5490) erkanevaa yksityistietä (Kurkitie) pitkin. Tie kulkee ensin raiteen 006 tasoristeyksen kautta kuormauspaikalle ja jatkuu noin 60 metrin jälkeen toisen raiteen 005 tasoristeyksen kautta ajotie"
+        }
+      ]
+    },
+    {
+      "name": "vaihde V005",
+      "surfaces": [
+        "vaihteen V005",
+        "vaihde V005",
+        "V005"
+      ],
+      "category": "switch",
+      "relation": "route_point",
+      "relation_detail": "switch traversed during shunting movement",
+      "confidence": 0.9,
+      "mentions": [
+        {
+          "surface": "vaihteen V005",
+          "char_start": 1220,
+          "char_end": 1233,
+          "heading": "1.1.2 Tapahtumien kuvaus",
+          "page": 6,
+          "evidence": "urin siirtämiseen, minkä jälkeen hän siirsi veturin raiteen 003 toiseen päähän, juuri tuotujen tyhjien vaunujen taakse, vaihteen V005 eteen. Vaihtotyönjohtaja pyysi liikenneohjaajalta luvan vaihtotöiden tekemiseksi. Luvan saatuaan hän käänsi vaihteen V0"
+        },
+        {
+          "surface": "V005",
+          "char_start": 1229,
+          "char_end": 1233,
+          "heading": "1.1.2 Tapahtumien kuvaus",
+          "page": 6,
+          "evidence": "tämiseen, minkä jälkeen hän siirsi veturin raiteen 003 toiseen päähän, juuri tuotujen tyhjien vaunujen taakse, vaihteen V005 eteen. Vaihtotyönjohtaja pyysi liikenneohjaajalta luvan vaihtotöiden tekemiseksi. Luvan saatuaan hän käänsi vaihteen V0"
+        },
+        {
+          "surface": "vaihteen V005",
+          "char_start": 1342,
+          "char_end": 1355,
+          "heading": "1.1.2 Tapahtumien kuvaus",
+          "page": 6,
+          "evidence": "ihteen V005 eteen. Vaihtotyönjohtaja pyysi liikenneohjaajalta luvan vaihtotöiden tekemiseksi. Luvan saatuaan hän käänsi vaihteen V005 raakapuun kuormauspaikan suuntaan ja antoi kuljettajalle luvan siirtyä veturilla raiteelle 005 kiinni kuormattuihin raa"
+        },
+        {
+          "surface": "V005",
+          "char_start": 1351,
+          "char_end": 1355,
+          "heading": "1.1.2 Tapahtumien kuvaus",
+          "page": 6,
+          "evidence": "05 eteen. Vaihtotyönjohtaja pyysi liikenneohjaajalta luvan vaihtotöiden tekemiseksi. Luvan saatuaan hän käänsi vaihteen V005 raakapuun kuormauspaikan suuntaan ja antoi kuljettajalle luvan siirtyä veturilla raiteelle 005 kiinni kuormattuihin raa"
+        },
+        {
+          "surface": "vaihteen V005",
+          "char_start": 2603,
+          "char_end": 2616,
+          "heading": "1.1.2 Tapahtumien kuvaus",
+          "page": 7,
+          "evidence": "rkoitus viedä raiteelle 005 ja jättää välittömästi tasoristeyksen taakse. Kuva 5. Tyhjät vaunut vedettiin raiteelta 003 vaihteen V005 taakse. (Piirros: OTKES) Jarrujohdon latautumisen jälkeen kuljettaja ja vaihtotyönjohtaja tekivät jarrujen testauksen,"
+        },
+        {
+          "surface": "V005",
+          "char_start": 2612,
+          "char_end": 2616,
+          "heading": "1.1.2 Tapahtumien kuvaus",
+          "page": 7,
+          "evidence": "iedä raiteelle 005 ja jättää välittömästi tasoristeyksen taakse. Kuva 5. Tyhjät vaunut vedettiin raiteelta 003 vaihteen V005 taakse. (Piirros: OTKES) Jarrujohdon latautumisen jälkeen kuljettaja ja vaihtotyönjohtaja tekivät jarrujen testauksen,"
+        },
+        {
+          "surface": "vaihteen V005",
+          "char_start": 2769,
+          "char_end": 2782,
+          "heading": "1.1.2 Tapahtumien kuvaus",
+          "page": 7,
+          "evidence": "hdon latautumisen jälkeen kuljettaja ja vaihtotyönjohtaja tekivät jarrujen testauksen, minkä jälkeen vaunusto vedettiin vaihteen V005 taakse, ja vaihtotyönjohtaja käänsi vaihteen johtamaan yksikön raiteelle 005. Vaihtotyönjohtaja asettui seisomaan yksik"
+        },
+        {
+          "surface": "V005",
+          "char_start": 2778,
+          "char_end": 2782,
+          "heading": "1.1.2 Tapahtumien kuvaus",
+          "page": 7,
+          "evidence": "utumisen jälkeen kuljettaja ja vaihtotyönjohtaja tekivät jarrujen testauksen, minkä jälkeen vaunusto vedettiin vaihteen V005 taakse, ja vaihtotyönjohtaja käänsi vaihteen johtamaan yksikön raiteelle 005. Vaihtotyönjohtaja asettui seisomaan yksik"
+        },
+        {
+          "surface": "V005",
+          "char_start": 13418,
+          "char_end": 13422,
+          "heading": "2.1.2 Rata ja tasoristeys",
+          "page": 15,
+          "evidence": "uormauspaikka muodostuu raiteista 005 ja 006. Raakapuun kuormauspaikalle vievä raide haarautuu raiteesta 003 vaihteella V005, joka on paikallisesti ohjattu ja varustettu avainsalpalaitteella. Raiteet yhdistää paikallisesti ohjattu vaihde V007."
+        },
+        {
+          "surface": "V005",
+          "char_start": 15380,
+          "char_end": 15384,
+          "heading": "2.1.3 Turvalaitteet",
+          "page": 16,
+          "evidence": "ovat raiteet 001, 002 ja 003 sekä vaihteet V001-V004. Raakapuun kuormauspaikan raiteet 005 ja 006 sekä vaihteet V007 ja V005 ja raiteensulku Sp001 eivät ole liikenteenohjauksen valvonnassa. Raakapuun kuormauspaikan raiteet 005 ja 006 on varuste"
+        },
+        {
+          "surface": "V005",
+          "char_start": 16248,
+          "char_end": 16252,
+          "heading": "2.1.3 Turvalaitteet",
+          "page": 17,
+          "evidence": "e Kurkimäen liikennepaikalla keskeytetty. Vaihtotöiden päätyttyä vaihtotyöhenkilöstö palauttaa raiteensulun ja vaihteet V005 ja V007 perustilaansa, jolloin avainsalpalaite sallii paikallisohjauksen kytkemisen pois päältä. Tämän jälkeen rataosuu"
+        }
+      ]
+    },
+    {
+      "name": "vaihde V007",
+      "surfaces": [
+        "vaihteen V007",
+        "vaihde V007",
+        "V007"
+      ],
+      "category": "switch",
+      "relation": "route_point",
+      "relation_detail": "switch traversed during shunting movement",
+      "confidence": 0.85,
+      "mentions": [
+        {
+          "surface": "vaihteen V007",
+          "char_start": 1741,
+          "char_end": 1754,
+          "heading": "1.1.2 Tapahtumien kuvaus",
+          "page": 6,
+          "evidence": "veturinkuljettaja suorittivat jarrujen testauksen. Kuva 3. Kuormatut vaunut vedettiin raiteelta 005 Airakselan suuntaan vaihteen V007 taakse. (Piirros: OTKES) Vaihtotyönjohtaja ilmoitti veturinkuljettajalle radiolla, että heillä on lupa ohi pääopastimen"
+        },
+        {
+          "surface": "V007",
+          "char_start": 1750,
+          "char_end": 1754,
+          "heading": "1.1.2 Tapahtumien kuvaus",
+          "page": 6,
+          "evidence": "ljettaja suorittivat jarrujen testauksen. Kuva 3. Kuormatut vaunut vedettiin raiteelta 005 Airakselan suuntaan vaihteen V007 taakse. (Piirros: OTKES) Vaihtotyönjohtaja ilmoitti veturinkuljettajalle radiolla, että heillä on lupa ohi pääopastimen"
+        },
+        {
+          "surface": "vaihteen V007",
+          "char_start": 1952,
+          "char_end": 1965,
+          "heading": "1.1.2 Tapahtumien kuvaus",
+          "page": 7,
+          "evidence": "olla, että heillä on lupa ohi pääopastimen Airakselan liikennepaikan suuntaan. Kuormatut vaunut vedettiin raiteelta 005 vaihteen V007 taakse ja työnnettiin sen jälkeen raiteelle 006. Koska vaihtotyöt tehtiin sähköveturilla, veturi pysäytettiin riittävän"
+        },
+        {
+          "surface": "V007",
+          "char_start": 1961,
+          "char_end": 1965,
+          "heading": "1.1.2 Tapahtumien kuvaus",
+          "page": 7,
+          "evidence": "ä heillä on lupa ohi pääopastimen Airakselan liikennepaikan suuntaan. Kuormatut vaunut vedettiin raiteelta 005 vaihteen V007 taakse ja työnnettiin sen jälkeen raiteelle 006. Koska vaihtotyöt tehtiin sähköveturilla, veturi pysäytettiin riittävän"
+        },
+        {
+          "surface": "vaihde V007",
+          "char_start": 13529,
+          "char_end": 13540,
+          "heading": "2.1.2 Rata ja tasoristeys",
+          "page": 15,
+          "evidence": "ihteella V005, joka on paikallisesti ohjattu ja varustettu avainsalpalaitteella. Raiteet yhdistää paikallisesti ohjattu vaihde V007. Raiteet 005 ja 006 on suojattu raiteensuluilla Sp001. Suurin sallittu nopeus raiteilla 005 ja 006 on 35 km/h. Kurkimäe"
+        },
+        {
+          "surface": "V007",
+          "char_start": 13536,
+          "char_end": 13540,
+          "heading": "2.1.2 Rata ja tasoristeys",
+          "page": 15,
+          "evidence": "a V005, joka on paikallisesti ohjattu ja varustettu avainsalpalaitteella. Raiteet yhdistää paikallisesti ohjattu vaihde V007. Raiteet 005 ja 006 on suojattu raiteensuluilla Sp001. Suurin sallittu nopeus raiteilla 005 ja 006 on 35 km/h. Kurkimäe"
+        },
+        {
+          "surface": "V007",
+          "char_start": 15372,
+          "char_end": 15376,
+          "heading": "2.1.3 Turvalaitteet",
+          "page": 16,
+          "evidence": "iirissä ovat raiteet 001, 002 ja 003 sekä vaihteet V001-V004. Raakapuun kuormauspaikan raiteet 005 ja 006 sekä vaihteet V007 ja V005 ja raiteensulku Sp001 eivät ole liikenteenohjauksen valvonnassa. Raakapuun kuormauspaikan raiteet 005 ja 006 on"
+        },
+        {
+          "surface": "vaihteen V007",
+          "char_start": 15545,
+          "char_end": 15558,
+          "heading": "2.1.3 Turvalaitteet",
+          "page": 16,
+          "evidence": "enohjauksen valvonnassa. Raakapuun kuormauspaikan raiteet 005 ja 006 on varustettu raiteensuluilla, jotka on sijoitettu vaihteen V007 jälkeen. Raiteensulut ovat mekaanisesti yhteen kytketyt ja käsin käännettävät. Kiskoilla ollessaan raiteensulut suojaav"
+        },
+        {
+          "surface": "V007",
+          "char_start": 15554,
+          "char_end": 15558,
+          "heading": "2.1.3 Turvalaitteet",
+          "page": 16,
+          "evidence": "en valvonnassa. Raakapuun kuormauspaikan raiteet 005 ja 006 on varustettu raiteensuluilla, jotka on sijoitettu vaihteen V007 jälkeen. Raiteensulut ovat mekaanisesti yhteen kytketyt ja käsin käännettävät. Kiskoilla ollessaan raiteensulut suojaav"
+        },
+        {
+          "surface": "V007",
+          "char_start": 16256,
+          "char_end": 16260,
+          "heading": "2.1.3 Turvalaitteet",
+          "page": 17,
+          "evidence": "äen liikennepaikalla keskeytetty. Vaihtotöiden päätyttyä vaihtotyöhenkilöstö palauttaa raiteensulun ja vaihteet V005 ja V007 perustilaansa, jolloin avainsalpalaite sallii paikallisohjauksen kytkemisen pois päältä. Tämän jälkeen rataosuus siirty"
+        }
+      ]
+    },
+    {
+      "name": "Kurkitie",
+      "surfaces": [
+        "Kurkitie"
+      ],
+      "category": "road",
+      "relation": "site",
+      "relation_detail": "road leading to level crossing",
+      "confidence": 0.85,
+      "mentions": [
+        {
+          "surface": "Kurkitie",
+          "char_start": 26799,
+          "char_end": 26807,
+          "heading": "2.2.2 Työskentelyolosuhteet",
+          "page": 21,
+          "evidence": "ata puutavaraa. Alueen tulo- ja menoliikenne kulkee yhdystieltä (Kurkimäentie, tienumero 5490) erkanevaa yksityistietä (Kurkitie) pitkin. Tie kulkee ensin raiteen 006 tasoristeyksen kautta kuormauspaikalle ja jatkuu noin 60 metrin jälkeen toisen ra"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,522 @@
+{
+  "doc_id": "FI-10162",
+  "model_version": "gemini-3.7-flash",
+  "entities": [
+    {
+      "name": "0006+0900",
+      "surfaces": [
+        "0006+0900"
+      ],
+      "category": "kilometre post",
+      "relation": "site",
+      "relation_detail": "accident kilometre position",
+      "confidence": 1.0,
+      "mentions": [
+        {
+          "surface": "0006+0900",
+          "char_start": 203,
+          "char_end": 212,
+          "heading": "1.1.1 Tapahtuma-aika ja -paikka",
+          "page": 5,
+          "evidence": "9.56 Oulunkylässä Käpylän ja Pukinmäen välillä, Pasilan ja Riihimäen välisellä rataosalla numero 1102, ratakilometrillä 0006+0900. Kuva 1. Onnettomuus tapahtui Helsingin pohjoisosassa Oulunkylässä. (Pohjakartta: Väylävirasto, Merkinnät: OTKES) ## 1"
+        }
+      ]
+    },
+    {
+      "name": "1102",
+      "surfaces": [
+        "Pasilan ja Riihimäen välisellä rataosalla numero 1102",
+        "numero 1102",
+        "Pasila -Riihimäki",
+        "1102"
+      ],
+      "category": "line",
+      "relation": "site",
+      "relation_detail": "accident line",
+      "confidence": 1.0,
+      "mentions": [
+        {
+          "surface": "Pasilan ja Riihimäen välisellä rataosalla numero 1102",
+          "char_start": 131,
+          "char_end": 184,
+          "heading": "1.1.1 Tapahtuma-aika ja -paikka",
+          "page": 5,
+          "evidence": "pahtuma-aika ja -paikka Onnettomuus tapahtui torstaina 2.12.2021 kello 19.56 Oulunkylässä Käpylän ja Pukinmäen välillä, Pasilan ja Riihimäen välisellä rataosalla numero 1102, ratakilometrillä 0006+0900. Kuva 1. Onnettomuus tapahtui Helsingin pohjoisosassa Oulunkylässä. (Pohjakartta: Väylävira"
+        },
+        {
+          "surface": "numero 1102",
+          "char_start": 173,
+          "char_end": 184,
+          "heading": "1.1.1 Tapahtuma-aika ja -paikka",
+          "page": 5,
+          "evidence": "ui torstaina 2.12.2021 kello 19.56 Oulunkylässä Käpylän ja Pukinmäen välillä, Pasilan ja Riihimäen välisellä rataosalla numero 1102, ratakilometrillä 0006+0900. Kuva 1. Onnettomuus tapahtui Helsingin pohjoisosassa Oulunkylässä. (Pohjakartta: Väylävira"
+        },
+        {
+          "surface": "1102",
+          "char_start": 180,
+          "char_end": 184,
+          "heading": "1.1.1 Tapahtuma-aika ja -paikka",
+          "page": 5,
+          "evidence": "taina 2.12.2021 kello 19.56 Oulunkylässä Käpylän ja Pukinmäen välillä, Pasilan ja Riihimäen välisellä rataosalla numero 1102, ratakilometrillä 0006+0900. Kuva 1. Onnettomuus tapahtui Helsingin pohjoisosassa Oulunkylässä. (Pohjakartta: Väylävira"
+        },
+        {
+          "surface": "Pasila -Riihimäki",
+          "char_start": 27608,
+          "char_end": 27625,
+          "heading": "2.1.2 Rata",
+          "page": 21,
+          "evidence": "ittausvaunu ei jarruttanut myöskään törmäyksen jälkeen ennen metron suistumista kiskoilta. ## 2.1.2 Rata Rataosuudella Pasila -Riihimäki on onnettomuuspaikan kohdalla viisi raidetta. Onnettomuus tapahtui Läntisen raiteen vieressä kulkevalla raiteella 544,"
+        }
+      ]
+    },
+    {
+      "name": "Oulunkylä",
+      "surfaces": [
+        "Oulunkylässä",
+        "Oulunkylää",
+        "Oulunkylän asemalle",
+        "Oulunkylän aseman",
+        "Oulunkylä"
+      ],
+      "category": "station",
+      "relation": "site",
+      "relation_detail": "accident site",
+      "confidence": 1.0,
+      "mentions": [
+        {
+          "surface": "Oulunkylässä",
+          "char_start": 88,
+          "char_end": 100,
+          "heading": "1.1.1 Tapahtuma-aika ja -paikka",
+          "page": 5,
+          "evidence": "## 1.1.1 Tapahtuma-aika ja -paikka Onnettomuus tapahtui torstaina 2.12.2021 kello 19.56 Oulunkylässä Käpylän ja Pukinmäen välillä, Pasilan ja Riihimäen välisellä rataosalla numero 1102, ratakilometrillä 0006+0900. Kuva 1"
+        },
+        {
+          "surface": "Oulunkylässä",
+          "char_start": 267,
+          "char_end": 279,
+          "heading": "1.1.1 Tapahtuma-aika ja -paikka",
+          "page": 5,
+          "evidence": "mäen välisellä rataosalla numero 1102, ratakilometrillä 0006+0900. Kuva 1. Onnettomuus tapahtui Helsingin pohjoisosassa Oulunkylässä. (Pohjakartta: Väylävirasto, Merkinnät: OTKES) ## 1.1.2 Tapahtumien kuvaus Onnettomuudessa kalustonsiirtojuna T4947 su"
+        },
+        {
+          "surface": "Oulunkylää",
+          "char_start": 3773,
+          "char_end": 3783,
+          "heading": "1.1.2 Tapahtumien kuvaus",
+          "page": 5,
+          "evidence": "uneen käsitteeksi 'aja35, odota aja', joten hän alkoi hitaasti kiihdyttää veturin nopeutta. Käpylän jälkeen juuri ennen Oulunkylää juna katkesi veturin ja metron välistä. Myös jarrujohto katkesi, minkä veturinkuljettaja havaitsi ajopöydässä olevasta"
+        },
+        {
+          "surface": "Oulunkylän asemalle",
+          "char_start": 5418,
+          "char_end": 5437,
+          "heading": "1.1.2 Tapahtumien kuvaus",
+          "page": 7,
+          "evidence": "iikenteenohjaajalle ja pyysi paikalle raivausapua. Toinen veturinkuljettaja soitti hätänumeroon ja pyysi poliisipartion Oulunkylän asemalle. Kuva 2. Metron siirtojunan reitti Ilmalan varikon raiteelta 710 junan suistumispaikkaan Oulunkylän aseman eteläpuolell"
+        },
+        {
+          "surface": "Oulunkylän aseman",
+          "char_start": 5527,
+          "char_end": 5544,
+          "heading": "1.1.2 Tapahtumien kuvaus",
+          "page": 7,
+          "evidence": "isipartion Oulunkylän asemalle. Kuva 2. Metron siirtojunan reitti Ilmalan varikon raiteelta 710 junan suistumispaikkaan Oulunkylän aseman eteläpuolella. (Ilmakuva: Maanmittauslaitos 3/2022, merkinnät: OTKES) ## 1.3.2 Kalusto-, rata- ja laitevauriot Siirret"
+        }
+      ]
+    },
+    {
+      "name": "raide 544",
+      "surfaces": [
+        "raiteella 544",
+        "raiteelle 544",
+        "raide 544"
+      ],
+      "category": "track",
+      "relation": "site",
+      "relation_detail": "derailment track",
+      "confidence": 1.0,
+      "mentions": [
+        {
+          "surface": "raiteella 544",
+          "char_start": 27730,
+          "char_end": 27743,
+          "heading": "2.1.2 Rata",
+          "page": 21,
+          "evidence": "sila -Riihimäki on onnettomuuspaikan kohdalla viisi raidetta. Onnettomuus tapahtui Läntisen raiteen vieressä kulkevalla raiteella 544, joka mahdollistaa liikenteen Ilmalan ratapihan sekä Pasilan autojuna-aseman ja pääradan välillä. Radan päällysrakentee"
+        }
+      ]
+    },
+    {
+      "name": "Käpylä",
+      "surfaces": [
+        "Käpylän",
+        "Käpylä"
+      ],
+      "category": "station",
+      "relation": "section_endpoint",
+      "relation_detail": "section endpoint",
+      "confidence": 1.0,
+      "mentions": [
+        {
+          "surface": "Käpylän",
+          "char_start": 101,
+          "char_end": 108,
+          "heading": "1.1.1 Tapahtuma-aika ja -paikka",
+          "page": 5,
+          "evidence": "## 1.1.1 Tapahtuma-aika ja -paikka Onnettomuus tapahtui torstaina 2.12.2021 kello 19.56 Oulunkylässä Käpylän ja Pukinmäen välillä, Pasilan ja Riihimäen välisellä rataosalla numero 1102, ratakilometrillä 0006+0900. Kuva 1. Onnett"
+        },
+        {
+          "surface": "Käpylän",
+          "char_start": 3745,
+          "char_end": 3752,
+          "heading": "1.1.2 Tapahtumien kuvaus",
+          "page": 5,
+          "evidence": "esi opastimen opasteen vaihtuneen käsitteeksi 'aja35, odota aja', joten hän alkoi hitaasti kiihdyttää veturin nopeutta. Käpylän jälkeen juuri ennen Oulunkylää juna katkesi veturin ja metron välistä. Myös jarrujohto katkesi, minkä veturinkuljettaja"
+        }
+      ]
+    },
+    {
+      "name": "Pukinmäki",
+      "surfaces": [
+        "Pukinmäen",
+        "Pukinmäki"
+      ],
+      "category": "station",
+      "relation": "section_endpoint",
+      "relation_detail": "section endpoint",
+      "confidence": 1.0,
+      "mentions": [
+        {
+          "surface": "Pukinmäen",
+          "char_start": 112,
+          "char_end": 121,
+          "heading": "1.1.1 Tapahtuma-aika ja -paikka",
+          "page": 5,
+          "evidence": "## 1.1.1 Tapahtuma-aika ja -paikka Onnettomuus tapahtui torstaina 2.12.2021 kello 19.56 Oulunkylässä Käpylän ja Pukinmäen välillä, Pasilan ja Riihimäen välisellä rataosalla numero 1102, ratakilometrillä 0006+0900. Kuva 1. Onnettomuus tapahtu"
+        }
+      ]
+    },
+    {
+      "name": "Ilmalan varikko",
+      "surfaces": [
+        "Ilmalan varikolta",
+        "Ilmalan varikon",
+        "Ilmalan varikolle",
+        "Ilmalan varikko"
+      ],
+      "category": "depot or workshop",
+      "relation": "route_point",
+      "relation_detail": "origin of transfer train",
+      "confidence": 1.0,
+      "mentions": [
+        {
+          "surface": "Ilmalan varikolta",
+          "char_start": 554,
+          "char_end": 571,
+          "heading": "1.1.2 Tapahtumien kuvaus",
+          "page": 5,
+          "evidence": "ieselveturista, M100-metrojunasta ja A17-mittausvaunusta. Peruskorjattua M100metrojunaa oltiin siirtämässä jarruttomana Ilmalan varikolta Vuosaaren satamaradan kautta metrovarikolle. A17-mittausvaunu toimi junassa jarruvaununa ja siinä matkusti kaksi huolto"
+        },
+        {
+          "surface": "Ilmalan varikon",
+          "char_start": 763,
+          "char_end": 778,
+          "heading": "1.1.2 Tapahtumien kuvaus",
+          "page": 5,
+          "evidence": "assa jarruvaununa ja siinä matkusti kaksi huoltohenkilöä. Juna T4947 oli muodostettu aiemmin iltapäivän ja illan aikana Ilmalan varikon raiteistolla. Kaksi veturinkuljettajaa oli ajanut Dv12-veturin ja siihen kytketyn A17-mittausvaunun Tampereen varikolta"
+        },
+        {
+          "surface": "Ilmalan varikolle",
+          "char_start": 909,
+          "char_end": 926,
+          "heading": "1.1.2 Tapahtumien kuvaus",
+          "page": 5,
+          "evidence": "la. Kaksi veturinkuljettajaa oli ajanut Dv12-veturin ja siihen kytketyn A17-mittausvaunun Tampereen varikolta Helsingin Ilmalan varikolle metrojunan siirtoa varten. Ilmalan ratapihalla veturimiehistö oli raiteella 710 irrottanut mittausvaunun veturista. Täm"
+        },
+        {
+          "surface": "Ilmalan varikon",
+          "char_start": 5473,
+          "char_end": 5488,
+          "heading": "1.1.2 Tapahtumien kuvaus",
+          "page": 7,
+          "evidence": "en veturinkuljettaja soitti hätänumeroon ja pyysi poliisipartion Oulunkylän asemalle. Kuva 2. Metron siirtojunan reitti Ilmalan varikon raiteelta 710 junan suistumispaikkaan Oulunkylän aseman eteläpuolella. (Ilmakuva: Maanmittauslaitos 3/2022, merkinnät:"
+        },
+        {
+          "surface": "Ilmalan varikolta",
+          "char_start": 6509,
+          "char_end": 6526,
+          "heading": "2.1.1 Kalusto",
+          "page": 9,
+          "evidence": "nnia. Junan aikataulun mukainen suurin nopeus oli 65 km/h. Kuva 3. Onnettomuusjunaa vastaava metron siirtojuna lähdössä Ilmalan varikolta 15.3.2022. (Kuva: OTKES) Dv12-dieselhydraulinen veturi on yleisin käytössä oleva veturityyppi Suomessa. Vetureita valmi"
+        },
+        {
+          "surface": "Ilmalan varikolle",
+          "char_start": 18438,
+          "char_end": 18455,
+          "heading": "GF tyypin 5-kytkimen toimintavarmuuden on havaittu heikentyvän talviolosuhteissa .",
+          "page": 16,
+          "evidence": "a niissä on käytössä vastaava päätykytkin kuin metrossa. 1990-luvun alkupuolella on sorvauksen vuoksi siirretty metroja Ilmalan varikolle ja sitä ennen Pasilan konepajalle. Metron peruskorjauksen aikana samoja adaptereita on käytetty myös Sm-junien siirtoih"
+        }
+      ]
+    },
+    {
+      "name": "Ilmalan ratapiha",
+      "surfaces": [
+        "Ilmalan ratapihalla",
+        "Ilmalan ratapihan",
+        "Ilmalan ratapiha"
+      ],
+      "category": "shunting yard",
+      "relation": "route_point",
+      "relation_detail": "shunting and departure yard",
+      "confidence": 0.95,
+      "mentions": [
+        {
+          "surface": "Ilmalan ratapihalla",
+          "char_start": 954,
+          "char_end": 973,
+          "heading": "1.1.2 Tapahtumien kuvaus",
+          "page": 5,
+          "evidence": "veturin ja siihen kytketyn A17-mittausvaunun Tampereen varikolta Helsingin Ilmalan varikolle metrojunan siirtoa varten. Ilmalan ratapihalla veturimiehistö oli raiteella 710 irrottanut mittausvaunun veturista. Tämän jälkeen toinen veturinkuljettajista oli käve"
+        },
+        {
+          "surface": "Ilmalan ratapihalla",
+          "char_start": 3318,
+          "char_end": 3337,
+          "heading": "1.1.2 Tapahtumien kuvaus",
+          "page": 5,
+          "evidence": "setinlaite 2:lta. Kun lupa oli saatu, alettiin junaa ajamaan kohti Vuosaarta. Veturinkuljettaja hiljensi junan nopeutta Ilmalan ratapihalla kaarteessa ennen opastinta numero P506 ja painoi KUPLA-päätelaitteen lähtövalmius-painiketta ilmoittaakseen junan lähtö"
+        },
+        {
+          "surface": "Ilmalan ratapihan",
+          "char_start": 27774,
+          "char_end": 27791,
+          "heading": "2.1.2 Rata",
+          "page": 21,
+          "evidence": "a viisi raidetta. Onnettomuus tapahtui Läntisen raiteen vieressä kulkevalla raiteella 544, joka mahdollistaa liikenteen Ilmalan ratapihan sekä Pasilan autojuna-aseman ja pääradan välillä. Radan päällysrakenteen luokka on rataverkon haltijan luokituksen muka"
+        }
+      ]
+    },
+    {
+      "name": "raide 710",
+      "surfaces": [
+        "raiteella 710",
+        "raiteelta 710",
+        "raiteelle 710",
+        "raide 710"
+      ],
+      "category": "track",
+      "relation": "route_point",
+      "relation_detail": "marshalling track",
+      "confidence": 0.95,
+      "mentions": [
+        {
+          "surface": "raiteella 710",
+          "char_start": 993,
+          "char_end": 1006,
+          "heading": "1.1.2 Tapahtumien kuvaus",
+          "page": 5,
+          "evidence": "aunun Tampereen varikolta Helsingin Ilmalan varikolle metrojunan siirtoa varten. Ilmalan ratapihalla veturimiehistö oli raiteella 710 irrottanut mittausvaunun veturista. Tämän jälkeen toinen veturinkuljettajista oli kävellyt halliraiteen 715 pohjoispääh"
+        },
+        {
+          "surface": "raiteelle 710",
+          "char_start": 2134,
+          "char_end": 2147,
+          "heading": "1.1.2 Tapahtumien kuvaus",
+          "page": 5,
+          "evidence": "llä veturilla rakoa tiukemmaksi. Tämän jälkeen veturinkuljettajat olivat siirtäneet muodostetun kokoonpanon vaihtotyönä raiteelle 710 raiteen pohjoispään kautta, missä tehtiin toinen kytkeminen. Toinen veturinkuljettajista oli tarkkaillut metrojunan kyt"
+        },
+        {
+          "surface": "raiteelta 710",
+          "char_start": 5489,
+          "char_end": 5502,
+          "heading": "1.1.2 Tapahtumien kuvaus",
+          "page": 7,
+          "evidence": "taja soitti hätänumeroon ja pyysi poliisipartion Oulunkylän asemalle. Kuva 2. Metron siirtojunan reitti Ilmalan varikon raiteelta 710 junan suistumispaikkaan Oulunkylän aseman eteläpuolella. (Ilmakuva: Maanmittauslaitos 3/2022, merkinnät: OTKES) ## 1.3"
+        }
+      ]
+    },
+    {
+      "name": "halliraide 715",
+      "surfaces": [
+        "halliraiteen 715",
+        "raiteella 715",
+        "halliraide 715"
+      ],
+      "category": "track",
+      "relation": "route_point",
+      "relation_detail": "coupling track",
+      "confidence": 0.95,
+      "mentions": [
+        {
+          "surface": "halliraiteen 715",
+          "char_start": 1098,
+          "char_end": 1114,
+          "heading": "1.1.2 Tapahtumien kuvaus",
+          "page": 5,
+          "evidence": "rimiehistö oli raiteella 710 irrottanut mittausvaunun veturista. Tämän jälkeen toinen veturinkuljettajista oli kävellyt halliraiteen 715 pohjoispäähän. Toinen kuljettaja oli mennyt sinne veturilla ajaen. Vaunuhallissa peruskorjauksessa ollut ja kuljetettav"
+        },
+        {
+          "surface": "raiteella 715",
+          "char_start": 1344,
+          "char_end": 1357,
+          "heading": "1.1.2 Tapahtumien kuvaus",
+          "page": 5,
+          "evidence": "uljetettavaksi tarkoitettu metrojuna oli siirretty hallin oville siirtolaitteella. Ennen veturin kytkemistä metrojunaan raiteella 715 metron päätykytkimen ja veturiin asennetun hinausadapterin välinen korkeusero oli säädetty pienemmäksi. Juna oli tarkoi"
+        }
+      ]
+    },
+    {
+      "name": "opastin numero P506",
+      "surfaces": [
+        "opastinta numero P506",
+        "opastin numero P506",
+        "P506"
+      ],
+      "category": "signal",
+      "relation": "route_point",
+      "relation_detail": "signal passed before accident",
+      "confidence": 0.95,
+      "mentions": [
+        {
+          "surface": "opastinta numero P506",
+          "char_start": 3355,
+          "char_end": 3376,
+          "heading": "1.1.2 Tapahtumien kuvaus",
+          "page": 5,
+          "evidence": "alettiin junaa ajamaan kohti Vuosaarta. Veturinkuljettaja hiljensi junan nopeutta Ilmalan ratapihalla kaarteessa ennen opastinta numero P506 ja painoi KUPLA-päätelaitteen lähtövalmius-painiketta ilmoittaakseen junan lähtövalmiudesta liikenteenohjaukseen. Junan"
+        },
+        {
+          "surface": "P506",
+          "char_start": 3372,
+          "char_end": 3376,
+          "heading": "1.1.2 Tapahtumien kuvaus",
+          "page": 5,
+          "evidence": "jamaan kohti Vuosaarta. Veturinkuljettaja hiljensi junan nopeutta Ilmalan ratapihalla kaarteessa ennen opastinta numero P506 ja painoi KUPLA-päätelaitteen lähtövalmius-painiketta ilmoittaakseen junan lähtövalmiudesta liikenteenohjaukseen. Junan"
+        }
+      ]
+    },
+    {
+      "name": "Vuosaaren satamarata",
+      "surfaces": [
+        "Vuosaaren satamaradan",
+        "Vuosaaren satamarata"
+      ],
+      "category": "line",
+      "relation": "route_point",
+      "relation_detail": "planned route line",
+      "confidence": 0.95,
+      "mentions": [
+        {
+          "surface": "Vuosaaren satamaradan",
+          "char_start": 572,
+          "char_end": 593,
+          "heading": "1.1.2 Tapahtumien kuvaus",
+          "page": 5,
+          "evidence": "00-metrojunasta ja A17-mittausvaunusta. Peruskorjattua M100metrojunaa oltiin siirtämässä jarruttomana Ilmalan varikolta Vuosaaren satamaradan kautta metrovarikolle. A17-mittausvaunu toimi junassa jarruvaununa ja siinä matkusti kaksi huoltohenkilöä. Juna T4947 o"
+        }
+      ]
+    },
+    {
+      "name": "Vuosaari",
+      "surfaces": [
+        "Vuosaaren",
+        "Vuosaarta",
+        "Vuosaari"
+      ],
+      "category": "freight terminal",
+      "relation": "route_point",
+      "relation_detail": "train destination",
+      "confidence": 0.95,
+      "mentions": [
+        {
+          "surface": "Vuosaaren",
+          "char_start": 572,
+          "char_end": 581,
+          "heading": "1.1.2 Tapahtumien kuvaus",
+          "page": 5,
+          "evidence": "00-metrojunasta ja A17-mittausvaunusta. Peruskorjattua M100metrojunaa oltiin siirtämässä jarruttomana Ilmalan varikolta Vuosaaren satamaradan kautta metrovarikolle. A17-mittausvaunu toimi junassa jarruvaununa ja siinä matkusti kaksi huoltohenkilöä."
+        },
+        {
+          "surface": "Vuosaarta",
+          "char_start": 3265,
+          "char_end": 3274,
+          "heading": "1.1.2 Tapahtumien kuvaus",
+          "page": 5,
+          "evidence": "dollistaessa, veturinkuljettaja pyysi luvan Ilmalan asetinlaite 2:lta. Kun lupa oli saatu, alettiin junaa ajamaan kohti Vuosaarta. Veturinkuljettaja hiljensi junan nopeutta Ilmalan ratapihalla kaarteessa ennen opastinta numero P506 ja painoi KUPLA-p"
+        },
+        {
+          "surface": "Vuosaari",
+          "char_start": 35194,
+          "char_end": 35202,
+          "heading": "2.4.3 Turvallisuudenhallinta",
+          "page": 25,
+          "evidence": "arkoitus tehdä veturilla hinaten. Alkuvaiheen jälkeen oli tarkoitus siirtää kokonaisia junia raidekuljetuksina väleillä Vuosaari -Pieksämäki, Pieksämäki -Ilmala ja Ilmala -Vuosaari. Raidekuljetuksiin siirryttiin, sillä ne olivat aikataulullisesti t"
+        },
+        {
+          "surface": "Vuosaari",
+          "char_start": 35246,
+          "char_end": 35254,
+          "heading": "2.4.3 Turvallisuudenhallinta",
+          "page": 25,
+          "evidence": "n oli tarkoitus siirtää kokonaisia junia raidekuljetuksina väleillä Vuosaari -Pieksämäki, Pieksämäki -Ilmala ja Ilmala -Vuosaari. Raidekuljetuksiin siirryttiin, sillä ne olivat aikataulullisesti tehokkaampia, helpompia toteuttaa kuormaamisen ja pur"
+        },
+        {
+          "surface": "Vuosaaren",
+          "char_start": 39335,
+          "char_end": 39344,
+          "heading": "2.4.3 Turvallisuudenhallinta",
+          "page": 26,
+          "evidence": "en jäännösriskiä on pidetty merkityksettömänä, kun noudatetaan asiakirjan turvallisuustoimenpiteitä. Toimenpiteitä ovat Vuosaaren tunneliin liittyvät turvaohjeet ja varusteet. Lisäksi mukana olevilla henkilöillä tulee olla riittävä opastus. Kaikilla"
+        },
+        {
+          "surface": "Vuosaari",
+          "char_start": 48265,
+          "char_end": 48273,
+          "heading": "2.7.3 Väyläviraston ohjeet",
+          "page": 29,
+          "evidence": "hjeen \"junaliikenteen ja vaihtotyön turvallisuussäännöt\" vaatimukset. - Mikäli siirtoja tehdään vaihtotyönä vain Ilmala-Vuosaari välillä, on maksiminopeus 35 km/h ja metrojuna on miehitettävä. - Miehistöllä on oltava mahdollisuus kiinnittää metroju"
+        },
+        {
+          "surface": "Vuosaaren",
+          "char_start": 49140,
+          "char_end": 49149,
+          "heading": "2.7.3 Väyläviraston ohjeet",
+          "page": 29,
+          "evidence": "an jotain poikkeavaa liikkuvan kaluston ja ratainfran yhteen toimivuudessa tai turvallisuudessa. Lisäksi se vaati, että Vuosaaren tunnelissa tapahtuvissa siirroissa on otettava huomioon henkilöstön turvavarustevaatimukset, jolloin jokaista henkilöä"
+        }
+      ]
+    },
+    {
+      "name": "Vuosaaren tunneli",
+      "surfaces": [
+        "Vuosaaren tunneliin",
+        "Vuosaaren tunnelissa",
+        "Vuosaaren tunneli"
+      ],
+      "category": "tunnel",
+      "relation": "route_point",
+      "relation_detail": "tunnel on train route",
+      "confidence": 0.9,
+      "mentions": [
+        {
+          "surface": "Vuosaaren tunneliin",
+          "char_start": 39335,
+          "char_end": 39354,
+          "heading": "2.4.3 Turvallisuudenhallinta",
+          "page": 26,
+          "evidence": "en jäännösriskiä on pidetty merkityksettömänä, kun noudatetaan asiakirjan turvallisuustoimenpiteitä. Toimenpiteitä ovat Vuosaaren tunneliin liittyvät turvaohjeet ja varusteet. Lisäksi mukana olevilla henkilöillä tulee olla riittävä opastus. Kaikilla siirrolla"
+        },
+        {
+          "surface": "Vuosaaren tunnelissa",
+          "char_start": 49140,
+          "char_end": 49160,
+          "heading": "2.7.3 Väyläviraston ohjeet",
+          "page": 29,
+          "evidence": "an jotain poikkeavaa liikkuvan kaluston ja ratainfran yhteen toimivuudessa tai turvallisuudessa. Lisäksi se vaati, että Vuosaaren tunnelissa tapahtuvissa siirroissa on otettava huomioon henkilöstön turvavarustevaatimukset, jolloin jokaista henkilöä varten on o"
+        }
+      ]
+    }
+  ]
+}

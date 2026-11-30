@@ -1,0 +1,2131 @@
+{
+  "doc_id": "RO-5680",
+  "model_version": "gemini-3.7-flash",
+  "entities": [
+    {
+      "name": "Brașov - Ploiești Vest",
+      "surfaces": [
+        "Brașov - Ploiești Vest",
+        "Brașov Ploiești Vest"
+      ],
+      "category": "line",
+      "relation": "site",
+      "relation_detail": "line of occurrence",
+      "confidence": 1.0,
+      "mentions": [
+        {
+          "surface": "Brașov - Ploiești Vest",
+          "char_start": 6221,
+          "char_end": 6243,
+          "heading": "C.2.1. Părțile implicate",
+          "page": 9,
+          "evidence": "e implicate Incidentul feroviar s-a produs pe raza de activitate a Sucursalei Regionale CF Brașov, secția de circulație Brașov - Ploiești Vest (linie dublă electrificată), în stația CFR Predeal. Infrastructura și suprastructura căii ferate pe care s-a pr"
+        },
+        {
+          "surface": "Brașov Ploiești Vest",
+          "char_start": 35186,
+          "char_end": 35208,
+          "heading": "C.5.5.2. Circumstanțe medicale și personale cu influență asupra incidentului, inclusiv existenței stresului fizic sau psihologic",
+          "page": 20,
+          "evidence": "nută, conform avizelor emise. Incidentul produs pe raza Sucursalei Regionale CF Brașov, secția de circulație Brașov Ploiești Vest, a constat în faptul că în stația CFR Predeal, în timpul manevrării unui grup de vagoane, cu locomotiva"
+        }
+      ]
+    },
+    {
+      "name": "Zalău Nord",
+      "surfaces": [
+        "Zalău Nord"
+      ],
+      "category": "station",
+      "relation": "route_point",
+      "relation_detail": "departure station of freight train",
+      "confidence": 1.0,
+      "mentions": [
+        {
+          "surface": "Zalău Nord",
+          "char_start": 1310,
+          "char_end": 1321,
+          "heading": "C.1. Descrierea incidentului",
+          "page": 8,
+          "evidence": "marfă nr.59431 (cuplul I pentru trenul de marfă nr.50449) remorcat cu locomotiva DA 004, format la stația CFR Zalău Nord, a fost expediat în direcția Jibou, având destinație stația CFR Constanța Port, cu următoarea compunere: 13 vagoane"
+        },
+        {
+          "surface": "Zalău Nord",
+          "char_start": 1600,
+          "char_end": 1610,
+          "heading": "C.1. Descrierea incidentului",
+          "page": 8,
+          "evidence": "La aceeași dată, la ora 18:10 trenul de marfă nr.50449 (cuplul II) remorcat cu locomotiva DA 004, format la stația CFR Zalău Nord, a fost expediat în direcția Jibou, având destinație stația CFR Constanța Port, cu următoarea compunere: 15 vagoane înc"
+        }
+      ]
+    },
+    {
+      "name": "Constanța Port",
+      "surfaces": [
+        "Constanța Port"
+      ],
+      "category": "station",
+      "relation": "route_point",
+      "relation_detail": "destination station of freight train",
+      "confidence": 1.0,
+      "mentions": [
+        {
+          "surface": "Constanța Port",
+          "char_start": 1390,
+          "char_end": 1404,
+          "heading": "C.1. Descrierea incidentului",
+          "page": 8,
+          "evidence": "iva DA 004, format la stația CFR Zalău Nord, a fost expediat în direcția Jibou, având destinație stația CFR Constanța Port, cu următoarea compunere: 13 vagoane încărcate, 240 metri, 950 tone brute. La aceeași dată, la ora 18:10 trenul de mar"
+        },
+        {
+          "surface": "Constanța Port",
+          "char_start": 1675,
+          "char_end": 1689,
+          "heading": "C.1. Descrierea incidentului",
+          "page": 8,
+          "evidence": "t cu locomotiva DA 004, format la stația CFR Zalău Nord, a fost expediat în direcția Jibou, având destinație stația CFR Constanța Port, cu următoarea compunere: 15 vagoane încărcate, 308 metri, 983 tone brute. În stația CFR Jibou au fost compuse cele dou"
+        }
+      ]
+    },
+    {
+      "name": "Jibou",
+      "surfaces": [
+        "Jibou"
+      ],
+      "category": "station",
+      "relation": "route_point",
+      "relation_detail": "train marshalling stop",
+      "confidence": 1.0,
+      "mentions": [
+        {
+          "surface": "Jibou",
+          "char_start": 1355,
+          "char_end": 1360,
+          "heading": "C.1. Descrierea incidentului",
+          "page": 8,
+          "evidence": "fă nr.50449) remorcat cu locomotiva DA 004, format la stația CFR Zalău Nord, a fost expediat în direcția Jibou, având destinație stația CFR Constanța Port, cu următoarea compunere: 13 vagoane încărcate, 240 metri, 950 tone brute."
+        },
+        {
+          "surface": "Jibou",
+          "char_start": 1640,
+          "char_end": 1645,
+          "heading": "C.1. Descrierea incidentului",
+          "page": 8,
+          "evidence": "marfă nr.50449 (cuplul II) remorcat cu locomotiva DA 004, format la stația CFR Zalău Nord, a fost expediat în direcția Jibou, având destinație stația CFR Constanța Port, cu următoarea compunere: 15 vagoane încărcate, 308 metri, 983 tone brute."
+        },
+        {
+          "surface": "Jibou",
+          "char_start": 1779,
+          "char_end": 1784,
+          "heading": "C.1. Descrierea incidentului",
+          "page": 8,
+          "evidence": "ație stația CFR Constanța Port, cu următoarea compunere: 15 vagoane încărcate, 308 metri, 983 tone brute. În stația CFR Jibou au fost compuse cele două cupluri care au fost expediate în direcția Dej Triaj la ora 19:34 ca tren nr.50449-2 r"
+        }
+      ]
+    },
+    {
+      "name": "Dej Triaj",
+      "surfaces": [
+        "Dej Triaj"
+      ],
+      "category": "shunting yard",
+      "relation": "route_point",
+      "relation_detail": "locomotive change stop",
+      "confidence": 1.0,
+      "mentions": [
+        {
+          "surface": "Dej Triaj",
+          "char_start": 1854,
+          "char_end": 1863,
+          "heading": "C.1. Descrierea incidentului",
+          "page": 8,
+          "evidence": "te, 308 metri, 983 tone brute. În stația CFR Jibou au fost compuse cele două cupluri care au fost expediate în direcția Dej Triaj la ora 19:34 ca tren nr.50449-2 remorcat cu locomotiva DA 004, având următoarea compunere: 28 vagoane încă"
+        },
+        {
+          "surface": "Dej Triaj",
+          "char_start": 2034,
+          "char_end": 2043,
+          "heading": "C.1. Descrierea incidentului",
+          "page": 8,
+          "evidence": "u locomotiva DA 004, având următoarea compunere: 28 vagoane încărcate, 523 metri și 1933 tone brute. În stația CFR Dej Triaj trenul a sosit la ora 22:03, iar după efectuarea schimbului de mijloace de remorcare acesta a fost expediat cu locomoti"
+        }
+      ]
+    },
+    {
+      "name": "Cojocna",
+      "surfaces": [
+        "Cojocna"
+      ],
+      "category": "station",
+      "relation": "route_point",
+      "relation_detail": "train splitting stop",
+      "confidence": 1.0,
+      "mentions": [
+        {
+          "surface": "Cojocna",
+          "char_start": 2187,
+          "char_end": 2194,
+          "heading": "C.1. Descrierea incidentului",
+          "page": 8,
+          "evidence": "2:03, iar după efectuarea schimbului de mijloace de remorcare acesta a fost expediat cu locomotiva EA 386 la stația CFR Cojocna unde a sosit la data de 23.05.2018 ora 05:20. După descompunerea trenului în stația CFR Cojocna acesta a fost"
+        },
+        {
+          "surface": "Cojocna",
+          "char_start": 2289,
+          "char_end": 2296,
+          "heading": "C.1. Descrierea incidentului",
+          "page": 8,
+          "evidence": "386 la stația CFR Cojocna unde a sosit la data de 23.05.2018 ora 05:20. După descompunerea trenului în stația CFR Cojocna acesta a fost expediat la stația CFR Războieni în două cupluri după cum urmează: - -cuplul I, ca tren nr.50449-2"
+        }
+      ]
+    },
+    {
+      "name": "Războieni",
+      "surfaces": [
+        "Războieni"
+      ],
+      "category": "station",
+      "relation": "route_point",
+      "relation_detail": "train recombining stop",
+      "confidence": 1.0,
+      "mentions": [
+        {
+          "surface": "Războieni",
+          "char_start": 2341,
+          "char_end": 2350,
+          "heading": "C.1. Descrierea incidentului",
+          "page": 8,
+          "evidence": ".05.2018 ora 05:20. După descompunerea trenului în stația CFR Cojocna acesta a fost expediat la stația CFR Războieni în două cupluri după cum urmează: - -cuplul I, ca tren nr.50449-2 având în compunere 16 vagoane, 283 metri, 1157 tone b"
+        },
+        {
+          "surface": "Războieni",
+          "char_start": 2529,
+          "char_end": 2538,
+          "heading": "C.1. Descrierea incidentului",
+          "page": 8,
+          "evidence": "50449-2 având în compunere 16 vagoane, 283 metri, 1157 tone brute a fost expediat la ora 08:50 și a sosit în stația CFR Războieni la ora 10:00; - -cuplul II, ca tren nr.50452, având în compunere 12 vagoane, 265 metri, 749 tone brute a fost expediat"
+        },
+        {
+          "surface": "Războieni",
+          "char_start": 2696,
+          "char_end": 2705,
+          "heading": "C.1. Descrierea incidentului",
+          "page": 8,
+          "evidence": "r.50452, având în compunere 12 vagoane, 265 metri, 749 tone brute a fost expediat la ora 12:10 și a sosit în stația CFR Războieni la ora 13:25. După compunerea celor două cupluri în stația CFR Războieni trenul nr.50449 a fost expediat la ora 15:10 l"
+        },
+        {
+          "surface": "Războieni",
+          "char_start": 2769,
+          "char_end": 2778,
+          "heading": "C.1. Descrierea incidentului",
+          "page": 8,
+          "evidence": "expediat la ora 12:10 și a sosit în stația CFR Războieni la ora 13:25. După compunerea celor două cupluri în stația CFR Războieni trenul nr.50449 a fost expediat la ora 15:10 la stația CFR Albești Târnava unde sosește la ora 21:15 și a fost descompu"
+        }
+      ]
+    },
+    {
+      "name": "Albești Târnava",
+      "surfaces": [
+        "Albești Târnava"
+      ],
+      "category": "station",
+      "relation": "route_point",
+      "relation_detail": "train splitting stop",
+      "confidence": 1.0,
+      "mentions": [
+        {
+          "surface": "Albești Târnava",
+          "char_start": 2838,
+          "char_end": 2853,
+          "heading": "C.1. Descrierea incidentului",
+          "page": 8,
+          "evidence": ". După compunerea celor două cupluri în stația CFR Războieni trenul nr.50449 a fost expediat la ora 15:10 la stația CFR Albești Târnava unde sosește la ora 21:15 și a fost descompus în două cupluri după cum urmează: - -cuplul I, ca tren nr.50449-2 având î"
+        },
+        {
+          "surface": "Albești Târnava",
+          "char_start": 13996,
+          "char_end": 14011,
+          "heading": "Conducătorul manevrei",
+          "page": 13,
+          "evidence": "Conducătorul manevrei Are funcția de șef de tren și a avut prezentare la data de 23.05.2018 la ora 19.00 în stația CFR Albești Târnava. După sosirea trenului de marfă nr.50449-2 în stația CFR Albești Târnava la ora 21:15 a participat la prelucrarea și de"
+        },
+        {
+          "surface": "Albești Târnava",
+          "char_start": 14069,
+          "char_end": 14084,
+          "heading": "Conducătorul manevrei",
+          "page": 13,
+          "evidence": "data de 23.05.2018 la ora 19.00 în stația CFR Albești Târnava. După sosirea trenului de marfă nr.50449-2 în stația CFR Albești Târnava la ora 21:15 a participat la prelucrarea și deservirea trenului până la stația CFR Brașov Triaj unde acesta a sosit la"
+        },
+        {
+          "surface": "Albești Târnava",
+          "char_start": 15673,
+          "char_end": 15688,
+          "heading": "Al doilea agent din partida de tren",
+          "page": 14,
+          "evidence": "nt din partida de tren Are funcția de șef de tren și a avut prezentare la data de 23.05.2018 la ora 19.00 în stația CFR Albești Târnava. După sosirea trenului de marfă nr.50449-2 în stația CFR Albești Târnava la ora 21:15 a participat la prelucrarea și de"
+        },
+        {
+          "surface": "Albești Târnava",
+          "char_start": 15746,
+          "char_end": 15761,
+          "heading": "Al doilea agent din partida de tren",
+          "page": 14,
+          "evidence": "data de 23.05.2018 la ora 19.00 în stația CFR Albești Târnava. După sosirea trenului de marfă nr.50449-2 în stația CFR Albești Târnava la ora 21:15 a participat la prelucrarea și deservirea trenului până la stația CFR Brașov Triaj unde acesta a sosit la"
+        },
+        {
+          "surface": "Albești Târnava",
+          "char_start": 32744,
+          "char_end": 32759,
+          "heading": "Personalul de tren",
+          "page": 20,
+          "evidence": "acestora pe firul II de circulație către stația CFR Azuga, au avut prezentare la data de 23.05.2018 ora 19:00 la stația Albești Târnava. După sosirea trenului de marfă nr.50449-2 în stația CFR Albești Târnava la ora 21:15 aceștia au participat la prelucra"
+        },
+        {
+          "surface": "Albești Târnava",
+          "char_start": 32817,
+          "char_end": 32832,
+          "heading": "Personalul de tren",
+          "page": 20,
+          "evidence": "tare la data de 23.05.2018 ora 19:00 la stația Albești Târnava. După sosirea trenului de marfă nr.50449-2 în stația CFR Albești Târnava la ora 21:15 aceștia au participat la prelucrarea și deservirea trenului la stația CFR Brașov Triaj unde acesta a sosit"
+        }
+      ]
+    },
+    {
+      "name": "Racoș",
+      "surfaces": [
+        "Racoș"
+      ],
+      "category": "station",
+      "relation": "route_point",
+      "relation_detail": "train recombining stop",
+      "confidence": 1.0,
+      "mentions": [
+        {
+          "surface": "Racoș",
+          "char_start": 3077,
+          "char_end": 3082,
+          "heading": "C.1. Descrierea incidentului",
+          "page": 8,
+          "evidence": ".50449-2 având în compunere 13 vagoane, 285 metri, 852 tone brute a fost expediat la ora 22:05 și a sosit în stația CFR Racoș la data de 24.05.2018, ora 00:20 la data de 24.05.2018; - -cuplul II, ca tren nr.50446, având în compunere 15 vagoane,"
+        },
+        {
+          "surface": "Racoș",
+          "char_start": 3317,
+          "char_end": 3322,
+          "heading": "C.1. Descrierea incidentului",
+          "page": 8,
+          "evidence": "ane, 263 metri, 1082 tone brute a fost expediat la data de 24.05.2018 ora 04:05 și a sosit în stația CFR Racoș la ora 05:25. După compunerea celor două cupluri în stația CFR Racoș trenul nr.50449-2 a fost expediat la data de 24."
+        },
+        {
+          "surface": "Racoș",
+          "char_start": 3388,
+          "char_end": 3393,
+          "heading": "C.1. Descrierea incidentului",
+          "page": 8,
+          "evidence": "2018 ora 04:05 și a sosit în stația CFR Racoș la ora 05:25. După compunerea celor două cupluri în stația CFR Racoș trenul nr.50449-2 a fost expediat la data de 24.05.2018 ora 05:50 la stația CFR Stupini, unde sosește la ora 07:10 și a"
+        }
+      ]
+    },
+    {
+      "name": "Stupini",
+      "surfaces": [
+        "Stupini"
+      ],
+      "category": "station",
+      "relation": "route_point",
+      "relation_detail": "helper locomotive attachment stop",
+      "confidence": 1.0,
+      "mentions": [
+        {
+          "surface": "Stupini",
+          "char_start": 3474,
+          "char_end": 3481,
+          "heading": "C.1. Descrierea incidentului",
+          "page": 8,
+          "evidence": "celor două cupluri în stația CFR Racoș trenul nr.50449-2 a fost expediat la data de 24.05.2018 ora 05:50 la stația CFR Stupini, unde sosește la ora 07:10 și așteaptă locomotiva împingătoare, EA 514. La data de 24.05.2018 ora 08.10 trenul de marfă"
+        },
+        {
+          "surface": "Stupini",
+          "char_start": 3764,
+          "char_end": 3771,
+          "heading": "C.1. Descrierea incidentului",
+          "page": 8,
+          "evidence": "itulară și locomotiva EA 514 împingătoare, având în compunere 28 vagoane 1933 tone brute a fost expediat din stația CFR Stupini și a sosit în stația CFR Brașov Triaj la data de 24.05.2018 ora 08:35 fiind garat la linia 3D. În stația Brașov Triaj t"
+        }
+      ]
+    },
+    {
+      "name": "Brașov Triaj",
+      "surfaces": [
+        "Brașov Triaj"
+      ],
+      "category": "shunting yard",
+      "relation": "route_point",
+      "relation_detail": "intermediate marshalling yard",
+      "confidence": 1.0,
+      "mentions": [
+        {
+          "surface": "Brașov Triaj",
+          "char_start": 3797,
+          "char_end": 3809,
+          "heading": "C.1. Descrierea incidentului",
+          "page": 8,
+          "evidence": "ngătoare, având în compunere 28 vagoane 1933 tone brute a fost expediat din stația CFR Stupini și a sosit în stația CFR Brașov Triaj la data de 24.05.2018 ora 08:35 fiind garat la linia 3D. În stația Brașov Triaj trenul este descompus în două cupluri ș"
+        },
+        {
+          "surface": "Brașov Triaj",
+          "char_start": 3877,
+          "char_end": 3889,
+          "heading": "C.1. Descrierea incidentului",
+          "page": 8,
+          "evidence": "ia CFR Stupini și a sosit în stația CFR Brașov Triaj la data de 24.05.2018 ora 08:35 fiind garat la linia 3D. În stația Brașov Triaj trenul este descompus în două cupluri și expediat la stația CFR Predeal, după cum urmează: - -cuplul I, ca tren nr.5044"
+        },
+        {
+          "surface": "Brașov Triaj",
+          "char_start": 4372,
+          "char_end": 4384,
+          "heading": "C.1. Descrierea incidentului",
+          "page": 8,
+          "evidence": "acă de la stația CFR Predeal la data de 24.05.2018 ora 14:20 ca tren nr.59159 (locomotivă izolată) și sosește în stația Brașov Triaj la ora 15:25; - -după efectuarea schimbului de personal de tracțiune la ora 18:00, la locomotiva EA 386 și EA 514, tren"
+        },
+        {
+          "surface": "Brașov Triaj",
+          "char_start": 4766,
+          "char_end": 4778,
+          "heading": "C.1. Descrierea incidentului",
+          "page": 8,
+          "evidence": "de remorcare EA 386 și locomotivă împingătoare EA 514) la data de 24.05.2018 ora 18:40 din stația CFR Brașov Triaj și a sosit în stația CFR Predeal la ora 19:30 fiind garat la linia nr.V. Pentru compunerea celor două cupluri, loc"
+        },
+        {
+          "surface": "Brașov Triaj",
+          "char_start": 6881,
+          "char_end": 6893,
+          "heading": "C.2.1. Părțile implicate",
+          "page": 9,
+          "evidence": "unt în administrarea CNCF 'CFR' SA și sunt întreținute de către salariați din cadrul Secției CT 1 Brașov District SCB 2 Brașov Triaj. Instalațiile de comunicații feroviare din stațiile CFR Predeal, Azuga și Bușteni sunt în administrarea CNC"
+        },
+        {
+          "surface": "Brașov Triaj",
+          "char_start": 14168,
+          "char_end": 14180,
+          "heading": "Conducătorul manevrei",
+          "page": 13,
+          "evidence": "0449-2 în stația CFR Albești Târnava la ora 21:15 a participat la prelucrarea și deservirea trenului până la stația CFR Brașov Triaj unde acesta a sosit la data de 24.05.2018 la ora 08:35. În stația Brașov Triaj a participat la descompunerea trenului î"
+        },
+        {
+          "surface": "Brașov Triaj",
+          "char_start": 14247,
+          "char_end": 14259,
+          "heading": "Conducătorul manevrei",
+          "page": 13,
+          "evidence": "i deservirea trenului până la stația CFR Brașov Triaj unde acesta a sosit la data de 24.05.2018 la ora 08:35. În stația Brașov Triaj a participat la descompunerea trenului în două cupluri iar cuplul I având în compunere primele 9 vagoane, a fost dus st"
+        },
+        {
+          "surface": "Brașov Triaj",
+          "char_start": 14568,
+          "char_end": 14580,
+          "heading": "Conducătorul manevrei",
+          "page": 13,
+          "evidence": "3:00, fiind garat la linia nr.2. De la ora 15:30 la ora 18:30 s-a odihnit în camera existentă în stația Brașov Triaj. Cuplul II, remorcat cu două locomotive a fost adus în stația Predeal în jurul orei 19:30 și a fost garat la linia nr.V"
+        },
+        {
+          "surface": "Brașov Triaj",
+          "char_start": 15845,
+          "char_end": 15857,
+          "heading": "Al doilea agent din partida de tren",
+          "page": 14,
+          "evidence": "0449-2 în stația CFR Albești Târnava la ora 21:15 a participat la prelucrarea și deservirea trenului până la stația CFR Brașov Triaj unde acesta a sosit la data de 24.05.2018 la ora 08:35. În stația Brașov Triaj a participat la descompunerea trenului î"
+        },
+        {
+          "surface": "Brașov Triaj",
+          "char_start": 15924,
+          "char_end": 15936,
+          "heading": "Al doilea agent din partida de tren",
+          "page": 14,
+          "evidence": "i deservirea trenului până la stația CFR Brașov Triaj unde acesta a sosit la data de 24.05.2018 la ora 08:35. În stația Brașov Triaj a participat la descompunerea trenului în două cupluri iar cuplul I având în compunere primele 9 vagoane, a fost dus st"
+        },
+        {
+          "surface": "Brașov Triaj",
+          "char_start": 16282,
+          "char_end": 16295,
+          "heading": "Al doilea agent din partida de tren",
+          "page": 14,
+          "evidence": "asigurarea vagoanelor cu saboți și frâne de mână s-a întors cu locomotiva izolată EA 386 la stația CFR Brașov Triaj unde a ajuns la ora 15:25. A întocmit arătarea pentru cuplul II cu nr.59449 după care, de la ora 15:30 la ora 18"
+        },
+        {
+          "surface": "Brașov Triaj",
+          "char_start": 16462,
+          "char_end": 16474,
+          "heading": "Al doilea agent din partida de tren",
+          "page": 14,
+          "evidence": "rătarea pentru cuplul II cu nr.59449 după care, de la ora 15:30 la ora 18:30 s-a odihnit în camera existentă în stația Brașov Triaj. De la ora 18:40 a urcat cu cuplul II, remorcat cu două locomotive la stația Predeal unde a ajuns la ora19:30 și a f"
+        },
+        {
+          "surface": "Brașov Triaj",
+          "char_start": 32920,
+          "char_end": 32932,
+          "heading": "Personalul de tren",
+          "page": 20,
+          "evidence": "-2 în stația CFR Albești Târnava la ora 21:15 aceștia au participat la prelucrarea și deservirea trenului la stația CFR Brașov Triaj unde acesta a sosit la data de 24.05.2018 la ora 08:35. În stația Brașov Triaj trenul a fost descompus în două cupluri"
+        },
+        {
+          "surface": "Brașov Triaj",
+          "char_start": 32999,
+          "char_end": 33011,
+          "heading": "Personalul de tren",
+          "page": 20,
+          "evidence": "rea și deservirea trenului la stația CFR Brașov Triaj unde acesta a sosit la data de 24.05.2018 la ora 08:35. În stația Brașov Triaj trenul a fost descompus în două cupluri iar la data de 24.05.2018 la ora 09:55 cuplul I având în compunere primele 9 va"
+        },
+        {
+          "surface": "Brașov Triaj",
+          "char_start": 33385,
+          "char_end": 33397,
+          "heading": "Personalul de tren",
+          "page": 20,
+          "evidence": "sosit la ora 13:10 fiind garat la linia nr.2. Partida de tren s-a deplasat cu locomotiva izolată EA 386 la stația CFR Brașov Triaj unde a sosit la ora 15:25. De la ora 15:30 la ora 18:30, potrivit declarațiilor personalul de tren ' s-a"
+        },
+        {
+          "surface": "Brașov Triaj",
+          "char_start": 33542,
+          "char_end": 33554,
+          "heading": "Personalul de tren",
+          "page": 20,
+          "evidence": "15:25. De la ora 15:30 la ora 18:30, potrivit declarațiilor personalul de tren ' s-a odihnit ' în stația CFR Brașov Triaj în spațiul special amenajat de către SC Unicom Tranzit SA. De la data de 24.05.2018 ora 18:30 personalul de tren a dese"
+        }
+      ]
+    },
+    {
+      "name": "linia 3D",
+      "surfaces": [
+        "linia 3D"
+      ],
+      "category": "track",
+      "relation": "route_point",
+      "relation_detail": "arrival track at Brașov Triaj",
+      "confidence": 0.95,
+      "mentions": [
+        {
+          "surface": "linia 3D",
+          "char_start": 3857,
+          "char_end": 3865,
+          "heading": "C.1. Descrierea incidentului",
+          "page": 8,
+          "evidence": "st expediat din stația CFR Stupini și a sosit în stația CFR Brașov Triaj la data de 24.05.2018 ora 08:35 fiind garat la linia 3D. În stația Brașov Triaj trenul este descompus în două cupluri și expediat la stația CFR Predeal, după cum urmează: - -c"
+        }
+      ]
+    },
+    {
+      "name": "Predeal",
+      "surfaces": [
+        "Predeal"
+      ],
+      "category": "station",
+      "relation": "site",
+      "relation_detail": "runaway origin station",
+      "confidence": 1.0,
+      "mentions": [
+        {
+          "surface": "Predeal",
+          "char_start": 3954,
+          "char_end": 3961,
+          "heading": "C.1. Descrierea incidentului",
+          "page": 8,
+          "evidence": "a 08:35 fiind garat la linia 3D. În stația Brașov Triaj trenul este descompus în două cupluri și expediat la stația CFR Predeal, după cum urmează: - -cuplul I, ca tren nr.50449-2 având în compunere primele 9 vagoane, 205 metri 605 tone brute remor"
+        },
+        {
+          "surface": "Predeal",
+          "char_start": 4180,
+          "char_end": 4187,
+          "heading": "C.1. Descrierea incidentului",
+          "page": 8,
+          "evidence": "605 tone brute remorcat cu locomotiva EA 386, a fost expediat la data de 24.05.2018 ora 09:55 și a sosit în stația CFR Predeal la ora 13:10 fiind garat la linia nr.2; - -locomotiva EA 386 pleacă de la stația CFR Predeal la data de 24.05.2018 ora"
+        },
+        {
+          "surface": "Predeal",
+          "char_start": 4273,
+          "char_end": 4280,
+          "heading": "C.1. Descrierea incidentului",
+          "page": 8,
+          "evidence": "5 și a sosit în stația CFR Predeal la ora 13:10 fiind garat la linia nr.2; - -locomotiva EA 386 pleacă de la stația CFR Predeal la data de 24.05.2018 ora 14:20 ca tren nr.59159 (locomotivă izolată) și sosește în stația Brașov Triaj la ora 15:25; -"
+        },
+        {
+          "surface": "Predeal",
+          "char_start": 4804,
+          "char_end": 4811,
+          "heading": "C.1. Descrierea incidentului",
+          "page": 8,
+          "evidence": "împingătoare EA 514) la data de 24.05.2018 ora 18:40 din stația CFR Brașov Triaj și a sosit în stația CFR Predeal la ora 19:30 fiind garat la linia nr.V. Pentru compunerea celor două cupluri, locomotiva EA 386 a fost dezleg"
+        },
+        {
+          "surface": "Predeal",
+          "char_start": 5228,
+          "char_end": 5235,
+          "heading": "C.1. Descrierea incidentului",
+          "page": 8,
+          "evidence": "oba frânei automate, la ora 19:50 acesta a fost pus în mișcare prin tragere către linia curentă, firul II de circulație Predeal - Azuga. La acționarea frânei automate a locomotivei EA 386 mecanicul a constatat că efectul de frânare este insuficien"
+        },
+        {
+          "surface": "Predeal",
+          "char_start": 5448,
+          "char_end": 5455,
+          "heading": "C.1. Descrierea incidentului",
+          "page": 8,
+          "evidence": "de frânare este insuficient pentru oprirea grupului de vagoane, fapt pentru care a luat legătura cu IDM al stației CFR Predeal căruia i-a transmis că a scăpat convoiul de manevră si nu îl mai poate opri solicitând totodată avizarea"
+        },
+        {
+          "surface": "Predeal",
+          "char_start": 6287,
+          "char_end": 6294,
+          "heading": "C.2.1. Părțile implicate",
+          "page": 9,
+          "evidence": "Sucursalei Regionale CF Brașov, secția de circulație Brașov - Ploiești Vest (linie dublă electrificată), în stația CFR Predeal. Infrastructura și suprastructura căii ferate pe care s-a produs incidentul feroviar, sunt în administrarea"
+        },
+        {
+          "surface": "Predeal",
+          "char_start": 6611,
+          "char_end": 6618,
+          "heading": "C.2.1. Părțile implicate",
+          "page": 9,
+          "evidence": "atea de întreținere a suprastructurii feroviare este efectuată de către personalul Districtului de Linii 1 Predeal, aparținând Secției L1 Brașov. Instalațiile de semnalizare, centralizare și blocare (SCB) tip CR3 cu pupitru vertical d"
+        },
+        {
+          "surface": "Predeal",
+          "char_start": 6752,
+          "char_end": 6759,
+          "heading": "C.2.1. Părțile implicate",
+          "page": 9,
+          "evidence": "ecției L1 Brașov. Instalațiile de semnalizare, centralizare și blocare (SCB) tip CR3 cu pupitru vertical din Stația CFR Predeal sunt în administrarea CNCF 'CFR' SA și sunt întreținute de către salariați din cadrul Secției CT 1 Brașov District SCB"
+        },
+        {
+          "surface": "Predeal",
+          "char_start": 6957,
+          "char_end": 6964,
+          "heading": "C.2.1. Părțile implicate",
+          "page": 9,
+          "evidence": "n cadrul Secției CT 1 Brașov District SCB 2 Brașov Triaj. Instalațiile de comunicații feroviare din stațiile CFR Predeal, Azuga și Bușteni sunt în administrarea CNCF 'CFR' SA și sunt întreținute de salariații SC Telecomunicații CFR SA."
+        },
+        {
+          "surface": "Predeal",
+          "char_start": 7602,
+          "char_end": 7609,
+          "heading": "Descrierea traseului căii",
+          "page": 9,
+          "evidence": "rea funcțiilor de întreținere. ## Descrierea traseului căii Incidentul feroviar s-a produs în capătul X al stației CFR Predeal, la manevra efectuată prin tragere cu locomotiva EA 386 a unui grup de 9 vagoane aflate la linia 2. Vehiculele au fost"
+        },
+        {
+          "surface": "Predeal",
+          "char_start": 8028,
+          "char_end": 8035,
+          "heading": "Din declarațiile personalului aparținând stației CFR Predeal se pot reține următoarele:",
+          "page": 11,
+          "evidence": "ușteni unde au fost oprite pe linia II, la km.132+200. ## Din declarațiile personalului aparținând stației CFR Predeal se pot reține următoarele: La data de 24.05.2018, trenul de marfă nr.50449-2, format din 9 vagoane, a sosit în stația C"
+        },
+        {
+          "surface": "Predeal",
+          "char_start": 8158,
+          "char_end": 8165,
+          "heading": "Din declarațiile personalului aparținând stației CFR Predeal se pot reține următoarele:",
+          "page": 11,
+          "evidence": "pot reține următoarele: La data de 24.05.2018, trenul de marfă nr.50449-2, format din 9 vagoane, a sosit în stația CFR Predeal la ora 13:10 și a fost garat la linia nr.2, unde a fost asigurat contra fugirii din loc conform PTE. La ora 19:27 trenu"
+        },
+        {
+          "surface": "Predeal",
+          "char_start": 8482,
+          "char_end": 8489,
+          "heading": "Din declarațiile personalului aparținând stației CFR Predeal se pot reține următoarele:",
+          "page": 11,
+          "evidence": "încărcate, remorcat cu locomotiva titulară EA 386 și locomotiva împingătoare EA 514 a sosit în stația CFR Predeal și a fost garat la linia nr.V. În jurul orei 19:29 la biroul de mișcare s-a prezentat șeful de tren aparți"
+        },
+        {
+          "surface": "Predeal",
+          "char_start": 9276,
+          "char_end": 9283,
+          "heading": "Din declarațiile personalului aparținând stației CFR Predeal se pot reține următoarele:",
+          "page": 11,
+          "evidence": "ă în echipă completă având în vedere că provenea de la trenul nr.59448 care a circulat pe secția Brașov - Predeal a cărei declivitate depășește 21‰; - Y25; - 1,8 m; - 19,9m; - 25,2 t; -Dako GP; După întocmirea planului de manevră a"
+        },
+        {
+          "surface": "Predeal",
+          "char_start": 9517,
+          "char_end": 9524,
+          "heading": "Din declarațiile personalului aparținând stației CFR Predeal se pot reține următoarele:",
+          "page": 12,
+          "evidence": "evră acesta a fost înmânat șefului de tren iar după expedierea trenului de călători IR nr1646 pe firul II de circulație Predeal - Azuga, IDM dispozitor a pregătit parcursul de manevră de la linia nr.2 spre firul II de circulație Predeal - Azuga și"
+        },
+        {
+          "surface": "Predeal",
+          "char_start": 9626,
+          "char_end": 9633,
+          "heading": "Din declarațiile personalului aparținând stației CFR Predeal se pot reține următoarele:",
+          "page": 12,
+          "evidence": "circulație Predeal - Azuga, IDM dispozitor a pregătit parcursul de manevră de la linia nr.2 spre firul II de circulație Predeal - Azuga și a pus pe liber la manevră semnalul Y2. In acest timp șeful de tren aparținând SC Unicom Tranzit SA s-a preze"
+        },
+        {
+          "surface": "Predeal",
+          "char_start": 10028,
+          "char_end": 10035,
+          "heading": "Din declarațiile personalului aparținând stației CFR Predeal se pot reține următoarele:",
+          "page": 12,
+          "evidence": "jurul orei 19:50 au constatat că s-a pus în mișcare convoiul de manevră de la linia nr.2 , către firul II de circulație Predeal - Azuga iar în jurul orei 19:54, prin stația radio-telefon portabilă au auzit pe mecanicul de pe locomotiva de remorcar"
+        },
+        {
+          "surface": "Predeal",
+          "char_start": 10944,
+          "char_end": 10951,
+          "heading": "Din declarațiile personalului aparținând stației CFR Azuga se pot reține următoarele:",
+          "page": 12,
+          "evidence": ", după care la intrarea în biroul de mișcarea a fost avizat telefonic cu privire la faptul că pe firul II de circulație Predeal - Azuga a scăpat un convoi de manevră din trenul de marfă nr.50449-2. A luat legătura cu operatorul RC Ploiești, care i"
+        },
+        {
+          "surface": "Predeal",
+          "char_start": 11908,
+          "char_end": 11915,
+          "heading": "Din declarațiile personalului aparținând stației CFR Bușteni se pot reține următoarele:",
+          "page": 12,
+          "evidence": "de călători IR nr.1646 la linia nr.1, să asigure parcurs de trecere pentru convoiul de manevră scăpat de la stația CFR Predeal. La ora 20:01 s-a garat trenul de călători IR nr.1646 la linia nr.1, după care a efectuat parcursul de trecere pe linia"
+        },
+        {
+          "surface": "Predeal",
+          "char_start": 12577,
+          "char_end": 12584,
+          "heading": "Din declarațiile personalului aparținând regulatorului de circulație (RC) Ploiești se pot reține următoarele:",
+          "page": 12,
+          "evidence": "rculație (RC) Ploiești se pot reține următoarele: La data de 24.05.2018, în jurul orei 19:58, operatorul RC de pe firul Predeal a fost avizat de către IDM din stația CFR Predeal de scăparea unui grup de vagoane în direcția Azuga. A luat legătura c"
+        },
+        {
+          "surface": "Predeal",
+          "char_start": 12627,
+          "char_end": 12634,
+          "heading": "Din declarațiile personalului aparținând regulatorului de circulație (RC) Ploiești se pot reține următoarele:",
+          "page": 12,
+          "evidence": "La data de 24.05.2018, în jurul orei 19:58, operatorul RC de pe firul Predeal a fost avizat de către IDM din stația CFR Predeal de scăparea unui grup de vagoane în direcția Azuga. A luat legătura cu personalul tuturor stațiilor de la Azuga la Câmp"
+        },
+        {
+          "surface": "Predeal",
+          "char_start": 13314,
+          "char_end": 13321,
+          "heading": "Din declarațiile personalului aparținând regulatorului de circulație (RC) Ploiești se pot reține următoarele:",
+          "page": 12,
+          "evidence": "a CFR Comarnic, 3009 și 16035 în stația CFR Câmpina, precum și parcurs de trecere pentru vagoanele scăpate de la stația Predeal. IDM din stația Azuga i-a comunicat că la trecerea grupului de vagoane prin stație, mecanicul de locomotivă încerca să"
+        },
+        {
+          "surface": "Predeal",
+          "char_start": 14388,
+          "char_end": 14395,
+          "heading": "Conducătorul manevrei",
+          "page": 13,
+          "evidence": "ipat la descompunerea trenului în două cupluri iar cuplul I având în compunere primele 9 vagoane, a fost dus stația CFR Predeal cu locomotiva EA 386 unde a sosit în jurul orei 13:00, fiind garat la linia nr.2. De la ora 15:30 la ora"
+        },
+        {
+          "surface": "Predeal",
+          "char_start": 14643,
+          "char_end": 14650,
+          "heading": "Conducătorul manevrei",
+          "page": 13,
+          "evidence": "s-a odihnit în camera existentă în stația Brașov Triaj. Cuplul II, remorcat cu două locomotive a fost adus în stația Predeal în jurul orei 19:30 și a fost garat la linia nr.V. S-a prezentat la IDM, a fost verificat cu fiola alcooloscop și a pre"
+        },
+        {
+          "surface": "Predeal",
+          "char_start": 15483,
+          "char_end": 15490,
+          "heading": "Conducătorul manevrei",
+          "page": 14,
+          "evidence": "r motor. A predat la IDM saboții de mană cu care a fost asigurat grupul celor 9 vagoane de la linia nr.2 din stația CFR Predeal. Nu a dat semnale pentru începerea manevrei. ## Al doilea agent din partida de tren Are funcția de șef de tren și a av"
+        },
+        {
+          "surface": "Predeal",
+          "char_start": 16065,
+          "char_end": 16072,
+          "heading": "Al doilea agent din partida de tren",
+          "page": 14,
+          "evidence": "ipat la descompunerea trenului în două cupluri iar cuplul I având în compunere primele 9 vagoane, a fost dus stația CFR Predeal cu locomotiva EA 386 unde a sosit la ora 13:10, fiind garat la linia nr.2. După asigurarea vagoanelor cu sa"
+        },
+        {
+          "surface": "Predeal",
+          "char_start": 16554,
+          "char_end": 16561,
+          "heading": "Al doilea agent din partida de tren",
+          "page": 14,
+          "evidence": "camera existentă în stația Brașov Triaj. De la ora 18:40 a urcat cu cuplul II, remorcat cu două locomotive la stația Predeal unde a ajuns la ora19:30 și a fost garat la linia nr.V. A dezlegat locomotiva EA 386 de la tren după care s-a deplasat"
+        },
+        {
+          "surface": "Predeal",
+          "char_start": 19029,
+          "char_end": 19036,
+          "heading": "Al doilea agent din partida de tren",
+          "page": 14,
+          "evidence": "t convoiul cu frânele de mână și a așteptat comisia de investigare. În timpul activității desfășurate în stația Predeal se simțea obosit. Efectuarea serviciului mai mult de 12 ore este o practică frecventă și depășește în medie cu 40 ore n"
+        },
+        {
+          "surface": "Predeal",
+          "char_start": 19930,
+          "char_end": 19937,
+          "heading": "Șeful punctului de lucru Brașov",
+          "page": 15,
+          "evidence": "i programului de lucru și a urmăririi prestațiilor acestora. A comunicat partidei de tren ca după sosirea în stația CFR Predeal aceștia să intre la odihnă. Cunoaște faptul că manevra în stația Predeal, în cazul conducerii în sistem sim"
+        },
+        {
+          "surface": "Predeal",
+          "char_start": 20009,
+          "char_end": 20016,
+          "heading": "Șeful punctului de lucru Brașov",
+          "page": 15,
+          "evidence": "ei de tren ca după sosirea în stația CFR Predeal aceștia să intre la odihnă. Cunoaște faptul că manevra în stația Predeal, în cazul conducerii în sistem simplificat, se efectuează cu partida de manevră formată din 1+2, dar nu a cunosc"
+        },
+        {
+          "surface": "Predeal",
+          "char_start": 30638,
+          "char_end": 30645,
+          "heading": "C.5.4.3. Date constatate cu privire la circulația grupului de vagoane",
+          "page": 19,
+          "evidence": "de înregistrare a vitezei locomotivei electrice EA 386, s-a constatat următoarele: - -locomotiva a sosit în stația CFR Predeal la ora 19:28 19 ; - -a efectuat două mișcări de manevră în intervalul orar 19:30 43 - 19:50 28 cu viteza de maxim 25 km"
+        },
+        {
+          "surface": "Predeal",
+          "char_start": 32154,
+          "char_end": 32161,
+          "heading": "C.5.4.3. Date constatate cu privire la circulația grupului de vagoane",
+          "page": 19,
+          "evidence": "l de mers, viteza începe să crească, valoarea acesteia la ora 19:53 41 , în dreptul semnalului de ieșire al stației CFR Predeal aflat la km 142+450 fiind de 31 km/h; - -de la ora 19:50 28 , când a fost pus în mișcare convoiul, acesta a atins o vi"
+        },
+        {
+          "surface": "Predeal",
+          "char_start": 32604,
+          "char_end": 32611,
+          "heading": "Personalul de tren",
+          "page": 20,
+          "evidence": "sport feroviar de marfă SC Unicom Tranzit SA implicați în manevrarea grupului de vagoane de la linia nr.2 a stației CFR Predeal și scăparea acestora pe firul II de circulație către stația CFR Azuga, au avut prezentare la data de 23.05.2018 ora 19:"
+        },
+        {
+          "surface": "Predeal",
+          "char_start": 33165,
+          "char_end": 33172,
+          "heading": "Personalul de tren",
+          "page": 20,
+          "evidence": "upluri iar la data de 24.05.2018 la ora 09:55 cuplul I având în compunere primele 9 vagoane, a fost expediat stația CFR Predeal ca tren nr.50449-2 remorcat cu locomotiva EA 386 și deservit de cei doi șefi de tren, unde a sosit la ora 13:10 fiind g"
+        },
+        {
+          "surface": "Predeal",
+          "char_start": 33741,
+          "char_end": 33748,
+          "heading": "Personalul de tren",
+          "page": 20,
+          "evidence": "ata de 24.05.2018 ora 18:30 personalul de tren a deservit cuplul II care a fost expediat ca tren nr.59448 la stația CFR Predeal unde a sosit la ora 19:30 fiind garat la linia nr.V. În cadrul manevrării grupului de vagoane de la linia nr.2 a stație"
+        },
+        {
+          "surface": "Predeal",
+          "char_start": 33874,
+          "char_end": 33881,
+          "heading": "Personalul de tren",
+          "page": 20,
+          "evidence": "a sosit la ora 19:30 fiind garat la linia nr.V. În cadrul manevrării grupului de vagoane de la linia nr.2 a stației CFR Predeal s-a produs scăparea acestora pe firul II de circulație către stația CFR Azuga. De la ora prezentării la serviciu,"
+        },
+        {
+          "surface": "Predeal",
+          "char_start": 34793,
+          "char_end": 34800,
+          "heading": "C.5.5.2. Circumstanțe medicale și personale cu influență asupra incidentului, inclusiv existenței stresului fizic sau psihologic",
+          "page": 20,
+          "evidence": "it SA, implicat la data de 24.05.2018 în manevrarea grupului de vagoane de la linia nr.2 a stației CFR Predeal și scăparea acestora pe firul II de circulație către stația CFR Azuga, deținea permis de mecanic de loco"
+        },
+        {
+          "surface": "Predeal",
+          "char_start": 35256,
+          "char_end": 35263,
+          "heading": "C.5.5.2. Circumstanțe medicale și personale cu influență asupra incidentului, inclusiv existenței stresului fizic sau psihologic",
+          "page": 20,
+          "evidence": "Regionale CF Brașov, secția de circulație Brașov Ploiești Vest, a constat în faptul că în stația CFR Predeal, în timpul manevrării unui grup de vagoane, cu locomotiva EA 386, s-a produs scăparea acestor vehicule feroviare"
+        },
+        {
+          "surface": "Predeal",
+          "char_start": 35414,
+          "char_end": 35421,
+          "heading": "C.5.5.2. Circumstanțe medicale și personale cu influență asupra incidentului, inclusiv existenței stresului fizic sau psihologic",
+          "page": 20,
+          "evidence": "grup de vagoane, cu locomotiva EA 386, s-a produs scăparea acestor vehicule feroviare de la linia nr.2 a stației CFR Predeal și înscrierea acestora pe firul II de circulație către stația CFR Azuga. Acest incident are la bază atât o eroare umană"
+        },
+        {
+          "surface": "Predeal",
+          "char_start": 38805,
+          "char_end": 38812,
+          "heading": "C.6.3. Analiză şi concluzii privind modul de producere a incidentului",
+          "page": 21,
+          "evidence": "cluzii privind modul de producere a incidentului Incidentul produs pe raza Sucursalei Regionale CF Brașov în stația CFR Predeal a constat în faptul că, în timpul manevrării unui grup de vagoane, cu locomotiva EA 386, s-a produs scăparea acestor v"
+        },
+        {
+          "surface": "Predeal",
+          "char_start": 38981,
+          "char_end": 38988,
+          "heading": "C.6.3. Analiză şi concluzii privind modul de producere a incidentului",
+          "page": 21,
+          "evidence": "i grup de vagoane, cu locomotiva EA 386, s-a produs scăparea acestor vehicule feroviare de la linia nr.2 a stației CFR Predeal și înscrierea acestora pe firul II de circulație către stația CFR Azuga. Acest incident s-a produs ca urmare fapt"
+        },
+        {
+          "surface": "Predeal",
+          "char_start": 40368,
+          "char_end": 40375,
+          "heading": "C.6.3. Analiză şi concluzii privind modul de producere a incidentului",
+          "page": 21,
+          "evidence": "ces de lucru. Pentru manevrarea vagoanelor de la linia nr.2 la linia nr.V, conform Fișei nr.20 din PTE-ul stației CFR Predeal, pentru viteza maximă de 25 km/h era necesară asigurarea unui procent de masă frânată de 46%. Având în"
+        }
+      ]
+    },
+    {
+      "name": "linia nr.2",
+      "surfaces": [
+        "linia nr.2",
+        "linia 2"
+      ],
+      "category": "track",
+      "relation": "site",
+      "relation_detail": "shunting track of runaway",
+      "confidence": 1.0,
+      "mentions": [
+        {
+          "surface": "linia nr.2",
+          "char_start": 4216,
+          "char_end": 4226,
+          "heading": "C.1. Descrierea incidentului",
+          "page": 8,
+          "evidence": "va EA 386, a fost expediat la data de 24.05.2018 ora 09:55 și a sosit în stația CFR Predeal la ora 13:10 fiind garat la linia nr.2; - -locomotiva EA 386 pleacă de la stația CFR Predeal la data de 24.05.2018 ora 14:20 ca tren nr.59159 (locomotivă izol"
+        },
+        {
+          "surface": "linia nr.2",
+          "char_start": 4988,
+          "char_end": 4998,
+          "heading": "C.1. Descrierea incidentului",
+          "page": 8,
+          "evidence": "ea celor două cupluri, locomotiva EA 386 a fost dezlegată de la trenul nr.59448 (cuplul II) și introdusă la linia nr.2 ocupată cu cuplul I format din 9 vagoane. După legarea locomotivei la grupul de vagoane, fără a se efectua proba frânei"
+        },
+        {
+          "surface": "linia nr.2",
+          "char_start": 6009,
+          "char_end": 6020,
+          "heading": "C.1. Descrierea incidentului",
+          "page": 8,
+          "evidence": "rutier aflat la km. 132+200 în capătul X al stației CFR Bușteni. În jurul orei 20:17 convoiul a fost retras la linia nr.2 și asigurat contra pornirii din loc cu frânele de mână. ## C.2.1. Părțile implicate Incidentul feroviar s-a pro"
+        },
+        {
+          "surface": "linia 2",
+          "char_start": 7701,
+          "char_end": 7708,
+          "heading": "Descrierea traseului căii",
+          "page": 9,
+          "evidence": "tul X al stației CFR Predeal, la manevra efectuată prin tragere cu locomotiva EA 386 a unui grup de 9 vagoane aflate la linia 2. Vehiculele au fost scăpate pe parcursul efectuat anterior către firul II de circulație în direcția Azuga și au circula"
+        },
+        {
+          "surface": "linia nr.2",
+          "char_start": 8198,
+          "char_end": 8208,
+          "heading": "Din declarațiile personalului aparținând stației CFR Predeal se pot reține următoarele:",
+          "page": 11,
+          "evidence": "5.2018, trenul de marfă nr.50449-2, format din 9 vagoane, a sosit în stația CFR Predeal la ora 13:10 și a fost garat la linia nr.2, unde a fost asigurat contra fugirii din loc conform PTE. La ora 19:27 trenul de marfă nr.59448, cuplul II al trenului"
+        },
+        {
+          "surface": "linia nr.2",
+          "char_start": 8790,
+          "char_end": 8800,
+          "heading": "Din declarațiile personalului aparținând stației CFR Predeal se pot reține următoarele:",
+          "page": 11,
+          "evidence": "oloscop, după care acesta a solicitat manevrarea cuplului I al trenului de marfă nr.50449-2 format din 9 vagoane, de la linia nr.2 la linia nr.V ocupată cu cuplul II al trenului ce era menținut pe loc cu locomotiva EA 514. Solicitarea de efectuare a"
+        },
+        {
+          "surface": "linia nr.2",
+          "char_start": 9587,
+          "char_end": 9597,
+          "heading": "Din declarațiile personalului aparținând stației CFR Predeal se pot reține următoarele:",
+          "page": 12,
+          "evidence": "i de călători IR nr1646 pe firul II de circulație Predeal - Azuga, IDM dispozitor a pregătit parcursul de manevră de la linia nr.2 spre firul II de circulație Predeal - Azuga și a pus pe liber la manevră semnalul Y2. In acest timp șeful de tren aparț"
+        },
+        {
+          "surface": "linia nr.2",
+          "char_start": 9893,
+          "char_end": 9903,
+          "heading": "Din declarațiile personalului aparținând stației CFR Predeal se pot reține următoarele:",
+          "page": 12,
+          "evidence": "mișcare și a predat saboții de mână cu care au fost asigurate contra fugirii din loc vagoanele aflate la linia nr.2. În jurul orei 19:50 au constatat că s-a pus în mișcare convoiul de manevră de la linia nr.2 , către firul II de circul"
+        },
+        {
+          "surface": "linia nr.2",
+          "char_start": 9986,
+          "char_end": 9996,
+          "heading": "Din declarațiile personalului aparținând stației CFR Predeal se pot reține următoarele:",
+          "page": 12,
+          "evidence": "n loc vagoanele aflate la linia nr.2. În jurul orei 19:50 au constatat că s-a pus în mișcare convoiul de manevră de la linia nr.2 , către firul II de circulație Predeal - Azuga iar în jurul orei 19:54, prin stația radio-telefon portabilă au auzit pe"
+        },
+        {
+          "surface": "linia nr.2",
+          "char_start": 14473,
+          "char_end": 14484,
+          "heading": "Conducătorul manevrei",
+          "page": 13,
+          "evidence": "e 9 vagoane, a fost dus stația CFR Predeal cu locomotiva EA 386 unde a sosit în jurul orei 13:00, fiind garat la linia nr.2. De la ora 15:30 la ora 18:30 s-a odihnit în camera existentă în stația Brașov Triaj. Cuplul II, remorcat cu"
+        },
+        {
+          "surface": "linia nr.2",
+          "char_start": 14912,
+          "char_end": 14922,
+          "heading": "Conducătorul manevrei",
+          "page": 13,
+          "evidence": "tru executarea manevrei. A fost prezent la legarea locomotivei EA 386 de grupul celor 9 vagoane garate la linia nr.2, dar nu a urmărit în totalitate operațiile efectuate de către agentul care a efectuat legarea și nu a verificat modul d"
+        },
+        {
+          "surface": "linia nr.2",
+          "char_start": 15457,
+          "char_end": 15467,
+          "heading": "Conducătorul manevrei",
+          "page": 14,
+          "evidence": "rale a vehiculului feroviar motor. A predat la IDM saboții de mană cu care a fost asigurat grupul celor 9 vagoane de la linia nr.2 din stația CFR Predeal. Nu a dat semnale pentru începerea manevrei. ## Al doilea agent din partida de tren Are funcția"
+        },
+        {
+          "surface": "linia nr.2",
+          "char_start": 16142,
+          "char_end": 16153,
+          "heading": "Al doilea agent din partida de tren",
+          "page": 14,
+          "evidence": "e primele 9 vagoane, a fost dus stația CFR Predeal cu locomotiva EA 386 unde a sosit la ora 13:10, fiind garat la linia nr.2. După asigurarea vagoanelor cu saboți și frâne de mână s-a întors cu locomotiva izolată EA 386 la staț"
+        },
+        {
+          "surface": "linia nr.2",
+          "char_start": 16685,
+          "char_end": 16695,
+          "heading": "Al doilea agent din partida de tren",
+          "page": 14,
+          "evidence": "de a ajuns la ora19:30 și a fost garat la linia nr.V. A dezlegat locomotiva EA 386 de la tren după care s-a deplasat la linia nr.2 și a legat locomotiva la grupul celor 9 vagoane fără a deschide și robinetele frontale de aer dintre locomotivă și prim"
+        },
+        {
+          "surface": "linia nr.2",
+          "char_start": 32579,
+          "char_end": 32589,
+          "heading": "Personalul de tren",
+          "page": 20,
+          "evidence": "nând operatorului de transport feroviar de marfă SC Unicom Tranzit SA implicați în manevrarea grupului de vagoane de la linia nr.2 a stației CFR Predeal și scăparea acestora pe firul II de circulație către stația CFR Azuga, au avut prezentare la data"
+        },
+        {
+          "surface": "linia nr.2",
+          "char_start": 33300,
+          "char_end": 33310,
+          "heading": "Personalul de tren",
+          "page": 20,
+          "evidence": "nr.50449-2 remorcat cu locomotiva EA 386 și deservit de cei doi șefi de tren, unde a sosit la ora 13:10 fiind garat la linia nr.2. Partida de tren s-a deplasat cu locomotiva izolată EA 386 la stația CFR Brașov Triaj unde a sosit la ora 15:25."
+        },
+        {
+          "surface": "linia nr.2",
+          "char_start": 33849,
+          "char_end": 33859,
+          "heading": "Personalul de tren",
+          "page": 20,
+          "evidence": "stația CFR Predeal unde a sosit la ora 19:30 fiind garat la linia nr.V. În cadrul manevrării grupului de vagoane de la linia nr.2 a stației CFR Predeal s-a produs scăparea acestora pe firul II de circulație către stația CFR Azuga. De la ora preze"
+        },
+        {
+          "surface": "linia nr.2",
+          "char_start": 34764,
+          "char_end": 34775,
+          "heading": "C.5.5.2. Circumstanțe medicale și personale cu influență asupra incidentului, inclusiv existenței stresului fizic sau psihologic",
+          "page": 20,
+          "evidence": "de marfă SC Unicom Tranzit SA, implicat la data de 24.05.2018 în manevrarea grupului de vagoane de la linia nr.2 a stației CFR Predeal și scăparea acestora pe firul II de circulație către stația CFR Azuga, deținea p"
+        },
+        {
+          "surface": "linia nr.2",
+          "char_start": 35389,
+          "char_end": 35399,
+          "heading": "C.5.5.2. Circumstanțe medicale și personale cu influență asupra incidentului, inclusiv existenței stresului fizic sau psihologic",
+          "page": 20,
+          "evidence": "timpul manevrării unui grup de vagoane, cu locomotiva EA 386, s-a produs scăparea acestor vehicule feroviare de la linia nr.2 a stației CFR Predeal și înscrierea acestora pe firul II de circulație către stația CFR Azuga. Acest incident are la ba"
+        },
+        {
+          "surface": "linia nr.2",
+          "char_start": 38956,
+          "char_end": 38966,
+          "heading": "C.6.3. Analiză şi concluzii privind modul de producere a incidentului",
+          "page": 21,
+          "evidence": "în timpul manevrării unui grup de vagoane, cu locomotiva EA 386, s-a produs scăparea acestor vehicule feroviare de la linia nr.2 a stației CFR Predeal și înscrierea acestora pe firul II de circulație către stația CFR Azuga. Acest incident s-a pr"
+        },
+        {
+          "surface": "linia nr.2",
+          "char_start": 40297,
+          "char_end": 40307,
+          "heading": "C.6.3. Analiză şi concluzii privind modul de producere a incidentului",
+          "page": 21,
+          "evidence": "copul simplificării acțiunilor și scurtării timpului alocat acestui proces de lucru. Pentru manevrarea vagoanelor de la linia nr.2 la linia nr.V, conform Fișei nr.20 din PTE-ul stației CFR Predeal, pentru viteza maximă de 25 km/h era necesa"
+        }
+      ]
+    },
+    {
+      "name": "linia nr.V",
+      "surfaces": [
+        "linia nr.V",
+        "linia V"
+      ],
+      "category": "track",
+      "relation": "site",
+      "relation_detail": "destination track of shunting",
+      "confidence": 0.95,
+      "mentions": [
+        {
+          "surface": "linia nr.V",
+          "char_start": 4840,
+          "char_end": 4850,
+          "heading": "C.1. Descrierea incidentului",
+          "page": 8,
+          "evidence": "de 24.05.2018 ora 18:40 din stația CFR Brașov Triaj și a sosit în stația CFR Predeal la ora 19:30 fiind garat la linia nr.V. Pentru compunerea celor două cupluri, locomotiva EA 386 a fost dezlegată de la trenul nr.59448 (cuplul II"
+        },
+        {
+          "surface": "linia nr.V",
+          "char_start": 8509,
+          "char_end": 8519,
+          "heading": "Din declarațiile personalului aparținând stației CFR Predeal se pot reține următoarele:",
+          "page": 11,
+          "evidence": "ocomotiva titulară EA 386 și locomotiva împingătoare EA 514 a sosit în stația CFR Predeal și a fost garat la linia nr.V. În jurul orei 19:29 la biroul de mișcare s-a prezentat șeful de tren aparținând SC Unicom Tranzit SA ca"
+        },
+        {
+          "surface": "linia nr.V",
+          "char_start": 8804,
+          "char_end": 8814,
+          "heading": "Din declarațiile personalului aparținând stației CFR Predeal se pot reține următoarele:",
+          "page": 11,
+          "evidence": "care acesta a solicitat manevrarea cuplului I al trenului de marfă nr.50449-2 format din 9 vagoane, de la linia nr.2 la linia nr.V ocupată cu cuplul II al trenului ce era menținut pe loc cu locomotiva EA 514. Solicitarea de efectuare a manevrei a fos"
+        },
+        {
+          "surface": "linia nr.V",
+          "char_start": 14690,
+          "char_end": 14700,
+          "heading": "Conducătorul manevrei",
+          "page": 13,
+          "evidence": "așov Triaj. Cuplul II, remorcat cu două locomotive a fost adus în stația Predeal în jurul orei 19:30 și a fost garat la linia nr.V. S-a prezentat la IDM, a fost verificat cu fiola alcooloscop și a prezentat documentele pentru executarea manevrei. A"
+        },
+        {
+          "surface": "linia nr.V",
+          "char_start": 16607,
+          "char_end": 16617,
+          "heading": "Al doilea agent din partida de tren",
+          "page": 14,
+          "evidence": "8:40 a urcat cu cuplul II, remorcat cu două locomotive la stația Predeal unde a ajuns la ora19:30 și a fost garat la linia nr.V. A dezlegat locomotiva EA 386 de la tren după care s-a deplasat la linia nr.2 și a legat locomotiva la grupul celor 9 v"
+        },
+        {
+          "surface": "linia nr.V",
+          "char_start": 18073,
+          "char_end": 18084,
+          "heading": "Al doilea agent din partida de tren",
+          "page": 14,
+          "evidence": "upă depășirea semnalului de manevră a cerut mecanicului de locomotivă să oprească pentru regararea prin împingere la linia nr.V ocupată, moment în mecanicul i-a comunicat că nu mai poate opri convoiul și că acesta a scăpat pe pantă. Dup"
+        },
+        {
+          "surface": "linia nr.V",
+          "char_start": 33790,
+          "char_end": 33800,
+          "heading": "Personalul de tren",
+          "page": 20,
+          "evidence": "deservit cuplul II care a fost expediat ca tren nr.59448 la stația CFR Predeal unde a sosit la ora 19:30 fiind garat la linia nr.V. În cadrul manevrării grupului de vagoane de la linia nr.2 a stației CFR Predeal s-a produs scăparea acestora pe firul"
+        },
+        {
+          "surface": "linia nr.V",
+          "char_start": 40311,
+          "char_end": 40321,
+          "heading": "C.6.3. Analiză şi concluzii privind modul de producere a incidentului",
+          "page": 21,
+          "evidence": "cării acțiunilor și scurtării timpului alocat acestui proces de lucru. Pentru manevrarea vagoanelor de la linia nr.2 la linia nr.V, conform Fișei nr.20 din PTE-ul stației CFR Predeal, pentru viteza maximă de 25 km/h era necesară asigurarea"
+        }
+      ]
+    },
+    {
+      "name": "semnalul de ieșire Y2",
+      "surfaces": [
+        "semnalul de ieșire Y2",
+        "semnalului de ieșire Y2",
+        "semnalul Y2"
+      ],
+      "category": "signal",
+      "relation": "site",
+      "relation_detail": "exit signal passed during runaway",
+      "confidence": 1.0,
+      "mentions": [
+        {
+          "surface": "semnalul Y2",
+          "char_start": 9671,
+          "char_end": 9682,
+          "heading": "Din declarațiile personalului aparținând stației CFR Predeal se pot reține următoarele:",
+          "page": 12,
+          "evidence": "pregătit parcursul de manevră de la linia nr.2 spre firul II de circulație Predeal - Azuga și a pus pe liber la manevră semnalul Y2. In acest timp șeful de tren aparținând SC Unicom Tranzit SA s-a prezentat la biroul de mișcare și a predat saboț"
+        },
+        {
+          "surface": "semnalului de ieșire Y2",
+          "char_start": 31133,
+          "char_end": 31159,
+          "heading": "C.5.4.3. Date constatate cu privire la circulația grupului de vagoane",
+          "page": 19,
+          "evidence": "2 14. În acest interval la ora 19:51 57 mecanicul a manipulat butonul depășire ordonată la trecerea prin dreptul semnalului de ieșire Y2 aflat la km 143+229; - -de la punerea în mișcare a convoiului și pană la trecerea prin dreptul semnalului de ieșire"
+        },
+        {
+          "surface": "semnalului de ieșire Y2",
+          "char_start": 31258,
+          "char_end": 31281,
+          "heading": "C.5.4.3. Date constatate cu privire la circulația grupului de vagoane",
+          "page": 19,
+          "evidence": "lului de ieșire Y2 aflat la km 143+229; - -de la punerea în mișcare a convoiului și pană la trecerea prin dreptul semnalului de ieșire Y2 au fost parcurși aproximativ 278 metri declivitatea pe această porțiune fiind de 2 ‰, pantă în sensul de mers; - -după"
+        },
+        {
+          "surface": "semnalului de ieșire Y2",
+          "char_start": 31411,
+          "char_end": 31434,
+          "heading": "C.5.4.3. Date constatate cu privire la circulația grupului de vagoane",
+          "page": 19,
+          "evidence": "arcurși aproximativ 278 metri declivitatea pe această porțiune fiind de 2 ‰, pantă în sensul de mers; - -după depășirea semnalului de ieșire Y2, începând cu km 143+200 declivitatea crește la 4,8 ‰ până la km 143:100, după care la 8,9 ‰ până la km 143+000, moment"
+        }
+      ]
+    },
+    {
+      "name": "km 143+229",
+      "surfaces": [
+        "km 143+229"
+      ],
+      "category": "kilometre post",
+      "relation": "site",
+      "relation_detail": "position of signal Y2",
+      "confidence": 1.0,
+      "mentions": [
+        {
+          "surface": "km 143+229",
+          "char_start": 31172,
+          "char_end": 31182,
+          "heading": "C.5.4.3. Date constatate cu privire la circulația grupului de vagoane",
+          "page": 19,
+          "evidence": "mecanicul a manipulat butonul depășire ordonată la trecerea prin dreptul semnalului de ieșire Y2 aflat la km 143+229; - -de la punerea în mișcare a convoiului și pană la trecerea prin dreptul semnalului de ieșire Y2 au fost parcurși apr"
+        }
+      ]
+    },
+    {
+      "name": "km 143+200",
+      "surfaces": [
+        "km 143+200"
+      ],
+      "category": "kilometre post",
+      "relation": "site",
+      "relation_detail": "runaway track section",
+      "confidence": 0.95,
+      "mentions": [
+        {
+          "surface": "km 143+200",
+          "char_start": 31448,
+          "char_end": 31458,
+          "heading": "C.5.4.3. Date constatate cu privire la circulația grupului de vagoane",
+          "page": 19,
+          "evidence": "tatea pe această porțiune fiind de 2 ‰, pantă în sensul de mers; - -după depășirea semnalului de ieșire Y2, începând cu km 143+200 declivitatea crește la 4,8 ‰ până la km 143:100, după care la 8,9 ‰ până la km 143+000, moment în care începe să creasc"
+        }
+      ]
+    },
+    {
+      "name": "km 143:100",
+      "surfaces": [
+        "km 143:100"
+      ],
+      "category": "kilometre post",
+      "relation": "site",
+      "relation_detail": "runaway track section",
+      "confidence": 0.95,
+      "mentions": [
+        {
+          "surface": "km 143:100",
+          "char_start": 31496,
+          "char_end": 31506,
+          "heading": "C.5.4.3. Date constatate cu privire la circulația grupului de vagoane",
+          "page": 19,
+          "evidence": "sensul de mers; - -după depășirea semnalului de ieșire Y2, începând cu km 143+200 declivitatea crește la 4,8 ‰ până la km 143:100, după care la 8,9 ‰ până la km 143+000, moment în care începe să crească și viteza convoiului; - -de la ora 19:52 33 (k"
+        }
+      ]
+    },
+    {
+      "name": "km 143+000",
+      "surfaces": [
+        "km 143+000"
+      ],
+      "category": "kilometre post",
+      "relation": "site",
+      "relation_detail": "runaway track section",
+      "confidence": 0.95,
+      "mentions": [
+        {
+          "surface": "km 143+000",
+          "char_start": 31535,
+          "char_end": 31545,
+          "heading": "C.5.4.3. Date constatate cu privire la circulația grupului de vagoane",
+          "page": 19,
+          "evidence": "alului de ieșire Y2, începând cu km 143+200 declivitatea crește la 4,8 ‰ până la km 143:100, după care la 8,9 ‰ până la km 143+000, moment în care începe să crească și viteza convoiului; - -de la ora 19:52 33 (km 143+000) la ora 19:52 55 , viteza con"
+        },
+        {
+          "surface": "km 143+000",
+          "char_start": 31625,
+          "char_end": 31635,
+          "heading": "C.5.4.3. Date constatate cu privire la circulația grupului de vagoane",
+          "page": 19,
+          "evidence": "0, după care la 8,9 ‰ până la km 143+000, moment în care începe să crească și viteza convoiului; - -de la ora 19:52 33 (km 143+000) la ora 19:52 55 , viteza convoiului crește pe un spațiu de 166 metri de la 24km/h la 31km/h, pe această porțiune decli"
+        }
+      ]
+    },
+    {
+      "name": "km 142+675",
+      "surfaces": [
+        "km 142+675"
+      ],
+      "category": "kilometre post",
+      "relation": "site",
+      "relation_detail": "runaway track section",
+      "confidence": 0.95,
+      "mentions": [
+        {
+          "surface": "km 142+675",
+          "char_start": 31981,
+          "char_end": 31991,
+          "heading": "C.5.4.3. Date constatate cu privire la circulația grupului de vagoane",
+          "page": 19,
+          "evidence": "08 viteza rămâne constantă, după care acesta scade la 29 km/h la ora 19:53 15 ; - -de la ora 19:53 15 , corespunzătoare km 142+675 pe o declivitate de 20,75 ‰ pantă în sensul de mers, viteza începe să crească, valoarea acesteia la ora 19:53 41 , în d"
+        }
+      ]
+    },
+    {
+      "name": "semnalul de ieșire",
+      "surfaces": [
+        "semnalului de ieșire al stației CFR Predeal",
+        "semnalului de ieșire"
+      ],
+      "category": "signal",
+      "relation": "site",
+      "relation_detail": "exit signal at km 142+450",
+      "confidence": 0.9,
+      "mentions": [
+        {
+          "surface": "semnalului de ieșire",
+          "char_start": 31133,
+          "char_end": 31155,
+          "heading": "C.5.4.3. Date constatate cu privire la circulația grupului de vagoane",
+          "page": 19,
+          "evidence": "2 14. În acest interval la ora 19:51 57 mecanicul a manipulat butonul depășire ordonată la trecerea prin dreptul semnalului de ieșire Y2 aflat la km 143+229; - -de la punerea în mișcare a convoiului și pană la trecerea prin dreptul semnalului de ieș"
+        },
+        {
+          "surface": "semnalului de ieșire",
+          "char_start": 31258,
+          "char_end": 31278,
+          "heading": "C.5.4.3. Date constatate cu privire la circulația grupului de vagoane",
+          "page": 19,
+          "evidence": "lului de ieșire Y2 aflat la km 143+229; - -de la punerea în mișcare a convoiului și pană la trecerea prin dreptul semnalului de ieșire Y2 au fost parcurși aproximativ 278 metri declivitatea pe această porțiune fiind de 2 ‰, pantă în sensul de mers; - -du"
+        },
+        {
+          "surface": "semnalului de ieșire",
+          "char_start": 31411,
+          "char_end": 31431,
+          "heading": "C.5.4.3. Date constatate cu privire la circulația grupului de vagoane",
+          "page": 19,
+          "evidence": "arcurși aproximativ 278 metri declivitatea pe această porțiune fiind de 2 ‰, pantă în sensul de mers; - -după depășirea semnalului de ieșire Y2, începând cu km 143+200 declivitatea crește la 4,8 ‰ până la km 143:100, după care la 8,9 ‰ până la km 143+000, mome"
+        },
+        {
+          "surface": "semnalului de ieșire al stației CFR Predeal",
+          "char_start": 32118,
+          "char_end": 32161,
+          "heading": "C.5.4.3. Date constatate cu privire la circulația grupului de vagoane",
+          "page": 19,
+          "evidence": "eclivitate de 20,75 ‰ pantă în sensul de mers, viteza începe să crească, valoarea acesteia la ora 19:53 41 , în dreptul semnalului de ieșire al stației CFR Predeal aflat la km 142+450 fiind de 31 km/h; - -de la ora 19:50 28 , când a fost pus în mișcare convoiul, acesta a atins o vi"
+        },
+        {
+          "surface": "semnalului de ieșire",
+          "char_start": 32118,
+          "char_end": 32138,
+          "heading": "C.5.4.3. Date constatate cu privire la circulația grupului de vagoane",
+          "page": 19,
+          "evidence": "eclivitate de 20,75 ‰ pantă în sensul de mers, viteza începe să crească, valoarea acesteia la ora 19:53 41 , în dreptul semnalului de ieșire al stației CFR Predeal aflat la km 142+450 fiind de 31 km/h; - -de la ora 19:50 28 , când a fost pus în mișcare convoi"
+        }
+      ]
+    },
+    {
+      "name": "km 142+450",
+      "surfaces": [
+        "km 142+450"
+      ],
+      "category": "kilometre post",
+      "relation": "site",
+      "relation_detail": "position of exit signal",
+      "confidence": 1.0,
+      "mentions": [
+        {
+          "surface": "km 142+450",
+          "char_start": 32171,
+          "char_end": 32181,
+          "heading": "C.5.4.3. Date constatate cu privire la circulația grupului de vagoane",
+          "page": 19,
+          "evidence": "începe să crească, valoarea acesteia la ora 19:53 41 , în dreptul semnalului de ieșire al stației CFR Predeal aflat la km 142+450 fiind de 31 km/h; - -de la ora 19:50 28 , când a fost pus în mișcare convoiul, acesta a atins o viteză de maxim 63 km/"
+        }
+      ]
+    },
+    {
+      "name": "firul II de circulație Predeal - Azuga",
+      "surfaces": [
+        "firul II de circulație Predeal - Azuga",
+        "firul II de circulație în direcția Azuga",
+        "firul II de circulație către stația CFR Azuga",
+        "firul II de circulație",
+        "firul II"
+      ],
+      "category": "track",
+      "relation": "site",
+      "relation_detail": "runaway line track",
+      "confidence": 1.0,
+      "mentions": [
+        {
+          "surface": "firul II de circulație Predeal - Azuga",
+          "char_start": 5205,
+          "char_end": 5243,
+          "heading": "C.1. Descrierea incidentului",
+          "page": 8,
+          "evidence": "e, fără a se efectua proba frânei automate, la ora 19:50 acesta a fost pus în mișcare prin tragere către linia curentă, firul II de circulație Predeal - Azuga. La acționarea frânei automate a locomotivei EA 386 mecanicul a constatat că efectul de frânare este insuficient pentru"
+        },
+        {
+          "surface": "firul II de circulație",
+          "char_start": 5205,
+          "char_end": 5227,
+          "heading": "C.1. Descrierea incidentului",
+          "page": 8,
+          "evidence": "e, fără a se efectua proba frânei automate, la ora 19:50 acesta a fost pus în mișcare prin tragere către linia curentă, firul II de circulație Predeal - Azuga. La acționarea frânei automate a locomotivei EA 386 mecanicul a constatat că efectul de frânare este in"
+        },
+        {
+          "surface": "firul II",
+          "char_start": 5205,
+          "char_end": 5213,
+          "heading": "C.1. Descrierea incidentului",
+          "page": 8,
+          "evidence": "e, fără a se efectua proba frânei automate, la ora 19:50 acesta a fost pus în mișcare prin tragere către linia curentă, firul II de circulație Predeal - Azuga. La acționarea frânei automate a locomotivei EA 386 mecanicul a constatat că efectul de f"
+        },
+        {
+          "surface": "firul II de circulație în direcția Azuga",
+          "char_start": 7774,
+          "char_end": 7814,
+          "heading": "Descrierea traseului căii",
+          "page": 9,
+          "evidence": "tiva EA 386 a unui grup de 9 vagoane aflate la linia 2. Vehiculele au fost scăpate pe parcursul efectuat anterior către firul II de circulație în direcția Azuga și au circulat pe acest fir, cu trecere prin stația CFR Azuga, până la stația CFR Bușteni unde au fost op"
+        },
+        {
+          "surface": "firul II de circulație",
+          "char_start": 7774,
+          "char_end": 7796,
+          "heading": "Descrierea traseului căii",
+          "page": 9,
+          "evidence": "tiva EA 386 a unui grup de 9 vagoane aflate la linia 2. Vehiculele au fost scăpate pe parcursul efectuat anterior către firul II de circulație în direcția Azuga și au circulat pe acest fir, cu trecere prin stația CFR Azuga, până la stația CFR Bușteni"
+        },
+        {
+          "surface": "firul II",
+          "char_start": 7774,
+          "char_end": 7782,
+          "heading": "Descrierea traseului căii",
+          "page": 9,
+          "evidence": "tiva EA 386 a unui grup de 9 vagoane aflate la linia 2. Vehiculele au fost scăpate pe parcursul efectuat anterior către firul II de circulație în direcția Azuga și au circulat pe acest fir, cu trecere prin stația CFR Azuga, până la stația"
+        },
+        {
+          "surface": "firul II de circulație Predeal - Azuga",
+          "char_start": 9494,
+          "char_end": 9532,
+          "heading": "Din declarațiile personalului aparținând stației CFR Predeal se pot reține următoarele:",
+          "page": 12,
+          "evidence": "ocmirea planului de manevră acesta a fost înmânat șefului de tren iar după expedierea trenului de călători IR nr1646 pe firul II de circulație Predeal - Azuga, IDM dispozitor a pregătit parcursul de manevră de la linia nr.2 spre firul II de circulație Predeal - Azuga și a pus p"
+        },
+        {
+          "surface": "firul II de circulație",
+          "char_start": 9494,
+          "char_end": 9516,
+          "heading": "Din declarațiile personalului aparținând stației CFR Predeal se pot reține următoarele:",
+          "page": 12,
+          "evidence": "ocmirea planului de manevră acesta a fost înmânat șefului de tren iar după expedierea trenului de călători IR nr1646 pe firul II de circulație Predeal - Azuga, IDM dispozitor a pregătit parcursul de manevră de la linia nr.2 spre firul II de circulație Predeal -"
+        },
+        {
+          "surface": "firul II",
+          "char_start": 9494,
+          "char_end": 9502,
+          "heading": "Din declarațiile personalului aparținând stației CFR Predeal se pot reține următoarele:",
+          "page": 12,
+          "evidence": "ocmirea planului de manevră acesta a fost înmânat șefului de tren iar după expedierea trenului de călători IR nr1646 pe firul II de circulație Predeal - Azuga, IDM dispozitor a pregătit parcursul de manevră de la linia nr.2 spre firul II de circula"
+        },
+        {
+          "surface": "firul II de circulație Predeal - Azuga",
+          "char_start": 9603,
+          "char_end": 9641,
+          "heading": "Din declarațiile personalului aparținând stației CFR Predeal se pot reține următoarele:",
+          "page": 12,
+          "evidence": "nr1646 pe firul II de circulație Predeal - Azuga, IDM dispozitor a pregătit parcursul de manevră de la linia nr.2 spre firul II de circulație Predeal - Azuga și a pus pe liber la manevră semnalul Y2. In acest timp șeful de tren aparținând SC Unicom Tranzit SA s-a prezentat la"
+        },
+        {
+          "surface": "firul II de circulație",
+          "char_start": 9603,
+          "char_end": 9625,
+          "heading": "Din declarațiile personalului aparținând stației CFR Predeal se pot reține următoarele:",
+          "page": 12,
+          "evidence": "nr1646 pe firul II de circulație Predeal - Azuga, IDM dispozitor a pregătit parcursul de manevră de la linia nr.2 spre firul II de circulație Predeal - Azuga și a pus pe liber la manevră semnalul Y2. In acest timp șeful de tren aparținând SC Unicom Tranzit SA s"
+        },
+        {
+          "surface": "firul II",
+          "char_start": 9603,
+          "char_end": 9611,
+          "heading": "Din declarațiile personalului aparținând stației CFR Predeal se pot reține următoarele:",
+          "page": 12,
+          "evidence": "nr1646 pe firul II de circulație Predeal - Azuga, IDM dispozitor a pregătit parcursul de manevră de la linia nr.2 spre firul II de circulație Predeal - Azuga și a pus pe liber la manevră semnalul Y2. In acest timp șeful de tren aparținând SC Unico"
+        },
+        {
+          "surface": "firul II de circulație Predeal - Azuga",
+          "char_start": 10005,
+          "char_end": 10043,
+          "heading": "Din declarațiile personalului aparținând stației CFR Predeal se pot reține următoarele:",
+          "page": 12,
+          "evidence": "late la linia nr.2. În jurul orei 19:50 au constatat că s-a pus în mișcare convoiul de manevră de la linia nr.2 , către firul II de circulație Predeal - Azuga iar în jurul orei 19:54, prin stația radio-telefon portabilă au auzit pe mecanicul de pe locomotiva de remorcare EA 386"
+        },
+        {
+          "surface": "firul II de circulație",
+          "char_start": 10005,
+          "char_end": 10027,
+          "heading": "Din declarațiile personalului aparținând stației CFR Predeal se pot reține următoarele:",
+          "page": 12,
+          "evidence": "late la linia nr.2. În jurul orei 19:50 au constatat că s-a pus în mișcare convoiul de manevră de la linia nr.2 , către firul II de circulație Predeal - Azuga iar în jurul orei 19:54, prin stația radio-telefon portabilă au auzit pe mecanicul de pe locomotiva de"
+        },
+        {
+          "surface": "firul II",
+          "char_start": 10005,
+          "char_end": 10013,
+          "heading": "Din declarațiile personalului aparținând stației CFR Predeal se pot reține următoarele:",
+          "page": 12,
+          "evidence": "late la linia nr.2. În jurul orei 19:50 au constatat că s-a pus în mișcare convoiul de manevră de la linia nr.2 , către firul II de circulație Predeal - Azuga iar în jurul orei 19:54, prin stația radio-telefon portabilă au auzit pe mecanicul de pe"
+        },
+        {
+          "surface": "firul II de circulație Predeal - Azuga",
+          "char_start": 10921,
+          "char_end": 10959,
+          "heading": "Din declarațiile personalului aparținând stației CFR Azuga se pot reține următoarele:",
+          "page": 12,
+          "evidence": "de călători IR nr.1646, după care la intrarea în biroul de mișcarea a fost avizat telefonic cu privire la faptul că pe firul II de circulație Predeal - Azuga a scăpat un convoi de manevră din trenul de marfă nr.50449-2. A luat legătura cu operatorul RC Ploiești, care i-a dispu"
+        },
+        {
+          "surface": "firul II de circulație",
+          "char_start": 10921,
+          "char_end": 10943,
+          "heading": "Din declarațiile personalului aparținând stației CFR Azuga se pot reține următoarele:",
+          "page": 12,
+          "evidence": "de călători IR nr.1646, după care la intrarea în biroul de mișcarea a fost avizat telefonic cu privire la faptul că pe firul II de circulație Predeal - Azuga a scăpat un convoi de manevră din trenul de marfă nr.50449-2. A luat legătura cu operatorul RC Ploiești"
+        },
+        {
+          "surface": "firul II",
+          "char_start": 10921,
+          "char_end": 10929,
+          "heading": "Din declarațiile personalului aparținând stației CFR Azuga se pot reține următoarele:",
+          "page": 12,
+          "evidence": "de călători IR nr.1646, după care la intrarea în biroul de mișcarea a fost avizat telefonic cu privire la faptul că pe firul II de circulație Predeal - Azuga a scăpat un convoi de manevră din trenul de marfă nr.50449-2. A luat legătura cu operator"
+        },
+        {
+          "surface": "firul II de circulație către stația CFR Azuga",
+          "char_start": 32636,
+          "char_end": 32681,
+          "heading": "Personalul de tren",
+          "page": 20,
+          "evidence": "m Tranzit SA implicați în manevrarea grupului de vagoane de la linia nr.2 a stației CFR Predeal și scăparea acestora pe firul II de circulație către stația CFR Azuga, au avut prezentare la data de 23.05.2018 ora 19:00 la stația Albești Târnava. După sosirea trenului de marfă nr.50449-"
+        },
+        {
+          "surface": "firul II de circulație",
+          "char_start": 32636,
+          "char_end": 32658,
+          "heading": "Personalul de tren",
+          "page": 20,
+          "evidence": "m Tranzit SA implicați în manevrarea grupului de vagoane de la linia nr.2 a stației CFR Predeal și scăparea acestora pe firul II de circulație către stația CFR Azuga, au avut prezentare la data de 23.05.2018 ora 19:00 la stația Albești Târnava. După sosirea tren"
+        },
+        {
+          "surface": "firul II",
+          "char_start": 32636,
+          "char_end": 32644,
+          "heading": "Personalul de tren",
+          "page": 20,
+          "evidence": "m Tranzit SA implicați în manevrarea grupului de vagoane de la linia nr.2 a stației CFR Predeal și scăparea acestora pe firul II de circulație către stația CFR Azuga, au avut prezentare la data de 23.05.2018 ora 19:00 la stația Albești Târnava. Dup"
+        },
+        {
+          "surface": "firul II de circulație către stația CFR Azuga",
+          "char_start": 33914,
+          "char_end": 33959,
+          "heading": "Personalul de tren",
+          "page": 20,
+          "evidence": "a nr.V. În cadrul manevrării grupului de vagoane de la linia nr.2 a stației CFR Predeal s-a produs scăparea acestora pe firul II de circulație către stația CFR Azuga. De la ora prezentării la serviciu, respectiv 23.05.2018 ora 19:00 din data de până la 24.05.2019 ora 1"
+        },
+        {
+          "surface": "firul II de circulație",
+          "char_start": 33914,
+          "char_end": 33936,
+          "heading": "Personalul de tren",
+          "page": 20,
+          "evidence": "a nr.V. În cadrul manevrării grupului de vagoane de la linia nr.2 a stației CFR Predeal s-a produs scăparea acestora pe firul II de circulație către stația CFR Azuga. De la ora prezentării la serviciu, respectiv 23.05.2018 ora 19:00 din data de până"
+        },
+        {
+          "surface": "firul II",
+          "char_start": 33914,
+          "char_end": 33922,
+          "heading": "Personalul de tren",
+          "page": 20,
+          "evidence": "a nr.V. În cadrul manevrării grupului de vagoane de la linia nr.2 a stației CFR Predeal s-a produs scăparea acestora pe firul II de circulație către stația CFR Azuga. De la ora prezentării la serviciu, respectiv 23.05.2018 ora 19:00 din"
+        },
+        {
+          "surface": "firul II de circulație către stația CFR Azuga",
+          "char_start": 34830,
+          "char_end": 34882,
+          "heading": "C.5.5.2. Circumstanțe medicale și personale cu influență asupra incidentului, inclusiv existenței stresului fizic sau psihologic",
+          "page": 20,
+          "evidence": ".2018 în manevrarea grupului de vagoane de la linia nr.2 a stației CFR Predeal și scăparea acestora pe firul II de circulație către stația CFR Azuga, deținea permis de mecanic de locomotivă, certificat complementar și autorizații valabile, fiind totodată declarat a"
+        },
+        {
+          "surface": "firul II de circulație",
+          "char_start": 34830,
+          "char_end": 34855,
+          "heading": "C.5.5.2. Circumstanțe medicale și personale cu influență asupra incidentului, inclusiv existenței stresului fizic sau psihologic",
+          "page": 20,
+          "evidence": ".2018 în manevrarea grupului de vagoane de la linia nr.2 a stației CFR Predeal și scăparea acestora pe firul II de circulație către stația CFR Azuga, deținea permis de mecanic de locomotivă, certificat complementar și autorizații valabile"
+        },
+        {
+          "surface": "firul II",
+          "char_start": 34830,
+          "char_end": 34839,
+          "heading": "C.5.5.2. Circumstanțe medicale și personale cu influență asupra incidentului, inclusiv existenței stresului fizic sau psihologic",
+          "page": 20,
+          "evidence": ".2018 în manevrarea grupului de vagoane de la linia nr.2 a stației CFR Predeal și scăparea acestora pe firul II de circulație către stația CFR Azuga, deținea permis de mecanic de locomotivă, certificat complementar și auto"
+        },
+        {
+          "surface": "firul II de circulație către stația CFR Azuga",
+          "char_start": 35448,
+          "char_end": 35493,
+          "heading": "C.5.5.2. Circumstanțe medicale și personale cu influență asupra incidentului, inclusiv existenței stresului fizic sau psihologic",
+          "page": 20,
+          "evidence": "EA 386, s-a produs scăparea acestor vehicule feroviare de la linia nr.2 a stației CFR Predeal și înscrierea acestora pe firul II de circulație către stația CFR Azuga. Acest incident are la bază atât o eroare umană cât și o deprindere greșită de lucru bazată pe nerespectarea prevederil"
+        },
+        {
+          "surface": "firul II de circulație",
+          "char_start": 35448,
+          "char_end": 35470,
+          "heading": "C.5.5.2. Circumstanțe medicale și personale cu influență asupra incidentului, inclusiv existenței stresului fizic sau psihologic",
+          "page": 20,
+          "evidence": "EA 386, s-a produs scăparea acestor vehicule feroviare de la linia nr.2 a stației CFR Predeal și înscrierea acestora pe firul II de circulație către stația CFR Azuga. Acest incident are la bază atât o eroare umană cât și o deprindere greșită de lucru bazată pe n"
+        },
+        {
+          "surface": "firul II",
+          "char_start": 35448,
+          "char_end": 35456,
+          "heading": "C.5.5.2. Circumstanțe medicale și personale cu influență asupra incidentului, inclusiv existenței stresului fizic sau psihologic",
+          "page": 20,
+          "evidence": "EA 386, s-a produs scăparea acestor vehicule feroviare de la linia nr.2 a stației CFR Predeal și înscrierea acestora pe firul II de circulație către stația CFR Azuga. Acest incident are la bază atât o eroare umană cât și o deprindere greșită de luc"
+        },
+        {
+          "surface": "firul II de circulație către stația CFR Azuga",
+          "char_start": 39015,
+          "char_end": 39060,
+          "heading": "C.6.3. Analiză şi concluzii privind modul de producere a incidentului",
+          "page": 21,
+          "evidence": "EA 386, s-a produs scăparea acestor vehicule feroviare de la linia nr.2 a stației CFR Predeal și înscrierea acestora pe firul II de circulație către stația CFR Azuga. Acest incident s-a produs ca urmare faptului că nu a fost asigurat procentul necesar de frânare și are l"
+        },
+        {
+          "surface": "firul II de circulație",
+          "char_start": 39015,
+          "char_end": 39037,
+          "heading": "C.6.3. Analiză şi concluzii privind modul de producere a incidentului",
+          "page": 21,
+          "evidence": "EA 386, s-a produs scăparea acestor vehicule feroviare de la linia nr.2 a stației CFR Predeal și înscrierea acestora pe firul II de circulație către stația CFR Azuga. Acest incident s-a produs ca urmare faptului că nu a fost asigurat procentul neces"
+        },
+        {
+          "surface": "firul II",
+          "char_start": 39015,
+          "char_end": 39023,
+          "heading": "C.6.3. Analiză şi concluzii privind modul de producere a incidentului",
+          "page": 21,
+          "evidence": "EA 386, s-a produs scăparea acestor vehicule feroviare de la linia nr.2 a stației CFR Predeal și înscrierea acestora pe firul II de circulație către stația CFR Azuga. Acest incident s-a produs ca urmare faptului că nu a fost asigurat pr"
+        }
+      ]
+    },
+    {
+      "name": "Azuga",
+      "surfaces": [
+        "Azuga"
+      ],
+      "category": "station",
+      "relation": "site",
+      "relation_detail": "station passed by runaway",
+      "confidence": 1.0,
+      "mentions": [
+        {
+          "surface": "Azuga",
+          "char_start": 5238,
+          "char_end": 5243,
+          "heading": "C.1. Descrierea incidentului",
+          "page": 8,
+          "evidence": "automate, la ora 19:50 acesta a fost pus în mișcare prin tragere către linia curentă, firul II de circulație Predeal - Azuga. La acționarea frânei automate a locomotivei EA 386 mecanicul a constatat că efectul de frânare este insuficient pentru"
+        },
+        {
+          "surface": "Azuga",
+          "char_start": 5584,
+          "char_end": 5589,
+          "heading": "C.1. Descrierea incidentului",
+          "page": 8,
+          "evidence": "i-a transmis că a scăpat convoiul de manevră si nu îl mai poate opri solicitând totodată avizarea stației Azuga în vederea efectuării parcursului de trecere. A fost avizată stația CFR Azuga și operatorul RC Ploiești care a asigurat"
+        },
+        {
+          "surface": "Azuga",
+          "char_start": 5662,
+          "char_end": 5667,
+          "heading": "C.1. Descrierea incidentului",
+          "page": 8,
+          "evidence": "pri solicitând totodată avizarea stației Azuga în vederea efectuării parcursului de trecere. A fost avizată stația CFR Azuga și operatorul RC Ploiești care a asigurat cale liberă până la stația CFR Comarnic. Grupul de vagoane a trecut prin"
+        },
+        {
+          "surface": "Azuga",
+          "char_start": 5802,
+          "char_end": 5807,
+          "heading": "C.1. Descrierea incidentului",
+          "page": 8,
+          "evidence": "RC Ploiești care a asigurat cale liberă până la stația CFR Comarnic. Grupul de vagoane a trecut prin stația CFR Azuga iar la ora 20:07 acesta a fost oprit la aproximativ 70 metri de pasajul rutier aflat la km. 132+200 în capătul"
+        },
+        {
+          "surface": "Azuga",
+          "char_start": 6967,
+          "char_end": 6972,
+          "heading": "C.2.1. Părțile implicate",
+          "page": 9,
+          "evidence": "ecției CT 1 Brașov District SCB 2 Brașov Triaj. Instalațiile de comunicații feroviare din stațiile CFR Predeal, Azuga și Bușteni sunt în administrarea CNCF 'CFR' SA și sunt întreținute de salariații SC Telecomunicații CFR SA. Vagoane"
+        },
+        {
+          "surface": "Azuga",
+          "char_start": 7809,
+          "char_end": 7814,
+          "heading": "Descrierea traseului căii",
+          "page": 9,
+          "evidence": "e aflate la linia 2. Vehiculele au fost scăpate pe parcursul efectuat anterior către firul II de circulație în direcția Azuga și au circulat pe acest fir, cu trecere prin stația CFR Azuga, până la stația CFR Bușteni unde au fost op"
+        },
+        {
+          "surface": "Azuga",
+          "char_start": 7876,
+          "char_end": 7881,
+          "heading": "Descrierea traseului căii",
+          "page": 9,
+          "evidence": "at anterior către firul II de circulație în direcția Azuga și au circulat pe acest fir, cu trecere prin stația CFR Azuga, până la stația CFR Bușteni unde au fost oprite pe linia II, la km.132+200. ## Din declarațiile personalu"
+        },
+        {
+          "surface": "Azuga",
+          "char_start": 9527,
+          "char_end": 9532,
+          "heading": "Din declarațiile personalului aparținând stației CFR Predeal se pot reține următoarele:",
+          "page": 12,
+          "evidence": "a a fost înmânat șefului de tren iar după expedierea trenului de călători IR nr1646 pe firul II de circulație Predeal - Azuga, IDM dispozitor a pregătit parcursul de manevră de la linia nr.2 spre firul II de circulație Predeal - Azuga și a pus p"
+        },
+        {
+          "surface": "Azuga",
+          "char_start": 9636,
+          "char_end": 9641,
+          "heading": "Din declarațiile personalului aparținând stației CFR Predeal se pot reține următoarele:",
+          "page": 12,
+          "evidence": "Predeal - Azuga, IDM dispozitor a pregătit parcursul de manevră de la linia nr.2 spre firul II de circulație Predeal - Azuga și a pus pe liber la manevră semnalul Y2. In acest timp șeful de tren aparținând SC Unicom Tranzit SA s-a prezentat la"
+        },
+        {
+          "surface": "Azuga",
+          "char_start": 10038,
+          "char_end": 10043,
+          "heading": "Din declarațiile personalului aparținând stației CFR Predeal se pot reține următoarele:",
+          "page": 12,
+          "evidence": "19:50 au constatat că s-a pus în mișcare convoiul de manevră de la linia nr.2 , către firul II de circulație Predeal - Azuga iar în jurul orei 19:54, prin stația radio-telefon portabilă au auzit pe mecanicul de pe locomotiva de remorcare EA 386"
+        },
+        {
+          "surface": "Azuga",
+          "char_start": 10269,
+          "char_end": 10274,
+          "heading": "Din declarațiile personalului aparținând stației CFR Predeal se pot reține următoarele:",
+          "page": 12,
+          "evidence": "morcare EA 386 comunicând că a scăpat convoiul de manevră si nu îl mai poate opri, solicitând totodată avizarea stației Azuga. Imediat a fost avizată verbal stația CFR Azuga și operatorul RC Ploiești care a procedat la asigurarea de cale liberă"
+        },
+        {
+          "surface": "Azuga",
+          "char_start": 10317,
+          "char_end": 10322,
+          "heading": "Din declarațiile personalului aparținând stației CFR Predeal se pot reține următoarele:",
+          "page": 12,
+          "evidence": "e manevră si nu îl mai poate opri, solicitând totodată avizarea stației Azuga. Imediat a fost avizată verbal stația CFR Azuga și operatorul RC Ploiești care a procedat la asigurarea de cale liberă până la stația CFR Comarnic. În jurul orei 2"
+        },
+        {
+          "surface": "Azuga",
+          "char_start": 10689,
+          "char_end": 10694,
+          "heading": "Din declarațiile personalului aparținând stației CFR Azuga se pot reține următoarele:",
+          "page": 12,
+          "evidence": "0:10 a fost întocmită avizarea scrisă a incidentului feroviar. ## Din declarațiile personalului aparținând stației CFR Azuga se pot reține următoarele: La data de 24.05.2018, la ora 19:56, IDM a dat ordinul de plecare pentru trenul de călători"
+        },
+        {
+          "surface": "Azuga",
+          "char_start": 10954,
+          "char_end": 10959,
+          "heading": "Din declarațiile personalului aparținând stației CFR Azuga se pot reține următoarele:",
+          "page": 12,
+          "evidence": "e la intrarea în biroul de mișcarea a fost avizat telefonic cu privire la faptul că pe firul II de circulație Predeal - Azuga a scăpat un convoi de manevră din trenul de marfă nr.50449-2. A luat legătura cu operatorul RC Ploiești, care i-a dispu"
+        },
+        {
+          "surface": "Azuga",
+          "char_start": 12680,
+          "char_end": 12685,
+          "heading": "Din declarațiile personalului aparținând regulatorului de circulație (RC) Ploiești se pot reține următoarele:",
+          "page": 12,
+          "evidence": "l RC de pe firul Predeal a fost avizat de către IDM din stația CFR Predeal de scăparea unui grup de vagoane în direcția Azuga. A luat legătura cu personalul tuturor stațiilor de la Azuga la Câmpina și a interzis expedierea trenurilor pe această"
+        },
+        {
+          "surface": "Azuga",
+          "char_start": 12741,
+          "char_end": 12746,
+          "heading": "Din declarațiile personalului aparținând regulatorului de circulație (RC) Ploiești se pot reține următoarele:",
+          "page": 12,
+          "evidence": "a CFR Predeal de scăparea unui grup de vagoane în direcția Azuga. A luat legătura cu personalul tuturor stațiilor de la Azuga la Câmpina și a interzis expedierea trenurilor pe această distanță. A urmărit circulația trenului de călători IR nr.164"
+        },
+        {
+          "surface": "Azuga",
+          "char_start": 12907,
+          "char_end": 12912,
+          "heading": "Din declarațiile personalului aparținând regulatorului de circulație (RC) Ploiești se pot reține următoarele:",
+          "page": 12,
+          "evidence": "urilor pe această distanță. A urmărit circulația trenului de călători IR nr.1646 cu plecare la ora 19:56 din stația CFR Azuga și a stabilit oprirea acestuia la linia nr.1 în stația CFR Bușteni, pentru a evita ajungerea acestuia din urmă de către"
+        },
+        {
+          "surface": "Azuga",
+          "char_start": 13338,
+          "char_end": 13343,
+          "heading": "Din declarațiile personalului aparținând regulatorului de circulație (RC) Ploiești se pot reține următoarele:",
+          "page": 12,
+          "evidence": "16035 în stația CFR Câmpina, precum și parcurs de trecere pentru vagoanele scăpate de la stația Predeal. IDM din stația Azuga i-a comunicat că la trecerea grupului de vagoane prin stație, mecanicul de locomotivă încerca să frâneze convoiul și că"
+        },
+        {
+          "surface": "Azuga",
+          "char_start": 32676,
+          "char_end": 32681,
+          "heading": "Personalul de tren",
+          "page": 20,
+          "evidence": "pului de vagoane de la linia nr.2 a stației CFR Predeal și scăparea acestora pe firul II de circulație către stația CFR Azuga, au avut prezentare la data de 23.05.2018 ora 19:00 la stația Albești Târnava. După sosirea trenului de marfă nr.50449-"
+        },
+        {
+          "surface": "Azuga",
+          "char_start": 33954,
+          "char_end": 33959,
+          "heading": "Personalul de tren",
+          "page": 20,
+          "evidence": "vagoane de la linia nr.2 a stației CFR Predeal s-a produs scăparea acestora pe firul II de circulație către stația CFR Azuga. De la ora prezentării la serviciu, respectiv 23.05.2018 ora 19:00 din data de până la 24.05.2019 ora 1"
+        },
+        {
+          "surface": "Azuga",
+          "char_start": 34877,
+          "char_end": 34882,
+          "heading": "C.5.5.2. Circumstanțe medicale și personale cu influență asupra incidentului, inclusiv existenței stresului fizic sau psihologic",
+          "page": 20,
+          "evidence": "e la linia nr.2 a stației CFR Predeal și scăparea acestora pe firul II de circulație către stația CFR Azuga, deținea permis de mecanic de locomotivă, certificat complementar și autorizații valabile, fiind totodată declarat a"
+        },
+        {
+          "surface": "Azuga",
+          "char_start": 35488,
+          "char_end": 35493,
+          "heading": "C.5.5.2. Circumstanțe medicale și personale cu influență asupra incidentului, inclusiv existenței stresului fizic sau psihologic",
+          "page": 20,
+          "evidence": "cule feroviare de la linia nr.2 a stației CFR Predeal și înscrierea acestora pe firul II de circulație către stația CFR Azuga. Acest incident are la bază atât o eroare umană cât și o deprindere greșită de lucru bazată pe nerespectarea prevederil"
+        },
+        {
+          "surface": "Azuga",
+          "char_start": 39055,
+          "char_end": 39060,
+          "heading": "C.6.3. Analiză şi concluzii privind modul de producere a incidentului",
+          "page": 21,
+          "evidence": "cule feroviare de la linia nr.2 a stației CFR Predeal și înscrierea acestora pe firul II de circulație către stația CFR Azuga. Acest incident s-a produs ca urmare faptului că nu a fost asigurat procentul necesar de frânare și are l"
+        }
+      ]
+    },
+    {
+      "name": "linia nr.II directă",
+      "surfaces": [
+        "linia nr.II directă"
+      ],
+      "category": "track",
+      "relation": "site",
+      "relation_detail": "direct track passed at Azuga",
+      "confidence": 0.95,
+      "mentions": [
+        {
+          "surface": "linia nr.II directă",
+          "char_start": 11118,
+          "char_end": 11137,
+          "heading": "Din declarațiile personalului aparținând stației CFR Azuga se pot reține următoarele:",
+          "page": 12,
+          "evidence": "ul de marfă nr.50449-2. A luat legătura cu operatorul RC Ploiești, care i-a dispus efectuarea parcursului cu trecere pe linia nr.II directă și a avizat pe IDM din stația CFR Bușteni cu privire la convoiul scăpat. A ieșit la defilare și a constatat că"
+        },
+        {
+          "surface": "linia nr.II directă",
+          "char_start": 12030,
+          "char_end": 12049,
+          "heading": "Din declarațiile personalului aparținând stației CFR Bușteni se pot reține următoarele:",
+          "page": 12,
+          "evidence": "edeal. La ora 20:01 s-a garat trenul de călători IR nr.1646 la linia nr.1, după care a efectuat parcursul de trecere pe linia nr.II directă. Convoiul de manevră s-a oprit la aproximativ 70 metri de pasajul rutier aflat la km. 132+200 în capătul X al stației."
+        }
+      ]
+    },
+    {
+      "name": "Bușteni",
+      "surfaces": [
+        "Bușteni"
+      ],
+      "category": "station",
+      "relation": "site",
+      "relation_detail": "stopping station of runaway",
+      "confidence": 1.0,
+      "mentions": [
+        {
+          "surface": "Bușteni",
+          "char_start": 5945,
+          "char_end": 5952,
+          "heading": "C.1. Descrierea incidentului",
+          "page": 8,
+          "evidence": ":07 acesta a fost oprit la aproximativ 70 metri de pasajul rutier aflat la km. 132+200 în capătul X al stației CFR Bușteni. În jurul orei 20:17 convoiul a fost retras la linia nr.2 și asigurat contra pornirii din loc cu frâne"
+        },
+        {
+          "surface": "Bușteni",
+          "char_start": 6978,
+          "char_end": 6985,
+          "heading": "C.2.1. Părțile implicate",
+          "page": 9,
+          "evidence": "Brașov District SCB 2 Brașov Triaj. Instalațiile de comunicații feroviare din stațiile CFR Predeal, Azuga și Bușteni sunt în administrarea CNCF 'CFR' SA și sunt întreținute de salariații SC Telecomunicații CFR SA. Vagoanele din compun"
+        },
+        {
+          "surface": "Bușteni",
+          "char_start": 7907,
+          "char_end": 7914,
+          "heading": "Descrierea traseului căii",
+          "page": 9,
+          "evidence": "irculație în direcția Azuga și au circulat pe acest fir, cu trecere prin stația CFR Azuga, până la stația CFR Bușteni unde au fost oprite pe linia II, la km.132+200. ## Din declarațiile personalului aparținând stației CFR Predea"
+        },
+        {
+          "surface": "Bușteni",
+          "char_start": 10548,
+          "char_end": 10555,
+          "heading": "Din declarațiile personalului aparținând stației CFR Predeal se pot reține următoarele:",
+          "page": 12,
+          "evidence": "jurul orei 20:08 au auzit pe firul RC Ploiești că trenul 50449-2 a fost oprit la ieșire din stația CFR Bușteni, iar la ora 20:10 a fost întocmită avizarea scrisă a incidentului feroviar. ## Din declarațiile personalului aparținân"
+        },
+        {
+          "surface": "Bușteni",
+          "char_start": 11172,
+          "char_end": 11179,
+          "heading": "Din declarațiile personalului aparținând stației CFR Azuga se pot reține următoarele:",
+          "page": 12,
+          "evidence": "RC Ploiești, care i-a dispus efectuarea parcursului cu trecere pe linia nr.II directă și a avizat pe IDM din stația CFR Bușteni cu privire la convoiul scăpat. A ieșit la defilare și a constatat că semiacuplările erau puse atât la loco"
+        },
+        {
+          "surface": "Bușteni",
+          "char_start": 11510,
+          "char_end": 11517,
+          "heading": "Din declarațiile personalului aparținând stației CFR Azuga se pot reține următoarele:",
+          "page": 12,
+          "evidence": "pe scara de colț se afla un agent. A comunicat cele constatate operatorului RC Ploiești și a transmis și IDM din stația Bușteni faptul că, convoiul de manevră a trecut la ora 20:00. ## Din declarațiile personalului aparținând stației CFR Bușteni"
+        },
+        {
+          "surface": "Bușteni",
+          "char_start": 11629,
+          "char_end": 11636,
+          "heading": "Din declarațiile personalului aparținând stației CFR Bușteni se pot reține următoarele:",
+          "page": 12,
+          "evidence": "Bușteni faptul că, convoiul de manevră a trecut la ora 20:00. ## Din declarațiile personalului aparținând stației CFR Bușteni se pot reține următoarele: La data de 24.05.2018, în jurul orei 20:00, IDM a primit dispoziție de la operatorul RC de s"
+        },
+        {
+          "surface": "Bușteni",
+          "char_start": 12972,
+          "char_end": 12979,
+          "heading": "Din declarațiile personalului aparținând regulatorului de circulație (RC) Ploiești se pot reține următoarele:",
+          "page": 12,
+          "evidence": "tori IR nr.1646 cu plecare la ora 19:56 din stația CFR Azuga și a stabilit oprirea acestuia la linia nr.1 în stația CFR Bușteni, pentru a evita ajungerea acestuia din urmă de către grupul de vagoane scăpate. Prin dispoziția scrisă nr.45 emisă la"
+        },
+        {
+          "surface": "Bușteni",
+          "char_start": 13169,
+          "char_end": 13176,
+          "heading": "Din declarațiile personalului aparținând regulatorului de circulație (RC) Ploiești se pot reține următoarele:",
+          "page": 12,
+          "evidence": "e scăpate. Prin dispoziția scrisă nr.45 emisă la ora 20:00 a stabilit oprirea trenurilor 1646 în stația CFR Bușteni, 1741 în stația CFR Comarnic, 3009 și 16035 în stația CFR Câmpina, precum și parcurs de trecere pentru vagoanele scă"
+        },
+        {
+          "surface": "Bușteni",
+          "char_start": 13564,
+          "char_end": 13571,
+          "heading": "Din declarațiile personalului aparținând regulatorului de circulație (RC) Ploiești se pot reține următoarele:",
+          "page": 12,
+          "evidence": "neze convoiul și că la urma acestuia se află un agent. În jurul orei 20:10 impiegatul de mișcare din stația CFR Bușteni a comunicat că grupul de vagoane a fost oprit la ieșirea din stație în capătul X, după ce acesta trecuse cu viteză red"
+        },
+        {
+          "surface": "Bușteni",
+          "char_start": 13812,
+          "char_end": 13819,
+          "heading": "Din declarațiile personalului aparținând regulatorului de circulație (RC) Ploiești se pot reține următoarele:",
+          "page": 12,
+          "evidence": "să prin dreptul biroului de mișcare. La ora 20:17 grupul de vagoane a fost retras și garat la linia nr.II în stația CFR Bușteni, după care a dispus reluarea circulației trenurilor. ## Conducătorul manevrei Are funcția de șef de tren și a avut pre"
+        },
+        {
+          "surface": "Bușteni",
+          "char_start": 18491,
+          "char_end": 18498,
+          "heading": "Al doilea agent din partida de tren",
+          "page": 14,
+          "evidence": "ucta generală, fapt care l-a comunicat și mecanicului de locomotivă. La trecerea convoiului prin stația CFR Bușteni având în vedere că acesta a încetinit s-a deplasat pe lângă convoi și a strâns două frâne de mană. După oprirea"
+        },
+        {
+          "surface": "Bușteni",
+          "char_start": 18878,
+          "char_end": 18885,
+          "heading": "Al doilea agent din partida de tren",
+          "page": 14,
+          "evidence": "t că el i-a deschis înainte de oprirea convoiului. După efectuarea unei probe de frână au împins convoiul în stația Bușteni după care a asigurat convoiul cu frânele de mână și a așteptat comisia de investigare. În timpul activități"
+        },
+        {
+          "surface": "Bușteni",
+          "char_start": 32333,
+          "char_end": 32340,
+          "heading": "C.5.4.3. Date constatate cu privire la circulația grupului de vagoane",
+          "page": 19,
+          "evidence": "19:50 28 , când a fost pus în mișcare convoiul, acesta a atins o viteză de maxim 63 km/h și a fost oprit în stația CFR Bușteni la ora 20:07 10 , după parcurgerea unei distanțe de 11.058 metri. ## Personalul de tren Cei doi șefi de tren, aparțin"
+        }
+      ]
+    },
+    {
+      "name": "linia nr.II",
+      "surfaces": [
+        "linia II",
+        "linia nr.II",
+        "linia nr.II directă"
+      ],
+      "category": "track",
+      "relation": "site",
+      "relation_detail": "stopping track at Bușteni",
+      "confidence": 0.95,
+      "mentions": [
+        {
+          "surface": "linia II",
+          "char_start": 7944,
+          "char_end": 7953,
+          "heading": "Descrierea traseului căii",
+          "page": 9,
+          "evidence": "culat pe acest fir, cu trecere prin stația CFR Azuga, până la stația CFR Bușteni unde au fost oprite pe linia II, la km.132+200. ## Din declarațiile personalului aparținând stației CFR Predeal se pot reține următoarele: La data de"
+        },
+        {
+          "surface": "linia nr.II",
+          "char_start": 11118,
+          "char_end": 11129,
+          "heading": "Din declarațiile personalului aparținând stației CFR Azuga se pot reține următoarele:",
+          "page": 12,
+          "evidence": "ul de marfă nr.50449-2. A luat legătura cu operatorul RC Ploiești, care i-a dispus efectuarea parcursului cu trecere pe linia nr.II directă și a avizat pe IDM din stația CFR Bușteni cu privire la convoiul scăpat. A ieșit la defilare și a constat"
+        },
+        {
+          "surface": "linia nr.II directă",
+          "char_start": 11118,
+          "char_end": 11137,
+          "heading": "Din declarațiile personalului aparținând stației CFR Azuga se pot reține următoarele:",
+          "page": 12,
+          "evidence": "ul de marfă nr.50449-2. A luat legătura cu operatorul RC Ploiești, care i-a dispus efectuarea parcursului cu trecere pe linia nr.II directă și a avizat pe IDM din stația CFR Bușteni cu privire la convoiul scăpat. A ieșit la defilare și a constatat că"
+        },
+        {
+          "surface": "linia nr.II",
+          "char_start": 12030,
+          "char_end": 12041,
+          "heading": "Din declarațiile personalului aparținând stației CFR Bușteni se pot reține următoarele:",
+          "page": 12,
+          "evidence": "edeal. La ora 20:01 s-a garat trenul de călători IR nr.1646 la linia nr.1, după care a efectuat parcursul de trecere pe linia nr.II directă. Convoiul de manevră s-a oprit la aproximativ 70 metri de pasajul rutier aflat la km. 132+200 în capătul X al s"
+        },
+        {
+          "surface": "linia nr.II directă",
+          "char_start": 12030,
+          "char_end": 12049,
+          "heading": "Din declarațiile personalului aparținând stației CFR Bușteni se pot reține următoarele:",
+          "page": 12,
+          "evidence": "edeal. La ora 20:01 s-a garat trenul de călători IR nr.1646 la linia nr.1, după care a efectuat parcursul de trecere pe linia nr.II directă. Convoiul de manevră s-a oprit la aproximativ 70 metri de pasajul rutier aflat la km. 132+200 în capătul X al stației."
+        },
+        {
+          "surface": "linia nr.II",
+          "char_start": 12215,
+          "char_end": 12226,
+          "heading": "Din declarațiile personalului aparținând stației CFR Bușteni se pot reține următoarele:",
+          "page": 12,
+          "evidence": "70 metri de pasajul rutier aflat la km. 132+200 în capătul X al stației. În jurul orei 20:17 convoiul a fost retras la linia nr.II și asigurat contra pornirii din loc cu frânele de mână. Trenul de călători IR nr.1646 a fost expediat"
+        },
+        {
+          "surface": "linia nr.II",
+          "char_start": 13786,
+          "char_end": 13797,
+          "heading": "Din declarațiile personalului aparținând regulatorului de circulație (RC) Ploiești se pot reține următoarele:",
+          "page": 12,
+          "evidence": "sta trecuse cu viteză redusă prin dreptul biroului de mișcare. La ora 20:17 grupul de vagoane a fost retras și garat la linia nr.II în stația CFR Bușteni, după care a dispus reluarea circulației trenurilor. ## Conducătorul manevrei Are funcția de șef"
+        }
+      ]
+    },
+    {
+      "name": "km. 132+200",
+      "surfaces": [
+        "km. 132+200",
+        "km.132+200"
+      ],
+      "category": "kilometre post",
+      "relation": "site",
+      "relation_detail": "stopping position of runaway",
+      "confidence": 1.0,
+      "mentions": [
+        {
+          "surface": "km. 132+200",
+          "char_start": 5905,
+          "char_end": 5916,
+          "heading": "C.1. Descrierea incidentului",
+          "page": 8,
+          "evidence": "in stația CFR Azuga iar la ora 20:07 acesta a fost oprit la aproximativ 70 metri de pasajul rutier aflat la km. 132+200 în capătul X al stației CFR Bușteni. În jurul orei 20:17 convoiul a fost retras la linia nr.2 și asigurat"
+        },
+        {
+          "surface": "km.132+200",
+          "char_start": 7959,
+          "char_end": 7969,
+          "heading": "Descrierea traseului căii",
+          "page": 9,
+          "evidence": "fir, cu trecere prin stația CFR Azuga, până la stația CFR Bușteni unde au fost oprite pe linia II, la km.132+200. ## Din declarațiile personalului aparținând stației CFR Predeal se pot reține următoarele: La data de 24.05.2018, tre"
+        },
+        {
+          "surface": "km. 132+200",
+          "char_start": 12132,
+          "char_end": 12143,
+          "heading": "Din declarațiile personalului aparținând stației CFR Bușteni se pot reține următoarele:",
+          "page": 12,
+          "evidence": "sul de trecere pe linia nr.II directă. Convoiul de manevră s-a oprit la aproximativ 70 metri de pasajul rutier aflat la km. 132+200 în capătul X al stației. În jurul orei 20:17 convoiul a fost retras la linia nr.II și asigurat contra pornirii din"
+        }
+      ]
+    },
+    {
+      "name": "Câmpina",
+      "surfaces": [
+        "Câmpina"
+      ],
+      "category": "station",
+      "relation": "route_point",
+      "relation_detail": "subsequent train marshalling stop",
+      "confidence": 0.95,
+      "mentions": [
+        {
+          "surface": "Câmpina",
+          "char_start": 12750,
+          "char_end": 12757,
+          "heading": "Din declarațiile personalului aparținând regulatorului de circulație (RC) Ploiești se pot reține următoarele:",
+          "page": 12,
+          "evidence": "deal de scăparea unui grup de vagoane în direcția Azuga. A luat legătura cu personalul tuturor stațiilor de la Azuga la Câmpina și a interzis expedierea trenurilor pe această distanță. A urmărit circulația trenului de călători IR nr.1646 cu plecar"
+        },
+        {
+          "surface": "Câmpina",
+          "char_start": 13238,
+          "char_end": 13245,
+          "heading": "Din declarațiile personalului aparținând regulatorului de circulație (RC) Ploiești se pot reține următoarele:",
+          "page": 12,
+          "evidence": "bilit oprirea trenurilor 1646 în stația CFR Bușteni, 1741 în stația CFR Comarnic, 3009 și 16035 în stația CFR Câmpina, precum și parcurs de trecere pentru vagoanele scăpate de la stația Predeal. IDM din stația Azuga i-a comunicat că la t"
+        },
+        {
+          "surface": "Câmpina",
+          "char_start": 19344,
+          "char_end": 19351,
+          "heading": "Al doilea agent din partida de tren",
+          "page": 14,
+          "evidence": "tat să încheie activitatea a efectuat serviciu în continuare, respectiv a compus cele două cupluri în stația CFR Câmpina până la ora 17:30 din data de 25.05.2018. ## Șeful punctului de lucru Brașov Cunoaște prevederile procedurii operațion"
+        }
+      ]
+    }
+  ]
+}

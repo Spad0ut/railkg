@@ -1,0 +1,1501 @@
+{
+  "doc_id": "FI-5062",
+  "model_version": "gemini-3.7-flash",
+  "entities": [
+    {
+      "name": "Seinäjoki-Ylivieska",
+      "surfaces": [
+        "Seinäjoki-Ylivieska-välisellä rataosalla",
+        "Seinäjoki-Ylivieska-rataosalla",
+        "Seinäjoki-Ylivieska"
+      ],
+      "category": "line",
+      "relation": "site",
+      "relation_detail": "line of the occurrence",
+      "confidence": 1.0,
+      "mentions": [
+        {
+          "surface": "Seinäjoki-Ylivieska",
+          "char_start": 91,
+          "char_end": 110,
+          "heading": "1.1 Tapahtuma -aika ja -paikka",
+          "page": 5,
+          "evidence": "## 1.1 Tapahtuma -aika ja -paikka Onnettomuus tapahtui keskiviikkona 23.3.2016 kello 11.53 Seinäjoki-Ylivieska-välisellä rataosalla Matkanevan liikennepaikan läheisyydessä. Junana kulkeva Sr1-sähköveturi törmäsi raiteella olleesee"
+        },
+        {
+          "surface": "Seinäjoki-Ylivieska-välisellä rataosalla",
+          "char_start": 91,
+          "char_end": 131,
+          "heading": "1.1 Tapahtuma -aika ja -paikka",
+          "page": 5,
+          "evidence": "## 1.1 Tapahtuma -aika ja -paikka Onnettomuus tapahtui keskiviikkona 23.3.2016 kello 11.53 Seinäjoki-Ylivieska-välisellä rataosalla Matkanevan liikennepaikan läheisyydessä. Junana kulkeva Sr1-sähköveturi törmäsi raiteella olleeseen toisesta junasta pu"
+        },
+        {
+          "surface": "Seinäjoki-Ylivieska",
+          "char_start": 320,
+          "char_end": 339,
+          "heading": "1.1 Tapahtuma -aika ja -paikka",
+          "page": 5,
+          "evidence": "uri törmäsi raiteella olleeseen toisesta junasta pudonneeseen teräsrainakelaan ja suistui. Kuva 1. Onnettomuus tapahtui Seinäjoki-Ylivieska-rataosalla Matkanevan liikennepaikan läheisyydessä. (Kuva: OTKES) ## 1.2 Tapahtumien kulku Tavarajuna 55002 lähti Raah"
+        },
+        {
+          "surface": "Seinäjoki-Ylivieska-rataosalla",
+          "char_start": 320,
+          "char_end": 350,
+          "heading": "1.1 Tapahtuma -aika ja -paikka",
+          "page": 5,
+          "evidence": "uri törmäsi raiteella olleeseen toisesta junasta pudonneeseen teräsrainakelaan ja suistui. Kuva 1. Onnettomuus tapahtui Seinäjoki-Ylivieska-rataosalla Matkanevan liikennepaikan läheisyydessä. (Kuva: OTKES) ## 1.2 Tapahtumien kulku Tavarajuna 55002 lähti Raahesta SSAB:n"
+        }
+      ]
+    },
+    {
+      "name": "Matkaneva",
+      "surfaces": [
+        "Matkanevan",
+        "Matkanevan liikennepaikan",
+        "Matkaneva",
+        "Matkanevan liikennepaikkaa",
+        "Matkanevalla",
+        "Matkanevaa"
+      ],
+      "category": "small station",
+      "relation": "site",
+      "relation_detail": "accident site",
+      "confidence": 1.0,
+      "mentions": [
+        {
+          "surface": "Matkanevan",
+          "char_start": 132,
+          "char_end": 142,
+          "heading": "1.1 Tapahtuma -aika ja -paikka",
+          "page": 5,
+          "evidence": "tuma -aika ja -paikka Onnettomuus tapahtui keskiviikkona 23.3.2016 kello 11.53 Seinäjoki-Ylivieska-välisellä rataosalla Matkanevan liikennepaikan läheisyydessä. Junana kulkeva Sr1-sähköveturi törmäsi raiteella olleeseen toisesta junasta pudonneeseen"
+        },
+        {
+          "surface": "Matkanevan liikennepaikan",
+          "char_start": 132,
+          "char_end": 157,
+          "heading": "1.1 Tapahtuma -aika ja -paikka",
+          "page": 5,
+          "evidence": "tuma -aika ja -paikka Onnettomuus tapahtui keskiviikkona 23.3.2016 kello 11.53 Seinäjoki-Ylivieska-välisellä rataosalla Matkanevan liikennepaikan läheisyydessä. Junana kulkeva Sr1-sähköveturi törmäsi raiteella olleeseen toisesta junasta pudonneeseen teräsrainakelaa"
+        },
+        {
+          "surface": "Matkanevan",
+          "char_start": 351,
+          "char_end": 361,
+          "heading": "1.1 Tapahtuma -aika ja -paikka",
+          "page": 5,
+          "evidence": "toisesta junasta pudonneeseen teräsrainakelaan ja suistui. Kuva 1. Onnettomuus tapahtui Seinäjoki-Ylivieska-rataosalla Matkanevan liikennepaikan läheisyydessä. (Kuva: OTKES) ## 1.2 Tapahtumien kulku Tavarajuna 55002 lähti Raahesta SSAB:n terästehta"
+        },
+        {
+          "surface": "Matkanevan liikennepaikan",
+          "char_start": 351,
+          "char_end": 376,
+          "heading": "1.1 Tapahtuma -aika ja -paikka",
+          "page": 5,
+          "evidence": "toisesta junasta pudonneeseen teräsrainakelaan ja suistui. Kuva 1. Onnettomuus tapahtui Seinäjoki-Ylivieska-rataosalla Matkanevan liikennepaikan läheisyydessä. (Kuva: OTKES) ## 1.2 Tapahtumien kulku Tavarajuna 55002 lähti Raahesta SSAB:n terästehtaalta kohti Häme"
+        },
+        {
+          "surface": "Matkanevan",
+          "char_start": 661,
+          "char_end": 671,
+          "heading": "1.2 Tapahtumien kulku",
+          "page": 5,
+          "evidence": "n muassa teräsrainakeloja. Juna kulki Kannuksesta lähtien poikkeuksellisesti vasenta eli itäistä raidetta pitkin. Ennen Matkanevan liikennepaikkaa kello 10.57 junasta putosi sen kuormassa ollut noin 3 500 kg painava rainakela. Putoamisen jälkeen rain"
+        },
+        {
+          "surface": "Matkanevan liikennepaikkaa",
+          "char_start": 661,
+          "char_end": 687,
+          "heading": "1.2 Tapahtumien kulku",
+          "page": 5,
+          "evidence": "n muassa teräsrainakeloja. Juna kulki Kannuksesta lähtien poikkeuksellisesti vasenta eli itäistä raidetta pitkin. Ennen Matkanevan liikennepaikkaa kello 10.57 junasta putosi sen kuormassa ollut noin 3 500 kg painava rainakela. Putoamisen jälkeen rainakela pyöri vier"
+        },
+        {
+          "surface": "Matkanevan",
+          "char_start": 987,
+          "char_end": 997,
+          "heading": "1.2 Tapahtumien kulku",
+          "page": 5,
+          "evidence": "isen kiskon päälle. Tavarajuna jatkoi matkaa veturinkuljettajan huomaamatta kelan putoamista. Tavarajunan 55002 perässä Matkanevan liikennepaikan ohitti matkustajajuna IC50 kello 11.45 myös itäistä raidetta pitkin. IC50-junan henkilökunta ei havainnu"
+        },
+        {
+          "surface": "Matkanevan liikennepaikan",
+          "char_start": 987,
+          "char_end": 1012,
+          "heading": "1.2 Tapahtumien kulku",
+          "page": 5,
+          "evidence": "isen kiskon päälle. Tavarajuna jatkoi matkaa veturinkuljettajan huomaamatta kelan putoamista. Tavarajunan 55002 perässä Matkanevan liikennepaikan ohitti matkustajajuna IC50 kello 11.45 myös itäistä raidetta pitkin. IC50-junan henkilökunta ei havainnut kiskoille pud"
+        },
+        {
+          "surface": "Matkanevan",
+          "char_start": 1463,
+          "char_end": 1473,
+          "heading": "1.2 Tapahtumien kulku",
+          "page": 5,
+          "evidence": "arajunan kyydissä olevia keloja oli kallistuneena. Hän ei kuitenkaan kiinnittänyt asiaan enempää huomiota. Ohittaessaan Matkanevan liikennepaikkaa läntistä raidetta huomasi junan 11375 veturinkuljettaja noin 100 metrin päässä kiskon päällä makaavan r"
+        },
+        {
+          "surface": "Matkanevan liikennepaikkaa",
+          "char_start": 1463,
+          "char_end": 1489,
+          "heading": "1.2 Tapahtumien kulku",
+          "page": 5,
+          "evidence": "arajunan kyydissä olevia keloja oli kallistuneena. Hän ei kuitenkaan kiinnittänyt asiaan enempää huomiota. Ohittaessaan Matkanevan liikennepaikkaa läntistä raidetta huomasi junan 11375 veturinkuljettaja noin 100 metrin päässä kiskon päällä makaavan rainakelan. Huoma"
+        },
+        {
+          "surface": "Matkaneva",
+          "char_start": 14194,
+          "char_end": 14203,
+          "heading": "2.10.1 Kulunrekisteröintilaitteet",
+          "page": 20,
+          "evidence": "1375 kulunrekisteröintilaitteen tietojen mukaan junan jarrulaji oli R, suurin sallittu nopeus 140 km/h (välillä Kokkola-Matkaneva 20 km/h), pituus 20 m, kokonaispaino 86 t ja jarrupaino 102 t. Jarrupainoprosentti oli 119. 10.36.51, 1 = Kannus, Vaihd"
+        },
+        {
+          "surface": "Matkanevaa",
+          "char_start": 15042,
+          "char_end": 15052,
+          "heading": "2.10.1 Kulunrekisteröintilaitteet",
+          "page": 20,
+          "evidence": "ille V414 ja V413 (suoraan), km 570+300. 10.51.39, 2 = 83. 10.51.39, 3 = 85. 10.51.39, 4 = 158,537. 10.57.04, 1 = Ennen Matkanevaa olevalle baliisille 60020, km 563+220. 10.57.04, 2 = 81. 10.57.04, 3 = 85. 10.57.04, 4 = 165,697. 10.57.11, 1 = Rainak"
+        },
+        {
+          "surface": "Matkanevan",
+          "char_start": 15282,
+          "char_end": 15292,
+          "heading": "2.10.1 Kulunrekisteröintilaitteet",
+          "page": 20,
+          "evidence": "1 = Rainakelan putoamiskohta km 563+068. 10.57.11, 2 = 80. 10.57.11, 3 = 85. 10.57.11, 4 = 165,849. 10.57.19, 1 = Ennen Matkanevan vaihdetta V312 olevalle baliisille. 10.57.19, 2 = 79. 10.57.19, 3 = 85. 10.57.19, 4 = 166,030. 12.13.29, 1 = Juna pysäh"
+        },
+        {
+          "surface": "Matkaneva",
+          "char_start": 15581,
+          "char_end": 15590,
+          "heading": "2.10.1 Kulunrekisteröintilaitteet",
+          "page": 20,
+          "evidence": "3.29, 4 = 256,367 Taulukko 3. Tavarajunan 11375 (suistuneen veturin) kulkutiedot 23.3.2016 välillä Kokkolasuistuminen (Matkaneva). 11.43.26, Tapahtuma = Liikkeelle Kokkolasta. 11.43.26, Nopeus [km/h] = 0. 11.43.26, Matka [km] = 0. 11.48.58, Tapahtu"
+        },
+        {
+          "surface": "Matkanevan",
+          "char_start": 19441,
+          "char_end": 19451,
+          "heading": "2.10.3 Liikenteenohjauksen puhetallenteet",
+          "page": 21,
+          "evidence": "vieska kau- ko. 11.54.26, Asia = Veturinkuljettaja ilmoitti törmänneensä radalle kelaju- nasta pudonneeseen teräskelaan Matkanevan kohdalla. Hän kertoi veturin suistuneen kiskoilta ja ettei ollut loukkaantunut. Puhelun aikana veturinkuljettaja kertoi"
+        },
+        {
+          "surface": "Matkanevan",
+          "char_start": 19910,
+          "char_end": 19920,
+          "heading": "2.10.3 Liikenteenohjauksen puhetallenteet",
+          "page": 21,
+          "evidence": "li tarkempaa sijaintia ja että pystyykö itäistä raidetta pitkin liikennöimään. Veturin- kuljettaja kertoi ohittaneensa Matkanevan ja että pai- kan mahtuu varoen ohittamaan. Liikenteenohjaaja ker- toi, että raivausporukka on tilattu. 12.03.13, Ruha-"
+        },
+        {
+          "surface": "Matkanevalla",
+          "char_start": 20357,
+          "char_end": 20369,
+          "heading": "2.10.3 Liikenteenohjauksen puhetallenteet",
+          "page": 22,
+          "evidence": "i veturinkuljettajaa ajamaan Här- mässä sivuun ja tarkistamaan kuorman. Liikenteenoh- jaaja kertoi, että juna 11375 oli Matkanevalla törmän- nyt kiskoilla olleeseen teräskelaan 120 km/h ja suistu- nut kiskoilta. = Liikenteenohjaaja otti yhteyttä junan"
+        },
+        {
+          "surface": "Matkanevalla",
+          "char_start": 21053,
+          "char_end": 21065,
+          "heading": "2.10.3 Liikenteenohjauksen puhetallenteet",
+          "page": 22,
+          "evidence": "i veturinkuljettajaa ajamaan Här- mässä sivuun ja tarkistamaan kuorman. Liikenteenoh- jaaja kertoi, että juna 11375 oli Matkanevalla törmän- nyt kiskoilla olleeseen teräskelaan 120 km/h ja suistu- nut kiskoilta. = Veturinkuljettaja kertoi olevansa tark"
+        },
+        {
+          "surface": "Matkanevalla",
+          "char_start": 21843,
+          "char_end": 21855,
+          "heading": "2.10.3 Liikenteenohjauksen puhetallenteet",
+          "page": 22,
+          "evidence": "i veturinkuljettajaa ajamaan Här- mässä sivuun ja tarkistamaan kuorman. Liikenteenoh- jaaja kertoi, että juna 11375 oli Matkanevalla törmän- nyt kiskoilla olleeseen teräskelaan 120 km/h ja suistu- nut kiskoilta. = Liikenteenohjaaja otti yhteyttä juna"
+        },
+        {
+          "surface": "Matkanevalla",
+          "char_start": 22531,
+          "char_end": 22543,
+          "heading": "2.10.3 Liikenteenohjauksen puhetallenteet",
+          "page": 22,
+          "evidence": "veturinkuljettajaa ajamaan Här- mässä sivuun ja tarkistamaan kuorman. Liikenteenoh- jaaja kertoi, että juna 11375 oli Matkanevalla törmän- nyt kiskoilla olleeseen teräskelaan 120 km/h ja suistu- nut kiskoilta. = Liikenteenohjaaja kertoi, että Kokkola"
+        },
+        {
+          "surface": "Matkanevan",
+          "char_start": 22896,
+          "char_end": 22906,
+          "heading": "2.10.3 Liikenteenohjauksen puhetallenteet",
+          "page": 22,
+          "evidence": "tti Matka- nevan liikennepaikan. Veturinkuljettaja kertoi ajaneen- sa oikeaa puolta ja vaihtaneensa vasemmalle puolelle Matkanevan eteläpään vaihteessa. ## 2.10.5 Muut tallenteet Tutkinnassa oli käytössä SSAB Raahen tehtaan valvontakameratallenteet"
+        },
+        {
+          "surface": "Matkanevan",
+          "char_start": 48592,
+          "char_end": 48602,
+          "heading": "4.1 Toteamukset",
+          "page": 41,
+          "evidence": "arajuna 55002 lähti Raahesta kohti Hämeenlinnaa 23.3.2016 kello 8.24 kuormanaan muun muassa teräsrainakeloja. 14. Ennen Matkanevan liikennepaikkaa kello 10.57 junasta putosi sen kuormassa ollut noin 3 500 kg painava teräsrainakela. 15. Rainakela pyör"
+        },
+        {
+          "surface": "Matkanevan liikennepaikkaa",
+          "char_start": 48592,
+          "char_end": 48618,
+          "heading": "4.1 Toteamukset",
+          "page": 41,
+          "evidence": "arajuna 55002 lähti Raahesta kohti Hämeenlinnaa 23.3.2016 kello 8.24 kuormanaan muun muassa teräsrainakeloja. 14. Ennen Matkanevan liikennepaikkaa kello 10.57 junasta putosi sen kuormassa ollut noin 3 500 kg painava teräsrainakela. 15. Rainakela pyöri viereiselle lä"
+        }
+      ]
+    },
+    {
+      "name": "km 563+038",
+      "surfaces": [
+        "km 563+038"
+      ],
+      "category": "kilometre post",
+      "relation": "site",
+      "relation_detail": "collision site",
+      "confidence": 1.0,
+      "mentions": [
+        {
+          "surface": "km 563+038",
+          "char_start": 16149,
+          "char_end": 16159,
+          "heading": "2.10.1 Kulunrekisteröintilaitteet",
+          "page": 20,
+          "evidence": "11.53.42, Matka [km] = 11,432. 11.53.46, Tapahtuma = Vetotila pois, nopeus alkoi laskea, todennäköinen törmäyskoh - ta, km 563+038. 11.53.46, Nopeus [km/h] = 120. 11.53.46, Matka [km] = 11,567. 11.53.47, Tapahtuma = Sekunnin mittainen luisto. 11.53.4"
+        },
+        {
+          "surface": "km 563+038",
+          "char_start": 18436,
+          "char_end": 18446,
+          "heading": "2.10.1 Kulunrekisteröintilaitteet",
+          "page": 21,
+          "evidence": "+220. 11.44.55, Nopeus [km/h] = 127. 11.44.55, Matka [km] = 410,112. 11.45.01, Tapahtuma = Juna ohitti pudonneen kelan, km 563+038. 11.45.01, Nopeus [km/h] = 125. 11.45.01, Matka [km] = 410,294. 11.53.08, Tapahtuma = Juna saapui Kokkolaan. 11.53.08,"
+        }
+      ]
+    },
+    {
+      "name": "km 563+068",
+      "surfaces": [
+        "km 563+068"
+      ],
+      "category": "kilometre post",
+      "relation": "site",
+      "relation_detail": "location where steel coil fell",
+      "confidence": 1.0,
+      "mentions": [
+        {
+          "surface": "km 563+068",
+          "char_start": 15191,
+          "char_end": 15201,
+          "heading": "2.10.1 Kulunrekisteröintilaitteet",
+          "page": 20,
+          "evidence": "e 60020, km 563+220. 10.57.04, 2 = 81. 10.57.04, 3 = 85. 10.57.04, 4 = 165,697. 10.57.11, 1 = Rainakelan putoamiskohta km 563+068. 10.57.11, 2 = 80. 10.57.11, 3 = 85. 10.57.11, 4 = 165,849. 10.57.19, 1 = Ennen Matkanevan vaihdetta V312 olevalle bali"
+        }
+      ]
+    },
+    {
+      "name": "SSAB:n terästehdas",
+      "surfaces": [
+        "SSAB:n terästehtaalta",
+        "SSAB",
+        "SSAB:n tehdas",
+        "SSAB tehdas",
+        "SSAB Raahe",
+        "SSAB:n Raahen tehtaan"
+      ],
+      "category": "private siding",
+      "relation": "route_point",
+      "relation_detail": "origin of freight train 55002",
+      "confidence": 0.95,
+      "mentions": [
+        {
+          "surface": "SSAB:n terästehtaalta",
+          "char_start": 464,
+          "char_end": 485,
+          "heading": "1.2 Tapahtumien kulku",
+          "page": 5,
+          "evidence": "osalla Matkanevan liikennepaikan läheisyydessä. (Kuva: OTKES) ## 1.2 Tapahtumien kulku Tavarajuna 55002 lähti Raahesta SSAB:n terästehtaalta kohti Hämeenlinnaa kello 8.24. Junassa oli kuormana muun muassa teräsrainakeloja. Juna kulki Kannuksesta lähtien poikke"
+        },
+        {
+          "surface": "SSAB",
+          "char_start": 464,
+          "char_end": 468,
+          "heading": "1.2 Tapahtumien kulku",
+          "page": 5,
+          "evidence": "osalla Matkanevan liikennepaikan läheisyydessä. (Kuva: OTKES) ## 1.2 Tapahtumien kulku Tavarajuna 55002 lähti Raahesta SSAB:n terästehtaalta kohti Hämeenlinnaa kello 8.24. Junassa oli kuormana muun muassa teräsrainakeloja. Juna kulki Kannukses"
+        },
+        {
+          "surface": "SSAB",
+          "char_start": 6598,
+          "char_end": 6602,
+          "heading": "2.10.1 Kulunrekisteröintilaitteet",
+          "page": 18,
+          "evidence": "ekisteröintilaitteet Junan 55002 kulunrekisteröintilaitteen tiedot saatiin talteen sellaisessa muodossa, että alkumatka SSAB:n tehtaalta Ylivieskaan oli tallentunut \"pitkän ajan\"-tallennusmuotoon, jolloin tiedot ovat tallentuneena kahden sekunn"
+        },
+        {
+          "surface": "SSAB",
+          "char_start": 7507,
+          "char_end": 7511,
+          "heading": "2.10.1 Kulunrekisteröintilaitteet",
+          "page": 19,
+          "evidence": "nnot turvaavia toimenpiteitä ja arvioimaan potilaan tilaa. Taulukko 2. Tavarajunan 55002 kulkutiedot 23.3.2016 välillä SSAB:n tehdas Raahe-Härmä. Välin Raahe-Ylivieska kelloajat on saatu Mipron tallenteista saatujen varautumis- ja vapautumisti"
+        },
+        {
+          "surface": "SSAB:n tehdas",
+          "char_start": 7507,
+          "char_end": 7520,
+          "heading": "2.10.1 Kulunrekisteröintilaitteet",
+          "page": 19,
+          "evidence": "nnot turvaavia toimenpiteitä ja arvioimaan potilaan tilaa. Taulukko 2. Tavarajunan 55002 kulkutiedot 23.3.2016 välillä SSAB:n tehdas Raahe-Härmä. Välin Raahe-Ylivieska kelloajat on saatu Mipron tallenteista saatujen varautumis- ja vapautumistietojen pe"
+        },
+        {
+          "surface": "SSAB",
+          "char_start": 7787,
+          "char_end": 7791,
+          "heading": "2.10.1 Kulunrekisteröintilaitteet",
+          "page": 19,
+          "evidence": "a-Härmä aikatiedot on saatu kulunrekisteröintilaitteen baliisitiedoista. 8.07.07, Paikka, Tapahtuma (vaihteen asento) = SSAB, Liikkeelle. 8.07.07, Nopeus [km/h] = 1. 8.07.07, Sn [km/h] = -. 8.07.07, Matka [km] = 0. 8.14.10, Paikka, Tapahtuma (v"
+        },
+        {
+          "surface": "SSAB",
+          "char_start": 22981,
+          "char_end": 22985,
+          "heading": "2.10.5 Muut tallenteet",
+          "page": 22,
+          "evidence": "a vaihtaneensa vasemmalle puolelle Matkanevan eteläpään vaihteessa. ## 2.10.5 Muut tallenteet Tutkinnassa oli käytössä SSAB Raahen tehtaan valvontakameratallenteet tehtaan tuotantotiloista sisältä sekä tehdasrata-alueelta ulkoa. Tallenteista i"
+        },
+        {
+          "surface": "SSAB",
+          "char_start": 23943,
+          "char_end": 23947,
+          "heading": "2.12.2 Liikenneviraston rataan liittyvät ohjeet",
+          "page": 26,
+          "evidence": "voa. ## 2.12.2 Liikenneviraston rataan liittyvät ohjeet Liikenneviraston ratatiedon mukaan suurin sallittu akselipaino SSAB:n Raahen tehtaan ja Tuomiojan liikennepaikan välillä on 225 kN ja sen jälkeen Kokkolan suuntaan 250 kN. Vastaavasti suu"
+        },
+        {
+          "surface": "SSAB:n Raahen tehtaan",
+          "char_start": 23943,
+          "char_end": 23964,
+          "heading": "2.12.2 Liikenneviraston rataan liittyvät ohjeet",
+          "page": 26,
+          "evidence": "voa. ## 2.12.2 Liikenneviraston rataan liittyvät ohjeet Liikenneviraston ratatiedon mukaan suurin sallittu akselipaino SSAB:n Raahen tehtaan ja Tuomiojan liikennepaikan välillä on 225 kN ja sen jälkeen Kokkolan suuntaan 250 kN. Vastaavasti suurin sallittu nope"
+        },
+        {
+          "surface": "SSAB",
+          "char_start": 24122,
+          "char_end": 24126,
+          "heading": "2.12.2 Liikenneviraston rataan liittyvät ohjeet",
+          "page": 26,
+          "evidence": "n 225 kN ja sen jälkeen Kokkolan suuntaan 250 kN. Vastaavasti suurin sallittu nopeus junan painosta riippumatta välillä SSAB tehdas-Raahe on 35 km/h ja Raahe  Tuomioja 80 km/h. Tuomiojalta eteenpäin tavarajunien suurimmat sallitut nopeudet ova"
+        },
+        {
+          "surface": "SSAB tehdas",
+          "char_start": 24122,
+          "char_end": 24133,
+          "heading": "2.12.2 Liikenneviraston rataan liittyvät ohjeet",
+          "page": 26,
+          "evidence": "n 225 kN ja sen jälkeen Kokkolan suuntaan 250 kN. Vastaavasti suurin sallittu nopeus junan painosta riippumatta välillä SSAB tehdas-Raahe on 35 km/h ja Raahe  Tuomioja 80 km/h. Tuomiojalta eteenpäin tavarajunien suurimmat sallitut nopeudet ovat 160-2"
+        },
+        {
+          "surface": "SSAB",
+          "char_start": 24335,
+          "char_end": 24339,
+          "heading": "2.12.4 SSAB:n ohjeet",
+          "page": 27,
+          "evidence": "suurimmat sallitut nopeudet ovat 160-200 kN akselipainoilla 120 km/h ja 225-250 kN akselipainoilla 100 km/h. ## 2.12.4 SSAB:n ohjeet Rainojen käsittely, varastointi ja lähettäminen -ohjeen mukaan rainakelat nostetaan rainaleikkauslinjalta vara"
+        },
+        {
+          "surface": "SSAB",
+          "char_start": 26297,
+          "char_end": 26301,
+          "heading": "2.13.2 Onnettomuuden jälkeen tehty kulkuominaisuuskoe",
+          "page": 28,
+          "evidence": "a oli varustettu K17-teleillä (akselipaino max 25 t) tehtiin onnettomuuden jälkeen 16.8.2016 kulkuominaisuuskoe välillä SSAB RaaheHämeenlinna. Vaunut olivat vastaavanlaisia ja vastaavanlaisessa kunnossa kuin vaunu, josta rainakela putosi. Onnet"
+        },
+        {
+          "surface": "SSAB",
+          "char_start": 40204,
+          "char_end": 40208,
+          "heading": "3.1.2 Käsittely tehtaalla",
+          "page": 35,
+          "evidence": "is mahdollista, että vinoon kiristyvä sidontavanne menee kiristysvaiheessa lähelle kestokykynsä rajaa tai jopa katkeaa. SSAB:n ohjeiden mukaan silmävanteita laitetaan onnettomuudessa mukana olleen tyyppiseen rainakelanippuun yleensä neljä. Ohje"
+        },
+        {
+          "surface": "SSAB",
+          "char_start": 51991,
+          "char_end": 51995,
+          "heading": "4.1 Toteamukset",
+          "page": 42,
+          "evidence": "ajoittamatta, mikäli nippujen sidonta on toteutettu riittävän hyvin. 36. Operatiivista toimintaa käsittelevät kokoukset SSAB:n ja VR:n välillä puuttuivat."
+        }
+      ]
+    },
+    {
+      "name": "Raahe",
+      "surfaces": [
+        "Raahesta",
+        "Raahe",
+        "Raahen",
+        "Raaheen"
+      ],
+      "category": "station",
+      "relation": "route_point",
+      "relation_detail": "departure station of freight train 55002",
+      "confidence": 1.0,
+      "mentions": [
+        {
+          "surface": "Raahesta",
+          "char_start": 455,
+          "char_end": 463,
+          "heading": "1.2 Tapahtumien kulku",
+          "page": 5,
+          "evidence": "eska-rataosalla Matkanevan liikennepaikan läheisyydessä. (Kuva: OTKES) ## 1.2 Tapahtumien kulku Tavarajuna 55002 lähti Raahesta SSAB:n terästehtaalta kohti Hämeenlinnaa kello 8.24. Junassa oli kuormana muun muassa teräsrainakeloja. Juna kulki Kann"
+        },
+        {
+          "surface": "Raaheen",
+          "char_start": 2142,
+          "char_end": 2149,
+          "heading": "1.2 Tapahtumien kulku",
+          "page": 6,
+          "evidence": "jaajalle, joka ilmoitti asiasta edelleen hätäkeskukseen. Junan 11375 sijaan samalla aikataululla Kokkolasta piti lähteä Raaheen VAK 1 -kuormassa ollut tavarajuna, jossa oli kuormana muun muassa klooria. Havaitun ylipainon takia juna ei päässyt läh"
+        },
+        {
+          "surface": "Raahe",
+          "char_start": 4536,
+          "char_end": 4541,
+          "heading": "2.4 Ratalaitteet",
+          "page": 15,
+          "evidence": "kulki Sr1-sähköveturi, jonka pituus on 18,96 metriä ja paino 84 tonnia. ## 2.4 Ratalaitteet Rataosuuksien Rautaruukki-Raahe-Tuomioja päällysrakenneluokka oli C2 ja kiskotus 54 E1kiskoa. Suurin sallittu akselipaino Rautateiden verkkoselostuksen"
+        },
+        {
+          "surface": "Raahe",
+          "char_start": 5479,
+          "char_end": 5484,
+          "heading": "2.5 Turvalaitteet",
+          "page": 16,
+          "evidence": "jestelmällä. Kokkolan ja Ylivieskan välisen rataosan liikenteen kauko-ohjaus hoidettiin Seinäjoelta. Ylivieska-Tuomioja-Raahe-välin rataosa kauko-ohjattiin Oulusta. Ylivieskassa on käytössä Ericssonin asetinlaite ja sitä ohjataan erilliskäytössä"
+        },
+        {
+          "surface": "Raahen",
+          "char_start": 5897,
+          "char_end": 5903,
+          "heading": "2.5 Turvalaitteet",
+          "page": 16,
+          "evidence": "Tuomioja välillä, sekä Tuomiojan asemalla vapaanaolon valvonta hoidetaan eristetyillä raidevirtapiireillä. Tuomiojan ja Raahen välisellä rataosalla ja Raahen asemalla on akselinlaskentajärjestelmä. Kauko-ohjausjärjestelmä tallentaa annetut komenn"
+        },
+        {
+          "surface": "Raahen",
+          "char_start": 5928,
+          "char_end": 5934,
+          "heading": "2.5 Turvalaitteet",
+          "page": 16,
+          "evidence": "n asemalla vapaanaolon valvonta hoidetaan eristetyillä raidevirtapiireillä. Tuomiojan ja Raahen välisellä rataosalla ja Raahen asemalla on akselinlaskentajärjestelmä. Kauko-ohjausjärjestelmä tallentaa annetut komennot, osuuksien varautumiset ja v"
+        },
+        {
+          "surface": "Raahe",
+          "char_start": 6184,
+          "char_end": 6189,
+          "heading": "2.5 Turvalaitteet",
+          "page": 16,
+          "evidence": "lokitietoihin. Lokitiedot ovat olleet tutkijoiden käytössä. Muutostöiden vuoksi Ylivieskasta ei saatu lokitietoja. Väli Raahe-Tuomioja-Seinäjoki on kauko-ohjattu ja sillä on junakulunvalvontajärjestelmä (JKV). Väliä Raahe-Ylivieska ohjataan Oulu"
+        },
+        {
+          "surface": "Raahe",
+          "char_start": 6280,
+          "char_end": 6285,
+          "heading": "2.5 Turvalaitteet",
+          "page": 16,
+          "evidence": "saatu lokitietoja. Väli Raahe-Tuomioja-Seinäjoki on kauko-ohjattu ja sillä on junakulunvalvontajärjestelmä (JKV). Väliä Raahe-Ylivieska ohjataan Oulun liikenteenohjauskeskuksesta ja väliä YlivieskaKokkola Seinäjoen liikenteenohjauskeskuksesta. O"
+        },
+        {
+          "surface": "Raahe",
+          "char_start": 7521,
+          "char_end": 7526,
+          "heading": "2.10.1 Kulunrekisteröintilaitteet",
+          "page": 19,
+          "evidence": "toimenpiteitä ja arvioimaan potilaan tilaa. Taulukko 2. Tavarajunan 55002 kulkutiedot 23.3.2016 välillä SSAB:n tehdas Raahe-Härmä. Välin Raahe-Ylivieska kelloajat on saatu Mipron tallenteista saatujen varautumis- ja vapautumistietojen perustee"
+        },
+        {
+          "surface": "Raahe",
+          "char_start": 7540,
+          "char_end": 7545,
+          "heading": "2.10.1 Kulunrekisteröintilaitteet",
+          "page": 19,
+          "evidence": "rvioimaan potilaan tilaa. Taulukko 2. Tavarajunan 55002 kulkutiedot 23.3.2016 välillä SSAB:n tehdas Raahe-Härmä. Välin Raahe-Ylivieska kelloajat on saatu Mipron tallenteista saatujen varautumis- ja vapautumistietojen perusteella. Välillä Ylivie"
+        },
+        {
+          "surface": "Raahe",
+          "char_start": 7929,
+          "char_end": 7934,
+          "heading": "2.10.1 Kulunrekisteröintilaitteet",
+          "page": 19,
+          "evidence": ".07, Nopeus [km/h] = 1. 8.07.07, Sn [km/h] = -. 8.07.07, Matka [km] = 0. 8.14.10, Paikka, Tapahtuma (vaihteen asento) = Raahe, Vaihteella V016 (sivulle). 8.14.10, Nopeus [km/h] = 30. 8.14.10, Sn [km/h] = -. 8.14.10, Matka [km] = 2,781. 8.14.47"
+        },
+        {
+          "surface": "Raahe",
+          "char_start": 8094,
+          "char_end": 8099,
+          "heading": "2.10.1 Kulunrekisteröintilaitteet",
+          "page": 19,
+          "evidence": "peus [km/h] = 30. 8.14.10, Sn [km/h] = -. 8.14.10, Matka [km] = 2,781. 8.14.47, Paikka, Tapahtuma (vaihteen asento) = Raahe, Vaihteella V018 (sivulle). 8.14.47, Nopeus [km/h] = 30. 8.14.47, Sn [km/h] = -. 8.14.47, Matka [km] = 3,074. 8.19.24,"
+        },
+        {
+          "surface": "Raahen",
+          "char_start": 8266,
+          "char_end": 8272,
+          "heading": "2.10.1 Kulunrekisteröintilaitteet",
+          "page": 19,
+          "evidence": "m/h] = 30. 8.14.47, Sn [km/h] = -. 8.14.47, Matka [km] = 3,074. 8.19.24, Paikka, Tapahtuma (vaihteen asento) = Pysähtyi Raahen raiteelle 001. 8.19.24, Nopeus [km/h] = 0. 8.19.24, Sn [km/h] = -. 8.19.24, Matka [km] = 4,108. 8.24.39, Paikka, Tapaht"
+        },
+        {
+          "surface": "Raahe",
+          "char_start": 8559,
+          "char_end": 8564,
+          "heading": "2.10.1 Kulunrekisteröintilaitteet",
+          "page": 19,
+          "evidence": "peus [km/h] = 1. 8.24.39, Sn [km/h] = 40. 8.24.39, Matka [km] = 4,108. 8.25.22, Paikka, Tapahtuma (vaihteen asento) = Raahe, Veturi vaihteella V011 (suoraan). 8.25.22, Nopeus [km/h] = 11. 8.25.22, Sn [km/h] = 40. 8.25.22, Matka [km] = 4,175. 8"
+        },
+        {
+          "surface": "Raahe",
+          "char_start": 8730,
+          "char_end": 8735,
+          "heading": "2.10.1 Kulunrekisteröintilaitteet",
+          "page": 19,
+          "evidence": "opeus [km/h] = 11. 8.25.22, Sn [km/h] = 40. 8.25.22, Matka [km] = 4,175. 8.26.55, Paikka, Tapahtuma (vaihteen asento) = Raahe, Junan perä vaihteella V011 (suoraan), km 726+021. 8.26.55, Nopeus [km/h] = 31. 8.26.55, Sn [km/h] = 40. 8.26.55, Matka"
+        },
+        {
+          "surface": "Raahen",
+          "char_start": 22986,
+          "char_end": 22992,
+          "heading": "2.10.5 Muut tallenteet",
+          "page": 22,
+          "evidence": "htaneensa vasemmalle puolelle Matkanevan eteläpään vaihteessa. ## 2.10.5 Muut tallenteet Tutkinnassa oli käytössä SSAB Raahen tehtaan valvontakameratallenteet tehtaan tuotantotiloista sisältä sekä tehdasrata-alueelta ulkoa. Tallenteista ilmeni p"
+        },
+        {
+          "surface": "Raahesta",
+          "char_start": 23318,
+          "char_end": 23326,
+          "heading": "2.10.5 Muut tallenteet",
+          "page": 22,
+          "evidence": "ata-alueen valvontakamera-aineistosta oli todettavissa lastatuille vaunuille tehdyt vaihtotyöt ja junan lähtö 23.3.2016 Raahesta. Juna kulki kahden pyöräpainoilmaisinmittauspisteen kautta Kannuksessa ja Mattilassa. Mittaustulokset olivat Kannuksen"
+        },
+        {
+          "surface": "Raahen",
+          "char_start": 23950,
+          "char_end": 23956,
+          "heading": "2.12.2 Liikenneviraston rataan liittyvät ohjeet",
+          "page": 26,
+          "evidence": "# 2.12.2 Liikenneviraston rataan liittyvät ohjeet Liikenneviraston ratatiedon mukaan suurin sallittu akselipaino SSAB:n Raahen tehtaan ja Tuomiojan liikennepaikan välillä on 225 kN ja sen jälkeen Kokkolan suuntaan 250 kN. Vastaavasti suurin salli"
+        },
+        {
+          "surface": "Raahe",
+          "char_start": 24134,
+          "char_end": 24139,
+          "heading": "2.12.2 Liikenneviraston rataan liittyvät ohjeet",
+          "page": 26,
+          "evidence": "sen jälkeen Kokkolan suuntaan 250 kN. Vastaavasti suurin sallittu nopeus junan painosta riippumatta välillä SSAB tehdas-Raahe on 35 km/h ja Raahe  Tuomioja 80 km/h. Tuomiojalta eteenpäin tavarajunien suurimmat sallitut nopeudet ovat 160-200 kN"
+        },
+        {
+          "surface": "Raahe",
+          "char_start": 24154,
+          "char_end": 24159,
+          "heading": "2.12.2 Liikenneviraston rataan liittyvät ohjeet",
+          "page": 26,
+          "evidence": "suuntaan 250 kN. Vastaavasti suurin sallittu nopeus junan painosta riippumatta välillä SSAB tehdas-Raahe on 35 km/h ja Raahe  Tuomioja 80 km/h. Tuomiojalta eteenpäin tavarajunien suurimmat sallitut nopeudet ovat 160-200 kN akselipainoilla 120"
+        },
+        {
+          "surface": "Raahesta",
+          "char_start": 48492,
+          "char_end": 48500,
+          "heading": "4.1 Toteamukset",
+          "page": 41,
+          "evidence": "12. Junan liikennöintitarkastus keskittyi käytännössä vaunujen ja junan liikennöintikuntoon. 13. Tavarajuna 55002 lähti Raahesta kohti Hämeenlinnaa 23.3.2016 kello 8.24 kuormanaan muun muassa teräsrainakeloja. 14. Ennen Matkanevan liikennepaikkaa k"
+        },
+        {
+          "surface": "Raaheen",
+          "char_start": 49255,
+          "char_end": 49262,
+          "heading": "4.1 Toteamukset",
+          "page": 41,
+          "evidence": "ja oli kallistuneena. Hän ei kuitenkaan kiinnittänyt asiaan enempää huomiota. 18. Veturin sijaan Kokkolasta piti lähteä Raaheen VAK-kuormassa ollut tavarajuna, jossa oli muun muassa klooria, mutta se jäi havaitun ylipainon takia odottamaan kuorman"
+        }
+      ]
+    },
+    {
+      "name": "Hämeenlinna",
+      "surfaces": [
+        "Hämeenlinnaa",
+        "Hämeenlinna",
+        "Hämeenlinnaan",
+        "Hämeenlinnassa"
+      ],
+      "category": "station",
+      "relation": "route_point",
+      "relation_detail": "destination of freight train 55002",
+      "confidence": 1.0,
+      "mentions": [
+        {
+          "surface": "Hämeenlinnaa",
+          "char_start": 492,
+          "char_end": 504,
+          "heading": "1.2 Tapahtumien kulku",
+          "page": 5,
+          "evidence": "ikan läheisyydessä. (Kuva: OTKES) ## 1.2 Tapahtumien kulku Tavarajuna 55002 lähti Raahesta SSAB:n terästehtaalta kohti Hämeenlinnaa kello 8.24. Junassa oli kuormana muun muassa teräsrainakeloja. Juna kulki Kannuksesta lähtien poikkeuksellisesti vasent"
+        },
+        {
+          "surface": "Hämeenlinnaan",
+          "char_start": 2691,
+          "char_end": 2704,
+          "heading": "1.2 Tapahtumien kulku",
+          "page": 6,
+          "evidence": "järjesteltiin uudelleen vaunuihin ja sidottiin uudelleen teräsketjuilla sekä kiristimillä. Vaunut siirrettiin myöhemmin Hämeenlinnaan purettavaksi ja kaksi vaunua edelleen Tampereen vaunukorjaamolle teknistä tarkastusta varten. ## 1.3.2 Kalusto -, rata"
+        },
+        {
+          "surface": "Hämeenlinnassa",
+          "char_start": 48095,
+          "char_end": 48109,
+          "heading": "4.1 Toteamukset",
+          "page": 41,
+          "evidence": "rainakelat kiertyivät toisiinsa nähden ja silmäsidonnat pääsivät löystymään. 10. Kuljetussuunnittelijat työskentelevät Hämeenlinnassa ja tekevät valmistuneiden kelatietojen perusteella kuormausmääräykset, joiden mukaan rainakelaniput lastataan junavaunu"
+        },
+        {
+          "surface": "Hämeenlinnaa",
+          "char_start": 48507,
+          "char_end": 48519,
+          "heading": "4.1 Toteamukset",
+          "page": 41,
+          "evidence": "nnöintitarkastus keskittyi käytännössä vaunujen ja junan liikennöintikuntoon. 13. Tavarajuna 55002 lähti Raahesta kohti Hämeenlinnaa 23.3.2016 kello 8.24 kuormanaan muun muassa teräsrainakeloja. 14. Ennen Matkanevan liikennepaikkaa kello 10.57 junasta"
+        }
+      ]
+    },
+    {
+      "name": "Kannus",
+      "surfaces": [
+        "Kannuksesta",
+        "Kannus",
+        "Kannukseen",
+        "Kannuksessa"
+      ],
+      "category": "station",
+      "relation": "route_point",
+      "relation_detail": "scheduled stop of IC50 and track change point of train 55002",
+      "confidence": 1.0,
+      "mentions": [
+        {
+          "surface": "Kannuksesta",
+          "char_start": 579,
+          "char_end": 590,
+          "heading": "1.2 Tapahtumien kulku",
+          "page": 5,
+          "evidence": "esta SSAB:n terästehtaalta kohti Hämeenlinnaa kello 8.24. Junassa oli kuormana muun muassa teräsrainakeloja. Juna kulki Kannuksesta lähtien poikkeuksellisesti vasenta eli itäistä raidetta pitkin. Ennen Matkanevan liikennepaikkaa kello 10.57 junasta pu"
+        },
+        {
+          "surface": "Kannus",
+          "char_start": 13563,
+          "char_end": 13569,
+          "heading": "2.10.1 Kulunrekisteröintilaitteet",
+          "page": 19,
+          "evidence": "[km/h] = 81. 10.27.54, Sn [km/h] = 85. 10.27.54, Matka [km] = 126,046. 10.35.51, Paikka, Tapahtuma (vaihteen asento) = Kannus, Baliisille 60087 (sivulle o), km 591+775. 10.35.51, Nopeus [km/h] = 71. 10.35.51, Sn [km/h] = 80. 10.35.51, Matka [km]"
+        },
+        {
+          "surface": "Kannus",
+          "char_start": 13749,
+          "char_end": 13755,
+          "heading": "2.10.1 Kulunrekisteröintilaitteet",
+          "page": 19,
+          "evidence": "[km/h] = 71. 10.35.51, Sn [km/h] = 80. 10.35.51, Matka [km] = 137,212. 10.35.58, Paikka, Tapahtuma (vaihteen asento) = Kannus, Baliisille 60887 (sivulle v), km 591+610. 10.35.58, Nopeus [km/h] = 71. 10.35.58, Sn [km/h] = 80. 10.35.58, Matka [km"
+        },
+        {
+          "surface": "Kannus",
+          "char_start": 13936,
+          "char_end": 13942,
+          "heading": "2.10.1 Kulunrekisteröintilaitteet",
+          "page": 19,
+          "evidence": "[km/h] = 71. 10.35.58, Sn [km/h] = 80. 10.35.58, Matka [km] = 137,350. 10.36.41, Paikka, Tapahtuma (vaihteen asento) = Kannus, Vaihde V617 (sivulle), km 590+730. 10.36.41, Nopeus [km/h] = 71. 10.36.41, Sn [km/h] = 80. 10.36.41, Matka [km] = 138,"
+        },
+        {
+          "surface": "Kannus",
+          "char_start": 14310,
+          "char_end": 14316,
+          "heading": "2.10.1 Kulunrekisteröintilaitteet",
+          "page": 20,
+          "evidence": "ola-Matkaneva 20 km/h), pituus 20 m, kokonaispaino 86 t ja jarrupaino 102 t. Jarrupainoprosentti oli 119. 10.36.51, 1 = Kannus, Vaihde V615 (sivulle), km 590+498. 10.36.51, 2 = 70. 10.36.51, 3 = 80. 10.36.51, 4 = 138,384. 10.45.38, 1 = Riippa, Va"
+        },
+        {
+          "surface": "Kannukseen",
+          "char_start": 18049,
+          "char_end": 18059,
+          "heading": "2.10.1 Kulunrekisteröintilaitteet",
+          "page": 21,
+          "evidence": "na lähti Ylivieskasta. 10.56.04, Nopeus [km/h] = 1. 10.56.04, Matka [km] = 342,790. 11.20:33, Tapahtuma = Juna saapui Kannukseen. 11.20:33, Nopeus [km/h] = 0. 11.20:33, Matka [km] = 381,705. 11.31.11, Tapahtuma = Juna lähti Kannuksesta. 11.31.11, N"
+        },
+        {
+          "surface": "Kannuksesta",
+          "char_start": 18155,
+          "char_end": 18166,
+          "heading": "2.10.1 Kulunrekisteröintilaitteet",
+          "page": 21,
+          "evidence": "= Juna saapui Kannukseen. 11.20:33, Nopeus [km/h] = 0. 11.20:33, Matka [km] = 381,705. 11.31.11, Tapahtuma = Juna lähti Kannuksesta. 11.31.11, Nopeus [km/h] = 1. 11.31.11, Matka [km] = 381,705. 11.44.55, Tapahtuma = Juna ohitti kelan putoamiskohtaa ed"
+        },
+        {
+          "surface": "Kannuksessa",
+          "char_start": 23386,
+          "char_end": 23397,
+          "heading": "2.10.5 Muut tallenteet",
+          "page": 22,
+          "evidence": "aunuille tehdyt vaihtotyöt ja junan lähtö 23.3.2016 Raahesta. Juna kulki kahden pyöräpainoilmaisinmittauspisteen kautta Kannuksessa ja Mattilassa. Mittaustulokset olivat Kannuksen mittauspisteessä sallituissa rajoissa lukuun ottamatta junan ensimmäise"
+        }
+      ]
+    },
+    {
+      "name": "Kokkola",
+      "surfaces": [
+        "Kokkolasta",
+        "Kokkolan",
+        "Kokkola",
+        "Kokkolaan",
+        "Kokkolassa"
+      ],
+      "category": "station",
+      "relation": "route_point",
+      "relation_detail": "departure station of train 11375 and stop of IC50",
+      "confidence": 1.0,
+      "mentions": [
+        {
+          "surface": "Kokkolasta",
+          "char_start": 1187,
+          "char_end": 1197,
+          "heading": "1.2 Tapahtumien kulku",
+          "page": 5,
+          "evidence": "idetta pitkin. IC50-junan henkilökunta ei havainnut kiskoille pudonnutta rainakelaa. Sr1-sähköveturi lähti junana 11375 Kokkolasta kohti Ylivieskaa kello 11.43. Veturinkuljettaja oli jo ennen lähtöä huomannut Kokkolan taukohuoneen ikkunasta katselles"
+        },
+        {
+          "surface": "Kokkolan",
+          "char_start": 1276,
+          "char_end": 1284,
+          "heading": "1.2 Tapahtumien kulku",
+          "page": 5,
+          "evidence": "sähköveturi lähti junana 11375 Kokkolasta kohti Ylivieskaa kello 11.43. Veturinkuljettaja oli jo ennen lähtöä huomannut Kokkolan taukohuoneen ikkunasta katsellessaan, että ohikulkevan tavarajunan kyydissä olevia keloja oli kallistuneena. Hän ei kui"
+        },
+        {
+          "surface": "Kokkolasta",
+          "char_start": 2119,
+          "char_end": 2129,
+          "heading": "1.2 Tapahtumien kulku",
+          "page": 6,
+          "evidence": "rmäyksestä liikenteenohjaajalle, joka ilmoitti asiasta edelleen hätäkeskukseen. Junan 11375 sijaan samalla aikataululla Kokkolasta piti lähteä Raaheen VAK 1 -kuormassa ollut tavarajuna, jossa oli kuormana muun muassa klooria. Havaitun ylipainon takia"
+        },
+        {
+          "surface": "Kokkola",
+          "char_start": 5098,
+          "char_end": 5105,
+          "heading": "2.4 Ratalaitteet",
+          "page": 16,
+          "evidence": "einäjoki-Oulu oli meneillään ratahanke, jossa perusparannetaan rataa ja rakennetaan osalle matkaa kaksoisraide (välille Kokkola-Ylivieska). Ratatyöt olivat meneillään TuomiojaVihanti-välillä ja Ylivieska-Kokkola-välillä. ## 2.5 Turvalaitteet Kokk"
+        },
+        {
+          "surface": "Kokkola",
+          "char_start": 5182,
+          "char_end": 5189,
+          "heading": "2.4 Ratalaitteet",
+          "page": 16,
+          "evidence": "osalle matkaa kaksoisraide (välille Kokkola-Ylivieska). Ratatyöt olivat meneillään TuomiojaVihanti-välillä ja Ylivieska-Kokkola-välillä. ## 2.5 Turvalaitteet Kokkola-Ylivieska-Tuomiojan välisellä rataosalla on käytössä Siemensin releasetinlaittee"
+        },
+        {
+          "surface": "Kokkola",
+          "char_start": 5221,
+          "char_end": 5228,
+          "heading": "2.5 Turvalaitteet",
+          "page": 16,
+          "evidence": "kola-Ylivieska). Ratatyöt olivat meneillään TuomiojaVihanti-välillä ja Ylivieska-Kokkola-välillä. ## 2.5 Turvalaitteet Kokkola-Ylivieska-Tuomiojan välisellä rataosalla on käytössä Siemensin releasetinlaitteet. Asetinlaitteita ohjataan Mipron kauk"
+        },
+        {
+          "surface": "Kokkolan",
+          "char_start": 5372,
+          "char_end": 5380,
+          "heading": "2.5 Turvalaitteet",
+          "page": 16,
+          "evidence": "isellä rataosalla on käytössä Siemensin releasetinlaitteet. Asetinlaitteita ohjataan Mipron kauko-ohjausjärjestelmällä. Kokkolan ja Ylivieskan välisen rataosan liikenteen kauko-ohjaus hoidettiin Seinäjoelta. Ylivieska-Tuomioja-Raahe-välin rataosa k"
+        },
+        {
+          "surface": "Kokkola",
+          "char_start": 5641,
+          "char_end": 5648,
+          "heading": "2.5 Turvalaitteet",
+          "page": 16,
+          "evidence": "a. Ylivieskassa on käytössä Ericssonin asetinlaite ja sitä ohjataan erilliskäytössä omalla ohjaustaululla Ylivieskasta. Kokkola-Ylivieska rataosan raiteiden vapaanaolon valvonta on toteutettu akselinlaskentajärjestelmällä. Ylivieskan asemalla ja Y"
+        },
+        {
+          "surface": "Kokkola",
+          "char_start": 14186,
+          "char_end": 14193,
+          "heading": "2.10.1 Kulunrekisteröintilaitteet",
+          "page": 20,
+          "evidence": "Junan 11375 kulunrekisteröintilaitteen tietojen mukaan junan jarrulaji oli R, suurin sallittu nopeus 140 km/h (välillä Kokkola-Matkaneva 20 km/h), pituus 20 m, kokonaispaino 86 t ja jarrupaino 102 t. Jarrupainoprosentti oli 119. 10.36.51, 1 = Kan"
+        },
+        {
+          "surface": "Kokkolasta",
+          "char_start": 15626,
+          "char_end": 15636,
+          "heading": "2.10.1 Kulunrekisteröintilaitteet",
+          "page": 20,
+          "evidence": "375 (suistuneen veturin) kulkutiedot 23.3.2016 välillä Kokkolasuistuminen (Matkaneva). 11.43.26, Tapahtuma = Liikkeelle Kokkolasta. 11.43.26, Nopeus [km/h] = 0. 11.43.26, Matka [km] = 0. 11.48.58, Tapahtuma = Nopeusrajoitus nousi 120 km/h:iin. 11.48."
+        },
+        {
+          "surface": "Kokkolaan",
+          "char_start": 18546,
+          "char_end": 18555,
+          "heading": "2.10.1 Kulunrekisteröintilaitteet",
+          "page": 21,
+          "evidence": "en kelan, km 563+038. 11.45.01, Nopeus [km/h] = 125. 11.45.01, Matka [km] = 410,294. 11.53.08, Tapahtuma = Juna saapui Kokkolaan. 11.53.08, Nopeus [km/h] = 0. 11.53.08, Matka [km] = 421,921. 16.54.45, Tapahtuma = Juna saapui Helsinkiin. 16.54.45, N"
+        },
+        {
+          "surface": "Kokkola",
+          "char_start": 19309,
+          "char_end": 19316,
+          "heading": "2.10.3 Liikenteenohjauksen puhetallenteet",
+          "page": 21,
+          "evidence": "5. Onnettomuuteen liittyvien puhetallenteiden sisältö. 11.54.26, Kuka = 11375 vetu- rinkuljettaja. 11.54.26, Kenelle = Kokkola- Ylivieska kau- ko. 11.54.26, Asia = Veturinkuljettaja ilmoitti törmänneensä radalle kelaju- nasta pudonneeseen teräske"
+        },
+        {
+          "surface": "Kokkolassa",
+          "char_start": 19585,
+          "char_end": 19595,
+          "heading": "2.10.3 Liikenteenohjauksen puhetallenteet",
+          "page": 21,
+          "evidence": "kertoi veturin suistuneen kiskoilta ja ettei ollut loukkaantunut. Puhelun aikana veturinkuljettaja kertoi havainneensa Kokkolassa ohimenevän kelajunan, jonka kuorma oli jotenkin huonosti.. 11.59.25, Kuka = Kokkola- Ylivieska kau- ko. 11.59.25, Kenel"
+        },
+        {
+          "surface": "Kokkola",
+          "char_start": 19672,
+          "char_end": 19679,
+          "heading": "2.10.3 Liikenteenohjauksen puhetallenteet",
+          "page": 21,
+          "evidence": "inkuljettaja kertoi havainneensa Kokkolassa ohimenevän kelajunan, jonka kuorma oli jotenkin huonosti.. 11.59.25, Kuka = Kokkola- Ylivieska kau- ko. 11.59.25, Kenelle = 11375 vetu- rinkuljettaja. 11.59.25, Asia = Liikenteenohjaaja tiedusteli tarke"
+        },
+        {
+          "surface": "Kokkola",
+          "char_start": 20040,
+          "char_end": 20047,
+          "heading": "2.10.3 Liikenteenohjauksen puhetallenteet",
+          "page": 22,
+          "evidence": "ja että pai- kan mahtuu varoen ohittamaan. Liikenteenohjaaja ker- toi, että raivausporukka on tilattu. 12.03.13, Ruha-Kokkola kauko = Kokkola- Ylivieska kau- ko. 12.03.13, 55002 vetu- rinkuljettaja = 11375 vetu- rinkuljettaja. 12.03.13, Liikente"
+        },
+        {
+          "surface": "Kokkola",
+          "char_start": 20056,
+          "char_end": 20063,
+          "heading": "2.10.3 Liikenteenohjauksen puhetallenteet",
+          "page": 22,
+          "evidence": "n mahtuu varoen ohittamaan. Liikenteenohjaaja ker- toi, että raivausporukka on tilattu. 12.03.13, Ruha-Kokkola kauko = Kokkola- Ylivieska kau- ko. 12.03.13, 55002 vetu- rinkuljettaja = 11375 vetu- rinkuljettaja. 12.03.13, Liikenteenohjaaja otti y"
+        },
+        {
+          "surface": "Kokkola",
+          "char_start": 20744,
+          "char_end": 20751,
+          "heading": "2.10.3 Liikenteenohjauksen puhetallenteet",
+          "page": 22,
+          "evidence": "uljettaja pyysi liikenteenohjaaja pysäyttämään kelaju- nan, ettei kyydistä pääsisi enempää tippumaan.. 12.20.21, Ruha-Kokkola kauko = 55002 vetu- rinkuljettaja. 12.20.21, 55002 vetu- rinkuljettaja = Ruha-Kokkola kauko. 12.20.21, Liikenteenohjaaj"
+        },
+        {
+          "surface": "Kokkola",
+          "char_start": 20830,
+          "char_end": 20837,
+          "heading": "2.10.3 Liikenteenohjauksen puhetallenteet",
+          "page": 22,
+          "evidence": "nempää tippumaan.. 12.20.21, Ruha-Kokkola kauko = 55002 vetu- rinkuljettaja. 12.20.21, 55002 vetu- rinkuljettaja = Ruha-Kokkola kauko. 12.20.21, Liikenteenohjaaja otti yhteyttä junan 55002 veturinkul- jettajaan. Hän ohjeisti veturinkuljettajaa aja"
+        },
+        {
+          "surface": "Kokkola",
+          "char_start": 21535,
+          "char_end": 21542,
+          "heading": "2.10.3 Liikenteenohjauksen puhetallenteet",
+          "page": 22,
+          "evidence": "vaunut pitää luultavasti jättää Härmään. Liikenteenohjaaja kertoi pyytävänsä apua junan tarkastukseen.. 12.31.15, Ruha-Kokkola kauko = Ruha-Kokkola kauko. 12.31.15, 55002 vetu- rinkuljettaja = IC50 veturin- kuljettaja. 12.31.15, Liikenteenohjaaja"
+        },
+        {
+          "surface": "Kokkola",
+          "char_start": 21556,
+          "char_end": 21563,
+          "heading": "2.10.3 Liikenteenohjauksen puhetallenteet",
+          "page": 22,
+          "evidence": "asti jättää Härmään. Liikenteenohjaaja kertoi pyytävänsä apua junan tarkastukseen.. 12.31.15, Ruha-Kokkola kauko = Ruha-Kokkola kauko. 12.31.15, 55002 vetu- rinkuljettaja = IC50 veturin- kuljettaja. 12.31.15, Liikenteenohjaaja otti yhteyttä junan"
+        },
+        {
+          "surface": "Kokkola",
+          "char_start": 22221,
+          "char_end": 22228,
+          "heading": "2.10.3 Liikenteenohjauksen puhetallenteet",
+          "page": 22,
+          "evidence": "llaa. Veturinkuljettaja ei ollut havainnut mitään poikkeavaa ja arveli sen johtuvan teräskelan väristä.. 12.43.51, Ruha-Kokkola kauko = Ruha-Kokkola kauko. 12.43.51, 55002 vetu- rinkuljettaja = 55002 vetu- rinkuljettaja. 12.43.51, Liikenteenohjaaj"
+        },
+        {
+          "surface": "Kokkola",
+          "char_start": 22242,
+          "char_end": 22249,
+          "heading": "2.10.3 Liikenteenohjauksen puhetallenteet",
+          "page": 22,
+          "evidence": "ja ei ollut havainnut mitään poikkeavaa ja arveli sen johtuvan teräskelan väristä.. 12.43.51, Ruha-Kokkola kauko = Ruha-Kokkola kauko. 12.43.51, 55002 vetu- rinkuljettaja = 55002 vetu- rinkuljettaja. 12.43.51, Liikenteenohjaaja otti yhteyttä junan"
+        },
+        {
+          "surface": "Kokkolasta",
+          "char_start": 22656,
+          "char_end": 22666,
+          "heading": "2.10.3 Liikenteenohjauksen puhetallenteet",
+          "page": 22,
+          "evidence": "nevalla törmän- nyt kiskoilla olleeseen teräskelaan 120 km/h ja suistu- nut kiskoilta. = Liikenteenohjaaja kertoi, että Kokkolasta tulee henki- löitä tarkastamaan junan kuorman. Liikenteenohjaaja tiedusteli myös, että kumpaa puolta juna ohitti Matka-"
+        },
+        {
+          "surface": "Kokkolan",
+          "char_start": 24026,
+          "char_end": 24034,
+          "heading": "2.12.2 Liikenneviraston rataan liittyvät ohjeet",
+          "page": 26,
+          "evidence": "n mukaan suurin sallittu akselipaino SSAB:n Raahen tehtaan ja Tuomiojan liikennepaikan välillä on 225 kN ja sen jälkeen Kokkolan suuntaan 250 kN. Vastaavasti suurin sallittu nopeus junan painosta riippumatta välillä SSAB tehdas-Raahe on 35 km/h ja"
+        },
+        {
+          "surface": "Kokkolassa",
+          "char_start": 45334,
+          "char_end": 45344,
+          "heading": "3.1.5 Rainakelan putoaminen ja veturin törmäys",
+          "page": 38,
+          "evidence": "ei antanut viitteitä tapahtuneesta onnettomuudesta. Kelaan törmänneen veturin kuljettaja oli hieman aiemmin olleessaan Kokkolassa havainnut vinossa olleet kelaniput ohi menneessä junassa, mutta ei ilmoittanut poikkeamasta. VR:n veturinkuljettajan kä"
+        },
+        {
+          "surface": "Kokkolan",
+          "char_start": 46184,
+          "char_end": 46192,
+          "heading": "3.3 Pelastustoimien analysointi",
+          "page": 40,
+          "evidence": "aideliikenteen onnettomuuksiin laatimalla ohjeita pelastustoimintaa varten sekä järjestämällä tarvittavia harjoituksia. Kokkolan ja Ykspihlajan ratapihojen ulkoisen pelastussuunnitelman vaatima suuronnettomuusharjoitus järjestetään kolmen vuoden vä"
+        },
+        {
+          "surface": "Kokkolasta",
+          "char_start": 48965,
+          "char_end": 48975,
+          "heading": "4.1 Toteamukset",
+          "page": 41,
+          "evidence": "aidetta pitkin kello 11.45. Kuljettaja ei havainnut viereisellä raiteella ollutta rainakelaa. 17. Sr1-sähköveturi lähti Kokkolasta kohti Ylivieskaa kello 11.43. Veturinkuljettaja oli huomannut Kokkolan taukohuoneen ikkunasta katsellessaan, että ohi k"
+        },
+        {
+          "surface": "Kokkolan",
+          "char_start": 49038,
+          "char_end": 49046,
+          "heading": "4.1 Toteamukset",
+          "page": 41,
+          "evidence": "ollutta rainakelaa. 17. Sr1-sähköveturi lähti Kokkolasta kohti Ylivieskaa kello 11.43. Veturinkuljettaja oli huomannut Kokkolan taukohuoneen ikkunasta katsellessaan, että ohi kulkevan tavarajunan kyydissä olevia keloja oli kallistuneena. Hän ei ku"
+        },
+        {
+          "surface": "Kokkolasta",
+          "char_start": 49232,
+          "char_end": 49242,
+          "heading": "4.1 Toteamukset",
+          "page": 41,
+          "evidence": "an kyydissä olevia keloja oli kallistuneena. Hän ei kuitenkaan kiinnittänyt asiaan enempää huomiota. 18. Veturin sijaan Kokkolasta piti lähteä Raaheen VAK-kuormassa ollut tavarajuna, jossa oli muun muassa klooria, mutta se jäi havaitun ylipainon taki"
+        }
+      ]
+    },
+    {
+      "name": "Ylivieska",
+      "surfaces": [
+        "Ylivieskaa",
+        "Ylivieskaan",
+        "Ylivieskasta",
+        "Ylivieska",
+        "Ylivieskan",
+        "Ylivieskassa"
+      ],
+      "category": "station",
+      "relation": "route_point",
+      "relation_detail": "destination of train 11375 and stop of trains 55002 and IC50",
+      "confidence": 1.0,
+      "mentions": [
+        {
+          "surface": "Ylivieska",
+          "char_start": 101,
+          "char_end": 110,
+          "heading": "1.1 Tapahtuma -aika ja -paikka",
+          "page": 5,
+          "evidence": "## 1.1 Tapahtuma -aika ja -paikka Onnettomuus tapahtui keskiviikkona 23.3.2016 kello 11.53 Seinäjoki-Ylivieska-välisellä rataosalla Matkanevan liikennepaikan läheisyydessä. Junana kulkeva Sr1-sähköveturi törmäsi raiteella olleesee"
+        },
+        {
+          "surface": "Ylivieska",
+          "char_start": 330,
+          "char_end": 339,
+          "heading": "1.1 Tapahtuma -aika ja -paikka",
+          "page": 5,
+          "evidence": "i raiteella olleeseen toisesta junasta pudonneeseen teräsrainakelaan ja suistui. Kuva 1. Onnettomuus tapahtui Seinäjoki-Ylivieska-rataosalla Matkanevan liikennepaikan läheisyydessä. (Kuva: OTKES) ## 1.2 Tapahtumien kulku Tavarajuna 55002 lähti Raah"
+        },
+        {
+          "surface": "Ylivieskaa",
+          "char_start": 1204,
+          "char_end": 1214,
+          "heading": "1.2 Tapahtumien kulku",
+          "page": 5,
+          "evidence": "50-junan henkilökunta ei havainnut kiskoille pudonnutta rainakelaa. Sr1-sähköveturi lähti junana 11375 Kokkolasta kohti Ylivieskaa kello 11.43. Veturinkuljettaja oli jo ennen lähtöä huomannut Kokkolan taukohuoneen ikkunasta katsellessaan, että ohikul"
+        },
+        {
+          "surface": "Ylivieska",
+          "char_start": 5106,
+          "char_end": 5115,
+          "heading": "2.4 Ratalaitteet",
+          "page": 16,
+          "evidence": "-Oulu oli meneillään ratahanke, jossa perusparannetaan rataa ja rakennetaan osalle matkaa kaksoisraide (välille Kokkola-Ylivieska). Ratatyöt olivat meneillään TuomiojaVihanti-välillä ja Ylivieska-Kokkola-välillä. ## 2.5 Turvalaitteet Kokkola-Ylivie"
+        },
+        {
+          "surface": "Ylivieska",
+          "char_start": 5172,
+          "char_end": 5181,
+          "heading": "2.4 Ratalaitteet",
+          "page": 16,
+          "evidence": "kennetaan osalle matkaa kaksoisraide (välille Kokkola-Ylivieska). Ratatyöt olivat meneillään TuomiojaVihanti-välillä ja Ylivieska-Kokkola-välillä. ## 2.5 Turvalaitteet Kokkola-Ylivieska-Tuomiojan välisellä rataosalla on käytössä Siemensin releaseti"
+        },
+        {
+          "surface": "Ylivieska",
+          "char_start": 5229,
+          "char_end": 5238,
+          "heading": "2.5 Turvalaitteet",
+          "page": 16,
+          "evidence": "vieska). Ratatyöt olivat meneillään TuomiojaVihanti-välillä ja Ylivieska-Kokkola-välillä. ## 2.5 Turvalaitteet Kokkola-Ylivieska-Tuomiojan välisellä rataosalla on käytössä Siemensin releasetinlaitteet. Asetinlaitteita ohjataan Mipron kauko-ohjausjä"
+        },
+        {
+          "surface": "Ylivieskan",
+          "char_start": 5384,
+          "char_end": 5394,
+          "heading": "2.5 Turvalaitteet",
+          "page": 16,
+          "evidence": "salla on käytössä Siemensin releasetinlaitteet. Asetinlaitteita ohjataan Mipron kauko-ohjausjärjestelmällä. Kokkolan ja Ylivieskan välisen rataosan liikenteen kauko-ohjaus hoidettiin Seinäjoelta. Ylivieska-Tuomioja-Raahe-välin rataosa kauko-ohjattiin"
+        },
+        {
+          "surface": "Ylivieska",
+          "char_start": 5460,
+          "char_end": 5469,
+          "heading": "2.5 Turvalaitteet",
+          "page": 16,
+          "evidence": "ron kauko-ohjausjärjestelmällä. Kokkolan ja Ylivieskan välisen rataosan liikenteen kauko-ohjaus hoidettiin Seinäjoelta. Ylivieska-Tuomioja-Raahe-välin rataosa kauko-ohjattiin Oulusta. Ylivieskassa on käytössä Ericssonin asetinlaite ja sitä ohjataan"
+        },
+        {
+          "surface": "Ylivieskassa",
+          "char_start": 5524,
+          "char_end": 5536,
+          "heading": "2.5 Turvalaitteet",
+          "page": 16,
+          "evidence": "ataosan liikenteen kauko-ohjaus hoidettiin Seinäjoelta. Ylivieska-Tuomioja-Raahe-välin rataosa kauko-ohjattiin Oulusta. Ylivieskassa on käytössä Ericssonin asetinlaite ja sitä ohjataan erilliskäytössä omalla ohjaustaululla Ylivieskasta. Kokkola-Ylivies"
+        },
+        {
+          "surface": "Ylivieskasta",
+          "char_start": 5627,
+          "char_end": 5639,
+          "heading": "2.5 Turvalaitteet",
+          "page": 16,
+          "evidence": "jattiin Oulusta. Ylivieskassa on käytössä Ericssonin asetinlaite ja sitä ohjataan erilliskäytössä omalla ohjaustaululla Ylivieskasta. Kokkola-Ylivieska rataosan raiteiden vapaanaolon valvonta on toteutettu akselinlaskentajärjestelmällä. Ylivieskan asem"
+        },
+        {
+          "surface": "Ylivieska",
+          "char_start": 5649,
+          "char_end": 5658,
+          "heading": "2.5 Turvalaitteet",
+          "page": 16,
+          "evidence": "eskassa on käytössä Ericssonin asetinlaite ja sitä ohjataan erilliskäytössä omalla ohjaustaululla Ylivieskasta. Kokkola-Ylivieska rataosan raiteiden vapaanaolon valvonta on toteutettu akselinlaskentajärjestelmällä. Ylivieskan asemalla ja Ylivieska-T"
+        },
+        {
+          "surface": "Ylivieskan",
+          "char_start": 5744,
+          "char_end": 5754,
+          "heading": "2.5 Turvalaitteet",
+          "page": 16,
+          "evidence": "la Ylivieskasta. Kokkola-Ylivieska rataosan raiteiden vapaanaolon valvonta on toteutettu akselinlaskentajärjestelmällä. Ylivieskan asemalla ja Ylivieska-Tuomioja välillä, sekä Tuomiojan asemalla vapaanaolon valvonta hoidetaan eristetyillä raidevirtap"
+        },
+        {
+          "surface": "Ylivieska",
+          "char_start": 5767,
+          "char_end": 5776,
+          "heading": "2.5 Turvalaitteet",
+          "page": 16,
+          "evidence": "a-Ylivieska rataosan raiteiden vapaanaolon valvonta on toteutettu akselinlaskentajärjestelmällä. Ylivieskan asemalla ja Ylivieska-Tuomioja välillä, sekä Tuomiojan asemalla vapaanaolon valvonta hoidetaan eristetyillä raidevirtapiireillä. Tuomiojan ja"
+        },
+        {
+          "surface": "Ylivieskasta",
+          "char_start": 6144,
+          "char_end": 6156,
+          "heading": "2.5 Turvalaitteet",
+          "page": 16,
+          "evidence": "t, osuuksien varautumiset ja vikatiedot lokitietoihin. Lokitiedot ovat olleet tutkijoiden käytössä. Muutostöiden vuoksi Ylivieskasta ei saatu lokitietoja. Väli Raahe-Tuomioja-Seinäjoki on kauko-ohjattu ja sillä on junakulunvalvontajärjestelmä (JKV). Vä"
+        },
+        {
+          "surface": "Ylivieska",
+          "char_start": 6286,
+          "char_end": 6295,
+          "heading": "2.5 Turvalaitteet",
+          "page": 16,
+          "evidence": "lokitietoja. Väli Raahe-Tuomioja-Seinäjoki on kauko-ohjattu ja sillä on junakulunvalvontajärjestelmä (JKV). Väliä Raahe-Ylivieska ohjataan Oulun liikenteenohjauskeskuksesta ja väliä YlivieskaKokkola Seinäjoen liikenteenohjauskeskuksesta. Osa matkast"
+        },
+        {
+          "surface": "Ylivieska",
+          "char_start": 6430,
+          "char_end": 6439,
+          "heading": "2.5 Turvalaitteet",
+          "page": 16,
+          "evidence": "liikenteenohjauskeskuksesta ja väliä YlivieskaKokkola Seinäjoen liikenteenohjauskeskuksesta. Osa matkasta, muun muassa Ylivieska oli muutostyön alla. ## 2.10.1 Kulunrekisteröintilaitteet Junan 55002 kulunrekisteröintilaitteen tiedot saatiin taltee"
+        },
+        {
+          "surface": "Ylivieskaan",
+          "char_start": 6615,
+          "char_end": 6626,
+          "heading": "2.10.1 Kulunrekisteröintilaitteet",
+          "page": 18,
+          "evidence": "eet Junan 55002 kulunrekisteröintilaitteen tiedot saatiin talteen sellaisessa muodossa, että alkumatka SSAB:n tehtaalta Ylivieskaan oli tallentunut \"pitkän ajan\"-tallennusmuotoon, jolloin tiedot ovat tallentuneena kahden sekunnin välein, eikä tiedoiss"
+        },
+        {
+          "surface": "Ylivieskasta",
+          "char_start": 6780,
+          "char_end": 6792,
+          "heading": "2.10.1 Kulunrekisteröintilaitteet",
+          "page": 18,
+          "evidence": "lennusmuotoon, jolloin tiedot ovat tallentuneena kahden sekunnin välein, eikä tiedoissa näy esimerkiksi baliisitietoja. Ylivieskasta eteenpäin tiedot olivat \"lyhytaikainen muisti\"-muodossa, jossa tiedot tallentuvat puolen sekunnin välein ja myös baliis"
+        },
+        {
+          "surface": "Ylivieskan",
+          "char_start": 6929,
+          "char_end": 6939,
+          "heading": "2.10.1 Kulunrekisteröintilaitteet",
+          "page": 18,
+          "evidence": "olivat \"lyhytaikainen muisti\"-muodossa, jossa tiedot tallentuvat puolen sekunnin välein ja myös baliisitiedot näkyvät. Ylivieskan nopeusrajoituksista ei ollut baliisitietoa. Kulunrekisteröintilaitteen tietojen mukaan junan jarrulaji oli G, suurin sa"
+        },
+        {
+          "surface": "Ylivieska",
+          "char_start": 7546,
+          "char_end": 7555,
+          "heading": "2.10.1 Kulunrekisteröintilaitteet",
+          "page": 19,
+          "evidence": "aan potilaan tilaa. Taulukko 2. Tavarajunan 55002 kulkutiedot 23.3.2016 välillä SSAB:n tehdas Raahe-Härmä. Välin Raahe-Ylivieska kelloajat on saatu Mipron tallenteista saatujen varautumis- ja vapautumistietojen perusteella. Välillä Ylivieska-Härmä"
+        },
+        {
+          "surface": "Ylivieska",
+          "char_start": 7659,
+          "char_end": 7668,
+          "heading": "2.10.1 Kulunrekisteröintilaitteet",
+          "page": 19,
+          "evidence": "Raahe-Ylivieska kelloajat on saatu Mipron tallenteista saatujen varautumis- ja vapautumistietojen perusteella. Välillä Ylivieska-Härmä aikatiedot on saatu kulunrekisteröintilaitteen baliisitiedoista. 8.07.07, Paikka, Tapahtuma (vaihteen asento) = S"
+        },
+        {
+          "surface": "Ylivieska",
+          "char_start": 10714,
+          "char_end": 10723,
+          "heading": "2.10.1 Kulunrekisteröintilaitteet",
+          "page": 19,
+          "evidence": "peus [km/h] = 81. 9.41.36, Sn [km/h] = 85. 9.41.36, Matka [km] = 87,398. 9.48.10, Paikka, Tapahtuma (vaihteen asento) = Ylivieska, Nopeusrajoitukselle 8 50 km/h, km 632+975 (EKE:ssä Tn 50 ja Sn 85). 9.48.10, Nopeus [km/h] = 86. 9.48.10, Sn [km/h] ="
+        },
+        {
+          "surface": "Ylivieska",
+          "char_start": 10926,
+          "char_end": 10935,
+          "heading": "2.10.1 Kulunrekisteröintilaitteet",
+          "page": 19,
+          "evidence": "us [km/h] = 86. 9.48.10, Sn [km/h] = 50. 9.48.10, Matka [km] = 96,256. 9.48.39, Paikka, Tapahtuma (vaihteen asento) = Ylivieska, Junan perä nopeusrajoituksella 50 km/h (EKE:ssä Tn 50 ja Sn 85). 9.48.39, Nopeus [km/h] = 63. 9.48.39, Sn [km/h] = 50."
+        },
+        {
+          "surface": "Ylivieska",
+          "char_start": 11133,
+          "char_end": 11142,
+          "heading": "2.10.1 Kulunrekisteröintilaitteet",
+          "page": 19,
+          "evidence": "peus [km/h] = 63. 9.48.39, Sn [km/h] = 50. 9.48.39, Matka [km] = 96,695. 9.50.29, Paikka, Tapahtuma (vaihteen asento) = Ylivieska, Nopeusrajoitukselle 30 km/h, km 631+106 (EKE:ssä Tn 35 ja Sn 35). 9.50.29, Nopeus [km/h] = 29. 9.50.29, Sn [km/h] = 30"
+        },
+        {
+          "surface": "Ylivieska",
+          "char_start": 11343,
+          "char_end": 11352,
+          "heading": "2.10.1 Kulunrekisteröintilaitteet",
+          "page": 19,
+          "evidence": "us [km/h] = 29. 9.50.29, Sn [km/h] = 30. 9.50.29, Matka [km] = 98,125. 9.51.42, Paikka, Tapahtuma (vaihteen asento) = Ylivieska, Junan perä nopeusrajoituksella 30 km/h (EKE:ssä Tn 0 ja Sn 35). 9.51.42, Nopeus [km/h] = 29. 9.51.42, Sn [km/h] = 30."
+        },
+        {
+          "surface": "Ylivieska",
+          "char_start": 11549,
+          "char_end": 11558,
+          "heading": "2.10.1 Kulunrekisteröintilaitteet",
+          "page": 19,
+          "evidence": "peus [km/h] = 29. 9.51.42, Sn [km/h] = 30. 9.51.42, Matka [km] = 98,738. 9.52.00, Paikka, Tapahtuma (vaihteen asento) = Ylivieska, Nopeusrajoitus 30 km/h päättyy, km 630+346 (EKE:ssä Tn 0 ja Sn 35). 9.52.00, Nopeus [km/h] = 30. 9.52.00, Sn [km/h] ="
+        },
+        {
+          "surface": "Ylivieska",
+          "char_start": 11759,
+          "char_end": 11768,
+          "heading": "2.10.1 Kulunrekisteröintilaitteet",
+          "page": 19,
+          "evidence": "peus [km/h] = 30. 9.52.00, Sn [km/h] = 30. 9.52.00, Matka [km] = 98,880. 9.53.00, Paikka, Tapahtuma (vaihteen asento) = Ylivieska, Nopeusrajoitus 50 km/h päättyy, km629+826. 9.53.00, Nopeus [km/h] = 21. 9.53.00, Sn [km/h] = 25. 9.53.00, Matka [km]"
+        },
+        {
+          "surface": "Ylivieskaan",
+          "char_start": 11960,
+          "char_end": 11971,
+          "heading": "2.10.1 Kulunrekisteröintilaitteet",
+          "page": 19,
+          "evidence": "21. 9.53.00, Sn [km/h] = 25. 9.53.00, Matka [km] = 99,352. 9.54.33, Paikka, Tapahtuma (vaihteen asento) = Juna pysähtyi Ylivieskaan, km 629+591. 9.54.33, Nopeus [km/h] = 0. 9.54.33, Sn [km/h] = 0. 9.54.33, Matka [km] = 99,587. 9.58.33, Paikka, Tapahtu"
+        },
+        {
+          "surface": "Ylivieskasta",
+          "char_start": 12125,
+          "char_end": 12137,
+          "heading": "2.10.1 Kulunrekisteröintilaitteet",
+          "page": 19,
+          "evidence": "h] = 0. 9.54.33, Sn [km/h] = 0. 9.54.33, Matka [km] = 99,587. 9.58.33, Paikka, Tapahtuma (vaihteen asento) = Liikkeelle Ylivieskasta. 9.58.33, Nopeus [km/h] = 1. 9.58.33, Sn [km/h] = 10. 9.58.33, Matka [km] = 99,587. 9.59.42, Paikka, Tapahtuma (vaihtee"
+        },
+        {
+          "surface": "Ylivieska",
+          "char_start": 12269,
+          "char_end": 12278,
+          "heading": "2.10.1 Kulunrekisteröintilaitteet",
+          "page": 19,
+          "evidence": "opeus [km/h] = 1. 9.58.33, Sn [km/h] = 10. 9.58.33, Matka [km] = 99,587. 9.59.42, Paikka, Tapahtuma (vaihteen asento) = Ylivieska, Ensimmäinen baliisi 37598, km 929+468. 9.59.42, Nopeus [km/h] = 13. 9.59.42, Sn [km/h] = 70. 9.59.42, Matka [km] = 9"
+        },
+        {
+          "surface": "Ylivieskaan",
+          "char_start": 17831,
+          "char_end": 17842,
+          "heading": "2.10.1 Kulunrekisteröintilaitteet",
+          "page": 21,
+          "evidence": "tuma = Juna lähti Oulusta. 9.35.13, Nopeus [km/h] = 1. 9.35.13, Matka [km] = 219,802. 10.51.35, Tapahtuma = Juna saapui Ylivieskaan. 10.51.35, Nopeus [km/h] = 0. 10.51.35, Matka [km] = 342,790. 10.56.04, Tapahtuma = Juna lähti Ylivieskasta. 10.56.04"
+        },
+        {
+          "surface": "Ylivieskasta",
+          "char_start": 17940,
+          "char_end": 17952,
+          "heading": "2.10.1 Kulunrekisteröintilaitteet",
+          "page": 21,
+          "evidence": "una saapui Ylivieskaan. 10.51.35, Nopeus [km/h] = 0. 10.51.35, Matka [km] = 342,790. 10.56.04, Tapahtuma = Juna lähti Ylivieskasta. 10.56.04, Nopeus [km/h] = 1. 10.56.04, Matka [km] = 342,790. 11.20:33, Tapahtuma = Juna saapui Kannukseen. 11.20:33, N"
+        },
+        {
+          "surface": "Ylivieska",
+          "char_start": 19318,
+          "char_end": 19327,
+          "heading": "2.10.3 Liikenteenohjauksen puhetallenteet",
+          "page": 21,
+          "evidence": "tomuuteen liittyvien puhetallenteiden sisältö. 11.54.26, Kuka = 11375 vetu- rinkuljettaja. 11.54.26, Kenelle = Kokkola- Ylivieska kau- ko. 11.54.26, Asia = Veturinkuljettaja ilmoitti törmänneensä radalle kelaju- nasta pudonneeseen teräskelaan Matkan"
+        },
+        {
+          "surface": "Ylivieska",
+          "char_start": 19681,
+          "char_end": 19690,
+          "heading": "2.10.3 Liikenteenohjauksen puhetallenteet",
+          "page": 21,
+          "evidence": "aja kertoi havainneensa Kokkolassa ohimenevän kelajunan, jonka kuorma oli jotenkin huonosti.. 11.59.25, Kuka = Kokkola- Ylivieska kau- ko. 11.59.25, Kenelle = 11375 vetu- rinkuljettaja. 11.59.25, Asia = Liikenteenohjaaja tiedusteli tarkempaa sijain"
+        },
+        {
+          "surface": "Ylivieska",
+          "char_start": 20065,
+          "char_end": 20074,
+          "heading": "2.10.3 Liikenteenohjauksen puhetallenteet",
+          "page": 22,
+          "evidence": "varoen ohittamaan. Liikenteenohjaaja ker- toi, että raivausporukka on tilattu. 12.03.13, Ruha-Kokkola kauko = Kokkola- Ylivieska kau- ko. 12.03.13, 55002 vetu- rinkuljettaja = 11375 vetu- rinkuljettaja. 12.03.13, Liikenteenohjaaja otti yhteyttä jun"
+        },
+        {
+          "surface": "Ylivieskaa",
+          "char_start": 48982,
+          "char_end": 48992,
+          "heading": "4.1 Toteamukset",
+          "page": 41,
+          "evidence": "llo 11.45. Kuljettaja ei havainnut viereisellä raiteella ollutta rainakelaa. 17. Sr1-sähköveturi lähti Kokkolasta kohti Ylivieskaa kello 11.43. Veturinkuljettaja oli huomannut Kokkolan taukohuoneen ikkunasta katsellessaan, että ohi kulkevan tavarajun"
+        }
+      ]
+    },
+    {
+      "name": "Härmä",
+      "surfaces": [
+        "Härmän liikennepaikalle",
+        "Härmän asemalla",
+        "Härmään",
+        "Härmässä",
+        "Härmä"
+      ],
+      "category": "small station",
+      "relation": "route_point",
+      "relation_detail": "stopping location of freight train 55002",
+      "confidence": 1.0,
+      "mentions": [
+        {
+          "surface": "Härmän liikennepaikalle",
+          "char_start": 2352,
+          "char_end": 2375,
+          "heading": "1.2 Tapahtumien kulku",
+          "page": 6,
+          "evidence": "n ylipainon takia juna ei päässyt lähtemään, vaan se jäi odottamaan kuorman vajentamista. Tavarajuna 55002 pysäytettiin Härmän liikennepaikalle ja vaunut, joissa oli kallistuneita keloja, poistettiin junasta. Seuraavana päivänä neljä kallistuneista keloista siirr"
+        },
+        {
+          "surface": "Härmän asemalla",
+          "char_start": 2502,
+          "char_end": 2517,
+          "heading": "1.2 Tapahtumien kulku",
+          "page": 6,
+          "evidence": "nut, joissa oli kallistuneita keloja, poistettiin junasta. Seuraavana päivänä neljä kallistuneista keloista siirrettiin Härmän asemalla kuorma-autoihin. Muut kallistuneet niput oikaistiin, järjesteltiin uudelleen vaunuihin ja sidottiin uudelleen teräsketj"
+        },
+        {
+          "surface": "Härmä",
+          "char_start": 7527,
+          "char_end": 7532,
+          "heading": "2.10.1 Kulunrekisteröintilaitteet",
+          "page": 19,
+          "evidence": "npiteitä ja arvioimaan potilaan tilaa. Taulukko 2. Tavarajunan 55002 kulkutiedot 23.3.2016 välillä SSAB:n tehdas Raahe-Härmä. Välin Raahe-Ylivieska kelloajat on saatu Mipron tallenteista saatujen varautumis- ja vapautumistietojen perusteella. V"
+        },
+        {
+          "surface": "Härmä",
+          "char_start": 7669,
+          "char_end": 7674,
+          "heading": "2.10.1 Kulunrekisteröintilaitteet",
+          "page": 19,
+          "evidence": "vieska kelloajat on saatu Mipron tallenteista saatujen varautumis- ja vapautumistietojen perusteella. Välillä Ylivieska-Härmä aikatiedot on saatu kulunrekisteröintilaitteen baliisitiedoista. 8.07.07, Paikka, Tapahtuma (vaihteen asento) = SSAB, L"
+        },
+        {
+          "surface": "Härmään",
+          "char_start": 15416,
+          "char_end": 15423,
+          "heading": "2.10.1 Kulunrekisteröintilaitteet",
+          "page": 20,
+          "evidence": "hdetta V312 olevalle baliisille. 10.57.19, 2 = 79. 10.57.19, 3 = 85. 10.57.19, 4 = 166,030. 12.13.29, 1 = Juna pysähtyi Härmään. 12.13.29, 2 = . 12.13.29, 3 = . 12.13.29, 4 = 256,367 Taulukko 3. Tavarajunan 11375 (suistuneen veturin) kulkutiedot"
+        },
+        {
+          "surface": "Härmään",
+          "char_start": 21448,
+          "char_end": 21455,
+          "heading": "2.10.3 Liikenteenohjauksen puhetallenteet",
+          "page": 22,
+          "evidence": "neet kolmesta rainakelanipusta ja kelat ovat kallellaan. Veturinkuljettaja kertoi, että vaunut pitää luultavasti jättää Härmään. Liikenteenohjaaja kertoi pyytävänsä apua junan tarkastukseen.. 12.31.15, Ruha-Kokkola kauko = Ruha-Kokkola kauko. 12.3"
+        },
+        {
+          "surface": "Härmän liikennepaikalle",
+          "char_start": 50464,
+          "char_end": 50487,
+          "heading": "4.1 Toteamukset",
+          "page": 42,
+          "evidence": "n tilannepaikan johtaja totesi, ettei pelastus- tai ensihoitotoimille ollut tarvetta. 27. Tavarajuna 55002 pysäytettiin Härmän liikennepaikalle, jossa kallistuneita keloja kuljettaneet vaunut poistettiin junasta. 28. VR hälytti raivausryhmän, joka saapui paikalle"
+        }
+      ]
+    },
+    {
+      "name": "Rovaniemi",
+      "surfaces": [
+        "Rovaniemeltä",
+        "Rovaniemi"
+      ],
+      "category": "station",
+      "relation": "route_point",
+      "relation_detail": "origin of passenger train IC50",
+      "confidence": 1.0,
+      "mentions": [
+        {
+          "surface": "Rovaniemi",
+          "char_start": 17478,
+          "char_end": 17487,
+          "heading": "2.10.1 Kulunrekisteröintilaitteet",
+          "page": 21,
+          "evidence": "tä raidetta kuin millä vaunusta pudonnut rainakela oli. Taulukko 4. Matkustajajunan IC50 kulkutiedot 23.3.2016 välillä Rovaniemi-Helsinki. 6.40.46, Tapahtuma = Juna lähti Rovaniemeltä. 6.40.46, Nopeus [km/h] = 0. 6.40.46, Matka [km] = 0. 9.20.49, T"
+        },
+        {
+          "surface": "Rovaniemeltä",
+          "char_start": 17530,
+          "char_end": 17542,
+          "heading": "2.10.1 Kulunrekisteröintilaitteet",
+          "page": 21,
+          "evidence": "li. Taulukko 4. Matkustajajunan IC50 kulkutiedot 23.3.2016 välillä Rovaniemi-Helsinki. 6.40.46, Tapahtuma = Juna lähti Rovaniemeltä. 6.40.46, Nopeus [km/h] = 0. 6.40.46, Matka [km] = 0. 9.20.49, Tapahtuma = Juna saapui Ouluun. 9.20.49, Nopeus [km/h] ="
+        }
+      ]
+    },
+    {
+      "name": "Helsinki",
+      "surfaces": [
+        "Helsinkiin",
+        "Helsinki"
+      ],
+      "category": "station",
+      "relation": "route_point",
+      "relation_detail": "destination of passenger train IC50",
+      "confidence": 1.0,
+      "mentions": [
+        {
+          "surface": "Helsinki",
+          "char_start": 17488,
+          "char_end": 17496,
+          "heading": "2.10.1 Kulunrekisteröintilaitteet",
+          "page": 21,
+          "evidence": "a kuin millä vaunusta pudonnut rainakela oli. Taulukko 4. Matkustajajunan IC50 kulkutiedot 23.3.2016 välillä Rovaniemi-Helsinki. 6.40.46, Tapahtuma = Juna lähti Rovaniemeltä. 6.40.46, Nopeus [km/h] = 0. 6.40.46, Matka [km] = 0. 9.20.49, Tapahtuma"
+        },
+        {
+          "surface": "Helsinkiin",
+          "char_start": 18652,
+          "char_end": 18662,
+          "heading": "2.10.1 Kulunrekisteröintilaitteet",
+          "page": 21,
+          "evidence": "= Juna saapui Kokkolaan. 11.53.08, Nopeus [km/h] = 0. 11.53.08, Matka [km] = 421,921. 16.54.45, Tapahtuma = Juna saapui Helsinkiin. 16.54.45, Nopeus [km/h] = 0. 16.54.45, Matka [km] = 906,121 Juna kulki suistuneen rainakelan ohi 125 km/h-nopeudella v"
+        }
+      ]
+    },
+    {
+      "name": "Oulu",
+      "surfaces": [
+        "Ouluun",
+        "Oulusta",
+        "Oulun",
+        "Oulu"
+      ],
+      "category": "station",
+      "relation": "route_point",
+      "relation_detail": "scheduled stop of passenger train IC50",
+      "confidence": 1.0,
+      "mentions": [
+        {
+          "surface": "Oulu",
+          "char_start": 4717,
+          "char_end": 4721,
+          "heading": "2.4 Ratalaitteet",
+          "page": 15,
+          "evidence": "iskoa. Suurin sallittu akselipaino Rautateiden verkkoselostuksen 2016 mukaan oli 225 kN (22,5 t). Rataosuuden Tuomioja (Oulu)- Seinäjoki päällysrakenneluokka oli D, lukuun ottamatta km:ltä 431,5 Lapualle C2, ja kiskotus 60 E1- tai 60 E2-kiskoa."
+        },
+        {
+          "surface": "Oulu",
+          "char_start": 4987,
+          "char_end": 4991,
+          "heading": "2.4 Ratalaitteet",
+          "page": 16,
+          "evidence": "no Rautateiden verkkoselostuksen 2016 mukaan oli 225 kN (22,5 t). Koko matkalla rata on sähköistetty. Välillä Seinäjoki-Oulu oli meneillään ratahanke, jossa perusparannetaan rataa ja rakennetaan osalle matkaa kaksoisraide (välille Kokkola-Ylivi"
+        },
+        {
+          "surface": "Oulusta",
+          "char_start": 5515,
+          "char_end": 5522,
+          "heading": "2.5 Turvalaitteet",
+          "page": 16,
+          "evidence": "välisen rataosan liikenteen kauko-ohjaus hoidettiin Seinäjoelta. Ylivieska-Tuomioja-Raahe-välin rataosa kauko-ohjattiin Oulusta. Ylivieskassa on käytössä Ericssonin asetinlaite ja sitä ohjataan erilliskäytössä omalla ohjaustaululla Ylivieskasta. K"
+        },
+        {
+          "surface": "Oulun",
+          "char_start": 6305,
+          "char_end": 6310,
+          "heading": "2.5 Turvalaitteet",
+          "page": 16,
+          "evidence": "aahe-Tuomioja-Seinäjoki on kauko-ohjattu ja sillä on junakulunvalvontajärjestelmä (JKV). Väliä Raahe-Ylivieska ohjataan Oulun liikenteenohjauskeskuksesta ja väliä YlivieskaKokkola Seinäjoen liikenteenohjauskeskuksesta. Osa matkasta, muun muassa"
+        },
+        {
+          "surface": "Ouluun",
+          "char_start": 17630,
+          "char_end": 17636,
+          "heading": "2.10.1 Kulunrekisteröintilaitteet",
+          "page": 21,
+          "evidence": "ahtuma = Juna lähti Rovaniemeltä. 6.40.46, Nopeus [km/h] = 0. 6.40.46, Matka [km] = 0. 9.20.49, Tapahtuma = Juna saapui Ouluun. 9.20.49, Nopeus [km/h] = 0. 9.20.49, Matka [km] = 219,802. 9.35.13, Tapahtuma = Juna lähti Oulusta. 9.35.13, Nopeus [k"
+        },
+        {
+          "surface": "Oulusta",
+          "char_start": 17729,
+          "char_end": 17736,
+          "heading": "2.10.1 Kulunrekisteröintilaitteet",
+          "page": 21,
+          "evidence": "ahtuma = Juna saapui Ouluun. 9.20.49, Nopeus [km/h] = 0. 9.20.49, Matka [km] = 219,802. 9.35.13, Tapahtuma = Juna lähti Oulusta. 9.35.13, Nopeus [km/h] = 1. 9.35.13, Matka [km] = 219,802. 10.51.35, Tapahtuma = Juna saapui Ylivieskaan. 10.51.35, No"
+        }
+      ]
+    }
+  ]
+}

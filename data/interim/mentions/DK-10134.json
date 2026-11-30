@@ -1,0 +1,580 @@
+{
+  "doc_id": "DK-10134",
+  "model_version": "gemini-3.7-flash",
+  "entities": [
+    {
+      "name": "Hobro",
+      "surfaces": [
+        "Hobro"
+      ],
+      "category": "station",
+      "relation": "section_endpoint",
+      "relation_detail": "departure station and section endpoint",
+      "confidence": 1.0,
+      "mentions": [
+        {
+          "surface": "Hobro",
+          "char_start": 89,
+          "char_end": 94,
+          "heading": "GENERELT",
+          "page": 4,
+          "evidence": "## GENERELT Sagsnummer: 2020-170 Dato: 2-5-2020 Tidspunkt: 05:50 Sted: Km 203,720 mellem Hobro og Skørping Uheldstype: Ulykke Uheldskategori: Kollision Kørselskategori: Togkørsel Infrastrukturforvalter: Banedanmark"
+        },
+        {
+          "surface": "Hobro",
+          "char_start": 352,
+          "char_end": 357,
+          "heading": "Underretning",
+          "page": 4,
+          "evidence": "d: DSB ## Underretning Havarikommissionen modtog underretning d. 2-5-2020 kl. 06:04 fra DSB, om at tog IC 51403 mellem Hobro og Skørping havde ramt et udlæggerbånd (transportbånd) fra et sporombygningstog i nabosporet. Togets front havde fået s"
+        },
+        {
+          "surface": "Hobro",
+          "char_start": 992,
+          "char_end": 997,
+          "heading": "1 RESUMÉ",
+          "page": 5,
+          "evidence": "ggerbånd, der var drejet ud fra den bageste ballastsilovogn fra henstående sporombygningsmateriel på strækningen mellem Hobro og Skørping. Udlæggerbåndet ramte intercitytogets front øverst oppe i venstre side af vognkassen. Der skete ingen perso"
+        },
+        {
+          "surface": "Hobro",
+          "char_start": 2287,
+          "char_end": 2292,
+          "heading": "2.1 Beskrivelse af uheldet",
+          "page": 6,
+          "evidence": "ra den bageste ballastsilovogn fra sporombygningsmateriel, der holdt parkeret i venstre hovedspor - nabosporet - mellem Hobro og Skørping. IC 51403 var et passagerførende Intercitytog på vej mod Aalborg. IC 51403 kørte 98 km/t da lokomotivførere"
+        },
+        {
+          "surface": "Hobro",
+          "char_start": 2777,
+          "char_end": 2782,
+          "heading": "2.1 Beskrivelse af uheldet",
+          "page": 6,
+          "evidence": "båndet sad på en ballastsilovogn, der sammen med andet sporombygningsmateriel var hensat i km 203,7 i venstre hovedspor Hobro-Skørping. Udlæggerbåndet blev ved kollisionen slynget ca. 135 grader rundt om ballastsilovognen og hang efterfølgende i"
+        },
+        {
+          "surface": "Hobro",
+          "char_start": 4897,
+          "char_end": 4902,
+          "heading": "2.2.3 Beskrivelse af infrastruktur og strækningsdata",
+          "page": 7,
+          "evidence": "2.3 Beskrivelse af infrastruktur og strækningsdata Kollisionen skete på den dobbeltsporede strækning mellem stationerne Hobro og Skørping, TIB strækning 24 Århus-Ålborg. Uddrag af Banedanmarks TIB med markering af kollisionssted i km 203,7 (ikke"
+        },
+        {
+          "surface": "Hobro",
+          "char_start": 6313,
+          "char_end": 6318,
+          "heading": "3.1 Interview",
+          "page": 10,
+          "evidence": "var der ingen vidner til ulykken. Lokomotivføreren har forklaret, at han få minutter forinden kollisionen var kørt fra Hobro i retning mod Skørping ad højre spor. Lokomotivføreren erindrerede, at han efter at have passeret en hastighedsnedsætte"
+        },
+        {
+          "surface": "Hobro",
+          "char_start": 13421,
+          "char_end": 13426,
+          "heading": "3.5 Infrastrukturforhold",
+          "page": 15,
+          "evidence": "op over sikringslåsen . (Foto DSB). ## 3.5 Infrastrukturforhold Kollisionen skete i en højre kurve (set i køreretning Hobro-Skørping), hvor venstre skinnestrenge i begge spor havde en overhøjde på 90 mm i forhold til højre skinnestrenge. Denne"
+        },
+        {
+          "surface": "Hobro",
+          "char_start": 14201,
+          "char_end": 14206,
+          "heading": "3.6 Trafiksikkerhedsforhold",
+          "page": 15,
+          "evidence": "Strækningen er uden linjeblok og trafikken afvikles ved af- og tilbagemelding mellem stationsbestyrerne for henholdsvis Hobro og Skørping j.fr. SR § 43. Strækningen mellem Hobro og Skørping var under en større sporombygning, hvor det ene spor va"
+        },
+        {
+          "surface": "Hobro",
+          "char_start": 14253,
+          "char_end": 14258,
+          "heading": "3.6 Trafiksikkerhedsforhold",
+          "page": 15,
+          "evidence": "ved af- og tilbagemelding mellem stationsbestyrerne for henholdsvis Hobro og Skørping j.fr. SR § 43. Strækningen mellem Hobro og Skørping var under en større sporombygning, hvor det ene spor var spærret hele døgnet, og det andet spor blev spærre"
+        },
+        {
+          "surface": "Hobro",
+          "char_start": 14588,
+          "char_end": 14593,
+          "heading": "3.6 Trafiksikkerhedsforhold",
+          "page": 15,
+          "evidence": "n første tog på strækningen (højre spor HobroSkørping) efter nattens spærring af begge spor. Sporspærring af højre spor Hobro-Skørping blev hævet kl. 05:04. Tog 51403 blev afmeldt af stationsbestyreren i Hobro til stationsbestyreren i Skørping k"
+        },
+        {
+          "surface": "Hobro",
+          "char_start": 14672,
+          "char_end": 14677,
+          "heading": "3.6 Trafiksikkerhedsforhold",
+          "page": 15,
+          "evidence": "ge spor. Sporspærring af højre spor Hobro-Skørping blev hævet kl. 05:04. Tog 51403 blev afmeldt af stationsbestyreren i Hobro til stationsbestyreren i Skørping kl. 05:07, og toget kørte fra Hobro kl. 05:45. ## 3.8 Tidligere hændelser og hændels"
+        },
+        {
+          "surface": "Hobro",
+          "char_start": 14742,
+          "char_end": 14747,
+          "heading": "3.6 Trafiksikkerhedsforhold",
+          "page": 15,
+          "evidence": "4. Tog 51403 blev afmeldt af stationsbestyreren i Hobro til stationsbestyreren i Skørping kl. 05:07, og toget kørte fra Hobro kl. 05:45. ## 3.8 Tidligere hændelser og hændelser af lignende art Havarikommissionen er bekendt med en hændelse, hvor"
+        },
+        {
+          "surface": "Hobro",
+          "char_start": 20960,
+          "char_end": 20965,
+          "heading": "8.1 Øvrige foto fra uheldsstedet",
+          "page": 23,
+          "evidence": "nne svinge ind i et trafikeret nabospor. ## 8.1 Øvrige foto fra uheldsstedet Uheldsstedet set i køreretning Skørping - Hobro. Udlæggerbåndet som er 5 meter langt og hænger i en wire ud fra vognen. Efter kollision blev det slynget ca. 135 garder"
+        },
+        {
+          "surface": "Hobro",
+          "char_start": 21281,
+          "char_end": 21286,
+          "heading": "8.1 Øvrige foto fra uheldsstedet",
+          "page": 23,
+          "evidence": "90 mm i begge spor. Niveauforskellen mellem de to spor er 317 mm. (Foto DSB). Uheldsstedet set i køreretning Skørping - Hobro. Togets front holdt i km 203,920. Udlægger-båndet / kollisionssted ses i baggrunden - afstand ca.200 meter. rundt om vo"
+        }
+      ]
+    },
+    {
+      "name": "Skørping",
+      "surfaces": [
+        "Skørping"
+      ],
+      "category": "station",
+      "relation": "section_endpoint",
+      "relation_detail": "section endpoint",
+      "confidence": 1.0,
+      "mentions": [
+        {
+          "surface": "Skørping",
+          "char_start": 98,
+          "char_end": 106,
+          "heading": "GENERELT",
+          "page": 4,
+          "evidence": "## GENERELT Sagsnummer: 2020-170 Dato: 2-5-2020 Tidspunkt: 05:50 Sted: Km 203,720 mellem Hobro og Skørping Uheldstype: Ulykke Uheldskategori: Kollision Kørselskategori: Togkørsel Infrastrukturforvalter: Banedanmark Jernbanevir"
+        },
+        {
+          "surface": "Skørping",
+          "char_start": 361,
+          "char_end": 369,
+          "heading": "Underretning",
+          "page": 4,
+          "evidence": "# Underretning Havarikommissionen modtog underretning d. 2-5-2020 kl. 06:04 fra DSB, om at tog IC 51403 mellem Hobro og Skørping havde ramt et udlæggerbånd (transportbånd) fra et sporombygningstog i nabosporet. Togets front havde fået større skader"
+        },
+        {
+          "surface": "Skørping",
+          "char_start": 1001,
+          "char_end": 1009,
+          "heading": "1 RESUMÉ",
+          "page": 5,
+          "evidence": "der var drejet ud fra den bageste ballastsilovogn fra henstående sporombygningsmateriel på strækningen mellem Hobro og Skørping. Udlæggerbåndet ramte intercitytogets front øverst oppe i venstre side af vognkassen. Der skete ingen personskader. Tog"
+        },
+        {
+          "surface": "Skørping",
+          "char_start": 2296,
+          "char_end": 2304,
+          "heading": "2.1 Beskrivelse af uheldet",
+          "page": 6,
+          "evidence": "geste ballastsilovogn fra sporombygningsmateriel, der holdt parkeret i venstre hovedspor - nabosporet - mellem Hobro og Skørping. IC 51403 var et passagerførende Intercitytog på vej mod Aalborg. IC 51403 kørte 98 km/t da lokomotivføreren indledte f"
+        },
+        {
+          "surface": "Skørping",
+          "char_start": 2783,
+          "char_end": 2791,
+          "heading": "2.1 Beskrivelse af uheldet",
+          "page": 6,
+          "evidence": "sad på en ballastsilovogn, der sammen med andet sporombygningsmateriel var hensat i km 203,7 i venstre hovedspor Hobro-Skørping. Udlæggerbåndet blev ved kollisionen slynget ca. 135 grader rundt om ballastsilovognen og hang efterfølgende i en vinke"
+        },
+        {
+          "surface": "Skørping",
+          "char_start": 4906,
+          "char_end": 4914,
+          "heading": "2.2.3 Beskrivelse af infrastruktur og strækningsdata",
+          "page": 7,
+          "evidence": "ivelse af infrastruktur og strækningsdata Kollisionen skete på den dobbeltsporede strækning mellem stationerne Hobro og Skørping, TIB strækning 24 Århus-Ålborg. Uddrag af Banedanmarks TIB med markering af kollisionssted i km 203,7 (ikke målfast)."
+        },
+        {
+          "surface": "Skørping",
+          "char_start": 6333,
+          "char_end": 6341,
+          "heading": "3.1 Interview",
+          "page": 10,
+          "evidence": "r til ulykken. Lokomotivføreren har forklaret, at han få minutter forinden kollisionen var kørt fra Hobro i retning mod Skørping ad højre spor. Lokomotivføreren erindrerede, at han efter at have passeret en hastighedsnedsættelse (i km 202,2) hvor h"
+        },
+        {
+          "surface": "Skørping",
+          "char_start": 13427,
+          "char_end": 13435,
+          "heading": "3.5 Infrastrukturforhold",
+          "page": 15,
+          "evidence": "er sikringslåsen . (Foto DSB). ## 3.5 Infrastrukturforhold Kollisionen skete i en højre kurve (set i køreretning Hobro-Skørping), hvor venstre skinnestrenge i begge spor havde en overhøjde på 90 mm i forhold til højre skinnestrenge. Denne højdefor"
+        },
+        {
+          "surface": "Skørping",
+          "char_start": 14210,
+          "char_end": 14218,
+          "heading": "3.6 Trafiksikkerhedsforhold",
+          "page": 15,
+          "evidence": "en er uden linjeblok og trafikken afvikles ved af- og tilbagemelding mellem stationsbestyrerne for henholdsvis Hobro og Skørping j.fr. SR § 43. Strækningen mellem Hobro og Skørping var under en større sporombygning, hvor det ene spor var spærret he"
+        },
+        {
+          "surface": "Skørping",
+          "char_start": 14262,
+          "char_end": 14270,
+          "heading": "3.6 Trafiksikkerhedsforhold",
+          "page": 15,
+          "evidence": "g tilbagemelding mellem stationsbestyrerne for henholdsvis Hobro og Skørping j.fr. SR § 43. Strækningen mellem Hobro og Skørping var under en større sporombygning, hvor det ene spor var spærret hele døgnet, og det andet spor blev spærret i de tidsr"
+        },
+        {
+          "surface": "Skørping",
+          "char_start": 14594,
+          "char_end": 14602,
+          "heading": "3.6 Trafiksikkerhedsforhold",
+          "page": 15,
+          "evidence": "te tog på strækningen (højre spor HobroSkørping) efter nattens spærring af begge spor. Sporspærring af højre spor Hobro-Skørping blev hævet kl. 05:04. Tog 51403 blev afmeldt af stationsbestyreren i Hobro til stationsbestyreren i Skørping kl. 05:07,"
+        },
+        {
+          "surface": "Skørping",
+          "char_start": 14703,
+          "char_end": 14711,
+          "heading": "3.6 Trafiksikkerhedsforhold",
+          "page": 15,
+          "evidence": "spor Hobro-Skørping blev hævet kl. 05:04. Tog 51403 blev afmeldt af stationsbestyreren i Hobro til stationsbestyreren i Skørping kl. 05:07, og toget kørte fra Hobro kl. 05:45. ## 3.8 Tidligere hændelser og hændelser af lignende art Havarikommissio"
+        },
+        {
+          "surface": "Skørping",
+          "char_start": 20949,
+          "char_end": 20957,
+          "heading": "8.1 Øvrige foto fra uheldsstedet",
+          "page": 23,
+          "evidence": "erbåndet kunne svinge ind i et trafikeret nabospor. ## 8.1 Øvrige foto fra uheldsstedet Uheldsstedet set i køreretning Skørping - Hobro. Udlæggerbåndet som er 5 meter langt og hænger i en wire ud fra vognen. Efter kollision blev det slynget ca. 13"
+        },
+        {
+          "surface": "Skørping",
+          "char_start": 21270,
+          "char_end": 21278,
+          "heading": "8.1 Øvrige foto fra uheldsstedet",
+          "page": 23,
+          "evidence": "strenge er 90 mm i begge spor. Niveauforskellen mellem de to spor er 317 mm. (Foto DSB). Uheldsstedet set i køreretning Skørping - Hobro. Togets front holdt i km 203,920. Udlægger-båndet / kollisionssted ses i baggrunden - afstand ca.200 meter. run"
+        }
+      ]
+    },
+    {
+      "name": "Aalborg",
+      "surfaces": [
+        "Aalborg"
+      ],
+      "category": "station",
+      "relation": "route_point",
+      "relation_detail": "destination of train IC 51403",
+      "confidence": 1.0,
+      "mentions": [
+        {
+          "surface": "Aalborg",
+          "char_start": 2362,
+          "char_end": 2369,
+          "heading": "2.1 Beskrivelse af uheldet",
+          "page": 6,
+          "evidence": "et i venstre hovedspor - nabosporet - mellem Hobro og Skørping. IC 51403 var et passagerførende Intercitytog på vej mod Aalborg. IC 51403 kørte 98 km/t da lokomotivføreren indledte farebremsning kort før kollisionen. Kollision skete i km 203,720 m"
+        },
+        {
+          "surface": "Aalborg",
+          "char_start": 13859,
+          "char_end": 13866,
+          "heading": "3.5 Infrastrukturforhold",
+          "page": 15,
+          "evidence": "g illustrerer sporets hældning fra venstre mod højre. Der var desuden en højdeforskel på de to spor. Højre spor retning Aalborg (sporet som IC 51403 kørte på) lå ca. 317 mm lavere end venstre spor, hvorpå sporombygningsmateriellet holdt parkeret."
+        }
+      ]
+    },
+    {
+      "name": "24",
+      "surfaces": [
+        "TIB strækning 24 Århus-Ålborg",
+        "TIB strækning 24",
+        "Århus-Ålborg"
+      ],
+      "category": "line",
+      "relation": "site",
+      "relation_detail": "line of accident location",
+      "confidence": 1.0,
+      "mentions": [
+        {
+          "surface": "TIB strækning 24 Århus-Ålborg",
+          "char_start": 4916,
+          "char_end": 4945,
+          "heading": "2.2.3 Beskrivelse af infrastruktur og strækningsdata",
+          "page": 7,
+          "evidence": "infrastruktur og strækningsdata Kollisionen skete på den dobbeltsporede strækning mellem stationerne Hobro og Skørping, TIB strækning 24 Århus-Ålborg. Uddrag af Banedanmarks TIB med markering af kollisionssted i km 203,7 (ikke målfast). ## 2.3 Dræbte, kvæstede og skad"
+        },
+        {
+          "surface": "TIB strækning 24",
+          "char_start": 4916,
+          "char_end": 4932,
+          "heading": "2.2.3 Beskrivelse af infrastruktur og strækningsdata",
+          "page": 7,
+          "evidence": "infrastruktur og strækningsdata Kollisionen skete på den dobbeltsporede strækning mellem stationerne Hobro og Skørping, TIB strækning 24 Århus-Ålborg. Uddrag af Banedanmarks TIB med markering af kollisionssted i km 203,7 (ikke målfast). ## 2.3 Dræbte, kvæ"
+        },
+        {
+          "surface": "24",
+          "char_start": 4930,
+          "char_end": 4932,
+          "heading": "2.2.3 Beskrivelse af infrastruktur og strækningsdata",
+          "page": 7,
+          "evidence": "og strækningsdata Kollisionen skete på den dobbeltsporede strækning mellem stationerne Hobro og Skørping, TIB strækning 24 Århus-Ålborg. Uddrag af Banedanmarks TIB med markering af kollisionssted i km 203,7 (ikke målfast). ## 2.3 Dræbte, kvæ"
+        },
+        {
+          "surface": "Århus-Ålborg",
+          "char_start": 4933,
+          "char_end": 4945,
+          "heading": "2.2.3 Beskrivelse af infrastruktur og strækningsdata",
+          "page": 7,
+          "evidence": "strækningsdata Kollisionen skete på den dobbeltsporede strækning mellem stationerne Hobro og Skørping, TIB strækning 24 Århus-Ålborg. Uddrag af Banedanmarks TIB med markering af kollisionssted i km 203,7 (ikke målfast). ## 2.3 Dræbte, kvæstede og skad"
+        }
+      ]
+    },
+    {
+      "name": "203,720",
+      "surfaces": [
+        "Km 203,720",
+        "km 203,720",
+        "km 203,7",
+        "203,720",
+        "203,7"
+      ],
+      "category": "kilometre post",
+      "relation": "site",
+      "relation_detail": "collision site",
+      "confidence": 1.0,
+      "mentions": [
+        {
+          "surface": "Km 203,720",
+          "char_start": 71,
+          "char_end": 81,
+          "heading": "GENERELT",
+          "page": 4,
+          "evidence": "## GENERELT Sagsnummer: 2020-170 Dato: 2-5-2020 Tidspunkt: 05:50 Sted: Km 203,720 mellem Hobro og Skørping Uheldstype: Ulykke Uheldskategori: Kollision Kørselskategori: Togkørsel Infrastrukturforvalter"
+        },
+        {
+          "surface": "203,720",
+          "char_start": 74,
+          "char_end": 81,
+          "heading": "GENERELT",
+          "page": 4,
+          "evidence": "## GENERELT Sagsnummer: 2020-170 Dato: 2-5-2020 Tidspunkt: 05:50 Sted: Km 203,720 mellem Hobro og Skørping Uheldstype: Ulykke Uheldskategori: Kollision Kørselskategori: Togkørsel Infrastrukturforvalter"
+        },
+        {
+          "surface": "km 203,720",
+          "char_start": 2477,
+          "char_end": 2487,
+          "heading": "2.1 Beskrivelse af uheldet",
+          "page": 6,
+          "evidence": "mod Aalborg. IC 51403 kørte 98 km/t da lokomotivføreren indledte farebremsning kort før kollisionen. Kollision skete i km 203,720 med en hastighed på ca. 84 km/t. IC 51403 bestod af litra MF 5077 (IC3) hvis front og vognkasse ramte udlæggerbåndet øv"
+        },
+        {
+          "surface": "203,720",
+          "char_start": 2480,
+          "char_end": 2487,
+          "heading": "2.1 Beskrivelse af uheldet",
+          "page": 6,
+          "evidence": "d Aalborg. IC 51403 kørte 98 km/t da lokomotivføreren indledte farebremsning kort før kollisionen. Kollision skete i km 203,720 med en hastighed på ca. 84 km/t. IC 51403 bestod af litra MF 5077 (IC3) hvis front og vognkasse ramte udlæggerbåndet øv"
+        },
+        {
+          "surface": "km 203,7",
+          "char_start": 2748,
+          "char_end": 2756,
+          "heading": "2.1 Beskrivelse af uheldet",
+          "page": 6,
+          "evidence": "ide i køreretningen. Udlæggerbåndet sad på en ballastsilovogn, der sammen med andet sporombygningsmateriel var hensat i km 203,7 i venstre hovedspor Hobro-Skørping. Udlæggerbåndet blev ved kollisionen slynget ca. 135 grader rundt om ballastsilovogn"
+        },
+        {
+          "surface": "203,7",
+          "char_start": 2751,
+          "char_end": 2756,
+          "heading": "2.1 Beskrivelse af uheldet",
+          "page": 6,
+          "evidence": "i køreretningen. Udlæggerbåndet sad på en ballastsilovogn, der sammen med andet sporombygningsmateriel var hensat i km 203,7 i venstre hovedspor Hobro-Skørping. Udlæggerbåndet blev ved kollisionen slynget ca. 135 grader rundt om ballastsilovogn"
+        },
+        {
+          "surface": "km 203,7",
+          "char_start": 3040,
+          "char_end": 3048,
+          "heading": "2.1 Beskrivelse af uheldet",
+          "page": 6,
+          "evidence": "45 grader ud over grøften. Intercitytoget holdt stille ca. 200 meter efter kollisionen. Tog og sporombygningsmateriel i km 203,7 umiddelbart før kollisionen (kilde Googl e Earth) ## 2.2.1 Involverede virksomheder I forbindelse med at strækningen v"
+        },
+        {
+          "surface": "203,7",
+          "char_start": 3043,
+          "char_end": 3048,
+          "heading": "2.1 Beskrivelse af uheldet",
+          "page": 6,
+          "evidence": "grader ud over grøften. Intercitytoget holdt stille ca. 200 meter efter kollisionen. Tog og sporombygningsmateriel i km 203,7 umiddelbart før kollisionen (kilde Googl e Earth) ## 2.2.1 Involverede virksomheder I forbindelse med at strækningen v"
+        },
+        {
+          "surface": "km 203,7",
+          "char_start": 5008,
+          "char_end": 5016,
+          "heading": "2.2.3 Beskrivelse af infrastruktur og strækningsdata",
+          "page": 7,
+          "evidence": "tionerne Hobro og Skørping, TIB strækning 24 Århus-Ålborg. Uddrag af Banedanmarks TIB med markering af kollisionssted i km 203,7 (ikke målfast). ## 2.3 Dræbte, kvæstede og skader i øvrigt Der skete ingen personskader. Der var tre medarbejdere og f"
+        },
+        {
+          "surface": "203,7",
+          "char_start": 5011,
+          "char_end": 5016,
+          "heading": "2.2.3 Beskrivelse af infrastruktur og strækningsdata",
+          "page": 7,
+          "evidence": "nerne Hobro og Skørping, TIB strækning 24 Århus-Ålborg. Uddrag af Banedanmarks TIB med markering af kollisionssted i km 203,7 (ikke målfast). ## 2.3 Dræbte, kvæstede og skader i øvrigt Der skete ingen personskader. Der var tre medarbejdere og f"
+        }
+      ]
+    },
+    {
+      "name": "202,2",
+      "surfaces": [
+        "km 202,2",
+        "202,2"
+      ],
+      "category": "kilometre post",
+      "relation": "route_point",
+      "relation_detail": "speed restriction passed before collision",
+      "confidence": 0.95,
+      "mentions": [
+        {
+          "surface": "km 202,2",
+          "char_start": 6445,
+          "char_end": 6453,
+          "heading": "3.1 Interview",
+          "page": 10,
+          "evidence": "ing mod Skørping ad højre spor. Lokomotivføreren erindrerede, at han efter at have passeret en hastighedsnedsættelse (i km 202,2) hvor hastigheden var max 40 km/t, bemærkede at der holdt noget ballastrensermateriel i nabosporet. Toget kørte i en ku"
+        },
+        {
+          "surface": "202,2",
+          "char_start": 6448,
+          "char_end": 6453,
+          "heading": "3.1 Interview",
+          "page": 10,
+          "evidence": "mod Skørping ad højre spor. Lokomotivføreren erindrerede, at han efter at have passeret en hastighedsnedsættelse (i km 202,2) hvor hastigheden var max 40 km/t, bemærkede at der holdt noget ballastrensermateriel i nabosporet. Toget kørte i en ku"
+        }
+      ]
+    },
+    {
+      "name": "203,6",
+      "surfaces": [
+        "km 203,6",
+        "203,6"
+      ],
+      "category": "kilometre post",
+      "relation": "site",
+      "relation_detail": "stabling site of ballast wagons",
+      "confidence": 0.9,
+      "mentions": [
+        {
+          "surface": "km 203,6",
+          "char_start": 7273,
+          "char_end": 7281,
+          "heading": "3.1 Interview",
+          "page": 10,
+          "evidence": "ave at adskille ballastsilovognene ved arbejdsstedet i km 207,9, og derefter rangere den ene halvdel til depotpladsen i km 203,6. Han skulle adskille mellem den femte og sjette ballastsilovogn i trækket, og var i den forbindelse nødt til at oplåse"
+        },
+        {
+          "surface": "203,6",
+          "char_start": 7276,
+          "char_end": 7281,
+          "heading": "3.1 Interview",
+          "page": 10,
+          "evidence": "at adskille ballastsilovognene ved arbejdsstedet i km 207,9, og derefter rangere den ene halvdel til depotpladsen i km 203,6. Han skulle adskille mellem den femte og sjette ballastsilovogn i trækket, og var i den forbindelse nødt til at oplåse"
+        },
+        {
+          "surface": "km 203,6",
+          "char_start": 7803,
+          "char_end": 7811,
+          "heading": "3.1 Interview",
+          "page": 10,
+          "evidence": "lev glemt grundet distraktion af en samtale med en kollega. Lokomotivet og de fem ballastvogne rangerede kort efter til km 203,6, hvor det blev henstillet, indtil nyt personale ville møde kl. 07:00 for at læsse de fem vogne med stabilgrus. ## 3.3"
+        },
+        {
+          "surface": "203,6",
+          "char_start": 7806,
+          "char_end": 7811,
+          "heading": "3.1 Interview",
+          "page": 10,
+          "evidence": "glemt grundet distraktion af en samtale med en kollega. Lokomotivet og de fem ballastvogne rangerede kort efter til km 203,6, hvor det blev henstillet, indtil nyt personale ville møde kl. 07:00 for at læsse de fem vogne med stabilgrus. ## 3.3"
+        },
+        {
+          "surface": "km 203,6",
+          "char_start": 17389,
+          "char_end": 17397,
+          "heading": "4 ANALYSE",
+          "page": 17,
+          "evidence": "risici. Det ses ej heller, at der i planlægning var taget højde for den overhøjde, der var i sporet ved depotpladsen i km 203,6. Havarikommissionen har kun fundet detaljeret beskrivelse af ballastsilovognens sikkerhedsforhold i den tyske udgave af"
+        },
+        {
+          "surface": "203,6",
+          "char_start": 17392,
+          "char_end": 17397,
+          "heading": "4 ANALYSE",
+          "page": 17,
+          "evidence": "sici. Det ses ej heller, at der i planlægning var taget højde for den overhøjde, der var i sporet ved depotpladsen i km 203,6. Havarikommissionen har kun fundet detaljeret beskrivelse af ballastsilovognens sikkerhedsforhold i den tyske udgave af"
+        }
+      ]
+    },
+    {
+      "name": "203,920",
+      "surfaces": [
+        "km 203,920",
+        "203,920"
+      ],
+      "category": "kilometre post",
+      "relation": "site",
+      "relation_detail": "stopping position of train",
+      "confidence": 0.95,
+      "mentions": [
+        {
+          "surface": "km 203,920",
+          "char_start": 21309,
+          "char_end": 21319,
+          "heading": "8.1 Øvrige foto fra uheldsstedet",
+          "page": 23,
+          "evidence": "rskellen mellem de to spor er 317 mm. (Foto DSB). Uheldsstedet set i køreretning Skørping - Hobro. Togets front holdt i km 203,920. Udlægger-båndet / kollisionssted ses i baggrunden - afstand ca.200 meter. rundt om vognen. Anslag af udlæggerbåndet. ("
+        },
+        {
+          "surface": "203,920",
+          "char_start": 21312,
+          "char_end": 21319,
+          "heading": "8.1 Øvrige foto fra uheldsstedet",
+          "page": 23,
+          "evidence": "ellen mellem de to spor er 317 mm. (Foto DSB). Uheldsstedet set i køreretning Skørping - Hobro. Togets front holdt i km 203,920. Udlægger-båndet / kollisionssted ses i baggrunden - afstand ca.200 meter. rundt om vognen. Anslag af udlæggerbåndet. ("
+        }
+      ]
+    },
+    {
+      "name": "207,9",
+      "surfaces": [
+        "km 207,9",
+        "207,9"
+      ],
+      "category": "kilometre post",
+      "relation": "route_point",
+      "relation_detail": "work site prior to shunting",
+      "confidence": 0.85,
+      "mentions": [
+        {
+          "surface": "km 207,9",
+          "char_start": 7208,
+          "char_end": 7216,
+          "heading": "3.1 Interview",
+          "page": 10,
+          "evidence": "materiellet har forklaret, at han omkring kl. 03:00 havde til opgave at adskille ballastsilovognene ved arbejdsstedet i km 207,9, og derefter rangere den ene halvdel til depotpladsen i km 203,6. Han skulle adskille mellem den femte og sjette ballas"
+        },
+        {
+          "surface": "207,9",
+          "char_start": 7211,
+          "char_end": 7216,
+          "heading": "3.1 Interview",
+          "page": 10,
+          "evidence": "eriellet har forklaret, at han omkring kl. 03:00 havde til opgave at adskille ballastsilovognene ved arbejdsstedet i km 207,9, og derefter rangere den ene halvdel til depotpladsen i km 203,6. Han skulle adskille mellem den femte og sjette ballas"
+        }
+      ]
+    }
+  ]
+}

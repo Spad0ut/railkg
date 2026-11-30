@@ -1,0 +1,136 @@
+{
+  "doc_id": "DK-10135",
+  "model_version": "gemini-3.7-flash",
+  "entities": [
+    {
+      "name": "Brabrand",
+      "surfaces": [
+        "Brabrand",
+        "Brabrands"
+      ],
+      "category": "station",
+      "relation": "site",
+      "relation_detail": "accident location",
+      "confidence": 1.0,
+      "mentions": [
+        {
+          "surface": "Brabrand",
+          "char_start": 45,
+          "char_end": 53,
+          "heading": "Statement 2020-267",
+          "page": 1,
+          "evidence": "## Statement 2020-267 Person ramt af tog ved Brabrand 11-07-2020 ## FORORD Havarikommissionen undersøger ulykker og hændelser på jernbaneområdet med henblik på at forbedre"
+        },
+        {
+          "surface": "Brabrand",
+          "char_start": 890,
+          "char_end": 898,
+          "heading": "GENERELT",
+          "page": 3,
+          "evidence": "drag - er tilladt med tydelig kildeangivelse. ## GENERELT Sagsnummer: 2020-267 Dato: 11-07-2020 Tidspunkt: 22:30 Sted: Brabrand, km 114,3 Uheldstype: Ulykke Uheldskategori: Personpåkørsel Kørselskategori: Togkørsel Infrastrukturforvalter Banedanma"
+        },
+        {
+          "surface": "Brabrands",
+          "char_start": 1852,
+          "char_end": 1861,
+          "heading": "BESKRIVELSE",
+          "page": 4,
+          "evidence": "SKRIVELSE Under kørsel med ca. 150 km/t på vej mod Århus, ramte tog 51482 (IC3) en person, der befandt sig i sporet nær Brabrands østlige U-signal, strækningens km 114,3. Personen, der blev ramt i hovedet af højre side af togets front (gumminæsen),"
+        },
+        {
+          "surface": "Brabrand",
+          "char_start": 2144,
+          "char_end": 2152,
+          "heading": "BESKRIVELSE",
+          "page": 4,
+          "evidence": "skader, men blodspor på togets front og højre side. Lokomotivføreren har forklaret, at han, på vej rundt i kurven efter Brabrand (mod Århus) og lige efter passage af broen [viadukten], forude så to personer løbe i sporet. Han indledte straks farebr"
+        }
+      ]
+    },
+    {
+      "name": "km 114,3",
+      "surfaces": [
+        "km 114,3"
+      ],
+      "category": "kilometre post",
+      "relation": "site",
+      "relation_detail": "accident location",
+      "confidence": 1.0,
+      "mentions": [
+        {
+          "surface": "km 114,3",
+          "char_start": 900,
+          "char_end": 908,
+          "heading": "GENERELT",
+          "page": 3,
+          "evidence": "tilladt med tydelig kildeangivelse. ## GENERELT Sagsnummer: 2020-267 Dato: 11-07-2020 Tidspunkt: 22:30 Sted: Brabrand, km 114,3 Uheldstype: Ulykke Uheldskategori: Personpåkørsel Kørselskategori: Togkørsel Infrastrukturforvalter Banedanmark Jernban"
+        },
+        {
+          "surface": "km 114,3",
+          "char_start": 1893,
+          "char_end": 1901,
+          "heading": "BESKRIVELSE",
+          "page": 4,
+          "evidence": "å vej mod Århus, ramte tog 51482 (IC3) en person, der befandt sig i sporet nær Brabrands østlige U-signal, strækningens km 114,3. Personen, der blev ramt i hovedet af højre side af togets front (gumminæsen), omkom som følge af påkørslen. Der sås ik"
+        }
+      ]
+    },
+    {
+      "name": "østlige U-signal",
+      "surfaces": [
+        "Brabrands østlige U-signal",
+        "østlige U-signal"
+      ],
+      "category": "signal",
+      "relation": "site",
+      "relation_detail": "near accident location",
+      "confidence": 0.95,
+      "mentions": [
+        {
+          "surface": "Brabrands østlige U-signal",
+          "char_start": 1852,
+          "char_end": 1878,
+          "heading": "BESKRIVELSE",
+          "page": 4,
+          "evidence": "SKRIVELSE Under kørsel med ca. 150 km/t på vej mod Århus, ramte tog 51482 (IC3) en person, der befandt sig i sporet nær Brabrands østlige U-signal, strækningens km 114,3. Personen, der blev ramt i hovedet af højre side af togets front (gumminæsen), omkom som følge a"
+        },
+        {
+          "surface": "østlige U-signal",
+          "char_start": 1862,
+          "char_end": 1878,
+          "heading": "BESKRIVELSE",
+          "page": 4,
+          "evidence": "Under kørsel med ca. 150 km/t på vej mod Århus, ramte tog 51482 (IC3) en person, der befandt sig i sporet nær Brabrands østlige U-signal, strækningens km 114,3. Personen, der blev ramt i hovedet af højre side af togets front (gumminæsen), omkom som følge a"
+        }
+      ]
+    },
+    {
+      "name": "Århus",
+      "surfaces": [
+        "Århus"
+      ],
+      "category": "station",
+      "relation": "route_point",
+      "relation_detail": "train destination",
+      "confidence": 1.0,
+      "mentions": [
+        {
+          "surface": "Århus",
+          "char_start": 1783,
+          "char_end": 1788,
+          "heading": "BESKRIVELSE",
+          "page": 4,
+          "evidence": "ng til Jernbaneloven at iværksætte en undersøgelse af ulykken. ## BESKRIVELSE Under kørsel med ca. 150 km/t på vej mod Århus, ramte tog 51482 (IC3) en person, der befandt sig i sporet nær Brabrands østlige U-signal, strækningens km 114,3. Perso"
+        },
+        {
+          "surface": "Århus",
+          "char_start": 2158,
+          "char_end": 2163,
+          "heading": "BESKRIVELSE",
+          "page": 4,
+          "evidence": "odspor på togets front og højre side. Lokomotivføreren har forklaret, at han, på vej rundt i kurven efter Brabrand (mod Århus) og lige efter passage af broen [viadukten], forude så to personer løbe i sporet. Han indledte straks farebremsning af"
+        }
+      ]
+    }
+  ]
+}

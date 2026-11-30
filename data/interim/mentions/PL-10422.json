@@ -1,0 +1,2563 @@
+{
+  "doc_id": "PL-10422",
+  "model_version": "gemini-3.7-flash",
+  "entities": [
+    {
+      "name": "Poznań Główny",
+      "surfaces": [
+        "Poznań Główny",
+        "Poznań Główny station"
+      ],
+      "category": "station",
+      "relation": "site",
+      "relation_detail": "station where derailment occurred",
+      "confidence": 1.0,
+      "mentions": [
+        {
+          "surface": "Poznań Główny",
+          "char_start": 136,
+          "char_end": 149,
+          "heading": "I. SUMMARY",
+          "page": 5,
+          "evidence": "pe of occurrence: Accident. Description: PKP CARGO S.A.'s train THE 575001 travelling from Bydgoszcz Wschód Towarowa to Poznań Główny consisted of active lead locomotive EU07-1529 and locomotive SM42-1290. The train was received from the direct"
+        },
+        {
+          "surface": "Poznań Główny",
+          "char_start": 306,
+          "char_end": 320,
+          "heading": "I. SUMMARY",
+          "page": 5,
+          "evidence": "EU07-1529 and locomotive SM42-1290. The train was received from the direction of Poznań Wschód station to Poznań Główny station at 09:21 hrs on the permissive aspect displayed on the B1/2/4 home signal. It then continued onto track 5"
+        },
+        {
+          "surface": "Poznań Główny station",
+          "char_start": 306,
+          "char_end": 329,
+          "heading": "I. SUMMARY",
+          "page": 5,
+          "evidence": "EU07-1529 and locomotive SM42-1290. The train was received from the direction of Poznań Wschód station to Poznań Główny station at 09:21 hrs on the permissive aspect displayed on the B1/2/4 home signal. It then continued onto track 51 at the"
+        },
+        {
+          "surface": "Poznań Główny",
+          "char_start": 1784,
+          "char_end": 1797,
+          "heading": "I. SUMMARY",
+          "page": 5,
+          "evidence": "of turnout no. 140. Date of the occurrence: 12 April 2022, 09:22 hrs. Location of the occurrence: Railway line no. 351 Poznań Główny - Szczecin Główny, turnout no. 140 in track 51 of Poznań Główny station, km -0.181; geographical location 52°2"
+        },
+        {
+          "surface": "Poznań Główny",
+          "char_start": 1851,
+          "char_end": 1865,
+          "heading": "I. SUMMARY",
+          "page": 5,
+          "evidence": "rs. Location of the occurrence: Railway line no. 351 Poznań Główny - Szczecin Główny, turnout no. 140 in track 51 of Poznań Główny station, km -0.181; geographical location 52°23'59.9\"N 16°54'37.9\"E. Consequences of the occurrence: Damaged turno"
+        },
+        {
+          "surface": "Poznań Główny station",
+          "char_start": 1851,
+          "char_end": 1874,
+          "heading": "I. SUMMARY",
+          "page": 5,
+          "evidence": "rs. Location of the occurrence: Railway line no. 351 Poznań Główny - Szczecin Główny, turnout no. 140 in track 51 of Poznań Główny station, km -0.181; geographical location 52°23'59.9\"N 16°54'37.9\"E. Consequences of the occurrence: Damaged turnout no. 14"
+        },
+        {
+          "surface": "Poznań Główny",
+          "char_start": 5032,
+          "char_end": 5045,
+          "heading": "1.1. The description of the occurrence type",
+          "page": 12,
+          "evidence": "e occurrence type An accident involving the switching of the switch in turnout no. 140 installed in station track 51 of Poznań Główny station underneath a passing locomotive EU07-1529 leading train THE 575001, which led to double-tracking and the derail"
+        },
+        {
+          "surface": "Poznań Główny station",
+          "char_start": 5032,
+          "char_end": 5053,
+          "heading": "1.1. The description of the occurrence type",
+          "page": 12,
+          "evidence": "e occurrence type An accident involving the switching of the switch in turnout no. 140 installed in station track 51 of Poznań Główny station underneath a passing locomotive EU07-1529 leading train THE 575001, which led to double-tracking and the derailment wit"
+        },
+        {
+          "surface": "Poznań Główny",
+          "char_start": 5476,
+          "char_end": 5489,
+          "heading": "1.2 The date, exact time and location of the occurrence",
+          "page": 12,
+          "evidence": "## 1.2 The date, exact time and location of the occurrence The occurrence took place on 12 April 2022 at 09:22 hrs, at Poznań Główny station, at junction no. 140 in track 51, km -0.181 of railway line no. 351 Poznań Główny - Szczecin Głów"
+        },
+        {
+          "surface": "Poznań Główny station",
+          "char_start": 5476,
+          "char_end": 5497,
+          "heading": "1.2 The date, exact time and location of the occurrence",
+          "page": 12,
+          "evidence": "## 1.2 The date, exact time and location of the occurrence The occurrence took place on 12 April 2022 at 09:22 hrs, at Poznań Główny station, at junction no. 140 in track 51, km -0.181 of railway line no. 351 Poznań Główny - Szczecin Główny, the"
+        },
+        {
+          "surface": "Poznań Główny",
+          "char_start": 5576,
+          "char_end": 5590,
+          "heading": "1.2 The date, exact time and location of the occurrence",
+          "page": 12,
+          "evidence": "22 at 09:22 hrs, at Poznań Główny station, at junction no. 140 in track 51, km -0.181 of railway line no. 351 Poznań Główny - Szczecin Główny, the area of infrastructure manager PKP PLK S.A. Railway Line Plant in Poznań. ## 1.3. The des"
+        },
+        {
+          "surface": "Poznań Główny",
+          "char_start": 5922,
+          "char_end": 5935,
+          "heading": "1.3. The description of the occurrence site, including weather and geographical conditions at the moment of the occurrence and if any works were carried out at or in the vicinity of the site",
+          "page": 12,
+          "evidence": "of the occurrence and if any works were carried out at or in the vicinity of the site The occurrence took place on the Poznań Główny Centralised Traffic Control (LCS) section located at Poznań Główny station. Train movements and rolling stock shunting"
+        },
+        {
+          "surface": "Poznań Główny",
+          "char_start": 5989,
+          "char_end": 6002,
+          "heading": "1.3. The description of the occurrence site, including weather and geographical conditions at the moment of the occurrence and if any works were carried out at or in the vicinity of the site",
+          "page": 12,
+          "evidence": "icinity of the site The occurrence took place on the Poznań Główny Centralised Traffic Control (LCS) section located at Poznań Główny station. Train movements and rolling stock shunting are directed by a train dispatcher, with the assistance of signalle"
+        },
+        {
+          "surface": "Poznań Główny station",
+          "char_start": 5989,
+          "char_end": 6010,
+          "heading": "1.3. The description of the occurrence site, including weather and geographical conditions at the moment of the occurrence and if any works were carried out at or in the vicinity of the site",
+          "page": 12,
+          "evidence": "icinity of the site The occurrence took place on the Poznań Główny Centralised Traffic Control (LCS) section located at Poznań Główny station. Train movements and rolling stock shunting are directed by a train dispatcher, with the assistance of signallers at op"
+        },
+        {
+          "surface": "Poznań Główny",
+          "char_start": 8373,
+          "char_end": 8386,
+          "heading": "1.5. The description of other consequences, including the impact of the occurrence in the regular operations of the actors involved",
+          "page": 15,
+          "evidence": "he impact of the occurrence in the regular operations of the actors involved As a result of the occurrence, track 51 at Poznań Główny station was closed from the shunting disc Tm60 to the fouling point of turnout no. 140, with the overhead line over tra"
+        },
+        {
+          "surface": "Poznań Główny station",
+          "char_start": 8373,
+          "char_end": 8394,
+          "heading": "1.5. The description of other consequences, including the impact of the occurrence in the regular operations of the actors involved",
+          "page": 15,
+          "evidence": "he impact of the occurrence in the regular operations of the actors involved As a result of the occurrence, track 51 at Poznań Główny station was closed from the shunting disc Tm60 to the fouling point of turnout no. 140, with the overhead line over tracks 51,"
+        },
+        {
+          "surface": "Poznań Główny",
+          "char_start": 9062,
+          "char_end": 9075,
+          "heading": "1.6. The identification of the persons, their functions, and entities involved, including possible interfaces to contractors and/or other relevant parties",
+          "page": 15,
+          "evidence": "CARGO S.A. Western Plant of the Company, -  the dispatcher - an employee of PKP PLK S.A. Railway Line Plant in Poznań, Poznań Główny Operation Section, -  the dispatcher at \"station C\" - an employee of PKP PLK S.A. Railway Line Plant in Poznań, Poznań"
+        },
+        {
+          "surface": "Poznań Główny",
+          "char_start": 9189,
+          "char_end": 9202,
+          "heading": "1.6. The identification of the persons, their functions, and entities involved, including possible interfaces to contractors and/or other relevant parties",
+          "page": 15,
+          "evidence": "Główny Operation Section, -  the dispatcher at \"station C\" - an employee of PKP PLK S.A. Railway Line Plant in Poznań, Poznań Główny Operation Section, -  the dispatcher at \"station D\" - an employee of PKP PLK S.A. Railway Line Plant in Poznań, Poznań"
+        },
+        {
+          "surface": "Poznań Główny",
+          "char_start": 9316,
+          "char_end": 9329,
+          "heading": "1.6. The identification of the persons, their functions, and entities involved, including possible interfaces to contractors and/or other relevant parties",
+          "page": 15,
+          "evidence": "Główny Operation Section, -  the dispatcher at \"station D\" - an employee of PKP PLK S.A. Railway Line Plant in Poznań, Poznań Główny Operation Section. ## 1.7. The description and identifiers of train(s) and their composition including the rolling sto"
+        },
+        {
+          "surface": "Poznań Główny",
+          "char_start": 9563,
+          "char_end": 9577,
+          "heading": "1.7. The description and identifiers of train(s) and their composition including the rolling stock involved and their registration numbers",
+          "page": 15,
+          "evidence": "ng stock involved and their registration numbers Train THE 575001 travelling from Bydgoszcz Wschód Towarowa to Poznań Główny, led by electric locomotive EU07-1259, including diesel locomotive 6Dg/B. Locomotive EU07-1259 of PKP CARGO S.A. car"
+        },
+        {
+          "surface": "Poznań Główny",
+          "char_start": 11790,
+          "char_end": 11803,
+          "heading": "1.9. Other information relevant for the purpose of the description of the occurrence and background information",
+          "page": 16,
+          "evidence": "formation relevant for the purpose of the description of the occurrence and background information The modernisation of Poznań Główny station did not provide for the installation of an intermediate signal at track 51 ahead of turnout no. 140 with preser"
+        },
+        {
+          "surface": "Poznań Główny station",
+          "char_start": 11790,
+          "char_end": 11811,
+          "heading": "1.9. Other information relevant for the purpose of the description of the occurrence and background information",
+          "page": 16,
+          "evidence": "formation relevant for the purpose of the description of the occurrence and background information The modernisation of Poznań Główny station did not provide for the installation of an intermediate signal at track 51 ahead of turnout no. 140 with preservation o"
+        },
+        {
+          "surface": "Poznań Główny",
+          "char_start": 12295,
+          "char_end": 12308,
+          "heading": "1.9. Other information relevant for the purpose of the description of the occurrence and background information",
+          "page": 16,
+          "evidence": "ue to the lack of ad hoc train route release with time delay, the solutions adopted in train traffic control devices at Poznań Główny station are contrary to TECHNICAL STANDARDS - Detailed technical conditions for modernisation or construction of railwa"
+        },
+        {
+          "surface": "Poznań Główny station",
+          "char_start": 12295,
+          "char_end": 12316,
+          "heading": "1.9. Other information relevant for the purpose of the description of the occurrence and background information",
+          "page": 16,
+          "evidence": "ue to the lack of ad hoc train route release with time delay, the solutions adopted in train traffic control devices at Poznań Główny station are contrary to TECHNICAL STANDARDS - Detailed technical conditions for modernisation or construction of railway lines"
+        },
+        {
+          "surface": "Poznań Główny",
+          "char_start": 14119,
+          "char_end": 14132,
+          "heading": "2.1. The proximate chain of events leading up to the occurrence, including actions taken by persons involved, the functioning of rolling stock and technical installations, the functioning of the operating system",
+          "page": 17,
+          "evidence": "n individual timetable, train number THE 575001 of the carrier PKP CARGO was launched from Bydgoszcz Wschód Towarowa to Poznań Główny. The purpose of the train's arrival was to carry out RSC (Radio System Compatibility) tests of the on-board equipment o"
+        },
+        {
+          "surface": "Poznań Główny",
+          "char_start": 14360,
+          "char_end": 14373,
+          "heading": "2.1. The proximate chain of events leading up to the occurrence, including actions taken by persons involved, the functioning of rolling stock and technical installations, the functioning of the operating system",
+          "page": 17,
+          "evidence": "equipment of locomotives EU07-1529 and SM42-1290 with the Global System for Mobile Communications - Railway (GSM-R) at Poznań Główny station. On the Bydgoszcz Główna - Kobylnica section, train THE 575001 was operated by a single driver instructor with"
+        },
+        {
+          "surface": "Poznań Główny station",
+          "char_start": 14360,
+          "char_end": 14381,
+          "heading": "2.1. The proximate chain of events leading up to the occurrence, including actions taken by persons involved, the functioning of rolling stock and technical installations, the functioning of the operating system",
+          "page": 17,
+          "evidence": "equipment of locomotives EU07-1529 and SM42-1290 with the Global System for Mobile Communications - Railway (GSM-R) at Poznań Główny station. On the Bydgoszcz Główna - Kobylnica section, train THE 575001 was operated by a single driver instructor with knowledg"
+        },
+        {
+          "surface": "Poznań Główny",
+          "char_start": 14703,
+          "char_end": 14716,
+          "heading": "2.1. The proximate chain of events leading up to the occurrence, including actions taken by persons involved, the functioning of rolling stock and technical installations, the functioning of the operating system",
+          "page": 17,
+          "evidence": "train crew was supplemented by a driver with documented knowledge of the railway line section from Kobylnica station to Poznań Główny station. The train dispatcher at the \"PoA\" command box established the reason for the arrival at Poznań Główny station"
+        },
+        {
+          "surface": "Poznań Główny station",
+          "char_start": 14703,
+          "char_end": 14724,
+          "heading": "2.1. The proximate chain of events leading up to the occurrence, including actions taken by persons involved, the functioning of rolling stock and technical installations, the functioning of the operating system",
+          "page": 17,
+          "evidence": "train crew was supplemented by a driver with documented knowledge of the railway line section from Kobylnica station to Poznań Główny station. The train dispatcher at the \"PoA\" command box established the reason for the arrival at Poznań Główny station with the"
+        },
+        {
+          "surface": "Poznań Główny",
+          "char_start": 14814,
+          "char_end": 14827,
+          "heading": "2.1. The proximate chain of events leading up to the occurrence, including actions taken by persons involved, the functioning of rolling stock and technical installations, the functioning of the operating system",
+          "page": 17,
+          "evidence": "ation to Poznań Główny station. The train dispatcher at the \"PoA\" command box established the reason for the arrival at Poznań Główny station with the train driver and indicated the target track 70 without catenary for the locomotives to be delivered. S"
+        },
+        {
+          "surface": "Poznań Główny station",
+          "char_start": 14814,
+          "char_end": 14835,
+          "heading": "2.1. The proximate chain of events leading up to the occurrence, including actions taken by persons involved, the functioning of rolling stock and technical installations, the functioning of the operating system",
+          "page": 17,
+          "evidence": "ation to Poznań Główny station. The train dispatcher at the \"PoA\" command box established the reason for the arrival at Poznań Główny station with the train driver and indicated the target track 70 without catenary for the locomotives to be delivered. Subsequen"
+        },
+        {
+          "surface": "Poznań Główny",
+          "char_start": 15280,
+          "char_end": 15293,
+          "heading": "2.1. The proximate chain of events leading up to the occurrence, including actions taken by persons involved, the functioning of rolling stock and technical installations, the functioning of the operating system",
+          "page": 17,
+          "evidence": "o track 55 and to deliver it on track 70. After the driver had stopped the train in front of the B 1/2/4 home signal of Poznań Główny station set to the S1 \"Stop\" aspect, the driver instructor called the signaller at the \"PoA\" command box by radio-telep"
+        },
+        {
+          "surface": "Poznań Główny station",
+          "char_start": 15280,
+          "char_end": 15301,
+          "heading": "2.1. The proximate chain of events leading up to the occurrence, including actions taken by persons involved, the functioning of rolling stock and technical installations, the functioning of the operating system",
+          "page": 17,
+          "evidence": "o track 55 and to deliver it on track 70. After the driver had stopped the train in front of the B 1/2/4 home signal of Poznań Główny station set to the S1 \"Stop\" aspect, the driver instructor called the signaller at the \"PoA\" command box by radio-telephone, in"
+        },
+        {
+          "surface": "Poznań Główny",
+          "char_start": 16464,
+          "char_end": 16477,
+          "heading": "2.1. The proximate chain of events leading up to the occurrence, including actions taken by persons involved, the functioning of rolling stock and technical installations, the functioning of the operating system",
+          "page": 17,
+          "evidence": "on intermediate signal G2 aspect S13 \"Proceed at a speed not exceeding 40 km/h, and Stop at the next signal\" 1/2/m of Poznań Główny station with the (track 55 free, see Figure 3). Figure 3 - Computer mapping of train route from the G2 signal to the M5"
+        },
+        {
+          "surface": "Poznań Główny station",
+          "char_start": 16464,
+          "char_end": 16485,
+          "heading": "2.1. The proximate chain of events leading up to the occurrence, including actions taken by persons involved, the functioning of rolling stock and technical installations, the functioning of the operating system",
+          "page": 17,
+          "evidence": "on intermediate signal G2 aspect S13 \"Proceed at a speed not exceeding 40 km/h, and Stop at the next signal\" 1/2/m of Poznań Główny station with the (track 55 free, see Figure 3). Figure 3 - Computer mapping of train route from the G2 signal to the M51 signal"
+        },
+        {
+          "surface": "Poznań Główny",
+          "char_start": 16728,
+          "char_end": 16741,
+          "heading": "2.1. The proximate chain of events leading up to the occurrence, including actions taken by persons involved, the functioning of rolling stock and technical installations, the functioning of the operating system",
+          "page": 17,
+          "evidence": "9:18:37 hrs (source: Thales) At 09:20:26 hrs, the train passed intermediate signal G2 1/2/4 . Train THE 575001 entered Poznań Główny station at 09:21 hrs and continued at a speed not exceeding 32 km/h on tracks 51a and 51 towards track 51b to signal M5"
+        },
+        {
+          "surface": "Poznań Główny station",
+          "char_start": 16728,
+          "char_end": 16749,
+          "heading": "2.1. The proximate chain of events leading up to the occurrence, including actions taken by persons involved, the functioning of rolling stock and technical installations, the functioning of the operating system",
+          "page": 17,
+          "evidence": "9:18:37 hrs (source: Thales) At 09:20:26 hrs, the train passed intermediate signal G2 1/2/4 . Train THE 575001 entered Poznań Główny station at 09:21 hrs and continued at a speed not exceeding 32 km/h on tracks 51a and 51 towards track 51b to signal M51 1/2/4/"
+        },
+        {
+          "surface": "Poznań Główny",
+          "char_start": 19987,
+          "char_end": 20000,
+          "heading": "2.1. The proximate chain of events leading up to the occurrence, including actions taken by persons involved, the functioning of rolling stock and technical installations, the functioning of the operating system",
+          "page": 21,
+          "evidence": "rescue and emergency services. The driver instructor reported the occurrence by telephone to the traffic controller at Poznań Główny station, who notified the dispatcher. A Uniroller rescue vehicle from Poznań Piątkowo station and a maintenance train f"
+        },
+        {
+          "surface": "Poznań Główny station",
+          "char_start": 19987,
+          "char_end": 20008,
+          "heading": "2.1. The proximate chain of events leading up to the occurrence, including actions taken by persons involved, the functioning of rolling stock and technical installations, the functioning of the operating system",
+          "page": 21,
+          "evidence": "rescue and emergency services. The driver instructor reported the occurrence by telephone to the traffic controller at Poznań Główny station, who notified the dispatcher. A Uniroller rescue vehicle from Poznań Piątkowo station and a maintenance train from Pozn"
+        },
+        {
+          "surface": "Poznań Główny",
+          "char_start": 21230,
+          "char_end": 21243,
+          "heading": "Infrastructure Manager PKP PLK S.A.",
+          "page": 22,
+          "evidence": "fety of train traffic in the years 2021 - 2023, in accordance with the Construction Law and internal regulations at CTC Poznań Główny, the diagnostic team carried out inspections of the maintenance of the structure in terms of checking its technical con"
+        },
+        {
+          "surface": "Poznań Główny",
+          "char_start": 21697,
+          "char_end": 21710,
+          "heading": "Infrastructure Manager PKP PLK S.A.",
+          "page": 22,
+          "evidence": "ection 32 \"Train movement on the permissive aspect displayed on an intermediate signal\" of the technical regulations of Poznań Główny station, PoA command box, concerning the location of the route place for routes 𝐽53 51𝑏 2 , 𝐺151𝑏 2 , 𝐺2 51𝑏 2 behind"
+        },
+        {
+          "surface": "Poznań Główny station",
+          "char_start": 21697,
+          "char_end": 21718,
+          "heading": "Infrastructure Manager PKP PLK S.A.",
+          "page": 22,
+          "evidence": "ection 32 \"Train movement on the permissive aspect displayed on an intermediate signal\" of the technical regulations of Poznań Główny station, PoA command box, concerning the location of the route place for routes 𝐽53 51𝑏 2 , 𝐺151𝑏 2 , 𝐺2 51𝑏 2 behind the o"
+        },
+        {
+          "surface": "Poznań Główny",
+          "char_start": 23658,
+          "char_end": 23671,
+          "heading": "4.2. The safety management system of the involved railway undertaking(s) and infrastructure manager(s) including the basic elements stated in Article 9(3) of Directive (EU) 2016/798 and any EU legal implementing acts",
+          "page": 29,
+          "evidence": "egal implementing acts The entities involved in the railway occurrence that took place on 12 April 2022 at 09:22 hrs at Poznań Główny station at turnout no. 140 on track 51, at km -0.181 of railway line no. 351 Poznań Główny - Szczecin Główny, have Safe"
+        },
+        {
+          "surface": "Poznań Główny station",
+          "char_start": 23658,
+          "char_end": 23679,
+          "heading": "4.2. The safety management system of the involved railway undertaking(s) and infrastructure manager(s) including the basic elements stated in Article 9(3) of Directive (EU) 2016/798 and any EU legal implementing acts",
+          "page": 29,
+          "evidence": "egal implementing acts The entities involved in the railway occurrence that took place on 12 April 2022 at 09:22 hrs at Poznań Główny station at turnout no. 140 on track 51, at km -0.181 of railway line no. 351 Poznań Główny - Szczecin Główny, have Safety Manag"
+        },
+        {
+          "surface": "Poznań Główny",
+          "char_start": 23749,
+          "char_end": 23762,
+          "heading": "4.2. The safety management system of the involved railway undertaking(s) and infrastructure manager(s) including the basic elements stated in Article 9(3) of Directive (EU) 2016/798 and any EU legal implementing acts",
+          "page": 29,
+          "evidence": "2 April 2022 at 09:22 hrs at Poznań Główny station at turnout no. 140 on track 51, at km -0.181 of railway line no. 351 Poznań Główny - Szczecin Główny, have Safety Management Systems (SMS) approved by the President of the Rail Transport Office. The fol"
+        },
+        {
+          "surface": "Poznań Główny",
+          "char_start": 25421,
+          "char_end": 25434,
+          "heading": "4.2. The safety management system of the involved railway undertaking(s) and infrastructure manager(s) including the basic elements stated in Article 9(3) of Directive (EU) 2016/798 and any EU legal implementing acts",
+          "page": 29,
+          "evidence": "e provisions of SMS Procedure PG01 led to a breach of regulations, giving rise to factors that led to the occurrence at Poznań Główny station on 12 April 2022 at 09:22 hrs. ## 1. A summary of the analysis and conclusions with regard to the causes of th"
+        },
+        {
+          "surface": "Poznań Główny station",
+          "char_start": 25421,
+          "char_end": 25442,
+          "heading": "4.2. The safety management system of the involved railway undertaking(s) and infrastructure manager(s) including the basic elements stated in Article 9(3) of Directive (EU) 2016/798 and any EU legal implementing acts",
+          "page": 29,
+          "evidence": "e provisions of SMS Procedure PG01 led to a breach of regulations, giving rise to factors that led to the occurrence at Poznań Główny station on 12 April 2022 at 09:22 hrs. ## 1. A summary of the analysis and conclusions with regard to the causes of the occurr"
+        },
+        {
+          "surface": "Poznań Główny",
+          "char_start": 25857,
+          "char_end": 25870,
+          "heading": "1. A summary of the analysis and conclusions with regard to the causes of the occurrence",
+          "page": 32,
+          "evidence": "ack 55; - the \"station C\" signaller, carrying out the order of the dispatcher, accepted train THE 575001 on track 51 of Poznań Główny station with the intention to further direct it to track 55, which necessitated the use of an additional shunting route"
+        },
+        {
+          "surface": "Poznań Główny station",
+          "char_start": 25857,
+          "char_end": 25878,
+          "heading": "1. A summary of the analysis and conclusions with regard to the causes of the occurrence",
+          "page": 32,
+          "evidence": "ack 55; - the \"station C\" signaller, carrying out the order of the dispatcher, accepted train THE 575001 on track 51 of Poznań Główny station with the intention to further direct it to track 55, which necessitated the use of an additional shunting route. The si"
+        },
+        {
+          "surface": "Poznań Główny",
+          "char_start": 26607,
+          "char_end": 26620,
+          "heading": "1. A summary of the analysis and conclusions with regard to the causes of the occurrence",
+          "page": 32,
+          "evidence": "proceed to the shunting work plan briefing and establish route for the shunting run; - as part of the modernisation of Poznań Główny station, instead of installing an intermediate signal at track 51 ahead of turnout no. 140 with preservation of the ove"
+        },
+        {
+          "surface": "Poznań Główny station",
+          "char_start": 26607,
+          "char_end": 26628,
+          "heading": "1. A summary of the analysis and conclusions with regard to the causes of the occurrence",
+          "page": 32,
+          "evidence": "proceed to the shunting work plan briefing and establish route for the shunting run; - as part of the modernisation of Poznań Główny station, instead of installing an intermediate signal at track 51 ahead of turnout no. 140 with preservation of the overlap, a"
+        },
+        {
+          "surface": "Poznań Główny",
+          "char_start": 27840,
+          "char_end": 27853,
+          "heading": "1. A summary of the analysis and conclusions with regard to the causes of the occurrence",
+          "page": 32,
+          "evidence": "appropriate organisation of traffic through accepting of train THE 575001 on track 51b (route 𝐺151𝑏 2 ) of Poznań Główny station with a plan to further divert the train to track 55, with the possibility of using direct route 𝐺255 2 (diverti"
+        },
+        {
+          "surface": "Poznań Główny station",
+          "char_start": 27840,
+          "char_end": 27861,
+          "heading": "1. A summary of the analysis and conclusions with regard to the causes of the occurrence",
+          "page": 32,
+          "evidence": "appropriate organisation of traffic through accepting of train THE 575001 on track 51b (route 𝐺151𝑏 2 ) of Poznań Główny station with a plan to further divert the train to track 55, with the possibility of using direct route 𝐺255 2 (diverting to tr"
+        },
+        {
+          "surface": "Poznań Główny",
+          "char_start": 28831,
+          "char_end": 28845,
+          "heading": "1. A summary of the analysis and conclusions with regard to the causes of the occurrence",
+          "page": 32,
+          "evidence": "nań Railway Node E-20 . - 2) The adopted organisation of traffic of passenger trains terminating on track 51 at Poznań Główny station, with the application of the special order \"ZW\" by signallers to release train routes: 𝐽53 51𝑏 2 , 𝐺151𝑏 2 , 𝐺2"
+        },
+        {
+          "surface": "Poznań Główny station",
+          "char_start": 28831,
+          "char_end": 28853,
+          "heading": "1. A summary of the analysis and conclusions with regard to the causes of the occurrence",
+          "page": 32,
+          "evidence": "nań Railway Node E-20 . - 2) The adopted organisation of traffic of passenger trains terminating on track 51 at Poznań Główny station, with the application of the special order \"ZW\" by signallers to release train routes: 𝐽53 51𝑏 2 , 𝐺151𝑏 2 , 𝐺2 51𝑏 2 ,"
+        },
+        {
+          "surface": "Poznań Główny",
+          "char_start": 29073,
+          "char_end": 29087,
+          "heading": "1. A summary of the analysis and conclusions with regard to the causes of the occurrence",
+          "page": 32,
+          "evidence": "𝐺151𝑏 2 , 𝐺2 51𝑏 2 , causing a hazard to rail traffic safety. - 3) Non-compliance of the Technical Regulations of Poznań Główny station in Section 32, which establishes a route place for routes behind the \"IZ131c/d\" occupancy control section"
+        },
+        {
+          "surface": "Poznań Główny station",
+          "char_start": 29073,
+          "char_end": 29096,
+          "heading": "1. A summary of the analysis and conclusions with regard to the causes of the occurrence",
+          "page": 32,
+          "evidence": "𝐺151𝑏 2 , 𝐺2 51𝑏 2 , causing a hazard to rail traffic safety. - 3) Non-compliance of the Technical Regulations of Poznań Główny station in Section 32, which establishes a route place for routes behind the \"IZ131c/d\" occupancy control section instead b"
+        },
+        {
+          "surface": "Poznań Główny",
+          "char_start": 29510,
+          "char_end": 29523,
+          "heading": "2. Measures taken since the occurrence",
+          "page": 33,
+          "evidence": "easures taken since the occurrence At the request of the railway commission, Section 22 of the Technical Regulations of Poznań Główny Station received Amendment No. 3 reading: \" Due to the necessity of manual release of turnouts no. 140/141 and track No"
+        }
+      ]
+    },
+    {
+      "name": "Bydgoszcz Wschód Towarowa",
+      "surfaces": [
+        "Bydgoszcz Wschód Towarowa"
+      ],
+      "category": "freight terminal",
+      "relation": "route_point",
+      "relation_detail": "train departure station",
+      "confidence": 1.0,
+      "mentions": [
+        {
+          "surface": "Bydgoszcz Wschód Towarowa",
+          "char_start": 107,
+          "char_end": 132,
+          "heading": "I. SUMMARY",
+          "page": 5,
+          "evidence": "## I. SUMMARY Type of occurrence: Accident. Description: PKP CARGO S.A.'s train THE 575001 travelling from Bydgoszcz Wschód Towarowa to Poznań Główny consisted of active lead locomotive EU07-1529 and locomotive SM42-1290. The train was received"
+        },
+        {
+          "surface": "Bydgoszcz Wschód Towarowa",
+          "char_start": 9530,
+          "char_end": 9557,
+          "heading": "1.7. The description and identifiers of train(s) and their composition including the rolling stock involved and their registration numbers",
+          "page": 15,
+          "evidence": "r composition including the rolling stock involved and their registration numbers Train THE 575001 travelling from Bydgoszcz Wschód Towarowa to Poznań Główny, led by electric locomotive EU07-1259, including diesel locomotive 6Dg/B. Locomotive EU07-1259 o"
+        },
+        {
+          "surface": "Bydgoszcz Wschód Towarowa",
+          "char_start": 14090,
+          "char_end": 14115,
+          "heading": "2.1. The proximate chain of events leading up to the occurrence, including actions taken by persons involved, the functioning of rolling stock and technical installations, the functioning of the operating system",
+          "page": 17,
+          "evidence": "April 2022, on the basis of an individual timetable, train number THE 575001 of the carrier PKP CARGO was launched from Bydgoszcz Wschód Towarowa to Poznań Główny. The purpose of the train's arrival was to carry out RSC (Radio System Compatibility) tests of the on-"
+        }
+      ]
+    },
+    {
+      "name": "Poznań Wschód",
+      "surfaces": [
+        "Poznań Wschód",
+        "Poznań Wschód station"
+      ],
+      "category": "station",
+      "relation": "route_point",
+      "relation_detail": "direction of train arrival",
+      "confidence": 1.0,
+      "mentions": [
+        {
+          "surface": "Poznań Wschód",
+          "char_start": 277,
+          "char_end": 291,
+          "heading": "I. SUMMARY",
+          "page": 5,
+          "evidence": "ed of active lead locomotive EU07-1529 and locomotive SM42-1290. The train was received from the direction of Poznań Wschód station to Poznań Główny station at 09:21 hrs on the permissive aspect displayed on the B1/2/4 home signal. I"
+        },
+        {
+          "surface": "Poznań Wschód station",
+          "char_start": 277,
+          "char_end": 300,
+          "heading": "I. SUMMARY",
+          "page": 5,
+          "evidence": "ed of active lead locomotive EU07-1529 and locomotive SM42-1290. The train was received from the direction of Poznań Wschód station to Poznań Główny station at 09:21 hrs on the permissive aspect displayed on the B1/2/4 home signal. It then co"
+        }
+      ]
+    },
+    {
+      "name": "Kobylnica",
+      "surfaces": [
+        "Kobylnica",
+        "Kobylnica station"
+      ],
+      "category": "station",
+      "relation": "route_point",
+      "relation_detail": "crew change station",
+      "confidence": 1.0,
+      "mentions": [
+        {
+          "surface": "Kobylnica",
+          "char_start": 14409,
+          "char_end": 14418,
+          "heading": "2.1. The proximate chain of events leading up to the occurrence, including actions taken by persons involved, the functioning of rolling stock and technical installations, the functioning of the operating system",
+          "page": 17,
+          "evidence": "with the Global System for Mobile Communications - Railway (GSM-R) at Poznań Główny station. On the Bydgoszcz Główna - Kobylnica section, train THE 575001 was operated by a single driver instructor with knowledge of the railway line sections up to"
+        },
+        {
+          "surface": "Kobylnica",
+          "char_start": 14538,
+          "char_end": 14547,
+          "heading": "2.1. The proximate chain of events leading up to the occurrence, including actions taken by persons involved, the functioning of rolling stock and technical installations, the functioning of the operating system",
+          "page": 17,
+          "evidence": "section, train THE 575001 was operated by a single driver instructor with knowledge of the railway line sections up to Kobylnica station. At Kobylnica station, the train crew was supplemented by a driver with documented knowledge of the railway lin"
+        },
+        {
+          "surface": "Kobylnica station",
+          "char_start": 14538,
+          "char_end": 14555,
+          "heading": "2.1. The proximate chain of events leading up to the occurrence, including actions taken by persons involved, the functioning of rolling stock and technical installations, the functioning of the operating system",
+          "page": 17,
+          "evidence": "section, train THE 575001 was operated by a single driver instructor with knowledge of the railway line sections up to Kobylnica station. At Kobylnica station, the train crew was supplemented by a driver with documented knowledge of the railway line sectio"
+        },
+        {
+          "surface": "Kobylnica",
+          "char_start": 14560,
+          "char_end": 14569,
+          "heading": "2.1. The proximate chain of events leading up to the occurrence, including actions taken by persons involved, the functioning of rolling stock and technical installations, the functioning of the operating system",
+          "page": 17,
+          "evidence": "5001 was operated by a single driver instructor with knowledge of the railway line sections up to Kobylnica station. At Kobylnica station, the train crew was supplemented by a driver with documented knowledge of the railway line section from Kobylni"
+        },
+        {
+          "surface": "Kobylnica station",
+          "char_start": 14560,
+          "char_end": 14577,
+          "heading": "2.1. The proximate chain of events leading up to the occurrence, including actions taken by persons involved, the functioning of rolling stock and technical installations, the functioning of the operating system",
+          "page": 17,
+          "evidence": "5001 was operated by a single driver instructor with knowledge of the railway line sections up to Kobylnica station. At Kobylnica station, the train crew was supplemented by a driver with documented knowledge of the railway line section from Kobylnica stati"
+        },
+        {
+          "surface": "Kobylnica",
+          "char_start": 14682,
+          "char_end": 14691,
+          "heading": "2.1. The proximate chain of events leading up to the occurrence, including actions taken by persons involved, the functioning of rolling stock and technical installations, the functioning of the operating system",
+          "page": 17,
+          "evidence": "bylnica station, the train crew was supplemented by a driver with documented knowledge of the railway line section from Kobylnica station to Poznań Główny station. The train dispatcher at the \"PoA\" command box established the reason for the arrival"
+        },
+        {
+          "surface": "Kobylnica station",
+          "char_start": 14682,
+          "char_end": 14699,
+          "heading": "2.1. The proximate chain of events leading up to the occurrence, including actions taken by persons involved, the functioning of rolling stock and technical installations, the functioning of the operating system",
+          "page": 17,
+          "evidence": "bylnica station, the train crew was supplemented by a driver with documented knowledge of the railway line section from Kobylnica station to Poznań Główny station. The train dispatcher at the \"PoA\" command box established the reason for the arrival at Pozna"
+        }
+      ]
+    },
+    {
+      "name": "Bydgoszcz Główna",
+      "surfaces": [
+        "Bydgoszcz Główna"
+      ],
+      "category": "station",
+      "relation": "route_point",
+      "relation_detail": "start of line section",
+      "confidence": 0.95,
+      "mentions": [
+        {
+          "surface": "Bydgoszcz Główna",
+          "char_start": 14390,
+          "char_end": 14406,
+          "heading": "2.1. The proximate chain of events leading up to the occurrence, including actions taken by persons involved, the functioning of rolling stock and technical installations, the functioning of the operating system",
+          "page": 17,
+          "evidence": "-1529 and SM42-1290 with the Global System for Mobile Communications - Railway (GSM-R) at Poznań Główny station. On the Bydgoszcz Główna - Kobylnica section, train THE 575001 was operated by a single driver instructor with knowledge of the railway line sec"
+        }
+      ]
+    },
+    {
+      "name": "351",
+      "surfaces": [
+        "Railway line no. 351 Poznań Główny - Szczecin Główny",
+        "railway line no. 351 Poznań Główny - Szczecin Główny",
+        "line no. 351",
+        "351"
+      ],
+      "category": "line",
+      "relation": "site",
+      "relation_detail": "line where derailment occurred",
+      "confidence": 1.0,
+      "mentions": [
+        {
+          "surface": "Railway line no. 351 Poznań Główny - Szczecin Główny",
+          "char_start": 1763,
+          "char_end": 1815,
+          "heading": "I. SUMMARY",
+          "page": 5,
+          "evidence": "ready switched switch of turnout no. 140. Date of the occurrence: 12 April 2022, 09:22 hrs. Location of the occurrence: Railway line no. 351 Poznań Główny - Szczecin Główny, turnout no. 140 in track 51 of Poznań Główny station, km -0.181; geographical location 52°23'59.9\"N 16°54'37."
+        },
+        {
+          "surface": "line no. 351",
+          "char_start": 1771,
+          "char_end": 1783,
+          "heading": "I. SUMMARY",
+          "page": 5,
+          "evidence": "itched switch of turnout no. 140. Date of the occurrence: 12 April 2022, 09:22 hrs. Location of the occurrence: Railway line no. 351 Poznań Główny - Szczecin Główny, turnout no. 140 in track 51 of Poznań Główny station, km -0.181; geographical"
+        },
+        {
+          "surface": "351",
+          "char_start": 1780,
+          "char_end": 1783,
+          "heading": "I. SUMMARY",
+          "page": 5,
+          "evidence": "itch of turnout no. 140. Date of the occurrence: 12 April 2022, 09:22 hrs. Location of the occurrence: Railway line no. 351 Poznań Główny - Szczecin Główny, turnout no. 140 in track 51 of Poznań Główny station, km -0.181; geographical"
+        },
+        {
+          "surface": "railway line no. 351 Poznań Główny - Szczecin Główny",
+          "char_start": 5551,
+          "char_end": 5611,
+          "heading": "1.2 The date, exact time and location of the occurrence",
+          "page": 12,
+          "evidence": "took place on 12 April 2022 at 09:22 hrs, at Poznań Główny station, at junction no. 140 in track 51, km -0.181 of railway line no. 351 Poznań Główny - Szczecin Główny, the area of infrastructure manager PKP PLK S.A. Railway Line Plant in Poznań. ## 1.3. The description of the occur"
+        },
+        {
+          "surface": "line no. 351",
+          "char_start": 5560,
+          "char_end": 5574,
+          "heading": "1.2 The date, exact time and location of the occurrence",
+          "page": 12,
+          "evidence": "e on 12 April 2022 at 09:22 hrs, at Poznań Główny station, at junction no. 140 in track 51, km -0.181 of railway line no. 351 Poznań Główny - Szczecin Główny, the area of infrastructure manager PKP PLK S.A. Railway Line Plant in Poznań."
+        },
+        {
+          "surface": "351",
+          "char_start": 5571,
+          "char_end": 5574,
+          "heading": "1.2 The date, exact time and location of the occurrence",
+          "page": 12,
+          "evidence": "il 2022 at 09:22 hrs, at Poznań Główny station, at junction no. 140 in track 51, km -0.181 of railway line no. 351 Poznań Główny - Szczecin Główny, the area of infrastructure manager PKP PLK S.A. Railway Line Plant in Poznań."
+        },
+        {
+          "surface": "line no. 351",
+          "char_start": 6470,
+          "char_end": 6482,
+          "heading": "1.3. The description of the occurrence site, including weather and geographical conditions at the moment of the occurrence and if any works were carried out at or in the vicinity of the site",
+          "page": 12,
+          "evidence": "ew of the incident site (source: Geoportal) Track 51 where the occurrence took place is located on the station plane of line no. 351. The beginning of turnout no. 140, where the derailment occurred, is at km -0.181 of that line. The turnout allows pass"
+        },
+        {
+          "surface": "351",
+          "char_start": 6479,
+          "char_end": 6482,
+          "heading": "1.3. The description of the occurrence site, including weather and geographical conditions at the moment of the occurrence and if any works were carried out at or in the vicinity of the site",
+          "page": 12,
+          "evidence": "incident site (source: Geoportal) Track 51 where the occurrence took place is located on the station plane of line no. 351. The beginning of turnout no. 140, where the derailment occurred, is at km -0.181 of that line. The turnout allows pass"
+        },
+        {
+          "surface": "railway line no. 351 Poznań Główny - Szczecin Główny",
+          "char_start": 23728,
+          "char_end": 23780,
+          "heading": "4.2. The safety management system of the involved railway undertaking(s) and infrastructure manager(s) including the basic elements stated in Article 9(3) of Directive (EU) 2016/798 and any EU legal implementing acts",
+          "page": 29,
+          "evidence": "that took place on 12 April 2022 at 09:22 hrs at Poznań Główny station at turnout no. 140 on track 51, at km -0.181 of railway line no. 351 Poznań Główny - Szczecin Główny, have Safety Management Systems (SMS) approved by the President of the Rail Transport Office. The following procedure o"
+        },
+        {
+          "surface": "line no. 351",
+          "char_start": 23736,
+          "char_end": 23748,
+          "heading": "4.2. The safety management system of the involved railway undertaking(s) and infrastructure manager(s) including the basic elements stated in Article 9(3) of Directive (EU) 2016/798 and any EU legal implementing acts",
+          "page": 29,
+          "evidence": "ok place on 12 April 2022 at 09:22 hrs at Poznań Główny station at turnout no. 140 on track 51, at km -0.181 of railway line no. 351 Poznań Główny - Szczecin Główny, have Safety Management Systems (SMS) approved by the President of the Rail Transport O"
+        },
+        {
+          "surface": "351",
+          "char_start": 23745,
+          "char_end": 23748,
+          "heading": "4.2. The safety management system of the involved railway undertaking(s) and infrastructure manager(s) including the basic elements stated in Article 9(3) of Directive (EU) 2016/798 and any EU legal implementing acts",
+          "page": 29,
+          "evidence": "on 12 April 2022 at 09:22 hrs at Poznań Główny station at turnout no. 140 on track 51, at km -0.181 of railway line no. 351 Poznań Główny - Szczecin Główny, have Safety Management Systems (SMS) approved by the President of the Rail Transport O"
+        }
+      ]
+    },
+    {
+      "name": "-0.181",
+      "surfaces": [
+        "-0.181",
+        "km -0.181",
+        "km  -0.181"
+      ],
+      "category": "kilometre post",
+      "relation": "site",
+      "relation_detail": "derailment location",
+      "confidence": 1.0,
+      "mentions": [
+        {
+          "surface": "km -0.181",
+          "char_start": 1877,
+          "char_end": 1887,
+          "heading": "I. SUMMARY",
+          "page": 5,
+          "evidence": "ence: Railway line no. 351 Poznań Główny - Szczecin Główny, turnout no. 140 in track 51 of Poznań Główny station, km -0.181; geographical location 52°23'59.9\"N 16°54'37.9\"E. Consequences of the occurrence: Damaged turnout no. 140 and locomot"
+        },
+        {
+          "surface": "km  -0.181",
+          "char_start": 1877,
+          "char_end": 1887,
+          "heading": "I. SUMMARY",
+          "page": 5,
+          "evidence": "ence: Railway line no. 351 Poznań Główny - Szczecin Główny, turnout no. 140 in track 51 of Poznań Główny station, km -0.181; geographical location 52°23'59.9\"N 16°54'37.9\"E. Consequences of the occurrence: Damaged turnout no. 140 and locomot"
+        },
+        {
+          "surface": "-0.181",
+          "char_start": 1881,
+          "char_end": 1887,
+          "heading": "I. SUMMARY",
+          "page": 5,
+          "evidence": ": Railway line no. 351 Poznań Główny - Szczecin Główny, turnout no. 140 in track 51 of Poznań Główny station, km -0.181; geographical location 52°23'59.9\"N 16°54'37.9\"E. Consequences of the occurrence: Damaged turnout no. 140 and locomot"
+        },
+        {
+          "surface": "km -0.181",
+          "char_start": 5535,
+          "char_end": 5545,
+          "heading": "1.2 The date, exact time and location of the occurrence",
+          "page": 12,
+          "evidence": "The occurrence took place on 12 April 2022 at 09:22 hrs, at Poznań Główny station, at junction no. 140 in track 51, km -0.181 of railway line no. 351 Poznań Główny - Szczecin Główny, the area of infrastructure manager PKP PLK S.A. R"
+        },
+        {
+          "surface": "km  -0.181",
+          "char_start": 5535,
+          "char_end": 5545,
+          "heading": "1.2 The date, exact time and location of the occurrence",
+          "page": 12,
+          "evidence": "The occurrence took place on 12 April 2022 at 09:22 hrs, at Poznań Główny station, at junction no. 140 in track 51, km -0.181 of railway line no. 351 Poznań Główny - Szczecin Główny, the area of infrastructure manager PKP PLK S.A. R"
+        },
+        {
+          "surface": "-0.181",
+          "char_start": 5539,
+          "char_end": 5545,
+          "heading": "1.2 The date, exact time and location of the occurrence",
+          "page": 12,
+          "evidence": "occurrence took place on 12 April 2022 at 09:22 hrs, at Poznań Główny station, at junction no. 140 in track 51, km -0.181 of railway line no. 351 Poznań Główny - Szczecin Główny, the area of infrastructure manager PKP PLK S.A. R"
+        },
+        {
+          "surface": "km -0.181",
+          "char_start": 6555,
+          "char_end": 6564,
+          "heading": "1.3. The description of the occurrence site, including weather and geographical conditions at the moment of the occurrence and if any works were carried out at or in the vicinity of the site",
+          "page": 12,
+          "evidence": "is located on the station plane of line no. 351. The beginning of turnout no. 140, where the derailment occurred, is at km -0.181 of that line. The turnout allows passage from track 51 onto track 55 via turnout route 140/141 and vice versa. Ahead of"
+        },
+        {
+          "surface": "km  -0.181",
+          "char_start": 6555,
+          "char_end": 6564,
+          "heading": "1.3. The description of the occurrence site, including weather and geographical conditions at the moment of the occurrence and if any works were carried out at or in the vicinity of the site",
+          "page": 12,
+          "evidence": "is located on the station plane of line no. 351. The beginning of turnout no. 140, where the derailment occurred, is at km -0.181 of that line. The turnout allows passage from track 51 onto track 55 via turnout route 140/141 and vice versa. Ahead of"
+        },
+        {
+          "surface": "-0.181",
+          "char_start": 6558,
+          "char_end": 6564,
+          "heading": "1.3. The description of the occurrence site, including weather and geographical conditions at the moment of the occurrence and if any works were carried out at or in the vicinity of the site",
+          "page": 12,
+          "evidence": "located on the station plane of line no. 351. The beginning of turnout no. 140, where the derailment occurred, is at km -0.181 of that line. The turnout allows passage from track 51 onto track 55 via turnout route 140/141 and vice versa. Ahead of"
+        },
+        {
+          "surface": "km -0.181",
+          "char_start": 23715,
+          "char_end": 23724,
+          "heading": "4.2. The safety management system of the involved railway undertaking(s) and infrastructure manager(s) including the basic elements stated in Article 9(3) of Directive (EU) 2016/798 and any EU legal implementing acts",
+          "page": 29,
+          "evidence": "ay occurrence that took place on 12 April 2022 at 09:22 hrs at Poznań Główny station at turnout no. 140 on track 51, at km -0.181 of railway line no. 351 Poznań Główny - Szczecin Główny, have Safety Management Systems (SMS) approved by the President"
+        },
+        {
+          "surface": "km  -0.181",
+          "char_start": 23715,
+          "char_end": 23724,
+          "heading": "4.2. The safety management system of the involved railway undertaking(s) and infrastructure manager(s) including the basic elements stated in Article 9(3) of Directive (EU) 2016/798 and any EU legal implementing acts",
+          "page": 29,
+          "evidence": "ay occurrence that took place on 12 April 2022 at 09:22 hrs at Poznań Główny station at turnout no. 140 on track 51, at km -0.181 of railway line no. 351 Poznań Główny - Szczecin Główny, have Safety Management Systems (SMS) approved by the President"
+        },
+        {
+          "surface": "-0.181",
+          "char_start": 23718,
+          "char_end": 23724,
+          "heading": "4.2. The safety management system of the involved railway undertaking(s) and infrastructure manager(s) including the basic elements stated in Article 9(3) of Directive (EU) 2016/798 and any EU legal implementing acts",
+          "page": 29,
+          "evidence": "occurrence that took place on 12 April 2022 at 09:22 hrs at Poznań Główny station at turnout no. 140 on track 51, at km -0.181 of railway line no. 351 Poznań Główny - Szczecin Główny, have Safety Management Systems (SMS) approved by the President"
+        }
+      ]
+    },
+    {
+      "name": "turnout no. 140",
+      "surfaces": [
+        "turnout no. 140",
+        "turnout no.  140",
+        "junction no. 140",
+        "turnouts no. 140/141"
+      ],
+      "category": "switch",
+      "relation": "site",
+      "relation_detail": "switch moved underneath locomotive",
+      "confidence": 1.0,
+      "mentions": [
+        {
+          "surface": "turnout no. 140",
+          "char_start": 1229,
+          "char_end": 1244,
+          "heading": "I. SUMMARY",
+          "page": 5,
+          "evidence": "M55. As a result of the command (despite train THE 575001 proceeded at a speed of approximately 6 km/h), the switch of turnout no. 140 on the route was moved to the minus (-) position, directing it to turnout no. 141 on track 55. At that time, lead locom"
+        },
+        {
+          "surface": "turnout no.  140",
+          "char_start": 1229,
+          "char_end": 1244,
+          "heading": "I. SUMMARY",
+          "page": 5,
+          "evidence": "M55. As a result of the command (despite train THE 575001 proceeded at a speed of approximately 6 km/h), the switch of turnout no. 140 on the route was moved to the minus (-) position, directing it to turnout no. 141 on track 55. At that time, lead locom"
+        },
+        {
+          "surface": "turnout no. 140",
+          "char_start": 1400,
+          "char_end": 1416,
+          "heading": "I. SUMMARY",
+          "page": 5,
+          "evidence": "(-) position, directing it to turnout no. 141 on track 55. At that time, lead locomotive EU07-1529 was passing through turnout no. 140 and double tracking took place. This caused the locomotive to derail with two wheelstes of the first bogie and the fi"
+        },
+        {
+          "surface": "turnout no.  140",
+          "char_start": 1400,
+          "char_end": 1416,
+          "heading": "I. SUMMARY",
+          "page": 5,
+          "evidence": "(-) position, directing it to turnout no. 141 on track 55. At that time, lead locomotive EU07-1529 was passing through turnout no. 140 and double tracking took place. This caused the locomotive to derail with two wheelstes of the first bogie and the fi"
+        },
+        {
+          "surface": "turnout no. 140",
+          "char_start": 1668,
+          "char_end": 1683,
+          "heading": "I. SUMMARY",
+          "page": 5,
+          "evidence": "t of the second bogie. The second locomotive did not derail because it entered the already switched switch of turnout no. 140. Date of the occurrence: 12 April 2022, 09:22 hrs. Location of the occurrence: Railway line no. 351 Poznań Główny - Szc"
+        },
+        {
+          "surface": "turnout no.  140",
+          "char_start": 1668,
+          "char_end": 1683,
+          "heading": "I. SUMMARY",
+          "page": 5,
+          "evidence": "t of the second bogie. The second locomotive did not derail because it entered the already switched switch of turnout no. 140. Date of the occurrence: 12 April 2022, 09:22 hrs. Location of the occurrence: Railway line no. 351 Poznań Główny - Szc"
+        },
+        {
+          "surface": "turnout no. 140",
+          "char_start": 1817,
+          "char_end": 1832,
+          "heading": "I. SUMMARY",
+          "page": 5,
+          "evidence": "occurrence: 12 April 2022, 09:22 hrs. Location of the occurrence: Railway line no. 351 Poznań Główny - Szczecin Główny, turnout no. 140 in track 51 of Poznań Główny station, km -0.181; geographical location 52°23'59.9\"N 16°54'37.9\"E. Consequences"
+        },
+        {
+          "surface": "turnout no.  140",
+          "char_start": 1817,
+          "char_end": 1832,
+          "heading": "I. SUMMARY",
+          "page": 5,
+          "evidence": "occurrence: 12 April 2022, 09:22 hrs. Location of the occurrence: Railway line no. 351 Poznań Główny - Szczecin Główny, turnout no. 140 in track 51 of Poznań Główny station, km -0.181; geographical location 52°23'59.9\"N 16°54'37.9\"E. Consequences"
+        },
+        {
+          "surface": "turnout no. 140",
+          "char_start": 1980,
+          "char_end": 1995,
+          "heading": "I. SUMMARY",
+          "page": 5,
+          "evidence": "łówny station, km -0.181; geographical location 52°23'59.9\"N 16°54'37.9\"E. Consequences of the occurrence: Damaged turnout no. 140 and locomotive EU07-1529. Station track 51 from Tm60 to the fouling point of turnout no. 140 out of service until compl"
+        },
+        {
+          "surface": "turnout no.  140",
+          "char_start": 1980,
+          "char_end": 1995,
+          "heading": "I. SUMMARY",
+          "page": 5,
+          "evidence": "łówny station, km -0.181; geographical location 52°23'59.9\"N 16°54'37.9\"E. Consequences of the occurrence: Damaged turnout no. 140 and locomotive EU07-1529. Station track 51 from Tm60 to the fouling point of turnout no. 140 out of service until compl"
+        },
+        {
+          "surface": "turnout no. 140",
+          "char_start": 2073,
+          "char_end": 2088,
+          "heading": "I. SUMMARY",
+          "page": 5,
+          "evidence": "of the occurrence: Damaged turnout no. 140 and locomotive EU07-1529. Station track 51 from Tm60 to the fouling point of turnout no. 140 out of service until completion of repairs. ## Internal instructions of infrastructure manager PKP PLK S.A. - 1) Ir-1"
+        },
+        {
+          "surface": "turnout no.  140",
+          "char_start": 2073,
+          "char_end": 2088,
+          "heading": "I. SUMMARY",
+          "page": 5,
+          "evidence": "of the occurrence: Damaged turnout no. 140 and locomotive EU07-1529. Station track 51 from Tm60 to the fouling point of turnout no. 140 out of service until completion of repairs. ## Internal instructions of infrastructure manager PKP PLK S.A. - 1) Ir-1"
+        },
+        {
+          "surface": "turnout no. 140",
+          "char_start": 4983,
+          "char_end": 4998,
+          "heading": "1.1. The description of the occurrence type",
+          "page": 12,
+          "evidence": "lusions presented. ## 1.1. The description of the occurrence type An accident involving the switching of the switch in turnout no. 140 installed in station track 51 of Poznań Główny station underneath a passing locomotive EU07-1529 leading train THE 5750"
+        },
+        {
+          "surface": "turnout no.  140",
+          "char_start": 4983,
+          "char_end": 4998,
+          "heading": "1.1. The description of the occurrence type",
+          "page": 12,
+          "evidence": "lusions presented. ## 1.1. The description of the occurrence type An accident involving the switching of the switch in turnout no. 140 installed in station track 51 of Poznań Główny station underneath a passing locomotive EU07-1529 leading train THE 5750"
+        },
+        {
+          "surface": "turnout no. 140",
+          "char_start": 5339,
+          "char_end": 5354,
+          "heading": "1.1. The description of the occurrence type",
+          "page": 12,
+          "evidence": "st wheelset of the second bogie. The second locomotive did not derail because it entered the already switched switch of turnout no. 140. ## 1.2 The date, exact time and location of the occurrence The occurrence took place on 12 April 2022 at 09:22 hrs, a"
+        },
+        {
+          "surface": "turnout no.  140",
+          "char_start": 5339,
+          "char_end": 5354,
+          "heading": "1.1. The description of the occurrence type",
+          "page": 12,
+          "evidence": "st wheelset of the second bogie. The second locomotive did not derail because it entered the already switched switch of turnout no. 140. ## 1.2 The date, exact time and location of the occurrence The occurrence took place on 12 April 2022 at 09:22 hrs, a"
+        },
+        {
+          "surface": "junction no. 140",
+          "char_start": 5502,
+          "char_end": 5518,
+          "heading": "1.2 The date, exact time and location of the occurrence",
+          "page": 12,
+          "evidence": "me and location of the occurrence The occurrence took place on 12 April 2022 at 09:22 hrs, at Poznań Główny station, at junction no. 140 in track 51, km -0.181 of railway line no. 351 Poznań Główny - Szczecin Główny, the area of infrastruc"
+        },
+        {
+          "surface": "turnout no. 140",
+          "char_start": 6501,
+          "char_end": 6516,
+          "heading": "1.3. The description of the occurrence site, including weather and geographical conditions at the moment of the occurrence and if any works were carried out at or in the vicinity of the site",
+          "page": 12,
+          "evidence": ": Geoportal) Track 51 where the occurrence took place is located on the station plane of line no. 351. The beginning of turnout no. 140, where the derailment occurred, is at km -0.181 of that line. The turnout allows passage from track 51 onto track 55 vi"
+        },
+        {
+          "surface": "turnout no.  140",
+          "char_start": 6501,
+          "char_end": 6516,
+          "heading": "1.3. The description of the occurrence site, including weather and geographical conditions at the moment of the occurrence and if any works were carried out at or in the vicinity of the site",
+          "page": 12,
+          "evidence": ": Geoportal) Track 51 where the occurrence took place is located on the station plane of line no. 351. The beginning of turnout no. 140, where the derailment occurred, is at km -0.181 of that line. The turnout allows passage from track 51 onto track 55 vi"
+        },
+        {
+          "surface": "turnout no. 140",
+          "char_start": 6685,
+          "char_end": 6700,
+          "heading": "1.3. The description of the occurrence site, including weather and geographical conditions at the moment of the occurrence and if any works were carried out at or in the vicinity of the site",
+          "page": 12,
+          "evidence": "of that line. The turnout allows passage from track 51 onto track 55 via turnout route 140/141 and vice versa. Ahead of turnout no. 140, on the right, there is a dwarf shunting disc Tm60 relating to track 51. Along the left-hand side of track 51 (looking"
+        },
+        {
+          "surface": "turnout no.  140",
+          "char_start": 6685,
+          "char_end": 6700,
+          "heading": "1.3. The description of the occurrence site, including weather and geographical conditions at the moment of the occurrence and if any works were carried out at or in the vicinity of the site",
+          "page": 12,
+          "evidence": "of that line. The turnout allows passage from track 51 onto track 55 via turnout route 140/141 and vice versa. Ahead of turnout no. 140, on the right, there is a dwarf shunting disc Tm60 relating to track 51. Along the left-hand side of track 51 (looking"
+        },
+        {
+          "surface": "turnout no. 140",
+          "char_start": 8084,
+          "char_end": 8099,
+          "heading": "c) rolling stock, infrastructure and the environment",
+          "page": 15,
+          "evidence": "maged. The locomotive was sent for wheelset reprofiling. There was no other damage to the train set. The half switch of turnout no. 140, the wheel detector and 35 alloy bolts were damaged. There were no losses to the environment. ## 1.5. The description"
+        },
+        {
+          "surface": "turnout no.  140",
+          "char_start": 8084,
+          "char_end": 8099,
+          "heading": "c) rolling stock, infrastructure and the environment",
+          "page": 15,
+          "evidence": "maged. The locomotive was sent for wheelset reprofiling. There was no other damage to the train set. The half switch of turnout no. 140, the wheel detector and 35 alloy bolts were damaged. There were no losses to the environment. ## 1.5. The description"
+        },
+        {
+          "surface": "turnout no. 140",
+          "char_start": 8458,
+          "char_end": 8473,
+          "heading": "1.5. The description of other consequences, including the impact of the occurrence in the regular operations of the actors involved",
+          "page": 15,
+          "evidence": "ult of the occurrence, track 51 at Poznań Główny station was closed from the shunting disc Tm60 to the fouling point of turnout no. 140, with the overhead line over tracks 51, 55, 57 and 62 de-energised. The occurrence did not affect the regularity of tra"
+        },
+        {
+          "surface": "turnout no.  140",
+          "char_start": 8458,
+          "char_end": 8473,
+          "heading": "1.5. The description of other consequences, including the impact of the occurrence in the regular operations of the actors involved",
+          "page": 15,
+          "evidence": "ult of the occurrence, track 51 at Poznań Główny station was closed from the shunting disc Tm60 to the fouling point of turnout no. 140, with the overhead line over tracks 51, 55, 57 and 62 de-energised. The occurrence did not affect the regularity of tra"
+        },
+        {
+          "surface": "turnout no. 140",
+          "char_start": 11896,
+          "char_end": 11911,
+          "heading": "1.9. Other information relevant for the purpose of the description of the occurrence and background information",
+          "page": 16,
+          "evidence": "ernisation of Poznań Główny station did not provide for the installation of an intermediate signal at track 51 ahead of turnout no. 140 with preservation of the overlap, but instead a Tm60 dwarf shunting disc was designed and installed, allowing shunting"
+        },
+        {
+          "surface": "turnout no.  140",
+          "char_start": 11896,
+          "char_end": 11911,
+          "heading": "1.9. Other information relevant for the purpose of the description of the occurrence and background information",
+          "page": 16,
+          "evidence": "ernisation of Poznań Główny station did not provide for the installation of an intermediate signal at track 51 ahead of turnout no. 140 with preservation of the overlap, but instead a Tm60 dwarf shunting disc was designed and installed, allowing shunting"
+        },
+        {
+          "surface": "turnout no. 140",
+          "char_start": 17617,
+          "char_end": 17632,
+          "heading": "2.1. The proximate chain of events leading up to the occurrence, including actions taken by persons involved, the functioning of rolling stock and technical installations, the functioning of the operating system",
+          "page": 18,
+          "evidence": "09:22:25 hrs, the train occupied switch isolation Iz140, i.e. it drove two axles of the first bogie onto the switch of turnout no. 140 directing straight ahead (plus (+) position) at the speed of 19 km/h. Figure 7 - Occupation of switch section IZ140/141"
+        },
+        {
+          "surface": "turnout no.  140",
+          "char_start": 17617,
+          "char_end": 17632,
+          "heading": "2.1. The proximate chain of events leading up to the occurrence, including actions taken by persons involved, the functioning of rolling stock and technical installations, the functioning of the operating system",
+          "page": 18,
+          "evidence": "09:22:25 hrs, the train occupied switch isolation Iz140, i.e. it drove two axles of the first bogie onto the switch of turnout no. 140 directing straight ahead (plus (+) position) at the speed of 19 km/h. Figure 7 - Occupation of switch section IZ140/141"
+        },
+        {
+          "surface": "turnout no. 140",
+          "char_start": 17839,
+          "char_end": 17854,
+          "heading": "2.1. The proximate chain of events leading up to the occurrence, including actions taken by persons involved, the functioning of rolling stock and technical installations, the functioning of the operating system",
+          "page": 19,
+          "evidence": "ation of switch section IZ140/141 and release of track 51, 09:22:25 hrs (source: Thales) At 09:22:29 hrs, the switch of turnout no. 140 gained control in the left (-) position and the second bogie was directed with its two wheelsets towards turnout no. 14"
+        },
+        {
+          "surface": "turnout no.  140",
+          "char_start": 17839,
+          "char_end": 17854,
+          "heading": "2.1. The proximate chain of events leading up to the occurrence, including actions taken by persons involved, the functioning of rolling stock and technical installations, the functioning of the operating system",
+          "page": 19,
+          "evidence": "ation of switch section IZ140/141 and release of track 51, 09:22:25 hrs (source: Thales) At 09:22:29 hrs, the switch of turnout no. 140 gained control in the left (-) position and the second bogie was directed with its two wheelsets towards turnout no. 14"
+        },
+        {
+          "surface": "turnout no. 140",
+          "char_start": 18160,
+          "char_end": 18175,
+          "heading": "2.1. The proximate chain of events leading up to the occurrence, including actions taken by persons involved, the functioning of rolling stock and technical installations, the functioning of the operating system",
+          "page": 19,
+          "evidence": "e first bogie was going straight forward, and the second bogie was going to in the turning direction of turnout no. 140. At 09:22:30 hrs, the switch of turnout no. 141 gained control in the left (-) position. At 09:22:30 hrs, the IT51 trac"
+        },
+        {
+          "surface": "turnout no.  140",
+          "char_start": 18160,
+          "char_end": 18175,
+          "heading": "2.1. The proximate chain of events leading up to the occurrence, including actions taken by persons involved, the functioning of rolling stock and technical installations, the functioning of the operating system",
+          "page": 19,
+          "evidence": "e first bogie was going straight forward, and the second bogie was going to in the turning direction of turnout no. 140. At 09:22:30 hrs, the switch of turnout no. 141 gained control in the left (-) position. At 09:22:30 hrs, the IT51 trac"
+        },
+        {
+          "surface": "turnout no. 140",
+          "char_start": 18633,
+          "char_end": 18648,
+          "heading": "2.1. The proximate chain of events leading up to the occurrence, including actions taken by persons involved, the functioning of rolling stock and technical installations, the functioning of the operating system",
+          "page": 19,
+          "evidence": "e derailment, the said wheel hits the right guide rail of the turnout and the first bogie is displaced to the inside of turnout no. 140. As a result of the impact on the guide rail, the locomotive bumps up violently, the bolt coupling is disconnected and"
+        },
+        {
+          "surface": "turnout no.  140",
+          "char_start": 18633,
+          "char_end": 18648,
+          "heading": "2.1. The proximate chain of events leading up to the occurrence, including actions taken by persons involved, the functioning of rolling stock and technical installations, the functioning of the operating system",
+          "page": 19,
+          "evidence": "e derailment, the said wheel hits the right guide rail of the turnout and the first bogie is displaced to the inside of turnout no. 140. As a result of the impact on the guide rail, the locomotive bumps up violently, the bolt coupling is disconnected and"
+        },
+        {
+          "surface": "turnout no. 140",
+          "char_start": 19077,
+          "char_end": 19093,
+          "heading": "2.1. The proximate chain of events leading up to the occurrence, including actions taken by persons involved, the functioning of rolling stock and technical installations, the functioning of the operating system",
+          "page": 19,
+          "evidence": "first locomotive did not derail. The second locomotive did not derail because it entered the already switched switch of turnout no. 140. Locomotive EU07-1529 travelled approximately 19 m in the derailed state. As a result of the derailment,"
+        },
+        {
+          "surface": "turnout no.  140",
+          "char_start": 19077,
+          "char_end": 19093,
+          "heading": "2.1. The proximate chain of events leading up to the occurrence, including actions taken by persons involved, the functioning of rolling stock and technical installations, the functioning of the operating system",
+          "page": 19,
+          "evidence": "first locomotive did not derail. The second locomotive did not derail because it entered the already switched switch of turnout no. 140. Locomotive EU07-1529 travelled approximately 19 m in the derailed state. As a result of the derailment,"
+        },
+        {
+          "surface": "turnout no. 140",
+          "char_start": 23683,
+          "char_end": 23698,
+          "heading": "4.2. The safety management system of the involved railway undertaking(s) and infrastructure manager(s) including the basic elements stated in Article 9(3) of Directive (EU) 2016/798 and any EU legal implementing acts",
+          "page": 29,
+          "evidence": "e entities involved in the railway occurrence that took place on 12 April 2022 at 09:22 hrs at Poznań Główny station at turnout no. 140 on track 51, at km -0.181 of railway line no. 351 Poznań Główny - Szczecin Główny, have Safety Management Systems (SMS)"
+        },
+        {
+          "surface": "turnout no.  140",
+          "char_start": 23683,
+          "char_end": 23698,
+          "heading": "4.2. The safety management system of the involved railway undertaking(s) and infrastructure manager(s) including the basic elements stated in Article 9(3) of Directive (EU) 2016/798 and any EU legal implementing acts",
+          "page": 29,
+          "evidence": "e entities involved in the railway occurrence that took place on 12 April 2022 at 09:22 hrs at Poznań Główny station at turnout no. 140 on track 51, at km -0.181 of railway line no. 351 Poznań Główny - Szczecin Główny, have Safety Management Systems (SMS)"
+        },
+        {
+          "surface": "turnout no. 140",
+          "char_start": 26696,
+          "char_end": 26711,
+          "heading": "1. A summary of the analysis and conclusions with regard to the causes of the occurrence",
+          "page": 32,
+          "evidence": "s part of the modernisation of Poznań Główny station, instead of installing an intermediate signal at track 51 ahead of turnout no. 140 with preservation of the overlap, a Tm60 dwarf shunting disc was designed and installed. The adopted traffic organisati"
+        },
+        {
+          "surface": "turnout no.  140",
+          "char_start": 26696,
+          "char_end": 26711,
+          "heading": "1. A summary of the analysis and conclusions with regard to the causes of the occurrence",
+          "page": 32,
+          "evidence": "s part of the modernisation of Poznań Główny station, instead of installing an intermediate signal at track 51 ahead of turnout no. 140 with preservation of the overlap, a Tm60 dwarf shunting disc was designed and installed. The adopted traffic organisati"
+        },
+        {
+          "surface": "turnout no. 140",
+          "char_start": 27481,
+          "char_end": 27496,
+          "heading": "1. A summary of the analysis and conclusions with regard to the causes of the occurrence",
+          "page": 32,
+          "evidence": "ain THE 575001 was proceeding on track 51 towards track 51b to execute train route G251b 2 , which led to the switch of turnout no. 140 to be switched to the minus (-) position while being entered by locomotive EU07-1529, and to the derailment of the loco"
+        },
+        {
+          "surface": "turnout no.  140",
+          "char_start": 27481,
+          "char_end": 27496,
+          "heading": "1. A summary of the analysis and conclusions with regard to the causes of the occurrence",
+          "page": 32,
+          "evidence": "ain THE 575001 was proceeding on track 51 towards track 51b to execute train route G251b 2 , which led to the switch of turnout no. 140 to be switched to the minus (-) position while being entered by locomotive EU07-1529, and to the derailment of the loco"
+        },
+        {
+          "surface": "turnout no. 140",
+          "char_start": 29226,
+          "char_end": 29243,
+          "heading": "1. A summary of the analysis and conclusions with regard to the causes of the occurrence",
+          "page": 32,
+          "evidence": "ion 32, which establishes a route place for routes behind the \"IZ131c/d\" occupancy control section instead behind the turnout no. 140 occupancy detection section, as provided in : 𝐽53 51𝑏 2 , 𝐺151𝑏 2 , 𝐺2 51𝑏 2 route sheets, posing a hazard to ra"
+        },
+        {
+          "surface": "turnout no.  140",
+          "char_start": 29226,
+          "char_end": 29243,
+          "heading": "1. A summary of the analysis and conclusions with regard to the causes of the occurrence",
+          "page": 32,
+          "evidence": "ion 32, which establishes a route place for routes behind the \"IZ131c/d\" occupancy control section instead behind the turnout no. 140 occupancy detection section, as provided in : 𝐽53 51𝑏 2 , 𝐺151𝑏 2 , 𝐺2 51𝑏 2 route sheets, posing a hazard to ra"
+        },
+        {
+          "surface": "turnouts no. 140/141",
+          "char_start": 29610,
+          "char_end": 29630,
+          "heading": "2. Measures taken since the occurrence",
+          "page": 33,
+          "evidence": "ical Regulations of Poznań Główny Station received Amendment No. 3 reading: \" Due to the necessity of manual release of turnouts no. 140/141 and track No. 51b for train routes from signals G1, G2, J53 to track no. 51 (routes G11 51 ; G22 51 ; J532 51 ) - the p"
+        },
+        {
+          "surface": "turnouts no. 140/141",
+          "char_start": 29851,
+          "char_end": 29873,
+          "heading": "2. Measures taken since the occurrence",
+          "page": 33,
+          "evidence": "; J532 51 ) - the place of train head stop shall be indicator \"W4 \"positioned on the left side of track no. 51 ahead of turnouts no. 140/141. The continuation of train movement (from indicator W4) may take place on the permissive aspect on signal"
+        }
+      ]
+    },
+    {
+      "name": "turnout no. 141",
+      "surfaces": [
+        "turnout no. 141",
+        "turnouts no. 140/141"
+      ],
+      "category": "switch",
+      "relation": "site",
+      "relation_detail": "switch set during route change",
+      "confidence": 0.95,
+      "mentions": [
+        {
+          "surface": "turnout no. 141",
+          "char_start": 1311,
+          "char_end": 1326,
+          "heading": "I. SUMMARY",
+          "page": 5,
+          "evidence": "approximately 6 km/h), the switch of turnout no. 140 on the route was moved to the minus (-) position, directing it to turnout no. 141 on track 55. At that time, lead locomotive EU07-1529 was passing through turnout no. 140 and double tracking took pl"
+        },
+        {
+          "surface": "turnout no. 141",
+          "char_start": 7214,
+          "char_end": 7229,
+          "heading": "1.3. The description of the occurrence site, including weather and geographical conditions at the moment of the occurrence and if any works were carried out at or in the vicinity of the site",
+          "page": 13,
+          "evidence": "f Platform 8 there is a sand-cushioned buffer stop which is the terminus of track 55a, leading to the lefthand ordinary turnout no. 141 from which track 55 starts. Along the track 55a and 55 buffer stop there is Platform 7 (formerly 4a), 184 m long and 55"
+        },
+        {
+          "surface": "turnout no. 141",
+          "char_start": 17960,
+          "char_end": 17975,
+          "heading": "2.1. The proximate chain of events leading up to the occurrence, including actions taken by persons involved, the functioning of rolling stock and technical installations, the functioning of the operating system",
+          "page": 19,
+          "evidence": "urnout no. 140 gained control in the left (-) position and the second bogie was directed with its two wheelsets towards turnout no. 141, i.e. double-track running of locomotive EU07-1529 occurred: the first bogie was going straight forward, and t"
+        },
+        {
+          "surface": "turnout no. 141",
+          "char_start": 18208,
+          "char_end": 18223,
+          "heading": "2.1. The proximate chain of events leading up to the occurrence, including actions taken by persons involved, the functioning of rolling stock and technical installations, the functioning of the operating system",
+          "page": 19,
+          "evidence": "and the second bogie was going to in the turning direction of turnout no. 140. At 09:22:30 hrs, the switch of turnout no. 141 gained control in the left (-) position. At 09:22:30 hrs, the IT51 track section is released. As a result of the double"
+        },
+        {
+          "surface": "turnouts no. 140/141",
+          "char_start": 29610,
+          "char_end": 29630,
+          "heading": "2. Measures taken since the occurrence",
+          "page": 33,
+          "evidence": "ical Regulations of Poznań Główny Station received Amendment No. 3 reading: \" Due to the necessity of manual release of turnouts no. 140/141 and track No. 51b for train routes from signals G1, G2, J53 to track no. 51 (routes G11 51 ; G22 51 ; J532 51 ) - the p"
+        },
+        {
+          "surface": "turnouts no. 140/141",
+          "char_start": 29851,
+          "char_end": 29873,
+          "heading": "2. Measures taken since the occurrence",
+          "page": 33,
+          "evidence": "; J532 51 ) - the place of train head stop shall be indicator \"W4 \"positioned on the left side of track no. 51 ahead of turnouts no. 140/141. The continuation of train movement (from indicator W4) may take place on the permissive aspect on signal"
+        }
+      ]
+    },
+    {
+      "name": "track 51",
+      "surfaces": [
+        "track 51",
+        "station track 51",
+        "track no. 51",
+        "track No. 51"
+      ],
+      "category": "track",
+      "relation": "site",
+      "relation_detail": "track where derailment occurred",
+      "confidence": 1.0,
+      "mentions": [
+        {
+          "surface": "track 51",
+          "char_start": 433,
+          "char_end": 441,
+          "heading": "I. SUMMARY",
+          "page": 5,
+          "evidence": "Główny station at 09:21 hrs on the permissive aspect displayed on the B1/2/4 home signal. It then continued onto track 51 at the permissive aspect S13 \" proceed at a speed not exceeding 40 km/h and stop at the next semaphore\" displayed on th"
+        },
+        {
+          "surface": "track 51",
+          "char_start": 1836,
+          "char_end": 1845,
+          "heading": "I. SUMMARY",
+          "page": 5,
+          "evidence": "l 2022, 09:22 hrs. Location of the occurrence: Railway line no. 351 Poznań Główny - Szczecin Główny, turnout no. 140 in track 51 of Poznań Główny station, km -0.181; geographical location 52°23'59.9\"N 16°54'37.9\"E. Consequences of the occur"
+        },
+        {
+          "surface": "track 51",
+          "char_start": 2030,
+          "char_end": 2038,
+          "heading": "I. SUMMARY",
+          "page": 5,
+          "evidence": "on 52°23'59.9\"N 16°54'37.9\"E. Consequences of the occurrence: Damaged turnout no. 140 and locomotive EU07-1529. Station track 51 from Tm60 to the fouling point of turnout no. 140 out of service until completion of repairs. ## Internal instructions"
+        },
+        {
+          "surface": "station track 51",
+          "char_start": 5012,
+          "char_end": 5028,
+          "heading": "1.1. The description of the occurrence type",
+          "page": 12,
+          "evidence": "he description of the occurrence type An accident involving the switching of the switch in turnout no. 140 installed in station track 51 of Poznań Główny station underneath a passing locomotive EU07-1529 leading train THE 575001, which led to double-tracki"
+        },
+        {
+          "surface": "track 51",
+          "char_start": 5020,
+          "char_end": 5028,
+          "heading": "1.1. The description of the occurrence type",
+          "page": 12,
+          "evidence": "iption of the occurrence type An accident involving the switching of the switch in turnout no. 140 installed in station track 51 of Poznań Główny station underneath a passing locomotive EU07-1529 leading train THE 575001, which led to double-tracki"
+        },
+        {
+          "surface": "track 51",
+          "char_start": 5523,
+          "char_end": 5532,
+          "heading": "1.2 The date, exact time and location of the occurrence",
+          "page": 12,
+          "evidence": "e occurrence The occurrence took place on 12 April 2022 at 09:22 hrs, at Poznań Główny station, at junction no. 140 in track 51, km -0.181 of railway line no. 351 Poznań Główny - Szczecin Główny, the area of infrastructure manager P"
+        },
+        {
+          "surface": "track 51",
+          "char_start": 6611,
+          "char_end": 6619,
+          "heading": "1.3. The description of the occurrence site, including weather and geographical conditions at the moment of the occurrence and if any works were carried out at or in the vicinity of the site",
+          "page": 12,
+          "evidence": "inning of turnout no. 140, where the derailment occurred, is at km -0.181 of that line. The turnout allows passage from track 51 onto track 55 via turnout route 140/141 and vice versa. Ahead of turnout no. 140, on the right, there is a dwarf shunti"
+        },
+        {
+          "surface": "track 51",
+          "char_start": 6764,
+          "char_end": 6772,
+          "heading": "1.3. The description of the occurrence site, including weather and geographical conditions at the moment of the occurrence and if any works were carried out at or in the vicinity of the site",
+          "page": 12,
+          "evidence": "t route 140/141 and vice versa. Ahead of turnout no. 140, on the right, there is a dwarf shunting disc Tm60 relating to track 51. Along the left-hand side of track 51 (looking in the train's driving direction), there is Platform 8 (formerly 4), 316"
+        },
+        {
+          "surface": "track 51",
+          "char_start": 6802,
+          "char_end": 6810,
+          "heading": "1.3. The description of the occurrence site, including weather and geographical conditions at the moment of the occurrence and if any works were carried out at or in the vicinity of the site",
+          "page": 13,
+          "evidence": "of turnout no. 140, on the right, there is a dwarf shunting disc Tm60 relating to track 51. Along the left-hand side of track 51 (looking in the train's driving direction), there is Platform 8 (formerly 4), 316 m long and 55 cm high; a W4 indicator"
+        },
+        {
+          "surface": "track 51",
+          "char_start": 8361,
+          "char_end": 8369,
+          "heading": "1.5. The description of other consequences, including the impact of the occurrence in the regular operations of the actors involved",
+          "page": 15,
+          "evidence": "including the impact of the occurrence in the regular operations of the actors involved As a result of the occurrence, track 51 at Poznań Główny station was closed from the shunting disc Tm60 to the fouling point of turnout no. 140, with the overh"
+        },
+        {
+          "surface": "track 51",
+          "char_start": 11878,
+          "char_end": 11886,
+          "heading": "1.9. Other information relevant for the purpose of the description of the occurrence and background information",
+          "page": 16,
+          "evidence": "nformation The modernisation of Poznań Główny station did not provide for the installation of an intermediate signal at track 51 ahead of turnout no. 140 with preservation of the overlap, but instead a Tm60 dwarf shunting disc was designed and inst"
+        },
+        {
+          "surface": "station track 51",
+          "char_start": 15106,
+          "char_end": 15122,
+          "heading": "2.1. The proximate chain of events leading up to the occurrence, including actions taken by persons involved, the functioning of rolling stock and technical installations, the functioning of the operating system",
+          "page": 17,
+          "evidence": "command box gave ordered the signallers at stations C and D to prepare the route for the entry of train THE 575001 onto station track 51 (route 𝐺251𝑏 2 ), then to switch it to track 55 and to deliver it on track 70. After the driver had stopped the train i"
+        },
+        {
+          "surface": "track 51",
+          "char_start": 15114,
+          "char_end": 15122,
+          "heading": "2.1. The proximate chain of events leading up to the occurrence, including actions taken by persons involved, the functioning of rolling stock and technical installations, the functioning of the operating system",
+          "page": 17,
+          "evidence": "box gave ordered the signallers at stations C and D to prepare the route for the entry of train THE 575001 onto station track 51 (route 𝐺251𝑏 2 ), then to switch it to track 55 and to deliver it on track 70. After the driver had stopped the train i"
+        },
+        {
+          "surface": "track 51",
+          "char_start": 16934,
+          "char_end": 16942,
+          "heading": "2.1. The proximate chain of events leading up to the occurrence, including actions taken by persons involved, the functioning of rolling stock and technical installations, the functioning of the operating system",
+          "page": 17,
+          "evidence": "racks 51a and 51 towards track 51b to signal M51 1/2/4/m terminating route 𝐺251𝑏 2 . At 09:21:32 hrs, the train entered track 51 at the speed of approximately 26 km/h. Figure 4 - The train's entry on track 51, 09:21:32 hrs (source: Thales) At 09:21"
+        },
+        {
+          "surface": "track 51",
+          "char_start": 17014,
+          "char_end": 17022,
+          "heading": "2.1. The proximate chain of events leading up to the occurrence, including actions taken by persons involved, the functioning of rolling stock and technical installations, the functioning of the operating system",
+          "page": 17,
+          "evidence": "2 . At 09:21:32 hrs, the train entered track 51 at the speed of approximately 26 km/h. Figure 4 - The train's entry on track 51, 09:21:32 hrs (source: Thales) At 09:21:41 hrs, the \"station C\" signaller issued the special order \"ZW\" to release the"
+        },
+        {
+          "surface": "track 51",
+          "char_start": 17768,
+          "char_end": 17776,
+          "heading": "2.1. The proximate chain of events leading up to the occurrence, including actions taken by persons involved, the functioning of rolling stock and technical installations, the functioning of the operating system",
+          "page": 19,
+          "evidence": "ght ahead (plus (+) position) at the speed of 19 km/h. Figure 7 - Occupation of switch section IZ140/141 and release of track 51, 09:22:25 hrs (source: Thales) At 09:22:29 hrs, the switch of turnout no. 140 gained control in the left (-) position a"
+        },
+        {
+          "surface": "track 51",
+          "char_start": 23702,
+          "char_end": 23710,
+          "heading": "4.2. The safety management system of the involved railway undertaking(s) and infrastructure manager(s) including the basic elements stated in Article 9(3) of Directive (EU) 2016/798 and any EU legal implementing acts",
+          "page": 29,
+          "evidence": "in the railway occurrence that took place on 12 April 2022 at 09:22 hrs at Poznań Główny station at turnout no. 140 on track 51, at km -0.181 of railway line no. 351 Poznań Główny - Szczecin Główny, have Safety Management Systems (SMS) approved by"
+        },
+        {
+          "surface": "track 51",
+          "char_start": 25693,
+          "char_end": 25701,
+          "heading": "1. A summary of the analysis and conclusions with regard to the causes of the occurrence",
+          "page": 32,
+          "evidence": "alysis of the material gathered shows, among other things, that: - the dispatcher decided to accept train THE 575001 on track 51 and to subsequently direct it to track 55; - the \"station C\" signaller, carrying out the order of the dispatcher, accep"
+        },
+        {
+          "surface": "track 51",
+          "char_start": 25845,
+          "char_end": 25853,
+          "heading": "1. A summary of the analysis and conclusions with regard to the causes of the occurrence",
+          "page": 32,
+          "evidence": "ect it to track 55; - the \"station C\" signaller, carrying out the order of the dispatcher, accepted train THE 575001 on track 51 of Poznań Główny station with the intention to further direct it to track 55, which necessitated the use of an addition"
+        },
+        {
+          "surface": "track 51",
+          "char_start": 26678,
+          "char_end": 26686,
+          "heading": "1. A summary of the analysis and conclusions with regard to the causes of the occurrence",
+          "page": 32,
+          "evidence": "shunting run; - as part of the modernisation of Poznań Główny station, instead of installing an intermediate signal at track 51 ahead of turnout no. 140 with preservation of the overlap, a Tm60 dwarf shunting disc was designed and installed. The a"
+        },
+        {
+          "surface": "track 51",
+          "char_start": 26870,
+          "char_end": 26878,
+          "heading": "1. A summary of the analysis and conclusions with regard to the causes of the occurrence",
+          "page": 32,
+          "evidence": "60 dwarf shunting disc was designed and installed. The adopted traffic organisation for passenger trains terminating on track 51 forces either the use of additional shunting work or the route release with the special command \"ZW\". In"
+        },
+        {
+          "surface": "track 51",
+          "char_start": 27332,
+          "char_end": 27340,
+          "heading": "1. A summary of the analysis and conclusions with regard to the causes of the occurrence",
+          "page": 32,
+          "evidence": "ng as causal factors in the occurrence: Introduction into the computer system of a command to set a shunting route from track 51 to track 55 while train THE 575001 was proceeding on track 51 towards track 51b to execute train route G251b 2 , which"
+        },
+        {
+          "surface": "track 51",
+          "char_start": 27394,
+          "char_end": 27402,
+          "heading": "1. A summary of the analysis and conclusions with regard to the causes of the occurrence",
+          "page": 32,
+          "evidence": "computer system of a command to set a shunting route from track 51 to track 55 while train THE 575001 was proceeding on track 51 towards track 51b to execute train route G251b 2 , which led to the switch of turnout no. 140 to be switched to the min"
+        },
+        {
+          "surface": "track 51",
+          "char_start": 28816,
+          "char_end": 28825,
+          "heading": "1. A summary of the analysis and conclusions with regard to the causes of the occurrence",
+          "page": 32,
+          "evidence": "Manual for Poznań Railway Node E-20 . - 2) The adopted organisation of traffic of passenger trains terminating on track 51 at Poznań Główny station, with the application of the special order \"ZW\" by signallers to release train routes: 𝐽53"
+        },
+        {
+          "surface": "track no. 51",
+          "char_start": 29694,
+          "char_end": 29706,
+          "heading": "2. Measures taken since the occurrence",
+          "page": 33,
+          "evidence": "the necessity of manual release of turnouts no. 140/141 and track No. 51b for train routes from signals G1, G2, J53 to track no. 51 (routes G11 51 ; G22 51 ; J532 51 ) - the place of train head stop shall be indicator \"W4 \"positioned on the left side"
+        },
+        {
+          "surface": "track no. 51",
+          "char_start": 29829,
+          "char_end": 29841,
+          "heading": "2. Measures taken since the occurrence",
+          "page": 33,
+          "evidence": "outes G11 51 ; G22 51 ; J532 51 ) - the place of train head stop shall be indicator \"W4 \"positioned on the left side of track no. 51 ahead of turnouts no. 140/141. The continuation of train movement (from indicator W4) may take place on"
+        },
+        {
+          "surface": "track 51",
+          "char_start": 30121,
+          "char_end": 30129,
+          "heading": "2. Measures taken since the occurrence",
+          "page": 33,
+          "evidence": "shunting movement on aspect \"Ms2 shunting allowed\" displayed on the shunting disc Tm60 positioned on the right side of track 51 (at indicator W4) ."
+        }
+      ]
+    },
+    {
+      "name": "track 51a",
+      "surfaces": [
+        "track 51a",
+        "tracks 51a"
+      ],
+      "category": "track",
+      "relation": "site",
+      "relation_detail": "track traversed by train",
+      "confidence": 0.95,
+      "mentions": [
+        {
+          "surface": "tracks 51a",
+          "char_start": 16813,
+          "char_end": 16823,
+          "heading": "2.1. The proximate chain of events leading up to the occurrence, including actions taken by persons involved, the functioning of rolling stock and technical installations, the functioning of the operating system",
+          "page": 17,
+          "evidence": "1/2/4 . Train THE 575001 entered Poznań Główny station at 09:21 hrs and continued at a speed not exceeding 32 km/h on tracks 51a and 51 towards track 51b to signal M51 1/2/4/m terminating route 𝐺251𝑏 2 . At 09:21:32 hrs, the train entered track 51"
+        }
+      ]
+    },
+    {
+      "name": "track 51b",
+      "surfaces": [
+        "track 51b",
+        "track No. 51b"
+      ],
+      "category": "track",
+      "relation": "site",
+      "relation_detail": "scheduled destination track of train route",
+      "confidence": 0.95,
+      "mentions": [
+        {
+          "surface": "track 51b",
+          "char_start": 681,
+          "char_end": 691,
+          "heading": "I. SUMMARY",
+          "page": 5,
+          "evidence": "e intermediate signal G2 1/2/m . This indication was valid until signal M51, the last one on the route, positioned at track 51b, marking the end of train route G251b 2 . During the execution of the train route, the signaller \"positi"
+        },
+        {
+          "surface": "track 51b",
+          "char_start": 16839,
+          "char_end": 16848,
+          "heading": "2.1. The proximate chain of events leading up to the occurrence, including actions taken by persons involved, the functioning of rolling stock and technical installations, the functioning of the operating system",
+          "page": 17,
+          "evidence": "entered Poznań Główny station at 09:21 hrs and continued at a speed not exceeding 32 km/h on tracks 51a and 51 towards track 51b to signal M51 1/2/4/m terminating route 𝐺251𝑏 2 . At 09:21:32 hrs, the train entered track 51 at the speed of approxima"
+        },
+        {
+          "surface": "track 51b",
+          "char_start": 27411,
+          "char_end": 27420,
+          "heading": "1. A summary of the analysis and conclusions with regard to the causes of the occurrence",
+          "page": 32,
+          "evidence": "f a command to set a shunting route from track 51 to track 55 while train THE 575001 was proceeding on track 51 towards track 51b to execute train route G251b 2 , which led to the switch of turnout no. 140 to be switched to the minus (-) position wh"
+        },
+        {
+          "surface": "track 51b",
+          "char_start": 27808,
+          "char_end": 27818,
+          "heading": "1. A summary of the analysis and conclusions with regard to the causes of the occurrence",
+          "page": 32,
+          "evidence": "ctors of the occurrence: - 1) Inappropriate organisation of traffic through accepting of train THE 575001 on track 51b (route 𝐺151𝑏 2 ) of Poznań Główny station with a plan to further divert the train to track 55, with the possibility of"
+        },
+        {
+          "surface": "track No. 51b",
+          "char_start": 29635,
+          "char_end": 29648,
+          "heading": "2. Measures taken since the occurrence",
+          "page": 33,
+          "evidence": "ń Główny Station received Amendment No. 3 reading: \" Due to the necessity of manual release of turnouts no. 140/141 and track No. 51b for train routes from signals G1, G2, J53 to track no. 51 (routes G11 51 ; G22 51 ; J532 51 ) - the place of train head"
+        }
+      ]
+    },
+    {
+      "name": "track 55",
+      "surfaces": [
+        "track 55"
+      ],
+      "category": "track",
+      "relation": "site",
+      "relation_detail": "destination track of shunting route",
+      "confidence": 0.95,
+      "mentions": [
+        {
+          "surface": "track 55",
+          "char_start": 1330,
+          "char_end": 1338,
+          "heading": "I. SUMMARY",
+          "page": 5,
+          "evidence": "/h), the switch of turnout no. 140 on the route was moved to the minus (-) position, directing it to turnout no. 141 on track 55. At that time, lead locomotive EU07-1529 was passing through turnout no. 140 and double tracking took place. This ca"
+        },
+        {
+          "surface": "track 55",
+          "char_start": 6625,
+          "char_end": 6633,
+          "heading": "1.3. The description of the occurrence site, including weather and geographical conditions at the moment of the occurrence and if any works were carried out at or in the vicinity of the site",
+          "page": 12,
+          "evidence": "out no. 140, where the derailment occurred, is at km -0.181 of that line. The turnout allows passage from track 51 onto track 55 via turnout route 140/141 and vice versa. Ahead of turnout no. 140, on the right, there is a dwarf shunting disc Tm60 r"
+        },
+        {
+          "surface": "track 55",
+          "char_start": 7241,
+          "char_end": 7249,
+          "heading": "1.3. The description of the occurrence site, including weather and geographical conditions at the moment of the occurrence and if any works were carried out at or in the vicinity of the site",
+          "page": 13,
+          "evidence": "d-cushioned buffer stop which is the terminus of track 55a, leading to the lefthand ordinary turnout no. 141 from which track 55 starts. Along the track 55a and 55 buffer stop there is Platform 7 (formerly 4a), 184 m long and 55 cm high, connected"
+        },
+        {
+          "surface": "track 55",
+          "char_start": 15162,
+          "char_end": 15170,
+          "heading": "2.1. The proximate chain of events leading up to the occurrence, including actions taken by persons involved, the functioning of rolling stock and technical installations, the functioning of the operating system",
+          "page": 17,
+          "evidence": "d D to prepare the route for the entry of train THE 575001 onto station track 51 (route 𝐺251𝑏 2 ), then to switch it to track 55 and to deliver it on track 70. After the driver had stopped the train in front of the B 1/2/4 home signal of Poznań Głó"
+        },
+        {
+          "surface": "track 55",
+          "char_start": 16496,
+          "char_end": 16504,
+          "heading": "2.1. The proximate chain of events leading up to the occurrence, including actions taken by persons involved, the functioning of rolling stock and technical installations, the functioning of the operating system",
+          "page": 17,
+          "evidence": "t S13 \"Proceed at a speed not exceeding 40 km/h, and Stop at the next signal\" 1/2/m of Poznań Główny station with the (track 55 free, see Figure 3). Figure 3 - Computer mapping of train route from the G2 signal to the M51 signal, 09:18:37 hrs (sou"
+        },
+        {
+          "surface": "track 55",
+          "char_start": 25735,
+          "char_end": 25743,
+          "heading": "1. A summary of the analysis and conclusions with regard to the causes of the occurrence",
+          "page": 32,
+          "evidence": "ng other things, that: - the dispatcher decided to accept train THE 575001 on track 51 and to subsequently direct it to track 55; - the \"station C\" signaller, carrying out the order of the dispatcher, accepted train THE 575001 on track 51 of Poznań"
+        },
+        {
+          "surface": "track 55",
+          "char_start": 25922,
+          "char_end": 25930,
+          "heading": "1. A summary of the analysis and conclusions with regard to the causes of the occurrence",
+          "page": 32,
+          "evidence": "e dispatcher, accepted train THE 575001 on track 51 of Poznań Główny station with the intention to further direct it to track 55, which necessitated the use of an additional shunting route. The signaller did not use direct route 𝐺255 2 directing th"
+        },
+        {
+          "surface": "track 55",
+          "char_start": 26061,
+          "char_end": 26069,
+          "heading": "1. A summary of the analysis and conclusions with regard to the causes of the occurrence",
+          "page": 32,
+          "evidence": "essitated the use of an additional shunting route. The signaller did not use direct route 𝐺255 2 directing the train to track 55 from intermediate signal G2 1/2/m to exit signal M55 2/m ; - the shunting work plan briefing was carried out by the wro"
+        },
+        {
+          "surface": "track 55",
+          "char_start": 27344,
+          "char_end": 27352,
+          "heading": "1. A summary of the analysis and conclusions with regard to the causes of the occurrence",
+          "page": 32,
+          "evidence": "factors in the occurrence: Introduction into the computer system of a command to set a shunting route from track 51 to track 55 while train THE 575001 was proceeding on track 51 towards track 51b to execute train route G251b 2 , which led to the s"
+        },
+        {
+          "surface": "track 55",
+          "char_start": 27905,
+          "char_end": 27913,
+          "heading": "1. A summary of the analysis and conclusions with regard to the causes of the occurrence",
+          "page": 32,
+          "evidence": "rain THE 575001 on track 51b (route 𝐺151𝑏 2 ) of Poznań Główny station with a plan to further divert the train to track 55, with the possibility of using direct route 𝐺255 2 (diverting to track 55). - 2) Releasing the route by introducing the"
+        },
+        {
+          "surface": "track 55",
+          "char_start": 27979,
+          "char_end": 27987,
+          "heading": "1. A summary of the analysis and conclusions with regard to the causes of the occurrence",
+          "page": 32,
+          "evidence": "on with a plan to further divert the train to track 55, with the possibility of using direct route 𝐺255 2 (diverting to track 55). - 2) Releasing the route by introducing the special command \"ZW\" during the execution of train route 𝐺251𝑏 2 . - 3) T"
+        }
+      ]
+    },
+    {
+      "name": "track 55a",
+      "surfaces": [
+        "track 55a"
+      ],
+      "category": "track",
+      "relation": "site",
+      "relation_detail": "adjacent track at occurrence site",
+      "confidence": 0.85,
+      "mentions": [
+        {
+          "surface": "track 55a",
+          "char_start": 7170,
+          "char_end": 7179,
+          "heading": "1.3. The description of the occurrence site, including weather and geographical conditions at the moment of the occurrence and if any works were carried out at or in the vicinity of the site",
+          "page": 13,
+          "evidence": "passenger traffic. Behind the leading edge of Platform 8 there is a sand-cushioned buffer stop which is the terminus of track 55a, leading to the lefthand ordinary turnout no. 141 from which track 55 starts. Along the track 55a and 55 buffer stop th"
+        },
+        {
+          "surface": "track 55a",
+          "char_start": 7268,
+          "char_end": 7277,
+          "heading": "1.3. The description of the occurrence site, including weather and geographical conditions at the moment of the occurrence and if any works were carried out at or in the vicinity of the site",
+          "page": 13,
+          "evidence": "ch is the terminus of track 55a, leading to the lefthand ordinary turnout no. 141 from which track 55 starts. Along the track 55a and 55 buffer stop there is Platform 7 (formerly 4a), 184 m long and 55 cm high, connected to Platform 8. The aforement"
+        }
+      ]
+    },
+    {
+      "name": "track 70",
+      "surfaces": [
+        "track 70"
+      ],
+      "category": "track",
+      "relation": "route_point",
+      "relation_detail": "target track for locomotives",
+      "confidence": 0.95,
+      "mentions": [
+        {
+          "surface": "track 70",
+          "char_start": 14883,
+          "char_end": 14891,
+          "heading": "2.1. The proximate chain of events leading up to the occurrence, including actions taken by persons involved, the functioning of rolling stock and technical installations, the functioning of the operating system",
+          "page": 17,
+          "evidence": "mand box established the reason for the arrival at Poznań Główny station with the train driver and indicated the target track 70 without catenary for the locomotives to be delivered. Subsequently, the dispatcher at the PoA command box gave ordered"
+        },
+        {
+          "surface": "track 70",
+          "char_start": 15192,
+          "char_end": 15200,
+          "heading": "2.1. The proximate chain of events leading up to the occurrence, including actions taken by persons involved, the functioning of rolling stock and technical installations, the functioning of the operating system",
+          "page": 17,
+          "evidence": "he entry of train THE 575001 onto station track 51 (route 𝐺251𝑏 2 ), then to switch it to track 55 and to deliver it on track 70. After the driver had stopped the train in front of the B 1/2/4 home signal of Poznań Główny station set to the S1 \"Sto"
+        }
+      ]
+    },
+    {
+      "name": "home signal B 1/2/4",
+      "surfaces": [
+        "B1/2/4 home signal",
+        "home signal B 1/2/4",
+        "B 1/2/4 home signal",
+        "signal B 1/2/4",
+        "B 1/2/4"
+      ],
+      "category": "signal",
+      "relation": "route_point",
+      "relation_detail": "home signal passed by train",
+      "confidence": 1.0,
+      "mentions": [
+        {
+          "surface": "B1/2/4 home signal",
+          "char_start": 390,
+          "char_end": 408,
+          "heading": "I. SUMMARY",
+          "page": 5,
+          "evidence": "on of Poznań Wschód station to Poznań Główny station at 09:21 hrs on the permissive aspect displayed on the B1/2/4 home signal. It then continued onto track 51 at the permissive aspect S13 \" proceed at a speed not exceeding 40 km/h and stop at th"
+        },
+        {
+          "surface": "B 1/2/4 home signal",
+          "char_start": 15257,
+          "char_end": 15276,
+          "heading": "2.1. The proximate chain of events leading up to the occurrence, including actions taken by persons involved, the functioning of rolling stock and technical installations, the functioning of the operating system",
+          "page": 17,
+          "evidence": "), then to switch it to track 55 and to deliver it on track 70. After the driver had stopped the train in front of the B 1/2/4 home signal of Poznań Główny station set to the S1 \"Stop\" aspect, the driver instructor called the signaller at the \"PoA\" command b"
+        },
+        {
+          "surface": "B 1/2/4",
+          "char_start": 15257,
+          "char_end": 15264,
+          "heading": "2.1. The proximate chain of events leading up to the occurrence, including actions taken by persons involved, the functioning of rolling stock and technical installations, the functioning of the operating system",
+          "page": 17,
+          "evidence": "), then to switch it to track 55 and to deliver it on track 70. After the driver had stopped the train in front of the B 1/2/4 home signal of Poznań Główny station set to the S1 \"Stop\" aspect, the driver instructor called the signaller at the \"Po"
+        },
+        {
+          "surface": "home signal B 1/2/4",
+          "char_start": 15757,
+          "char_end": 15776,
+          "heading": "2.1. The proximate chain of events leading up to the occurrence, including actions taken by persons involved, the functioning of rolling stock and technical installations, the functioning of the operating system",
+          "page": 17,
+          "evidence": "y, after approximately 3 minutes, the \"station C\" traffic officer gave the computer command to set the train route from home signal B 1/2/4 to intermediate signal G2 1/2/4 . Next, at 09:18:26 hrs (computer system time), he gave the order to set the train rout"
+        },
+        {
+          "surface": "signal B 1/2/4",
+          "char_start": 15762,
+          "char_end": 15776,
+          "heading": "2.1. The proximate chain of events leading up to the occurrence, including actions taken by persons involved, the functioning of rolling stock and technical installations, the functioning of the operating system",
+          "page": 17,
+          "evidence": "ter approximately 3 minutes, the \"station C\" traffic officer gave the computer command to set the train route from home signal B 1/2/4 to intermediate signal G2 1/2/4 . Next, at 09:18:26 hrs (computer system time), he gave the order to set the train rout"
+        },
+        {
+          "surface": "B 1/2/4",
+          "char_start": 15769,
+          "char_end": 15776,
+          "heading": "2.1. The proximate chain of events leading up to the occurrence, including actions taken by persons involved, the functioning of rolling stock and technical installations, the functioning of the operating system",
+          "page": 17,
+          "evidence": "roximately 3 minutes, the \"station C\" traffic officer gave the computer command to set the train route from home signal B 1/2/4 to intermediate signal G2 1/2/4 . Next, at 09:18:26 hrs (computer system time), he gave the order to set the train rout"
+        },
+        {
+          "surface": "home signal B 1/2/4",
+          "char_start": 16002,
+          "char_end": 16021,
+          "heading": "2.1. The proximate chain of events leading up to the occurrence, including actions taken by persons involved, the functioning of rolling stock and technical installations, the functioning of the operating system",
+          "page": 17,
+          "evidence": "the train route from intermediate signal G2 1/2/m to exit signal M51 1/2/4/m . At 09:18:31 hrs, train THE 575001 passed home signal B 1/2/4 and continued towards the intermediate signal. During the execution of the train route, the train crew received the fol"
+        },
+        {
+          "surface": "signal B 1/2/4",
+          "char_start": 16007,
+          "char_end": 16021,
+          "heading": "2.1. The proximate chain of events leading up to the occurrence, including actions taken by persons involved, the functioning of rolling stock and technical installations, the functioning of the operating system",
+          "page": 17,
+          "evidence": "rain route from intermediate signal G2 1/2/m to exit signal M51 1/2/4/m . At 09:18:31 hrs, train THE 575001 passed home signal B 1/2/4 and continued towards the intermediate signal. During the execution of the train route, the train crew received the fol"
+        },
+        {
+          "surface": "B 1/2/4",
+          "char_start": 16014,
+          "char_end": 16021,
+          "heading": "2.1. The proximate chain of events leading up to the occurrence, including actions taken by persons involved, the functioning of rolling stock and technical installations, the functioning of the operating system",
+          "page": 17,
+          "evidence": "ute from intermediate signal G2 1/2/m to exit signal M51 1/2/4/m . At 09:18:31 hrs, train THE 575001 passed home signal B 1/2/4 and continued towards the intermediate signal. During the execution of the train route, the train crew received the fol"
+        }
+      ]
+    },
+    {
+      "name": "intermediate signal G2 1/2/m",
+      "surfaces": [
+        "intermediate signal G2 1/2/m",
+        "intermediate signal G2 1/2/4",
+        "G2 1/2/m",
+        "G2 signal",
+        "intermediate signal G2",
+        "G2 1/2/4",
+        "G2"
+      ],
+      "category": "signal",
+      "relation": "route_point",
+      "relation_detail": "intermediate signal passed by train",
+      "confidence": 1.0,
+      "mentions": [
+        {
+          "surface": "intermediate signal G2 1/2/m",
+          "char_start": 563,
+          "char_end": 591,
+          "heading": "I. SUMMARY",
+          "page": 5,
+          "evidence": "t the permissive aspect S13 \" proceed at a speed not exceeding 40 km/h and stop at the next semaphore\" displayed on the intermediate signal G2 1/2/m . This indication was valid until signal M51, the last one on the route, positioned at track 51b, marking the end"
+        },
+        {
+          "surface": "intermediate signal G2",
+          "char_start": 563,
+          "char_end": 585,
+          "heading": "I. SUMMARY",
+          "page": 5,
+          "evidence": "t the permissive aspect S13 \" proceed at a speed not exceeding 40 km/h and stop at the next semaphore\" displayed on the intermediate signal G2 1/2/m . This indication was valid until signal M51, the last one on the route, positioned at track 51b, marking th"
+        },
+        {
+          "surface": "G2 1/2/m",
+          "char_start": 583,
+          "char_end": 591,
+          "heading": "I. SUMMARY",
+          "page": 5,
+          "evidence": "ect S13 \" proceed at a speed not exceeding 40 km/h and stop at the next semaphore\" displayed on the intermediate signal G2 1/2/m . This indication was valid until signal M51, the last one on the route, positioned at track 51b, marking the end"
+        },
+        {
+          "surface": "G2",
+          "char_start": 583,
+          "char_end": 585,
+          "heading": "I. SUMMARY",
+          "page": 5,
+          "evidence": "ect S13 \" proceed at a speed not exceeding 40 km/h and stop at the next semaphore\" displayed on the intermediate signal G2 1/2/m . This indication was valid until signal M51, the last one on the route, positioned at track 51b, marking th"
+        },
+        {
+          "surface": "intermediate signal G2 1/2/4",
+          "char_start": 15780,
+          "char_end": 15808,
+          "heading": "2.1. The proximate chain of events leading up to the occurrence, including actions taken by persons involved, the functioning of rolling stock and technical installations, the functioning of the operating system",
+          "page": 17,
+          "evidence": "3 minutes, the \"station C\" traffic officer gave the computer command to set the train route from home signal B 1/2/4 to intermediate signal G2 1/2/4 . Next, at 09:18:26 hrs (computer system time), he gave the order to set the train route from intermediate signal G2 1/"
+        },
+        {
+          "surface": "intermediate signal G2",
+          "char_start": 15780,
+          "char_end": 15802,
+          "heading": "2.1. The proximate chain of events leading up to the occurrence, including actions taken by persons involved, the functioning of rolling stock and technical installations, the functioning of the operating system",
+          "page": 17,
+          "evidence": "3 minutes, the \"station C\" traffic officer gave the computer command to set the train route from home signal B 1/2/4 to intermediate signal G2 1/2/4 . Next, at 09:18:26 hrs (computer system time), he gave the order to set the train route from intermediate signal"
+        },
+        {
+          "surface": "G2 1/2/4",
+          "char_start": 15800,
+          "char_end": 15808,
+          "heading": "2.1. The proximate chain of events leading up to the occurrence, including actions taken by persons involved, the functioning of rolling stock and technical installations, the functioning of the operating system",
+          "page": 17,
+          "evidence": "ion C\" traffic officer gave the computer command to set the train route from home signal B 1/2/4 to intermediate signal G2 1/2/4 . Next, at 09:18:26 hrs (computer system time), he gave the order to set the train route from intermediate signal G2 1/"
+        },
+        {
+          "surface": "G2",
+          "char_start": 15800,
+          "char_end": 15802,
+          "heading": "2.1. The proximate chain of events leading up to the occurrence, including actions taken by persons involved, the functioning of rolling stock and technical installations, the functioning of the operating system",
+          "page": 17,
+          "evidence": "ion C\" traffic officer gave the computer command to set the train route from home signal B 1/2/4 to intermediate signal G2 1/2/4 . Next, at 09:18:26 hrs (computer system time), he gave the order to set the train route from intermediate signal"
+        },
+        {
+          "surface": "intermediate signal G2 1/2/m",
+          "char_start": 15903,
+          "char_end": 15931,
+          "heading": "2.1. The proximate chain of events leading up to the occurrence, including actions taken by persons involved, the functioning of rolling stock and technical installations, the functioning of the operating system",
+          "page": 17,
+          "evidence": "ermediate signal G2 1/2/4 . Next, at 09:18:26 hrs (computer system time), he gave the order to set the train route from intermediate signal G2 1/2/m to exit signal M51 1/2/4/m . At 09:18:31 hrs, train THE 575001 passed home signal B 1/2/4 and continued towards the int"
+        },
+        {
+          "surface": "intermediate signal G2",
+          "char_start": 15903,
+          "char_end": 15925,
+          "heading": "2.1. The proximate chain of events leading up to the occurrence, including actions taken by persons involved, the functioning of rolling stock and technical installations, the functioning of the operating system",
+          "page": 17,
+          "evidence": "ermediate signal G2 1/2/4 . Next, at 09:18:26 hrs (computer system time), he gave the order to set the train route from intermediate signal G2 1/2/m to exit signal M51 1/2/4/m . At 09:18:31 hrs, train THE 575001 passed home signal B 1/2/4 and continued towards t"
+        },
+        {
+          "surface": "G2 1/2/m",
+          "char_start": 15923,
+          "char_end": 15931,
+          "heading": "2.1. The proximate chain of events leading up to the occurrence, including actions taken by persons involved, the functioning of rolling stock and technical installations, the functioning of the operating system",
+          "page": 17,
+          "evidence": "1/2/4 . Next, at 09:18:26 hrs (computer system time), he gave the order to set the train route from intermediate signal G2 1/2/m to exit signal M51 1/2/4/m . At 09:18:31 hrs, train THE 575001 passed home signal B 1/2/4 and continued towards the int"
+        },
+        {
+          "surface": "G2",
+          "char_start": 15923,
+          "char_end": 15925,
+          "heading": "2.1. The proximate chain of events leading up to the occurrence, including actions taken by persons involved, the functioning of rolling stock and technical installations, the functioning of the operating system",
+          "page": 17,
+          "evidence": "1/2/4 . Next, at 09:18:26 hrs (computer system time), he gave the order to set the train route from intermediate signal G2 1/2/m to exit signal M51 1/2/4/m . At 09:18:31 hrs, train THE 575001 passed home signal B 1/2/4 and continued towards t"
+        },
+        {
+          "surface": "intermediate signal G2",
+          "char_start": 16348,
+          "char_end": 16370,
+          "heading": "2.1. The proximate chain of events leading up to the occurrence, including actions taken by persons involved, the functioning of rolling stock and technical installations, the functioning of the operating system",
+          "page": 17,
+          "evidence": "r now, when possible the colleague will clear for 55 and you run up there\". At 09:18:37 hrs, route 𝐺251𝑏 2 was fixed on intermediate signal G2 aspect S13 \"Proceed at a speed not exceeding 40 km/h, and Stop at the next signal\" 1/2/m of Poznań Główny station with"
+        },
+        {
+          "surface": "G2",
+          "char_start": 16368,
+          "char_end": 16370,
+          "heading": "2.1. The proximate chain of events leading up to the occurrence, including actions taken by persons involved, the functioning of rolling stock and technical installations, the functioning of the operating system",
+          "page": 17,
+          "evidence": "the colleague will clear for 55 and you run up there\". At 09:18:37 hrs, route 𝐺251𝑏 2 was fixed on intermediate signal G2 aspect S13 \"Proceed at a speed not exceeding 40 km/h, and Stop at the next signal\" 1/2/m of Poznań Główny station with"
+        },
+        {
+          "surface": "G2 signal",
+          "char_start": 16578,
+          "char_end": 16587,
+          "heading": "2.1. The proximate chain of events leading up to the occurrence, including actions taken by persons involved, the functioning of rolling stock and technical installations, the functioning of the operating system",
+          "page": 17,
+          "evidence": "m of Poznań Główny station with the (track 55 free, see Figure 3). Figure 3 - Computer mapping of train route from the G2 signal to the M51 signal, 09:18:37 hrs (source: Thales) At 09:20:26 hrs, the train passed intermediate signal G2 1/2/4 . Trai"
+        },
+        {
+          "surface": "G2",
+          "char_start": 16578,
+          "char_end": 16580,
+          "heading": "2.1. The proximate chain of events leading up to the occurrence, including actions taken by persons involved, the functioning of rolling stock and technical installations, the functioning of the operating system",
+          "page": 17,
+          "evidence": "m of Poznań Główny station with the (track 55 free, see Figure 3). Figure 3 - Computer mapping of train route from the G2 signal to the M51 signal, 09:18:37 hrs (source: Thales) At 09:20:26 hrs, the train passed intermediate signal G2 1/2/4"
+        },
+        {
+          "surface": "intermediate signal G2 1/2/4",
+          "char_start": 16671,
+          "char_end": 16699,
+          "heading": "2.1. The proximate chain of events leading up to the occurrence, including actions taken by persons involved, the functioning of rolling stock and technical installations, the functioning of the operating system",
+          "page": 17,
+          "evidence": "ng of train route from the G2 signal to the M51 signal, 09:18:37 hrs (source: Thales) At 09:20:26 hrs, the train passed intermediate signal G2 1/2/4 . Train THE 575001 entered Poznań Główny station at 09:21 hrs and continued at a speed not exceeding 32 km/h on tracks"
+        },
+        {
+          "surface": "intermediate signal G2",
+          "char_start": 16671,
+          "char_end": 16693,
+          "heading": "2.1. The proximate chain of events leading up to the occurrence, including actions taken by persons involved, the functioning of rolling stock and technical installations, the functioning of the operating system",
+          "page": 17,
+          "evidence": "ng of train route from the G2 signal to the M51 signal, 09:18:37 hrs (source: Thales) At 09:20:26 hrs, the train passed intermediate signal G2 1/2/4 . Train THE 575001 entered Poznań Główny station at 09:21 hrs and continued at a speed not exceeding 32 km/h on"
+        },
+        {
+          "surface": "G2 1/2/4",
+          "char_start": 16691,
+          "char_end": 16699,
+          "heading": "2.1. The proximate chain of events leading up to the occurrence, including actions taken by persons involved, the functioning of rolling stock and technical installations, the functioning of the operating system",
+          "page": 17,
+          "evidence": "om the G2 signal to the M51 signal, 09:18:37 hrs (source: Thales) At 09:20:26 hrs, the train passed intermediate signal G2 1/2/4 . Train THE 575001 entered Poznań Główny station at 09:21 hrs and continued at a speed not exceeding 32 km/h on tracks"
+        },
+        {
+          "surface": "G2",
+          "char_start": 16691,
+          "char_end": 16693,
+          "heading": "2.1. The proximate chain of events leading up to the occurrence, including actions taken by persons involved, the functioning of rolling stock and technical installations, the functioning of the operating system",
+          "page": 17,
+          "evidence": "om the G2 signal to the M51 signal, 09:18:37 hrs (source: Thales) At 09:20:26 hrs, the train passed intermediate signal G2 1/2/4 . Train THE 575001 entered Poznań Główny station at 09:21 hrs and continued at a speed not exceeding 32 km/h on"
+        },
+        {
+          "surface": "intermediate signal G2 1/2/m",
+          "char_start": 26075,
+          "char_end": 26103,
+          "heading": "1. A summary of the analysis and conclusions with regard to the causes of the occurrence",
+          "page": 32,
+          "evidence": "use of an additional shunting route. The signaller did not use direct route 𝐺255 2 directing the train to track 55 from intermediate signal G2 1/2/m to exit signal M55 2/m ; - the shunting work plan briefing was carried out by the wrong signaller (the signaller at \"st"
+        },
+        {
+          "surface": "intermediate signal G2",
+          "char_start": 26075,
+          "char_end": 26097,
+          "heading": "1. A summary of the analysis and conclusions with regard to the causes of the occurrence",
+          "page": 32,
+          "evidence": "use of an additional shunting route. The signaller did not use direct route 𝐺255 2 directing the train to track 55 from intermediate signal G2 1/2/m to exit signal M55 2/m ; - the shunting work plan briefing was carried out by the wrong signaller (the signaller"
+        },
+        {
+          "surface": "G2 1/2/m",
+          "char_start": 26095,
+          "char_end": 26103,
+          "heading": "1. A summary of the analysis and conclusions with regard to the causes of the occurrence",
+          "page": 32,
+          "evidence": "shunting route. The signaller did not use direct route 𝐺255 2 directing the train to track 55 from intermediate signal G2 1/2/m to exit signal M55 2/m ; - the shunting work plan briefing was carried out by the wrong signaller (the signaller at \"st"
+        },
+        {
+          "surface": "G2",
+          "char_start": 26095,
+          "char_end": 26097,
+          "heading": "1. A summary of the analysis and conclusions with regard to the causes of the occurrence",
+          "page": 32,
+          "evidence": "shunting route. The signaller did not use direct route 𝐺255 2 directing the train to track 55 from intermediate signal G2 1/2/m to exit signal M55 2/m ; - the shunting work plan briefing was carried out by the wrong signaller (the signaller"
+        },
+        {
+          "surface": "G2",
+          "char_start": 29683,
+          "char_end": 29685,
+          "heading": "2. Measures taken since the occurrence",
+          "page": 33,
+          "evidence": "g: \" Due to the necessity of manual release of turnouts no. 140/141 and track No. 51b for train routes from signals G1, G2, J53 to track no. 51 (routes G11 51 ; G22 51 ; J532 51 ) - the place of train head stop shall be indicator \"W4 \"positio"
+        }
+      ]
+    },
+    {
+      "name": "shunting disc Tm60",
+      "surfaces": [
+        "shunt signal Tm60",
+        "Tm60",
+        "dwarf shunting disc Tm60",
+        "shunting disc Tm60",
+        "Tm60 dwarf shunting disc"
+      ],
+      "category": "signal",
+      "relation": "site",
+      "relation_detail": "start of shunting route",
+      "confidence": 1.0,
+      "mentions": [
+        {
+          "surface": "shunt signal Tm60",
+          "char_start": 1082,
+          "char_end": 1099,
+          "heading": "I. SUMMARY",
+          "page": 5,
+          "evidence": "il signal M51 1/2/4/m . Subsequently, the signaller \"position D\" gave a computer command to set the shunting route from shunt signal Tm60 to signal M55. As a result of the command (despite train THE 575001 proceeded at a speed of approximately 6 km/h), the"
+        },
+        {
+          "surface": "Tm60",
+          "char_start": 1095,
+          "char_end": 1099,
+          "heading": "I. SUMMARY",
+          "page": 5,
+          "evidence": "1/2/4/m . Subsequently, the signaller \"position D\" gave a computer command to set the shunting route from shunt signal Tm60 to signal M55. As a result of the command (despite train THE 575001 proceeded at a speed of approximately 6 km/h), the"
+        },
+        {
+          "surface": "Tm60",
+          "char_start": 2044,
+          "char_end": 2048,
+          "heading": "I. SUMMARY",
+          "page": 5,
+          "evidence": "N 16°54'37.9\"E. Consequences of the occurrence: Damaged turnout no. 140 and locomotive EU07-1529. Station track 51 from Tm60 to the fouling point of turnout no. 140 out of service until completion of repairs. ## Internal instructions of infras"
+        },
+        {
+          "surface": "dwarf shunting disc Tm60",
+          "char_start": 6727,
+          "char_end": 6751,
+          "heading": "1.3. The description of the occurrence site, including weather and geographical conditions at the moment of the occurrence and if any works were carried out at or in the vicinity of the site",
+          "page": 12,
+          "evidence": "rom track 51 onto track 55 via turnout route 140/141 and vice versa. Ahead of turnout no. 140, on the right, there is a dwarf shunting disc Tm60 relating to track 51. Along the left-hand side of track 51 (looking in the train's driving direction), there is Platfor"
+        },
+        {
+          "surface": "shunting disc Tm60",
+          "char_start": 6733,
+          "char_end": 6751,
+          "heading": "1.3. The description of the occurrence site, including weather and geographical conditions at the moment of the occurrence and if any works were carried out at or in the vicinity of the site",
+          "page": 12,
+          "evidence": "ack 51 onto track 55 via turnout route 140/141 and vice versa. Ahead of turnout no. 140, on the right, there is a dwarf shunting disc Tm60 relating to track 51. Along the left-hand side of track 51 (looking in the train's driving direction), there is Platfor"
+        },
+        {
+          "surface": "Tm60",
+          "char_start": 6747,
+          "char_end": 6751,
+          "heading": "1.3. The description of the occurrence site, including weather and geographical conditions at the moment of the occurrence and if any works were carried out at or in the vicinity of the site",
+          "page": 12,
+          "evidence": "ack 55 via turnout route 140/141 and vice versa. Ahead of turnout no. 140, on the right, there is a dwarf shunting disc Tm60 relating to track 51. Along the left-hand side of track 51 (looking in the train's driving direction), there is Platfor"
+        },
+        {
+          "surface": "shunting disc Tm60",
+          "char_start": 8415,
+          "char_end": 8433,
+          "heading": "1.5. The description of other consequences, including the impact of the occurrence in the regular operations of the actors involved",
+          "page": 15,
+          "evidence": "operations of the actors involved As a result of the occurrence, track 51 at Poznań Główny station was closed from the shunting disc Tm60 to the fouling point of turnout no. 140, with the overhead line over tracks 51, 55, 57 and 62 de-energised. The occurre"
+        },
+        {
+          "surface": "Tm60",
+          "char_start": 8429,
+          "char_end": 8433,
+          "heading": "1.5. The description of other consequences, including the impact of the occurrence in the regular operations of the actors involved",
+          "page": 15,
+          "evidence": "the actors involved As a result of the occurrence, track 51 at Poznań Główny station was closed from the shunting disc Tm60 to the fouling point of turnout no. 140, with the overhead line over tracks 51, 55, 57 and 62 de-energised. The occurre"
+        },
+        {
+          "surface": "Tm60",
+          "char_start": 11960,
+          "char_end": 11964,
+          "heading": "1.9. Other information relevant for the purpose of the description of the occurrence and background information",
+          "page": 16,
+          "evidence": "allation of an intermediate signal at track 51 ahead of turnout no. 140 with preservation of the overlap, but instead a Tm60 dwarf shunting disc was designed and installed, allowing shunting work to be carried out if the route is not used in it"
+        },
+        {
+          "surface": "Tm60 dwarf shunting disc",
+          "char_start": 11960,
+          "char_end": 11984,
+          "heading": "1.9. Other information relevant for the purpose of the description of the occurrence and background information",
+          "page": 16,
+          "evidence": "allation of an intermediate signal at track 51 ahead of turnout no. 140 with preservation of the overlap, but instead a Tm60 dwarf shunting disc was designed and installed, allowing shunting work to be carried out if the route is not used in its entirety, thus mak"
+        },
+        {
+          "surface": "Tm60",
+          "char_start": 17153,
+          "char_end": 17157,
+          "heading": "2.1. The proximate chain of events leading up to the occurrence, including actions taken by persons involved, the functioning of rolling stock and technical installations, the functioning of the operating system",
+          "page": 18,
+          "evidence": "hrs (source: Thales) At 09:21:41 hrs, the \"station C\" signaller issued the special order \"ZW\" to release the route from Tm60 to signal M51 with the train proceeding at approximately 26 km/h. Figure 5 - Released route, 09:21:41 hrs (source: Thal"
+        },
+        {
+          "surface": "shunting disc Tm60",
+          "char_start": 17370,
+          "char_end": 17388,
+          "heading": "2.1. The proximate chain of events leading up to the occurrence, including actions taken by persons involved, the functioning of rolling stock and technical installations, the functioning of the operating system",
+          "page": 18,
+          "evidence": "09:21:41 hrs (source: Thales) At 09:22:22 hrs, the \"station D\" signaller gave the order to set the shunting route from shunting disc Tm60 to exit signal M55. Figure 6 - The train's entry to switch isolation Iz140, 09:22:22 hrs (source: Thales) At 09:22:25 h"
+        },
+        {
+          "surface": "Tm60",
+          "char_start": 17384,
+          "char_end": 17388,
+          "heading": "2.1. The proximate chain of events leading up to the occurrence, including actions taken by persons involved, the functioning of rolling stock and technical installations, the functioning of the operating system",
+          "page": 18,
+          "evidence": "(source: Thales) At 09:22:22 hrs, the \"station D\" signaller gave the order to set the shunting route from shunting disc Tm60 to exit signal M55. Figure 6 - The train's entry to switch isolation Iz140, 09:22:22 hrs (source: Thales) At 09:22:25 h"
+        },
+        {
+          "surface": "Tm60",
+          "char_start": 26748,
+          "char_end": 26752,
+          "heading": "1. A summary of the analysis and conclusions with regard to the causes of the occurrence",
+          "page": 32,
+          "evidence": ", instead of installing an intermediate signal at track 51 ahead of turnout no. 140 with preservation of the overlap, a Tm60 dwarf shunting disc was designed and installed. The adopted traffic organisation for passenger trains terminating on tr"
+        },
+        {
+          "surface": "Tm60 dwarf shunting disc",
+          "char_start": 26748,
+          "char_end": 26772,
+          "heading": "1. A summary of the analysis and conclusions with regard to the causes of the occurrence",
+          "page": 32,
+          "evidence": ", instead of installing an intermediate signal at track 51 ahead of turnout no. 140 with preservation of the overlap, a Tm60 dwarf shunting disc was designed and installed. The adopted traffic organisation for passenger trains terminating on track 51 forces either"
+        },
+        {
+          "surface": "Tm60",
+          "char_start": 27122,
+          "char_end": 27126,
+          "heading": "1. A summary of the analysis and conclusions with regard to the causes of the occurrence",
+          "page": 32,
+          "evidence": "opinion of the Investigation Team, such organisation requires installation of an intermediate signal in place of the Tm60 shunting disc to ensure railway safety. The Investigation Team identified the following as causal factors in the occurr"
+        },
+        {
+          "surface": "shunting disc Tm60",
+          "char_start": 30070,
+          "char_end": 30088,
+          "heading": "2. Measures taken since the occurrence",
+          "page": 33,
+          "evidence": "place on the permissive aspect on signal M51, and shunting movement on aspect \"Ms2 shunting allowed\" displayed on the shunting disc Tm60 positioned on the right side of track 51 (at indicator W4) ."
+        },
+        {
+          "surface": "Tm60",
+          "char_start": 30084,
+          "char_end": 30088,
+          "heading": "2. Measures taken since the occurrence",
+          "page": 33,
+          "evidence": "permissive aspect on signal M51, and shunting movement on aspect \"Ms2 shunting allowed\" displayed on the shunting disc Tm60 positioned on the right side of track 51 (at indicator W4) ."
+        }
+      ]
+    },
+    {
+      "name": "signal M51 1/2/4/m",
+      "surfaces": [
+        "signal M51",
+        "signal M51 1/2/4/m",
+        "exit signal M51 1/2/4/m",
+        "M51"
+      ],
+      "category": "signal",
+      "relation": "site",
+      "relation_detail": "end of train route",
+      "confidence": 1.0,
+      "mentions": [
+        {
+          "surface": "signal M51",
+          "char_start": 626,
+          "char_end": 636,
+          "heading": "I. SUMMARY",
+          "page": 5,
+          "evidence": "40 km/h and stop at the next semaphore\" displayed on the intermediate signal G2 1/2/m . This indication was valid until signal M51, the last one on the route, positioned at track 51b, marking the end of train route G251b 2 . During the exe"
+        },
+        {
+          "surface": "M51",
+          "char_start": 633,
+          "char_end": 636,
+          "heading": "I. SUMMARY",
+          "page": 5,
+          "evidence": "and stop at the next semaphore\" displayed on the intermediate signal G2 1/2/m . This indication was valid until signal M51, the last one on the route, positioned at track 51b, marking the end of train route G251b 2 . During the exe"
+        },
+        {
+          "surface": "signal M51 1/2/4/m",
+          "char_start": 965,
+          "char_end": 983,
+          "heading": "I. SUMMARY",
+          "page": 5,
+          "evidence": "nd \"ZW\" into the computer railway traffic control system ( temporary route release ) for the release of the route until signal M51 1/2/4/m . Subsequently, the signaller \"position D\" gave a computer command to set the shunting route from shunt signal Tm60 to"
+        },
+        {
+          "surface": "signal M51",
+          "char_start": 965,
+          "char_end": 975,
+          "heading": "I. SUMMARY",
+          "page": 5,
+          "evidence": "nd \"ZW\" into the computer railway traffic control system ( temporary route release ) for the release of the route until signal M51 1/2/4/m . Subsequently, the signaller \"position D\" gave a computer command to set the shunting route from shunt signal"
+        },
+        {
+          "surface": "M51",
+          "char_start": 972,
+          "char_end": 975,
+          "heading": "I. SUMMARY",
+          "page": 5,
+          "evidence": "into the computer railway traffic control system ( temporary route release ) for the release of the route until signal M51 1/2/4/m . Subsequently, the signaller \"position D\" gave a computer command to set the shunting route from shunt signal"
+        },
+        {
+          "surface": "exit signal M51 1/2/4/m",
+          "char_start": 15935,
+          "char_end": 15958,
+          "heading": "2.1. The proximate chain of events leading up to the occurrence, including actions taken by persons involved, the functioning of rolling stock and technical installations, the functioning of the operating system",
+          "page": 17,
+          "evidence": ", at 09:18:26 hrs (computer system time), he gave the order to set the train route from intermediate signal G2 1/2/m to exit signal M51 1/2/4/m . At 09:18:31 hrs, train THE 575001 passed home signal B 1/2/4 and continued towards the intermediate signal. During th"
+        },
+        {
+          "surface": "signal M51 1/2/4/m",
+          "char_start": 15940,
+          "char_end": 15958,
+          "heading": "2.1. The proximate chain of events leading up to the occurrence, including actions taken by persons involved, the functioning of rolling stock and technical installations, the functioning of the operating system",
+          "page": 17,
+          "evidence": "09:18:26 hrs (computer system time), he gave the order to set the train route from intermediate signal G2 1/2/m to exit signal M51 1/2/4/m . At 09:18:31 hrs, train THE 575001 passed home signal B 1/2/4 and continued towards the intermediate signal. During th"
+        },
+        {
+          "surface": "signal M51",
+          "char_start": 15940,
+          "char_end": 15950,
+          "heading": "2.1. The proximate chain of events leading up to the occurrence, including actions taken by persons involved, the functioning of rolling stock and technical installations, the functioning of the operating system",
+          "page": 17,
+          "evidence": "09:18:26 hrs (computer system time), he gave the order to set the train route from intermediate signal G2 1/2/m to exit signal M51 1/2/4/m . At 09:18:31 hrs, train THE 575001 passed home signal B 1/2/4 and continued towards the intermediate signal. D"
+        },
+        {
+          "surface": "M51",
+          "char_start": 15947,
+          "char_end": 15950,
+          "heading": "2.1. The proximate chain of events leading up to the occurrence, including actions taken by persons involved, the functioning of rolling stock and technical installations, the functioning of the operating system",
+          "page": 17,
+          "evidence": "6 hrs (computer system time), he gave the order to set the train route from intermediate signal G2 1/2/m to exit signal M51 1/2/4/m . At 09:18:31 hrs, train THE 575001 passed home signal B 1/2/4 and continued towards the intermediate signal. D"
+        },
+        {
+          "surface": "M51",
+          "char_start": 16595,
+          "char_end": 16598,
+          "heading": "2.1. The proximate chain of events leading up to the occurrence, including actions taken by persons involved, the functioning of rolling stock and technical installations, the functioning of the operating system",
+          "page": 17,
+          "evidence": "ny station with the (track 55 free, see Figure 3). Figure 3 - Computer mapping of train route from the G2 signal to the M51 signal, 09:18:37 hrs (source: Thales) At 09:20:26 hrs, the train passed intermediate signal G2 1/2/4 . Train THE 57500"
+        },
+        {
+          "surface": "signal M51 1/2/4/m",
+          "char_start": 16852,
+          "char_end": 16870,
+          "heading": "2.1. The proximate chain of events leading up to the occurrence, including actions taken by persons involved, the functioning of rolling stock and technical installations, the functioning of the operating system",
+          "page": 17,
+          "evidence": "ań Główny station at 09:21 hrs and continued at a speed not exceeding 32 km/h on tracks 51a and 51 towards track 51b to signal M51 1/2/4/m terminating route 𝐺251𝑏 2 . At 09:21:32 hrs, the train entered track 51 at the speed of approximately 26 km/h. Figure 4"
+        },
+        {
+          "surface": "signal M51",
+          "char_start": 16852,
+          "char_end": 16862,
+          "heading": "2.1. The proximate chain of events leading up to the occurrence, including actions taken by persons involved, the functioning of rolling stock and technical installations, the functioning of the operating system",
+          "page": 17,
+          "evidence": "ań Główny station at 09:21 hrs and continued at a speed not exceeding 32 km/h on tracks 51a and 51 towards track 51b to signal M51 1/2/4/m terminating route 𝐺251𝑏 2 . At 09:21:32 hrs, the train entered track 51 at the speed of approximately 26 km/h."
+        },
+        {
+          "surface": "M51",
+          "char_start": 16859,
+          "char_end": 16862,
+          "heading": "2.1. The proximate chain of events leading up to the occurrence, including actions taken by persons involved, the functioning of rolling stock and technical installations, the functioning of the operating system",
+          "page": 17,
+          "evidence": "ny station at 09:21 hrs and continued at a speed not exceeding 32 km/h on tracks 51a and 51 towards track 51b to signal M51 1/2/4/m terminating route 𝐺251𝑏 2 . At 09:21:32 hrs, the train entered track 51 at the speed of approximately 26 km/h."
+        },
+        {
+          "surface": "signal M51",
+          "char_start": 17161,
+          "char_end": 17171,
+          "heading": "2.1. The proximate chain of events leading up to the occurrence, including actions taken by persons involved, the functioning of rolling stock and technical installations, the functioning of the operating system",
+          "page": 18,
+          "evidence": "rce: Thales) At 09:21:41 hrs, the \"station C\" signaller issued the special order \"ZW\" to release the route from Tm60 to signal M51 with the train proceeding at approximately 26 km/h. Figure 5 - Released route, 09:21:41 hrs (source: Thales) At 09:22:2"
+        },
+        {
+          "surface": "M51",
+          "char_start": 17168,
+          "char_end": 17171,
+          "heading": "2.1. The proximate chain of events leading up to the occurrence, including actions taken by persons involved, the functioning of rolling stock and technical installations, the functioning of the operating system",
+          "page": 18,
+          "evidence": "ales) At 09:21:41 hrs, the \"station C\" signaller issued the special order \"ZW\" to release the route from Tm60 to signal M51 with the train proceeding at approximately 26 km/h. Figure 5 - Released route, 09:21:41 hrs (source: Thales) At 09:22:2"
+        },
+        {
+          "surface": "signal M51",
+          "char_start": 29986,
+          "char_end": 29996,
+          "heading": "2. Measures taken since the occurrence",
+          "page": 33,
+          "evidence": "140/141. The continuation of train movement (from indicator W4) may take place on the permissive aspect on signal M51, and shunting movement on aspect \"Ms2 shunting allowed\" displayed on the shunting disc Tm60 positioned on the right sid"
+        },
+        {
+          "surface": "M51",
+          "char_start": 29993,
+          "char_end": 29996,
+          "heading": "2. Measures taken since the occurrence",
+          "page": 33,
+          "evidence": ". The continuation of train movement (from indicator W4) may take place on the permissive aspect on signal M51, and shunting movement on aspect \"Ms2 shunting allowed\" displayed on the shunting disc Tm60 positioned on the right sid"
+        }
+      ]
+    },
+    {
+      "name": "exit signal M55 2/m",
+      "surfaces": [
+        "signal M55",
+        "exit signal M55 2/m",
+        "exit signal M55",
+        "M55"
+      ],
+      "category": "signal",
+      "relation": "site",
+      "relation_detail": "destination of set shunting route",
+      "confidence": 0.95,
+      "mentions": [
+        {
+          "surface": "signal M55",
+          "char_start": 1103,
+          "char_end": 1113,
+          "heading": "I. SUMMARY",
+          "page": 5,
+          "evidence": ". Subsequently, the signaller \"position D\" gave a computer command to set the shunting route from shunt signal Tm60 to signal M55. As a result of the command (despite train THE 575001 proceeded at a speed of approximately 6 km/h), the switch of turn"
+        },
+        {
+          "surface": "M55",
+          "char_start": 1110,
+          "char_end": 1113,
+          "heading": "I. SUMMARY",
+          "page": 5,
+          "evidence": "equently, the signaller \"position D\" gave a computer command to set the shunting route from shunt signal Tm60 to signal M55. As a result of the command (despite train THE 575001 proceeded at a speed of approximately 6 km/h), the switch of turn"
+        },
+        {
+          "surface": "exit signal M55",
+          "char_start": 17392,
+          "char_end": 17407,
+          "heading": "2.1. The proximate chain of events leading up to the occurrence, including actions taken by persons involved, the functioning of rolling stock and technical installations, the functioning of the operating system",
+          "page": 18,
+          "evidence": "Thales) At 09:22:22 hrs, the \"station D\" signaller gave the order to set the shunting route from shunting disc Tm60 to exit signal M55. Figure 6 - The train's entry to switch isolation Iz140, 09:22:22 hrs (source: Thales) At 09:22:25 hrs, the train occup"
+        },
+        {
+          "surface": "signal M55",
+          "char_start": 17397,
+          "char_end": 17407,
+          "heading": "2.1. The proximate chain of events leading up to the occurrence, including actions taken by persons involved, the functioning of rolling stock and technical installations, the functioning of the operating system",
+          "page": 18,
+          "evidence": "es) At 09:22:22 hrs, the \"station D\" signaller gave the order to set the shunting route from shunting disc Tm60 to exit signal M55. Figure 6 - The train's entry to switch isolation Iz140, 09:22:22 hrs (source: Thales) At 09:22:25 hrs, the train occup"
+        },
+        {
+          "surface": "M55",
+          "char_start": 17404,
+          "char_end": 17407,
+          "heading": "2.1. The proximate chain of events leading up to the occurrence, including actions taken by persons involved, the functioning of rolling stock and technical installations, the functioning of the operating system",
+          "page": 18,
+          "evidence": "09:22:22 hrs, the \"station D\" signaller gave the order to set the shunting route from shunting disc Tm60 to exit signal M55. Figure 6 - The train's entry to switch isolation Iz140, 09:22:22 hrs (source: Thales) At 09:22:25 hrs, the train occup"
+        },
+        {
+          "surface": "exit signal M55 2/m",
+          "char_start": 26107,
+          "char_end": 26126,
+          "heading": "1. A summary of the analysis and conclusions with regard to the causes of the occurrence",
+          "page": 32,
+          "evidence": "ute. The signaller did not use direct route 𝐺255 2 directing the train to track 55 from intermediate signal G2 1/2/m to exit signal M55 2/m ; - the shunting work plan briefing was carried out by the wrong signaller (the signaller at \"station C\" instead of the"
+        },
+        {
+          "surface": "exit signal M55",
+          "char_start": 26107,
+          "char_end": 26122,
+          "heading": "1. A summary of the analysis and conclusions with regard to the causes of the occurrence",
+          "page": 32,
+          "evidence": "ute. The signaller did not use direct route 𝐺255 2 directing the train to track 55 from intermediate signal G2 1/2/m to exit signal M55 2/m ; - the shunting work plan briefing was carried out by the wrong signaller (the signaller at \"station C\" instead of"
+        },
+        {
+          "surface": "signal M55",
+          "char_start": 26112,
+          "char_end": 26122,
+          "heading": "1. A summary of the analysis and conclusions with regard to the causes of the occurrence",
+          "page": 32,
+          "evidence": "The signaller did not use direct route 𝐺255 2 directing the train to track 55 from intermediate signal G2 1/2/m to exit signal M55 2/m ; - the shunting work plan briefing was carried out by the wrong signaller (the signaller at \"station C\" instead of"
+        },
+        {
+          "surface": "M55",
+          "char_start": 26119,
+          "char_end": 26122,
+          "heading": "1. A summary of the analysis and conclusions with regard to the causes of the occurrence",
+          "page": 32,
+          "evidence": "naller did not use direct route 𝐺255 2 directing the train to track 55 from intermediate signal G2 1/2/m to exit signal M55 2/m ; - the shunting work plan briefing was carried out by the wrong signaller (the signaller at \"station C\" instead of"
+        }
+      ]
+    },
+    {
+      "name": "indicator W4",
+      "surfaces": [
+        "W4 indicator",
+        "Indicator W 4",
+        "indicator 'W4'",
+        "indicator W4",
+        "W4"
+      ],
+      "category": "signal",
+      "relation": "site",
+      "relation_detail": "stop indicator on track 51",
+      "confidence": 0.9,
+      "mentions": [
+        {
+          "surface": "W4 indicator",
+          "char_start": 6918,
+          "char_end": 6930,
+          "heading": "1.3. The description of the occurrence site, including weather and geographical conditions at the moment of the occurrence and if any works were carried out at or in the vicinity of the site",
+          "page": 13,
+          "evidence": "of track 51 (looking in the train's driving direction), there is Platform 8 (formerly 4), 316 m long and 55 cm high; a W4 indicator is positioned on the leading edge of the platform and relates to the said track, as it applies only to trains carrying"
+        },
+        {
+          "surface": "W4",
+          "char_start": 6918,
+          "char_end": 6920,
+          "heading": "1.3. The description of the occurrence site, including weather and geographical conditions at the moment of the occurrence and if any works were carried out at or in the vicinity of the site",
+          "page": 13,
+          "evidence": "of track 51 (looking in the train's driving direction), there is Platform 8 (formerly 4), 316 m long and 55 cm high; a W4 indicator is positioned on the leading edge of the platform and relates to the said track, as it applies only to trains"
+        },
+        {
+          "surface": "W4 indicator",
+          "char_start": 22174,
+          "char_end": 22187,
+          "heading": "Infrastructure Manager PKP PLK S.A.",
+          "page": 22,
+          "evidence": "lease of train routes: 𝐽53 51𝑏 2 , 𝐺151𝑏 2 , 𝐺2 51𝑏 2 . Detailed provisions on the location and meaning of the W4 indicator are included in §112(2)(4) of the Regulation of the Minister of Infrastructure of 18 July 2005 on general conditi"
+        },
+        {
+          "surface": "W4",
+          "char_start": 22174,
+          "char_end": 22176,
+          "heading": "Infrastructure Manager PKP PLK S.A.",
+          "page": 22,
+          "evidence": "lease of train routes: 𝐽53 51𝑏 2 , 𝐺151𝑏 2 , 𝐺2 51𝑏 2 . Detailed provisions on the location and meaning of the W4 indicator are included in §112(2)(4) of the Regulation of the Minister of Infrastructure of 18 July 2005 on gene"
+        },
+        {
+          "surface": "Indicator W 4",
+          "char_start": 22465,
+          "char_end": 22479,
+          "heading": "Infrastructure Manager PKP PLK S.A.",
+          "page": 22,
+          "evidence": "ignalling (Journal of Laws No. 172, item 1444), consolidated text of 23 January 2015 (Journal of Laws 2015, item 360): \"Indicator W 4 , 'Stop Indicator' indicates where the train head stops: a simple white cross on a black rectangular background (Figure"
+        },
+        {
+          "surface": "W4",
+          "char_start": 29794,
+          "char_end": 29796,
+          "heading": "2. Measures taken since the occurrence",
+          "page": 33,
+          "evidence": "nals G1, G2, J53 to track no. 51 (routes G11 51 ; G22 51 ; J532 51 ) - the place of train head stop shall be indicator \"W4 \"positioned on the left side of track no. 51 ahead of turnouts no. 140/141. The continuation of train movement"
+        },
+        {
+          "surface": "indicator W4",
+          "char_start": 29923,
+          "char_end": 29936,
+          "heading": "2. Measures taken since the occurrence",
+          "page": 33,
+          "evidence": "ioned on the left side of track no. 51 ahead of turnouts no. 140/141. The continuation of train movement (from indicator W4) may take place on the permissive aspect on signal M51, and shunting movement on aspect \"Ms2 shunting allowed\" dis"
+        },
+        {
+          "surface": "W4",
+          "char_start": 29934,
+          "char_end": 29936,
+          "heading": "2. Measures taken since the occurrence",
+          "page": 33,
+          "evidence": "e left side of track no. 51 ahead of turnouts no. 140/141. The continuation of train movement (from indicator W4) may take place on the permissive aspect on signal M51, and shunting movement on aspect \"Ms2 shunting allowed\" dis"
+        },
+        {
+          "surface": "indicator W4",
+          "char_start": 30134,
+          "char_end": 30146,
+          "heading": "2. Measures taken since the occurrence",
+          "page": 33,
+          "evidence": "ement on aspect \"Ms2 shunting allowed\" displayed on the shunting disc Tm60 positioned on the right side of track 51 (at indicator W4) ."
+        },
+        {
+          "surface": "W4",
+          "char_start": 30144,
+          "char_end": 30146,
+          "heading": "2. Measures taken since the occurrence",
+          "page": 33,
+          "evidence": "spect \"Ms2 shunting allowed\" displayed on the shunting disc Tm60 positioned on the right side of track 51 (at indicator W4) ."
+        }
+      ]
+    }
+  ]
+}

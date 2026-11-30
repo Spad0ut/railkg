@@ -1,0 +1,433 @@
+{
+  "doc_id": "LV-10540",
+  "model_version": "gemini-3.7-flash",
+  "entities": [
+    {
+      "name": "Šķirotava",
+      "surfaces": [
+        "Šķirotavas stacijas",
+        "Šķirotava Station",
+        "Šķirotavas stacijā",
+        "Šķirotavas"
+      ],
+      "category": "station",
+      "relation": "site",
+      "relation_detail": "station where accident occurred",
+      "confidence": 0.99,
+      "mentions": [
+        {
+          "surface": "Šķirotavas stacijas",
+          "char_start": 684,
+          "char_end": 703,
+          "heading": "1. Kopsavilkums",
+          "page": 5,
+          "evidence": "ts ## 1. Kopsavilkums Dzelzceļa satiksmes negadījums (turpmāk - negadījums) notika 2024. gada 24. februārī plkst. 3.53 Šķirotavas stacijas 'B' parkā Rīgā. Negadījums sākās, kad no šķirošanas uzkalna nolaistā 32 vagonu atkabe pēc trešās bremzēšanas poz"
+        },
+        {
+          "surface": "Šķirotavas",
+          "char_start": 684,
+          "char_end": 694,
+          "heading": "1. Kopsavilkums",
+          "page": 5,
+          "evidence": "ts ## 1. Kopsavilkums Dzelzceļa satiksmes negadījums (turpmāk - negadījums) notika 2024. gada 24. februārī plkst. 3.53 Šķirotavas stacijas 'B' parkā Rīgā. Negadījums sākās, kad no šķirošanas uzkalna nolaistā 32 vagonu atkabe pēc trešās bremzēš"
+        },
+        {
+          "surface": "Šķirotava",
+          "char_start": 2038,
+          "char_end": 2047,
+          "heading": "1. Summary",
+          "page": 6,
+          "evidence": "y The railway accident (hereinafter - the accident) occurred on 24 February 2024 at 03:53 in Classification Yard 'B' of Šķirotava Station in Riga. The accident began when a cut of 32 wagons, released from the classification hump, ran away after the"
+        },
+        {
+          "surface": "Šķirotava Station",
+          "char_start": 2038,
+          "char_end": 2055,
+          "heading": "1. Summary",
+          "page": 6,
+          "evidence": "y The railway accident (hereinafter - the accident) occurred on 24 February 2024 at 03:53 in Classification Yard 'B' of Šķirotava Station in Riga. The accident began when a cut of 32 wagons, released from the classification hump, ran away after the third br"
+        },
+        {
+          "surface": "Šķirotavas stacijas",
+          "char_start": 5780,
+          "char_end": 5799,
+          "heading": "3.2. Negadījuma datums, precīzs laiks un norises vieta",
+          "page": 10,
+          "evidence": "pums'. ## 3.2. Negadījuma datums, precīzs laiks un norises vieta Negadījums notika 2024. gada 24. februārī plkst. 3.53 Šķirotavas stacijas 'B' parkā uz 1. šķirošanas ceļa. GPS koordinātas (apt.) - 56.917859, 24.188335 (Google maps) (sk. 1. att. Negadījuma vi"
+        },
+        {
+          "surface": "Šķirotavas",
+          "char_start": 5780,
+          "char_end": 5790,
+          "heading": "3.2. Negadījuma datums, precīzs laiks un norises vieta",
+          "page": 10,
+          "evidence": "pums'. ## 3.2. Negadījuma datums, precīzs laiks un norises vieta Negadījums notika 2024. gada 24. februārī plkst. 3.53 Šķirotavas stacijas 'B' parkā uz 1. šķirošanas ceļa. GPS koordinātas (apt.) - 56.917859, 24.188335 (Google maps) (sk. 1. att. Nega"
+        },
+        {
+          "surface": "Šķirotavas stacijā",
+          "char_start": 6791,
+          "char_end": 6809,
+          "heading": "3.3. Negadījuma vietas apraksts, norādot laikapstākļus un ģeogrāfiskos apstākļus negadījuma brīdī, un to, vai negadījuma vietā vai tās tuvumā tika veikti kādi darbi",
+          "page": 12,
+          "evidence": "tāte' dati par laka apstākļiem 2024. gada 24. februārī laika periodā no plkst. 00.00 līdz plkst. 07.00 Rīgā, Šķirotavas stacijā attēloti 1. tabulā un 2. tabulā. Aktuālā situācija ar laikapstākļiem dabā attēlota 3. att. fotogrāfijā, kas uzņ"
+        },
+        {
+          "surface": "Šķirotavas",
+          "char_start": 6791,
+          "char_end": 6801,
+          "heading": "3.3. Negadījuma vietas apraksts, norādot laikapstākļus un ģeogrāfiskos apstākļus negadījuma brīdī, un to, vai negadījuma vietā vai tās tuvumā tika veikti kādi darbi",
+          "page": 12,
+          "evidence": "tāte' dati par laka apstākļiem 2024. gada 24. februārī laika periodā no plkst. 00.00 līdz plkst. 07.00 Rīgā, Šķirotavas stacijā attēloti 1. tabulā un 2. tabulā. Aktuālā situācija ar laikapstākļiem dabā attēlota 3. att. fotogrāfijā,"
+        },
+        {
+          "surface": "Šķirotavas stacijas",
+          "char_start": 12683,
+          "char_end": 12703,
+          "heading": "3.6. Iesaistīto personu, to funkciju un iesaistīto subjektu identifikācija",
+          "page": 14,
+          "evidence": ". Darba stāžs dzelzceļa sistēmā 20 gadi un attiecīgajā amatā - 15 gadi. Atpūta pirms darba maiņas sākuma - 27 h. Šķirotavas stacijas 'B' parka Stacijas dežurants - Dzimis 1982. gadā. Darba stāžs dzelzceļa sistēmā - 20 gadi, attiecīgajā amatā -"
+        },
+        {
+          "surface": "Šķirotavas",
+          "char_start": 12683,
+          "char_end": 12693,
+          "heading": "3.6. Iesaistīto personu, to funkciju un iesaistīto subjektu identifikācija",
+          "page": 14,
+          "evidence": ". Darba stāžs dzelzceļa sistēmā 20 gadi un attiecīgajā amatā - 15 gadi. Atpūta pirms darba maiņas sākuma - 27 h. Šķirotavas stacijas 'B' parka Stacijas dežurants - Dzimis 1982. gadā. Darba stāžs dzelzceļa sistēmā - 20 gadi, attiecīgaj"
+        },
+        {
+          "surface": "Šķirotavas stacijā",
+          "char_start": 32966,
+          "char_end": 32985,
+          "heading": "4.2. Dzelzceļa speciālistu paskaidrojums",
+          "page": 23,
+          "evidence": "gādes posmā definētiem tehniskiem kritērijiem. Saskaņā ar spēkā esošo 'Instrukciju par manevru darbu veikšanu Šķirotavas stacijā' (apstiprināta 04.06.2020., spēkā no 09.04.2020., LDz Vilcienu kustības pārvalde), nav noteikts ierobežojums no šķiro"
+        },
+        {
+          "surface": "Šķirotavas",
+          "char_start": 32966,
+          "char_end": 32976,
+          "heading": "4.2. Dzelzceļa speciālistu paskaidrojums",
+          "page": 23,
+          "evidence": "gādes posmā definētiem tehniskiem kritērijiem. Saskaņā ar spēkā esošo 'Instrukciju par manevru darbu veikšanu Šķirotavas stacijā' (apstiprināta 04.06.2020., spēkā no 09.04.2020., LDz Vilcienu kustības pārvalde), nav noteikts ierobežojums"
+        },
+        {
+          "surface": "Šķirotavas stacijas",
+          "char_start": 35533,
+          "char_end": 35552,
+          "heading": "Ieteikums 2026-1",
+          "page": 27,
+          "evidence": "as apstākļiem. ## Ieteikums 2026-1 Infrastruktūras pārvaldītājam jāievieš maksimālie atkabes garuma un svara parametri Šķirotavas stacijas ekspluatācijas instrukcijā, padarot obligātus ražotāja ieteiktos ierobežojumus: -  Atkabes garums <285 m un svars <200"
+        },
+        {
+          "surface": "Šķirotavas",
+          "char_start": 35533,
+          "char_end": 35543,
+          "heading": "Ieteikums 2026-1",
+          "page": 27,
+          "evidence": "as apstākļiem. ## Ieteikums 2026-1 Infrastruktūras pārvaldītājam jāievieš maksimālie atkabes garuma un svara parametri Šķirotavas stacijas ekspluatācijas instrukcijā, padarot obligātus ražotāja ieteiktos ierobežojumus: -  Atkabes garums <285 m un s"
+        }
+      ]
+    },
+    {
+      "name": "Rīga",
+      "surfaces": [
+        "Rīgā",
+        "Riga"
+      ],
+      "category": "settlement",
+      "relation": "site",
+      "relation_detail": "city where accident occurred",
+      "confidence": 0.95,
+      "mentions": [
+        {
+          "surface": "Rīgā",
+          "char_start": 714,
+          "char_end": 718,
+          "heading": "1. Kopsavilkums",
+          "page": 5,
+          "evidence": "ļa satiksmes negadījums (turpmāk - negadījums) notika 2024. gada 24. februārī plkst. 3.53 Šķirotavas stacijas 'B' parkā Rīgā. Negadījums sākās, kad no šķirošanas uzkalna nolaistā 32 vagonu atkabe pēc trešās bremzēšanas pozīcijas aizripo"
+        },
+        {
+          "surface": "Riga",
+          "char_start": 2059,
+          "char_end": 2063,
+          "heading": "1. Summary",
+          "page": 6,
+          "evidence": "t (hereinafter - the accident) occurred on 24 February 2024 at 03:53 in Classification Yard 'B' of Šķirotava Station in Riga. The accident began when a cut of 32 wagons, released from the classification hump, ran away after the third braking po"
+        },
+        {
+          "surface": "Rīga",
+          "char_start": 6658,
+          "char_end": 6662,
+          "heading": "3.3. Negadījuma vietas apraksts, norādot laikapstākļus un ģeogrāfiskos apstākļus negadījuma brīdī, un to, vai negadījuma vietā vai tās tuvumā tika veikti kādi darbi",
+          "page": 12,
+          "evidence": "savukārt veicināja kļūdas un nepilnības darbībā. Latvijas vides, ģeoloģijas un metroloģijas centra novērojumu stacijas 'Rīga-Universitāte' dati par laka apstākļiem 2024. gada 24. februārī laika periodā no plkst. 00.00 līdz plkst. 07."
+        },
+        {
+          "surface": "Rīgā",
+          "char_start": 6785,
+          "char_end": 6789,
+          "heading": "3.3. Negadījuma vietas apraksts, norādot laikapstākļus un ģeogrāfiskos apstākļus negadījuma brīdī, un to, vai negadījuma vietā vai tās tuvumā tika veikti kādi darbi",
+          "page": 12,
+          "evidence": "iversitāte' dati par laka apstākļiem 2024. gada 24. februārī laika periodā no plkst. 00.00 līdz plkst. 07.00 Rīgā, Šķirotavas stacijā attēloti 1. tabulā un 2. tabulā. Aktuālā situācija ar laikapstākļiem dabā attēlota 3. att."
+        }
+      ]
+    },
+    {
+      "name": "'B' parks",
+      "surfaces": [
+        "'B' parkā",
+        "Classification Yard 'B'",
+        "'B' parka"
+      ],
+      "category": "shunting yard",
+      "relation": "site",
+      "relation_detail": "yard where collision occurred",
+      "confidence": 0.98,
+      "mentions": [
+        {
+          "surface": "'B' parkā",
+          "char_start": 704,
+          "char_end": 713,
+          "heading": "1. Kopsavilkums",
+          "page": 5,
+          "evidence": "ms Dzelzceļa satiksmes negadījums (turpmāk - negadījums) notika 2024. gada 24. februārī plkst. 3.53 Šķirotavas stacijas 'B' parkā Rīgā. Negadījums sākās, kad no šķirošanas uzkalna nolaistā 32 vagonu atkabe pēc trešās bremzēšanas pozīcijas ai"
+        },
+        {
+          "surface": "Classification Yard 'B'",
+          "char_start": 2011,
+          "char_end": 2034,
+          "heading": "1. Summary",
+          "page": 6,
+          "evidence": "erobežojumus. ## 1. Summary The railway accident (hereinafter - the accident) occurred on 24 February 2024 at 03:53 in Classification Yard 'B' of Šķirotava Station in Riga. The accident began when a cut of 32 wagons, released from the classification hump, ran aw"
+        },
+        {
+          "surface": "'B' parkā",
+          "char_start": 5800,
+          "char_end": 5809,
+          "heading": "3.2. Negadījuma datums, precīzs laiks un norises vieta",
+          "page": 10,
+          "evidence": "dījuma datums, precīzs laiks un norises vieta Negadījums notika 2024. gada 24. februārī plkst. 3.53 Šķirotavas stacijas 'B' parkā uz 1. šķirošanas ceļa. GPS koordinātas (apt.) - 56.917859, 24.188335 (Google maps) (sk. 1. att. Negadījuma vieta kartē"
+        },
+        {
+          "surface": "'B' parka",
+          "char_start": 12705,
+          "char_end": 12715,
+          "heading": "3.6. Iesaistīto personu, to funkciju un iesaistīto subjektu identifikācija",
+          "page": 14,
+          "evidence": "ceļa sistēmā 20 gadi un attiecīgajā amatā - 15 gadi. Atpūta pirms darba maiņas sākuma - 27 h. Šķirotavas stacijas 'B' parka Stacijas dežurants - Dzimis 1982. gadā. Darba stāžs dzelzceļa sistēmā - 20 gadi, attiecīgajā amatā - 10 gadi Atpū"
+        },
+        {
+          "surface": "'B' parka",
+          "char_start": 13866,
+          "char_end": 13875,
+          "heading": "3.6. Iesaistīto personu, to funkciju un iesaistīto subjektu identifikācija",
+          "page": 14,
+          "evidence": "/DPSS; Ievada komandas MSR32 sistēmā; Organizē darbinieku darbu savā rajonā; Sniedz brīdinājumus par īpašiem vagoniem.. 'B' parka stacijas dežurants (ESD), Galvenie pienākumi = Organizē sastāvu formēšanu un pārvietošanu uz 'J' parku; Vada pārmijas"
+        },
+        {
+          "surface": "'B' parkā",
+          "char_start": 14357,
+          "char_end": 14366,
+          "heading": "3.6. Iesaistīto personu, to funkciju un iesaistīto subjektu identifikācija",
+          "page": 14,
+          "evidence": "onus ar bremzes kurpēm; Izformē sastāvus no uzkalna; Kontrolē garbāzes vagonu sakabināšanos.. Vilcienu sastādītājs - 1 ('B' parkā), Galvenie pienākumi = Pabeidz sastāvu formēšanu un pārvieto tos uz 'J' parku; Veic vagonu pārvietošanu starp ceļiem/pa"
+        }
+      ]
+    },
+    {
+      "name": "1. šķirošanas ceļš",
+      "surfaces": [
+        "1. šķirošanas ceļa"
+      ],
+      "category": "track",
+      "relation": "site",
+      "relation_detail": "track of runaway cut collision",
+      "confidence": 0.95,
+      "mentions": [
+        {
+          "surface": "1. šķirošanas ceļa",
+          "char_start": 5813,
+          "char_end": 5831,
+          "heading": "3.2. Negadījuma datums, precīzs laiks un norises vieta",
+          "page": 10,
+          "evidence": ", precīzs laiks un norises vieta Negadījums notika 2024. gada 24. februārī plkst. 3.53 Šķirotavas stacijas 'B' parkā uz 1. šķirošanas ceļa. GPS koordinātas (apt.) - 56.917859, 24.188335 (Google maps) (sk. 1. att. Negadījuma vieta kartē un 2. att. Negadījuma"
+        },
+        {
+          "surface": "1. šķirošanas ceļa",
+          "char_start": 20950,
+          "char_end": 20968,
+          "heading": "Notikuma sekas",
+          "page": 17,
+          "evidence": "onu atkabe, kas ripoja ar ievērojami palielinātu ātrumu (~13 km/h), sakabinājās ar 17 vagonu grupu, kas atradās 1. šķirošanas ceļa un bija nostiprināta ar trim bremzes kurpēm. Sakabināšanās trieciens un inerces spēks izraisīja 17 vagonu grupa"
+        }
+      ]
+    },
+    {
+      "name": "pārmija Nr. 302",
+      "surfaces": [
+        "pārmijas Nr.302",
+        "pārmijas Nr. 302",
+        "Nr. 302"
+      ],
+      "category": "switch",
+      "relation": "site",
+      "relation_detail": "switch traversed and damaged during runaway",
+      "confidence": 0.95,
+      "mentions": [
+        {
+          "surface": "pārmijas Nr.302",
+          "char_start": 21213,
+          "char_end": 21228,
+          "heading": "Notikuma sekas",
+          "page": 17,
+          "evidence": "kustināšanos, kā rezultātā tā kopā ar 32 vagonu atkabi (pavisam 49 vagoni) turpināja nekontrolētu kustību, pārmijas Nr.302 virzienā ar pārmērīgu ātrumu. 4. att. Izmantotās bremzes kurpes Lai novērstu situācijas eskalāciju, vilcienu sastā"
+        },
+        {
+          "surface": "pārmijas Nr.302",
+          "char_start": 21509,
+          "char_end": 21524,
+          "heading": "Notikuma sekas",
+          "page": 18,
+          "evidence": "i ripojošo sastāvu, novietojot papildu četras bremzes kurpes (skat. 4. attēlu) zem kustībā esošajiem vagoniem. Tomēr uz pārmijas Nr.302 bremzes kurpes ieķīlējās krustenī, kas vēl vairāk sarežģīja situāciju un neļāva pilnībā apturēt 49 vagonu grupu. Neskat"
+        },
+        {
+          "surface": "Nr. 302",
+          "char_start": 22413,
+          "char_end": 22420,
+          "heading": "Notikuma sekas",
+          "page": 18,
+          "evidence": "s maršruta luksofors MN 1-6, bojātas ceļa kārbas 300SP un 176SP, būtiski bojātas pārmijas Nr. 176, Nr. 300, Nr. 302 un to appūšanas ierīces. 5. att. Sadursmes sekas ## 3.10. Glābšanas dienestu veiktie pasākumi Glābšanas darbos tika"
+        }
+      ]
+    },
+    {
+      "name": "pārmija Nr. 176",
+      "surfaces": [
+        "pārmijas Nr. 176",
+        "Nr. 176"
+      ],
+      "category": "switch",
+      "relation": "site",
+      "relation_detail": "switch damaged in collision",
+      "confidence": 0.9,
+      "mentions": [
+        {
+          "surface": "pārmijas Nr. 176",
+          "char_start": 22386,
+          "char_end": 22402,
+          "heading": "Notikuma sekas",
+          "page": 18,
+          "evidence": "tika bojāti, kā arī bojāts maršruta luksofors MN 1-6, bojātas ceļa kārbas 300SP un 176SP, būtiski bojātas pārmijas Nr. 176, Nr. 300, Nr. 302 un to appūšanas ierīces. 5. att. Sadursmes sekas ## 3.10. Glābšanas dienestu veiktie pasākumi Glābša"
+        },
+        {
+          "surface": "Nr. 176",
+          "char_start": 22395,
+          "char_end": 22402,
+          "heading": "Notikuma sekas",
+          "page": 18,
+          "evidence": "āti, kā arī bojāts maršruta luksofors MN 1-6, bojātas ceļa kārbas 300SP un 176SP, būtiski bojātas pārmijas Nr. 176, Nr. 300, Nr. 302 un to appūšanas ierīces. 5. att. Sadursmes sekas ## 3.10. Glābšanas dienestu veiktie pasākumi Glābša"
+        }
+      ]
+    },
+    {
+      "name": "pārmija Nr. 300",
+      "surfaces": [
+        "pārmijas Nr. 300",
+        "Nr. 300"
+      ],
+      "category": "switch",
+      "relation": "site",
+      "relation_detail": "switch damaged in collision",
+      "confidence": 0.9,
+      "mentions": [
+        {
+          "surface": "Nr. 300",
+          "char_start": 22404,
+          "char_end": 22411,
+          "heading": "Notikuma sekas",
+          "page": 18,
+          "evidence": "rī bojāts maršruta luksofors MN 1-6, bojātas ceļa kārbas 300SP un 176SP, būtiski bojātas pārmijas Nr. 176, Nr. 300, Nr. 302 un to appūšanas ierīces. 5. att. Sadursmes sekas ## 3.10. Glābšanas dienestu veiktie pasākumi Glābšanas darb"
+        }
+      ]
+    },
+    {
+      "name": "maršruta luksofors MN 1-6",
+      "surfaces": [
+        "maršruta luksofors MN 1-6"
+      ],
+      "category": "signal",
+      "relation": "site",
+      "relation_detail": "signal damaged in collision",
+      "confidence": 0.95,
+      "mentions": [
+        {
+          "surface": "maršruta luksofors MN 1-6",
+          "char_start": 22296,
+          "char_end": 22324,
+          "heading": "Notikuma sekas",
+          "page": 18,
+          "evidence": "infrastruktūrai. No sliedēm nobrauca kopumā pieci kravas vagoni, papildus tam četri vagoni tika bojāti, kā arī bojāts maršruta luksofors MN 1-6, bojātas ceļa kārbas 300SP un 176SP, būtiski bojātas pārmijas Nr. 176, Nr. 300, Nr. 302 un to appūšanas ierīces"
+        }
+      ]
+    },
+    {
+      "name": "'J' parks",
+      "surfaces": [
+        "'J' parku",
+        "'J' parka"
+      ],
+      "category": "shunting yard",
+      "relation": "route_point",
+      "relation_detail": "departure yard of freight train",
+      "confidence": 0.9,
+      "mentions": [
+        {
+          "surface": "'J' parku",
+          "char_start": 13971,
+          "char_end": 13980,
+          "heading": "3.6. Iesaistīto personu, to funkciju un iesaistīto subjektu identifikācija",
+          "page": 14,
+          "evidence": "iem vagoniem.. 'B' parka stacijas dežurants (ESD), Galvenie pienākumi = Organizē sastāvu formēšanu un pārvietošanu uz 'J' parku; Vada pārmijas un signālus; Koordinē darbu ar citiem parkiem; Kontrolē vagonu nostiprināšanu.. Vilcienu sastādītājs (uz"
+        },
+        {
+          "surface": "'J' parku",
+          "char_start": 14435,
+          "char_end": 14444,
+          "heading": "3.6. Iesaistīto personu, to funkciju un iesaistīto subjektu identifikācija",
+          "page": 14,
+          "evidence": "sakabināšanos.. Vilcienu sastādītājs - 1 ('B' parkā), Galvenie pienākumi = Pabeidz sastāvu formēšanu un pārvieto tos uz 'J' parku; Veic vagonu pārvietošanu starp ceļiem/parkiem; Sagaida un nostiprina vagonus, kas nolaisti no uzkalna; Atbild par bre"
+        },
+        {
+          "surface": "'J' parka",
+          "char_start": 22103,
+          "char_end": 22112,
+          "heading": "Notikuma sekas",
+          "page": 18,
+          "evidence": "vagonu grupa turpināja ripot. Sadursme (skat. 5. attēlu) ar vilcienu Nr. 1064M (SIA 'LDZ CARGO'), kas tika nosūtīts no 'J' parka 8. ceļa izraisīja plašus bojājumus gan ritošajam sastāvam, gan infrastruktūrai. No sliedēm nobrauca kopumā pieci kravas"
+        }
+      ]
+    },
+    {
+      "name": "8. ceļš",
+      "surfaces": [
+        "'J' parka 8. ceļa"
+      ],
+      "category": "track",
+      "relation": "route_point",
+      "relation_detail": "departure track of freight train",
+      "confidence": 0.9,
+      "mentions": [
+        {
+          "surface": "'J' parka 8. ceļa",
+          "char_start": 22103,
+          "char_end": 22120,
+          "heading": "Notikuma sekas",
+          "page": 18,
+          "evidence": "vagonu grupa turpināja ripot. Sadursme (skat. 5. attēlu) ar vilcienu Nr. 1064M (SIA 'LDZ CARGO'), kas tika nosūtīts no 'J' parka 8. ceļa izraisīja plašus bojājumus gan ritošajam sastāvam, gan infrastruktūrai. No sliedēm nobrauca kopumā pieci kravas vagoni,"
+        }
+      ]
+    }
+  ]
+}

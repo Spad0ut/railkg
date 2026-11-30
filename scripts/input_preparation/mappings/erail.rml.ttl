@@ -1,0 +1,52 @@
+# Maps ERAIL csv rows to railkg:Occurrence triples
+
+@prefix rr:     <http://www.w3.org/ns/r2rml#> .
+@prefix rml:    <http://semweb.mmlab.be/ns/rml#> .
+@prefix ql:     <http://semweb.mmlab.be/ns/ql#> .
+@prefix railkg: <https://w3id.org/railkg/> .
+@prefix prov:   <http://www.w3.org/ns/prov#> .
+@prefix xsd:    <http://www.w3.org/2001/XMLSchema#> .
+
+<#OccurrenceMap>
+    rml:logicalSource [
+        rml:source "data/interim/erail_selected.csv" ;
+        rml:referenceFormulation ql:CSV
+    ] ;
+
+    rr:subjectMap [
+        rr:template "https://w3id.org/railkg/occurrence/{ERAIL Occurrence}" ;
+        rr:class railkg:Occurrence
+    ] ;
+
+    rr:predicateObjectMap [
+        rr:predicate railkg:occurrenceDate ;
+        rr:objectMap [ rml:reference "Date of occurrence" ; rr:datatype xsd:date ]
+    ] ;
+    rr:predicateObjectMap [
+        rr:predicate railkg:country ;
+        rr:objectMap [ rml:reference "Country code" ]
+    ] ;
+    rr:predicateObjectMap [
+        rr:predicate railkg:occurrenceType ;
+        rr:objectMap [ rml:reference "Occurrence type" ]
+    ] ;
+    rr:predicateObjectMap [
+        rr:predicate railkg:locationName ;
+        rr:objectMap [ rml:reference "Location name" ]
+    ] ;
+    rr:predicateObjectMap [
+        rr:predicate railkg:locationType ;
+        rr:objectMap [ rml:reference "Location type" ]
+    ] ;
+    rr:predicateObjectMap [
+        rr:predicate railkg:fatalities ;
+        rr:objectMap [ rml:reference "Total fatalities" ; rr:datatype xsd:integer ]
+    ] ;
+    rr:predicateObjectMap [
+        rr:predicate railkg:seriousInjuries ;
+        rr:objectMap [ rml:reference "Total serious injuries" ; rr:datatype xsd:integer ]
+    ] ;
+    rr:predicateObjectMap [
+        rr:predicate prov:wasDerivedFrom ;
+        rr:objectMap [ rr:constant <https://w3id.org/railkg/source/erail-2026-07-13> ]
+    ] .

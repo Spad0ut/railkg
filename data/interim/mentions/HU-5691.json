@@ -1,0 +1,798 @@
+{
+  "doc_id": "HU-5691",
+  "model_version": "gemini-3.7-flash",
+  "entities": [
+    {
+      "name": "Pestszentimre",
+      "surfaces": [
+        "Pestszentimre",
+        "Pestszentimre állomások",
+        "Pestszentimre állomás",
+        "Pestszentimre állomásról",
+        "Pestszentimre állomásig"
+      ],
+      "category": "station",
+      "relation": "section_endpoint",
+      "relation_detail": "endpoint of incident section",
+      "confidence": 1.0,
+      "mentions": [
+        {
+          "surface": "Pestszentimre",
+          "char_start": 2812,
+          "char_end": 2825,
+          "heading": "AZ ESET ÖSSZEFOGLALÁSA",
+          "page": 6,
+          "evidence": "vasúti esemény. Az eset jellege, 1 = Szembeközlekedés. Az eset időpontja, 1 = 2018. május 29.17:05. Az eset helye, 1 = Pestszentimre - Gyál állomások között. Vasúti rendszer típusa, 1 = országos. Mozgás típusa, 1 = személyszállító vonat. Az eset kapcsá"
+        },
+        {
+          "surface": "Pestszentimre",
+          "char_start": 3455,
+          "char_end": 3468,
+          "heading": "Az eset rövid áttekintése",
+          "page": 7,
+          "evidence": "ág vasúthálózatán 2. ábra: Az esemény közelebbi helye ## Az eset rövid áttekintése 2018. május 29-én 17 óra 05 perckor Pestszentimre és Gyál állomások között a 2923 és a 2936 sz. vonat ugyanazon a vágányon egymással szembe közlekedett. A vona"
+        },
+        {
+          "surface": "Pestszentimre",
+          "char_start": 4125,
+          "char_end": 4138,
+          "heading": "Az eset rövid áttekintése",
+          "page": 7,
+          "evidence": "forgalmi szolgálattevője az előzetes megállapodás ellenére engedély nélkül indította el a 2923 sz. vonatot Pestszentimre irányába, és csak a felhatalmazás után tudatosult benne, hogy a vonatokat összeütközés veszélye fenyegeti. A V"
+        },
+        {
+          "surface": "Pestszentimre",
+          "char_start": 4335,
+          "char_end": 4348,
+          "heading": "Az eset rövid áttekintése",
+          "page": 7,
+          "evidence": "tokat összeütközés veszélye fenyegeti. A Vb a baleset vizsgálata során megállapította, hogy a 142 sz. vonal Pestszentimre Örkény állomások közötti szakaszán folyamatosan rádión adják -veszik a vonatközlekedéssel kapcsolatos közleményeket"
+        },
+        {
+          "surface": "Pestszentimre",
+          "char_start": 6562,
+          "char_end": 6575,
+          "heading": "2.50.1. Az engedélykérés-adás bizonyítására kijelölt szolgálati hely megnevezése.",
+          "page": 13,
+          "evidence": "(1,9 km) (forrás: Google Maps) ## 2.50.1. Az engedélykérés-adás bizonyítására kijelölt szolgálati hely megnevezése. … Pestszentimre - Gyál között a tanú Ócsa állomás forgalmi szolgálattevője. Gyál - Ócsa között a tanú Pestszentimre állomás forgalmi sz"
+        },
+        {
+          "surface": "Pestszentimre",
+          "char_start": 6662,
+          "char_end": 6675,
+          "heading": "2.50.1. Az engedélykérés-adás bizonyítására kijelölt szolgálati hely megnevezése.",
+          "page": 13,
+          "evidence": "hely megnevezése. … Pestszentimre - Gyál között a tanú Ócsa állomás forgalmi szolgálattevője. Gyál - Ócsa között a tanú Pestszentimre állomás forgalmi szolgálattevője. ## 1.12.1 A 2923 sz. vonat mozdonyvezetője A 2923 sz. vonat mozdonyvezetője elm"
+        },
+        {
+          "surface": "Pestszentimre állomás",
+          "char_start": 6662,
+          "char_end": 6683,
+          "heading": "2.50.1. Az engedélykérés-adás bizonyítására kijelölt szolgálati hely megnevezése.",
+          "page": 13,
+          "evidence": "hely megnevezése. … Pestszentimre - Gyál között a tanú Ócsa állomás forgalmi szolgálattevője. Gyál - Ócsa között a tanú Pestszentimre állomás forgalmi szolgálattevője. ## 1.12.1 A 2923 sz. vonat mozdonyvezetője A 2923 sz. vonat mozdonyvezetője elmondta,"
+        },
+        {
+          "surface": "Pestszentimre",
+          "char_start": 7167,
+          "char_end": 7180,
+          "heading": "1.12.1 A 2923 sz. vonat mozdonyvezetője",
+          "page": 13,
+          "evidence": "lomás forgalmi szolgálattevője mobiltelefonon felhívta, és utasította, hogy ne mozduljon a megállóhelyről, mert Pestszentimre állomásról a 2936 sz. vonat elindult vele szemben. Rövidesen ezután Pestszentimre állomás forgalmi szolgálattevőj"
+        },
+        {
+          "surface": "Pestszentimre állomásról",
+          "char_start": 7167,
+          "char_end": 7191,
+          "heading": "1.12.1 A 2923 sz. vonat mozdonyvezetője",
+          "page": 13,
+          "evidence": "lomás forgalmi szolgálattevője mobiltelefonon felhívta, és utasította, hogy ne mozduljon a megállóhelyről, mert Pestszentimre állomásról a 2936 sz. vonat elindult vele szemben. Rövidesen ezután Pestszentimre állomás forgalmi szolgálattevője is hívt"
+        },
+        {
+          "surface": "Pestszentimre",
+          "char_start": 7252,
+          "char_end": 7265,
+          "heading": "1.12.1 A 2923 sz. vonat mozdonyvezetője",
+          "page": 13,
+          "evidence": "e mozduljon a megállóhelyről, mert Pestszentimre állomásról a 2936 sz. vonat elindult vele szemben. Rövidesen ezután Pestszentimre állomás forgalmi szolgálattevője is hívta, és közölte, hogy a 2936 sz. vonat nem haladt ki az állomásról"
+        },
+        {
+          "surface": "Pestszentimre állomás",
+          "char_start": 7252,
+          "char_end": 7274,
+          "heading": "1.12.1 A 2923 sz. vonat mozdonyvezetője",
+          "page": 13,
+          "evidence": "e mozduljon a megállóhelyről, mert Pestszentimre állomásról a 2936 sz. vonat elindult vele szemben. Rövidesen ezután Pestszentimre állomás forgalmi szolgálattevője is hívta, és közölte, hogy a 2936 sz. vonat nem haladt ki az állomásról, és Pe"
+        },
+        {
+          "surface": "Pestszentimre",
+          "char_start": 7392,
+          "char_end": 7405,
+          "heading": "1.12.1 A 2923 sz. vonat mozdonyvezetője",
+          "page": 13,
+          "evidence": "ás forgalmi szolgálattevője is hívta, és közölte, hogy a 2936 sz. vonat nem haladt ki az állomásról, és Pestszentimre állomásig közlekedhet. Ezek után esemény nélkül tette meg az utat Pestszentimre állomásig. ## 1.12.2 A 2936 sz. vonat"
+        },
+        {
+          "surface": "Pestszentimre állomásig",
+          "char_start": 7392,
+          "char_end": 7416,
+          "heading": "1.12.1 A 2923 sz. vonat mozdonyvezetője",
+          "page": 13,
+          "evidence": "ás forgalmi szolgálattevője is hívta, és közölte, hogy a 2936 sz. vonat nem haladt ki az állomásról, és Pestszentimre állomásig közlekedhet. Ezek után esemény nélkül tette meg az utat Pestszentimre állomásig. ## 1.12.2 A 2936 sz. vonat mozdonyvez"
+        },
+        {
+          "surface": "Pestszentimre",
+          "char_start": 7473,
+          "char_end": 7486,
+          "heading": "1.12.1 A 2923 sz. vonat mozdonyvezetője",
+          "page": 13,
+          "evidence": "nem haladt ki az állomásról, és Pestszentimre állomásig közlekedhet. Ezek után esemény nélkül tette meg az utat Pestszentimre állomásig. ## 1.12.2 A 2936 sz. vonat mozdonyvezetője A 2936 sz. vonat mozdonyvezetője meghallgatási jegyzőkönyv"
+        },
+        {
+          "surface": "Pestszentimre állomásig",
+          "char_start": 7473,
+          "char_end": 7496,
+          "heading": "1.12.1 A 2923 sz. vonat mozdonyvezetője",
+          "page": 13,
+          "evidence": "nem haladt ki az állomásról, és Pestszentimre állomásig közlekedhet. Ezek után esemény nélkül tette meg az utat Pestszentimre állomásig. ## 1.12.2 A 2936 sz. vonat mozdonyvezetője A 2936 sz. vonat mozdonyvezetője meghallgatási jegyzőkönyvben elmon"
+        },
+        {
+          "surface": "Pestszentimre",
+          "char_start": 7665,
+          "char_end": 7678,
+          "heading": "1.12.2 A 2936 sz. vonat mozdonyvezetője",
+          "page": 13,
+          "evidence": "2936 sz. vonat mozdonyvezetője meghallgatási jegyzőkönyvben elmondta, hogy a vonattal 18 perc késéssel érkezett Pestszentimre állomásra. Körülbelül 1 perc tartózkodás után a forgalmi szolgálattevőtől felhatalmazást kapott az indulásra. A"
+        },
+        {
+          "surface": "Pestszentimre",
+          "char_start": 8329,
+          "char_end": 8342,
+          "heading": "1.12.2 A 2936 sz. vonat mozdonyvezetője",
+          "page": 13,
+          "evidence": "-3 méterrel meghaladva, de még az állomás bejárati jelzőjén belül sikerült megállítania. A megállást követően Pestszentimre állomás forgalmi szolgálattevője telefonon közölte vele, hogy a 2923 sz. vonat engedély nélkül közlekedik az állomásköz"
+        },
+        {
+          "surface": "Pestszentimre állomás",
+          "char_start": 8329,
+          "char_end": 8350,
+          "heading": "1.12.2 A 2936 sz. vonat mozdonyvezetője",
+          "page": 13,
+          "evidence": "-3 méterrel meghaladva, de még az állomás bejárati jelzőjén belül sikerült megállítania. A megállást követően Pestszentimre állomás forgalmi szolgálattevője telefonon közölte vele, hogy a 2923 sz. vonat engedély nélkül közlekedik az állomásközben, és"
+        },
+        {
+          "surface": "Pestszentimre",
+          "char_start": 8509,
+          "char_end": 8522,
+          "heading": "1.12.3 Pestszentimre állomás forgalmi szolgálattevője",
+          "page": 13,
+          "evidence": "ölte vele, hogy a 2923 sz. vonat engedély nélkül közlekedik az állomásközben, és utasította a visszatolásra. ## 1.12.3 Pestszentimre állomás forgalmi szolgálattevője Pestszentimre állomás forgalmi szolgálattevője elmondta, hogy a menetrendszerű közleke"
+        },
+        {
+          "surface": "Pestszentimre állomás",
+          "char_start": 8509,
+          "char_end": 8530,
+          "heading": "1.12.3 Pestszentimre állomás forgalmi szolgálattevője",
+          "page": 13,
+          "evidence": "ölte vele, hogy a 2923 sz. vonat engedély nélkül közlekedik az állomásközben, és utasította a visszatolásra. ## 1.12.3 Pestszentimre állomás forgalmi szolgálattevője Pestszentimre állomás forgalmi szolgálattevője elmondta, hogy a menetrendszerű közlekedés mie"
+        },
+        {
+          "surface": "Pestszentimre",
+          "char_start": 8556,
+          "char_end": 8569,
+          "heading": "1.12.3 Pestszentimre állomás forgalmi szolgálattevője",
+          "page": 13,
+          "evidence": "l közlekedik az állomásközben, és utasította a visszatolásra. ## 1.12.3 Pestszentimre állomás forgalmi szolgálattevője Pestszentimre állomás forgalmi szolgálattevője elmondta, hogy a menetrendszerű közlekedés mielőbbi visszaállítása érdekében a vo"
+        },
+        {
+          "surface": "Pestszentimre állomás",
+          "char_start": 8556,
+          "char_end": 8577,
+          "heading": "1.12.3 Pestszentimre állomás forgalmi szolgálattevője",
+          "page": 13,
+          "evidence": "l közlekedik az állomásközben, és utasította a visszatolásra. ## 1.12.3 Pestszentimre állomás forgalmi szolgálattevője Pestszentimre állomás forgalmi szolgálattevője elmondta, hogy a menetrendszerű közlekedés mielőbbi visszaállítása érdekében a vonatkeres"
+        },
+        {
+          "surface": "Pestszentimre",
+          "char_start": 11321,
+          "char_end": 11334,
+          "heading": "2.1.2 Az esemény lefolyása",
+          "page": 15,
+          "evidence": "rgalmi szolgálattevők egyeztetését követően közösen határozták meg. ## 2.1.2 Az esemény lefolyása 17 óra előtt Pestszentimre és Gyál állomás forgalmi szolgálattevői szóban megegyeztek arról, hogy a 2936 és a 2923 sz. vonatok késése ellen"
+        },
+        {
+          "surface": "Pestszentimre",
+          "char_start": 11564,
+          "char_end": 11577,
+          "heading": "2.1.2 Az esemény lefolyása",
+          "page": 15,
+          "evidence": "sése ellenére a vonattalálkozást a menetrendben kijelölt állomáson, Gyálon fogják lebonyolítani. A megegyezést követően Pestszentimre állomás forgalmi szolgálattevője 17 óra 02 perckor kért engedélyt Gyál állomás forgalmi szolgálattevőjétől a 293"
+        },
+        {
+          "surface": "Pestszentimre állomás",
+          "char_start": 11564,
+          "char_end": 11585,
+          "heading": "2.1.2 Az esemény lefolyása",
+          "page": 15,
+          "evidence": "sése ellenére a vonattalálkozást a menetrendben kijelölt állomáson, Gyálon fogják lebonyolítani. A megegyezést követően Pestszentimre állomás forgalmi szolgálattevője 17 óra 02 perckor kért engedélyt Gyál állomás forgalmi szolgálattevőjétől a 2936 sz."
+        },
+        {
+          "surface": "Pestszentimre",
+          "char_start": 12380,
+          "char_end": 12393,
+          "heading": "2.1.2 Az esemény lefolyása",
+          "page": 15,
+          "evidence": "döbbent rá, hogy engedély nélkül, a 2936 sz. vonattal szemben küldte el a személyvonatot. Ekkor rádión azonnal Pestszentimre állomás forgalmi szolgálattevőjét kezdte el keresni, aki azonban ebben az időben éppen a 2936 sz. vonat in"
+        },
+        {
+          "surface": "Pestszentimre állomás",
+          "char_start": 12380,
+          "char_end": 12401,
+          "heading": "2.1.2 Az esemény lefolyása",
+          "page": 15,
+          "evidence": "döbbent rá, hogy engedély nélkül, a 2936 sz. vonattal szemben küldte el a személyvonatot. Ekkor rádión azonnal Pestszentimre állomás forgalmi szolgálattevőjét kezdte el keresni, aki azonban ebben az időben éppen a 2936 sz. vonat indításáva"
+        },
+        {
+          "surface": "Pestszentimre",
+          "char_start": 12586,
+          "char_end": 12599,
+          "heading": "2.1.2 Az esemény lefolyása",
+          "page": 15,
+          "evidence": "bben az időben éppen a 2936 sz. vonat indításával volt elfoglalva. Később, a sikeres kapcsolatfelvételt követően Pestszentimre állomás forgalmi szolgálattevője telefonon értesítette a 2936 sz. vonat mozdonyvezetőjét a kialakult veszélyes hel"
+        },
+        {
+          "surface": "Pestszentimre állomás",
+          "char_start": 12586,
+          "char_end": 12607,
+          "heading": "2.1.2 Az esemény lefolyása",
+          "page": 15,
+          "evidence": "bben az időben éppen a 2936 sz. vonat indításával volt elfoglalva. Később, a sikeres kapcsolatfelvételt követően Pestszentimre állomás forgalmi szolgálattevője telefonon értesítette a 2936 sz. vonat mozdonyvezetőjét a kialakult veszélyes helyzetről,"
+        },
+        {
+          "surface": "Pestszentimre",
+          "char_start": 13271,
+          "char_end": 13284,
+          "heading": "2.5.1 Közvetlen okok",
+          "page": 17,
+          "evidence": "özvetlenül ható tényezők az alábbiak voltak: - a) Gyál állomás forgalmi szolgálattevője az előzetes egyeztetés ellenére Pestszentimre állomás irányába elküldte a 2923 sz. vonatot."
+        },
+        {
+          "surface": "Pestszentimre állomás",
+          "char_start": 13271,
+          "char_end": 13292,
+          "heading": "2.5.1 Közvetlen okok",
+          "page": 17,
+          "evidence": "özvetlenül ható tényezők az alábbiak voltak: - a) Gyál állomás forgalmi szolgálattevője az előzetes egyeztetés ellenére Pestszentimre állomás irányába elküldte a 2923 sz. vonatot."
+        }
+      ]
+    },
+    {
+      "name": "Gyál",
+      "surfaces": [
+        "Gyál",
+        "Gyál állomások",
+        "Gyál állomás",
+        "Gyál állomásra",
+        "Gyálon"
+      ],
+      "category": "station",
+      "relation": "section_endpoint",
+      "relation_detail": "endpoint of incident section",
+      "confidence": 1.0,
+      "mentions": [
+        {
+          "surface": "Gyál",
+          "char_start": 2828,
+          "char_end": 2832,
+          "heading": "AZ ESET ÖSSZEFOGLALÁSA",
+          "page": 6,
+          "evidence": "Az eset jellege, 1 = Szembeközlekedés. Az eset időpontja, 1 = 2018. május 29.17:05. Az eset helye, 1 = Pestszentimre - Gyál állomások között. Vasúti rendszer típusa, 1 = országos. Mozgás típusa, 1 = személyszállító vonat. Az eset kapcsán elhun"
+        },
+        {
+          "surface": "Gyál állomások",
+          "char_start": 2828,
+          "char_end": 2842,
+          "heading": "AZ ESET ÖSSZEFOGLALÁSA",
+          "page": 6,
+          "evidence": "Az eset jellege, 1 = Szembeközlekedés. Az eset időpontja, 1 = 2018. május 29.17:05. Az eset helye, 1 = Pestszentimre - Gyál állomások között. Vasúti rendszer típusa, 1 = országos. Mozgás típusa, 1 = személyszállító vonat. Az eset kapcsán elhunytak / súl"
+        },
+        {
+          "surface": "Gyál",
+          "char_start": 3472,
+          "char_end": 3476,
+          "heading": "Az eset rövid áttekintése",
+          "page": 7,
+          "evidence": "2. ábra: Az esemény közelebbi helye ## Az eset rövid áttekintése 2018. május 29-én 17 óra 05 perckor Pestszentimre és Gyál állomások között a 2923 és a 2936 sz. vonat ugyanazon a vágányon egymással szembe közlekedett. A vonatok össz"
+        },
+        {
+          "surface": "Gyál állomások",
+          "char_start": 3472,
+          "char_end": 3486,
+          "heading": "Az eset rövid áttekintése",
+          "page": 7,
+          "evidence": "2. ábra: Az esemény közelebbi helye ## Az eset rövid áttekintése 2018. május 29-én 17 óra 05 perckor Pestszentimre és Gyál állomások között a 2923 és a 2936 sz. vonat ugyanazon a vágányon egymással szembe közlekedett. A vonatok összeütközése"
+        },
+        {
+          "surface": "Gyál",
+          "char_start": 3723,
+          "char_end": 3727,
+          "heading": "Az eset rövid áttekintése",
+          "page": 7,
+          "evidence": "se sikeres értesítéssel elkerülhetővé vált, a 2936 sz. vonatot még röviddel az indulás után, a 2923 sz. vonatot pedig Gyál-felső megállóhelyen meg tudták állítani. A két vonat között a megálláskor a távolság körülbelül 1,9 km volt. Az esemény"
+        },
+        {
+          "surface": "Gyál",
+          "char_start": 3992,
+          "char_end": 3996,
+          "heading": "Az eset rövid áttekintése",
+          "page": 7,
+          "evidence": "érülés nem történt, anyagi kár nem keletkezett. A Vb az esemény bekövetkezésének okát emberi tényezőkre vezette vissza. Gyál állomás forgalmi szolgálattevője az előzetes megállapodás ellenére engedély nélkül indította el a 2923 sz."
+        },
+        {
+          "surface": "Gyál állomás",
+          "char_start": 3992,
+          "char_end": 4004,
+          "heading": "Az eset rövid áttekintése",
+          "page": 7,
+          "evidence": "érülés nem történt, anyagi kár nem keletkezett. A Vb az esemény bekövetkezésének okát emberi tényezőkre vezette vissza. Gyál állomás forgalmi szolgálattevője az előzetes megállapodás ellenére engedély nélkül indította el a 2923 sz. vonatot"
+        },
+        {
+          "surface": "Gyál",
+          "char_start": 4642,
+          "char_end": 4646,
+          "heading": "1.1 Az esemény leírása",
+          "page": 8,
+          "evidence": "onsági ajánlás kiadását kezdeményezte. ## 1.1 Az esemény leírása 2018. május 29-én a 2923 sz. személyvonat megérkezett Gyál állomásra. Az utasok le-és felszállását követően a forgalmi szolgálattevő felhatalmazására elindult a vonat. A forgalmi"
+        },
+        {
+          "surface": "Gyál állomásra",
+          "char_start": 4642,
+          "char_end": 4656,
+          "heading": "1.1 Az esemény leírása",
+          "page": 8,
+          "evidence": "onsági ajánlás kiadását kezdeményezte. ## 1.1 Az esemény leírása 2018. május 29-én a 2923 sz. személyvonat megérkezett Gyál állomásra. Az utasok le-és felszállását követően a forgalmi szolgálattevő felhatalmazására elindult a vonat. A forgalmi szolgálat"
+        },
+        {
+          "surface": "Gyál",
+          "char_start": 6578,
+          "char_end": 6582,
+          "heading": "2.50.1. Az engedélykérés-adás bizonyítására kijelölt szolgálati hely megnevezése.",
+          "page": 13,
+          "evidence": "s: Google Maps) ## 2.50.1. Az engedélykérés-adás bizonyítására kijelölt szolgálati hely megnevezése. … Pestszentimre - Gyál között a tanú Ócsa állomás forgalmi szolgálattevője. Gyál - Ócsa között a tanú Pestszentimre állomás forgalmi szolgálat"
+        },
+        {
+          "surface": "Gyál",
+          "char_start": 6636,
+          "char_end": 6640,
+          "heading": "2.50.1. Az engedélykérés-adás bizonyítására kijelölt szolgálati hely megnevezése.",
+          "page": 13,
+          "evidence": "ására kijelölt szolgálati hely megnevezése. … Pestszentimre - Gyál között a tanú Ócsa állomás forgalmi szolgálattevője. Gyál - Ócsa között a tanú Pestszentimre állomás forgalmi szolgálattevője. ## 1.12.1 A 2923 sz. vonat mozdonyvezetője A 292"
+        },
+        {
+          "surface": "Gyál",
+          "char_start": 6822,
+          "char_end": 6826,
+          "heading": "1.12.1 A 2923 sz. vonat mozdonyvezetője",
+          "page": 13,
+          "evidence": "tevője. ## 1.12.1 A 2923 sz. vonat mozdonyvezetője A 2923 sz. vonat mozdonyvezetője elmondta, hogy a vonattal Gyál állomásra 5 perc késéssel érkezett, és a felhatalmazás után a fedezőjelző továbbhaladást engedélyező jelzési képe m"
+        },
+        {
+          "surface": "Gyál állomásra",
+          "char_start": 6822,
+          "char_end": 6837,
+          "heading": "1.12.1 A 2923 sz. vonat mozdonyvezetője",
+          "page": 13,
+          "evidence": "tevője. ## 1.12.1 A 2923 sz. vonat mozdonyvezetője A 2923 sz. vonat mozdonyvezetője elmondta, hogy a vonattal Gyál állomásra 5 perc késéssel érkezett, és a felhatalmazás után a fedezőjelző továbbhaladást engedélyező jelzési képe mellett hal"
+        },
+        {
+          "surface": "Gyál",
+          "char_start": 7001,
+          "char_end": 7005,
+          "heading": "1.12.1 A 2923 sz. vonat mozdonyvezetője",
+          "page": 13,
+          "evidence": "zás után a fedezőjelző továbbhaladást engedélyező jelzési képe mellett haladt ki az állomásról. Amikor a vonat Gyál-felső megállóhelyre érkezett, Dabas állomás forgalmi szolgálattevője mobiltelefonon felhívta, és utasította,"
+        },
+        {
+          "surface": "Gyál",
+          "char_start": 9197,
+          "char_end": 9201,
+          "heading": "1.12.3 Pestszentimre állomás forgalmi szolgálattevője",
+          "page": 13,
+          "evidence": "esetben azonban úgy látták célszerűnek, hogy a 2923 és a 2936 sz. vonatok találkozási állomása a menetrendben kijelölt Gyál állomás maradjon, és erről rádión meg is egyeztek. Az egyezségnek megfelelően az állomására érkezett 2936 sz."
+        },
+        {
+          "surface": "Gyál állomás",
+          "char_start": 9197,
+          "char_end": 9210,
+          "heading": "1.12.3 Pestszentimre állomás forgalmi szolgálattevője",
+          "page": 13,
+          "evidence": "esetben azonban úgy látták célszerűnek, hogy a 2923 és a 2936 sz. vonatok találkozási állomása a menetrendben kijelölt Gyál állomás maradjon, és erről rádión meg is egyeztek. Az egyezségnek megfelelően az állomására érkezett 2936 sz. vonatot"
+        },
+        {
+          "surface": "Gyál",
+          "char_start": 9380,
+          "char_end": 9384,
+          "heading": "1.12.3 Pestszentimre állomás forgalmi szolgálattevője",
+          "page": 13,
+          "evidence": "Az egyezségnek megfelelően az állomására érkezett 2936 sz. vonatot az utasok le- és felszállása után el is indította Gyál állomás irányába. Amikor a felhatalmazás után a forgalmi irodába visszaérkezett, hallotta, hogy Gyál állomás fo"
+        },
+        {
+          "surface": "Gyál állomás",
+          "char_start": 9380,
+          "char_end": 9393,
+          "heading": "1.12.3 Pestszentimre állomás forgalmi szolgálattevője",
+          "page": 13,
+          "evidence": "Az egyezségnek megfelelően az állomására érkezett 2936 sz. vonatot az utasok le- és felszállása után el is indította Gyál állomás irányába. Amikor a felhatalmazás után a forgalmi irodába visszaérkezett, hallotta, hogy Gyál állomás forgalmi s"
+        },
+        {
+          "surface": "Gyál",
+          "char_start": 9487,
+          "char_end": 9491,
+          "heading": "1.12.3 Pestszentimre állomás forgalmi szolgálattevője",
+          "page": 13,
+          "evidence": "is indította Gyál állomás irányába. Amikor a felhatalmazás után a forgalmi irodába visszaérkezett, hallotta, hogy Gyál állomás forgalmi szolgálattevője keresi rádión. A balesetveszélyes helyzet tisztázása után a 2936 sz. vonat mozdon"
+        },
+        {
+          "surface": "Gyál állomás",
+          "char_start": 9487,
+          "char_end": 9500,
+          "heading": "1.12.3 Pestszentimre állomás forgalmi szolgálattevője",
+          "page": 13,
+          "evidence": "is indította Gyál állomás irányába. Amikor a felhatalmazás után a forgalmi irodába visszaérkezett, hallotta, hogy Gyál állomás forgalmi szolgálattevője keresi rádión. A balesetveszélyes helyzet tisztázása után a 2936 sz. vonat mozdonyvezetőjé"
+        },
+        {
+          "surface": "Gyál",
+          "char_start": 11340,
+          "char_end": 11344,
+          "heading": "2.1.2 Az esemény lefolyása",
+          "page": 15,
+          "evidence": "vők egyeztetését követően közösen határozták meg. ## 2.1.2 Az esemény lefolyása 17 óra előtt Pestszentimre és Gyál állomás forgalmi szolgálattevői szóban megegyeztek arról, hogy a 2936 és a 2923 sz. vonatok késése ellenére a vona"
+        },
+        {
+          "surface": "Gyál állomás",
+          "char_start": 11340,
+          "char_end": 11353,
+          "heading": "2.1.2 Az esemény lefolyása",
+          "page": 15,
+          "evidence": "vők egyeztetését követően közösen határozták meg. ## 2.1.2 Az esemény lefolyása 17 óra előtt Pestszentimre és Gyál állomás forgalmi szolgálattevői szóban megegyeztek arról, hogy a 2936 és a 2923 sz. vonatok késése ellenére a vonattalálkoz"
+        },
+        {
+          "surface": "Gyálon",
+          "char_start": 11512,
+          "char_end": 11518,
+          "heading": "2.1.2 Az esemény lefolyása",
+          "page": 15,
+          "evidence": "egyeztek arról, hogy a 2936 és a 2923 sz. vonatok késése ellenére a vonattalálkozást a menetrendben kijelölt állomáson, Gyálon fogják lebonyolítani. A megegyezést követően Pestszentimre állomás forgalmi szolgálattevője 17 óra 02 perckor kért eng"
+        },
+        {
+          "surface": "Gyál",
+          "char_start": 11646,
+          "char_end": 11650,
+          "heading": "2.1.2 Az esemény lefolyása",
+          "page": 15,
+          "evidence": "lebonyolítani. A megegyezést követően Pestszentimre állomás forgalmi szolgálattevője 17 óra 02 perckor kért engedélyt Gyál állomás forgalmi szolgálattevőjétől a 2936 sz. vonat részére. Gyál állomás forgalmi szolgálattevője a korábbi"
+        },
+        {
+          "surface": "Gyál állomás",
+          "char_start": 11646,
+          "char_end": 11659,
+          "heading": "2.1.2 Az esemény lefolyása",
+          "page": 15,
+          "evidence": "lebonyolítani. A megegyezést követően Pestszentimre állomás forgalmi szolgálattevője 17 óra 02 perckor kért engedélyt Gyál állomás forgalmi szolgálattevőjétől a 2936 sz. vonat részére. Gyál állomás forgalmi szolgálattevője a korábbi megállapo"
+        },
+        {
+          "surface": "Gyál",
+          "char_start": 11722,
+          "char_end": 11726,
+          "heading": "2.1.2 Az esemény lefolyása",
+          "page": 15,
+          "evidence": "attevője 17 óra 02 perckor kért engedélyt Gyál állomás forgalmi szolgálattevőjétől a 2936 sz. vonat részére. Gyál állomás forgalmi szolgálattevője a korábbi megállapodásnak megfelelően a vonat részére engedélyt adott, és ezt a t"
+        },
+        {
+          "surface": "Gyál állomás",
+          "char_start": 11722,
+          "char_end": 11734,
+          "heading": "2.1.2 Az esemény lefolyása",
+          "page": 15,
+          "evidence": "attevője 17 óra 02 perckor kért engedélyt Gyál állomás forgalmi szolgálattevőjétől a 2936 sz. vonat részére. Gyál állomás forgalmi szolgálattevője a korábbi megállapodásnak megfelelően a vonat részére engedélyt adott, és ezt a tényt Óc"
+        },
+        {
+          "surface": "Gyál",
+          "char_start": 11993,
+          "char_end": 11997,
+          "heading": "2.1.2 Az esemény lefolyása",
+          "page": 15,
+          "evidence": "mi szolgálattevője, mint tanú, a fejrovatos naplójába bejegyezte. Az engedélyadást követően a 2923 sz. vonat Gyál állomásra megérkezett. A forgalmi szolgálattevő megfeledkezve arról, hogy a 2936 sz. vonat részére már adott engedé"
+        },
+        {
+          "surface": "Gyál állomásra",
+          "char_start": 11993,
+          "char_end": 12008,
+          "heading": "2.1.2 Az esemény lefolyása",
+          "page": 15,
+          "evidence": "mi szolgálattevője, mint tanú, a fejrovatos naplójába bejegyezte. Az engedélyadást követően a 2923 sz. vonat Gyál állomásra megérkezett. A forgalmi szolgálattevő megfeledkezve arról, hogy a 2936 sz. vonat részére már adott engedélyt, az uta"
+        },
+        {
+          "surface": "Gyál",
+          "char_start": 12875,
+          "char_end": 12879,
+          "heading": "2.1.2 Az esemény lefolyása",
+          "page": 15,
+          "evidence": "ította fel. A vonat ekkor még nem hagyta el az állomás területét. A 2923 sz. vonat ezalatt folytatta az útját, és éppen Gyál-felső megállóhelyen tartózkodott, amikor Dabas állomás forgalmi szolgálattevője, aki számítógépes felületen követte von"
+        },
+        {
+          "surface": "Gyál",
+          "char_start": 13201,
+          "char_end": 13205,
+          "heading": "2.5.1 Közvetlen okok",
+          "page": 17,
+          "evidence": "közlekedéséről. ## 2.5.1 Közvetlen okok Az esemény bekövetkezésére közvetlenül ható tényezők az alábbiak voltak: - a) Gyál állomás forgalmi szolgálattevője az előzetes egyeztetés ellenére Pestszentimre állomás irányába elküldte a 2923 sz. von"
+        },
+        {
+          "surface": "Gyál állomás",
+          "char_start": 13201,
+          "char_end": 13213,
+          "heading": "2.5.1 Közvetlen okok",
+          "page": 17,
+          "evidence": "közlekedéséről. ## 2.5.1 Közvetlen okok Az esemény bekövetkezésére közvetlenül ható tényezők az alábbiak voltak: - a) Gyál állomás forgalmi szolgálattevője az előzetes egyeztetés ellenére Pestszentimre állomás irányába elküldte a 2923 sz. vonatot."
+        }
+      ]
+    },
+    {
+      "name": "142",
+      "surfaces": [
+        "142 sz. vonal",
+        "142 sz. vasútvonalon"
+      ],
+      "category": "line",
+      "relation": "site",
+      "relation_detail": "line of occurrence",
+      "confidence": 1.0,
+      "mentions": [
+        {
+          "surface": "142",
+          "char_start": 4318,
+          "char_end": 4321,
+          "heading": "Az eset rövid áttekintése",
+          "page": 7,
+          "evidence": "enne, hogy a vonatokat összeütközés veszélye fenyegeti. A Vb a baleset vizsgálata során megállapította, hogy a 142 sz. vonal Pestszentimre Örkény állomások közötti szakaszán folyamatosan rádión adják -veszik a vonatközlekedéssel"
+        },
+        {
+          "surface": "142 sz. vonal",
+          "char_start": 4318,
+          "char_end": 4333,
+          "heading": "Az eset rövid áttekintése",
+          "page": 7,
+          "evidence": "enne, hogy a vonatokat összeütközés veszélye fenyegeti. A Vb a baleset vizsgálata során megállapította, hogy a 142 sz. vonal Pestszentimre Örkény állomások közötti szakaszán folyamatosan rádión adják -veszik a vonatközlekedéssel kapcsolatos"
+        },
+        {
+          "surface": "142",
+          "char_start": 10863,
+          "char_end": 10866,
+          "heading": "2.1.1 Az esemény előtti történések",
+          "page": 15,
+          "evidence": "k áthelyezéséről szóló döntéseket. ## 2.1.1 Az esemény előtti történések 2018. május 29-én a délutáni órákban a 142 sz. vasútvonalon biztosítóberendezési okok miatt a vasúti közlekedés menetrendszerűségében zavarok keletkeztek. A"
+        },
+        {
+          "surface": "142 sz. vasútvonalon",
+          "char_start": 10863,
+          "char_end": 10885,
+          "heading": "2.1.1 Az esemény előtti történések",
+          "page": 15,
+          "evidence": "k áthelyezéséről szóló döntéseket. ## 2.1.1 Az esemény előtti történések 2018. május 29-én a délutáni órákban a 142 sz. vasútvonalon biztosítóberendezési okok miatt a vasúti közlekedés menetrendszerűségében zavarok keletkeztek. A fennálló nehézségek"
+        }
+      ]
+    },
+    {
+      "name": "Gyál-felső",
+      "surfaces": [
+        "Gyál-felső",
+        "Gyál-felső megállóhelyen",
+        "Gyál-felső megállóhelyre"
+      ],
+      "category": "passenger stop",
+      "relation": "site",
+      "relation_detail": "stopping point of train 2923",
+      "confidence": 1.0,
+      "mentions": [
+        {
+          "surface": "Gyál-felső",
+          "char_start": 3723,
+          "char_end": 3733,
+          "heading": "Az eset rövid áttekintése",
+          "page": 7,
+          "evidence": "se sikeres értesítéssel elkerülhetővé vált, a 2936 sz. vonatot még röviddel az indulás után, a 2923 sz. vonatot pedig Gyál-felső megállóhelyen meg tudták állítani. A két vonat között a megálláskor a távolság körülbelül 1,9 km volt. Az esemény követ"
+        },
+        {
+          "surface": "Gyál-felső megállóhelyen",
+          "char_start": 3723,
+          "char_end": 3747,
+          "heading": "Az eset rövid áttekintése",
+          "page": 7,
+          "evidence": "se sikeres értesítéssel elkerülhetővé vált, a 2936 sz. vonatot még röviddel az indulás után, a 2923 sz. vonatot pedig Gyál-felső megállóhelyen meg tudták állítani. A két vonat között a megálláskor a távolság körülbelül 1,9 km volt. Az esemény következtében szemé"
+        },
+        {
+          "surface": "Gyál-felső",
+          "char_start": 7001,
+          "char_end": 7011,
+          "heading": "1.12.1 A 2923 sz. vonat mozdonyvezetője",
+          "page": 13,
+          "evidence": "zás után a fedezőjelző továbbhaladást engedélyező jelzési képe mellett haladt ki az állomásról. Amikor a vonat Gyál-felső megállóhelyre érkezett, Dabas állomás forgalmi szolgálattevője mobiltelefonon felhívta, és utasította, hogy"
+        },
+        {
+          "surface": "Gyál-felső megállóhelyre",
+          "char_start": 7001,
+          "char_end": 7026,
+          "heading": "1.12.1 A 2923 sz. vonat mozdonyvezetője",
+          "page": 13,
+          "evidence": "zás után a fedezőjelző továbbhaladást engedélyező jelzési képe mellett haladt ki az állomásról. Amikor a vonat Gyál-felső megállóhelyre érkezett, Dabas állomás forgalmi szolgálattevője mobiltelefonon felhívta, és utasította, hogy ne mozduljon a"
+        },
+        {
+          "surface": "Gyál-felső",
+          "char_start": 12875,
+          "char_end": 12885,
+          "heading": "2.1.2 Az esemény lefolyása",
+          "page": 15,
+          "evidence": "ította fel. A vonat ekkor még nem hagyta el az állomás területét. A 2923 sz. vonat ezalatt folytatta az útját, és éppen Gyál-felső megállóhelyen tartózkodott, amikor Dabas állomás forgalmi szolgálattevője, aki számítógépes felületen követte vonatok m"
+        },
+        {
+          "surface": "Gyál-felső megállóhelyen",
+          "char_start": 12875,
+          "char_end": 12899,
+          "heading": "2.1.2 Az esemény lefolyása",
+          "page": 15,
+          "evidence": "ította fel. A vonat ekkor még nem hagyta el az állomás területét. A 2923 sz. vonat ezalatt folytatta az útját, és éppen Gyál-felső megállóhelyen tartózkodott, amikor Dabas állomás forgalmi szolgálattevője, aki számítógépes felületen követte vonatok mozgását, a moz"
+        }
+      ]
+    },
+    {
+      "name": "K-jelű, útátjárót fedező fény fedezőjelző",
+      "surfaces": [
+        "K-jelű, útátjárót fedező fény fedezőjelző",
+        "fedezőjelző"
+      ],
+      "category": "signal",
+      "relation": "site",
+      "relation_detail": "signal passed after danger change",
+      "confidence": 0.95,
+      "mentions": [
+        {
+          "surface": "fedezőjelző",
+          "char_start": 6892,
+          "char_end": 6903,
+          "heading": "1.12.1 A 2923 sz. vonat mozdonyvezetője",
+          "page": 13,
+          "evidence": "t mozdonyvezetője elmondta, hogy a vonattal Gyál állomásra 5 perc késéssel érkezett, és a felhatalmazás után a fedezőjelző továbbhaladást engedélyező jelzési képe mellett haladt ki az állomásról. Amikor a vonat Gyál-felső megállóhel"
+        },
+        {
+          "surface": "K-jelű, útátjárót fedező fény fedezőjelző",
+          "char_start": 7826,
+          "char_end": 7871,
+          "heading": "1.12.2 A 2936 sz. vonat mozdonyvezetője",
+          "page": 13,
+          "evidence": "c tartózkodás után a forgalmi szolgálattevőtől felhatalmazást kapott az indulásra. Az állomás területén lévő K-jelű, útátjárót fedező fény fedezőjelző ekkor továbbhaladást engedélyező jelzést mutatott. Miközben a mozdonyvezető a vonatot körülbelül 35 km/h sebességre"
+        },
+        {
+          "surface": "fedezőjelző",
+          "char_start": 7860,
+          "char_end": 7871,
+          "heading": "1.12.2 A 2936 sz. vonat mozdonyvezetője",
+          "page": 13,
+          "evidence": "zolgálattevőtől felhatalmazást kapott az indulásra. Az állomás területén lévő K-jelű, útátjárót fedező fény fedezőjelző ekkor továbbhaladást engedélyező jelzést mutatott. Miközben a mozdonyvezető a vonatot körülbelül 35 km/h sebességre"
+        },
+        {
+          "surface": "fedezőjelző",
+          "char_start": 8027,
+          "char_end": 8038,
+          "heading": "1.12.2 A 2936 sz. vonat mozdonyvezetője",
+          "page": 13,
+          "evidence": "jelzést mutatott. Miközben a mozdonyvezető a vonatot körülbelül 35 km/h sebességre gyorsította, észrevette, hogy a fedezőjelző továbbhaladást engedélyező állása továbbhaladást tiltóra változik, és ezért gyorsfékezést kezdeményezett, így"
+        },
+        {
+          "surface": "fedezőjelző",
+          "char_start": 8178,
+          "char_end": 8189,
+          "heading": "1.12.2 A 2936 sz. vonat mozdonyvezetője",
+          "page": 13,
+          "evidence": "gedélyező állása továbbhaladást tiltóra változik, és ezért gyorsfékezést kezdeményezett, így a szerelvényt a fedezőjelző után körülbelül 2-3 méterrel meghaladva, de még az állomás bejárati jelzőjén belül sikerült megállítania. A"
+        }
+      ]
+    },
+    {
+      "name": "Lajosmizse",
+      "surfaces": [
+        "Lajosmizse"
+      ],
+      "category": "station",
+      "relation": "route_point",
+      "relation_detail": "train origin and destination",
+      "confidence": 0.95,
+      "mentions": [
+        {
+          "surface": "Lajosmizse",
+          "char_start": 5680,
+          "char_end": 5690,
+          "heading": "1.5 A járművek jellemzői",
+          "page": 10,
+          "evidence": "emélyszállító vonat, 2936 = Mozgástípus:. 95 55 1426 014-5, 2923 = 95 55 1426 013-7. 95 55 1426 014-5, 2936 = Mozdony:. Lajosmizse - Bp. Nyugati pu., 2923 = Bp. Nyugati pu. - Lajosmizse. Lajosmizse - Bp. Nyugati pu., 2936 = Útvonal:. 3 db, 2923 = 3 d"
+        },
+        {
+          "surface": "Lajosmizse",
+          "char_start": 5735,
+          "char_end": 5745,
+          "heading": "1.5 A járművek jellemzői",
+          "page": 10,
+          "evidence": "4-5, 2923 = 95 55 1426 013-7. 95 55 1426 014-5, 2936 = Mozdony:. Lajosmizse - Bp. Nyugati pu., 2923 = Bp. Nyugati pu. - Lajosmizse. Lajosmizse - Bp. Nyugati pu., 2936 = Útvonal:. 3 db, 2923 = 3 db. 3 db, 2936 = Kocsik:. 126 m, 2923 = 126 m. 126 m, 29"
+        },
+        {
+          "surface": "Lajosmizse",
+          "char_start": 5747,
+          "char_end": 5757,
+          "heading": "1.5 A járművek jellemzői",
+          "page": 10,
+          "evidence": "95 55 1426 013-7. 95 55 1426 014-5, 2936 = Mozdony:. Lajosmizse - Bp. Nyugati pu., 2923 = Bp. Nyugati pu. - Lajosmizse. Lajosmizse - Bp. Nyugati pu., 2936 = Útvonal:. 3 db, 2923 = 3 db. 3 db, 2936 = Kocsik:. 126 m, 2923 = 126 m. 126 m, 2936 = Hossz:."
+        }
+      ]
+    },
+    {
+      "name": "Bp. Nyugati",
+      "surfaces": [
+        "Bp. Nyugati pu."
+      ],
+      "category": "passenger terminal",
+      "relation": "route_point",
+      "relation_detail": "train origin and destination",
+      "confidence": 0.95,
+      "mentions": [
+        {
+          "surface": "Bp. Nyugati",
+          "char_start": 5693,
+          "char_end": 5704,
+          "heading": "1.5 A járművek jellemzői",
+          "page": 10,
+          "evidence": "vonat, 2936 = Mozgástípus:. 95 55 1426 014-5, 2923 = 95 55 1426 013-7. 95 55 1426 014-5, 2936 = Mozdony:. Lajosmizse - Bp. Nyugati pu., 2923 = Bp. Nyugati pu. - Lajosmizse. Lajosmizse - Bp. Nyugati pu., 2936 = Útvonal:. 3 db, 2923 = 3 db. 3 db, 2936"
+        },
+        {
+          "surface": "Bp. Nyugati pu.",
+          "char_start": 5693,
+          "char_end": 5708,
+          "heading": "1.5 A járművek jellemzői",
+          "page": 10,
+          "evidence": "vonat, 2936 = Mozgástípus:. 95 55 1426 014-5, 2923 = 95 55 1426 013-7. 95 55 1426 014-5, 2936 = Mozdony:. Lajosmizse - Bp. Nyugati pu., 2923 = Bp. Nyugati pu. - Lajosmizse. Lajosmizse - Bp. Nyugati pu., 2936 = Útvonal:. 3 db, 2923 = 3 db. 3 db, 2936 = Ko"
+        },
+        {
+          "surface": "Bp. Nyugati",
+          "char_start": 5717,
+          "char_end": 5728,
+          "heading": "1.5 A járművek jellemzői",
+          "page": 10,
+          "evidence": "us:. 95 55 1426 014-5, 2923 = 95 55 1426 013-7. 95 55 1426 014-5, 2936 = Mozdony:. Lajosmizse - Bp. Nyugati pu., 2923 = Bp. Nyugati pu. - Lajosmizse. Lajosmizse - Bp. Nyugati pu., 2936 = Útvonal:. 3 db, 2923 = 3 db. 3 db, 2936 = Kocsik:. 126 m, 2923 ="
+        },
+        {
+          "surface": "Bp. Nyugati pu.",
+          "char_start": 5717,
+          "char_end": 5732,
+          "heading": "1.5 A járművek jellemzői",
+          "page": 10,
+          "evidence": "us:. 95 55 1426 014-5, 2923 = 95 55 1426 013-7. 95 55 1426 014-5, 2936 = Mozdony:. Lajosmizse - Bp. Nyugati pu., 2923 = Bp. Nyugati pu. - Lajosmizse. Lajosmizse - Bp. Nyugati pu., 2936 = Útvonal:. 3 db, 2923 = 3 db. 3 db, 2936 = Kocsik:. 126 m, 2923 = 126"
+        },
+        {
+          "surface": "Bp. Nyugati",
+          "char_start": 5760,
+          "char_end": 5771,
+          "heading": "1.5 A járművek jellemzői",
+          "page": 10,
+          "evidence": "3-7. 95 55 1426 014-5, 2936 = Mozdony:. Lajosmizse - Bp. Nyugati pu., 2923 = Bp. Nyugati pu. - Lajosmizse. Lajosmizse - Bp. Nyugati pu., 2936 = Útvonal:. 3 db, 2923 = 3 db. 3 db, 2936 = Kocsik:. 126 m, 2923 = 126 m. 126 m, 2936 = Hossz:. 246 t, 2923 ="
+        },
+        {
+          "surface": "Bp. Nyugati pu.",
+          "char_start": 5760,
+          "char_end": 5775,
+          "heading": "1.5 A járművek jellemzői",
+          "page": 10,
+          "evidence": "3-7. 95 55 1426 014-5, 2936 = Mozdony:. Lajosmizse - Bp. Nyugati pu., 2923 = Bp. Nyugati pu. - Lajosmizse. Lajosmizse - Bp. Nyugati pu., 2936 = Útvonal:. 3 db, 2923 = 3 db. 3 db, 2936 = Kocsik:. 126 m, 2923 = 126 m. 126 m, 2936 = Hossz:. 246 t, 2923 = 246"
+        }
+      ]
+    }
+  ]
+}

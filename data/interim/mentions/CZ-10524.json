@@ -1,0 +1,2727 @@
+{
+  "doc_id": "CZ-10524",
+  "model_version": "gemini-3.7-flash",
+  "entities": [
+    {
+      "name": "Havlíčkův Brod",
+      "surfaces": [
+        "Havlíčkův Brod",
+        "železniční stanice Havlíčkův Brod",
+        "žst. Havlíčkův Brod",
+        "stanice Havlíčkův Brod"
+      ],
+      "category": "station",
+      "relation": "site",
+      "relation_detail": "accident station",
+      "confidence": 1.0,
+      "mentions": [
+        {
+          "surface": "železniční stanice Havlíčkův Brod",
+          "char_start": 230,
+          "char_end": 263,
+          "heading": "1 SHRNUTÍ",
+          "page": 3,
+          "evidence": "návěstidla Se12 a vjetí do postavené vlakové cesty vlaku Os 8747. Dráha, místo: dráha železniční, kategorie celostátní, železniční stanice Havlíčkův Brod, staniční kolej č. 2a, návěstidlo Se12, km 223,292. Zúčastněni: Správa železnic, státní organizace (provozovatel dráhy)"
+        },
+        {
+          "surface": "stanice Havlíčkův Brod",
+          "char_start": 241,
+          "char_end": 263,
+          "heading": "1 SHRNUTÍ",
+          "page": 3,
+          "evidence": "Se12 a vjetí do postavené vlakové cesty vlaku Os 8747. Dráha, místo: dráha železniční, kategorie celostátní, železniční stanice Havlíčkův Brod, staniční kolej č. 2a, návěstidlo Se12, km 223,292. Zúčastněni: Správa železnic, státní organizace (provozovatel dráhy)"
+        },
+        {
+          "surface": "Havlíčkův Brod",
+          "char_start": 249,
+          "char_end": 263,
+          "heading": "1 SHRNUTÍ",
+          "page": 3,
+          "evidence": "jetí do postavené vlakové cesty vlaku Os 8747. Dráha, místo: dráha železniční, kategorie celostátní, železniční stanice Havlíčkův Brod, staniční kolej č. 2a, návěstidlo Se12, km 223,292. Zúčastněni: Správa železnic, státní organizace (provozovatel dráhy)"
+        },
+        {
+          "surface": "železniční stanice Havlíčkův Brod",
+          "char_start": 606,
+          "char_end": 639,
+          "heading": "Bezprostřední příčina:",
+          "page": 3,
+          "evidence": "ková škoda 204 100 Kč. ## Bezprostřední příčina: - nerespektování návěsti 'Posun zakázán' seřaďovacího návěstidla Se12 železniční stanice Havlíčkův Brod strojvedoucím posunového dílu. ## 3.1.2 Datum, přesný čas a místo události Datum: 16. 2. 2024. Čas: 15:03 h. Místo: dr"
+        },
+        {
+          "surface": "stanice Havlíčkův Brod",
+          "char_start": 617,
+          "char_end": 639,
+          "heading": "Bezprostřední příčina:",
+          "page": 3,
+          "evidence": "204 100 Kč. ## Bezprostřední příčina: - nerespektování návěsti 'Posun zakázán' seřaďovacího návěstidla Se12 železniční stanice Havlíčkův Brod strojvedoucím posunového dílu. ## 3.1.2 Datum, přesný čas a místo události Datum: 16. 2. 2024. Čas: 15:03 h. Místo: dr"
+        },
+        {
+          "surface": "Havlíčkův Brod",
+          "char_start": 625,
+          "char_end": 639,
+          "heading": "Bezprostřední příčina:",
+          "page": 3,
+          "evidence": "Kč. ## Bezprostřední příčina: - nerespektování návěsti 'Posun zakázán' seřaďovacího návěstidla Se12 železniční stanice Havlíčkův Brod strojvedoucím posunového dílu. ## 3.1.2 Datum, přesný čas a místo události Datum: 16. 2. 2024. Čas: 15:03 h. Místo: dr"
+        },
+        {
+          "surface": "žst. Havlíčkův Brod",
+          "char_start": 797,
+          "char_end": 816,
+          "heading": "3.1.2 Datum, přesný čas a místo události",
+          "page": 10,
+          "evidence": "1.2 Datum, přesný čas a místo události Datum: 16. 2. 2024. Čas: 15:03 h. Místo: dráha železniční, kategorie celostátní, žst. Havlíčkův Brod, SK č. 2a, seřaďovací návěstidlo Se12, km 223,292. GPS souřadnice: 49.5939122N, 15.5963622E. ## 3.1.3 Popis místa udál"
+        },
+        {
+          "surface": "Havlíčkův Brod",
+          "char_start": 802,
+          "char_end": 816,
+          "heading": "3.1.2 Datum, přesný čas a místo události",
+          "page": 10,
+          "evidence": "atum, přesný čas a místo události Datum: 16. 2. 2024. Čas: 15:03 h. Místo: dráha železniční, kategorie celostátní, žst. Havlíčkův Brod, SK č. 2a, seřaďovací návěstidlo Se12, km 223,292. GPS souřadnice: 49.5939122N, 15.5963622E. ## 3.1.3 Popis místa udál"
+        },
+        {
+          "surface": "Havlíčkův Brod",
+          "char_start": 946,
+          "char_end": 960,
+          "heading": "3.1.3 Popis místa události",
+          "page": 10,
+          "evidence": ", seřaďovací návěstidlo Se12, km 223,292. GPS souřadnice: 49.5939122N, 15.5963622E. ## 3.1.3 Popis místa události Žst. Havlíčkův Brod leží v km 224,108 trati Odbočka Brno-Židenice - Havlíčkův Brod, kdy v přilehlých mezistaničních úsecích je dv"
+        },
+        {
+          "surface": "Havlíčkův Brod",
+          "char_start": 1009,
+          "char_end": 1023,
+          "heading": "3.1.3 Popis místa události",
+          "page": 10,
+          "evidence": "39122N, 15.5963622E. ## 3.1.3 Popis místa události Žst. Havlíčkův Brod leží v km 224,108 trati Odbočka Brno-Židenice - Havlíčkův Brod, kdy v přilehlých mezistaničních úsecích je dvoukolejná a elektrifikovaná. Místo MU leží v obvodu o"
+        },
+        {
+          "surface": "žst. Havlíčkův Brod",
+          "char_start": 1172,
+          "char_end": 1191,
+          "heading": "3.1.3 Popis místa události",
+          "page": 10,
+          "evidence": "aničních úsecích je dvoukolejná a elektrifikovaná. Místo MU leží v obvodu osobního a nákladního nádraží žst. Havlíčkův Brod. Obr. č. 1: Popis místa MU ## Stav zabezpečovacího zařízení: - žst. Havlíčkův Brod byla vybavena RZZ, které je obsluho"
+        },
+        {
+          "surface": "Havlíčkův Brod",
+          "char_start": 1177,
+          "char_end": 1191,
+          "heading": "3.1.3 Popis místa události",
+          "page": 10,
+          "evidence": "ích úsecích je dvoukolejná a elektrifikovaná. Místo MU leží v obvodu osobního a nákladního nádraží žst. Havlíčkův Brod. Obr. č. 1: Popis místa MU ## Stav zabezpečovacího zařízení: - žst. Havlíčkův Brod byla vybavena RZZ, které je obsluho"
+        },
+        {
+          "surface": "žst. Havlíčkův Brod",
+          "char_start": 1256,
+          "char_end": 1275,
+          "heading": "Stav zabezpečovacího zařízení:",
+          "page": 12,
+          "evidence": "bvodu osobního a nákladního nádraží žst. Havlíčkův Brod. Obr. č. 1: Popis místa MU ## Stav zabezpečovacího zařízení: - žst. Havlíčkův Brod byla vybavena RZZ, které je obsluhováno místně z dopravní kanceláře (ústředního stavědla) a také dle SŘ žst. Havlíčkův"
+        },
+        {
+          "surface": "Havlíčkův Brod",
+          "char_start": 1261,
+          "char_end": 1275,
+          "heading": "Stav zabezpečovacího zařízení:",
+          "page": 12,
+          "evidence": "osobního a nákladního nádraží žst. Havlíčkův Brod. Obr. č. 1: Popis místa MU ## Stav zabezpečovacího zařízení: - žst. Havlíčkův Brod byla vybavena RZZ, které je obsluhováno místně z dopravní kanceláře (ústředního stavědla) a také dle SŘ žst. Havlíčkův"
+        },
+        {
+          "surface": "žst. Havlíčkův Brod",
+          "char_start": 1380,
+          "char_end": 1399,
+          "heading": "Stav zabezpečovacího zařízení:",
+          "page": 12,
+          "evidence": "Havlíčkův Brod byla vybavena RZZ, které je obsluhováno místně z dopravní kanceláře (ústředního stavědla) a také dle SŘ žst. Havlíčkův Brod ze St.2 a St.III; - ústřední stavědlo využívá cestový systém ke stavění vlakových (posunových) cest; - ke zjišťování vo"
+        },
+        {
+          "surface": "Havlíčkův Brod",
+          "char_start": 1385,
+          "char_end": 1399,
+          "heading": "Stav zabezpečovacího zařízení:",
+          "page": 12,
+          "evidence": "íčkův Brod byla vybavena RZZ, které je obsluhováno místně z dopravní kanceláře (ústředního stavědla) a také dle SŘ žst. Havlíčkův Brod ze St.2 a St.III; - ústřední stavědlo využívá cestový systém ke stavění vlakových (posunových) cest; - ke zjišťování vo"
+        },
+        {
+          "surface": "žst. Havlíčkův Brod",
+          "char_start": 3108,
+          "char_end": 3127,
+          "heading": "3.1.5 Popis jiných následků, včetně dopadu události na pravidelné činnosti zúčastněných subjektů",
+          "page": 13,
+          "evidence": "etně dopadu události na pravidelné činnosti zúčastněných subjektů V důsledku vzniku MU došlo k omezení drážní dopravy v žst. Havlíčkův Brod od 15:03 h do 20:35 h. ## 3.1.7 Popis drážních vozidel a jejich sestav včetně registračních čísel Délka posunového dí"
+        },
+        {
+          "surface": "Havlíčkův Brod",
+          "char_start": 3113,
+          "char_end": 3127,
+          "heading": "3.1.5 Popis jiných následků, včetně dopadu události na pravidelné činnosti zúčastněných subjektů",
+          "page": 13,
+          "evidence": "dopadu události na pravidelné činnosti zúčastněných subjektů V důsledku vzniku MU došlo k omezení drážní dopravy v žst. Havlíčkův Brod od 15:03 h do 20:35 h. ## 3.1.7 Popis drážních vozidel a jejich sestav včetně registračních čísel Délka posunového dí"
+        },
+        {
+          "surface": "žst. Havlíčkův Brod",
+          "char_start": 4242,
+          "char_end": 4261,
+          "heading": "Pozn. k vlaku Os 8747:",
+          "page": 15,
+          "evidence": "ný stav vlaku zjištěný na místě MU odpovídal vlakové dokumentaci; - držitelem HDV a TDV byly ČD; - výchozí stanicí byla žst. Havlíčkův Brod, konečnou žst. Žďár nad Sázavou. HDV 841 003-7 posunového dílu bylo v době vzniku MU vybaveno zařízením"
+        },
+        {
+          "surface": "Havlíčkův Brod",
+          "char_start": 4247,
+          "char_end": 4261,
+          "heading": "Pozn. k vlaku Os 8747:",
+          "page": 15,
+          "evidence": "av vlaku zjištěný na místě MU odpovídal vlakové dokumentaci; - držitelem HDV a TDV byly ČD; - výchozí stanicí byla žst. Havlíčkův Brod, konečnou žst. Žďár nad Sázavou. HDV 841 003-7 posunového dílu bylo v době vzniku MU vybaveno zařízením"
+        },
+        {
+          "surface": "žst. Havlíčkův Brod",
+          "char_start": 4557,
+          "char_end": 4576,
+          "heading": "Pozn. k vlaku Os 8747:",
+          "page": 15,
+          "evidence": "rychloměrem Deuta, typ VZ1, č. 11018382010. Ze zaznamenaných dat vyplývá: - 14:57:21 h HDV 841 003-7 zastavilo v žst. Havlíčkův Brod jako vlak Os 8754; - 15:00:37 h HDV 841 003-7 se již jako posunový díl rozjel. Po ujetí dráhy 159 m za 27 s jel rychlos"
+        },
+        {
+          "surface": "Havlíčkův Brod",
+          "char_start": 4562,
+          "char_end": 4576,
+          "heading": "Pozn. k vlaku Os 8747:",
+          "page": 15,
+          "evidence": "loměrem Deuta, typ VZ1, č. 11018382010. Ze zaznamenaných dat vyplývá: - 14:57:21 h HDV 841 003-7 zastavilo v žst. Havlíčkův Brod jako vlak Os 8754; - 15:00:37 h HDV 841 003-7 se již jako posunový díl rozjel. Po ujetí dráhy 159 m za 27 s jel rychlos"
+        },
+        {
+          "surface": "žst. Havlíčkův Brod",
+          "char_start": 5295,
+          "char_end": 5314,
+          "heading": "Pozn. k vlaku Os 8747:",
+          "page": 15,
+          "evidence": "áhl rychlosti 29 km.h -1 za 16 s; - 15:03:34 h posunový díl projel kolem seřaďovacího návěstidla Se12 v žst. Havlíčkův Brod rychlostí 21,1 km.h -1 ; - 15:03:43 h po ujetí dráhy 13 m za 1 s při rychlosti 29,9 km.h -1 je registrováno použití ryc"
+        },
+        {
+          "surface": "Havlíčkův Brod",
+          "char_start": 5300,
+          "char_end": 5314,
+          "heading": "Pozn. k vlaku Os 8747:",
+          "page": 15,
+          "evidence": "ychlosti 29 km.h -1 za 16 s; - 15:03:34 h posunový díl projel kolem seřaďovacího návěstidla Se12 v žst. Havlíčkův Brod rychlostí 21,1 km.h -1 ; - 15:03:43 h po ujetí dráhy 13 m za 1 s při rychlosti 29,9 km.h -1 je registrováno použití ryc"
+        },
+        {
+          "surface": "žst. Havlíčkův Brod",
+          "char_start": 7216,
+          "char_end": 7235,
+          "heading": "Pozn. k vlaku Os 8747:",
+          "page": 16,
+          "evidence": "zapisoval na rychloměrný proužek s uhlíkovou vrstvou. Ze zaznamenaných dat vyplývá: - 15:03 h vlak Os 8747 se rozjel ze žst. Havlíčkův Brod a na dráze 150 m dosáhl rychlosti 35 km.h -1 ; - 15:04 h vlak Os 8747 zastavil v km 223,420. HDV bylo během jeho jízdy"
+        },
+        {
+          "surface": "Havlíčkův Brod",
+          "char_start": 7221,
+          "char_end": 7235,
+          "heading": "Pozn. k vlaku Os 8747:",
+          "page": 16,
+          "evidence": "oval na rychloměrný proužek s uhlíkovou vrstvou. Ze zaznamenaných dat vyplývá: - 15:03 h vlak Os 8747 se rozjel ze žst. Havlíčkův Brod a na dráze 150 m dosáhl rychlosti 35 km.h -1 ; - 15:04 h vlak Os 8747 zastavil v km 223,420. HDV bylo během jeho jízdy"
+        },
+        {
+          "surface": "žst. Havlíčkův Brod",
+          "char_start": 8921,
+          "char_end": 8940,
+          "heading": "3.1.8 Popis příslušných částí infrastruktury a zabezpečovacího systému",
+          "page": 16,
+          "evidence": "infrastruktury a zabezpečovacího systému Místo MU ve směru jízdy vlaku Os 8747 se nacházelo na SK č. 2a v km 223,292 v žst. Havlíčkův Brod. Trať je před místem MU vedena v pravém oblouku v mírném zářezu na náspu nad okolním terénem. Jednalo se o vícekolejnou"
+        },
+        {
+          "surface": "Havlíčkův Brod",
+          "char_start": 8926,
+          "char_end": 8940,
+          "heading": "3.1.8 Popis příslušných částí infrastruktury a zabezpečovacího systému",
+          "page": 16,
+          "evidence": "astruktury a zabezpečovacího systému Místo MU ve směru jízdy vlaku Os 8747 se nacházelo na SK č. 2a v km 223,292 v žst. Havlíčkův Brod. Trať je před místem MU vedena v pravém oblouku v mírném zářezu na náspu nad okolním terénem. Jednalo se o vícekolejnou"
+        },
+        {
+          "surface": "Havlíčkův Brod",
+          "char_start": 9278,
+          "char_end": 9292,
+          "heading": "3.1.8 Popis příslušných částí infrastruktury a zabezpečovacího systému",
+          "page": 17,
+          "evidence": "byl tvořen kolejnicemi tvaru S49 s žebrovým upevněním a betonovými pražci PB2. Zapuštěné štěrkové lože bylo čisté. Žst. Havlíčkův Brod je vybavena SZZ 3. kategorie - reléové zabezpečovací zařízení s rychlostní návěstní soustavou a světelnými"
+        },
+        {
+          "surface": "žst. Havlíčkův Brod",
+          "char_start": 10845,
+          "char_end": 10864,
+          "heading": "3.1.9 Jakékoli další informace relevantní pro účely popisu události a základních informací",
+          "page": 18,
+          "evidence": "bře. Před vznikem MU ho rozptýlilo oslnění sluncem; - dne 16. 2. 2024 prováděl posun s HDV 841 003-7 od vlaku Os 8754 v žst. Havlíčkův Brod; - na simplexním kanále č. 12 s výpravčím sjednal posun z 2. SK do depa; - ve svolení výpravčího zaznělo: 'ze SK č. 2 d"
+        },
+        {
+          "surface": "Havlíčkův Brod",
+          "char_start": 10850,
+          "char_end": 10864,
+          "heading": "3.1.9 Jakékoli další informace relevantní pro účely popisu události a základních informací",
+          "page": 18,
+          "evidence": "Před vznikem MU ho rozptýlilo oslnění sluncem; - dne 16. 2. 2024 prováděl posun s HDV 841 003-7 od vlaku Os 8754 v žst. Havlíčkův Brod; - na simplexním kanále č. 12 s výpravčím sjednal posun z 2. SK do depa; - ve svolení výpravčího zaznělo: 'ze SK č. 2 d"
+        },
+        {
+          "surface": "žst. Havlíčkův Brod",
+          "char_start": 12105,
+          "char_end": 12124,
+          "heading": "3.1.9 Jakékoli další informace relevantní pro účely popisu události a základních informací",
+          "page": 18,
+          "evidence": "ezdu osobního vlaku ze Žďáru nad Sázavou Os 8747 (pozn. DI: správně se jednalo o Os 8754) zastavil na 1. nebo 2. koleji žst. Havlíčkův Brod; - po vystoupení cestujících se domluvil s výpravčím na posunu do depa; - bylo mu dáno povolení k posunu za návěstidlo"
+        },
+        {
+          "surface": "Havlíčkův Brod",
+          "char_start": 12110,
+          "char_end": 12124,
+          "heading": "3.1.9 Jakékoli další informace relevantní pro účely popisu události a základních informací",
+          "page": 18,
+          "evidence": "osobního vlaku ze Žďáru nad Sázavou Os 8747 (pozn. DI: správně se jednalo o Os 8754) zastavil na 1. nebo 2. koleji žst. Havlíčkův Brod; - po vystoupení cestujících se domluvil s výpravčím na posunu do depa; - bylo mu dáno povolení k posunu za návěstidlo"
+        },
+        {
+          "surface": "žst. Havlíčkův Brod",
+          "char_start": 13272,
+          "char_end": 13291,
+          "heading": "3.1.9 Jakékoli další informace relevantní pro účely popisu události a základních informací",
+          "page": 19,
+          "evidence": "- strojvedoucí po sunového dílu - Záznam o podaném vysvětlení DI: - dne 16. 2. 2024 nastoupil do práce cca ve 3:00 h v žst. Havlíčkův Brod a další průběh směny probíhal standardně; - ve funkci strojvedoucího pracuje od roku 2023; - s touto turnusovou skupino"
+        },
+        {
+          "surface": "Havlíčkův Brod",
+          "char_start": 13277,
+          "char_end": 13291,
+          "heading": "3.1.9 Jakékoli další informace relevantní pro účely popisu události a základních informací",
+          "page": 19,
+          "evidence": "ojvedoucí po sunového dílu - Záznam o podaném vysvětlení DI: - dne 16. 2. 2024 nastoupil do práce cca ve 3:00 h v žst. Havlíčkův Brod a další průběh směny probíhal standardně; - ve funkci strojvedoucího pracuje od roku 2023; - s touto turnusovou skupino"
+        },
+        {
+          "surface": "žst. Havlíčkův Brod",
+          "char_start": 15648,
+          "char_end": 15667,
+          "heading": "3.1.9 Jakékoli další informace relevantní pro účely popisu události a základních informací",
+          "page": 20,
+          "evidence": "oznat přesnou rychlost. - strojvedoucí vlaku Os 8747 - Záznam se zaměstnancem: - dne 16. 2. 2024 vezl vlak Os 8747 ze žst. Havlíčkův Brod do žst. Žďár nad Sázavou; - za odjezdu ze žst. Havlíčkův Brod při jízdě k návěstidlu Sc6b, které bylo v poloze"
+        },
+        {
+          "surface": "Havlíčkův Brod",
+          "char_start": 15653,
+          "char_end": 15667,
+          "heading": "3.1.9 Jakékoli další informace relevantní pro účely popisu události a základních informací",
+          "page": 20,
+          "evidence": "přesnou rychlost. - strojvedoucí vlaku Os 8747 - Záznam se zaměstnancem: - dne 16. 2. 2024 vezl vlak Os 8747 ze žst. Havlíčkův Brod do žst. Žďár nad Sázavou; - za odjezdu ze žst. Havlíčkův Brod při jízdě k návěstidlu Sc6b, které bylo v poloze"
+        },
+        {
+          "surface": "žst. Havlíčkův Brod",
+          "char_start": 15710,
+          "char_end": 15729,
+          "heading": "3.1.9 Jakékoli další informace relevantní pro účely popisu události a základních informací",
+          "page": 20,
+          "evidence": "m se zaměstnancem: - dne 16. 2. 2024 vezl vlak Os 8747 ze žst. Havlíčkův Brod do žst. Žďár nad Sázavou; - za odjezdu ze žst. Havlíčkův Brod při jízdě k návěstidlu Sc6b, které bylo v poloze dovolující jízdu, náhle spatřil změnu návěstního znaku na návě"
+        },
+        {
+          "surface": "Havlíčkův Brod",
+          "char_start": 15715,
+          "char_end": 15729,
+          "heading": "3.1.9 Jakékoli další informace relevantní pro účely popisu události a základních informací",
+          "page": 20,
+          "evidence": "zaměstnancem: - dne 16. 2. 2024 vezl vlak Os 8747 ze žst. Havlíčkův Brod do žst. Žďár nad Sázavou; - za odjezdu ze žst. Havlíčkův Brod při jízdě k návěstidlu Sc6b, které bylo v poloze dovolující jízdu, náhle spatřil změnu návěstního znaku na návě"
+        },
+        {
+          "surface": "stanice Havlíčkův Brod",
+          "char_start": 16441,
+          "char_end": 16463,
+          "heading": "3.1.9 Jakékoli další informace relevantní pro účely popisu události a základních informací",
+          "page": 20,
+          "evidence": "Žďár nad Sázavou; - dne 16. 2. 2024 nastoupil v 11:16 h v žst. Žďár nad Sázavou, kde ve 12:24 h jel s osobním vlakem do stanice Havlíčkův Brod, kde vlak předal kolegovi a šel si připravovat soupravu vlaku Os 8747; - byla to klasická stará souprava tvořená lokomo"
+        },
+        {
+          "surface": "Havlíčkův Brod",
+          "char_start": 16449,
+          "char_end": 16463,
+          "heading": "3.1.9 Jakékoli další informace relevantní pro účely popisu události a základních informací",
+          "page": 20,
+          "evidence": "Sázavou; - dne 16. 2. 2024 nastoupil v 11:16 h v žst. Žďár nad Sázavou, kde ve 12:24 h jel s osobním vlakem do stanice Havlíčkův Brod, kde vlak předal kolegovi a šel si připravovat soupravu vlaku Os 8747; - byla to klasická stará souprava tvořená lokomo"
+        },
+        {
+          "surface": "žst. Havlíčkův Brod",
+          "char_start": 17863,
+          "char_end": 17882,
+          "heading": "3.1.9 Jakékoli další informace relevantní pro účely popisu události a základních informací",
+          "page": 21,
+          "evidence": "vlaku odchází; - pak čekal na vyšetřující orgány. V 18:30 h pak odjel s osobním vlakem do Žďáru nad Sázavou. - výpravčí žst. Havlíčkův Brod - Zápis se zaměstnancem: - při odjezdu vlaku Os 8747 ze SK č. 12 přes SK č. 6b do SK č. 1a došlo k projetí návěstidla"
+        },
+        {
+          "surface": "Havlíčkův Brod",
+          "char_start": 17868,
+          "char_end": 17882,
+          "heading": "3.1.9 Jakékoli další informace relevantní pro účely popisu události a základních informací",
+          "page": 21,
+          "evidence": "odchází; - pak čekal na vyšetřující orgány. V 18:30 h pak odjel s osobním vlakem do Žďáru nad Sázavou. - výpravčí žst. Havlíčkův Brod - Zápis se zaměstnancem: - při odjezdu vlaku Os 8747 ze SK č. 12 přes SK č. 6b do SK č. 1a došlo k projetí návěstidla"
+        },
+        {
+          "surface": "žst. Havlíčkův Brod",
+          "char_start": 18169,
+          "char_end": 18188,
+          "heading": "3.1.9 Jakékoli další informace relevantní pro účely popisu události a základních informací",
+          "page": 21,
+          "evidence": "niklou situaci byl upozorněn zvonkem rozřezu výhybky č. 20a/21b; - dále postupoval dle ohlašovacího rozvrhu. - výpravčí žst. Havlíčkův Brod - Úřední záznam o podaném vysvětlení PČR: - po příjezdu vlaku Os 8754 ze směru Žďár nad Sázavou, který jízdu ukončil"
+        },
+        {
+          "surface": "Havlíčkův Brod",
+          "char_start": 18174,
+          "char_end": 18188,
+          "heading": "3.1.9 Jakékoli další informace relevantní pro účely popisu události a základních informací",
+          "page": 21,
+          "evidence": "u situaci byl upozorněn zvonkem rozřezu výhybky č. 20a/21b; - dále postupoval dle ohlašovacího rozvrhu. - výpravčí žst. Havlíčkův Brod - Úřední záznam o podaném vysvětlení PČR: - po příjezdu vlaku Os 8754 ze směru Žďár nad Sázavou, který jízdu ukončil"
+        },
+        {
+          "surface": "žst. Havlíčkův Brod",
+          "char_start": 19276,
+          "char_end": 19295,
+          "heading": "3.1.9 Jakékoli další informace relevantní pro účely popisu události a základních informací",
+          "page": 21,
+          "evidence": "kovou a posunovou cestu. Z jeho pohledu došlo k projetí návěstidla Se 12 posunovým dílem od vlaku Os 8754. - výpra včí žst. Havlíčkův Brod - Záznam o podaném vysvětlení DI: - profesi výpravčího vykonává cca 25 let; - v průběhu směny, která probíhala standard"
+        },
+        {
+          "surface": "Havlíčkův Brod",
+          "char_start": 19281,
+          "char_end": 19295,
+          "heading": "3.1.9 Jakékoli další informace relevantní pro účely popisu události a základních informací",
+          "page": 21,
+          "evidence": "a posunovou cestu. Z jeho pohledu došlo k projetí návěstidla Se 12 posunovým dílem od vlaku Os 8754. - výpra včí žst. Havlíčkův Brod - Záznam o podaném vysvětlení DI: - profesi výpravčího vykonává cca 25 let; - v průběhu směny, která probíhala standard"
+        },
+        {
+          "surface": "žst. Havlíčkův Brod",
+          "char_start": 20520,
+          "char_end": 20539,
+          "heading": "3.1.9 Jakékoli další informace relevantní pro účely popisu události a základních informací",
+          "page": 22,
+          "evidence": "ný posun dokončí dle dopravní situace; - příprava vlakové cesty pro vlak Os 8747, jeho následný pobyt a jeho výprava ze žst. Havlíčkův Brod proběhla standardním postupem - dle jízdního řádu, po přestupu cestujících a splnění všech povinností pro výpravu vlaku"
+        },
+        {
+          "surface": "Havlíčkův Brod",
+          "char_start": 20525,
+          "char_end": 20539,
+          "heading": "3.1.9 Jakékoli další informace relevantní pro účely popisu události a základních informací",
+          "page": 22,
+          "evidence": "sun dokončí dle dopravní situace; - příprava vlakové cesty pro vlak Os 8747, jeho následný pobyt a jeho výprava ze žst. Havlíčkův Brod proběhla standardním postupem - dle jízdního řádu, po přestupu cestujících a splnění všech povinností pro výpravu vlaku"
+        },
+        {
+          "surface": "žst. Havlíčkův Brod",
+          "char_start": 21284,
+          "char_end": 21303,
+          "heading": "3.2.1 Sled skutečností, které vedly k mimořádné události",
+          "page": 22,
+          "evidence": "imořádných událostech. ## 3.2.1 Sled skutečností, které vedly k mimořádné události Dne 16. 2. 2024 přijel na SK č. 4 v žst. Havlíčkův Brod vlak Os 8754 ze žst. Žďár nad Sázavou. Po výstupu cestujících sjednal strojvedoucí vlaku s výpravčím pravidelný posun s"
+        },
+        {
+          "surface": "Havlíčkův Brod",
+          "char_start": 21289,
+          "char_end": 21303,
+          "heading": "3.2.1 Sled skutečností, které vedly k mimořádné události",
+          "page": 22,
+          "evidence": "dných událostech. ## 3.2.1 Sled skutečností, které vedly k mimořádné události Dne 16. 2. 2024 přijel na SK č. 4 v žst. Havlíčkův Brod vlak Os 8754 ze žst. Žďár nad Sázavou. Po výstupu cestujících sjednal strojvedoucí vlaku s výpravčím pravidelný posun s"
+        },
+        {
+          "surface": "žst. Havlíčkův Brod",
+          "char_start": 26255,
+          "char_end": 26274,
+          "heading": "Skutečnosti předcházející vzniku MU:",
+          "page": 25,
+          "evidence": "dcházející vzniku MU: Při sjednávání posunu sdělil strojvedoucí posunového dílu (původně vlaku Os 8754, který přijel do žst. Havlíčkův Brod) výpravčímu žst. Havlíčkův Brod požadované informace pro zamýšlený posun (ze SK č. 4 do depa). Jednalo se o posun pravi"
+        },
+        {
+          "surface": "Havlíčkův Brod",
+          "char_start": 26260,
+          "char_end": 26274,
+          "heading": "Skutečnosti předcházející vzniku MU:",
+          "page": 25,
+          "evidence": "ející vzniku MU: Při sjednávání posunu sdělil strojvedoucí posunového dílu (původně vlaku Os 8754, který přijel do žst. Havlíčkův Brod) výpravčímu žst. Havlíčkův Brod požadované informace pro zamýšlený posun (ze SK č. 4 do depa). Jednalo se o posun pravi"
+        },
+        {
+          "surface": "žst. Havlíčkův Brod",
+          "char_start": 26287,
+          "char_end": 26306,
+          "heading": "Skutečnosti předcházející vzniku MU:",
+          "page": 25,
+          "evidence": "vání posunu sdělil strojvedoucí posunového dílu (původně vlaku Os 8754, který přijel do žst. Havlíčkův Brod) výpravčímu žst. Havlíčkův Brod požadované informace pro zamýšlený posun (ze SK č. 4 do depa). Jednalo se o posun pravidelný. Informace o posunu byly u"
+        },
+        {
+          "surface": "Havlíčkův Brod",
+          "char_start": 26292,
+          "char_end": 26306,
+          "heading": "Skutečnosti předcházející vzniku MU:",
+          "page": 25,
+          "evidence": "posunu sdělil strojvedoucí posunového dílu (původně vlaku Os 8754, který přijel do žst. Havlíčkův Brod) výpravčímu žst. Havlíčkův Brod požadované informace pro zamýšlený posun (ze SK č. 4 do depa). Jednalo se o posun pravidelný. Informace o posunu byly u"
+        },
+        {
+          "surface": "žst. Havlíčkův Brod",
+          "char_start": 26458,
+          "char_end": 26477,
+          "heading": "Skutečnosti předcházející vzniku MU:",
+          "page": 25,
+          "evidence": "ený posun (ze SK č. 4 do depa). Jednalo se o posun pravidelný. Informace o posunu byly uvedeny také v dokumentu 'PVDS v žst. Havlíčkův Brod'. Výpravčí tedy znal dopravce i dopravcem požadovanou technologii posunu, a to na základě informací, které získal od st"
+        },
+        {
+          "surface": "Havlíčkův Brod",
+          "char_start": 26463,
+          "char_end": 26477,
+          "heading": "Skutečnosti předcházející vzniku MU:",
+          "page": 25,
+          "evidence": "osun (ze SK č. 4 do depa). Jednalo se o posun pravidelný. Informace o posunu byly uvedeny také v dokumentu 'PVDS v žst. Havlíčkův Brod'. Výpravčí tedy znal dopravce i dopravcem požadovanou technologii posunu, a to na základě informací, které získal od st"
+        },
+        {
+          "surface": "žst. Havlíčkův Brod",
+          "char_start": 26717,
+          "char_end": 26736,
+          "heading": "Skutečnosti předcházející vzniku MU:",
+          "page": 25,
+          "evidence": "rojvedoucího a také z výše uvedeného dokumentu. Informace, zda bude posun prováděn bez posunové čety a trakci, v PVDS v žst. Havlíčkův Brod konkrétně uvedené nejsou, přesto je výpravčí evidentně znal vzhledem k dosavadní praxi a zkušenosti z"
+        },
+        {
+          "surface": "Havlíčkův Brod",
+          "char_start": 26722,
+          "char_end": 26736,
+          "heading": "Skutečnosti předcházející vzniku MU:",
+          "page": 25,
+          "evidence": "doucího a také z výše uvedeného dokumentu. Informace, zda bude posun prováděn bez posunové čety a trakci, v PVDS v žst. Havlíčkův Brod konkrétně uvedené nejsou, přesto je výpravčí evidentně znal vzhledem k dosavadní praxi a zkušenosti z"
+        },
+        {
+          "surface": "žst. Havlíčkův Brod",
+          "char_start": 26873,
+          "char_end": 26892,
+          "heading": "Skutečnosti předcházející vzniku MU:",
+          "page": 25,
+          "evidence": "é nejsou, přesto je výpravčí evidentně znal vzhledem k dosavadní praxi a zkušenosti z výkonu služby v žst. Havlíčkův Brod. Svolení k posunu udělil v čase 15:00:15 h výpravčí pro celý zamýšlený posun, tedy na obě posunové cesty, a to i přesto"
+        },
+        {
+          "surface": "Havlíčkův Brod",
+          "char_start": 26878,
+          "char_end": 26892,
+          "heading": "Skutečnosti předcházející vzniku MU:",
+          "page": 25,
+          "evidence": "sou, přesto je výpravčí evidentně znal vzhledem k dosavadní praxi a zkušenosti z výkonu služby v žst. Havlíčkův Brod. Svolení k posunu udělil v čase 15:00:15 h výpravčí pro celý zamýšlený posun, tedy na obě posunové cesty, a to i přesto"
+        },
+        {
+          "surface": "žst. Havlíčkův Brod",
+          "char_start": 27826,
+          "char_end": 27845,
+          "heading": "Skutečnosti předcházející vzniku MU:",
+          "page": 26,
+          "evidence": "posun se tedy stal posunem rušícím, tedy takovým posunem, kvůli kterému byla narušena jízda vlaku. Co se týče čl. 57 SŘ žst. Havlíčkův Brod, ten uváděl ' Rušící posun musí být ukončen nejpozději 7 minut před příjezdem všech druhů vlaků.' . Jelikož má te"
+        },
+        {
+          "surface": "Havlíčkův Brod",
+          "char_start": 27831,
+          "char_end": 27845,
+          "heading": "Skutečnosti předcházející vzniku MU:",
+          "page": 26,
+          "evidence": "se tedy stal posunem rušícím, tedy takovým posunem, kvůli kterému byla narušena jízda vlaku. Co se týče čl. 57 SŘ žst. Havlíčkův Brod, ten uváděl ' Rušící posun musí být ukončen nejpozději 7 minut před příjezdem všech druhů vlaků.' . Jelikož má te"
+        },
+        {
+          "surface": "žst. Havlíčkův Brod",
+          "char_start": 28210,
+          "char_end": 28229,
+          "heading": "Skutečnosti předcházející vzniku MU:",
+          "page": 26,
+          "evidence": "čas před příjezdem nebo odjezdem , je výše uvedená formulace nejednoznačná, a proto nemohl být čl. 57 SŘ žst. Havlíčkův Brod pro definici rušícího posunu v tomto případě zohledněn. Čl. 214 odst. 6 vnitřního předpisu SŽ D1 pak v tomto smyslu n"
+        },
+        {
+          "surface": "Havlíčkův Brod",
+          "char_start": 28215,
+          "char_end": 28229,
+          "heading": "Skutečnosti předcházející vzniku MU:",
+          "page": 26,
+          "evidence": "před příjezdem nebo odjezdem , je výše uvedená formulace nejednoznačná, a proto nemohl být čl. 57 SŘ žst. Havlíčkův Brod pro definici rušícího posunu v tomto případě zohledněn. Čl. 214 odst. 6 vnitřního předpisu SŽ D1 pak v tomto smyslu n"
+        },
+        {
+          "surface": "žst. Havlíčkův Brod",
+          "char_start": 29623,
+          "char_end": 29642,
+          "heading": "Skutečnosti předcházející vzniku MU:",
+          "page": 26,
+          "evidence": "st je třeba doplnit, že předmětný posun nepochybně nebyl důležitější než jízda vlaku. Výpravčí věděl z dokumentu PVDS v žst. Havlíčkův Brod (viz Obr. č. 5), že čas odstavení soupravy do SSHB je dle technologie stanoven na 15:18 h. Tedy na realizaci předmětné"
+        },
+        {
+          "surface": "Havlíčkův Brod",
+          "char_start": 29628,
+          "char_end": 29642,
+          "heading": "Skutečnosti předcházející vzniku MU:",
+          "page": 26,
+          "evidence": "třeba doplnit, že předmětný posun nepochybně nebyl důležitější než jízda vlaku. Výpravčí věděl z dokumentu PVDS v žst. Havlíčkův Brod (viz Obr. č. 5), že čas odstavení soupravy do SSHB je dle technologie stanoven na 15:18 h. Tedy na realizaci předmětné"
+        },
+        {
+          "surface": "žst. Havlíčkův Brod",
+          "char_start": 29960,
+          "char_end": 29979,
+          "heading": "Skutečnosti předcházející vzniku MU:",
+          "page": 27,
+          "evidence": ") jízdu vlaku Os 8747. <!-- formula-not-decoded --> SŽ, úprava DI O projetí návěstidla Se12 posunovým dílem se výpravčí žst. Havlíčkův Brod dozvěděl v době, kdy došlo k rozřezu výhybky č. 21b a na reléovém pultu se rozezněl zvonek rozřezu. Ještě před tím došl"
+        },
+        {
+          "surface": "Havlíčkův Brod",
+          "char_start": 29965,
+          "char_end": 29979,
+          "heading": "Skutečnosti předcházející vzniku MU:",
+          "page": 27,
+          "evidence": "du vlaku Os 8747. <!-- formula-not-decoded --> SŽ, úprava DI O projetí návěstidla Se12 posunovým dílem se výpravčí žst. Havlíčkův Brod dozvěděl v době, kdy došlo k rozřezu výhybky č. 21b a na reléovém pultu se rozezněl zvonek rozřezu. Ještě před tím došl"
+        },
+        {
+          "surface": "žst. Havlíčkův Brod",
+          "char_start": 30278,
+          "char_end": 30297,
+          "heading": "Skutečnosti předcházející vzniku MU:",
+          "page": 27,
+          "evidence": "cestě pro vlak Os 8747 nedovoleně jedoucím posunovým dílem k náhlé změně návěsti na návěstidle Sc6b. Než mohl výpravčí žst. Havlíčkův Brod jakkoliv reagovat na hrozící nebezpečí, tak strojvedoucí v té době již sami reagovali na vzniklou"
+        },
+        {
+          "surface": "Havlíčkův Brod",
+          "char_start": 30283,
+          "char_end": 30297,
+          "heading": "Skutečnosti předcházející vzniku MU:",
+          "page": 27,
+          "evidence": "ě pro vlak Os 8747 nedovoleně jedoucím posunovým dílem k náhlé změně návěsti na návěstidle Sc6b. Než mohl výpravčí žst. Havlíčkův Brod jakkoliv reagovat na hrozící nebezpečí, tak strojvedoucí v té době již sami reagovali na vzniklou"
+        },
+        {
+          "surface": "žst. Havlíčkův Brod",
+          "char_start": 30479,
+          "char_end": 30502,
+          "heading": "Skutečnosti předcházející vzniku MU:",
+          "page": 27,
+          "evidence": "v té době již sami reagovali na vzniklou situaci a vlak i posunový díl zastavili. RZZ v žst. Havlíčkův Brod používá pro zjišťování volnosti kolejových úseků kolejové obvody a není možné do něj implementovat funkci VNPN, i"
+        },
+        {
+          "surface": "Havlíčkův Brod",
+          "char_start": 30486,
+          "char_end": 30502,
+          "heading": "Skutečnosti předcházející vzniku MU:",
+          "page": 27,
+          "evidence": "é době již sami reagovali na vzniklou situaci a vlak i posunový díl zastavili. RZZ v žst. Havlíčkův Brod používá pro zjišťování volnosti kolejových úseků kolejové obvody a není možné do něj implementovat funkci VNPN, i"
+        },
+        {
+          "surface": "žst. Havlíčkův Brod",
+          "char_start": 35101,
+          "char_end": 35120,
+          "heading": "Zjištění:",
+          "page": 30,
+          "evidence": "y tak, aby na základě vyslaného povelu v rádiové síti GSM-R zajistily realizaci samočinného zastavení vlaku, přestože v žst. Havlíčkův Brod bylo základní rádiové spojení na síti GSM-R. Posunový díl se označuje návěstí 'Hnací vozidlo při posunu' (dvě rozsvícen"
+        },
+        {
+          "surface": "Havlíčkův Brod",
+          "char_start": 35106,
+          "char_end": 35120,
+          "heading": "Zjištění:",
+          "page": 30,
+          "evidence": ", aby na základě vyslaného povelu v rádiové síti GSM-R zajistily realizaci samočinného zastavení vlaku, přestože v žst. Havlíčkův Brod bylo základní rádiové spojení na síti GSM-R. Posunový díl se označuje návěstí 'Hnací vozidlo při posunu' (dvě rozsvícen"
+        },
+        {
+          "surface": "žst. Havlíčkův Brod",
+          "char_start": 36980,
+          "char_end": 36999,
+          "heading": "Zjištění:",
+          "page": 31,
+          "evidence": "unového dílu.'. Obr. č. 6: Poloha slunce a směr slunečního světla (svit) v době, kdy posunový díl vjel na kolej č. 2a v žst. Havlíčkův Brod Zdroj: DI s využitím mapového podkladu www.suncalc.org Dále DI prověřila skutečnost"
+        },
+        {
+          "surface": "Havlíčkův Brod",
+          "char_start": 36985,
+          "char_end": 36999,
+          "heading": "Zjištění:",
+          "page": 31,
+          "evidence": "ho dílu.'. Obr. č. 6: Poloha slunce a směr slunečního světla (svit) v době, kdy posunový díl vjel na kolej č. 2a v žst. Havlíčkův Brod Zdroj: DI s využitím mapového podkladu www.suncalc.org Dále DI prověřila skutečnost"
+        },
+        {
+          "surface": "žst. Havlíčkův Brod",
+          "char_start": 40829,
+          "char_end": 40848,
+          "heading": "◦ čl. 214 (3) vnitřního předpisu SŽ D1:",
+          "page": 28,
+          "evidence": "ového dílu, tvořeného samostatně jedoucí motorovou jednotkou 841 003-7, ještě před zahájením posunu sjednal s výpravčím žst. Havlíčkův Brod posun. Posun byl tvořen dvěma posunovými cestami. První posunová cesta byla ze SK č. 4, na které ukončil jízdu vlak Os"
+        },
+        {
+          "surface": "Havlíčkův Brod",
+          "char_start": 40834,
+          "char_end": 40848,
+          "heading": "◦ čl. 214 (3) vnitřního předpisu SŽ D1:",
+          "page": 28,
+          "evidence": "dílu, tvořeného samostatně jedoucí motorovou jednotkou 841 003-7, ještě před zahájením posunu sjednal s výpravčím žst. Havlíčkův Brod posun. Posun byl tvořen dvěma posunovými cestami. První posunová cesta byla ze SK č. 4, na které ukončil jízdu vlak Os"
+        },
+        {
+          "surface": "žst. Havlíčkův Brod",
+          "char_start": 42594,
+          "char_end": 42613,
+          "heading": "◦ čl. 214 (3) vnitřního předpisu SŽ D1:",
+          "page": 29,
+          "evidence": "reakci na to správně vlak ihned zastavil. Celou situaci ovlivnila také skutečnost, že strojvedoucí dostal od výpravčího žst. Havlíčkův Brod svolení k posunu na obě posunové cesty dohromady, přičemž od něho neobdržel informaci, že posun bude přerušen a že bude"
+        },
+        {
+          "surface": "Havlíčkův Brod",
+          "char_start": 42599,
+          "char_end": 42613,
+          "heading": "◦ čl. 214 (3) vnitřního předpisu SŽ D1:",
+          "page": 29,
+          "evidence": "i na to správně vlak ihned zastavil. Celou situaci ovlivnila také skutečnost, že strojvedoucí dostal od výpravčího žst. Havlíčkův Brod svolení k posunu na obě posunové cesty dohromady, přičemž od něho neobdržel informaci, že posun bude přerušen a že bude"
+        },
+        {
+          "surface": "železniční stanice Havlíčkův Brod",
+          "char_start": 45695,
+          "char_end": 45728,
+          "heading": "5.1 Shrnutí analýzy a závěry týkající se příčin události",
+          "page": 36,
+          "evidence": "ýkající se příčin události Bezprostřední příčina: - nerespektování návěsti 'Posun zakázán' seřaďovacího návěstidla Se12 železniční stanice Havlíčkův Brod strojvedoucím posunového dílu. Přispívající faktor: - nesdělení požadovaných informací při svolení k posunu"
+        },
+        {
+          "surface": "stanice Havlíčkův Brod",
+          "char_start": 45706,
+          "char_end": 45728,
+          "heading": "5.1 Shrnutí analýzy a závěry týkající se příčin události",
+          "page": 36,
+          "evidence": "příčin události Bezprostřední příčina: - nerespektování návěsti 'Posun zakázán' seřaďovacího návěstidla Se12 železniční stanice Havlíčkův Brod strojvedoucím posunového dílu. Přispívající faktor: - nesdělení požadovaných informací při svolení k posunu"
+        },
+        {
+          "surface": "Havlíčkův Brod",
+          "char_start": 45714,
+          "char_end": 45728,
+          "heading": "5.1 Shrnutí analýzy a závěry týkající se příčin události",
+          "page": 36,
+          "evidence": "dálosti Bezprostřední příčina: - nerespektování návěsti 'Posun zakázán' seřaďovacího návěstidla Se12 železniční stanice Havlíčkův Brod strojvedoucím posunového dílu. Přispívající faktor: - nesdělení požadovaných informací při svolení k posunu"
+        },
+        {
+          "surface": "žst. Havlíčkův Brod",
+          "char_start": 45965,
+          "char_end": 45984,
+          "heading": "5.1 Shrnutí analýzy a závěry týkající se příčin události",
+          "page": 36,
+          "evidence": "unu strojvedoucímu posunového dílu, nevydání příkazu k uvolnění vlakové cesty a nezastavení rušícího posunu výpravčím žst. Havlíčkův Brod. Systémová příčina nebyla DI zjištěna."
+        },
+        {
+          "surface": "Havlíčkův Brod",
+          "char_start": 45970,
+          "char_end": 45984,
+          "heading": "5.1 Shrnutí analýzy a závěry týkající se příčin události",
+          "page": 36,
+          "evidence": "strojvedoucímu posunového dílu, nevydání příkazu k uvolnění vlakové cesty a nezastavení rušícího posunu výpravčím žst. Havlíčkův Brod. Systémová příčina nebyla DI zjištěna."
+        }
+      ]
+    },
+    {
+      "name": "Žďár nad Sázavou",
+      "surfaces": [
+        "Žďár nad Sázavou",
+        "žst. Žďár nad Sázavou",
+        "Žďáru nad Sázavou"
+      ],
+      "category": "station",
+      "relation": "route_point",
+      "relation_detail": "destination of train Os 8747 and origin of Os 8754",
+      "confidence": 1.0,
+      "mentions": [
+        {
+          "surface": "žst. Žďár nad Sázavou",
+          "char_start": 4272,
+          "char_end": 4293,
+          "heading": "Pozn. k vlaku Os 8747:",
+          "page": 15,
+          "evidence": "ě MU odpovídal vlakové dokumentaci; - držitelem HDV a TDV byly ČD; - výchozí stanicí byla žst. Havlíčkův Brod, konečnou žst. Žďár nad Sázavou. HDV 841 003-7 posunového dílu bylo v době vzniku MU vybaveno zařízením pro automatické zaznamenávání"
+        },
+        {
+          "surface": "Žďár nad Sázavou",
+          "char_start": 4277,
+          "char_end": 4293,
+          "heading": "Pozn. k vlaku Os 8747:",
+          "page": 15,
+          "evidence": "odpovídal vlakové dokumentaci; - držitelem HDV a TDV byly ČD; - výchozí stanicí byla žst. Havlíčkův Brod, konečnou žst. Žďár nad Sázavou. HDV 841 003-7 posunového dílu bylo v době vzniku MU vybaveno zařízením pro automatické zaznamenávání"
+        },
+        {
+          "surface": "Žďáru nad Sázavou",
+          "char_start": 12008,
+          "char_end": 12025,
+          "heading": "3.1.9 Jakékoli další informace relevantní pro účely popisu události a základních informací",
+          "page": 18,
+          "evidence": "nestalo; - bylo hezké počasí a i v odpoledních hodinách se cítil dobře; - na konci směny po příjezdu osobního vlaku ze Žďáru nad Sázavou Os 8747 (pozn. DI: správně se jednalo o Os 8754) zastavil na 1. nebo 2. koleji žst. Havlíčkův Brod; - po vystoupení ces"
+        },
+        {
+          "surface": "žst. Žďár nad Sázavou",
+          "char_start": 15671,
+          "char_end": 15692,
+          "heading": "3.1.9 Jakékoli další informace relevantní pro účely popisu události a základních informací",
+          "page": 20,
+          "evidence": "- strojvedoucí vlaku Os 8747 - Záznam se zaměstnancem: - dne 16. 2. 2024 vezl vlak Os 8747 ze žst. Havlíčkův Brod do žst. Žďár nad Sázavou; - za odjezdu ze žst. Havlíčkův Brod při jízdě k návěstidlu Sc6b, které bylo v poloze dovolující jízdu, náhle s"
+        },
+        {
+          "surface": "Žďár nad Sázavou",
+          "char_start": 15676,
+          "char_end": 15692,
+          "heading": "3.1.9 Jakékoli další informace relevantní pro účely popisu události a základních informací",
+          "page": 20,
+          "evidence": "rojvedoucí vlaku Os 8747 - Záznam se zaměstnancem: - dne 16. 2. 2024 vezl vlak Os 8747 ze žst. Havlíčkův Brod do žst. Žďár nad Sázavou; - za odjezdu ze žst. Havlíčkův Brod při jízdě k návěstidlu Sc6b, které bylo v poloze dovolující jízdu, náhle s"
+        },
+        {
+          "surface": "žst. Žďár nad Sázavou",
+          "char_start": 16316,
+          "char_end": 16337,
+          "heading": "3.1.9 Jakékoli další informace relevantní pro účely popisu události a základních informací",
+          "page": 20,
+          "evidence": "47 - Úřední záznam o podaném vysvětlení PČR: - pracuje jako strojvedoucí u společnosti ČD. Jeho výchozí pracoviště byla žst. Žďár nad Sázavou; - dne 16. 2. 2024 nastoupil v 11:16 h v žst. Žďár nad Sázavou, kde ve 12:24 h jel s osobním vlakem do stanice Havlíčků"
+        },
+        {
+          "surface": "Žďár nad Sázavou",
+          "char_start": 16321,
+          "char_end": 16337,
+          "heading": "3.1.9 Jakékoli další informace relevantní pro účely popisu události a základních informací",
+          "page": 20,
+          "evidence": "Úřední záznam o podaném vysvětlení PČR: - pracuje jako strojvedoucí u společnosti ČD. Jeho výchozí pracoviště byla žst. Žďár nad Sázavou; - dne 16. 2. 2024 nastoupil v 11:16 h v žst. Žďár nad Sázavou, kde ve 12:24 h jel s osobním vlakem do stanice Havlíčků"
+        },
+        {
+          "surface": "žst. Žďár nad Sázavou",
+          "char_start": 16379,
+          "char_end": 16400,
+          "heading": "3.1.9 Jakékoli další informace relevantní pro účely popisu události a základních informací",
+          "page": 20,
+          "evidence": "ojvedoucí u společnosti ČD. Jeho výchozí pracoviště byla žst. Žďár nad Sázavou; - dne 16. 2. 2024 nastoupil v 11:16 h v žst. Žďár nad Sázavou, kde ve 12:24 h jel s osobním vlakem do stanice Havlíčkův Brod, kde vlak předal kolegovi a šel si připravovat soupravu"
+        },
+        {
+          "surface": "Žďár nad Sázavou",
+          "char_start": 16384,
+          "char_end": 16400,
+          "heading": "3.1.9 Jakékoli další informace relevantní pro účely popisu události a základních informací",
+          "page": 20,
+          "evidence": "oucí u společnosti ČD. Jeho výchozí pracoviště byla žst. Žďár nad Sázavou; - dne 16. 2. 2024 nastoupil v 11:16 h v žst. Žďár nad Sázavou, kde ve 12:24 h jel s osobním vlakem do stanice Havlíčkův Brod, kde vlak předal kolegovi a šel si připravovat soupravu"
+        },
+        {
+          "surface": "Žďár nad Sázavou",
+          "char_start": 16861,
+          "char_end": 16877,
+          "heading": "3.1.9 Jakékoli další informace relevantní pro účely popisu události a základních informací",
+          "page": 20,
+          "evidence": "8747 odjížděl v 15:01 h. Dostal od vlakvedoucího pokyn k odjezdu, který převzal, a pomalu odjížděl po koleji směrem na Žďár nad Sázavou, což byla cílová stanice; - když se blížil k odjezdovému návěstidlu (pozn. DI: cestové návěstidlo Sc6b) ze stanice, k"
+        },
+        {
+          "surface": "Žďáru nad Sázavou",
+          "char_start": 17833,
+          "char_end": 17850,
+          "heading": "3.1.9 Jakékoli další informace relevantní pro účely popisu události a základních informací",
+          "page": 21,
+          "evidence": "ml, jak cestující hromadně od vlaku odchází; - pak čekal na vyšetřující orgány. V 18:30 h pak odjel s osobním vlakem do Žďáru nad Sázavou. - výpravčí žst. Havlíčkův Brod - Zápis se zaměstnancem: - při odjezdu vlaku Os 8747 ze SK č. 12 přes SK č. 6b do SK"
+        },
+        {
+          "surface": "Žďár nad Sázavou",
+          "char_start": 18270,
+          "char_end": 18286,
+          "heading": "3.1.9 Jakékoli další informace relevantní pro účely popisu události a základních informací",
+          "page": 21,
+          "evidence": "ozvrhu. - výpravčí žst. Havlíčkův Brod - Úřední záznam o podaném vysvětlení PČR: - po příjezdu vlaku Os 8754 ze směru Žďár nad Sázavou, který jízdu ukončil na SK č. 4, tedy na nástupišti č. 2, ho požádal strojvedoucí o posun do depa; - po jejich vzájemné"
+        },
+        {
+          "surface": "žst. Žďár nad Sázavou",
+          "char_start": 18695,
+          "char_end": 18716,
+          "heading": "3.1.9 Jakékoli další informace relevantní pro účely popisu události a základních informací",
+          "page": 21,
+          "evidence": "epa; - v tento moment byla provedena také příprava vlakové cesty pro osobní vlak Os 8747 ze SK č. 12 (5. nástupiště) do žst. Žďár nad Sázavou; - pak už ví, že SZZ vykázalo nestandardní situaci (rozřez výhybky) a strojvedoucím z vlaku byl upozo"
+        },
+        {
+          "surface": "Žďár nad Sázavou",
+          "char_start": 18700,
+          "char_end": 18716,
+          "heading": "3.1.9 Jakékoli další informace relevantní pro účely popisu události a základních informací",
+          "page": 21,
+          "evidence": "- v tento moment byla provedena také příprava vlakové cesty pro osobní vlak Os 8747 ze SK č. 12 (5. nástupiště) do žst. Žďár nad Sázavou; - pak už ví, že SZZ vykázalo nestandardní situaci (rozřez výhybky) a strojvedoucím z vlaku byl upozo"
+        },
+        {
+          "surface": "žst. Žďár nad Sázavou",
+          "char_start": 21320,
+          "char_end": 21341,
+          "heading": "3.2.1 Sled skutečností, které vedly k mimořádné události",
+          "page": 22,
+          "evidence": "d skutečností, které vedly k mimořádné události Dne 16. 2. 2024 přijel na SK č. 4 v žst. Havlíčkův Brod vlak Os 8754 ze žst. Žďár nad Sázavou. Po výstupu cestujících sjednal strojvedoucí vlaku s výpravčím pravidelný posun soupravy do SSHB. Posunová cesta byla s"
+        },
+        {
+          "surface": "Žďár nad Sázavou",
+          "char_start": 21325,
+          "char_end": 21341,
+          "heading": "3.2.1 Sled skutečností, které vedly k mimořádné události",
+          "page": 22,
+          "evidence": "tečností, které vedly k mimořádné události Dne 16. 2. 2024 přijel na SK č. 4 v žst. Havlíčkův Brod vlak Os 8754 ze žst. Žďár nad Sázavou. Po výstupu cestujících sjednal strojvedoucí vlaku s výpravčím pravidelný posun soupravy do SSHB. Posunová cesta byla s"
+        }
+      ]
+    },
+    {
+      "name": "Odbočka Brno-Židenice - Havlíčkův Brod",
+      "surfaces": [
+        "Odbočka Brno-Židenice - Havlíčkův Brod",
+        "trati Odbočka Brno-Židenice - Havlíčkův Brod"
+      ],
+      "category": "line",
+      "relation": "site",
+      "relation_detail": "line on which the accident occurred",
+      "confidence": 1.0,
+      "mentions": [
+        {
+          "surface": "trati Odbočka Brno-Židenice - Havlíčkův Brod",
+          "char_start": 979,
+          "char_end": 1023,
+          "heading": "3.1.3 Popis místa události",
+          "page": 10,
+          "evidence": "223,292. GPS souřadnice: 49.5939122N, 15.5963622E. ## 3.1.3 Popis místa události Žst. Havlíčkův Brod leží v km 224,108 trati Odbočka Brno-Židenice - Havlíčkův Brod, kdy v přilehlých mezistaničních úsecích je dvoukolejná a elektrifikovaná. Místo MU leží v obvodu o"
+        },
+        {
+          "surface": "Odbočka Brno-Židenice - Havlíčkův Brod",
+          "char_start": 985,
+          "char_end": 1023,
+          "heading": "3.1.3 Popis místa události",
+          "page": 10,
+          "evidence": "2. GPS souřadnice: 49.5939122N, 15.5963622E. ## 3.1.3 Popis místa události Žst. Havlíčkův Brod leží v km 224,108 trati Odbočka Brno-Židenice - Havlíčkův Brod, kdy v přilehlých mezistaničních úsecích je dvoukolejná a elektrifikovaná. Místo MU leží v obvodu o"
+        }
+      ]
+    },
+    {
+      "name": "km 223,292",
+      "surfaces": [
+        "km 223,292"
+      ],
+      "category": "kilometre post",
+      "relation": "site",
+      "relation_detail": "location of signal Se12 and occurrence",
+      "confidence": 1.0,
+      "mentions": [
+        {
+          "surface": "km 223,292",
+          "char_start": 304,
+          "char_end": 314,
+          "heading": "1 SHRNUTÍ",
+          "page": 3,
+          "evidence": "ísto: dráha železniční, kategorie celostátní, železniční stanice Havlíčkův Brod, staniční kolej č. 2a, návěstidlo Se12, km 223,292. Zúčastněni: Správa železnic, státní organizace (provozovatel dráhy); České dráhy, a. s. (dopravce posunového dílu a vl"
+        },
+        {
+          "surface": "km 223,292",
+          "char_start": 856,
+          "char_end": 866,
+          "heading": "3.1.2 Datum, přesný čas a místo události",
+          "page": 10,
+          "evidence": "Čas: 15:03 h. Místo: dráha železniční, kategorie celostátní, žst. Havlíčkův Brod, SK č. 2a, seřaďovací návěstidlo Se12, km 223,292. GPS souřadnice: 49.5939122N, 15.5963622E. ## 3.1.3 Popis místa události Žst. Havlíčkův Brod leží v km 224,108 trati O"
+        },
+        {
+          "surface": "km 223,292",
+          "char_start": 8908,
+          "char_end": 8918,
+          "heading": "3.1.8 Popis příslušných částí infrastruktury a zabezpečovacího systému",
+          "page": 16,
+          "evidence": "lušných částí infrastruktury a zabezpečovacího systému Místo MU ve směru jízdy vlaku Os 8747 se nacházelo na SK č. 2a v km 223,292 v žst. Havlíčkův Brod. Trať je před místem MU vedena v pravém oblouku v mírném zářezu na náspu nad okolním terénem. Jed"
+        }
+      ]
+    },
+    {
+      "name": "km 223,264",
+      "surfaces": [
+        "km 223,264"
+      ],
+      "category": "kilometre post",
+      "relation": "site",
+      "relation_detail": "stopping position of shunting movement before reversal",
+      "confidence": 0.95,
+      "mentions": [
+        {
+          "surface": "km 223,264",
+          "char_start": 5047,
+          "char_end": 5057,
+          "heading": "Pozn. k vlaku Os 8747:",
+          "page": 15,
+          "evidence": "registrováno použití průběžné brzdy; - 15:02:17 h posunový díl zastavil z rychlosti 25 km.h -1 na dráze 35 m za 11 s v km 223,264; - 15:02:22 h registrováno vypnutí stanoviště č. 1; - 15:03:27 h posunový díl se rozjel k místu MU. Na dráze 83 m dosáh"
+        },
+        {
+          "surface": "km 223,264",
+          "char_start": 41192,
+          "char_end": 41202,
+          "heading": "◦ čl. 214 (3) vnitřního předpisu SŽ D1:",
+          "page": 28,
+          "evidence": "projel kolem návěstidel Sc4 a Sc4b, která návěstila návěst 'Posun dovolen', a zastavil na SK č. 2a v čase 15:02:17 h v km 223,264. Při této posunové cestě strojvedoucí překročil rychlost o 2,7 km.h -1 . Uvedené nelze posuzovat v příčinné souvislosti"
+        }
+      ]
+    },
+    {
+      "name": "km 223,382",
+      "surfaces": [
+        "km 223,382"
+      ],
+      "category": "kilometre post",
+      "relation": "site",
+      "relation_detail": "stopping position of shunting movement after SPAD",
+      "confidence": 0.95,
+      "mentions": [
+        {
+          "surface": "km 223,382",
+          "char_start": 5527,
+          "char_end": 5537,
+          "heading": "Pozn. k vlaku Os 8747:",
+          "page": 15,
+          "evidence": "je registrováno použití rychlobrzdy; - 15:03:49 h posunový díl z rychlosti 29,9 km.h -1 na dráze 22 m za 6 s zastavil v km 223,382. Nejvyšší dovolená rychlost posunového dílu 40 km.h -1 byla překročena na dráze 298 m po dobu 26 s o 2,7 km.h -1 . HDV"
+        },
+        {
+          "surface": "km 223,382",
+          "char_start": 23435,
+          "char_end": 23445,
+          "heading": "3.2.1 Sled skutečností, které vedly k mimořádné události",
+          "page": 23,
+          "evidence": "ávěstidlem zastavit, projel kolem něj a zastavil v čase 15:04 h v km 223,420. Posunový díl zastavil v čase 15:03:49 h v km 223,382. Obě soupravy zastavily čely 38 m od sebe. ## 4.1.1 Dopravci a provozovatelé drah Provozovatel dráhy má mj. za povinno"
+        },
+        {
+          "surface": "km 223,382",
+          "char_start": 42265,
+          "char_end": 42277,
+          "heading": "◦ čl. 214 (3) vnitřního předpisu SŽ D1:",
+          "page": 28,
+          "evidence": "včas a správně manipulací s ovládacími prvky HDV pro jeho zastavení a v čase 15:03:47 h posunový díl zastavil v km 223,382. Správnou reakci měl i strojvedoucí protijedoucího vlaku Os 8747, kterému se při jízdě k návěstidlu Sc6b změn"
+        }
+      ]
+    },
+    {
+      "name": "km 223,420",
+      "surfaces": [
+        "km 223,420"
+      ],
+      "category": "kilometre post",
+      "relation": "site",
+      "relation_detail": "stopping position of train Os 8747",
+      "confidence": 0.95,
+      "mentions": [
+        {
+          "surface": "km 223,420",
+          "char_start": 7317,
+          "char_end": 7327,
+          "heading": "Pozn. k vlaku Os 8747:",
+          "page": 16,
+          "evidence": "8747 se rozjel ze žst. Havlíčkův Brod a na dráze 150 m dosáhl rychlosti 35 km.h -1 ; - 15:04 h vlak Os 8747 zastavil v km 223,420. HDV bylo během jeho jízdy ovládáno z prvního stanoviště. Nejvyšší dovolená rychlost vlaku nebyla překročena. HDV 242"
+        },
+        {
+          "surface": "km 223,420",
+          "char_start": 23381,
+          "char_end": 23391,
+          "heading": "3.2.1 Sled skutečností, které vedly k mimořádné události",
+          "page": 23,
+          "evidence": "pro velmi krátkou vzdálenost nedokázal s vlakem před návěstidlem zastavit, projel kolem něj a zastavil v čase 15:04 h v km 223,420. Posunový díl zastavil v čase 15:03:49 h v km 223,382. Obě soupravy zastavily čely 38 m od sebe. ## 4.1.1 Dopravci a p"
+        }
+      ]
+    },
+    {
+      "name": "seřaďovací návěstidlo Se12",
+      "surfaces": [
+        "návěstidlo Se12",
+        "Se12",
+        "seřaďovacího návěstidla Se12",
+        "seřaďovací návěstidlo Se12",
+        "návěstidla Se12",
+        "návěstidlo č. Se12",
+        "Se 12"
+      ],
+      "category": "signal",
+      "relation": "site",
+      "relation_detail": "passed at danger",
+      "confidence": 1.0,
+      "mentions": [
+        {
+          "surface": "návěstidla Se12",
+          "char_start": 110,
+          "char_end": 125,
+          "heading": "1 SHRNUTÍ",
+          "page": 3,
+          "evidence": "## 1 SHRNUTÍ Vznik události: 16. 2. 2024, 15:03 h. Popis události: nedovolená jízda posunového dílu za úroveň návěstidla Se12 a vjetí do postavené vlakové cesty vlaku Os 8747. Dráha, místo: dráha železniční, kategorie celostátní, železniční stan"
+        },
+        {
+          "surface": "Se12",
+          "char_start": 121,
+          "char_end": 125,
+          "heading": "1 SHRNUTÍ",
+          "page": 3,
+          "evidence": "# 1 SHRNUTÍ Vznik události: 16. 2. 2024, 15:03 h. Popis události: nedovolená jízda posunového dílu za úroveň návěstidla Se12 a vjetí do postavené vlakové cesty vlaku Os 8747. Dráha, místo: dráha železniční, kategorie celostátní, železniční stan"
+        },
+        {
+          "surface": "návěstidlo Se12",
+          "char_start": 287,
+          "char_end": 302,
+          "heading": "1 SHRNUTÍ",
+          "page": 3,
+          "evidence": "Os 8747. Dráha, místo: dráha železniční, kategorie celostátní, železniční stanice Havlíčkův Brod, staniční kolej č. 2a, návěstidlo Se12, km 223,292. Zúčastněni: Správa železnic, státní organizace (provozovatel dráhy); České dráhy, a. s. (dopravce posunové"
+        },
+        {
+          "surface": "Se12",
+          "char_start": 298,
+          "char_end": 302,
+          "heading": "1 SHRNUTÍ",
+          "page": 3,
+          "evidence": "áha, místo: dráha železniční, kategorie celostátní, železniční stanice Havlíčkův Brod, staniční kolej č. 2a, návěstidlo Se12, km 223,292. Zúčastněni: Správa železnic, státní organizace (provozovatel dráhy); České dráhy, a. s. (dopravce posunové"
+        },
+        {
+          "surface": "seřaďovacího návěstidla Se12",
+          "char_start": 577,
+          "char_end": 605,
+          "heading": "Bezprostřední příčina:",
+          "page": 3,
+          "evidence": "bez újmy na zdraví osob; celková škoda 204 100 Kč. ## Bezprostřední příčina: - nerespektování návěsti 'Posun zakázán' seřaďovacího návěstidla Se12 železniční stanice Havlíčkův Brod strojvedoucím posunového dílu. ## 3.1.2 Datum, přesný čas a místo události Datum: 16"
+        },
+        {
+          "surface": "návěstidla Se12",
+          "char_start": 590,
+          "char_end": 605,
+          "heading": "Bezprostřední příčina:",
+          "page": 3,
+          "evidence": "zdraví osob; celková škoda 204 100 Kč. ## Bezprostřední příčina: - nerespektování návěsti 'Posun zakázán' seřaďovacího návěstidla Se12 železniční stanice Havlíčkův Brod strojvedoucím posunového dílu. ## 3.1.2 Datum, přesný čas a místo události Datum: 16"
+        },
+        {
+          "surface": "Se12",
+          "char_start": 601,
+          "char_end": 605,
+          "heading": "Bezprostřední příčina:",
+          "page": 3,
+          "evidence": "; celková škoda 204 100 Kč. ## Bezprostřední příčina: - nerespektování návěsti 'Posun zakázán' seřaďovacího návěstidla Se12 železniční stanice Havlíčkův Brod strojvedoucím posunového dílu. ## 3.1.2 Datum, přesný čas a místo události Datum: 16"
+        },
+        {
+          "surface": "seřaďovací návěstidlo Se12",
+          "char_start": 828,
+          "char_end": 854,
+          "heading": "3.1.2 Datum, přesný čas a místo události",
+          "page": 10,
+          "evidence": "dálosti Datum: 16. 2. 2024. Čas: 15:03 h. Místo: dráha železniční, kategorie celostátní, žst. Havlíčkův Brod, SK č. 2a, seřaďovací návěstidlo Se12, km 223,292. GPS souřadnice: 49.5939122N, 15.5963622E. ## 3.1.3 Popis místa události Žst. Havlíčkův Brod leží v km 224"
+        },
+        {
+          "surface": "návěstidlo Se12",
+          "char_start": 839,
+          "char_end": 854,
+          "heading": "3.1.2 Datum, přesný čas a místo události",
+          "page": 10,
+          "evidence": "um: 16. 2. 2024. Čas: 15:03 h. Místo: dráha železniční, kategorie celostátní, žst. Havlíčkův Brod, SK č. 2a, seřaďovací návěstidlo Se12, km 223,292. GPS souřadnice: 49.5939122N, 15.5963622E. ## 3.1.3 Popis místa události Žst. Havlíčkův Brod leží v km 224"
+        },
+        {
+          "surface": "Se12",
+          "char_start": 850,
+          "char_end": 854,
+          "heading": "3.1.2 Datum, přesný čas a místo události",
+          "page": 10,
+          "evidence": "2024. Čas: 15:03 h. Místo: dráha železniční, kategorie celostátní, žst. Havlíčkův Brod, SK č. 2a, seřaďovací návěstidlo Se12, km 223,292. GPS souřadnice: 49.5939122N, 15.5963622E. ## 3.1.3 Popis místa události Žst. Havlíčkův Brod leží v km 224"
+        },
+        {
+          "surface": "návěstidlo Se12",
+          "char_start": 1585,
+          "char_end": 1600,
+          "heading": "Stav zabezpečovacího zařízení:",
+          "page": 13,
+          "evidence": "tavění vlakových (posunových) cest; - ke zjišťování volnosti úseku koleje sloužily kolejové obvody a počítače náprav; - návěstidlo Se12 bylo v trpasličím provedení; - v návěstní svítilně modrého světla bylo zjištěno napětí na patici žárovky 10,75 V; - při"
+        },
+        {
+          "surface": "Se12",
+          "char_start": 1596,
+          "char_end": 1600,
+          "heading": "Stav zabezpečovacího zařízení:",
+          "page": 13,
+          "evidence": "ových (posunových) cest; - ke zjišťování volnosti úseku koleje sloužily kolejové obvody a počítače náprav; - návěstidlo Se12 bylo v trpasličím provedení; - v návěstní svítilně modrého světla bylo zjištěno napětí na patici žárovky 10,75 V; - při"
+        },
+        {
+          "surface": "návěstidla Se12",
+          "char_start": 1961,
+          "char_end": 1976,
+          "heading": "Stav zabezpečovacího zařízení:",
+          "page": 13,
+          "evidence": "není v návěstní svítilně návěstidla AŽD 70 standardně používána; - byla provedena kontrola ovládacího prvku návěstidla Se12 (blok 'B' prováděcí skupiny RZZ). Výměnná lhůta v pořádku (přeměřeno v roce 2023); - provedena kontrola Elektromotorick"
+        },
+        {
+          "surface": "Se12",
+          "char_start": 1972,
+          "char_end": 1976,
+          "heading": "Stav zabezpečovacího zařízení:",
+          "page": 13,
+          "evidence": "návěstní svítilně návěstidla AŽD 70 standardně používána; - byla provedena kontrola ovládacího prvku návěstidla Se12 (blok 'B' prováděcí skupiny RZZ). Výměnná lhůta v pořádku (přeměřeno v roce 2023); - provedena kontrola Elektromotorick"
+        },
+        {
+          "surface": "seřaďovacího návěstidla Se12",
+          "char_start": 5256,
+          "char_end": 5288,
+          "heading": "Pozn. k vlaku Os 8747:",
+          "page": 15,
+          "evidence": "se rozjel k místu MU. Na dráze 83 m dosáhl rychlosti 29 km.h -1 za 16 s; - 15:03:34 h posunový díl projel kolem seřaďovacího návěstidla Se12 v žst. Havlíčkův Brod rychlostí 21,1 km.h -1 ; - 15:03:43 h po ujetí dráhy 13 m za 1 s při rychlosti 29,9 km.h -1 j"
+        },
+        {
+          "surface": "návěstidla Se12",
+          "char_start": 5271,
+          "char_end": 5288,
+          "heading": "Pozn. k vlaku Os 8747:",
+          "page": 15,
+          "evidence": "tu MU. Na dráze 83 m dosáhl rychlosti 29 km.h -1 za 16 s; - 15:03:34 h posunový díl projel kolem seřaďovacího návěstidla Se12 v žst. Havlíčkův Brod rychlostí 21,1 km.h -1 ; - 15:03:43 h po ujetí dráhy 13 m za 1 s při rychlosti 29,9 km.h -1 j"
+        },
+        {
+          "surface": "Se12",
+          "char_start": 5284,
+          "char_end": 5288,
+          "heading": "Pozn. k vlaku Os 8747:",
+          "page": 15,
+          "evidence": "ze 83 m dosáhl rychlosti 29 km.h -1 za 16 s; - 15:03:34 h posunový díl projel kolem seřaďovacího návěstidla Se12 v žst. Havlíčkův Brod rychlostí 21,1 km.h -1 ; - 15:03:43 h po ujetí dráhy 13 m za 1 s při rychlosti 29,9 km.h -1 j"
+        },
+        {
+          "surface": "návěstidlo Se12",
+          "char_start": 11241,
+          "char_end": 11256,
+          "heading": "3.1.9 Jakékoli další informace relevantní pro účely popisu události a základních informací",
+          "page": 18,
+          "evidence": "ení na koleji č. 2a změnil stanoviště v motorovém voze; - po příchodu na opačné stanoviště jej aktivoval; - pohledem na návěstidlo Se12 zkontroloval jeho návěst. Na návěstidle viděl návěst 'Posun dovolen', a proto uvedl posunový díl do pohybu; - po ujetí"
+        },
+        {
+          "surface": "Se12",
+          "char_start": 11252,
+          "char_end": 11256,
+          "heading": "3.1.9 Jakékoli další informace relevantní pro účely popisu události a základních informací",
+          "page": 18,
+          "evidence": "ji č. 2a změnil stanoviště v motorovém voze; - po příchodu na opačné stanoviště jej aktivoval; - pohledem na návěstidlo Se12 zkontroloval jeho návěst. Na návěstidle viděl návěst 'Posun dovolen', a proto uvedl posunový díl do pohybu; - po ujetí"
+        },
+        {
+          "surface": "návěstidlo Se12",
+          "char_start": 11563,
+          "char_end": 11578,
+          "heading": "3.1.9 Jakékoli další informace relevantní pro účely popisu události a základních informací",
+          "page": 18,
+          "evidence": "olej; - ihned posunový díl zastavil a bezprostředně poté kontaktoval výpravčího a oznámil mu, že projel návěstidlo Se12 v poloze 'Posun zakázán' a že došlo k MU; - po příjezdu vyšetřujících orgánů se podrobil zkoušce na alkohol s negativní"
+        },
+        {
+          "surface": "Se12",
+          "char_start": 11574,
+          "char_end": 11578,
+          "heading": "3.1.9 Jakékoli další informace relevantní pro účely popisu události a základních informací",
+          "page": 18,
+          "evidence": "ed posunový díl zastavil a bezprostředně poté kontaktoval výpravčího a oznámil mu, že projel návěstidlo Se12 v poloze 'Posun zakázán' a že došlo k MU; - po příjezdu vyšetřujících orgánů se podrobil zkoušce na alkohol s negativní"
+        },
+        {
+          "surface": "návěstidlo Se12",
+          "char_start": 12233,
+          "char_end": 12248,
+          "heading": "3.1.9 Jakékoli další informace relevantní pro účely popisu události a základních informací",
+          "page": 18,
+          "evidence": "líčkův Brod; - po vystoupení cestujících se domluvil s výpravčím na posunu do depa; - bylo mu dáno povolení k posunu za návěstidlo Se12 a následně do obvodu depa; - poté, kdy se na návěstidle rozsvítila návěst, 'Posun dovolen', vyjel od nástupiště s prázd"
+        },
+        {
+          "surface": "Se12",
+          "char_start": 12244,
+          "char_end": 12248,
+          "heading": "3.1.9 Jakékoli další informace relevantní pro účely popisu události a základních informací",
+          "page": 18,
+          "evidence": "; - po vystoupení cestujících se domluvil s výpravčím na posunu do depa; - bylo mu dáno povolení k posunu za návěstidlo Se12 a následně do obvodu depa; - poté, kdy se na návěstidle rozsvítila návěst, 'Posun dovolen', vyjel od nástupiště s prázd"
+        },
+        {
+          "surface": "návěstidlo Se12",
+          "char_start": 12395,
+          "char_end": 12410,
+          "heading": "3.1.9 Jakékoli další informace relevantní pro účely popisu události a základních informací",
+          "page": 18,
+          "evidence": "- poté, kdy se na návěstidle rozsvítila návěst, 'Posun dovolen', vyjel od nástupiště s prázdnou motorovou jednotkou za návěstidlo Se12, kde zastavil; - poté přešel na druhé stanoviště motorové jednotky. Po shlédnutí návěstidla Se12, kde viděl návěst 'Pos"
+        },
+        {
+          "surface": "Se12",
+          "char_start": 12406,
+          "char_end": 12410,
+          "heading": "3.1.9 Jakékoli další informace relevantní pro účely popisu události a základních informací",
+          "page": 18,
+          "evidence": "y se na návěstidle rozsvítila návěst, 'Posun dovolen', vyjel od nástupiště s prázdnou motorovou jednotkou za návěstidlo Se12, kde zastavil; - poté přešel na druhé stanoviště motorové jednotky. Po shlédnutí návěstidla Se12, kde viděl návěst 'Pos"
+        },
+        {
+          "surface": "návěstidla Se12",
+          "char_start": 12492,
+          "char_end": 12507,
+          "heading": "3.1.9 Jakékoli další informace relevantní pro účely popisu události a základních informací",
+          "page": 18,
+          "evidence": "motorovou jednotkou za návěstidlo Se12, kde zastavil; - poté přešel na druhé stanoviště motorové jednotky. Po shlédnutí návěstidla Se12, kde viděl návěst 'Posun dovolen' (bílé světlo), uvedl jednotku do chodu; - neví, zda to bylo přeci jen úna"
+        },
+        {
+          "surface": "Se12",
+          "char_start": 12503,
+          "char_end": 12507,
+          "heading": "3.1.9 Jakékoli další informace relevantní pro účely popisu události a základních informací",
+          "page": 18,
+          "evidence": "ednotkou za návěstidlo Se12, kde zastavil; - poté přešel na druhé stanoviště motorové jednotky. Po shlédnutí návěstidla Se12, kde viděl návěst 'Posun dovolen' (bílé světlo), uvedl jednotku do chodu; - neví, zda to bylo přeci jen úna"
+        },
+        {
+          "surface": "návěstidlo Se12",
+          "char_start": 14425,
+          "char_end": 14440,
+          "heading": "3.1.9 Jakékoli další informace relevantní pro účely popisu události a základních informací",
+          "page": 19,
+          "evidence": "stanoviště, kde si nachystal soupravu k pohotovosti; - uvedl, že si myslí, že stál od návěstidla cca 15 m a na návěstidlo Se12 viděl; - o tom, že posun bude přerušen, nevěděl; - na otázku, zda je návěstidlo č. Se12 dobře, jasně a srozumitelně vid"
+        },
+        {
+          "surface": "Se12",
+          "char_start": 14436,
+          "char_end": 14440,
+          "heading": "3.1.9 Jakékoli další informace relevantní pro účely popisu události a základních informací",
+          "page": 19,
+          "evidence": ", kde si nachystal soupravu k pohotovosti; - uvedl, že si myslí, že stál od návěstidla cca 15 m a na návěstidlo Se12 viděl; - o tom, že posun bude přerušen, nevěděl; - na otázku, zda je návěstidlo č. Se12 dobře, jasně a srozumitelně vid"
+        },
+        {
+          "surface": "návěstidlo č. Se12",
+          "char_start": 14510,
+          "char_end": 14528,
+          "heading": "3.1.9 Jakékoli další informace relevantní pro účely popisu události a základních informací",
+          "page": 19,
+          "evidence": "e stál od návěstidla cca 15 m a na návěstidlo Se12 viděl; - o tom, že posun bude přerušen, nevěděl; - na otázku, zda je návěstidlo č. Se12 dobře, jasně a srozumitelně viditelné a zda není nějakým způsobem zhoršena viditelnost návěstí na návěsti"
+        },
+        {
+          "surface": "Se12",
+          "char_start": 14524,
+          "char_end": 14528,
+          "heading": "3.1.9 Jakékoli další informace relevantní pro účely popisu události a základních informací",
+          "page": 19,
+          "evidence": "stidla cca 15 m a na návěstidlo Se12 viděl; - o tom, že posun bude přerušen, nevěděl; - na otázku, zda je návěstidlo č. Se12 dobře, jasně a srozumitelně viditelné a zda není nějakým způsobem zhoršena viditelnost návěstí na návěsti"
+        },
+        {
+          "surface": "Se12",
+          "char_start": 14654,
+          "char_end": 14658,
+          "heading": "3.1.9 Jakékoli další informace relevantní pro účely popisu události a základních informací",
+          "page": 19,
+          "evidence": ", jasně a srozumitelně viditelné a zda není nějakým způsobem zhoršena viditelnost návěstí na návěstidle Se12, odpověděl, že záleží za jakých podmínek. V den vzniku MU byla azurová obloha a slunce již bylo nízko, a tím bylo návěs"
+        },
+        {
+          "surface": "návěstidlo Se12",
+          "char_start": 14847,
+          "char_end": 14862,
+          "heading": "3.1.9 Jakékoli další informace relevantní pro účely popisu události a základních informací",
+          "page": 19,
+          "evidence": "vá obloha a slunce již bylo nízko, a tím bylo návěstidlo oslněno. On oslněn přímo sluncem nebyl; - před rozjezdem se na návěstidlo Se12 podíval a viděl, že návěstilo návěst 'Posun dovolen', a tak se s posunovým dílem rozjel; - žádnou pochybnost o návěsti,"
+        },
+        {
+          "surface": "Se12",
+          "char_start": 14858,
+          "char_end": 14862,
+          "heading": "3.1.9 Jakékoli další informace relevantní pro účely popisu události a základních informací",
+          "page": 19,
+          "evidence": "slunce již bylo nízko, a tím bylo návěstidlo oslněno. On oslněn přímo sluncem nebyl; - před rozjezdem se na návěstidlo Se12 podíval a viděl, že návěstilo návěst 'Posun dovolen', a tak se s posunovým dílem rozjel; - žádnou pochybnost o návěsti,"
+        },
+        {
+          "surface": "Se12",
+          "char_start": 15018,
+          "char_end": 15022,
+          "heading": "3.1.9 Jakékoli další informace relevantní pro účely popisu události a základních informací",
+          "page": 19,
+          "evidence": "t 'Posun dovolen', a tak se s posunovým dílem rozjel; - žádnou pochybnost o návěsti, která byla návěstěna na návěstidle Se12, neměl. Kdyby ji měl, tak by zavolal výpravčímu; - poté, co se rozjel a vjel do výhybky č. 21b, spatřil proti němu jedo"
+        },
+        {
+          "surface": "návěstidla Se12",
+          "char_start": 17992,
+          "char_end": 18007,
+          "heading": "3.1.9 Jakékoli další informace relevantní pro účely popisu události a základních informací",
+          "page": 21,
+          "evidence": "íčkův Brod - Zápis se zaměstnancem: - při odjezdu vlaku Os 8747 ze SK č. 12 přes SK č. 6b do SK č. 1a došlo k projetí návěstidla Se12 posunovým dílem od vlaku Os 8754; - na vzniklou situaci byl upozorněn zvonkem rozřezu výhybky č. 20a/21b; - dále postup"
+        },
+        {
+          "surface": "Se12",
+          "char_start": 18003,
+          "char_end": 18007,
+          "heading": "3.1.9 Jakékoli další informace relevantní pro účely popisu události a základních informací",
+          "page": 21,
+          "evidence": "- Zápis se zaměstnancem: - při odjezdu vlaku Os 8747 ze SK č. 12 přes SK č. 6b do SK č. 1a došlo k projetí návěstidla Se12 posunovým dílem od vlaku Os 8754; - na vzniklou situaci byl upozorněn zvonkem rozřezu výhybky č. 20a/21b; - dále postup"
+        },
+        {
+          "surface": "Se 12",
+          "char_start": 19223,
+          "char_end": 19228,
+          "heading": "3.1.9 Jakékoli další informace relevantní pro účely popisu události a základních informací",
+          "page": 21,
+          "evidence": "standardním postupu, aby proti sobě šlo postavit vlakovou a posunovou cestu. Z jeho pohledu došlo k projetí návěstidla Se 12 posunovým dílem od vlaku Os 8754. - výpra včí žst. Havlíčkův Brod - Záznam o podaném vysvětlení DI: - profesi výpravčí"
+        },
+        {
+          "surface": "návěstidlo Se12",
+          "char_start": 22421,
+          "char_end": 22436,
+          "heading": "3.2.1 Sled skutečností, které vedly k mimořádné události",
+          "page": 23,
+          "evidence": "kterém svítila návěst 'Rychlost 40 km/h a volno'. V čase 15:03:24 h uvedl strojvedoucí posunový díl do pohybu, přestože návěstidlo Se12, které se nacházelo před čelem posunového dílu ve směru další očekávané posunové cesty, zakazovalo jízdu. V čas"
+        },
+        {
+          "surface": "Se12",
+          "char_start": 22432,
+          "char_end": 22436,
+          "heading": "3.2.1 Sled skutečností, které vedly k mimořádné události",
+          "page": 23,
+          "evidence": "ila návěst 'Rychlost 40 km/h a volno'. V čase 15:03:24 h uvedl strojvedoucí posunový díl do pohybu, přestože návěstidlo Se12, které se nacházelo před čelem posunového dílu ve směru další očekávané posunové cesty, zakazovalo jízdu. V čas"
+        },
+        {
+          "surface": "seřaďovacího návěstidla Se12",
+          "char_start": 22609,
+          "char_end": 22637,
+          "heading": "3.2.1 Sled skutečností, které vedly k mimořádné události",
+          "page": 23,
+          "evidence": "měru další očekávané posunové cesty, zakazovalo jízdu. V čase 15:03:37 h projel posunový díl kolem seřaďovacího návěstidla Se12 s návěstí 'Posun zakázán'. Během jeho další jízdy došlo v prostoru křižovatkové výhybky č. 21a k vjetí do"
+        },
+        {
+          "surface": "návěstidla Se12",
+          "char_start": 22622,
+          "char_end": 22637,
+          "heading": "3.2.1 Sled skutečností, které vedly k mimořádné události",
+          "page": 23,
+          "evidence": "ekávané posunové cesty, zakazovalo jízdu. V čase 15:03:37 h projel posunový díl kolem seřaďovacího návěstidla Se12 s návěstí 'Posun zakázán'. Během jeho další jízdy došlo v prostoru křižovatkové výhybky č. 21a k vjetí do"
+        },
+        {
+          "surface": "Se12",
+          "char_start": 22633,
+          "char_end": 22637,
+          "heading": "3.2.1 Sled skutečností, které vedly k mimořádné události",
+          "page": 23,
+          "evidence": "unové cesty, zakazovalo jízdu. V čase 15:03:37 h projel posunový díl kolem seřaďovacího návěstidla Se12 s návěstí 'Posun zakázán'. Během jeho další jízdy došlo v prostoru křižovatkové výhybky č. 21a k vjetí do"
+        },
+        {
+          "surface": "Se12",
+          "char_start": 22955,
+          "char_end": 22959,
+          "heading": "3.2.1 Sled skutečností, které vedly k mimořádné události",
+          "page": 23,
+          "evidence": "výměnové části výhybky č. 21b koly posunového dílu (rozřez). V průběhu nedovolené jízdy posunového dílu za návěstidlem Se12 došlo k obsazení kolejového úseku 21a/b. SZZ na tuto situaci reagovalo tím, že došlo k náhlé změně návěstního znaku na"
+        },
+        {
+          "surface": "návěstidla Se12",
+          "char_start": 29916,
+          "char_end": 29931,
+          "heading": "Skutečnosti předcházející vzniku MU:",
+          "page": 27,
+          "evidence": "ak upřednostnit (a zároveň nezpozdit posunem) jízdu vlaku Os 8747. <!-- formula-not-decoded --> SŽ, úprava DI O projetí návěstidla Se12 posunovým dílem se výpravčí žst. Havlíčkův Brod dozvěděl v době, kdy došlo k rozřezu výhybky č. 21b a na reléovém pultu"
+        },
+        {
+          "surface": "Se12",
+          "char_start": 29927,
+          "char_end": 29931,
+          "heading": "Skutečnosti předcházející vzniku MU:",
+          "page": 27,
+          "evidence": "tnit (a zároveň nezpozdit posunem) jízdu vlaku Os 8747. <!-- formula-not-decoded --> SŽ, úprava DI O projetí návěstidla Se12 posunovým dílem se výpravčí žst. Havlíčkův Brod dozvěděl v době, kdy došlo k rozřezu výhybky č. 21b a na reléovém pultu"
+        },
+        {
+          "surface": "Se12",
+          "char_start": 37254,
+          "char_end": 37258,
+          "heading": "Zjištění:",
+          "page": 31,
+          "evidence": "ného oslnění strojvedoucího posunového dílu v době, kdy stál s posunovým dílem na SK č. 2a před seřaďovacím návěstidlem Se12. V době vzniku MU se slunce nacházelo v nižší poloze a sluneční paprsky směřovaly z levé strany ke strojvedoucímu"
+        },
+        {
+          "surface": "návěstidla Se12",
+          "char_start": 37610,
+          "char_end": 37625,
+          "heading": "Zjištění:",
+          "page": 31,
+          "evidence": "šného' svícení bílého světla (návěsti 'Posun dovolen'), způsobeného dopadem slunečních paprsků na horní návěstní optiku návěstidla Se12 z boku. Přední kryt návěstní optiky (stínítko) a úhel pod kterým bylo návěstidlo Se12 slunečním svitem nasvíceno, 'fale"
+        },
+        {
+          "surface": "Se12",
+          "char_start": 37621,
+          "char_end": 37625,
+          "heading": "Zjištění:",
+          "page": 31,
+          "evidence": "ení bílého světla (návěsti 'Posun dovolen'), způsobeného dopadem slunečních paprsků na horní návěstní optiku návěstidla Se12 z boku. Přední kryt návěstní optiky (stínítko) a úhel pod kterým bylo návěstidlo Se12 slunečním svitem nasvíceno, 'fale"
+        },
+        {
+          "surface": "návěstidlo Se12",
+          "char_start": 37696,
+          "char_end": 37711,
+          "heading": "Zjištění:",
+          "page": 31,
+          "evidence": "paprsků na horní návěstní optiku návěstidla Se12 z boku. Přední kryt návěstní optiky (stínítko) a úhel pod kterým bylo návěstidlo Se12 slunečním svitem nasvíceno, 'falešný' svit návěsti 'Posun dovolen' nezpůsoboval. Zároveň je konstrukčně návěstní optika"
+        },
+        {
+          "surface": "Se12",
+          "char_start": 37707,
+          "char_end": 37711,
+          "heading": "Zjištění:",
+          "page": 31,
+          "evidence": "horní návěstní optiku návěstidla Se12 z boku. Přední kryt návěstní optiky (stínítko) a úhel pod kterým bylo návěstidlo Se12 slunečním svitem nasvíceno, 'falešný' svit návěsti 'Posun dovolen' nezpůsoboval. Zároveň je konstrukčně návěstní optika"
+        },
+        {
+          "surface": "návěstidlo Se12",
+          "char_start": 41734,
+          "char_end": 41749,
+          "heading": "◦ čl. 214 (3) vnitřního předpisu SŽ D1:",
+          "page": 28,
+          "evidence": "a do obvodu SSHB. Strojvedoucí aktivoval druhé stanoviště na HDV a, jak uvedl ve svém podaném vysvětlení, podíval se na návěstidlo Se12, na kterém uviděl mylně návěst 'Posun dovolen', a v čase 15:03:27 h se s posunovým dílem proti němu rozjel. V čase 15:0"
+        },
+        {
+          "surface": "Se12",
+          "char_start": 41745,
+          "char_end": 41749,
+          "heading": "◦ čl. 214 (3) vnitřního předpisu SŽ D1:",
+          "page": 28,
+          "evidence": "SSHB. Strojvedoucí aktivoval druhé stanoviště na HDV a, jak uvedl ve svém podaném vysvětlení, podíval se na návěstidlo Se12, na kterém uviděl mylně návěst 'Posun dovolen', a v čase 15:03:27 h se s posunovým dílem proti němu rozjel. V čase 15:0"
+        },
+        {
+          "surface": "seřaďovacího návěstidla Se12",
+          "char_start": 41892,
+          "char_end": 41920,
+          "heading": "◦ čl. 214 (3) vnitřního předpisu SŽ D1:",
+          "page": 28,
+          "evidence": "ě návěst 'Posun dovolen', a v čase 15:03:27 h se s posunovým dílem proti němu rozjel. V čase 15:03:34 h došlo k projetí seřaďovacího návěstidla Se12, které návěstilo návěst 'Posun zakázán'. Strojvedoucí posunového dílu bezprostředně po vjetí na rozhodnou výhybku č. 21"
+        },
+        {
+          "surface": "návěstidla Se12",
+          "char_start": 41905,
+          "char_end": 41920,
+          "heading": "◦ čl. 214 (3) vnitřního předpisu SŽ D1:",
+          "page": 28,
+          "evidence": "un dovolen', a v čase 15:03:27 h se s posunovým dílem proti němu rozjel. V čase 15:03:34 h došlo k projetí seřaďovacího návěstidla Se12, které návěstilo návěst 'Posun zakázán'. Strojvedoucí posunového dílu bezprostředně po vjetí na rozhodnou výhybku č. 21"
+        },
+        {
+          "surface": "Se12",
+          "char_start": 41916,
+          "char_end": 41920,
+          "heading": "◦ čl. 214 (3) vnitřního předpisu SŽ D1:",
+          "page": 28,
+          "evidence": ", a v čase 15:03:27 h se s posunovým dílem proti němu rozjel. V čase 15:03:34 h došlo k projetí seřaďovacího návěstidla Se12, které návěstilo návěst 'Posun zakázán'. Strojvedoucí posunového dílu bezprostředně po vjetí na rozhodnou výhybku č. 21"
+        },
+        {
+          "surface": "Se12",
+          "char_start": 42953,
+          "char_end": 42957,
+          "heading": "◦ čl. 214 (3) vnitřního předpisu SŽ D1:",
+          "page": 29,
+          "evidence": "rojvedoucího vyvolat pocit, že může posunovat až do SSHB, a proto nevěnoval dostatečnou pozornost návěsti na návěstidle Se12. To ho ovšem nezbavuje povinnosti jednat podle platných právních předpisů, vnitřních předpisů a technol"
+        },
+        {
+          "surface": "seřaďovacího návěstidla Se12",
+          "char_start": 45666,
+          "char_end": 45694,
+          "heading": "5.1 Shrnutí analýzy a závěry týkající se příčin události",
+          "page": 36,
+          "evidence": ".1 Shrnutí analýzy a závěry týkající se příčin události Bezprostřední příčina: - nerespektování návěsti 'Posun zakázán' seřaďovacího návěstidla Se12 železniční stanice Havlíčkův Brod strojvedoucím posunového dílu. Přispívající faktor: - nesdělení požadovaných info"
+        },
+        {
+          "surface": "návěstidla Se12",
+          "char_start": 45679,
+          "char_end": 45694,
+          "heading": "5.1 Shrnutí analýzy a závěry týkající se příčin události",
+          "page": 36,
+          "evidence": "alýzy a závěry týkající se příčin události Bezprostřední příčina: - nerespektování návěsti 'Posun zakázán' seřaďovacího návěstidla Se12 železniční stanice Havlíčkův Brod strojvedoucím posunového dílu. Přispívající faktor: - nesdělení požadovaných info"
+        },
+        {
+          "surface": "Se12",
+          "char_start": 45690,
+          "char_end": 45694,
+          "heading": "5.1 Shrnutí analýzy a závěry týkající se příčin události",
+          "page": 36,
+          "evidence": "ěry týkající se příčin události Bezprostřední příčina: - nerespektování návěsti 'Posun zakázán' seřaďovacího návěstidla Se12 železniční stanice Havlíčkův Brod strojvedoucím posunového dílu. Přispívající faktor: - nesdělení požadovaných info"
+        }
+      ]
+    },
+    {
+      "name": "cestové návěstidlo Sc6b",
+      "surfaces": [
+        "návěstidlu Sc6b",
+        "Sc6b",
+        "návěstidla Sc6b",
+        "návěstidle Sc6b",
+        "odjezdovému návěstidlu",
+        "cestové návěstidlo Sc6b"
+      ],
+      "category": "signal",
+      "relation": "site",
+      "relation_detail": "passed after aspect changed to danger",
+      "confidence": 1.0,
+      "mentions": [
+        {
+          "surface": "návěstidlu Sc6b",
+          "char_start": 15744,
+          "char_end": 15761,
+          "heading": "3.1.9 Jakékoli další informace relevantní pro účely popisu události a základních informací",
+          "page": 20,
+          "evidence": "24 vezl vlak Os 8747 ze žst. Havlíčkův Brod do žst. Žďár nad Sázavou; - za odjezdu ze žst. Havlíčkův Brod při jízdě k návěstidlu Sc6b, které bylo v poloze dovolující jízdu, náhle spatřil změnu návěstního znaku na návěst 'Stůj'; - ihned zavedl rychlo"
+        },
+        {
+          "surface": "Sc6b",
+          "char_start": 15757,
+          "char_end": 15761,
+          "heading": "3.1.9 Jakékoli další informace relevantní pro účely popisu události a základních informací",
+          "page": 20,
+          "evidence": "Os 8747 ze žst. Havlíčkův Brod do žst. Žďár nad Sázavou; - za odjezdu ze žst. Havlíčkův Brod při jízdě k návěstidlu Sc6b, které bylo v poloze dovolující jízdu, náhle spatřil změnu návěstního znaku na návěst 'Stůj'; - ihned zavedl rychlo"
+        },
+        {
+          "surface": "návěstidla Sc6b",
+          "char_start": 15939,
+          "char_end": 15954,
+          "heading": "3.1.9 Jakékoli další informace relevantní pro účely popisu události a základních informací",
+          "page": 20,
+          "evidence": "změnu návěstního znaku na návěst 'Stůj'; - ihned zavedl rychločinné brzdění, ale pro krátkou vzdálenost došlo k projetí návěstidla Sc6b; - po zastavení kontaktoval výpravčího, který mu sdělil, že došlo k rozřezu výhybky posunovým dílem a vzniku MU; - po p"
+        },
+        {
+          "surface": "Sc6b",
+          "char_start": 15950,
+          "char_end": 15954,
+          "heading": "3.1.9 Jakékoli další informace relevantní pro účely popisu události a základních informací",
+          "page": 20,
+          "evidence": "tního znaku na návěst 'Stůj'; - ihned zavedl rychločinné brzdění, ale pro krátkou vzdálenost došlo k projetí návěstidla Sc6b; - po zastavení kontaktoval výpravčího, který mu sdělil, že došlo k rozřezu výhybky posunovým dílem a vzniku MU; - po p"
+        },
+        {
+          "surface": "odjezdovému návěstidlu",
+          "char_start": 16923,
+          "char_end": 16945,
+          "heading": "3.1.9 Jakékoli další informace relevantní pro účely popisu události a základních informací",
+          "page": 20,
+          "evidence": "zdu, který převzal, a pomalu odjížděl po koleji směrem na Žďár nad Sázavou, což byla cílová stanice; - když se blížil k odjezdovému návěstidlu (pozn. DI: cestové návěstidlo Sc6b) ze stanice, které návěstilo volno (pozn. DI: rychlost 40 km/h a"
+        },
+        {
+          "surface": "cestové návěstidlo Sc6b",
+          "char_start": 16957,
+          "char_end": 16980,
+          "heading": "3.1.9 Jakékoli další informace relevantní pro účely popisu události a základních informací",
+          "page": 20,
+          "evidence": "děl po koleji směrem na Žďár nad Sázavou, což byla cílová stanice; - když se blížil k odjezdovému návěstidlu (pozn. DI: cestové návěstidlo Sc6b) ze stanice, které návěstilo volno (pozn. DI: rychlost 40 km/h a volno), tak se najednou návěst"
+        },
+        {
+          "surface": "Sc6b",
+          "char_start": 16976,
+          "char_end": 16980,
+          "heading": "3.1.9 Jakékoli další informace relevantní pro účely popisu události a základních informací",
+          "page": 20,
+          "evidence": "m na Žďár nad Sázavou, což byla cílová stanice; - když se blížil k odjezdovému návěstidlu (pozn. DI: cestové návěstidlo Sc6b) ze stanice, které návěstilo volno (pozn. DI: rychlost 40 km/h a volno), tak se najednou návěst"
+        },
+        {
+          "surface": "návěstidlu Sc6b",
+          "char_start": 22281,
+          "char_end": 22296,
+          "heading": "3.2.1 Sled skutečností, které vedly k mimořádné události",
+          "page": 23,
+          "evidence": "K č. 1 směrem do žst. Pohled. Vlak Os 8747 se rozjel v 15:03 h, projel kolem návěstidla Sc12 a pokračoval po SK č. 6b k návěstidlu Sc6b, na kterém svítila návěst 'Rychlost 40 km/h a volno'. V čase 15:03:24 h uvedl strojvedoucí posunový díl do pohybu, přes"
+        },
+        {
+          "surface": "Sc6b",
+          "char_start": 22292,
+          "char_end": 22296,
+          "heading": "3.2.1 Sled skutečností, které vedly k mimořádné události",
+          "page": 23,
+          "evidence": "em do žst. Pohled. Vlak Os 8747 se rozjel v 15:03 h, projel kolem návěstidla Sc12 a pokračoval po SK č. 6b k návěstidlu Sc6b, na kterém svítila návěst 'Rychlost 40 km/h a volno'. V čase 15:03:24 h uvedl strojvedoucí posunový díl do pohybu, přes"
+        },
+        {
+          "surface": "návěstidle Sc6b",
+          "char_start": 23079,
+          "char_end": 23094,
+          "heading": "3.2.1 Sled skutečností, které vedly k mimořádné události",
+          "page": 23,
+          "evidence": "došlo k obsazení kolejového úseku 21a/b. SZZ na tuto situaci reagovalo tím, že došlo k náhlé změně návěstního znaku na návěstidle Sc6b na návěst 'Stůj' a to v době, kdy se k tomuto návěstidlu blížil vlak Os 8747. Strojvedoucí vlaku Os 8747"
+        },
+        {
+          "surface": "Sc6b",
+          "char_start": 23090,
+          "char_end": 23094,
+          "heading": "3.2.1 Sled skutečností, které vedly k mimořádné události",
+          "page": 23,
+          "evidence": "sazení kolejového úseku 21a/b. SZZ na tuto situaci reagovalo tím, že došlo k náhlé změně návěstního znaku na návěstidle Sc6b na návěst 'Stůj' a to v době, kdy se k tomuto návěstidlu blížil vlak Os 8747. Strojvedoucí vlaku Os 8747"
+        },
+        {
+          "surface": "návěstidle Sc6b",
+          "char_start": 30243,
+          "char_end": 30258,
+          "heading": "Skutečnosti předcházející vzniku MU:",
+          "page": 27,
+          "evidence": "ého úseku 21a/b v postavené vlakové cestě pro vlak Os 8747 nedovoleně jedoucím posunovým dílem k náhlé změně návěsti na návěstidle Sc6b. Než mohl výpravčí žst. Havlíčkův Brod jakkoliv reagovat na hrozící nebezpečí, tak strojvedoucí v té době j"
+        },
+        {
+          "surface": "Sc6b",
+          "char_start": 30254,
+          "char_end": 30258,
+          "heading": "Skutečnosti předcházející vzniku MU:",
+          "page": 27,
+          "evidence": "1a/b v postavené vlakové cestě pro vlak Os 8747 nedovoleně jedoucím posunovým dílem k náhlé změně návěsti na návěstidle Sc6b. Než mohl výpravčí žst. Havlíčkův Brod jakkoliv reagovat na hrozící nebezpečí, tak strojvedoucí v té době j"
+        },
+        {
+          "surface": "návěstidlu Sc6b",
+          "char_start": 42377,
+          "char_end": 42392,
+          "heading": "◦ čl. 214 (3) vnitřního předpisu SŽ D1:",
+          "page": 28,
+          "evidence": "vil v km 223,382. Správnou reakci měl i strojvedoucí protijedoucího vlaku Os 8747, kterému se při jízdě k návěstidlu Sc6b změnila automatickou činností SZZ návěst na tomto návěstidle na 'Stůj' a který v reakci na to správně vlak ihned zastav"
+        },
+        {
+          "surface": "Sc6b",
+          "char_start": 42388,
+          "char_end": 42392,
+          "heading": "◦ čl. 214 (3) vnitřního předpisu SŽ D1:",
+          "page": 28,
+          "evidence": "223,382. Správnou reakci měl i strojvedoucí protijedoucího vlaku Os 8747, kterému se při jízdě k návěstidlu Sc6b změnila automatickou činností SZZ návěst na tomto návěstidle na 'Stůj' a který v reakci na to správně vlak ihned zastav"
+        }
+      ]
+    },
+    {
+      "name": "návěstidlo Sc12",
+      "surfaces": [
+        "návěstidla Sc12",
+        "Sc12"
+      ],
+      "category": "signal",
+      "relation": "site",
+      "relation_detail": "passed by Os 8747 on departure",
+      "confidence": 0.95,
+      "mentions": [
+        {
+          "surface": "návěstidla Sc12",
+          "char_start": 22077,
+          "char_end": 22092,
+          "heading": "3.2.1 Sled skutečností, které vedly k mimořádné události",
+          "page": 23,
+          "evidence": "rostřednictvím SZZ k přípravě, postavení a zabezpečení odjezdové vlakové cesty pro vlak Os 8747, a to ze SK č. 12 kolem návěstidla Sc12 na SK č. 6c, SK č. 6b, dále přes výhybku č. 20ab na SK č. 1a až na TK č. 1 směrem do žst. Pohled. Vlak Os 8747 se rozje"
+        },
+        {
+          "surface": "Sc12",
+          "char_start": 22088,
+          "char_end": 22092,
+          "heading": "3.2.1 Sled skutečností, které vedly k mimořádné události",
+          "page": 23,
+          "evidence": "vím SZZ k přípravě, postavení a zabezpečení odjezdové vlakové cesty pro vlak Os 8747, a to ze SK č. 12 kolem návěstidla Sc12 na SK č. 6c, SK č. 6b, dále přes výhybku č. 20ab na SK č. 1a až na TK č. 1 směrem do žst. Pohled. Vlak Os 8747 se rozje"
+        },
+        {
+          "surface": "návěstidla Sc12",
+          "char_start": 22238,
+          "char_end": 22253,
+          "heading": "3.2.1 Sled skutečností, které vedly k mimořádné události",
+          "page": 23,
+          "evidence": "le přes výhybku č. 20ab na SK č. 1a až na TK č. 1 směrem do žst. Pohled. Vlak Os 8747 se rozjel v 15:03 h, projel kolem návěstidla Sc12 a pokračoval po SK č. 6b k návěstidlu Sc6b, na kterém svítila návěst 'Rychlost 40 km/h a volno'. V čase 15:03:24 h uved"
+        },
+        {
+          "surface": "Sc12",
+          "char_start": 22249,
+          "char_end": 22253,
+          "heading": "3.2.1 Sled skutečností, které vedly k mimořádné události",
+          "page": 23,
+          "evidence": "ybku č. 20ab na SK č. 1a až na TK č. 1 směrem do žst. Pohled. Vlak Os 8747 se rozjel v 15:03 h, projel kolem návěstidla Sc12 a pokračoval po SK č. 6b k návěstidlu Sc6b, na kterém svítila návěst 'Rychlost 40 km/h a volno'. V čase 15:03:24 h uved"
+        }
+      ]
+    },
+    {
+      "name": "návěstidlo Sc4",
+      "surfaces": [
+        "návěstidle Sc4",
+        "návěstidle Sc4 a Sc4b",
+        "Sc4"
+      ],
+      "category": "signal",
+      "relation": "site",
+      "relation_detail": "passed during shunting movement",
+      "confidence": 0.9,
+      "mentions": [
+        {
+          "surface": "návěstidle Sc4",
+          "char_start": 21680,
+          "char_end": 21696,
+          "heading": "3.2.1 Sled skutečností, které vedly k mimořádné události",
+          "page": 22,
+          "evidence": "lavního výpravčího dostal strojvedoucí posunového dílu rozsvícením povolujícího návěstního znaku na návěstidle Sc4 prostřednictvím SZZ reléového typu. V čase 15:00:37 h se posunový díl dal do pohybu přes SK č. 4b na SK č. 2a, kde v ča"
+        },
+        {
+          "surface": "Sc4",
+          "char_start": 21693,
+          "char_end": 21696,
+          "heading": "3.2.1 Sled skutečností, které vedly k mimořádné události",
+          "page": 22,
+          "evidence": "ravčího dostal strojvedoucí posunového dílu rozsvícením povolujícího návěstního znaku na návěstidle Sc4 prostřednictvím SZZ reléového typu. V čase 15:00:37 h se posunový díl dal do pohybu přes SK č. 4b na SK č. 2a, kde v ča"
+        },
+        {
+          "surface": "návěstidle Sc4",
+          "char_start": 27536,
+          "char_end": 27552,
+          "heading": "Skutečnosti předcházející vzniku MU:",
+          "page": 26,
+          "evidence": "dný souhlas k posunu (pozn. DI: souhlas k zahájení posunu udělil výpravčí návěstí dovolující posun na nepřenosném návěstidle Sc4 a Sc4b) udělil výpravčí 45 s před pravidelným odjezdem vlaku Os 8747, tak upřednostnil posun vůči jízdě v"
+        },
+        {
+          "surface": "návěstidle Sc4 a Sc4b",
+          "char_start": 27536,
+          "char_end": 27563,
+          "heading": "Skutečnosti předcházející vzniku MU:",
+          "page": 26,
+          "evidence": "dný souhlas k posunu (pozn. DI: souhlas k zahájení posunu udělil výpravčí návěstí dovolující posun na nepřenosném návěstidle Sc4 a Sc4b) udělil výpravčí 45 s před pravidelným odjezdem vlaku Os 8747, tak upřednostnil posun vůči jízdě vlaku a odje"
+        },
+        {
+          "surface": "Sc4",
+          "char_start": 27549,
+          "char_end": 27552,
+          "heading": "Skutečnosti předcházející vzniku MU:",
+          "page": 26,
+          "evidence": "posunu (pozn. DI: souhlas k zahájení posunu udělil výpravčí návěstí dovolující posun na nepřenosném návěstidle Sc4 a Sc4b) udělil výpravčí 45 s před pravidelným odjezdem vlaku Os 8747, tak upřednostnil posun vůči jízdě v"
+        },
+        {
+          "surface": "Sc4",
+          "char_start": 41097,
+          "char_end": 41100,
+          "heading": "◦ čl. 214 (3) vnitřního předpisu SŽ D1:",
+          "page": 28,
+          "evidence": "s SK č. 4b na SK č. 2a. Strojvedoucí uvedl posunový díl na SK č. 4 do pohybu v čase 15:00:37 h, projel kolem návěstidel Sc4 a Sc4b, která návěstila návěst 'Posun dovolen', a zastavil na SK č. 2a v čase 15:02:17 h v km 223,264. Při této posunov"
+        }
+      ]
+    },
+    {
+      "name": "návěstidlo Sc4b",
+      "surfaces": [
+        "návěstidle Sc4 a Sc4b",
+        "Sc4b"
+      ],
+      "category": "signal",
+      "relation": "site",
+      "relation_detail": "passed during shunting movement",
+      "confidence": 0.9,
+      "mentions": [
+        {
+          "surface": "návěstidle Sc4 a Sc4b",
+          "char_start": 27536,
+          "char_end": 27563,
+          "heading": "Skutečnosti předcházející vzniku MU:",
+          "page": 26,
+          "evidence": "dný souhlas k posunu (pozn. DI: souhlas k zahájení posunu udělil výpravčí návěstí dovolující posun na nepřenosném návěstidle Sc4 a Sc4b) udělil výpravčí 45 s před pravidelným odjezdem vlaku Os 8747, tak upřednostnil posun vůči jízdě vlaku a odje"
+        },
+        {
+          "surface": "Sc4b",
+          "char_start": 27559,
+          "char_end": 27563,
+          "heading": "Skutečnosti předcházející vzniku MU:",
+          "page": 26,
+          "evidence": "ozn. DI: souhlas k zahájení posunu udělil výpravčí návěstí dovolující posun na nepřenosném návěstidle Sc4 a Sc4b) udělil výpravčí 45 s před pravidelným odjezdem vlaku Os 8747, tak upřednostnil posun vůči jízdě vlaku a odje"
+        },
+        {
+          "surface": "Sc4b",
+          "char_start": 41103,
+          "char_end": 41107,
+          "heading": "◦ čl. 214 (3) vnitřního předpisu SŽ D1:",
+          "page": 28,
+          "evidence": ". 4b na SK č. 2a. Strojvedoucí uvedl posunový díl na SK č. 4 do pohybu v čase 15:00:37 h, projel kolem návěstidel Sc4 a Sc4b, která návěstila návěst 'Posun dovolen', a zastavil na SK č. 2a v čase 15:02:17 h v km 223,264. Při této posunové cestě"
+        }
+      ]
+    },
+    {
+      "name": "návěstidlo Sc2",
+      "surfaces": [
+        "návěstidle Sc2"
+      ],
+      "category": "signal",
+      "relation": "site",
+      "relation_detail": "mentioned in shunting authorization",
+      "confidence": 0.85,
+      "mentions": [
+        {
+          "surface": "návěstidle Sc2",
+          "char_start": 11051,
+          "char_end": 11065,
+          "heading": "3.1.9 Jakékoli další informace relevantní pro účely popisu události a základních informací",
+          "page": 18,
+          "evidence": "depa; - ve svolení výpravčího zaznělo: 'ze SK č. 2 do 2a a do obvodu depa'; - po rozsvícení návěsti 'Posun dovolen' na návěstidle Sc2 uvedl posunový díl do pohybu směr SK č. 2a; - po zastavení na koleji č. 2a změnil stanoviště v motorovém voze; - po pří"
+        }
+      ]
+    },
+    {
+      "name": "výhybka č. 21b",
+      "surfaces": [
+        "výhybce č. 21b",
+        "výhybky č. 21b"
+      ],
+      "category": "switch",
+      "relation": "site",
+      "relation_detail": "trailed by shunting movement",
+      "confidence": 1.0,
+      "mentions": [
+        {
+          "surface": "výhybce č. 21b",
+          "char_start": 2139,
+          "char_end": 2153,
+          "heading": "Stav zabezpečovacího zařízení:",
+          "page": 13,
+          "evidence": "lhůta v pořádku (přeměřeno v roce 2023); - provedena kontrola Elektromotorického přestavníku (název dle výrobce AŽD) na výhybce č. 21b po násilném přestavení posunovým dílem - poškození neshledáno; - zjištěna nevyhovující západková zkouška na d"
+        },
+        {
+          "surface": "výhybky č. 21b",
+          "char_start": 15103,
+          "char_end": 15117,
+          "heading": "3.1.9 Jakékoli další informace relevantní pro účely popisu události a základních informací",
+          "page": 19,
+          "evidence": "která byla návěstěna na návěstidle Se12, neměl. Kdyby ji měl, tak by zavolal výpravčímu; - poté, co se rozjel a vjel do výhybky č. 21b, spatřil proti němu jedoucí vlak a ihned soupravu zastavil; - po zastavení soupravy slyšel z radiostanice, jak strojved"
+        },
+        {
+          "surface": "výhybky č. 21b",
+          "char_start": 22851,
+          "char_end": 22865,
+          "heading": "3.2.1 Sled skutečností, které vedly k mimořádné události",
+          "page": 23,
+          "evidence": ". 21a k vjetí do postavené vlakové cesty pro vlak Os 8747 a k násilnému přestavení výměnové části výhybky č. 21b koly posunového dílu (rozřez). V průběhu nedovolené jízdy posunového dílu za návěstidlem Se12 došlo k obsazení kolejové"
+        },
+        {
+          "surface": "výhybky č. 21b",
+          "char_start": 30017,
+          "char_end": 30031,
+          "heading": "Skutečnosti předcházející vzniku MU:",
+          "page": 27,
+          "evidence": "prava DI O projetí návěstidla Se12 posunovým dílem se výpravčí žst. Havlíčkův Brod dozvěděl v době, kdy došlo k rozřezu výhybky č. 21b a na reléovém pultu se rozezněl zvonek rozřezu. Ještě před tím došlo kvůli obsazení kolejového úseku 21a/b v postavené"
+        }
+      ]
+    },
+    {
+      "name": "křižovatková výhybka č. 21a",
+      "surfaces": [
+        "křižovatkové výhybky č. 21a",
+        "výhybku č. 21a"
+      ],
+      "category": "switch",
+      "relation": "site",
+      "relation_detail": "fouled by shunting movement",
+      "confidence": 1.0,
+      "mentions": [
+        {
+          "surface": "křižovatkové výhybky č. 21a",
+          "char_start": 22705,
+          "char_end": 22738,
+          "heading": "3.2.1 Sled skutečností, které vedly k mimořádné události",
+          "page": 23,
+          "evidence": "osunový díl kolem seřaďovacího návěstidla Se12 s návěstí 'Posun zakázán'. Během jeho další jízdy došlo v prostoru křižovatkové výhybky č. 21a k vjetí do postavené vlakové cesty pro vlak Os 8747 a k násilnému přestavení výměnové části výhybky"
+        },
+        {
+          "surface": "výhybku č. 21a",
+          "char_start": 42027,
+          "char_end": 42041,
+          "heading": "◦ čl. 214 (3) vnitřního předpisu SŽ D1:",
+          "page": 28,
+          "evidence": "věstidla Se12, které návěstilo návěst 'Posun zakázán'. Strojvedoucí posunového dílu bezprostředně po vjetí na rozhodnou výhybku č. 21a zpozoroval proti němu vlak Os 8747, směřující na stejnou kolej. Na toto zjištění strojvedoucí reagoval včas a správně m"
+        }
+      ]
+    },
+    {
+      "name": "výhybka č. 20ab",
+      "surfaces": [
+        "výhybku č. 20ab",
+        "výhybky č. 20a/21b"
+      ],
+      "category": "switch",
+      "relation": "site",
+      "relation_detail": "switch in train route of Os 8747",
+      "confidence": 0.9,
+      "mentions": [
+        {
+          "surface": "výhybky č. 20a/21b",
+          "char_start": 18094,
+          "char_end": 18112,
+          "heading": "3.1.9 Jakékoli další informace relevantní pro účely popisu události a základních informací",
+          "page": 21,
+          "evidence": "a došlo k projetí návěstidla Se12 posunovým dílem od vlaku Os 8754; - na vzniklou situaci byl upozorněn zvonkem rozřezu výhybky č. 20a/21b; - dále postupoval dle ohlašovacího rozvrhu. - výpravčí žst. Havlíčkův Brod - Úřední záznam o podaném vysvětlení PČR:"
+        },
+        {
+          "surface": "výhybku č. 20ab",
+          "char_start": 22126,
+          "char_end": 22141,
+          "heading": "3.2.1 Sled skutečností, které vedly k mimořádné události",
+          "page": 23,
+          "evidence": "ečení odjezdové vlakové cesty pro vlak Os 8747, a to ze SK č. 12 kolem návěstidla Sc12 na SK č. 6c, SK č. 6b, dále přes výhybku č. 20ab na SK č. 1a až na TK č. 1 směrem do žst. Pohled. Vlak Os 8747 se rozjel v 15:03 h, projel kolem návěstidla Sc12 a pokra"
+        }
+      ]
+    },
+    {
+      "name": "staniční kolej č. 2a",
+      "surfaces": [
+        "staniční kolej č. 2a",
+        "SK č. 2a",
+        "kolej č. 2a",
+        "koleji č. 2a",
+        "kolej číslo 2a",
+        "2a"
+      ],
+      "category": "track",
+      "relation": "site",
+      "relation_detail": "track where shunting movement took place and SPAD occurred",
+      "confidence": 1.0,
+      "mentions": [
+        {
+          "surface": "staniční kolej č. 2a",
+          "char_start": 265,
+          "char_end": 285,
+          "heading": "1 SHRNUTÍ",
+          "page": 3,
+          "evidence": "é vlakové cesty vlaku Os 8747. Dráha, místo: dráha železniční, kategorie celostátní, železniční stanice Havlíčkův Brod, staniční kolej č. 2a, návěstidlo Se12, km 223,292. Zúčastněni: Správa železnic, státní organizace (provozovatel dráhy); České dráhy, a. s. ("
+        },
+        {
+          "surface": "kolej č. 2a",
+          "char_start": 274,
+          "char_end": 285,
+          "heading": "1 SHRNUTÍ",
+          "page": 3,
+          "evidence": "cesty vlaku Os 8747. Dráha, místo: dráha železniční, kategorie celostátní, železniční stanice Havlíčkův Brod, staniční kolej č. 2a, návěstidlo Se12, km 223,292. Zúčastněni: Správa železnic, státní organizace (provozovatel dráhy); České dráhy, a. s. ("
+        },
+        {
+          "surface": "2a",
+          "char_start": 283,
+          "char_end": 285,
+          "heading": "1 SHRNUTÍ",
+          "page": 3,
+          "evidence": "aku Os 8747. Dráha, místo: dráha železniční, kategorie celostátní, železniční stanice Havlíčkův Brod, staniční kolej č. 2a, návěstidlo Se12, km 223,292. Zúčastněni: Správa železnic, státní organizace (provozovatel dráhy); České dráhy, a. s. ("
+        },
+        {
+          "surface": "SK č. 2a",
+          "char_start": 818,
+          "char_end": 826,
+          "heading": "3.1.2 Datum, přesný čas a místo události",
+          "page": 10,
+          "evidence": "a místo události Datum: 16. 2. 2024. Čas: 15:03 h. Místo: dráha železniční, kategorie celostátní, žst. Havlíčkův Brod, SK č. 2a, seřaďovací návěstidlo Se12, km 223,292. GPS souřadnice: 49.5939122N, 15.5963622E. ## 3.1.3 Popis místa události Žst."
+        },
+        {
+          "surface": "2a",
+          "char_start": 824,
+          "char_end": 826,
+          "heading": "3.1.2 Datum, přesný čas a místo události",
+          "page": 10,
+          "evidence": "to události Datum: 16. 2. 2024. Čas: 15:03 h. Místo: dráha železniční, kategorie celostátní, žst. Havlíčkův Brod, SK č. 2a, seřaďovací návěstidlo Se12, km 223,292. GPS souřadnice: 49.5939122N, 15.5963622E. ## 3.1.3 Popis místa události Žst."
+        },
+        {
+          "surface": "SK č. 2a",
+          "char_start": 8897,
+          "char_end": 8905,
+          "heading": "3.1.8 Popis příslušných částí infrastruktury a zabezpečovacího systému",
+          "page": 16,
+          "evidence": "Popis příslušných částí infrastruktury a zabezpečovacího systému Místo MU ve směru jízdy vlaku Os 8747 se nacházelo na SK č. 2a v km 223,292 v žst. Havlíčkův Brod. Trať je před místem MU vedena v pravém oblouku v mírném zářezu na náspu nad okolním"
+        },
+        {
+          "surface": "2a",
+          "char_start": 8903,
+          "char_end": 8905,
+          "heading": "3.1.8 Popis příslušných částí infrastruktury a zabezpečovacího systému",
+          "page": 16,
+          "evidence": "příslušných částí infrastruktury a zabezpečovacího systému Místo MU ve směru jízdy vlaku Os 8747 se nacházelo na SK č. 2a v km 223,292 v žst. Havlíčkův Brod. Trať je před místem MU vedena v pravém oblouku v mírném zářezu na náspu nad okolním"
+        },
+        {
+          "surface": "2a",
+          "char_start": 10986,
+          "char_end": 10988,
+          "heading": "3.1.9 Jakékoli další informace relevantní pro účely popisu události a základních informací",
+          "page": 18,
+          "evidence": "- na simplexním kanále č. 12 s výpravčím sjednal posun z 2. SK do depa; - ve svolení výpravčího zaznělo: 'ze SK č. 2 do 2a a do obvodu depa'; - po rozsvícení návěsti 'Posun dovolen' na návěstidle Sc2 uvedl posunový díl do pohybu směr SK č. 2a"
+        },
+        {
+          "surface": "SK č. 2a",
+          "char_start": 11100,
+          "char_end": 11108,
+          "heading": "3.1.9 Jakékoli další informace relevantní pro účely popisu události a základních informací",
+          "page": 18,
+          "evidence": "2 do 2a a do obvodu depa'; - po rozsvícení návěsti 'Posun dovolen' na návěstidle Sc2 uvedl posunový díl do pohybu směr SK č. 2a; - po zastavení na koleji č. 2a změnil stanoviště v motorovém voze; - po příchodu na opačné stanoviště jej aktivoval; -"
+        },
+        {
+          "surface": "2a",
+          "char_start": 11106,
+          "char_end": 11108,
+          "heading": "3.1.9 Jakékoli další informace relevantní pro účely popisu události a základních informací",
+          "page": 18,
+          "evidence": "2a a do obvodu depa'; - po rozsvícení návěsti 'Posun dovolen' na návěstidle Sc2 uvedl posunový díl do pohybu směr SK č. 2a; - po zastavení na koleji č. 2a změnil stanoviště v motorovém voze; - po příchodu na opačné stanoviště jej aktivoval; -"
+        },
+        {
+          "surface": "koleji č. 2a",
+          "char_start": 11128,
+          "char_end": 11140,
+          "heading": "3.1.9 Jakékoli další informace relevantní pro účely popisu události a základních informací",
+          "page": 18,
+          "evidence": "- po rozsvícení návěsti 'Posun dovolen' na návěstidle Sc2 uvedl posunový díl do pohybu směr SK č. 2a; - po zastavení na koleji č. 2a změnil stanoviště v motorovém voze; - po příchodu na opačné stanoviště jej aktivoval; - pohledem na návěstidlo Se12 zko"
+        },
+        {
+          "surface": "2a",
+          "char_start": 11138,
+          "char_end": 11140,
+          "heading": "3.1.9 Jakékoli další informace relevantní pro účely popisu události a základních informací",
+          "page": 18,
+          "evidence": "ícení návěsti 'Posun dovolen' na návěstidle Sc2 uvedl posunový díl do pohybu směr SK č. 2a; - po zastavení na koleji č. 2a změnil stanoviště v motorovém voze; - po příchodu na opačné stanoviště jej aktivoval; - pohledem na návěstidlo Se12 zko"
+        },
+        {
+          "surface": "koleji č. 2a",
+          "char_start": 14213,
+          "char_end": 14225,
+          "heading": "3.1.9 Jakékoli další informace relevantní pro účely popisu události a základních informací",
+          "page": 19,
+          "evidence": "známa. Věděl, kde byl začátek i konec posunové cesty, a na další si již nevzpomíná; - poté, co zastavil se soupravou na koleji č. 2a, již nekomunikoval s výpravčím. Zajistil soupravu a přešel na druhé stanoviště, kde si nachystal so"
+        },
+        {
+          "surface": "2a",
+          "char_start": 14223,
+          "char_end": 14225,
+          "heading": "3.1.9 Jakékoli další informace relevantní pro účely popisu události a základních informací",
+          "page": 19,
+          "evidence": "ěl, kde byl začátek i konec posunové cesty, a na další si již nevzpomíná; - poté, co zastavil se soupravou na koleji č. 2a, již nekomunikoval s výpravčím. Zajistil soupravu a přešel na druhé stanoviště, kde si nachystal so"
+        },
+        {
+          "surface": "SK č. 2a",
+          "char_start": 18541,
+          "char_end": 18549,
+          "heading": "3.1.9 Jakékoli další informace relevantní pro účely popisu události a základních informací",
+          "page": 21,
+          "evidence": "tal strojvedoucí informaci, po kterých kolejích pojede a kde ukončí posun; - posun byl naplánovaný tak, že ho ukončí na SK č. 2a a poté zpět ve směru do depa; - v tento moment byla provedena také příprava vlakové cesty pro osobní vlak Os 8747 ze SK"
+        },
+        {
+          "surface": "2a",
+          "char_start": 18547,
+          "char_end": 18549,
+          "heading": "3.1.9 Jakékoli další informace relevantní pro účely popisu události a základních informací",
+          "page": 21,
+          "evidence": "rojvedoucí informaci, po kterých kolejích pojede a kde ukončí posun; - posun byl naplánovaný tak, že ho ukončí na SK č. 2a a poté zpět ve směru do depa; - v tento moment byla provedena také příprava vlakové cesty pro osobní vlak Os 8747 ze SK"
+        },
+        {
+          "surface": "SK č. 2a",
+          "char_start": 20041,
+          "char_end": 20049,
+          "heading": "3.1.9 Jakékoli další informace relevantní pro účely popisu události a základních informací",
+          "page": 22,
+          "evidence": "dním postupem proběhlo svolení a následný souhlas k posunu; - po sjednaní posunu postavil posunovou cestu ze SK č. 4 do SK č. 2a; - na otázku, zda sdělil strojvedoucímu informaci, kde a kdy má být posun ukončen, sdělil, že ano,"
+        },
+        {
+          "surface": "2a",
+          "char_start": 20047,
+          "char_end": 20049,
+          "heading": "3.1.9 Jakékoli další informace relevantní pro účely popisu události a základních informací",
+          "page": 22,
+          "evidence": "ostupem proběhlo svolení a následný souhlas k posunu; - po sjednaní posunu postavil posunovou cestu ze SK č. 4 do SK č. 2a; - na otázku, zda sdělil strojvedoucímu informaci, kde a kdy má být posun ukončen, sdělil, že ano,"
+        },
+        {
+          "surface": "SK č. 2a",
+          "char_start": 20173,
+          "char_end": 20181,
+          "heading": "3.1.9 Jakékoli další informace relevantní pro účely popisu události a základních informací",
+          "page": 22,
+          "evidence": "na otázku, zda sdělil strojvedoucímu informaci, kde a kdy má být posun ukončen, sdělil, že ano, na SK č. 2a; - jízdu posunového dílu na reléovém panelu moc dále nesledoval, protože se věnoval dalším činnostem; - plány s posunem"
+        },
+        {
+          "surface": "2a",
+          "char_start": 20179,
+          "char_end": 20181,
+          "heading": "3.1.9 Jakékoli další informace relevantní pro účely popisu události a základních informací",
+          "page": 22,
+          "evidence": "ázku, zda sdělil strojvedoucímu informaci, kde a kdy má být posun ukončen, sdělil, že ano, na SK č. 2a; - jízdu posunového dílu na reléovém panelu moc dále nesledoval, protože se věnoval dalším činnostem; - plány s posunem"
+        },
+        {
+          "surface": "SK č. 2a",
+          "char_start": 20375,
+          "char_end": 20383,
+          "heading": "3.1.9 Jakékoli další informace relevantní pro účely popisu události a základních informací",
+          "page": 22,
+          "evidence": "se věnoval dalším činnostem; - plány s posunem vůči jízdě vlaku Os 8747 měl takové, že posun vyčká na odjezd Os 8747 na SK č. 2a, a poté požadovaný posun dokončí dle dopravní situace; - příprava vlakové cesty pro vlak Os 8747, jeho následný pobyt a"
+        },
+        {
+          "surface": "2a",
+          "char_start": 20381,
+          "char_end": 20383,
+          "heading": "3.1.9 Jakékoli další informace relevantní pro účely popisu události a základních informací",
+          "page": 22,
+          "evidence": "oval dalším činnostem; - plány s posunem vůči jízdě vlaku Os 8747 měl takové, že posun vyčká na odjezd Os 8747 na SK č. 2a, a poté požadovaný posun dokončí dle dopravní situace; - příprava vlakové cesty pro vlak Os 8747, jeho následný pobyt a"
+        },
+        {
+          "surface": "SK č. 2a",
+          "char_start": 20754,
+          "char_end": 20762,
+          "heading": "3.1.9 Jakékoli další informace relevantní pro účely popisu události a základních informací",
+          "page": 22,
+          "evidence": "inností pro výpravu vlaku; - než postavil vlakovou cestu pro vlak Os 8747, tak vizuálně viděl, že posunový díl stojí na SK č. 2a, jinak by nemohl provést přípravu a postavení vlakové cesty; - to, zda mu strojvedoucí posunového dílu oznámil ukončení"
+        },
+        {
+          "surface": "2a",
+          "char_start": 20760,
+          "char_end": 20762,
+          "heading": "3.1.9 Jakékoli další informace relevantní pro účely popisu události a základních informací",
+          "page": 22,
+          "evidence": "í pro výpravu vlaku; - než postavil vlakovou cestu pro vlak Os 8747, tak vizuálně viděl, že posunový díl stojí na SK č. 2a, jinak by nemohl provést přípravu a postavení vlakové cesty; - to, zda mu strojvedoucí posunového dílu oznámil ukončení"
+        },
+        {
+          "surface": "SK č. 2a",
+          "char_start": 20893,
+          "char_end": 20901,
+          "heading": "3.1.9 Jakékoli další informace relevantní pro účely popisu události a základních informací",
+          "page": 22,
+          "evidence": "nemohl provést přípravu a postavení vlakové cesty; - to, zda mu strojvedoucí posunového dílu oznámil ukončení posunu na SK č. 2a, si již nepamatuje; - když slyšel zvonek rozřezu, tak prakticky v ten moment zavolal strojvedoucímu vlaku Os 8747, že p"
+        },
+        {
+          "surface": "2a",
+          "char_start": 20899,
+          "char_end": 20901,
+          "heading": "3.1.9 Jakékoli další informace relevantní pro účely popisu události a základních informací",
+          "page": 22,
+          "evidence": "provést přípravu a postavení vlakové cesty; - to, zda mu strojvedoucí posunového dílu oznámil ukončení posunu na SK č. 2a, si již nepamatuje; - když slyšel zvonek rozřezu, tak prakticky v ten moment zavolal strojvedoucímu vlaku Os 8747, že p"
+        },
+        {
+          "surface": "kolej č. 2a",
+          "char_start": 21500,
+          "char_end": 21511,
+          "heading": "3.2.1 Sled skutečností, které vedly k mimořádné události",
+          "page": 22,
+          "evidence": "edoucí vlaku s výpravčím pravidelný posun soupravy do SSHB. Posunová cesta byla sjednána ze SK č. 4 přes kolej č. 4b na kolej č. 2a a do SSHB. Souhlas k posunu od hlavního výpravčího dostal strojvedoucí posunového dílu rozsví"
+        },
+        {
+          "surface": "2a",
+          "char_start": 21509,
+          "char_end": 21511,
+          "heading": "3.2.1 Sled skutečností, které vedly k mimořádné události",
+          "page": 22,
+          "evidence": "aku s výpravčím pravidelný posun soupravy do SSHB. Posunová cesta byla sjednána ze SK č. 4 přes kolej č. 4b na kolej č. 2a a do SSHB. Souhlas k posunu od hlavního výpravčího dostal strojvedoucí posunového dílu rozsví"
+        },
+        {
+          "surface": "SK č. 2a",
+          "char_start": 21798,
+          "char_end": 21806,
+          "heading": "3.2.1 Sled skutečností, které vedly k mimořádné události",
+          "page": 23,
+          "evidence": "návěstidle Sc4 prostřednictvím SZZ reléového typu. V čase 15:00:37 h se posunový díl dal do pohybu přes SK č. 4b na SK č. 2a, kde v čase 15:02:17 h zastavil. Po zastavení zabrzdil strojvedoucí posunového dílu soupravu a přešel na druhé stanoviš"
+        },
+        {
+          "surface": "2a",
+          "char_start": 21804,
+          "char_end": 21806,
+          "heading": "3.2.1 Sled skutečností, které vedly k mimořádné události",
+          "page": 23,
+          "evidence": "stidle Sc4 prostřednictvím SZZ reléového typu. V čase 15:00:37 h se posunový díl dal do pohybu přes SK č. 4b na SK č. 2a, kde v čase 15:02:17 h zastavil. Po zastavení zabrzdil strojvedoucí posunového dílu soupravu a přešel na druhé stanoviš"
+        },
+        {
+          "surface": "kolej číslo 2a",
+          "char_start": 31519,
+          "char_end": 31533,
+          "heading": "Zjištění:",
+          "page": 27,
+          "evidence": "být některé z kolejí určených pro jízdu vlaků uvolněny dříve, než bude ukončen povolený posun (např. 'V 10:45 musí být kolej číslo 2a volná'), je-li to vzhledem k dopravní situaci ve stanici (v odbočce) nutné'; ... - f) vždy mimořádnosti, které"
+        },
+        {
+          "surface": "2a",
+          "char_start": 31531,
+          "char_end": 31533,
+          "heading": "Zjištění:",
+          "page": 27,
+          "evidence": "z kolejí určených pro jízdu vlaků uvolněny dříve, než bude ukončen povolený posun (např. 'V 10:45 musí být kolej číslo 2a volná'), je-li to vzhledem k dopravní situaci ve stanici (v odbočce) nutné'; ... - f) vždy mimořádnosti, které"
+        },
+        {
+          "surface": "kolej č. 2a",
+          "char_start": 36966,
+          "char_end": 36977,
+          "heading": "Zjištění:",
+          "page": 31,
+          "evidence": "cí vozidlo posunového dílu.'. Obr. č. 6: Poloha slunce a směr slunečního světla (svit) v době, kdy posunový díl vjel na kolej č. 2a v žst. Havlíčkův Brod Zdroj: DI s využitím mapového podkladu www.suncalc.org Dále DI"
+        },
+        {
+          "surface": "2a",
+          "char_start": 36975,
+          "char_end": 36977,
+          "heading": "Zjištění:",
+          "page": 31,
+          "evidence": "o posunového dílu.'. Obr. č. 6: Poloha slunce a směr slunečního světla (svit) v době, kdy posunový díl vjel na kolej č. 2a v žst. Havlíčkův Brod Zdroj: DI s využitím mapového podkladu www.suncalc.org Dále DI"
+        },
+        {
+          "surface": "SK č. 2a",
+          "char_start": 37216,
+          "char_end": 37224,
+          "heading": "Zjištění:",
+          "page": 31,
+          "evidence": "I prověřila skutečnost týkající se možného oslnění strojvedoucího posunového dílu v době, kdy stál s posunovým dílem na SK č. 2a před seřaďovacím návěstidlem Se12. V době vzniku MU se slunce nacházelo v nižší poloze a sluneční paprsky směřovaly z l"
+        },
+        {
+          "surface": "2a",
+          "char_start": 37222,
+          "char_end": 37224,
+          "heading": "Zjištění:",
+          "page": 31,
+          "evidence": "ěřila skutečnost týkající se možného oslnění strojvedoucího posunového dílu v době, kdy stál s posunovým dílem na SK č. 2a před seřaďovacím návěstidlem Se12. V době vzniku MU se slunce nacházelo v nižší poloze a sluneční paprsky směřovaly z l"
+        },
+        {
+          "surface": "SK č. 2a",
+          "char_start": 40991,
+          "char_end": 40999,
+          "heading": "◦ čl. 214 (3) vnitřního předpisu SŽ D1:",
+          "page": 28,
+          "evidence": "n dvěma posunovými cestami. První posunová cesta byla ze SK č. 4, na které ukončil jízdu vlak Os 8754, přes SK č. 4b na SK č. 2a. Strojvedoucí uvedl posunový díl na SK č. 4 do pohybu v čase 15:00:37 h, projel kolem návěstidel Sc4 a Sc4b, která návě"
+        },
+        {
+          "surface": "2a",
+          "char_start": 40997,
+          "char_end": 40999,
+          "heading": "◦ čl. 214 (3) vnitřního předpisu SŽ D1:",
+          "page": 28,
+          "evidence": "a posunovými cestami. První posunová cesta byla ze SK č. 4, na které ukončil jízdu vlak Os 8754, přes SK č. 4b na SK č. 2a. Strojvedoucí uvedl posunový díl na SK č. 4 do pohybu v čase 15:00:37 h, projel kolem návěstidel Sc4 a Sc4b, která návě"
+        },
+        {
+          "surface": "SK č. 2a",
+          "char_start": 41163,
+          "char_end": 41171,
+          "heading": "◦ čl. 214 (3) vnitřního předpisu SŽ D1:",
+          "page": 28,
+          "evidence": "do pohybu v čase 15:00:37 h, projel kolem návěstidel Sc4 a Sc4b, která návěstila návěst 'Posun dovolen', a zastavil na SK č. 2a v čase 15:02:17 h v km 223,264. Při této posunové cestě strojvedoucí překročil rychlost o 2,7 km.h -1 . Uvedené nelze p"
+        },
+        {
+          "surface": "2a",
+          "char_start": 41169,
+          "char_end": 41171,
+          "heading": "◦ čl. 214 (3) vnitřního předpisu SŽ D1:",
+          "page": 28,
+          "evidence": "hybu v čase 15:00:37 h, projel kolem návěstidel Sc4 a Sc4b, která návěstila návěst 'Posun dovolen', a zastavil na SK č. 2a v čase 15:02:17 h v km 223,264. Při této posunové cestě strojvedoucí překročil rychlost o 2,7 km.h -1 . Uvedené nelze p"
+        },
+        {
+          "surface": "SK č. 2a",
+          "char_start": 41607,
+          "char_end": 41615,
+          "heading": "◦ čl. 214 (3) vnitřního předpisu SŽ D1:",
+          "page": 28,
+          "evidence": "MU došlo až v průběhu následného posunu prováděného jízdou opačným směrem, kdy druhá posunová cesta měla pokračovat ze SK č. 2a do obvodu SSHB. Strojvedoucí aktivoval druhé stanoviště na HDV a, jak uvedl ve svém podaném vysvětlení, podíval se na n"
+        },
+        {
+          "surface": "2a",
+          "char_start": 41613,
+          "char_end": 41615,
+          "heading": "◦ čl. 214 (3) vnitřního předpisu SŽ D1:",
+          "page": 28,
+          "evidence": "šlo až v průběhu následného posunu prováděného jízdou opačným směrem, kdy druhá posunová cesta měla pokračovat ze SK č. 2a do obvodu SSHB. Strojvedoucí aktivoval druhé stanoviště na HDV a, jak uvedl ve svém podaném vysvětlení, podíval se na n"
+        }
+      ]
+    },
+    {
+      "name": "staniční kolej č. 12",
+      "surfaces": [
+        "SK č. 12"
+      ],
+      "category": "track",
+      "relation": "site",
+      "relation_detail": "departure track of Os 8747",
+      "confidence": 0.95,
+      "mentions": [
+        {
+          "surface": "SK č. 12",
+          "char_start": 2466,
+          "char_end": 2474,
+          "heading": "Stav zabezpečovacího zařízení:",
+          "page": 13,
+          "evidence": "k charakteru MU a směru jízdy posunového dílu); - vlaková cesta pro vlak Os 8747 byla postavena řádnou obsluhou SZZ ze SK č. 12 přes SK č. 6c, SK č. 6b a SK č. 1a na TK č. 1 směrem do žst. Pohled. Povětrnostní podmínky: soumrak a následně umělé os"
+        },
+        {
+          "surface": "SK č. 12",
+          "char_start": 17941,
+          "char_end": 17949,
+          "heading": "3.1.9 Jakékoli další informace relevantní pro účely popisu události a základních informací",
+          "page": 21,
+          "evidence": "m vlakem do Žďáru nad Sázavou. - výpravčí žst. Havlíčkův Brod - Zápis se zaměstnancem: - při odjezdu vlaku Os 8747 ze SK č. 12 přes SK č. 6b do SK č. 1a došlo k projetí návěstidla Se12 posunovým dílem od vlaku Os 8754; - na vzniklou situaci byl u"
+        },
+        {
+          "surface": "SK č. 12",
+          "char_start": 18667,
+          "char_end": 18675,
+          "heading": "3.1.9 Jakékoli další informace relevantní pro účely popisu události a základních informací",
+          "page": 21,
+          "evidence": "2a a poté zpět ve směru do depa; - v tento moment byla provedena také příprava vlakové cesty pro osobní vlak Os 8747 ze SK č. 12 (5. nástupiště) do žst. Žďár nad Sázavou; - pak už ví, že SZZ vykázalo nestandardní situaci (rozřez v"
+        },
+        {
+          "surface": "SK č. 12",
+          "char_start": 22062,
+          "char_end": 22070,
+          "heading": "3.2.1 Sled skutečností, které vedly k mimořádné události",
+          "page": 23,
+          "evidence": "šlo výpravčím prostřednictvím SZZ k přípravě, postavení a zabezpečení odjezdové vlakové cesty pro vlak Os 8747, a to ze SK č. 12 kolem návěstidla Sc12 na SK č. 6c, SK č. 6b, dále přes výhybku č. 20ab na SK č. 1a až na TK č. 1 směrem do žst. Pohled."
+        }
+      ]
+    },
+    {
+      "name": "staniční kolej č. 6c",
+      "surfaces": [
+        "SK č. 6c"
+      ],
+      "category": "track",
+      "relation": "site",
+      "relation_detail": "track in train route of Os 8747",
+      "confidence": 0.95,
+      "mentions": [
+        {
+          "surface": "SK č. 6c",
+          "char_start": 2480,
+          "char_end": 2488,
+          "heading": "Stav zabezpečovacího zařízení:",
+          "page": 13,
+          "evidence": "MU a směru jízdy posunového dílu); - vlaková cesta pro vlak Os 8747 byla postavena řádnou obsluhou SZZ ze SK č. 12 přes SK č. 6c, SK č. 6b a SK č. 1a na TK č. 1 směrem do žst. Pohled. Povětrnostní podmínky: soumrak a následně umělé osvětlení žst.,"
+        },
+        {
+          "surface": "SK č. 6c",
+          "char_start": 22096,
+          "char_end": 22104,
+          "heading": "3.2.1 Sled skutečností, které vedly k mimořádné události",
+          "page": 23,
+          "evidence": "k přípravě, postavení a zabezpečení odjezdové vlakové cesty pro vlak Os 8747, a to ze SK č. 12 kolem návěstidla Sc12 na SK č. 6c, SK č. 6b, dále přes výhybku č. 20ab na SK č. 1a až na TK č. 1 směrem do žst. Pohled. Vlak Os 8747 se rozjel v 15:03 h,"
+        }
+      ]
+    },
+    {
+      "name": "staniční kolej č. 6b",
+      "surfaces": [
+        "SK č. 6b"
+      ],
+      "category": "track",
+      "relation": "site",
+      "relation_detail": "track in train route of Os 8747",
+      "confidence": 0.95,
+      "mentions": [
+        {
+          "surface": "SK č. 6b",
+          "char_start": 2490,
+          "char_end": 2498,
+          "heading": "Stav zabezpečovacího zařízení:",
+          "page": 13,
+          "evidence": "jízdy posunového dílu); - vlaková cesta pro vlak Os 8747 byla postavena řádnou obsluhou SZZ ze SK č. 12 přes SK č. 6c, SK č. 6b a SK č. 1a na TK č. 1 směrem do žst. Pohled. Povětrnostní podmínky: soumrak a následně umělé osvětlení žst., viditelnos"
+        },
+        {
+          "surface": "SK č. 6b",
+          "char_start": 17955,
+          "char_end": 17963,
+          "heading": "3.1.9 Jakékoli další informace relevantní pro účely popisu události a základních informací",
+          "page": 21,
+          "evidence": "áru nad Sázavou. - výpravčí žst. Havlíčkův Brod - Zápis se zaměstnancem: - při odjezdu vlaku Os 8747 ze SK č. 12 přes SK č. 6b do SK č. 1a došlo k projetí návěstidla Se12 posunovým dílem od vlaku Os 8754; - na vzniklou situaci byl upozorněn zvonk"
+        },
+        {
+          "surface": "SK č. 6b",
+          "char_start": 22106,
+          "char_end": 22114,
+          "heading": "3.2.1 Sled skutečností, které vedly k mimořádné události",
+          "page": 23,
+          "evidence": ", postavení a zabezpečení odjezdové vlakové cesty pro vlak Os 8747, a to ze SK č. 12 kolem návěstidla Sc12 na SK č. 6c, SK č. 6b, dále přes výhybku č. 20ab na SK č. 1a až na TK č. 1 směrem do žst. Pohled. Vlak Os 8747 se rozjel v 15:03 h, projel ko"
+        },
+        {
+          "surface": "SK č. 6b",
+          "char_start": 22270,
+          "char_end": 22278,
+          "heading": "3.2.1 Sled skutečností, které vedly k mimořádné události",
+          "page": 23,
+          "evidence": "1a až na TK č. 1 směrem do žst. Pohled. Vlak Os 8747 se rozjel v 15:03 h, projel kolem návěstidla Sc12 a pokračoval po SK č. 6b k návěstidlu Sc6b, na kterém svítila návěst 'Rychlost 40 km/h a volno'. V čase 15:03:24 h uvedl strojvedoucí posunový d"
+        }
+      ]
+    },
+    {
+      "name": "staniční kolej č. 1a",
+      "surfaces": [
+        "SK č. 1a"
+      ],
+      "category": "track",
+      "relation": "site",
+      "relation_detail": "track in train route of Os 8747",
+      "confidence": 0.95,
+      "mentions": [
+        {
+          "surface": "SK č. 1a",
+          "char_start": 2501,
+          "char_end": 2509,
+          "heading": "Stav zabezpečovacího zařízení:",
+          "page": 13,
+          "evidence": "nového dílu); - vlaková cesta pro vlak Os 8747 byla postavena řádnou obsluhou SZZ ze SK č. 12 přes SK č. 6c, SK č. 6b a SK č. 1a na TK č. 1 směrem do žst. Pohled. Povětrnostní podmínky: soumrak a následně umělé osvětlení žst., viditelnost snížena v"
+        },
+        {
+          "surface": "SK č. 1a",
+          "char_start": 17967,
+          "char_end": 17975,
+          "heading": "3.1.9 Jakékoli další informace relevantní pro účely popisu události a základních informací",
+          "page": 21,
+          "evidence": "vou. - výpravčí žst. Havlíčkův Brod - Zápis se zaměstnancem: - při odjezdu vlaku Os 8747 ze SK č. 12 přes SK č. 6b do SK č. 1a došlo k projetí návěstidla Se12 posunovým dílem od vlaku Os 8754; - na vzniklou situaci byl upozorněn zvonkem rozřezu v"
+        },
+        {
+          "surface": "SK č. 1a",
+          "char_start": 22145,
+          "char_end": 22153,
+          "heading": "3.2.1 Sled skutečností, které vedly k mimořádné události",
+          "page": 23,
+          "evidence": "kové cesty pro vlak Os 8747, a to ze SK č. 12 kolem návěstidla Sc12 na SK č. 6c, SK č. 6b, dále přes výhybku č. 20ab na SK č. 1a až na TK č. 1 směrem do žst. Pohled. Vlak Os 8747 se rozjel v 15:03 h, projel kolem návěstidla Sc12 a pokračoval po SK"
+        }
+      ]
+    },
+    {
+      "name": "staniční kolej č. 4",
+      "surfaces": [
+        "SK č. 4",
+        "kolej č. 4",
+        "4. koleje",
+        "4. SK"
+      ],
+      "category": "track",
+      "relation": "site",
+      "relation_detail": "arrival track of Os 8754 and start of shunting movement",
+      "confidence": 0.95,
+      "mentions": [
+        {
+          "surface": "SK č. 4",
+          "char_start": 18311,
+          "char_end": 18318,
+          "heading": "3.1.9 Jakékoli další informace relevantní pro účely popisu události a základních informací",
+          "page": 21,
+          "evidence": "- Úřední záznam o podaném vysvětlení PČR: - po příjezdu vlaku Os 8754 ze směru Žďár nad Sázavou, který jízdu ukončil na SK č. 4, tedy na nástupišti č. 2, ho požádal strojvedoucí o posun do depa; - po jejich vzájemné komunikaci dostal strojvedoucí"
+        },
+        {
+          "surface": "4. koleje",
+          "char_start": 19571,
+          "char_end": 19580,
+          "heading": "3.1.9 Jakékoli další informace relevantní pro účely popisu události a základních informací",
+          "page": 21,
+          "evidence": "liktu ani nebyl něčím či nikým rozrušen; - po příjezdu vlaku Os 8754 se mu ozval strojvedoucí s tím, že by chtěl jet ze 4. koleje do depa. Naprosto pochopil, co potřebuje, resp. jeho žádost o posun. Standardním postupem a dle předpisu mu dále sdělil"
+        },
+        {
+          "surface": "SK č. 4",
+          "char_start": 20030,
+          "char_end": 20037,
+          "heading": "3.1.9 Jakékoli další informace relevantní pro účely popisu události a základních informací",
+          "page": 22,
+          "evidence": "; - standardním postupem proběhlo svolení a následný souhlas k posunu; - po sjednaní posunu postavil posunovou cestu ze SK č. 4 do SK č. 2a; - na otázku, zda sdělil strojvedoucímu informaci, kde a kdy má být posun ukončen, sdě"
+        },
+        {
+          "surface": "SK č. 4",
+          "char_start": 21274,
+          "char_end": 21281,
+          "heading": "3.2.1 Sled skutečností, které vedly k mimořádné události",
+          "page": 22,
+          "evidence": "tupu při mimořádných událostech. ## 3.2.1 Sled skutečností, které vedly k mimořádné události Dne 16. 2. 2024 přijel na SK č. 4 v žst. Havlíčkův Brod vlak Os 8754 ze žst. Žďár nad Sázavou. Po výstupu cestujících sjednal strojvedoucí vlaku s výprav"
+        },
+        {
+          "surface": "SK č. 4",
+          "char_start": 21472,
+          "char_end": 21479,
+          "heading": "3.2.1 Sled skutečností, které vedly k mimořádné události",
+          "page": 22,
+          "evidence": "u cestujících sjednal strojvedoucí vlaku s výpravčím pravidelný posun soupravy do SSHB. Posunová cesta byla sjednána ze SK č. 4 přes kolej č. 4b na kolej č. 2a a do SSHB. Souhlas k posunu od hlavního výpravčího dostal strojve"
+        },
+        {
+          "surface": "SK č. 4",
+          "char_start": 26352,
+          "char_end": 26359,
+          "heading": "Skutečnosti předcházející vzniku MU:",
+          "page": 25,
+          "evidence": "8754, který přijel do žst. Havlíčkův Brod) výpravčímu žst. Havlíčkův Brod požadované informace pro zamýšlený posun (ze SK č. 4 do depa). Jednalo se o posun pravidelný. Informace o posunu byly uvedeny také v dokumentu 'PVDS v žst. Havlíčkův Brod'."
+        },
+        {
+          "surface": "SK č. 4",
+          "char_start": 40928,
+          "char_end": 40935,
+          "heading": "◦ čl. 214 (3) vnitřního předpisu SŽ D1:",
+          "page": 28,
+          "evidence": "sjednal s výpravčím žst. Havlíčkův Brod posun. Posun byl tvořen dvěma posunovými cestami. První posunová cesta byla ze SK č. 4, na které ukončil jízdu vlak Os 8754, přes SK č. 4b na SK č. 2a. Strojvedoucí uvedl posunový díl na SK č. 4 do pohybu v"
+        },
+        {
+          "surface": "SK č. 4",
+          "char_start": 41036,
+          "char_end": 41043,
+          "heading": "◦ čl. 214 (3) vnitřního předpisu SŽ D1:",
+          "page": 28,
+          "evidence": "sta byla ze SK č. 4, na které ukončil jízdu vlak Os 8754, přes SK č. 4b na SK č. 2a. Strojvedoucí uvedl posunový díl na SK č. 4 do pohybu v čase 15:00:37 h, projel kolem návěstidel Sc4 a Sc4b, která návěstila návěst 'Posun dovolen', a zastavil na"
+        }
+      ]
+    },
+    {
+      "name": "staniční kolej č. 4b",
+      "surfaces": [
+        "kolej č. 4b",
+        "SK č. 4b"
+      ],
+      "category": "track",
+      "relation": "site",
+      "relation_detail": "track used during shunting movement",
+      "confidence": 0.95,
+      "mentions": [
+        {
+          "surface": "kolej č. 4b",
+          "char_start": 21485,
+          "char_end": 21496,
+          "heading": "3.2.1 Sled skutečností, které vedly k mimořádné události",
+          "page": 22,
+          "evidence": "sjednal strojvedoucí vlaku s výpravčím pravidelný posun soupravy do SSHB. Posunová cesta byla sjednána ze SK č. 4 přes kolej č. 4b na kolej č. 2a a do SSHB. Souhlas k posunu od hlavního výpravčího dostal strojvedoucí posunového"
+        },
+        {
+          "surface": "SK č. 4b",
+          "char_start": 21786,
+          "char_end": 21794,
+          "heading": "3.2.1 Sled skutečností, které vedly k mimořádné události",
+          "page": 23,
+          "evidence": "znaku na návěstidle Sc4 prostřednictvím SZZ reléového typu. V čase 15:00:37 h se posunový díl dal do pohybu přes SK č. 4b na SK č. 2a, kde v čase 15:02:17 h zastavil. Po zastavení zabrzdil strojvedoucí posunového dílu soupravu a přešel na dr"
+        },
+        {
+          "surface": "SK č. 4b",
+          "char_start": 40979,
+          "char_end": 40987,
+          "heading": "◦ čl. 214 (3) vnitřního předpisu SŽ D1:",
+          "page": 28,
+          "evidence": "un byl tvořen dvěma posunovými cestami. První posunová cesta byla ze SK č. 4, na které ukončil jízdu vlak Os 8754, přes SK č. 4b na SK č. 2a. Strojvedoucí uvedl posunový díl na SK č. 4 do pohybu v čase 15:00:37 h, projel kolem návěstidel Sc4 a Sc4b"
+        }
+      ]
+    },
+    {
+      "name": "traťová kolej č. 1",
+      "surfaces": [
+        "TK č. 1"
+      ],
+      "category": "track",
+      "relation": "site",
+      "relation_detail": "track in train route of Os 8747",
+      "confidence": 0.9,
+      "mentions": [
+        {
+          "surface": "TK č. 1",
+          "char_start": 2513,
+          "char_end": 2520,
+          "heading": "Stav zabezpečovacího zařízení:",
+          "page": 13,
+          "evidence": "; - vlaková cesta pro vlak Os 8747 byla postavena řádnou obsluhou SZZ ze SK č. 12 přes SK č. 6c, SK č. 6b a SK č. 1a na TK č. 1 směrem do žst. Pohled. Povětrnostní podmínky: soumrak a následně umělé osvětlení žst., viditelnost snížena vzhledem ke"
+        },
+        {
+          "surface": "TK č. 1",
+          "char_start": 22160,
+          "char_end": 22167,
+          "heading": "3.2.1 Sled skutečností, které vedly k mimořádné události",
+          "page": 23,
+          "evidence": "vlak Os 8747, a to ze SK č. 12 kolem návěstidla Sc12 na SK č. 6c, SK č. 6b, dále přes výhybku č. 20ab na SK č. 1a až na TK č. 1 směrem do žst. Pohled. Vlak Os 8747 se rozjel v 15:03 h, projel kolem návěstidla Sc12 a pokračoval po SK č. 6b k návěst"
+        }
+      ]
+    },
+    {
+      "name": "SSHB",
+      "surfaces": [
+        "SSHB",
+        "depo",
+        "depa",
+        "obvodu depa",
+        "obvodu SSHB"
+      ],
+      "category": "depot or workshop",
+      "relation": "route_point",
+      "relation_detail": "intended destination of shunting movement",
+      "confidence": 0.95,
+      "mentions": [
+        {
+          "surface": "depa",
+          "char_start": 10932,
+          "char_end": 10936,
+          "heading": "3.1.9 Jakékoli další informace relevantní pro účely popisu události a základních informací",
+          "page": 18,
+          "evidence": "HDV 841 003-7 od vlaku Os 8754 v žst. Havlíčkův Brod; - na simplexním kanále č. 12 s výpravčím sjednal posun z 2. SK do depa; - ve svolení výpravčího zaznělo: 'ze SK č. 2 do 2a a do obvodu depa'; - po rozsvícení návěsti 'Posun dovolen' na návěs"
+        },
+        {
+          "surface": "obvodu depa",
+          "char_start": 10994,
+          "char_end": 11005,
+          "heading": "3.1.9 Jakékoli další informace relevantní pro účely popisu události a základních informací",
+          "page": 18,
+          "evidence": "plexním kanále č. 12 s výpravčím sjednal posun z 2. SK do depa; - ve svolení výpravčího zaznělo: 'ze SK č. 2 do 2a a do obvodu depa'; - po rozsvícení návěsti 'Posun dovolen' na návěstidle Sc2 uvedl posunový díl do pohybu směr SK č. 2a; - po zastavení"
+        },
+        {
+          "surface": "depa",
+          "char_start": 11001,
+          "char_end": 11005,
+          "heading": "3.1.9 Jakékoli další informace relevantní pro účely popisu události a základních informací",
+          "page": 18,
+          "evidence": "kanále č. 12 s výpravčím sjednal posun z 2. SK do depa; - ve svolení výpravčího zaznělo: 'ze SK č. 2 do 2a a do obvodu depa'; - po rozsvícení návěsti 'Posun dovolen' na návěstidle Sc2 uvedl posunový díl do pohybu směr SK č. 2a; - po zastavení"
+        },
+        {
+          "surface": "depa",
+          "char_start": 12191,
+          "char_end": 12195,
+          "heading": "3.1.9 Jakékoli další informace relevantní pro účely popisu události a základních informací",
+          "page": 18,
+          "evidence": "54) zastavil na 1. nebo 2. koleji žst. Havlíčkův Brod; - po vystoupení cestujících se domluvil s výpravčím na posunu do depa; - bylo mu dáno povolení k posunu za návěstidlo Se12 a následně do obvodu depa; - poté, kdy se na návěstidle rozsvítila"
+        },
+        {
+          "surface": "obvodu depa",
+          "char_start": 12263,
+          "char_end": 12274,
+          "heading": "3.1.9 Jakékoli další informace relevantní pro účely popisu události a základních informací",
+          "page": 18,
+          "evidence": "estujících se domluvil s výpravčím na posunu do depa; - bylo mu dáno povolení k posunu za návěstidlo Se12 a následně do obvodu depa; - poté, kdy se na návěstidle rozsvítila návěst, 'Posun dovolen', vyjel od nástupiště s prázdnou motorovou jednotkou za"
+        },
+        {
+          "surface": "depa",
+          "char_start": 12270,
+          "char_end": 12274,
+          "heading": "3.1.9 Jakékoli další informace relevantní pro účely popisu události a základních informací",
+          "page": 18,
+          "evidence": "ích se domluvil s výpravčím na posunu do depa; - bylo mu dáno povolení k posunu za návěstidlo Se12 a následně do obvodu depa; - poté, kdy se na návěstidle rozsvítila návěst, 'Posun dovolen', vyjel od nástupiště s prázdnou motorovou jednotkou za"
+        },
+        {
+          "surface": "depa",
+          "char_start": 12836,
+          "char_end": 12840,
+          "heading": "3.1.9 Jakékoli další informace relevantní pro účely popisu události a základních informací",
+          "page": 18,
+          "evidence": "nízko a svítilo do návěstidla, tak měl za to, že svítí bílé světlo; - po uvedení motorové jednotky do pohybu směrem do depa zahlédl po pár metrech proti němu vjíždějící soupravu, která vyjížděla na shodnou kolej; - vzhledem k tomu, že"
+        },
+        {
+          "surface": "depa",
+          "char_start": 13812,
+          "char_end": 13816,
+          "heading": "3.1.9 Jakékoli další informace relevantní pro účely popisu události a základních informací",
+          "page": 19,
+          "evidence": "sjednávání posunu byla jasná a to, kam má jet, věděl. Posun to byl pravidelný, pravidelně se tato souprava odstavuje do depa a již ho uskutečňoval cca 3krát; - to, zda sdělil výpravčímu, že bude posun prováděn bez posunové čety, si již nevybavu"
+        },
+        {
+          "surface": "depa",
+          "char_start": 14058,
+          "char_end": 14062,
+          "heading": "3.1.9 Jakékoli další informace relevantní pro účely popisu události a základních informací",
+          "page": 19,
+          "evidence": "; - svolení k posunu probíhalo pomocí radiostanice na kanále simplex 12, výpravčí mu sdělil celou posunovou cestu až do depa; - technologie posunu mu byla známa. Věděl, kde byl začátek i konec posunové cesty, a na další si již nevzpomíná; - pot"
+        },
+        {
+          "surface": "depa",
+          "char_start": 18380,
+          "char_end": 18384,
+          "heading": "3.1.9 Jakékoli další informace relevantní pro účely popisu události a základních informací",
+          "page": 21,
+          "evidence": "ze směru Žďár nad Sázavou, který jízdu ukončil na SK č. 4, tedy na nástupišti č. 2, ho požádal strojvedoucí o posun do depa; - po jejich vzájemné komunikaci dostal strojvedoucí informaci, po kterých kolejích pojede a kde ukončí posun; - posun"
+        },
+        {
+          "surface": "depa",
+          "char_start": 18574,
+          "char_end": 18578,
+          "heading": "3.1.9 Jakékoli další informace relevantní pro účely popisu události a základních informací",
+          "page": 21,
+          "evidence": "erých kolejích pojede a kde ukončí posun; - posun byl naplánovaný tak, že ho ukončí na SK č. 2a a poté zpět ve směru do depa; - v tento moment byla provedena také příprava vlakové cesty pro osobní vlak Os 8747 ze SK č. 12 (5. nástupiště) do žst"
+        },
+        {
+          "surface": "depa",
+          "char_start": 19584,
+          "char_end": 19588,
+          "heading": "3.1.9 Jakékoli další informace relevantní pro účely popisu události a základních informací",
+          "page": 21,
+          "evidence": "yl něčím či nikým rozrušen; - po příjezdu vlaku Os 8754 se mu ozval strojvedoucí s tím, že by chtěl jet ze 4. koleje do depa. Naprosto pochopil, co potřebuje, resp. jeho žádost o posun. Standardním postupem a dle předpisu mu dále sdělil, kam má"
+        },
+        {
+          "surface": "SSHB",
+          "char_start": 21434,
+          "char_end": 21438,
+          "heading": "3.2.1 Sled skutečností, které vedly k mimořádné události",
+          "page": 22,
+          "evidence": "54 ze žst. Žďár nad Sázavou. Po výstupu cestujících sjednal strojvedoucí vlaku s výpravčím pravidelný posun soupravy do SSHB. Posunová cesta byla sjednána ze SK č. 4 přes kolej č. 4b na kolej č. 2a a do SSHB. Souhlas k posunu od"
+        },
+        {
+          "surface": "SSHB",
+          "char_start": 21523,
+          "char_end": 21527,
+          "heading": "3.2.1 Sled skutečností, které vedly k mimořádné události",
+          "page": 22,
+          "evidence": "m pravidelný posun soupravy do SSHB. Posunová cesta byla sjednána ze SK č. 4 přes kolej č. 4b na kolej č. 2a a do SSHB. Souhlas k posunu od hlavního výpravčího dostal strojvedoucí posunového dílu rozsvícením povolují"
+        },
+        {
+          "surface": "depa",
+          "char_start": 26363,
+          "char_end": 26367,
+          "heading": "Skutečnosti předcházející vzniku MU:",
+          "page": 25,
+          "evidence": "ý přijel do žst. Havlíčkův Brod) výpravčímu žst. Havlíčkův Brod požadované informace pro zamýšlený posun (ze SK č. 4 do depa). Jednalo se o posun pravidelný. Informace o posunu byly uvedeny také v dokumentu 'PVDS v žst. Havlíčkův Brod'. Výpravč"
+        },
+        {
+          "surface": "SSHB",
+          "char_start": 29690,
+          "char_end": 29694,
+          "heading": "Skutečnosti předcházející vzniku MU:",
+          "page": 26,
+          "evidence": "í než jízda vlaku. Výpravčí věděl z dokumentu PVDS v žst. Havlíčkův Brod (viz Obr. č. 5), že čas odstavení soupravy do SSHB je dle technologie stanoven na 15:18 h. Tedy na realizaci předmětného posunu měl cca 20 min, a mohl tak upřednostnit (a"
+        },
+        {
+          "surface": "obvodu SSHB",
+          "char_start": 41619,
+          "char_end": 41630,
+          "heading": "◦ čl. 214 (3) vnitřního předpisu SŽ D1:",
+          "page": 28,
+          "evidence": "v průběhu následného posunu prováděného jízdou opačným směrem, kdy druhá posunová cesta měla pokračovat ze SK č. 2a do obvodu SSHB. Strojvedoucí aktivoval druhé stanoviště na HDV a, jak uvedl ve svém podaném vysvětlení, podíval se na návěstidlo Se12,"
+        },
+        {
+          "surface": "SSHB",
+          "char_start": 41626,
+          "char_end": 41630,
+          "heading": "◦ čl. 214 (3) vnitřního předpisu SŽ D1:",
+          "page": 28,
+          "evidence": "ěhu následného posunu prováděného jízdou opačným směrem, kdy druhá posunová cesta měla pokračovat ze SK č. 2a do obvodu SSHB. Strojvedoucí aktivoval druhé stanoviště na HDV a, jak uvedl ve svém podaném vysvětlení, podíval se na návěstidlo Se12,"
+        },
+        {
+          "surface": "SSHB",
+          "char_start": 42885,
+          "char_end": 42889,
+          "heading": "◦ čl. 214 (3) vnitřního předpisu SŽ D1:",
+          "page": 29,
+          "evidence": "Os 8747, jak to dopravní situace dovolí. T ato skutečnost mohla u strojvedoucího vyvolat pocit, že může posunovat až do SSHB, a proto nevěnoval dostatečnou pozornost návěsti na návěstidle Se12. To ho ovšem nezbavuje povinnosti jednat podle"
+        }
+      ]
+    }
+  ]
+}

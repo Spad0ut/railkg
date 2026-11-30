@@ -1,0 +1,12 @@
+# Personal variables
+.env
+
+# Python
+__pycache__/
+
+# Data
+data/raw/reports/
+data/raw/erail/
+data/interim/*
+!data/interim/mentions/
+data/processed/

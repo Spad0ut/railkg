@@ -1,0 +1,2407 @@
+{
+  "doc_id": "AT-5287",
+  "model_version": "gemini-3.7-flash",
+  "entities": [
+    {
+      "name": "Wien Süßenbrunn",
+      "surfaces": [
+        "Bf Wien Süßenbrunn",
+        "Wien Süßenbrunn",
+        "Süßenbrunn",
+        "Wien Süßenbrunn (Sue)",
+        "Sue"
+      ],
+      "category": "station",
+      "relation": "site",
+      "relation_detail": "station of collision",
+      "confidence": 1.0,
+      "mentions": [
+        {
+          "surface": "Bf Wien Süßenbrunn",
+          "char_start": 110,
+          "char_end": 128,
+          "heading": "Hergang",
+          "page": 9,
+          "evidence": "## Hergang Am 20. März 2017, um 19:41 Uhr, kollidierte der von Wolkersdorf kommende Schnellbahnzug Z 29795 im Bf Wien Süßenbrunn mit dem, in die gleiche Richtung fahrenden, von Breclav kommenden, Güterzug Z 47001. Z 29795 konnte vor dem 'Halt' zeig"
+        },
+        {
+          "surface": "Wien Süßenbrunn",
+          "char_start": 113,
+          "char_end": 128,
+          "heading": "Hergang",
+          "page": 9,
+          "evidence": "## Hergang Am 20. März 2017, um 19:41 Uhr, kollidierte der von Wolkersdorf kommende Schnellbahnzug Z 29795 im Bf Wien Süßenbrunn mit dem, in die gleiche Richtung fahrenden, von Breclav kommenden, Güterzug Z 47001. Z 29795 konnte vor dem 'Halt' zeig"
+        },
+        {
+          "surface": "Süßenbrunn",
+          "char_start": 118,
+          "char_end": 128,
+          "heading": "Hergang",
+          "page": 9,
+          "evidence": "## Hergang Am 20. März 2017, um 19:41 Uhr, kollidierte der von Wolkersdorf kommende Schnellbahnzug Z 29795 im Bf Wien Süßenbrunn mit dem, in die gleiche Richtung fahrenden, von Breclav kommenden, Güterzug Z 47001. Z 29795 konnte vor dem 'Halt' zeig"
+        },
+        {
+          "surface": "Süßenbrunn",
+          "char_start": 523,
+          "char_end": 533,
+          "heading": "1.2 Örtlichkeit und örtliche Verhältnisse",
+          "page": 10,
+          "evidence": "IB - Strecke 11401 (Wien Praterstern (in Nw)=Staatsgrenze nächst Bernhardstal Fbf(Breclav)) - IB - Strecke 11411 (Abzww Süßenbrunn-West (in Sue)=Abzww Süßenbrunn-Nord (in Sue)) - IB - Strecke 11601 (W.Mat.-Laxenburg (in Wbf)=Laa a.d.Thaya) - Bf Wien"
+        },
+        {
+          "surface": "Sue",
+          "char_start": 543,
+          "char_end": 546,
+          "heading": "1.2 Örtlichkeit und örtliche Verhältnisse",
+          "page": 10,
+          "evidence": "Wien Praterstern (in Nw)=Staatsgrenze nächst Bernhardstal Fbf(Breclav)) - IB - Strecke 11411 (Abzww Süßenbrunn-West (in Sue)=Abzww Süßenbrunn-Nord (in Sue)) - IB - Strecke 11601 (W.Mat.-Laxenburg (in Wbf)=Laa a.d.Thaya) - Bf Wien Süßenbrunn -"
+        },
+        {
+          "surface": "Süßenbrunn",
+          "char_start": 554,
+          "char_end": 564,
+          "heading": "1.2 Örtlichkeit und örtliche Verhältnisse",
+          "page": 10,
+          "evidence": "stern (in Nw)=Staatsgrenze nächst Bernhardstal Fbf(Breclav)) - IB - Strecke 11411 (Abzww Süßenbrunn-West (in Sue)=Abzww Süßenbrunn-Nord (in Sue)) - IB - Strecke 11601 (W.Mat.-Laxenburg (in Wbf)=Laa a.d.Thaya) - Bf Wien Süßenbrunn - Weiche 1 - km 11,0"
+        },
+        {
+          "surface": "Sue",
+          "char_start": 574,
+          "char_end": 577,
+          "heading": "1.2 Örtlichkeit und örtliche Verhältnisse",
+          "page": 10,
+          "evidence": "grenze nächst Bernhardstal Fbf(Breclav)) - IB - Strecke 11411 (Abzww Süßenbrunn-West (in Sue)=Abzww Süßenbrunn-Nord (in Sue)) - IB - Strecke 11601 (W.Mat.-Laxenburg (in Wbf)=Laa a.d.Thaya) - Bf Wien Süßenbrunn - Weiche 1 - km 11,027 (Strecke 1"
+        },
+        {
+          "surface": "Bf Wien Süßenbrunn",
+          "char_start": 645,
+          "char_end": 663,
+          "heading": "1.2 Örtlichkeit und örtliche Verhältnisse",
+          "page": 10,
+          "evidence": "ßenbrunn-West (in Sue)=Abzww Süßenbrunn-Nord (in Sue)) - IB - Strecke 11601 (W.Mat.-Laxenburg (in Wbf)=Laa a.d.Thaya) - Bf Wien Süßenbrunn - Weiche 1 - km 11,027 (Strecke 11401) - km 0,060 (Strecke 11411) Die Ereignisstelle liegt auf dem Schnittpunkt der Str"
+        },
+        {
+          "surface": "Wien Süßenbrunn",
+          "char_start": 648,
+          "char_end": 663,
+          "heading": "1.2 Örtlichkeit und örtliche Verhältnisse",
+          "page": 10,
+          "evidence": "brunn-West (in Sue)=Abzww Süßenbrunn-Nord (in Sue)) - IB - Strecke 11601 (W.Mat.-Laxenburg (in Wbf)=Laa a.d.Thaya) - Bf Wien Süßenbrunn - Weiche 1 - km 11,027 (Strecke 11401) - km 0,060 (Strecke 11411) Die Ereignisstelle liegt auf dem Schnittpunkt der Str"
+        },
+        {
+          "surface": "Süßenbrunn",
+          "char_start": 653,
+          "char_end": 663,
+          "heading": "1.2 Örtlichkeit und örtliche Verhältnisse",
+          "page": 10,
+          "evidence": "-West (in Sue)=Abzww Süßenbrunn-Nord (in Sue)) - IB - Strecke 11601 (W.Mat.-Laxenburg (in Wbf)=Laa a.d.Thaya) - Bf Wien Süßenbrunn - Weiche 1 - km 11,027 (Strecke 11401) - km 0,060 (Strecke 11411) Die Ereignisstelle liegt auf dem Schnittpunkt der Str"
+        },
+        {
+          "surface": "Bf Wien Süßenbrunn",
+          "char_start": 947,
+          "char_end": 965,
+          "heading": "1.2 Örtlichkeit und örtliche Verhältnisse",
+          "page": 10,
+          "evidence": "nach Staatsgrenze nächst Bernhardsthal Fbf (Breclav) mit der eingleisigen Strecke 11411 von Leopoldau nach Gerasdorf im Bf Wien Süßenbrunn. Die Strecken werden elektrisch betrieben (15 kV mit 16,7 Hz). Die Strecke 11401 ist zweigleisig mit Gleiswechselbetrie"
+        },
+        {
+          "surface": "Wien Süßenbrunn",
+          "char_start": 950,
+          "char_end": 965,
+          "heading": "1.2 Örtlichkeit und örtliche Verhältnisse",
+          "page": 10,
+          "evidence": "h Staatsgrenze nächst Bernhardsthal Fbf (Breclav) mit der eingleisigen Strecke 11411 von Leopoldau nach Gerasdorf im Bf Wien Süßenbrunn. Die Strecken werden elektrisch betrieben (15 kV mit 16,7 Hz). Die Strecke 11401 ist zweigleisig mit Gleiswechselbetrie"
+        },
+        {
+          "surface": "Süßenbrunn",
+          "char_start": 955,
+          "char_end": 965,
+          "heading": "1.2 Örtlichkeit und örtliche Verhältnisse",
+          "page": 10,
+          "evidence": "atsgrenze nächst Bernhardsthal Fbf (Breclav) mit der eingleisigen Strecke 11411 von Leopoldau nach Gerasdorf im Bf Wien Süßenbrunn. Die Strecken werden elektrisch betrieben (15 kV mit 16,7 Hz). Die Strecke 11401 ist zweigleisig mit Gleiswechselbetrie"
+        },
+        {
+          "surface": "Süßenbrunn",
+          "char_start": 1238,
+          "char_end": 1248,
+          "heading": "1.2 Örtlichkeit und örtliche Verhältnisse",
+          "page": 10,
+          "evidence": "Strecke 11411 ist die eingleisige Verbindung der Strecke 11401 mit der Strecke 11601. Der Vorfallbereich wird vom Zstw Süßenbrunn fernbedient. Die Strecke 11411 verläuft im Vorfallbereich von Gerasdorf kommend in einem Rechtsbogen, danach annähernd"
+        },
+        {
+          "surface": "Bf Wien Süßenbrunn",
+          "char_start": 1661,
+          "char_end": 1679,
+          "heading": "1.2 Örtlichkeit und örtliche Verhältnisse",
+          "page": 10,
+          "evidence": "richtung gem. § 4 Abs. 11 - 30.01 Betriebsvorschrift V3). Auf eine mögliche Unstimmigkeit im Bereich der Definition des Bf Wien Süßenbrunn im Zusammenhang mit der Betriebsanlage 'Abzww' (Abzweigweiche) und der Strecke 11411 innerhalb des Bahnhofs wird im Kap"
+        },
+        {
+          "surface": "Wien Süßenbrunn",
+          "char_start": 1664,
+          "char_end": 1679,
+          "heading": "1.2 Örtlichkeit und örtliche Verhältnisse",
+          "page": 10,
+          "evidence": "htung gem. § 4 Abs. 11 - 30.01 Betriebsvorschrift V3). Auf eine mögliche Unstimmigkeit im Bereich der Definition des Bf Wien Süßenbrunn im Zusammenhang mit der Betriebsanlage 'Abzww' (Abzweigweiche) und der Strecke 11411 innerhalb des Bahnhofs wird im Kap"
+        },
+        {
+          "surface": "Süßenbrunn",
+          "char_start": 1669,
+          "char_end": 1679,
+          "heading": "1.2 Örtlichkeit und örtliche Verhältnisse",
+          "page": 10,
+          "evidence": "gem. § 4 Abs. 11 - 30.01 Betriebsvorschrift V3). Auf eine mögliche Unstimmigkeit im Bereich der Definition des Bf Wien Süßenbrunn im Zusammenhang mit der Betriebsanlage 'Abzww' (Abzweigweiche) und der Strecke 11411 innerhalb des Bahnhofs wird im Kap"
+        },
+        {
+          "surface": "Bf Wien Süßenbrunn",
+          "char_start": 1880,
+          "char_end": 1898,
+          "heading": "1.2 Örtlichkeit und örtliche Verhältnisse",
+          "page": 11,
+          "evidence": "1411 innerhalb des Bahnhofs wird im Kapitel 11 - Sonstiges (nicht unfallkausal) eingegangen. Das Zugsicherungssystem im Bf Wien Süßenbrunn ist streckenseitig mit PZBGleismagneten ausgeführt. Im km 0,413 der Strecke 11411, 300 m vor dem AS 'H21', ist ein 500"
+        },
+        {
+          "surface": "Wien Süßenbrunn",
+          "char_start": 1883,
+          "char_end": 1898,
+          "heading": "1.2 Örtlichkeit und örtliche Verhältnisse",
+          "page": 11,
+          "evidence": "1 innerhalb des Bahnhofs wird im Kapitel 11 - Sonstiges (nicht unfallkausal) eingegangen. Das Zugsicherungssystem im Bf Wien Süßenbrunn ist streckenseitig mit PZBGleismagneten ausgeführt. Im km 0,413 der Strecke 11411, 300 m vor dem AS 'H21', ist ein 500"
+        },
+        {
+          "surface": "Süßenbrunn",
+          "char_start": 1888,
+          "char_end": 1898,
+          "heading": "1.2 Örtlichkeit und örtliche Verhältnisse",
+          "page": 11,
+          "evidence": "erhalb des Bahnhofs wird im Kapitel 11 - Sonstiges (nicht unfallkausal) eingegangen. Das Zugsicherungssystem im Bf Wien Süßenbrunn ist streckenseitig mit PZBGleismagneten ausgeführt. Im km 0,413 der Strecke 11411, 300 m vor dem AS 'H21', ist ein 500"
+        },
+        {
+          "surface": "Süßenbrunn",
+          "char_start": 4077,
+          "char_end": 4087,
+          "heading": "1.6.3 Auszug aus Buchfahrplan für Z 29795",
+          "page": 18,
+          "evidence": "g gestellt. Die im Buchfahrplan für Z 29795 angegebene örtlich zulässige Geschwindigkeit von 120 km/h im Bereich 'Abzww Süßenbrunn-Nord (in Sue)' steht im Widerspruch zu den technisch möglichen Gegebenheiten der Infrastruktur, da die Weiche 75, aufgr"
+        },
+        {
+          "surface": "Sue",
+          "char_start": 4097,
+          "char_end": 4100,
+          "heading": "1.6.3 Auszug aus Buchfahrplan für Z 29795",
+          "page": 18,
+          "evidence": "uchfahrplan für Z 29795 angegebene örtlich zulässige Geschwindigkeit von 120 km/h im Bereich 'Abzww Süßenbrunn-Nord (in Sue)' steht im Widerspruch zu den technisch möglichen Gegebenheiten der Infrastruktur, da die Weiche 75, aufgrund ihrer Bau"
+        },
+        {
+          "surface": "Bf Wien Süßenbrunn",
+          "char_start": 5701,
+          "char_end": 5719,
+          "heading": "2.1.2 Ist-Situation",
+          "page": 21,
+          "evidence": "01 fuhr auf der Strecke 11401 aus Richtung Bf Gänserndorf kommend auf einer signalmäßig tauglichen Fahrstraße durch den Bf Wien Süßenbrunn. Zeitgleich fuhr der Personenzug Z 29795 auf der Strecke 11411 in Richtung des 'Halt' zeigenden AS 'H21'. Das Vorfahren"
+        },
+        {
+          "surface": "Wien Süßenbrunn",
+          "char_start": 5704,
+          "char_end": 5719,
+          "heading": "2.1.2 Ist-Situation",
+          "page": 21,
+          "evidence": "fuhr auf der Strecke 11401 aus Richtung Bf Gänserndorf kommend auf einer signalmäßig tauglichen Fahrstraße durch den Bf Wien Süßenbrunn. Zeitgleich fuhr der Personenzug Z 29795 auf der Strecke 11411 in Richtung des 'Halt' zeigenden AS 'H21'. Das Vorfahren"
+        },
+        {
+          "surface": "Süßenbrunn",
+          "char_start": 5709,
+          "char_end": 5719,
+          "heading": "2.1.2 Ist-Situation",
+          "page": 21,
+          "evidence": "auf der Strecke 11401 aus Richtung Bf Gänserndorf kommend auf einer signalmäßig tauglichen Fahrstraße durch den Bf Wien Süßenbrunn. Zeitgleich fuhr der Personenzug Z 29795 auf der Strecke 11411 in Richtung des 'Halt' zeigenden AS 'H21'. Das Vorfahren"
+        },
+        {
+          "surface": "Bf Wien Süßenbrunn",
+          "char_start": 13431,
+          "char_end": 13449,
+          "heading": "6.1 Betriebliche Situation",
+          "page": 46,
+          "evidence": "erndorf kommende Z 47001 hatte zum Vorfallszeitpunkt eine signalmäßig taugliche Fahrstraße für die Durchfahrt durch den Bf Wien Süßenbrunn. Das AS '301' signalisierte 'Frei', sodass die Fahrt von Gleis 301 in Richtung Gleis 011 zulässig war. Die Fahrstraße f"
+        },
+        {
+          "surface": "Wien Süßenbrunn",
+          "char_start": 13434,
+          "char_end": 13449,
+          "heading": "6.1 Betriebliche Situation",
+          "page": 46,
+          "evidence": "dorf kommende Z 47001 hatte zum Vorfallszeitpunkt eine signalmäßig taugliche Fahrstraße für die Durchfahrt durch den Bf Wien Süßenbrunn. Das AS '301' signalisierte 'Frei', sodass die Fahrt von Gleis 301 in Richtung Gleis 011 zulässig war. Die Fahrstraße f"
+        },
+        {
+          "surface": "Süßenbrunn",
+          "char_start": 13439,
+          "char_end": 13449,
+          "heading": "6.1 Betriebliche Situation",
+          "page": 46,
+          "evidence": "kommende Z 47001 hatte zum Vorfallszeitpunkt eine signalmäßig taugliche Fahrstraße für die Durchfahrt durch den Bf Wien Süßenbrunn. Das AS '301' signalisierte 'Frei', sodass die Fahrt von Gleis 301 in Richtung Gleis 011 zulässig war. Die Fahrstraße f"
+        },
+        {
+          "surface": "Süßenbrunn",
+          "char_start": 14700,
+          "char_end": 14710,
+          "heading": "6.6.3 Befragung des/der Tfzf Z 47001 durch DU",
+          "page": 53,
+          "evidence": "hrzeit bei Verwendung als Tfzf von einer Stunde befand. Der/Die Tfzf gab sinngemäß folgendes an: Nach der Durchfahrt in Süßenbrunn sah der/die Tfzf die rechts daneben fahrende Schnellbahn aus Gerasdorf (Signalisierung Einfahrt Leopoldau 'Frei'). Er/S"
+        },
+        {
+          "surface": "Bf Wien Süßenbrunn",
+          "char_start": 24892,
+          "char_end": 24910,
+          "heading": "Bf Wien Süßenbrunn:",
+          "page": 69,
+          "evidence": "den Stellungnahmen des VAI und der BMK - IV/E4 (Oberste Eisenbahnbehörde Überwachung) eingegangen (siehe Anhang 1). ## Bf Wien Süßenbrunn: Die Betriebsstelle, in der die Ereignisstelle liegt, ist laut Betriebsstellenbeschreibung (Bsb) der Bahnhof Wien Süßen"
+        },
+        {
+          "surface": "Wien Süßenbrunn",
+          "char_start": 24895,
+          "char_end": 24910,
+          "heading": "Bf Wien Süßenbrunn:",
+          "page": 69,
+          "evidence": "Stellungnahmen des VAI und der BMK - IV/E4 (Oberste Eisenbahnbehörde Überwachung) eingegangen (siehe Anhang 1). ## Bf Wien Süßenbrunn: Die Betriebsstelle, in der die Ereignisstelle liegt, ist laut Betriebsstellenbeschreibung (Bsb) der Bahnhof Wien Süßen"
+        },
+        {
+          "surface": "Süßenbrunn",
+          "char_start": 24900,
+          "char_end": 24910,
+          "heading": "Bf Wien Süßenbrunn:",
+          "page": 69,
+          "evidence": "lungnahmen des VAI und der BMK - IV/E4 (Oberste Eisenbahnbehörde Überwachung) eingegangen (siehe Anhang 1). ## Bf Wien Süßenbrunn: Die Betriebsstelle, in der die Ereignisstelle liegt, ist laut Betriebsstellenbeschreibung (Bsb) der Bahnhof Wien Süßen"
+        },
+        {
+          "surface": "Wien Süßenbrunn",
+          "char_start": 25020,
+          "char_end": 25035,
+          "heading": "Bf Wien Süßenbrunn:",
+          "page": 69,
+          "evidence": "Süßenbrunn: Die Betriebsstelle, in der die Ereignisstelle liegt, ist laut Betriebsstellenbeschreibung (Bsb) der Bahnhof Wien Süßenbrunn mit der Bezeichnung 'Wien Süßenbrunn (Sue)'. Die Betriebsstelle ist im Sinne des § 11 Abs. 1 EisbBBV ein Bahnhof, welch"
+        },
+        {
+          "surface": "Süßenbrunn",
+          "char_start": 25025,
+          "char_end": 25035,
+          "heading": "Bf Wien Süßenbrunn:",
+          "page": 69,
+          "evidence": "brunn: Die Betriebsstelle, in der die Ereignisstelle liegt, ist laut Betriebsstellenbeschreibung (Bsb) der Bahnhof Wien Süßenbrunn mit der Bezeichnung 'Wien Süßenbrunn (Sue)'. Die Betriebsstelle ist im Sinne des § 11 Abs. 1 EisbBBV ein Bahnhof, welch"
+        },
+        {
+          "surface": "Wien Süßenbrunn",
+          "char_start": 25057,
+          "char_end": 25072,
+          "heading": "Bf Wien Süßenbrunn:",
+          "page": 69,
+          "evidence": "r die Ereignisstelle liegt, ist laut Betriebsstellenbeschreibung (Bsb) der Bahnhof Wien Süßenbrunn mit der Bezeichnung 'Wien Süßenbrunn (Sue)'. Die Betriebsstelle ist im Sinne des § 11 Abs. 1 EisbBBV ein Bahnhof, welcher zur freien Strecke jeweils durch E"
+        },
+        {
+          "surface": "Wien Süßenbrunn (Sue)",
+          "char_start": 25057,
+          "char_end": 25078,
+          "heading": "Bf Wien Süßenbrunn:",
+          "page": 69,
+          "evidence": "r die Ereignisstelle liegt, ist laut Betriebsstellenbeschreibung (Bsb) der Bahnhof Wien Süßenbrunn mit der Bezeichnung 'Wien Süßenbrunn (Sue)'. Die Betriebsstelle ist im Sinne des § 11 Abs. 1 EisbBBV ein Bahnhof, welcher zur freien Strecke jeweils durch Einfahr"
+        },
+        {
+          "surface": "Süßenbrunn",
+          "char_start": 25062,
+          "char_end": 25072,
+          "heading": "Bf Wien Süßenbrunn:",
+          "page": 69,
+          "evidence": "Ereignisstelle liegt, ist laut Betriebsstellenbeschreibung (Bsb) der Bahnhof Wien Süßenbrunn mit der Bezeichnung 'Wien Süßenbrunn (Sue)'. Die Betriebsstelle ist im Sinne des § 11 Abs. 1 EisbBBV ein Bahnhof, welcher zur freien Strecke jeweils durch E"
+        },
+        {
+          "surface": "Sue",
+          "char_start": 25074,
+          "char_end": 25077,
+          "heading": "Bf Wien Süßenbrunn:",
+          "page": 69,
+          "evidence": "lle liegt, ist laut Betriebsstellenbeschreibung (Bsb) der Bahnhof Wien Süßenbrunn mit der Bezeichnung 'Wien Süßenbrunn (Sue)'. Die Betriebsstelle ist im Sinne des § 11 Abs. 1 EisbBBV ein Bahnhof, welcher zur freien Strecke jeweils durch Einfah"
+        },
+        {
+          "surface": "Süßenbrunn",
+          "char_start": 25243,
+          "char_end": 25253,
+          "heading": "Bf Wien Süßenbrunn:",
+          "page": 69,
+          "evidence": "bs. 1 EisbBBV ein Bahnhof, welcher zur freien Strecke jeweils durch Einfahrsignale abgegrenzt ist. Die Str 11411 'Abzww Süßenbrunn-West (in Sue)=Abzww Süßenbrunn-Nord (in Sue)' ist das Verbindungsgleis zweier durchgehender Hauptgleise, welche innerha"
+        },
+        {
+          "surface": "Sue",
+          "char_start": 25263,
+          "char_end": 25266,
+          "heading": "Bf Wien Süßenbrunn:",
+          "page": 69,
+          "evidence": "hnhof, welcher zur freien Strecke jeweils durch Einfahrsignale abgegrenzt ist. Die Str 11411 'Abzww Süßenbrunn-West (in Sue)=Abzww Süßenbrunn-Nord (in Sue)' ist das Verbindungsgleis zweier durchgehender Hauptgleise, welche innerhalb des Bahnho"
+        },
+        {
+          "surface": "Süßenbrunn",
+          "char_start": 25274,
+          "char_end": 25284,
+          "heading": "Bf Wien Süßenbrunn:",
+          "page": 69,
+          "evidence": "her zur freien Strecke jeweils durch Einfahrsignale abgegrenzt ist. Die Str 11411 'Abzww Süßenbrunn-West (in Sue)=Abzww Süßenbrunn-Nord (in Sue)' ist das Verbindungsgleis zweier durchgehender Hauptgleise, welche innerhalb des Bahnhofs liegen. ## DA"
+        },
+        {
+          "surface": "Sue",
+          "char_start": 25294,
+          "char_end": 25297,
+          "heading": "Bf Wien Süßenbrunn:",
+          "page": 69,
+          "evidence": "ke jeweils durch Einfahrsignale abgegrenzt ist. Die Str 11411 'Abzww Süßenbrunn-West (in Sue)=Abzww Süßenbrunn-Nord (in Sue)' ist das Verbindungsgleis zweier durchgehender Hauptgleise, welche innerhalb des Bahnhofs liegen. ## DA 30.04.23 Anla"
+        },
+        {
+          "surface": "Bf Wien Süßenbrunn",
+          "char_start": 26110,
+          "char_end": 26128,
+          "heading": "DA 30.04.23 Anlage 25:",
+          "page": 70,
+          "evidence": "t. In der Definition des Bahnhofsgleis 521 als IB-Strecke 11411 wird eine Unstimmigkeit gesehen, da diese innerhalb des Bf Wien Süßenbrunn liegt. Aus den Erläuterungen des IB geht hervor, dass für die Bezeichnung der Betriebsanlagen (Gleisanlagen) nicht die"
+        },
+        {
+          "surface": "Wien Süßenbrunn",
+          "char_start": 26113,
+          "char_end": 26128,
+          "heading": "DA 30.04.23 Anlage 25:",
+          "page": 70,
+          "evidence": "In der Definition des Bahnhofsgleis 521 als IB-Strecke 11411 wird eine Unstimmigkeit gesehen, da diese innerhalb des Bf Wien Süßenbrunn liegt. Aus den Erläuterungen des IB geht hervor, dass für die Bezeichnung der Betriebsanlagen (Gleisanlagen) nicht die"
+        },
+        {
+          "surface": "Süßenbrunn",
+          "char_start": 26118,
+          "char_end": 26128,
+          "heading": "DA 30.04.23 Anlage 25:",
+          "page": 70,
+          "evidence": "r Definition des Bahnhofsgleis 521 als IB-Strecke 11411 wird eine Unstimmigkeit gesehen, da diese innerhalb des Bf Wien Süßenbrunn liegt. Aus den Erläuterungen des IB geht hervor, dass für die Bezeichnung der Betriebsanlagen (Gleisanlagen) nicht die"
+        },
+        {
+          "surface": "Süßenbrunn",
+          "char_start": 27079,
+          "char_end": 27089,
+          "heading": "VzG der Strecke 11411:",
+          "page": 70,
+          "evidence": "11: Für die Str 11411 wird im VzG eine örtlich zulässige Geschwindigkeit von 120 km/h ausgewiesen. Die Weiche 75 (Abzww Süßenbrunn-Nord (in Sue)), bei der die Str 11411 von der Str 11601 abzweigt, ist jedoch in der Ablenkung laut Weichentabelle nur m"
+        },
+        {
+          "surface": "Sue",
+          "char_start": 27099,
+          "char_end": 27102,
+          "heading": "VzG der Strecke 11411:",
+          "page": 70,
+          "evidence": "1 wird im VzG eine örtlich zulässige Geschwindigkeit von 120 km/h ausgewiesen. Die Weiche 75 (Abzww Süßenbrunn-Nord (in Sue)), bei der die Str 11411 von der Str 11601 abzweigt, ist jedoch in der Ablenkung laut Weichentabelle nur mit maximal 60"
+        }
+      ]
+    },
+    {
+      "name": "Wolkersdorf",
+      "surfaces": [
+        "Wolkersdorf"
+      ],
+      "category": "station",
+      "relation": "route_point",
+      "relation_detail": "origin of Z 29795",
+      "confidence": 1.0,
+      "mentions": [
+        {
+          "surface": "Wolkersdorf",
+          "char_start": 63,
+          "char_end": 74,
+          "heading": "Hergang",
+          "page": 9,
+          "evidence": "## Hergang Am 20. März 2017, um 19:41 Uhr, kollidierte der von Wolkersdorf kommende Schnellbahnzug Z 29795 im Bf Wien Süßenbrunn mit dem, in die gleiche Richtung fahrenden, von Breclav kommenden"
+        }
+      ]
+    },
+    {
+      "name": "Breclav",
+      "surfaces": [
+        "Breclav"
+      ],
+      "category": "station",
+      "relation": "route_point",
+      "relation_detail": "origin of Z 47001",
+      "confidence": 1.0,
+      "mentions": [
+        {
+          "surface": "Breclav",
+          "char_start": 177,
+          "char_end": 184,
+          "heading": "Hergang",
+          "page": 9,
+          "evidence": "r von Wolkersdorf kommende Schnellbahnzug Z 29795 im Bf Wien Süßenbrunn mit dem, in die gleiche Richtung fahrenden, von Breclav kommenden, Güterzug Z 47001. Z 29795 konnte vor dem 'Halt' zeigenden Ausfahrsignal 'H21' nicht anhalten und kollidierte"
+        },
+        {
+          "surface": "Breclav",
+          "char_start": 485,
+          "char_end": 492,
+          "heading": "1.2 Örtlichkeit und örtliche Verhältnisse",
+          "page": 10,
+          "evidence": "tlichkeit und örtliche Verhältnisse - IB - Strecke 11401 (Wien Praterstern (in Nw)=Staatsgrenze nächst Bernhardstal Fbf(Breclav)) - IB - Strecke 11411 (Abzww Süßenbrunn-West (in Sue)=Abzww Süßenbrunn-Nord (in Sue)) - IB - Strecke 11601 (W.Mat.-Lax"
+        },
+        {
+          "surface": "Breclav",
+          "char_start": 871,
+          "char_end": 878,
+          "heading": "1.2 Örtlichkeit und örtliche Verhältnisse",
+          "page": 10,
+          "evidence": "egt auf dem Schnittpunkt der Strecke 11401 (Hauptbahn) von Wien Praterstern nach Staatsgrenze nächst Bernhardsthal Fbf (Breclav) mit der eingleisigen Strecke 11411 von Leopoldau nach Gerasdorf im Bf Wien Süßenbrunn. Die Strecken werden elektrisch"
+        }
+      ]
+    },
+    {
+      "name": "Gerasdorf",
+      "surfaces": [
+        "Bf Gerasdorf",
+        "Gerasdorf"
+      ],
+      "category": "station",
+      "relation": "route_point",
+      "relation_detail": "station passed before collision",
+      "confidence": 1.0,
+      "mentions": [
+        {
+          "surface": "Gerasdorf",
+          "char_start": 934,
+          "char_end": 943,
+          "heading": "1.2 Örtlichkeit und örtliche Verhältnisse",
+          "page": 10,
+          "evidence": "Praterstern nach Staatsgrenze nächst Bernhardsthal Fbf (Breclav) mit der eingleisigen Strecke 11411 von Leopoldau nach Gerasdorf im Bf Wien Süßenbrunn. Die Strecken werden elektrisch betrieben (15 kV mit 16,7 Hz). Die Strecke 11401 ist zweigleisig"
+        },
+        {
+          "surface": "Gerasdorf",
+          "char_start": 1311,
+          "char_end": 1320,
+          "heading": "1.2 Örtlichkeit und örtliche Verhältnisse",
+          "page": 10,
+          "evidence": "trecke 11601. Der Vorfallbereich wird vom Zstw Süßenbrunn fernbedient. Die Strecke 11411 verläuft im Vorfallbereich von Gerasdorf kommend in einem Rechtsbogen, danach annähernd parallel und fallend, mit bis zu 11 ‰, zur Strecke 11401. Die Kollision"
+        },
+        {
+          "surface": "Bf Gerasdorf",
+          "char_start": 13580,
+          "char_end": 13592,
+          "heading": "6.1 Betriebliche Situation",
+          "page": 46,
+          "evidence": "01' signalisierte 'Frei', sodass die Fahrt von Gleis 301 in Richtung Gleis 011 zulässig war. Die Fahrstraße für den vom Bf Gerasdorf kommenden Z 29795 endet am Gleis 521 beim 'Halt' zeigenden AS 'H21'. Abbildung 16 Streckenspiegel ARAMIS Quelle: DU / S"
+        },
+        {
+          "surface": "Gerasdorf",
+          "char_start": 13583,
+          "char_end": 13592,
+          "heading": "6.1 Betriebliche Situation",
+          "page": 46,
+          "evidence": "signalisierte 'Frei', sodass die Fahrt von Gleis 301 in Richtung Gleis 011 zulässig war. Die Fahrstraße für den vom Bf Gerasdorf kommenden Z 29795 endet am Gleis 521 beim 'Halt' zeigenden AS 'H21'. Abbildung 16 Streckenspiegel ARAMIS Quelle: DU / S"
+        },
+        {
+          "surface": "Gerasdorf",
+          "char_start": 14772,
+          "char_end": 14781,
+          "heading": "6.6.3 Befragung des/der Tfzf Z 47001 durch DU",
+          "page": 53,
+          "evidence": "sinngemäß folgendes an: Nach der Durchfahrt in Süßenbrunn sah der/die Tfzf die rechts daneben fahrende Schnellbahn aus Gerasdorf (Signalisierung Einfahrt Leopoldau 'Frei'). Er/Sie bemerkte, dass die Schnellbahn schon ziemlich nahe am Signal war und"
+        }
+      ]
+    },
+    {
+      "name": "Gänserndorf",
+      "surfaces": [
+        "Bf Gänserndorf",
+        "Gänserndorf"
+      ],
+      "category": "station",
+      "relation": "route_point",
+      "relation_detail": "station passed before collision",
+      "confidence": 1.0,
+      "mentions": [
+        {
+          "surface": "Bf Gänserndorf",
+          "char_start": 5624,
+          "char_end": 5638,
+          "heading": "2.1.2 Ist-Situation",
+          "page": 21,
+          "evidence": "achungsschritte der PZB 90 fehlen. ## 2.1.2 Ist-Situation Der Güterzug Z 47001 fuhr auf der Strecke 11401 aus Richtung Bf Gänserndorf kommend auf einer signalmäßig tauglichen Fahrstraße durch den Bf Wien Süßenbrunn. Zeitgleich fuhr der Personenzug Z 297"
+        },
+        {
+          "surface": "Gänserndorf",
+          "char_start": 5627,
+          "char_end": 5638,
+          "heading": "2.1.2 Ist-Situation",
+          "page": 21,
+          "evidence": "ungsschritte der PZB 90 fehlen. ## 2.1.2 Ist-Situation Der Güterzug Z 47001 fuhr auf der Strecke 11401 aus Richtung Bf Gänserndorf kommend auf einer signalmäßig tauglichen Fahrstraße durch den Bf Wien Süßenbrunn. Zeitgleich fuhr der Personenzug Z 297"
+        },
+        {
+          "surface": "Gänserndorf",
+          "char_start": 13307,
+          "char_end": 13318,
+          "heading": "6.1 Betriebliche Situation",
+          "page": 46,
+          "evidence": "ingerichtet. Das Gleis 521 war bis 21. März 2017 um 10:15 Uhr gesperrt. ## 6.1 Betriebliche Situation Der aus Richtung Gänserndorf kommende Z 47001 hatte zum Vorfallszeitpunkt eine signalmäßig taugliche Fahrstraße für die Durchfahrt durch den Bf Wien"
+        }
+      ]
+    },
+    {
+      "name": "11401",
+      "surfaces": [
+        "IB - Strecke 11401",
+        "Strecke 11401",
+        "11401",
+        "Strecke 11401 (Wien Praterstern (in Nw)=Staatsgrenze nächst Bernhardstal Fbf(Breclav))",
+        "Strecke 11401 (Hauptbahn) von Wien Praterstern nach Staatsgrenze nächst Bernhardsthal Fbf (Breclav)"
+      ],
+      "category": "line",
+      "relation": "site",
+      "relation_detail": "line of collision",
+      "confidence": 1.0,
+      "mentions": [
+        {
+          "surface": "IB - Strecke 11401",
+          "char_start": 403,
+          "char_end": 421,
+          "heading": "1.2 Örtlichkeit und örtliche Verhältnisse",
+          "page": 10,
+          "evidence": "alten und kollidierte auf Weiche 1 seitlich mit Z 47001 (Flankenfahrt). ## 1.2 Örtlichkeit und örtliche Verhältnisse - IB - Strecke 11401 (Wien Praterstern (in Nw)=Staatsgrenze nächst Bernhardstal Fbf(Breclav)) - IB - Strecke 11411 (Abzww Süßenbrunn-West (i"
+        },
+        {
+          "surface": "Strecke 11401",
+          "char_start": 408,
+          "char_end": 421,
+          "heading": "1.2 Örtlichkeit und örtliche Verhältnisse",
+          "page": 10,
+          "evidence": "und kollidierte auf Weiche 1 seitlich mit Z 47001 (Flankenfahrt). ## 1.2 Örtlichkeit und örtliche Verhältnisse - IB - Strecke 11401 (Wien Praterstern (in Nw)=Staatsgrenze nächst Bernhardstal Fbf(Breclav)) - IB - Strecke 11411 (Abzww Süßenbrunn-West (i"
+        },
+        {
+          "surface": "Strecke 11401 (Wien Praterstern (in Nw)=Staatsgrenze nächst Bernhardstal Fbf(Breclav))",
+          "char_start": 408,
+          "char_end": 494,
+          "heading": "1.2 Örtlichkeit und örtliche Verhältnisse",
+          "page": 10,
+          "evidence": "und kollidierte auf Weiche 1 seitlich mit Z 47001 (Flankenfahrt). ## 1.2 Örtlichkeit und örtliche Verhältnisse - IB - Strecke 11401 (Wien Praterstern (in Nw)=Staatsgrenze nächst Bernhardstal Fbf(Breclav)) - IB - Strecke 11411 (Abzww Süßenbrunn-West (in Sue)=Abzww Süßenbrunn-Nord (in Sue)) - IB - Strecke 11601 (W.Mat.-Laxen"
+        },
+        {
+          "surface": "11401",
+          "char_start": 416,
+          "char_end": 421,
+          "heading": "1.2 Örtlichkeit und örtliche Verhältnisse",
+          "page": 10,
+          "evidence": "lidierte auf Weiche 1 seitlich mit Z 47001 (Flankenfahrt). ## 1.2 Örtlichkeit und örtliche Verhältnisse - IB - Strecke 11401 (Wien Praterstern (in Nw)=Staatsgrenze nächst Bernhardstal Fbf(Breclav)) - IB - Strecke 11411 (Abzww Süßenbrunn-West (i"
+        },
+        {
+          "surface": "Strecke 11401",
+          "char_start": 688,
+          "char_end": 701,
+          "heading": "1.2 Örtlichkeit und örtliche Verhältnisse",
+          "page": 10,
+          "evidence": "d (in Sue)) - IB - Strecke 11601 (W.Mat.-Laxenburg (in Wbf)=Laa a.d.Thaya) - Bf Wien Süßenbrunn - Weiche 1 - km 11,027 (Strecke 11401) - km 0,060 (Strecke 11411) Die Ereignisstelle liegt auf dem Schnittpunkt der Strecke 11401 (Hauptbahn) von Wien Prater"
+        },
+        {
+          "surface": "11401",
+          "char_start": 696,
+          "char_end": 701,
+          "heading": "1.2 Örtlichkeit und örtliche Verhältnisse",
+          "page": 10,
+          "evidence": "e)) - IB - Strecke 11601 (W.Mat.-Laxenburg (in Wbf)=Laa a.d.Thaya) - Bf Wien Süßenbrunn - Weiche 1 - km 11,027 (Strecke 11401) - km 0,060 (Strecke 11411) Die Ereignisstelle liegt auf dem Schnittpunkt der Strecke 11401 (Hauptbahn) von Wien Prater"
+        },
+        {
+          "surface": "Strecke 11401",
+          "char_start": 780,
+          "char_end": 793,
+          "heading": "1.2 Örtlichkeit und örtliche Verhältnisse",
+          "page": 10,
+          "evidence": "unn - Weiche 1 - km 11,027 (Strecke 11401) - km 0,060 (Strecke 11411) Die Ereignisstelle liegt auf dem Schnittpunkt der Strecke 11401 (Hauptbahn) von Wien Praterstern nach Staatsgrenze nächst Bernhardsthal Fbf (Breclav) mit der eingleisigen Strecke 1141"
+        },
+        {
+          "surface": "Strecke 11401 (Hauptbahn) von Wien Praterstern nach Staatsgrenze nächst Bernhardsthal Fbf (Breclav)",
+          "char_start": 780,
+          "char_end": 879,
+          "heading": "1.2 Örtlichkeit und örtliche Verhältnisse",
+          "page": 10,
+          "evidence": "unn - Weiche 1 - km 11,027 (Strecke 11401) - km 0,060 (Strecke 11411) Die Ereignisstelle liegt auf dem Schnittpunkt der Strecke 11401 (Hauptbahn) von Wien Praterstern nach Staatsgrenze nächst Bernhardsthal Fbf (Breclav) mit der eingleisigen Strecke 11411 von Leopoldau nach Gerasdorf im Bf Wien Süßenbrunn. Die Strecken werden elektrisch b"
+        },
+        {
+          "surface": "11401",
+          "char_start": 788,
+          "char_end": 793,
+          "heading": "1.2 Örtlichkeit und örtliche Verhältnisse",
+          "page": 10,
+          "evidence": "iche 1 - km 11,027 (Strecke 11401) - km 0,060 (Strecke 11411) Die Ereignisstelle liegt auf dem Schnittpunkt der Strecke 11401 (Hauptbahn) von Wien Praterstern nach Staatsgrenze nächst Bernhardsthal Fbf (Breclav) mit der eingleisigen Strecke 1141"
+        },
+        {
+          "surface": "Strecke 11401",
+          "char_start": 1033,
+          "char_end": 1046,
+          "heading": "1.2 Örtlichkeit und örtliche Verhältnisse",
+          "page": 10,
+          "evidence": "1 von Leopoldau nach Gerasdorf im Bf Wien Süßenbrunn. Die Strecken werden elektrisch betrieben (15 kV mit 16,7 Hz). Die Strecke 11401 ist zweigleisig mit Gleiswechselbetrieb und der Fahrordnung rechts. Die Strecke 11411 ist die eingleisige Verbindung de"
+        },
+        {
+          "surface": "11401",
+          "char_start": 1041,
+          "char_end": 1046,
+          "heading": "1.2 Örtlichkeit und örtliche Verhältnisse",
+          "page": 10,
+          "evidence": "opoldau nach Gerasdorf im Bf Wien Süßenbrunn. Die Strecken werden elektrisch betrieben (15 kV mit 16,7 Hz). Die Strecke 11401 ist zweigleisig mit Gleiswechselbetrieb und der Fahrordnung rechts. Die Strecke 11411 ist die eingleisige Verbindung de"
+        },
+        {
+          "surface": "Strecke 11401",
+          "char_start": 1168,
+          "char_end": 1181,
+          "heading": "1.2 Örtlichkeit und örtliche Verhältnisse",
+          "page": 10,
+          "evidence": "st zweigleisig mit Gleiswechselbetrieb und der Fahrordnung rechts. Die Strecke 11411 ist die eingleisige Verbindung der Strecke 11401 mit der Strecke 11601. Der Vorfallbereich wird vom Zstw Süßenbrunn fernbedient. Die Strecke 11411 verläuft im Vorfallbe"
+        },
+        {
+          "surface": "11401",
+          "char_start": 1176,
+          "char_end": 1181,
+          "heading": "1.2 Örtlichkeit und örtliche Verhältnisse",
+          "page": 10,
+          "evidence": "leisig mit Gleiswechselbetrieb und der Fahrordnung rechts. Die Strecke 11411 ist die eingleisige Verbindung der Strecke 11401 mit der Strecke 11601. Der Vorfallbereich wird vom Zstw Süßenbrunn fernbedient. Die Strecke 11411 verläuft im Vorfallbe"
+        },
+        {
+          "surface": "Strecke 11401",
+          "char_start": 1411,
+          "char_end": 1424,
+          "heading": "1.2 Örtlichkeit und örtliche Verhältnisse",
+          "page": 10,
+          "evidence": "Vorfallbereich von Gerasdorf kommend in einem Rechtsbogen, danach annähernd parallel und fallend, mit bis zu 11 ‰, zur Strecke 11401. Die Kollision ereignete sich auf Weiche 1, welche durch das Ausfahrsignal 'H21' abgesichert wurde (Flankenschutzeinric"
+        },
+        {
+          "surface": "11401",
+          "char_start": 1419,
+          "char_end": 1424,
+          "heading": "1.2 Örtlichkeit und örtliche Verhältnisse",
+          "page": 10,
+          "evidence": "bereich von Gerasdorf kommend in einem Rechtsbogen, danach annähernd parallel und fallend, mit bis zu 11 ‰, zur Strecke 11401. Die Kollision ereignete sich auf Weiche 1, welche durch das Ausfahrsignal 'H21' abgesichert wurde (Flankenschutzeinric"
+        },
+        {
+          "surface": "Strecke 11401",
+          "char_start": 2118,
+          "char_end": 2131,
+          "heading": "1.2 Örtlichkeit und örtliche Verhältnisse",
+          "page": 11,
+          "evidence": "'H21', ist ein 500 Hz PZB-Gleismagnet eingerichtet. Nach dem AS 'H21' mündet die Strecke 11411 bei der Weiche 1 in die Strecke 11401. Abbildung 1 Skizze Eisenbahnlinien Wien Quelle: SUB Abbildung 1 zeigt eine Skizze der Eisenbahnlinien in Wien mit der"
+        },
+        {
+          "surface": "11401",
+          "char_start": 2126,
+          "char_end": 2131,
+          "heading": "1.2 Örtlichkeit und örtliche Verhältnisse",
+          "page": 11,
+          "evidence": "ist ein 500 Hz PZB-Gleismagnet eingerichtet. Nach dem AS 'H21' mündet die Strecke 11411 bei der Weiche 1 in die Strecke 11401. Abbildung 1 Skizze Eisenbahnlinien Wien Quelle: SUB Abbildung 1 zeigt eine Skizze der Eisenbahnlinien in Wien mit der"
+        },
+        {
+          "surface": "Strecke 11401",
+          "char_start": 3123,
+          "char_end": 3136,
+          "heading": "Abbildung 3 VzG mit Ereignisstelle im km 0,060 der Strecke 11411",
+          "page": 15,
+          "evidence": "vom Einfahrsignal 'W' im km 17,900 der Strecke 11601 bis zur Einmündung im km 0,000 der Strecke 11411 (= km 10,967 der Strecke 11401). Im VzG der Strecke 11411 wird durch die durchgehende Linie eine örtlich zulässige Geschwindigkeit von 120 km/h angege"
+        },
+        {
+          "surface": "11401",
+          "char_start": 3131,
+          "char_end": 3136,
+          "heading": "Abbildung 3 VzG mit Ereignisstelle im km 0,060 der Strecke 11411",
+          "page": 15,
+          "evidence": "fahrsignal 'W' im km 17,900 der Strecke 11601 bis zur Einmündung im km 0,000 der Strecke 11411 (= km 10,967 der Strecke 11401). Im VzG der Strecke 11411 wird durch die durchgehende Linie eine örtlich zulässige Geschwindigkeit von 120 km/h angege"
+        },
+        {
+          "surface": "Strecke 11401",
+          "char_start": 5597,
+          "char_end": 5610,
+          "heading": "2.1.2 Ist-Situation",
+          "page": 21,
+          "evidence": "hren, obwohl wichtige Überwachungsschritte der PZB 90 fehlen. ## 2.1.2 Ist-Situation Der Güterzug Z 47001 fuhr auf der Strecke 11401 aus Richtung Bf Gänserndorf kommend auf einer signalmäßig tauglichen Fahrstraße durch den Bf Wien Süßenbrunn. Zeitgleic"
+        },
+        {
+          "surface": "11401",
+          "char_start": 5605,
+          "char_end": 5610,
+          "heading": "2.1.2 Ist-Situation",
+          "page": 21,
+          "evidence": "wohl wichtige Überwachungsschritte der PZB 90 fehlen. ## 2.1.2 Ist-Situation Der Güterzug Z 47001 fuhr auf der Strecke 11401 aus Richtung Bf Gänserndorf kommend auf einer signalmäßig tauglichen Fahrstraße durch den Bf Wien Süßenbrunn. Zeitgleic"
+        },
+        {
+          "surface": "Strecke 11401",
+          "char_start": 6855,
+          "char_end": 6868,
+          "heading": "2.1.2 Ist-Situation",
+          "page": 21,
+          "evidence": "ng bis zum AS 'H21' ca. 761 m beträgt. Die Strecke 11411 verläuft nach dem Rechtsbogen ca. 500 m annähernd parallel zur Strecke 11401 bis zur Weiche 1. Der/Die Tfzf des auf der Strecke 11401 mit einer Geschwindigkeit von ca. 80 km/h fahrenden Z 47001 be"
+        },
+        {
+          "surface": "11401",
+          "char_start": 6863,
+          "char_end": 6868,
+          "heading": "2.1.2 Ist-Situation",
+          "page": 21,
+          "evidence": "um AS 'H21' ca. 761 m beträgt. Die Strecke 11411 verläuft nach dem Rechtsbogen ca. 500 m annähernd parallel zur Strecke 11401 bis zur Weiche 1. Der/Die Tfzf des auf der Strecke 11401 mit einer Geschwindigkeit von ca. 80 km/h fahrenden Z 47001 be"
+        },
+        {
+          "surface": "Strecke 11401",
+          "char_start": 6912,
+          "char_end": 6925,
+          "heading": "2.1.2 Ist-Situation",
+          "page": 21,
+          "evidence": "verläuft nach dem Rechtsbogen ca. 500 m annähernd parallel zur Strecke 11401 bis zur Weiche 1. Der/Die Tfzf des auf der Strecke 11401 mit einer Geschwindigkeit von ca. 80 km/h fahrenden Z 47001 bemerkte den rechts daneben fahrenden Z 29795. Als er/sie k"
+        },
+        {
+          "surface": "11401",
+          "char_start": 6920,
+          "char_end": 6925,
+          "heading": "2.1.2 Ist-Situation",
+          "page": 21,
+          "evidence": "nach dem Rechtsbogen ca. 500 m annähernd parallel zur Strecke 11401 bis zur Weiche 1. Der/Die Tfzf des auf der Strecke 11401 mit einer Geschwindigkeit von ca. 80 km/h fahrenden Z 47001 bemerkte den rechts daneben fahrenden Z 29795. Als er/sie k"
+        },
+        {
+          "surface": "Strecke 11401",
+          "char_start": 8107,
+          "char_end": 8120,
+          "heading": "2.1.2 Ist-Situation",
+          "page": 23,
+          "evidence": "eiste (Rad ca. 3 cm von Schienenoberkante abgehoben). Nach der Kollision kam Z 47001 mit der Zugspitze im km 10,935 der Strecke 11401 zum Stillstand. Z 29795 kam 58 m nach dem AS 'H21' auf der Weiche 1 zum Stillstand. Abbildung 7 Fahrzeuge nach der Koll"
+        },
+        {
+          "surface": "11401",
+          "char_start": 8115,
+          "char_end": 8120,
+          "heading": "2.1.2 Ist-Situation",
+          "page": 23,
+          "evidence": "ad ca. 3 cm von Schienenoberkante abgehoben). Nach der Kollision kam Z 47001 mit der Zugspitze im km 10,935 der Strecke 11401 zum Stillstand. Z 29795 kam 58 m nach dem AS 'H21' auf der Weiche 1 zum Stillstand. Abbildung 7 Fahrzeuge nach der Koll"
+        }
+      ]
+    },
+    {
+      "name": "11411",
+      "surfaces": [
+        "IB - Strecke 11411",
+        "Strecke 11411",
+        "11411",
+        "Str 11411",
+        "Str 11411 'Abzww Süßenbrunn-West (in Sue)=Abzww Süßenbrunn-Nord (in Sue)'"
+      ],
+      "category": "line",
+      "relation": "site",
+      "relation_detail": "line of collision",
+      "confidence": 1.0,
+      "mentions": [
+        {
+          "surface": "IB - Strecke 11411",
+          "char_start": 497,
+          "char_end": 515,
+          "heading": "1.2 Örtlichkeit und örtliche Verhältnisse",
+          "page": 10,
+          "evidence": "d örtliche Verhältnisse - IB - Strecke 11401 (Wien Praterstern (in Nw)=Staatsgrenze nächst Bernhardstal Fbf(Breclav)) - IB - Strecke 11411 (Abzww Süßenbrunn-West (in Sue)=Abzww Süßenbrunn-Nord (in Sue)) - IB - Strecke 11601 (W.Mat.-Laxenburg (in Wbf)=Laa a.d"
+        },
+        {
+          "surface": "Strecke 11411",
+          "char_start": 502,
+          "char_end": 515,
+          "heading": "1.2 Örtlichkeit und örtliche Verhältnisse",
+          "page": 10,
+          "evidence": "liche Verhältnisse - IB - Strecke 11401 (Wien Praterstern (in Nw)=Staatsgrenze nächst Bernhardstal Fbf(Breclav)) - IB - Strecke 11411 (Abzww Süßenbrunn-West (in Sue)=Abzww Süßenbrunn-Nord (in Sue)) - IB - Strecke 11601 (W.Mat.-Laxenburg (in Wbf)=Laa a.d"
+        },
+        {
+          "surface": "11411",
+          "char_start": 510,
+          "char_end": 515,
+          "heading": "1.2 Örtlichkeit und örtliche Verhältnisse",
+          "page": 10,
+          "evidence": "rhältnisse - IB - Strecke 11401 (Wien Praterstern (in Nw)=Staatsgrenze nächst Bernhardstal Fbf(Breclav)) - IB - Strecke 11411 (Abzww Süßenbrunn-West (in Sue)=Abzww Süßenbrunn-Nord (in Sue)) - IB - Strecke 11601 (W.Mat.-Laxenburg (in Wbf)=Laa a.d"
+        },
+        {
+          "surface": "Strecke 11411",
+          "char_start": 715,
+          "char_end": 728,
+          "heading": "1.2 Örtlichkeit und örtliche Verhältnisse",
+          "page": 10,
+          "evidence": "11601 (W.Mat.-Laxenburg (in Wbf)=Laa a.d.Thaya) - Bf Wien Süßenbrunn - Weiche 1 - km 11,027 (Strecke 11401) - km 0,060 (Strecke 11411) Die Ereignisstelle liegt auf dem Schnittpunkt der Strecke 11401 (Hauptbahn) von Wien Praterstern nach Staatsgrenze näc"
+        },
+        {
+          "surface": "11411",
+          "char_start": 723,
+          "char_end": 728,
+          "heading": "1.2 Örtlichkeit und örtliche Verhältnisse",
+          "page": 10,
+          "evidence": ".Mat.-Laxenburg (in Wbf)=Laa a.d.Thaya) - Bf Wien Süßenbrunn - Weiche 1 - km 11,027 (Strecke 11401) - km 0,060 (Strecke 11411) Die Ereignisstelle liegt auf dem Schnittpunkt der Strecke 11401 (Hauptbahn) von Wien Praterstern nach Staatsgrenze näc"
+        },
+        {
+          "surface": "Strecke 11411",
+          "char_start": 901,
+          "char_end": 914,
+          "heading": "1.2 Örtlichkeit und örtliche Verhältnisse",
+          "page": 10,
+          "evidence": "trecke 11401 (Hauptbahn) von Wien Praterstern nach Staatsgrenze nächst Bernhardsthal Fbf (Breclav) mit der eingleisigen Strecke 11411 von Leopoldau nach Gerasdorf im Bf Wien Süßenbrunn. Die Strecken werden elektrisch betrieben (15 kV mit 16,7 Hz). Die S"
+        },
+        {
+          "surface": "11411",
+          "char_start": 909,
+          "char_end": 914,
+          "heading": "1.2 Örtlichkeit und örtliche Verhältnisse",
+          "page": 10,
+          "evidence": "1401 (Hauptbahn) von Wien Praterstern nach Staatsgrenze nächst Bernhardsthal Fbf (Breclav) mit der eingleisigen Strecke 11411 von Leopoldau nach Gerasdorf im Bf Wien Süßenbrunn. Die Strecken werden elektrisch betrieben (15 kV mit 16,7 Hz). Die S"
+        },
+        {
+          "surface": "Strecke 11411",
+          "char_start": 1119,
+          "char_end": 1132,
+          "heading": "1.2 Örtlichkeit und örtliche Verhältnisse",
+          "page": 10,
+          "evidence": "etrieben (15 kV mit 16,7 Hz). Die Strecke 11401 ist zweigleisig mit Gleiswechselbetrieb und der Fahrordnung rechts. Die Strecke 11411 ist die eingleisige Verbindung der Strecke 11401 mit der Strecke 11601. Der Vorfallbereich wird vom Zstw Süßenbrunn fer"
+        },
+        {
+          "surface": "11411",
+          "char_start": 1127,
+          "char_end": 1132,
+          "heading": "1.2 Örtlichkeit und örtliche Verhältnisse",
+          "page": 10,
+          "evidence": "(15 kV mit 16,7 Hz). Die Strecke 11401 ist zweigleisig mit Gleiswechselbetrieb und der Fahrordnung rechts. Die Strecke 11411 ist die eingleisige Verbindung der Strecke 11401 mit der Strecke 11601. Der Vorfallbereich wird vom Zstw Süßenbrunn fer"
+        },
+        {
+          "surface": "Strecke 11411",
+          "char_start": 1266,
+          "char_end": 1279,
+          "heading": "1.2 Örtlichkeit und örtliche Verhältnisse",
+          "page": 10,
+          "evidence": "eisige Verbindung der Strecke 11401 mit der Strecke 11601. Der Vorfallbereich wird vom Zstw Süßenbrunn fernbedient. Die Strecke 11411 verläuft im Vorfallbereich von Gerasdorf kommend in einem Rechtsbogen, danach annähernd parallel und fallend, mit bis z"
+        },
+        {
+          "surface": "11411",
+          "char_start": 1274,
+          "char_end": 1279,
+          "heading": "1.2 Örtlichkeit und örtliche Verhältnisse",
+          "page": 10,
+          "evidence": "erbindung der Strecke 11401 mit der Strecke 11601. Der Vorfallbereich wird vom Zstw Süßenbrunn fernbedient. Die Strecke 11411 verläuft im Vorfallbereich von Gerasdorf kommend in einem Rechtsbogen, danach annähernd parallel und fallend, mit bis z"
+        },
+        {
+          "surface": "Strecke 11411",
+          "char_start": 1751,
+          "char_end": 1764,
+          "heading": "1.2 Örtlichkeit und örtliche Verhältnisse",
+          "page": 10,
+          "evidence": "im Bereich der Definition des Bf Wien Süßenbrunn im Zusammenhang mit der Betriebsanlage 'Abzww' (Abzweigweiche) und der Strecke 11411 innerhalb des Bahnhofs wird im Kapitel 11 - Sonstiges (nicht unfallkausal) eingegangen. Das Zugsicherungssystem im Bf W"
+        },
+        {
+          "surface": "11411",
+          "char_start": 1759,
+          "char_end": 1764,
+          "heading": "1.2 Örtlichkeit und örtliche Verhältnisse",
+          "page": 10,
+          "evidence": "ch der Definition des Bf Wien Süßenbrunn im Zusammenhang mit der Betriebsanlage 'Abzww' (Abzweigweiche) und der Strecke 11411 innerhalb des Bahnhofs wird im Kapitel 11 - Sonstiges (nicht unfallkausal) eingegangen. Das Zugsicherungssystem im Bf W"
+        },
+        {
+          "surface": "Strecke 11411",
+          "char_start": 1967,
+          "char_end": 1980,
+          "heading": "1.2 Örtlichkeit und örtliche Verhältnisse",
+          "page": 11,
+          "evidence": "ngen. Das Zugsicherungssystem im Bf Wien Süßenbrunn ist streckenseitig mit PZBGleismagneten ausgeführt. Im km 0,413 der Strecke 11411, 300 m vor dem AS 'H21', ist ein 500 Hz PZB-Gleismagnet eingerichtet. Nach dem AS 'H21' mündet die Strecke 11411 bei de"
+        },
+        {
+          "surface": "11411",
+          "char_start": 1975,
+          "char_end": 1980,
+          "heading": "1.2 Örtlichkeit und örtliche Verhältnisse",
+          "page": 11,
+          "evidence": "s Zugsicherungssystem im Bf Wien Süßenbrunn ist streckenseitig mit PZBGleismagneten ausgeführt. Im km 0,413 der Strecke 11411, 300 m vor dem AS 'H21', ist ein 500 Hz PZB-Gleismagnet eingerichtet. Nach dem AS 'H21' mündet die Strecke 11411 bei de"
+        },
+        {
+          "surface": "Strecke 11411",
+          "char_start": 2080,
+          "char_end": 2093,
+          "heading": "1.2 Örtlichkeit und örtliche Verhältnisse",
+          "page": 11,
+          "evidence": "13 der Strecke 11411, 300 m vor dem AS 'H21', ist ein 500 Hz PZB-Gleismagnet eingerichtet. Nach dem AS 'H21' mündet die Strecke 11411 bei der Weiche 1 in die Strecke 11401. Abbildung 1 Skizze Eisenbahnlinien Wien Quelle: SUB Abbildung 1 zeigt eine Skizz"
+        },
+        {
+          "surface": "11411",
+          "char_start": 2088,
+          "char_end": 2093,
+          "heading": "1.2 Örtlichkeit und örtliche Verhältnisse",
+          "page": 11,
+          "evidence": "trecke 11411, 300 m vor dem AS 'H21', ist ein 500 Hz PZB-Gleismagnet eingerichtet. Nach dem AS 'H21' mündet die Strecke 11411 bei der Weiche 1 in die Strecke 11401. Abbildung 1 Skizze Eisenbahnlinien Wien Quelle: SUB Abbildung 1 zeigt eine Skizz"
+        },
+        {
+          "surface": "Strecke 11411",
+          "char_start": 2335,
+          "char_end": 2348,
+          "heading": "Abbildung 3 VzG mit Ereignisstelle im km 0,060 der Strecke 11411",
+          "page": 15,
+          "evidence": "der Eisenbahnlinien in Wien mit der Ereignisstelle im km 11,027. ## Abbildung 3 VzG mit Ereignisstelle im km 0,060 der Strecke 11411 Quelle: IB / SUB Gemäß VzG ist im Vorfallsbereich am Streckengleis 1, Richtung 2, eine örtlich zulässige Geschwindigkei"
+        },
+        {
+          "surface": "11411",
+          "char_start": 2343,
+          "char_end": 2348,
+          "heading": "Abbildung 3 VzG mit Ereignisstelle im km 0,060 der Strecke 11411",
+          "page": 15,
+          "evidence": "nbahnlinien in Wien mit der Ereignisstelle im km 11,027. ## Abbildung 3 VzG mit Ereignisstelle im km 0,060 der Strecke 11411 Quelle: IB / SUB Gemäß VzG ist im Vorfallsbereich am Streckengleis 1, Richtung 2, eine örtlich zulässige Geschwindigkei"
+        },
+        {
+          "surface": "Strecke 11411",
+          "char_start": 3092,
+          "char_end": 3105,
+          "heading": "Abbildung 3 VzG mit Ereignisstelle im km 0,060 der Strecke 11411",
+          "page": 15,
+          "evidence": "bereich dar. Der Bereich reicht vom Einfahrsignal 'W' im km 17,900 der Strecke 11601 bis zur Einmündung im km 0,000 der Strecke 11411 (= km 10,967 der Strecke 11401). Im VzG der Strecke 11411 wird durch die durchgehende Linie eine örtlich zulässige Gesc"
+        },
+        {
+          "surface": "11411",
+          "char_start": 3100,
+          "char_end": 3105,
+          "heading": "Abbildung 3 VzG mit Ereignisstelle im km 0,060 der Strecke 11411",
+          "page": 15,
+          "evidence": "dar. Der Bereich reicht vom Einfahrsignal 'W' im km 17,900 der Strecke 11601 bis zur Einmündung im km 0,000 der Strecke 11411 (= km 10,967 der Strecke 11401). Im VzG der Strecke 11411 wird durch die durchgehende Linie eine örtlich zulässige Gesc"
+        },
+        {
+          "surface": "Strecke 11411",
+          "char_start": 3150,
+          "char_end": 3163,
+          "heading": "Abbildung 3 VzG mit Ereignisstelle im km 0,060 der Strecke 11411",
+          "page": 15,
+          "evidence": "m 17,900 der Strecke 11601 bis zur Einmündung im km 0,000 der Strecke 11411 (= km 10,967 der Strecke 11401). Im VzG der Strecke 11411 wird durch die durchgehende Linie eine örtlich zulässige Geschwindigkeit von 120 km/h angegeben. Dies steht im Widerspr"
+        },
+        {
+          "surface": "11411",
+          "char_start": 3158,
+          "char_end": 3163,
+          "heading": "Abbildung 3 VzG mit Ereignisstelle im km 0,060 der Strecke 11411",
+          "page": 15,
+          "evidence": "der Strecke 11601 bis zur Einmündung im km 0,000 der Strecke 11411 (= km 10,967 der Strecke 11401). Im VzG der Strecke 11411 wird durch die durchgehende Linie eine örtlich zulässige Geschwindigkeit von 120 km/h angegeben. Dies steht im Widerspr"
+        },
+        {
+          "surface": "Strecke 11411",
+          "char_start": 5769,
+          "char_end": 5782,
+          "heading": "2.1.2 Ist-Situation",
+          "page": 21,
+          "evidence": "f einer signalmäßig tauglichen Fahrstraße durch den Bf Wien Süßenbrunn. Zeitgleich fuhr der Personenzug Z 29795 auf der Strecke 11411 in Richtung des 'Halt' zeigenden AS 'H21'. Das Vorfahren des Güterzugs Z 47001 wurde gemäß der Verfahrensanweisung 'Abw"
+        },
+        {
+          "surface": "11411",
+          "char_start": 5777,
+          "char_end": 5782,
+          "heading": "2.1.2 Ist-Situation",
+          "page": 21,
+          "evidence": "signalmäßig tauglichen Fahrstraße durch den Bf Wien Süßenbrunn. Zeitgleich fuhr der Personenzug Z 29795 auf der Strecke 11411 in Richtung des 'Halt' zeigenden AS 'H21'. Das Vorfahren des Güterzugs Z 47001 wurde gemäß der Verfahrensanweisung 'Abw"
+        },
+        {
+          "surface": "Strecke 11411",
+          "char_start": 6188,
+          "char_end": 6201,
+          "heading": "2.1.2 Ist-Situation",
+          "page": 21,
+          "evidence": "erwartenden Konsequenzen, vor allem des Trassenkapazitätsverlustes beim Anfahren des Zuges, festgelegt. Das ES 'W' der Strecke 11411 signalisierte Z 29795 'Frei mit 60 km/h' und das am selben Standort befindliche VS 'h' den Signalbegriff 'Vorsicht'. Da"
+        },
+        {
+          "surface": "11411",
+          "char_start": 6196,
+          "char_end": 6201,
+          "heading": "2.1.2 Ist-Situation",
+          "page": 21,
+          "evidence": "nden Konsequenzen, vor allem des Trassenkapazitätsverlustes beim Anfahren des Zuges, festgelegt. Das ES 'W' der Strecke 11411 signalisierte Z 29795 'Frei mit 60 km/h' und das am selben Standort befindliche VS 'h' den Signalbegriff 'Vorsicht'. Da"
+        },
+        {
+          "surface": "Strecke 11411",
+          "char_start": 6675,
+          "char_end": 6688,
+          "heading": "2.1.2 Ist-Situation",
+          "page": 21,
+          "evidence": "systems mit der Wachsamkeitstaste der PZB 60. Unter Einhaltung der signalisierten Geschwindigkeit von 60 km/h wurde die Strecke 11411 Richtung Weiche 1 befahren, wobei die Entfernung bis zum AS 'H21' ca. 761 m beträgt. Die Strecke 11411 verläuft nach de"
+        },
+        {
+          "surface": "11411",
+          "char_start": 6683,
+          "char_end": 6688,
+          "heading": "2.1.2 Ist-Situation",
+          "page": 21,
+          "evidence": "mit der Wachsamkeitstaste der PZB 60. Unter Einhaltung der signalisierten Geschwindigkeit von 60 km/h wurde die Strecke 11411 Richtung Weiche 1 befahren, wobei die Entfernung bis zum AS 'H21' ca. 761 m beträgt. Die Strecke 11411 verläuft nach de"
+        },
+        {
+          "surface": "Strecke 11411",
+          "char_start": 6778,
+          "char_end": 6791,
+          "heading": "2.1.2 Ist-Situation",
+          "page": 21,
+          "evidence": "0 km/h wurde die Strecke 11411 Richtung Weiche 1 befahren, wobei die Entfernung bis zum AS 'H21' ca. 761 m beträgt. Die Strecke 11411 verläuft nach dem Rechtsbogen ca. 500 m annähernd parallel zur Strecke 11401 bis zur Weiche 1. Der/Die Tfzf des auf der"
+        },
+        {
+          "surface": "11411",
+          "char_start": 6786,
+          "char_end": 6791,
+          "heading": "2.1.2 Ist-Situation",
+          "page": 21,
+          "evidence": "urde die Strecke 11411 Richtung Weiche 1 befahren, wobei die Entfernung bis zum AS 'H21' ca. 761 m beträgt. Die Strecke 11411 verläuft nach dem Rechtsbogen ca. 500 m annähernd parallel zur Strecke 11401 bis zur Weiche 1. Der/Die Tfzf des auf der"
+        },
+        {
+          "surface": "Strecke 11411",
+          "char_start": 11180,
+          "char_end": 11193,
+          "heading": "2.7.3 Situation für Z 29795",
+          "page": 40,
+          "evidence": "ch reagieren zu können. Er achtet auch darauf, ob dem Zug Signale gegeben werden. ' ## 2.7.3 Situation für Z 29795 Die Strecke 11411 zweigt bei Weiche 75 von der Strecke 11601 ab. Die Weiche ist in der Ablenkung mit einer maximalen Geschwindigkeit von"
+        },
+        {
+          "surface": "11411",
+          "char_start": 11188,
+          "char_end": 11193,
+          "heading": "2.7.3 Situation für Z 29795",
+          "page": 40,
+          "evidence": "eren zu können. Er achtet auch darauf, ob dem Zug Signale gegeben werden. ' ## 2.7.3 Situation für Z 29795 Die Strecke 11411 zweigt bei Weiche 75 von der Strecke 11601 ab. Die Weiche ist in der Ablenkung mit einer maximalen Geschwindigkeit von"
+        },
+        {
+          "surface": "Str 11411",
+          "char_start": 25226,
+          "char_end": 25235,
+          "heading": "Bf Wien Süßenbrunn:",
+          "page": 69,
+          "evidence": "Sinne des § 11 Abs. 1 EisbBBV ein Bahnhof, welcher zur freien Strecke jeweils durch Einfahrsignale abgegrenzt ist. Die Str 11411 'Abzww Süßenbrunn-West (in Sue)=Abzww Süßenbrunn-Nord (in Sue)' ist das Verbindungsgleis zweier durchgehender Hauptglei"
+        },
+        {
+          "surface": "Str 11411 'Abzww Süßenbrunn-West (in Sue)=Abzww Süßenbrunn-Nord (in Sue)'",
+          "char_start": 25226,
+          "char_end": 25299,
+          "heading": "Bf Wien Süßenbrunn:",
+          "page": 69,
+          "evidence": "Sinne des § 11 Abs. 1 EisbBBV ein Bahnhof, welcher zur freien Strecke jeweils durch Einfahrsignale abgegrenzt ist. Die Str 11411 'Abzww Süßenbrunn-West (in Sue)=Abzww Süßenbrunn-Nord (in Sue)' ist das Verbindungsgleis zweier durchgehender Hauptgleise, welche innerhalb des Bahnhofs liegen. ## DA 30.04.23 Anlage"
+        },
+        {
+          "surface": "11411",
+          "char_start": 25230,
+          "char_end": 25235,
+          "heading": "Bf Wien Süßenbrunn:",
+          "page": 69,
+          "evidence": "ne des § 11 Abs. 1 EisbBBV ein Bahnhof, welcher zur freien Strecke jeweils durch Einfahrsignale abgegrenzt ist. Die Str 11411 'Abzww Süßenbrunn-West (in Sue)=Abzww Süßenbrunn-Nord (in Sue)' ist das Verbindungsgleis zweier durchgehender Hauptglei"
+        },
+        {
+          "surface": "Strecke 11411",
+          "char_start": 26040,
+          "char_end": 26053,
+          "heading": "DA 30.04.23 Anlage 25:",
+          "page": 70,
+          "evidence": "trecke übergehen können, oder sich die Anzahl der Streckengleise ändert. In der Definition des Bahnhofsgleis 521 als IB-Strecke 11411 wird eine Unstimmigkeit gesehen, da diese innerhalb des Bf Wien Süßenbrunn liegt. Aus den Erläuterungen des IB geht her"
+        },
+        {
+          "surface": "11411",
+          "char_start": 26048,
+          "char_end": 26053,
+          "heading": "DA 30.04.23 Anlage 25:",
+          "page": 70,
+          "evidence": "bergehen können, oder sich die Anzahl der Streckengleise ändert. In der Definition des Bahnhofsgleis 521 als IB-Strecke 11411 wird eine Unstimmigkeit gesehen, da diese innerhalb des Bf Wien Süßenbrunn liegt. Aus den Erläuterungen des IB geht her"
+        },
+        {
+          "surface": "Strecke 11411",
+          "char_start": 26948,
+          "char_end": 26961,
+          "heading": "VzG der Strecke 11411:",
+          "page": 70,
+          "evidence": "htlich der Eisenbahnsicherungsanlagen (z.B. Signalbezeichnungen oder Situierung von Streckeneinrichtungen). ## VzG der Strecke 11411: Für die Str 11411 wird im VzG eine örtlich zulässige Geschwindigkeit von 120 km/h ausgewiesen. Die Weiche 75 (Abzww Sü"
+        },
+        {
+          "surface": "11411",
+          "char_start": 26956,
+          "char_end": 26961,
+          "heading": "VzG der Strecke 11411:",
+          "page": 70,
+          "evidence": "er Eisenbahnsicherungsanlagen (z.B. Signalbezeichnungen oder Situierung von Streckeneinrichtungen). ## VzG der Strecke 11411: Für die Str 11411 wird im VzG eine örtlich zulässige Geschwindigkeit von 120 km/h ausgewiesen. Die Weiche 75 (Abzww Sü"
+        },
+        {
+          "surface": "Str 11411",
+          "char_start": 26971,
+          "char_end": 26980,
+          "heading": "VzG der Strecke 11411:",
+          "page": 70,
+          "evidence": "herungsanlagen (z.B. Signalbezeichnungen oder Situierung von Streckeneinrichtungen). ## VzG der Strecke 11411: Für die Str 11411 wird im VzG eine örtlich zulässige Geschwindigkeit von 120 km/h ausgewiesen. Die Weiche 75 (Abzww Süßenbrunn-Nord (in S"
+        },
+        {
+          "surface": "11411",
+          "char_start": 26975,
+          "char_end": 26980,
+          "heading": "VzG der Strecke 11411:",
+          "page": 70,
+          "evidence": "ngsanlagen (z.B. Signalbezeichnungen oder Situierung von Streckeneinrichtungen). ## VzG der Strecke 11411: Für die Str 11411 wird im VzG eine örtlich zulässige Geschwindigkeit von 120 km/h ausgewiesen. Die Weiche 75 (Abzww Süßenbrunn-Nord (in S"
+        },
+        {
+          "surface": "Str 11411",
+          "char_start": 27118,
+          "char_end": 27127,
+          "heading": "VzG der Strecke 11411:",
+          "page": 70,
+          "evidence": "örtlich zulässige Geschwindigkeit von 120 km/h ausgewiesen. Die Weiche 75 (Abzww Süßenbrunn-Nord (in Sue)), bei der die Str 11411 von der Str 11601 abzweigt, ist jedoch in der Ablenkung laut Weichentabelle nur mit maximal 60 km/h befahrbar. Gemäß §"
+        },
+        {
+          "surface": "11411",
+          "char_start": 27122,
+          "char_end": 27127,
+          "heading": "VzG der Strecke 11411:",
+          "page": 70,
+          "evidence": "ich zulässige Geschwindigkeit von 120 km/h ausgewiesen. Die Weiche 75 (Abzww Süßenbrunn-Nord (in Sue)), bei der die Str 11411 von der Str 11601 abzweigt, ist jedoch in der Ablenkung laut Weichentabelle nur mit maximal 60 km/h befahrbar. Gemäß §"
+        },
+        {
+          "surface": "Str 11411",
+          "char_start": 28166,
+          "char_end": 28175,
+          "heading": "VzG der Strecke 11411:",
+          "page": 70,
+          "evidence": "tellungnahme des VAI wird auf die Rechtslage bezüglich des 'Verzeichnis örtlich zulässiger Geschwindigkeiten (VzG)' der Str 11411 eingegangen (siehe Anhang 1). ## Abkürzungen Abzww., Absatz = Abzweigweiche. ARAMIS, Absatz = Advanced Railway Automa"
+        },
+        {
+          "surface": "11411",
+          "char_start": 28170,
+          "char_end": 28175,
+          "heading": "VzG der Strecke 11411:",
+          "page": 70,
+          "evidence": "ungnahme des VAI wird auf die Rechtslage bezüglich des 'Verzeichnis örtlich zulässiger Geschwindigkeiten (VzG)' der Str 11411 eingegangen (siehe Anhang 1). ## Abkürzungen Abzww., Absatz = Abzweigweiche. ARAMIS, Absatz = Advanced Railway Automa"
+        }
+      ]
+    },
+    {
+      "name": "11601",
+      "surfaces": [
+        "IB - Strecke 11601",
+        "Strecke 11601",
+        "11601",
+        "Str 11601",
+        "Strecke 11601 (W.Mat.-Laxenburg (in Wbf)=Laa a.d.Thaya)"
+      ],
+      "category": "line",
+      "relation": "route_point",
+      "relation_detail": "line travelled by Z 29795",
+      "confidence": 1.0,
+      "mentions": [
+        {
+          "surface": "IB - Strecke 11601",
+          "char_start": 582,
+          "char_end": 600,
+          "heading": "1.2 Örtlichkeit und örtliche Verhältnisse",
+          "page": 10,
+          "evidence": "ächst Bernhardstal Fbf(Breclav)) - IB - Strecke 11411 (Abzww Süßenbrunn-West (in Sue)=Abzww Süßenbrunn-Nord (in Sue)) - IB - Strecke 11601 (W.Mat.-Laxenburg (in Wbf)=Laa a.d.Thaya) - Bf Wien Süßenbrunn - Weiche 1 - km 11,027 (Strecke 11401) - km 0,060 (Strec"
+        },
+        {
+          "surface": "Strecke 11601",
+          "char_start": 587,
+          "char_end": 600,
+          "heading": "1.2 Örtlichkeit und örtliche Verhältnisse",
+          "page": 10,
+          "evidence": "Bernhardstal Fbf(Breclav)) - IB - Strecke 11411 (Abzww Süßenbrunn-West (in Sue)=Abzww Süßenbrunn-Nord (in Sue)) - IB - Strecke 11601 (W.Mat.-Laxenburg (in Wbf)=Laa a.d.Thaya) - Bf Wien Süßenbrunn - Weiche 1 - km 11,027 (Strecke 11401) - km 0,060 (Strec"
+        },
+        {
+          "surface": "Strecke 11601 (W.Mat.-Laxenburg (in Wbf)=Laa a.d.Thaya)",
+          "char_start": 587,
+          "char_end": 642,
+          "heading": "1.2 Örtlichkeit und örtliche Verhältnisse",
+          "page": 10,
+          "evidence": "Bernhardstal Fbf(Breclav)) - IB - Strecke 11411 (Abzww Süßenbrunn-West (in Sue)=Abzww Süßenbrunn-Nord (in Sue)) - IB - Strecke 11601 (W.Mat.-Laxenburg (in Wbf)=Laa a.d.Thaya) - Bf Wien Süßenbrunn - Weiche 1 - km 11,027 (Strecke 11401) - km 0,060 (Strecke 11411) Die Ereignisstelle liegt auf dem"
+        },
+        {
+          "surface": "11601",
+          "char_start": 595,
+          "char_end": 600,
+          "heading": "1.2 Örtlichkeit und örtliche Verhältnisse",
+          "page": 10,
+          "evidence": "dstal Fbf(Breclav)) - IB - Strecke 11411 (Abzww Süßenbrunn-West (in Sue)=Abzww Süßenbrunn-Nord (in Sue)) - IB - Strecke 11601 (W.Mat.-Laxenburg (in Wbf)=Laa a.d.Thaya) - Bf Wien Süßenbrunn - Weiche 1 - km 11,027 (Strecke 11401) - km 0,060 (Strec"
+        },
+        {
+          "surface": "Strecke 11601",
+          "char_start": 1190,
+          "char_end": 1203,
+          "heading": "1.2 Örtlichkeit und örtliche Verhältnisse",
+          "page": 10,
+          "evidence": "iswechselbetrieb und der Fahrordnung rechts. Die Strecke 11411 ist die eingleisige Verbindung der Strecke 11401 mit der Strecke 11601. Der Vorfallbereich wird vom Zstw Süßenbrunn fernbedient. Die Strecke 11411 verläuft im Vorfallbereich von Gerasdorf ko"
+        },
+        {
+          "surface": "11601",
+          "char_start": 1198,
+          "char_end": 1203,
+          "heading": "1.2 Örtlichkeit und örtliche Verhältnisse",
+          "page": 10,
+          "evidence": "lbetrieb und der Fahrordnung rechts. Die Strecke 11411 ist die eingleisige Verbindung der Strecke 11401 mit der Strecke 11601. Der Vorfallbereich wird vom Zstw Süßenbrunn fernbedient. Die Strecke 11411 verläuft im Vorfallbereich von Gerasdorf ko"
+        },
+        {
+          "surface": "Strecke 11601",
+          "char_start": 3043,
+          "char_end": 3056,
+          "heading": "Abbildung 3 VzG mit Ereignisstelle im km 0,060 der Strecke 11411",
+          "page": 15,
+          "evidence": "bzw. Herabsetzung der Geschwindigkeit im Weichenbereich dar. Der Bereich reicht vom Einfahrsignal 'W' im km 17,900 der Strecke 11601 bis zur Einmündung im km 0,000 der Strecke 11411 (= km 10,967 der Strecke 11401). Im VzG der Strecke 11411 wird durch d"
+        },
+        {
+          "surface": "11601",
+          "char_start": 3051,
+          "char_end": 3056,
+          "heading": "Abbildung 3 VzG mit Ereignisstelle im km 0,060 der Strecke 11411",
+          "page": 15,
+          "evidence": "rabsetzung der Geschwindigkeit im Weichenbereich dar. Der Bereich reicht vom Einfahrsignal 'W' im km 17,900 der Strecke 11601 bis zur Einmündung im km 0,000 der Strecke 11411 (= km 10,967 der Strecke 11401). Im VzG der Strecke 11411 wird durch d"
+        },
+        {
+          "surface": "Strecke 11601",
+          "char_start": 11223,
+          "char_end": 11236,
+          "heading": "2.7.3 Situation für Z 29795",
+          "page": 40,
+          "evidence": "uf, ob dem Zug Signale gegeben werden. ' ## 2.7.3 Situation für Z 29795 Die Strecke 11411 zweigt bei Weiche 75 von der Strecke 11601 ab. Die Weiche ist in der Ablenkung mit einer maximalen Geschwindigkeit von 60 km/h zu befahren, welche durch das ES 'W"
+        },
+        {
+          "surface": "11601",
+          "char_start": 11231,
+          "char_end": 11236,
+          "heading": "2.7.3 Situation für Z 29795",
+          "page": 40,
+          "evidence": "em Zug Signale gegeben werden. ' ## 2.7.3 Situation für Z 29795 Die Strecke 11411 zweigt bei Weiche 75 von der Strecke 11601 ab. Die Weiche ist in der Ablenkung mit einer maximalen Geschwindigkeit von 60 km/h zu befahren, welche durch das ES 'W"
+        },
+        {
+          "surface": "Str 11601",
+          "char_start": 27136,
+          "char_end": 27145,
+          "heading": "VzG der Strecke 11411:",
+          "page": 70,
+          "evidence": "Geschwindigkeit von 120 km/h ausgewiesen. Die Weiche 75 (Abzww Süßenbrunn-Nord (in Sue)), bei der die Str 11411 von der Str 11601 abzweigt, ist jedoch in der Ablenkung laut Weichentabelle nur mit maximal 60 km/h befahrbar. Gemäß § 11 Abs. 16 EisbBBV"
+        },
+        {
+          "surface": "11601",
+          "char_start": 27140,
+          "char_end": 27145,
+          "heading": "VzG der Strecke 11411:",
+          "page": 70,
+          "evidence": "hwindigkeit von 120 km/h ausgewiesen. Die Weiche 75 (Abzww Süßenbrunn-Nord (in Sue)), bei der die Str 11411 von der Str 11601 abzweigt, ist jedoch in der Ablenkung laut Weichentabelle nur mit maximal 60 km/h befahrbar. Gemäß § 11 Abs. 16 EisbBBV"
+        }
+      ]
+    },
+    {
+      "name": "Weiche 1",
+      "surfaces": [
+        "Weiche 1"
+      ],
+      "category": "switch",
+      "relation": "site",
+      "relation_detail": "switch of collision",
+      "confidence": 1.0,
+      "mentions": [
+        {
+          "surface": "Weiche 1",
+          "char_start": 309,
+          "char_end": 317,
+          "heading": "Hergang",
+          "page": 9,
+          "evidence": "enden, Güterzug Z 47001. Z 29795 konnte vor dem 'Halt' zeigenden Ausfahrsignal 'H21' nicht anhalten und kollidierte auf Weiche 1 seitlich mit Z 47001 (Flankenfahrt). ## 1.2 Örtlichkeit und örtliche Verhältnisse - IB - Strecke 11401 (Wien Praterste"
+        },
+        {
+          "surface": "Weiche 1",
+          "char_start": 666,
+          "char_end": 674,
+          "heading": "1.2 Örtlichkeit und örtliche Verhältnisse",
+          "page": 10,
+          "evidence": ")=Abzww Süßenbrunn-Nord (in Sue)) - IB - Strecke 11601 (W.Mat.-Laxenburg (in Wbf)=Laa a.d.Thaya) - Bf Wien Süßenbrunn - Weiche 1 - km 11,027 (Strecke 11401) - km 0,060 (Strecke 11411) Die Ereignisstelle liegt auf dem Schnittpunkt der Strecke 11401"
+        },
+        {
+          "surface": "Weiche 1",
+          "char_start": 1459,
+          "char_end": 1467,
+          "heading": "1.2 Örtlichkeit und örtliche Verhältnisse",
+          "page": 10,
+          "evidence": "echtsbogen, danach annähernd parallel und fallend, mit bis zu 11 ‰, zur Strecke 11401. Die Kollision ereignete sich auf Weiche 1, welche durch das Ausfahrsignal 'H21' abgesichert wurde (Flankenschutzeinrichtung gem. § 4 Abs. 11 - 30.01 Betriebsvors"
+        },
+        {
+          "surface": "Weiche 1",
+          "char_start": 2102,
+          "char_end": 2110,
+          "heading": "1.2 Örtlichkeit und örtliche Verhältnisse",
+          "page": 11,
+          "evidence": "300 m vor dem AS 'H21', ist ein 500 Hz PZB-Gleismagnet eingerichtet. Nach dem AS 'H21' mündet die Strecke 11411 bei der Weiche 1 in die Strecke 11401. Abbildung 1 Skizze Eisenbahnlinien Wien Quelle: SUB Abbildung 1 zeigt eine Skizze der Eisenbahnli"
+        },
+        {
+          "surface": "Weiche 1",
+          "char_start": 6698,
+          "char_end": 6706,
+          "heading": "2.1.2 Ist-Situation",
+          "page": 21,
+          "evidence": "keitstaste der PZB 60. Unter Einhaltung der signalisierten Geschwindigkeit von 60 km/h wurde die Strecke 11411 Richtung Weiche 1 befahren, wobei die Entfernung bis zum AS 'H21' ca. 761 m beträgt. Die Strecke 11411 verläuft nach dem Rechtsbogen ca."
+        },
+        {
+          "surface": "Weiche 1",
+          "char_start": 6877,
+          "char_end": 6885,
+          "heading": "2.1.2 Ist-Situation",
+          "page": 21,
+          "evidence": ". 761 m beträgt. Die Strecke 11411 verläuft nach dem Rechtsbogen ca. 500 m annähernd parallel zur Strecke 11401 bis zur Weiche 1. Der/Die Tfzf des auf der Strecke 11401 mit einer Geschwindigkeit von ca. 80 km/h fahrenden Z 47001 bemerkte den rechts"
+        },
+        {
+          "surface": "Weiche 1",
+          "char_start": 7082,
+          "char_end": 7090,
+          "heading": "2.1.2 Ist-Situation",
+          "page": 21,
+          "evidence": "km/h fahrenden Z 47001 bemerkte den rechts daneben fahrenden Z 29795. Als er/sie keine Verzögerung des Z 29795 vor der Weiche 1 wahrnahm und die Gefahr einer Kollision erkannte, leitete er/sie sofort eine Schnellbremsung ein und gab mehrfach das S"
+        },
+        {
+          "surface": "Weiche 1",
+          "char_start": 7723,
+          "char_end": 7731,
+          "heading": "2.1.2 Ist-Situation",
+          "page": 21,
+          "evidence": "on 50 km/h wurde durch eine 2000 Hz Beeinflussung eine Zwangsbremsung eingeleitet. Um 19:41 Uhr kollidierte Z 29795 auf Weiche 1 seitlich mit dem Tfz des Z 47001, wobei durch die Vorwärtsbewegung des Güterzugs dessen erste fünf Wagen in Fahrtrichtu"
+        },
+        {
+          "surface": "Weiche 1",
+          "char_start": 8180,
+          "char_end": 8188,
+          "heading": "2.1.2 Ist-Situation",
+          "page": 23,
+          "evidence": "kam Z 47001 mit der Zugspitze im km 10,935 der Strecke 11401 zum Stillstand. Z 29795 kam 58 m nach dem AS 'H21' auf der Weiche 1 zum Stillstand. Abbildung 7 Fahrzeuge nach der Kollision Quelle: PI / SUB Abbildung 7 zeigt die beteiligten Züge nach d"
+        },
+        {
+          "surface": "Weiche 1",
+          "char_start": 13862,
+          "char_end": 13870,
+          "heading": "6.1 Betriebliche Situation",
+          "page": 47,
+          "evidence": "IS Steckenspiegel mit den grün hinterlegten Fahrstraßen für Z 29795 (rot markiert) und Z 47001 (blau markiert). Vor der Weiche 1 (gelb markiert) endet die Fahrstraße des Z 29795 beim AS 'H21', während die Fahrstraße für Z 47001 durchgehend gestellt"
+        }
+      ]
+    },
+    {
+      "name": "Weiche 75",
+      "surfaces": [
+        "Weiche 75",
+        "Weiche 75 (Abzww Süßenbrunn-Nord (in Sue))",
+        "Abzww Süßenbrunn-Nord (in Sue)"
+      ],
+      "category": "switch",
+      "relation": "route_point",
+      "relation_detail": "switch passed by Z 29795",
+      "confidence": 1.0,
+      "mentions": [
+        {
+          "surface": "Abzww Süßenbrunn-Nord (in Sue)",
+          "char_start": 548,
+          "char_end": 578,
+          "heading": "1.2 Örtlichkeit und örtliche Verhältnisse",
+          "page": 10,
+          "evidence": "Praterstern (in Nw)=Staatsgrenze nächst Bernhardstal Fbf(Breclav)) - IB - Strecke 11411 (Abzww Süßenbrunn-West (in Sue)=Abzww Süßenbrunn-Nord (in Sue)) - IB - Strecke 11601 (W.Mat.-Laxenburg (in Wbf)=Laa a.d.Thaya) - Bf Wien Süßenbrunn - Weiche 1 - km 11,027 (Strecke 11"
+        },
+        {
+          "surface": "Weiche 75",
+          "char_start": 3354,
+          "char_end": 3363,
+          "heading": "Abbildung 3 VzG mit Ereignisstelle im km 0,060 der Strecke 11411",
+          "page": 15,
+          "evidence": "it von 120 km/h angegeben. Dies steht im Widerspruch zu den technisch möglichen Gegebenheiten der Infrastruktur, da die Weiche 75, aufgrund ihrer Bauart, in der Ablenkung gemäß Weichentabelle mit maximal 60 km/h zu befahren ist. Auf diesen Umstand w"
+        },
+        {
+          "surface": "Abzww Süßenbrunn-Nord (in Sue)",
+          "char_start": 4071,
+          "char_end": 4101,
+          "heading": "1.6.3 Auszug aus Buchfahrplan für Z 29795",
+          "page": 18,
+          "evidence": "rfügung gestellt. Die im Buchfahrplan für Z 29795 angegebene örtlich zulässige Geschwindigkeit von 120 km/h im Bereich 'Abzww Süßenbrunn-Nord (in Sue)' steht im Widerspruch zu den technisch möglichen Gegebenheiten der Infrastruktur, da die Weiche 75, aufgrund ihrer Baua"
+        },
+        {
+          "surface": "Weiche 75",
+          "char_start": 4191,
+          "char_end": 4200,
+          "heading": "1.6.3 Auszug aus Buchfahrplan für Z 29795",
+          "page": 18,
+          "evidence": "Abzww Süßenbrunn-Nord (in Sue)' steht im Widerspruch zu den technisch möglichen Gegebenheiten der Infrastruktur, da die Weiche 75, aufgrund ihrer Bauart, in der Ablenkung gemäß Weichentabelle mit maximal 60 km/h zu befahren ist. Auf diesen Umstand w"
+        },
+        {
+          "surface": "Weiche 75",
+          "char_start": 11205,
+          "char_end": 11214,
+          "heading": "2.7.3 Situation für Z 29795",
+          "page": 40,
+          "evidence": "r achtet auch darauf, ob dem Zug Signale gegeben werden. ' ## 2.7.3 Situation für Z 29795 Die Strecke 11411 zweigt bei Weiche 75 von der Strecke 11601 ab. Die Weiche ist in der Ablenkung mit einer maximalen Geschwindigkeit von 60 km/h zu befahren,"
+        },
+        {
+          "surface": "Abzww Süßenbrunn-Nord (in Sue)",
+          "char_start": 25268,
+          "char_end": 25298,
+          "heading": "Bf Wien Süßenbrunn:",
+          "page": 69,
+          "evidence": ", welcher zur freien Strecke jeweils durch Einfahrsignale abgegrenzt ist. Die Str 11411 'Abzww Süßenbrunn-West (in Sue)=Abzww Süßenbrunn-Nord (in Sue)' ist das Verbindungsgleis zweier durchgehender Hauptgleise, welche innerhalb des Bahnhofs liegen. ## DA 30.04.23 Anlag"
+        },
+        {
+          "surface": "Weiche 75",
+          "char_start": 27062,
+          "char_end": 27071,
+          "heading": "VzG der Strecke 11411:",
+          "page": 70,
+          "evidence": "G der Strecke 11411: Für die Str 11411 wird im VzG eine örtlich zulässige Geschwindigkeit von 120 km/h ausgewiesen. Die Weiche 75 (Abzww Süßenbrunn-Nord (in Sue)), bei der die Str 11411 von der Str 11601 abzweigt, ist jedoch in der Ablenkung laut We"
+        },
+        {
+          "surface": "Weiche 75 (Abzww Süßenbrunn-Nord (in Sue))",
+          "char_start": 27062,
+          "char_end": 27104,
+          "heading": "VzG der Strecke 11411:",
+          "page": 70,
+          "evidence": "G der Strecke 11411: Für die Str 11411 wird im VzG eine örtlich zulässige Geschwindigkeit von 120 km/h ausgewiesen. Die Weiche 75 (Abzww Süßenbrunn-Nord (in Sue)), bei der die Str 11411 von der Str 11601 abzweigt, ist jedoch in der Ablenkung laut Weichentabelle nur mit maximal 60 k"
+        },
+        {
+          "surface": "Abzww Süßenbrunn-Nord (in Sue)",
+          "char_start": 27073,
+          "char_end": 27103,
+          "heading": "VzG der Strecke 11411:",
+          "page": 70,
+          "evidence": "ke 11411: Für die Str 11411 wird im VzG eine örtlich zulässige Geschwindigkeit von 120 km/h ausgewiesen. Die Weiche 75 (Abzww Süßenbrunn-Nord (in Sue)), bei der die Str 11411 von der Str 11601 abzweigt, ist jedoch in der Ablenkung laut Weichentabelle nur mit maximal 60"
+        }
+      ]
+    },
+    {
+      "name": "Ausfahrsignal 'H21'",
+      "surfaces": [
+        "Ausfahrsignal 'H21'",
+        "AS 'H21'",
+        "H21"
+      ],
+      "category": "signal",
+      "relation": "site",
+      "relation_detail": "passed at danger",
+      "confidence": 1.0,
+      "mentions": [
+        {
+          "surface": "Ausfahrsignal 'H21'",
+          "char_start": 254,
+          "char_end": 273,
+          "heading": "Hergang",
+          "page": 9,
+          "evidence": "em, in die gleiche Richtung fahrenden, von Breclav kommenden, Güterzug Z 47001. Z 29795 konnte vor dem 'Halt' zeigenden Ausfahrsignal 'H21' nicht anhalten und kollidierte auf Weiche 1 seitlich mit Z 47001 (Flankenfahrt). ## 1.2 Örtlichkeit und örtliche Verhä"
+        },
+        {
+          "surface": "H21",
+          "char_start": 269,
+          "char_end": 272,
+          "heading": "Hergang",
+          "page": 9,
+          "evidence": "che Richtung fahrenden, von Breclav kommenden, Güterzug Z 47001. Z 29795 konnte vor dem 'Halt' zeigenden Ausfahrsignal 'H21' nicht anhalten und kollidierte auf Weiche 1 seitlich mit Z 47001 (Flankenfahrt). ## 1.2 Örtlichkeit und örtliche Verh"
+        },
+        {
+          "surface": "Ausfahrsignal 'H21'",
+          "char_start": 1486,
+          "char_end": 1505,
+          "heading": "1.2 Örtlichkeit und örtliche Verhältnisse",
+          "page": 10,
+          "evidence": "d parallel und fallend, mit bis zu 11 ‰, zur Strecke 11401. Die Kollision ereignete sich auf Weiche 1, welche durch das Ausfahrsignal 'H21' abgesichert wurde (Flankenschutzeinrichtung gem. § 4 Abs. 11 - 30.01 Betriebsvorschrift V3). Auf eine mögliche Unstimmi"
+        },
+        {
+          "surface": "H21",
+          "char_start": 1501,
+          "char_end": 1504,
+          "heading": "1.2 Örtlichkeit und örtliche Verhältnisse",
+          "page": 10,
+          "evidence": "fallend, mit bis zu 11 ‰, zur Strecke 11401. Die Kollision ereignete sich auf Weiche 1, welche durch das Ausfahrsignal 'H21' abgesichert wurde (Flankenschutzeinrichtung gem. § 4 Abs. 11 - 30.01 Betriebsvorschrift V3). Auf eine mögliche Unstimm"
+        },
+        {
+          "surface": "AS 'H21'",
+          "char_start": 1996,
+          "char_end": 2004,
+          "heading": "1.2 Örtlichkeit und örtliche Verhältnisse",
+          "page": 11,
+          "evidence": "im Bf Wien Süßenbrunn ist streckenseitig mit PZBGleismagneten ausgeführt. Im km 0,413 der Strecke 11411, 300 m vor dem AS 'H21', ist ein 500 Hz PZB-Gleismagnet eingerichtet. Nach dem AS 'H21' mündet die Strecke 11411 bei der Weiche 1 in die Streck"
+        },
+        {
+          "surface": "H21",
+          "char_start": 2000,
+          "char_end": 2003,
+          "heading": "1.2 Örtlichkeit und örtliche Verhältnisse",
+          "page": 11,
+          "evidence": "Bf Wien Süßenbrunn ist streckenseitig mit PZBGleismagneten ausgeführt. Im km 0,413 der Strecke 11411, 300 m vor dem AS 'H21', ist ein 500 Hz PZB-Gleismagnet eingerichtet. Nach dem AS 'H21' mündet die Strecke 11411 bei der Weiche 1 in die Strec"
+        },
+        {
+          "surface": "AS 'H21'",
+          "char_start": 2060,
+          "char_end": 2068,
+          "heading": "1.2 Örtlichkeit und örtliche Verhältnisse",
+          "page": 11,
+          "evidence": "usgeführt. Im km 0,413 der Strecke 11411, 300 m vor dem AS 'H21', ist ein 500 Hz PZB-Gleismagnet eingerichtet. Nach dem AS 'H21' mündet die Strecke 11411 bei der Weiche 1 in die Strecke 11401. Abbildung 1 Skizze Eisenbahnlinien Wien Quelle: SUB Abb"
+        },
+        {
+          "surface": "H21",
+          "char_start": 2064,
+          "char_end": 2067,
+          "heading": "1.2 Örtlichkeit und örtliche Verhältnisse",
+          "page": 11,
+          "evidence": "führt. Im km 0,413 der Strecke 11411, 300 m vor dem AS 'H21', ist ein 500 Hz PZB-Gleismagnet eingerichtet. Nach dem AS 'H21' mündet die Strecke 11411 bei der Weiche 1 in die Strecke 11401. Abbildung 1 Skizze Eisenbahnlinien Wien Quelle: SUB Ab"
+        },
+        {
+          "surface": "AS 'H21'",
+          "char_start": 5816,
+          "char_end": 5824,
+          "heading": "2.1.2 Ist-Situation",
+          "page": 21,
+          "evidence": "den Bf Wien Süßenbrunn. Zeitgleich fuhr der Personenzug Z 29795 auf der Strecke 11411 in Richtung des 'Halt' zeigenden AS 'H21'. Das Vorfahren des Güterzugs Z 47001 wurde gemäß der Verfahrensanweisung 'Abweichungsmanagement' durch die Fdl unter Au"
+        },
+        {
+          "surface": "H21",
+          "char_start": 5820,
+          "char_end": 5823,
+          "heading": "2.1.2 Ist-Situation",
+          "page": 21,
+          "evidence": "Bf Wien Süßenbrunn. Zeitgleich fuhr der Personenzug Z 29795 auf der Strecke 11411 in Richtung des 'Halt' zeigenden AS 'H21'. Das Vorfahren des Güterzugs Z 47001 wurde gemäß der Verfahrensanweisung 'Abweichungsmanagement' durch die Fdl unter A"
+        },
+        {
+          "surface": "AS 'H21'",
+          "char_start": 6389,
+          "char_end": 6397,
+          "heading": "2.1.2 Ist-Situation",
+          "page": 21,
+          "evidence": "befindliche VS 'h' den Signalbegriff 'Vorsicht'. Dadurch war dem/der Tfzf ersichtlich, dass am zugehörigen Hauptsignal AS 'H21' der Signalbegriff 'Halt' zu erwarten ist. Beim Passieren des VS 'h' quittierte der/die Tfzf das Erkennen des Vorsignals"
+        },
+        {
+          "surface": "H21",
+          "char_start": 6393,
+          "char_end": 6396,
+          "heading": "2.1.2 Ist-Situation",
+          "page": 21,
+          "evidence": "indliche VS 'h' den Signalbegriff 'Vorsicht'. Dadurch war dem/der Tfzf ersichtlich, dass am zugehörigen Hauptsignal AS 'H21' der Signalbegriff 'Halt' zu erwarten ist. Beim Passieren des VS 'h' quittierte der/die Tfzf das Erkennen des Vorsignal"
+        },
+        {
+          "surface": "AS 'H21'",
+          "char_start": 6746,
+          "char_end": 6754,
+          "heading": "2.1.2 Ist-Situation",
+          "page": 21,
+          "evidence": "alisierten Geschwindigkeit von 60 km/h wurde die Strecke 11411 Richtung Weiche 1 befahren, wobei die Entfernung bis zum AS 'H21' ca. 761 m beträgt. Die Strecke 11411 verläuft nach dem Rechtsbogen ca. 500 m annähernd parallel zur Strecke 11401 bis z"
+        },
+        {
+          "surface": "H21",
+          "char_start": 6750,
+          "char_end": 6753,
+          "heading": "2.1.2 Ist-Situation",
+          "page": 21,
+          "evidence": "ierten Geschwindigkeit von 60 km/h wurde die Strecke 11411 Richtung Weiche 1 befahren, wobei die Entfernung bis zum AS 'H21' ca. 761 m beträgt. Die Strecke 11411 verläuft nach dem Rechtsbogen ca. 500 m annähernd parallel zur Strecke 11401 bis"
+        },
+        {
+          "surface": "AS 'H21'",
+          "char_start": 7314,
+          "char_end": 7322,
+          "heading": "2.1.2 Ist-Situation",
+          "page": 21,
+          "evidence": "b mehrfach das Signal 'Achtung' mit dem Makrofon ab. Der/Die Tfzf des Z 29795 leitete ca. 30 m vor dem 'Halt' zeigenden AS 'H21' eine EP-Bremsung bis zur höchsten Bremsstufe bei einer Geschwindigkeit von 55 km/h ein. Auslöser für diese Handlung war"
+        },
+        {
+          "surface": "H21",
+          "char_start": 7318,
+          "char_end": 7321,
+          "heading": "2.1.2 Ist-Situation",
+          "page": 21,
+          "evidence": "hrfach das Signal 'Achtung' mit dem Makrofon ab. Der/Die Tfzf des Z 29795 leitete ca. 30 m vor dem 'Halt' zeigenden AS 'H21' eine EP-Bremsung bis zur höchsten Bremsstufe bei einer Geschwindigkeit von 55 km/h ein. Auslöser für diese Handlung wa"
+        },
+        {
+          "surface": "AS 'H21'",
+          "char_start": 7538,
+          "char_end": 7546,
+          "heading": "2.1.2 Ist-Situation",
+          "page": 21,
+          "evidence": "r für diese Handlung war sowohl das Wahrnehmen des Z 47001 und dessen Makrofon, als auch das Erkennen des haltzeigenden AS 'H21'. Beim Passieren des AS 'H21' mit einer Geschwindigkeit von 50 km/h wurde durch eine 2000 Hz Beeinflussung eine Zwangsbr"
+        },
+        {
+          "surface": "H21",
+          "char_start": 7542,
+          "char_end": 7545,
+          "heading": "2.1.2 Ist-Situation",
+          "page": 21,
+          "evidence": "r diese Handlung war sowohl das Wahrnehmen des Z 47001 und dessen Makrofon, als auch das Erkennen des haltzeigenden AS 'H21'. Beim Passieren des AS 'H21' mit einer Geschwindigkeit von 50 km/h wurde durch eine 2000 Hz Beeinflussung eine Zwangsb"
+        },
+        {
+          "surface": "AS 'H21'",
+          "char_start": 7567,
+          "char_end": 7575,
+          "heading": "2.1.2 Ist-Situation",
+          "page": 21,
+          "evidence": "hl das Wahrnehmen des Z 47001 und dessen Makrofon, als auch das Erkennen des haltzeigenden AS 'H21'. Beim Passieren des AS 'H21' mit einer Geschwindigkeit von 50 km/h wurde durch eine 2000 Hz Beeinflussung eine Zwangsbremsung eingeleitet. Um 19:41"
+        },
+        {
+          "surface": "H21",
+          "char_start": 7571,
+          "char_end": 7574,
+          "heading": "2.1.2 Ist-Situation",
+          "page": 21,
+          "evidence": "as Wahrnehmen des Z 47001 und dessen Makrofon, als auch das Erkennen des haltzeigenden AS 'H21'. Beim Passieren des AS 'H21' mit einer Geschwindigkeit von 50 km/h wurde durch eine 2000 Hz Beeinflussung eine Zwangsbremsung eingeleitet. Um 19:41"
+        },
+        {
+          "surface": "AS 'H21'",
+          "char_start": 8163,
+          "char_end": 8171,
+          "heading": "2.1.2 Ist-Situation",
+          "page": 23,
+          "evidence": "ch der Kollision kam Z 47001 mit der Zugspitze im km 10,935 der Strecke 11401 zum Stillstand. Z 29795 kam 58 m nach dem AS 'H21' auf der Weiche 1 zum Stillstand. Abbildung 7 Fahrzeuge nach der Kollision Quelle: PI / SUB Abbildung 7 zeigt die beteil"
+        },
+        {
+          "surface": "H21",
+          "char_start": 8167,
+          "char_end": 8170,
+          "heading": "2.1.2 Ist-Situation",
+          "page": 23,
+          "evidence": "er Kollision kam Z 47001 mit der Zugspitze im km 10,935 der Strecke 11401 zum Stillstand. Z 29795 kam 58 m nach dem AS 'H21' auf der Weiche 1 zum Stillstand. Abbildung 7 Fahrzeuge nach der Kollision Quelle: PI / SUB Abbildung 7 zeigt die betei"
+        },
+        {
+          "surface": "AS 'H21'",
+          "char_start": 11410,
+          "char_end": 11418,
+          "heading": "2.7.3 Situation für Z 29795",
+          "page": 40,
+          "evidence": "en Geschwindigkeit von 60 km/h zu befahren, welche durch das ES 'W' signalisiert wurde. Im Falle eines 'Halt' zeigenden AS 'H21' bewirkt die 1000 Hz Beeinflussung beim VS 'h' (Signalstellung 'Achtung') eine Geschwindigkeitsüberwachung von 90 km/h n"
+        },
+        {
+          "surface": "H21",
+          "char_start": 11414,
+          "char_end": 11417,
+          "heading": "2.7.3 Situation für Z 29795",
+          "page": 40,
+          "evidence": "eschwindigkeit von 60 km/h zu befahren, welche durch das ES 'W' signalisiert wurde. Im Falle eines 'Halt' zeigenden AS 'H21' bewirkt die 1000 Hz Beeinflussung beim VS 'h' (Signalstellung 'Achtung') eine Geschwindigkeitsüberwachung von 90 km/h"
+        },
+        {
+          "surface": "AS 'H21'",
+          "char_start": 11767,
+          "char_end": 11775,
+          "heading": "2.7.3 Situation für Z 29795",
+          "page": 40,
+          "evidence": "eutet, dass bei Zügen, welche mit einer PZB 60 ausgerüstet sind, beim 500 Hz GM, welcher 300 m vor dem 'Halt' zeigenden AS 'H21' liegt, lediglich die Einhaltung der zulässigen Höchstgeschwindigkeit überprüft wird. Eine Überwachung der Reaktion des/"
+        },
+        {
+          "surface": "H21",
+          "char_start": 11771,
+          "char_end": 11774,
+          "heading": "2.7.3 Situation für Z 29795",
+          "page": 40,
+          "evidence": "t, dass bei Zügen, welche mit einer PZB 60 ausgerüstet sind, beim 500 Hz GM, welcher 300 m vor dem 'Halt' zeigenden AS 'H21' liegt, lediglich die Einhaltung der zulässigen Höchstgeschwindigkeit überprüft wird. Eine Überwachung der Reaktion des"
+        },
+        {
+          "surface": "AS 'H21'",
+          "char_start": 13652,
+          "char_end": 13660,
+          "heading": "6.1 Betriebliche Situation",
+          "page": 46,
+          "evidence": "is 011 zulässig war. Die Fahrstraße für den vom Bf Gerasdorf kommenden Z 29795 endet am Gleis 521 beim 'Halt' zeigenden AS 'H21'. Abbildung 16 Streckenspiegel ARAMIS Quelle: DU / SUB Abbildung 16 zeigt den ARAMIS Steckenspiegel mit den grün hinterl"
+        },
+        {
+          "surface": "H21",
+          "char_start": 13656,
+          "char_end": 13659,
+          "heading": "6.1 Betriebliche Situation",
+          "page": 46,
+          "evidence": "11 zulässig war. Die Fahrstraße für den vom Bf Gerasdorf kommenden Z 29795 endet am Gleis 521 beim 'Halt' zeigenden AS 'H21'. Abbildung 16 Streckenspiegel ARAMIS Quelle: DU / SUB Abbildung 16 zeigt den ARAMIS Steckenspiegel mit den grün hinter"
+        },
+        {
+          "surface": "AS 'H21'",
+          "char_start": 13925,
+          "char_end": 13933,
+          "heading": "6.1 Betriebliche Situation",
+          "page": 47,
+          "evidence": "9795 (rot markiert) und Z 47001 (blau markiert). Vor der Weiche 1 (gelb markiert) endet die Fahrstraße des Z 29795 beim AS 'H21', während die Fahrstraße für Z 47001 durchgehend gestellt ist (AS '301' zeigt 'Frei'). Es wurde der zu betrachtende Bere"
+        },
+        {
+          "surface": "H21",
+          "char_start": 13929,
+          "char_end": 13932,
+          "heading": "6.1 Betriebliche Situation",
+          "page": 47,
+          "evidence": "(rot markiert) und Z 47001 (blau markiert). Vor der Weiche 1 (gelb markiert) endet die Fahrstraße des Z 29795 beim AS 'H21', während die Fahrstraße für Z 47001 durchgehend gestellt ist (AS '301' zeigt 'Frei'). Es wurde der zu betrachtende Ber"
+        }
+      ]
+    },
+    {
+      "name": "AS '301'",
+      "surfaces": [
+        "AS '301'",
+        "301"
+      ],
+      "category": "signal",
+      "relation": "site",
+      "relation_detail": "cleared exit signal for Z 47001",
+      "confidence": 1.0,
+      "mentions": [
+        {
+          "surface": "AS '301'",
+          "char_start": 13455,
+          "char_end": 13463,
+          "heading": "6.1 Betriebliche Situation",
+          "page": 46,
+          "evidence": "hatte zum Vorfallszeitpunkt eine signalmäßig taugliche Fahrstraße für die Durchfahrt durch den Bf Wien Süßenbrunn. Das AS '301' signalisierte 'Frei', sodass die Fahrt von Gleis 301 in Richtung Gleis 011 zulässig war. Die Fahrstraße für den vom Bf"
+        },
+        {
+          "surface": "301",
+          "char_start": 13459,
+          "char_end": 13462,
+          "heading": "6.1 Betriebliche Situation",
+          "page": 46,
+          "evidence": "te zum Vorfallszeitpunkt eine signalmäßig taugliche Fahrstraße für die Durchfahrt durch den Bf Wien Süßenbrunn. Das AS '301' signalisierte 'Frei', sodass die Fahrt von Gleis 301 in Richtung Gleis 011 zulässig war. Die Fahrstraße für den vom Bf"
+        },
+        {
+          "surface": "301",
+          "char_start": 13513,
+          "char_end": 13516,
+          "heading": "6.1 Betriebliche Situation",
+          "page": 46,
+          "evidence": "hrstraße für die Durchfahrt durch den Bf Wien Süßenbrunn. Das AS '301' signalisierte 'Frei', sodass die Fahrt von Gleis 301 in Richtung Gleis 011 zulässig war. Die Fahrstraße für den vom Bf Gerasdorf kommenden Z 29795 endet am Gleis 521 beim '"
+        },
+        {
+          "surface": "AS '301'",
+          "char_start": 13996,
+          "char_end": 14004,
+          "heading": "6.1 Betriebliche Situation",
+          "page": 47,
+          "evidence": "markiert) endet die Fahrstraße des Z 29795 beim AS 'H21', während die Fahrstraße für Z 47001 durchgehend gestellt ist (AS '301' zeigt 'Frei'). Es wurde der zu betrachtende Bereich rot eingerahmt. Rechts neben dem roten Rahmen ist ein rosa Rechteck"
+        },
+        {
+          "surface": "301",
+          "char_start": 14000,
+          "char_end": 14003,
+          "heading": "6.1 Betriebliche Situation",
+          "page": 47,
+          "evidence": "kiert) endet die Fahrstraße des Z 29795 beim AS 'H21', während die Fahrstraße für Z 47001 durchgehend gestellt ist (AS '301' zeigt 'Frei'). Es wurde der zu betrachtende Bereich rot eingerahmt. Rechts neben dem roten Rahmen ist ein rosa Rechtec"
+        }
+      ]
+    },
+    {
+      "name": "Einfahrsignal 'W'",
+      "surfaces": [
+        "Einfahrsignal 'W'",
+        "ES 'W'",
+        "W"
+      ],
+      "category": "signal",
+      "relation": "route_point",
+      "relation_detail": "passed entry signal",
+      "confidence": 1.0,
+      "mentions": [
+        {
+          "surface": "W",
+          "char_start": 602,
+          "char_end": 603,
+          "heading": "1.2 Örtlichkeit und örtliche Verhältnisse",
+          "page": 10,
+          "evidence": "bf(Breclav)) - IB - Strecke 11411 (Abzww Süßenbrunn-West (in Sue)=Abzww Süßenbrunn-Nord (in Sue)) - IB - Strecke 11601 (W.Mat.-Laxenburg (in Wbf)=Laa a.d.Thaya) - Bf Wien Süßenbrunn - Weiche 1 - km 11,027 (Strecke 11401) - km 0,060 (Strecke"
+        },
+        {
+          "surface": "Einfahrsignal 'W'",
+          "char_start": 3008,
+          "char_end": 3025,
+          "heading": "Abbildung 3 VzG mit Ereignisstelle im km 0,060 der Strecke 11411",
+          "page": 15,
+          "evidence": "rten Geschwindigkeitsbeschränkungen bzw. Herabsetzung der Geschwindigkeit im Weichenbereich dar. Der Bereich reicht vom Einfahrsignal 'W' im km 17,900 der Strecke 11601 bis zur Einmündung im km 0,000 der Strecke 11411 (= km 10,967 der Strecke 11401). Im VzG"
+        },
+        {
+          "surface": "W",
+          "char_start": 3023,
+          "char_end": 3024,
+          "heading": "Abbildung 3 VzG mit Ereignisstelle im km 0,060 der Strecke 11411",
+          "page": 15,
+          "evidence": "gkeitsbeschränkungen bzw. Herabsetzung der Geschwindigkeit im Weichenbereich dar. Der Bereich reicht vom Einfahrsignal 'W' im km 17,900 der Strecke 11601 bis zur Einmündung im km 0,000 der Strecke 11411 (= km 10,967 der Strecke 11401). Im Vz"
+        },
+        {
+          "surface": "ES 'W'",
+          "char_start": 6177,
+          "char_end": 6183,
+          "heading": "2.1.2 Ist-Situation",
+          "page": 21,
+          "evidence": "dadurch zu erwartenden Konsequenzen, vor allem des Trassenkapazitätsverlustes beim Anfahren des Zuges, festgelegt. Das ES 'W' der Strecke 11411 signalisierte Z 29795 'Frei mit 60 km/h' und das am selben Standort befindliche VS 'h' den Signalbegr"
+        },
+        {
+          "surface": "W",
+          "char_start": 6181,
+          "char_end": 6182,
+          "heading": "2.1.2 Ist-Situation",
+          "page": 21,
+          "evidence": "urch zu erwartenden Konsequenzen, vor allem des Trassenkapazitätsverlustes beim Anfahren des Zuges, festgelegt. Das ES 'W' der Strecke 11411 signalisierte Z 29795 'Frei mit 60 km/h' und das am selben Standort befindliche VS 'h' den Signalbeg"
+        },
+        {
+          "surface": "ES 'W'",
+          "char_start": 11351,
+          "char_end": 11357,
+          "heading": "2.7.3 Situation für Z 29795",
+          "page": 40,
+          "evidence": "11601 ab. Die Weiche ist in der Ablenkung mit einer maximalen Geschwindigkeit von 60 km/h zu befahren, welche durch das ES 'W' signalisiert wurde. Im Falle eines 'Halt' zeigenden AS 'H21' bewirkt die 1000 Hz Beeinflussung beim VS 'h' (Signalstell"
+        },
+        {
+          "surface": "W",
+          "char_start": 11355,
+          "char_end": 11356,
+          "heading": "2.7.3 Situation für Z 29795",
+          "page": 40,
+          "evidence": "1 ab. Die Weiche ist in der Ablenkung mit einer maximalen Geschwindigkeit von 60 km/h zu befahren, welche durch das ES 'W' signalisiert wurde. Im Falle eines 'Halt' zeigenden AS 'H21' bewirkt die 1000 Hz Beeinflussung beim VS 'h' (Signalstel"
+        }
+      ]
+    },
+    {
+      "name": "VS 'h'",
+      "surfaces": [
+        "VS 'h'",
+        "h"
+      ],
+      "category": "signal",
+      "relation": "route_point",
+      "relation_detail": "passed distant signal",
+      "confidence": 1.0,
+      "mentions": [
+        {
+          "surface": "h",
+          "char_start": 2481,
+          "char_end": 2482,
+          "heading": "Abbildung 3 VzG mit Ereignisstelle im km 0,060 der Strecke 11411",
+          "page": 15,
+          "evidence": "SUB Gemäß VzG ist im Vorfallsbereich am Streckengleis 1, Richtung 2, eine örtlich zulässige Geschwindigkeit von 120 km/h durch die durchgehende Linie und dem rechts daneben angegebenen Wert (1/10 der Geschwindigkeit) angeführt. Ebenso wird"
+        },
+        {
+          "surface": "h",
+          "char_start": 2646,
+          "char_end": 2647,
+          "heading": "Abbildung 3 VzG mit Ereignisstelle im km 0,060 der Strecke 11411",
+          "page": 15,
+          "evidence": "daneben angegebenen Wert (1/10 der Geschwindigkeit) angeführt. Ebenso wird die signalisierte Geschwindigkeit von 60 km/h durch die punktierte Linie und dem links daneben angegebenen Wert (1/10 der Geschwindigkeit) angeführt der Wert '6' bzw"
+        },
+        {
+          "surface": "h",
+          "char_start": 2827,
+          "char_end": 2828,
+          "heading": "Abbildung 3 VzG mit Ereignisstelle im km 0,060 der Strecke 11411",
+          "page": 15,
+          "evidence": "n Wert (1/10 der Geschwindigkeit) angeführt der Wert '6' bzw. '12' für eine örtlich zulässige Geschwindigkeit von 60 km/h bzw. 120 km/h. Diese punktierte Linie stellt die signalisierten Geschwindigkeitsbeschränkungen bzw. Herabsetzung der Ge"
+        },
+        {
+          "surface": "h",
+          "char_start": 2841,
+          "char_end": 2842,
+          "heading": "Abbildung 3 VzG mit Ereignisstelle im km 0,060 der Strecke 11411",
+          "page": 15,
+          "evidence": "er Geschwindigkeit) angeführt der Wert '6' bzw. '12' für eine örtlich zulässige Geschwindigkeit von 60 km/h bzw. 120 km/h. Diese punktierte Linie stellt die signalisierten Geschwindigkeitsbeschränkungen bzw. Herabsetzung der Geschwindigkeit"
+        },
+        {
+          "surface": "h",
+          "char_start": 3248,
+          "char_end": 3249,
+          "heading": "Abbildung 3 VzG mit Ereignisstelle im km 0,060 der Strecke 11411",
+          "page": 15,
+          "evidence": "ke 11401). Im VzG der Strecke 11411 wird durch die durchgehende Linie eine örtlich zulässige Geschwindigkeit von 120 km/h angegeben. Dies steht im Widerspruch zu den technisch möglichen Gegebenheiten der Infrastruktur, da die Weiche 75, aufg"
+        },
+        {
+          "surface": "h",
+          "char_start": 3444,
+          "char_end": 3445,
+          "heading": "Abbildung 3 VzG mit Ereignisstelle im km 0,060 der Strecke 11411",
+          "page": 15,
+          "evidence": "ten der Infrastruktur, da die Weiche 75, aufgrund ihrer Bauart, in der Ablenkung gemäß Weichentabelle mit maximal 60 km/h zu befahren ist. Auf diesen Umstand wird im Kapitel 11- Sonstiges (nicht unfallkausal) eingegangen. ## 1.6.3 Auszug au"
+        },
+        {
+          "surface": "h",
+          "char_start": 3813,
+          "char_end": 3814,
+          "heading": "1.6.3 Auszug aus Buchfahrplan für Z 29795",
+          "page": 17,
+          "evidence": "verkehrte nach Fahrplanmuster M 2095. Im Vorfallsbereich ist für Z 29795 eine Fahrplanhöchstgeschwindigkeit von 120 km/h ausgewiesen (Spalte 1). Die Fahrplanunterlagen wurden dem/der Tfzf mittels Triebfahrzeugführer-InformationsManagementsy"
+        },
+        {
+          "surface": "h",
+          "char_start": 4057,
+          "char_end": 4058,
+          "heading": "1.6.3 Auszug aus Buchfahrplan für Z 29795",
+          "page": 18,
+          "evidence": "m (TIM) zur Verfügung gestellt. Die im Buchfahrplan für Z 29795 angegebene örtlich zulässige Geschwindigkeit von 120 km/h im Bereich 'Abzww Süßenbrunn-Nord (in Sue)' steht im Widerspruch zu den technisch möglichen Gegebenheiten der Infrastru"
+        },
+        {
+          "surface": "h",
+          "char_start": 4281,
+          "char_end": 4282,
+          "heading": "1.6.3 Auszug aus Buchfahrplan für Z 29795",
+          "page": 18,
+          "evidence": "ten der Infrastruktur, da die Weiche 75, aufgrund ihrer Bauart, in der Ablenkung gemäß Weichentabelle mit maximal 60 km/h zu befahren ist. Auf diesen Umstand wird im Kapitel 11 - Sonstiges (nicht unfallkausal) eingegangen. ## 1.7 Zulässige"
+        },
+        {
+          "surface": "h",
+          "char_start": 5005,
+          "char_end": 5006,
+          "heading": "1.7 Zulässige Zugsicherungssysteme",
+          "page": 19,
+          "evidence": "betrieben. Die Ausrüstung mit PZB als alleiniges Zugsicherungssystem ist bis zu einer Höchstgeschwindigkeit von 160 km/h zulässig. Sind Geschwindigkeiten größer 160 km/h gefordert, so ist ein entsprechendes Zugsicherungssystem einzusetzen."
+        },
+        {
+          "surface": "h",
+          "char_start": 5054,
+          "char_end": 5055,
+          "heading": "1.7 Zulässige Zugsicherungssysteme",
+          "page": 19,
+          "evidence": "Zugsicherungssystem ist bis zu einer Höchstgeschwindigkeit von 160 km/h zulässig. Sind Geschwindigkeiten größer 160 km/h gefordert, so ist ein entsprechendes Zugsicherungssystem einzusetzen. Die streckenseitige PZB - Ausstattung unterscheid"
+        },
+        {
+          "surface": "h",
+          "char_start": 6240,
+          "char_end": 6241,
+          "heading": "2.1.2 Ist-Situation",
+          "page": 21,
+          "evidence": "zitätsverlustes beim Anfahren des Zuges, festgelegt. Das ES 'W' der Strecke 11411 signalisierte Z 29795 'Frei mit 60 km/h' und das am selben Standort befindliche VS 'h' den Signalbegriff 'Vorsicht'. Dadurch war dem/der Tfzf ersichtlich, dass"
+        },
+        {
+          "surface": "VS 'h'",
+          "char_start": 6282,
+          "char_end": 6288,
+          "heading": "2.1.2 Ist-Situation",
+          "page": 21,
+          "evidence": "estgelegt. Das ES 'W' der Strecke 11411 signalisierte Z 29795 'Frei mit 60 km/h' und das am selben Standort befindliche VS 'h' den Signalbegriff 'Vorsicht'. Dadurch war dem/der Tfzf ersichtlich, dass am zugehörigen Hauptsignal AS 'H21' der Signal"
+        },
+        {
+          "surface": "h",
+          "char_start": 6286,
+          "char_end": 6287,
+          "heading": "2.1.2 Ist-Situation",
+          "page": 21,
+          "evidence": "elegt. Das ES 'W' der Strecke 11411 signalisierte Z 29795 'Frei mit 60 km/h' und das am selben Standort befindliche VS 'h' den Signalbegriff 'Vorsicht'. Dadurch war dem/der Tfzf ersichtlich, dass am zugehörigen Hauptsignal AS 'H21' der Signa"
+        },
+        {
+          "surface": "VS 'h'",
+          "char_start": 6459,
+          "char_end": 6465,
+          "heading": "2.1.2 Ist-Situation",
+          "page": 21,
+          "evidence": "Tfzf ersichtlich, dass am zugehörigen Hauptsignal AS 'H21' der Signalbegriff 'Halt' zu erwarten ist. Beim Passieren des VS 'h' quittierte der/die Tfzf das Erkennen des Vorsignals beim 1000 Hz GM des Zugbeeinflussungssystems mit der Wachsamkeitsta"
+        },
+        {
+          "surface": "h",
+          "char_start": 6463,
+          "char_end": 6464,
+          "heading": "2.1.2 Ist-Situation",
+          "page": 21,
+          "evidence": "ersichtlich, dass am zugehörigen Hauptsignal AS 'H21' der Signalbegriff 'Halt' zu erwarten ist. Beim Passieren des VS 'h' quittierte der/die Tfzf das Erkennen des Vorsignals beim 1000 Hz GM des Zugbeeinflussungssystems mit der Wachsamkeitst"
+        },
+        {
+          "surface": "h",
+          "char_start": 6663,
+          "char_end": 6664,
+          "heading": "2.1.2 Ist-Situation",
+          "page": 21,
+          "evidence": "einflussungssystems mit der Wachsamkeitstaste der PZB 60. Unter Einhaltung der signalisierten Geschwindigkeit von 60 km/h wurde die Strecke 11411 Richtung Weiche 1 befahren, wobei die Entfernung bis zum AS 'H21' ca. 761 m beträgt. Die Streck"
+        },
+        {
+          "surface": "h",
+          "char_start": 6966,
+          "char_end": 6967,
+          "heading": "2.1.2 Ist-Situation",
+          "page": 21,
+          "evidence": "llel zur Strecke 11401 bis zur Weiche 1. Der/Die Tfzf des auf der Strecke 11401 mit einer Geschwindigkeit von ca. 80 km/h fahrenden Z 47001 bemerkte den rechts daneben fahrenden Z 29795. Als er/sie keine Verzögerung des Z 29795 vor der Weich"
+        },
+        {
+          "surface": "h",
+          "char_start": 7404,
+          "char_end": 7405,
+          "heading": "2.1.2 Ist-Situation",
+          "page": 21,
+          "evidence": "30 m vor dem 'Halt' zeigenden AS 'H21' eine EP-Bremsung bis zur höchsten Bremsstufe bei einer Geschwindigkeit von 55 km/h ein. Auslöser für diese Handlung war sowohl das Wahrnehmen des Z 47001 und dessen Makrofon, als auch das Erkennen des h"
+        },
+        {
+          "surface": "h",
+          "char_start": 7612,
+          "char_end": 7613,
+          "heading": "2.1.2 Ist-Situation",
+          "page": 21,
+          "evidence": "ofon, als auch das Erkennen des haltzeigenden AS 'H21'. Beim Passieren des AS 'H21' mit einer Geschwindigkeit von 50 km/h wurde durch eine 2000 Hz Beeinflussung eine Zwangsbremsung eingeleitet. Um 19:41 Uhr kollidierte Z 29795 auf Weiche 1 s"
+        },
+        {
+          "surface": "h",
+          "char_start": 10050,
+          "char_end": 10051,
+          "heading": "§ 77. Ausrüstung und Anschriften",
+          "page": 31,
+          "evidence": "bsttätig zum Halten gebracht werden kann, wenn die zulässige Geschwindigkeit der Schienenfahrzeuge - a) mehr als 100 km/h bis höchstens 160 km/h beträgt oder - b) bis zu 100 km/h beträgt und die Schienenfahrzeuge auf Strecken mit Zugbeeinflu"
+        },
+        {
+          "surface": "h",
+          "char_start": 10073,
+          "char_end": 10074,
+          "heading": "§ 77. Ausrüstung und Anschriften",
+          "page": 31,
+          "evidence": "racht werden kann, wenn die zulässige Geschwindigkeit der Schienenfahrzeuge - a) mehr als 100 km/h bis höchstens 160 km/h beträgt oder - b) bis zu 100 km/h beträgt und die Schienenfahrzeuge auf Strecken mit Zugbeeinflussung verkehren, 5. Zu"
+        },
+        {
+          "surface": "h",
+          "char_start": 10107,
+          "char_end": 10108,
+          "heading": "§ 77. Ausrüstung und Anschriften",
+          "page": 32,
+          "evidence": "ige Geschwindigkeit der Schienenfahrzeuge - a) mehr als 100 km/h bis höchstens 160 km/h beträgt oder - b) bis zu 100 km/h beträgt und die Schienenfahrzeuge auf Strecken mit Zugbeeinflussung verkehren, 5. Zugbeeinflussung, durch die ein Zug"
+        },
+        {
+          "surface": "h",
+          "char_start": 10367,
+          "char_end": 10368,
+          "heading": "§ 77. Ausrüstung und Anschriften",
+          "page": 32,
+          "evidence": "ten gebracht und außerdem geführt werden kann, wenn die zulässige Geschwindigkeit der Schienenfahrzeuge mehr als 160 km/h beträgt, 6. Sicherheitsfahrschaltung, die bei Geschwindigkeiten von 20 km/h und mehr anspricht und bei Dienstunfähigke"
+        },
+        {
+          "surface": "h",
+          "char_start": 10444,
+          "char_end": 10445,
+          "heading": "§ 77. Ausrüstung und Anschriften",
+          "page": 32,
+          "evidence": "keit der Schienenfahrzeuge mehr als 160 km/h beträgt, 6. Sicherheitsfahrschaltung, die bei Geschwindigkeiten von 20 km/h und mehr anspricht und bei Dienstunfähigkeit des Triebfahrzeugführers selbsttätig das Anhalten bewirkt, sofern das Trie"
+        },
+        {
+          "surface": "h",
+          "char_start": 11319,
+          "char_end": 11320,
+          "heading": "2.7.3 Situation für Z 29795",
+          "page": 40,
+          "evidence": "t bei Weiche 75 von der Strecke 11601 ab. Die Weiche ist in der Ablenkung mit einer maximalen Geschwindigkeit von 60 km/h zu befahren, welche durch das ES 'W' signalisiert wurde. Im Falle eines 'Halt' zeigenden AS 'H21' bewirkt die 1000 Hz B"
+        },
+        {
+          "surface": "VS 'h'",
+          "char_start": 11458,
+          "char_end": 11464,
+          "heading": "2.7.3 Situation für Z 29795",
+          "page": 40,
+          "evidence": "he durch das ES 'W' signalisiert wurde. Im Falle eines 'Halt' zeigenden AS 'H21' bewirkt die 1000 Hz Beeinflussung beim VS 'h' (Signalstellung 'Achtung') eine Geschwindigkeitsüberwachung von 90 km/h nach 20 Sekunden. Beim wirksamen 500 Hz GM wurd"
+        },
+        {
+          "surface": "h",
+          "char_start": 11462,
+          "char_end": 11463,
+          "heading": "2.7.3 Situation für Z 29795",
+          "page": 40,
+          "evidence": "urch das ES 'W' signalisiert wurde. Im Falle eines 'Halt' zeigenden AS 'H21' bewirkt die 1000 Hz Beeinflussung beim VS 'h' (Signalstellung 'Achtung') eine Geschwindigkeitsüberwachung von 90 km/h nach 20 Sekunden. Beim wirksamen 500 Hz GM wur"
+        },
+        {
+          "surface": "h",
+          "char_start": 11535,
+          "char_end": 11536,
+          "heading": "2.7.3 Situation für Z 29795",
+          "page": 40,
+          "evidence": "21' bewirkt die 1000 Hz Beeinflussung beim VS 'h' (Signalstellung 'Achtung') eine Geschwindigkeitsüberwachung von 90 km/h nach 20 Sekunden. Beim wirksamen 500 Hz GM wurde punktuell die Geschwindigkeit von 65 km/h überprüft. Dies bedeutet, da"
+        },
+        {
+          "surface": "h",
+          "char_start": 11626,
+          "char_end": 11627,
+          "heading": "2.7.3 Situation für Z 29795",
+          "page": 40,
+          "evidence": "igkeitsüberwachung von 90 km/h nach 20 Sekunden. Beim wirksamen 500 Hz GM wurde punktuell die Geschwindigkeit von 65 km/h überprüft. Dies bedeutet, dass bei Zügen, welche mit einer PZB 60 ausgerüstet sind, beim 500 Hz GM, welcher 300 m vor d"
+        },
+        {
+          "surface": "h",
+          "char_start": 12265,
+          "char_end": 12266,
+          "heading": "2.7.3 Situation für Z 29795",
+          "page": 41,
+          "evidence": "e überwacht. Abbildung 15 PZB 90, 500 Hz, Geschwindigkeitsüberwachungskurve Quelle: DU/SUB Bei einem mit konstant 60 km/h fahrenden Zug würde nach einer 500 Hz Beeinflussung beim Überschreiten der Überwachungsgeschwindigkeitskurve eine PZB-Z"
+        },
+        {
+          "surface": "h",
+          "char_start": 17143,
+          "char_end": 17144,
+          "heading": "9.1.1 Zugbeeinflussung mittels PZB 90",
+          "page": 62,
+          "evidence": "a andernfalls, wie auch beim gegenständlichen Vorfall, unter einer zulässigen oder gefahrenen Geschwindigkeit von 65 km/h kein Sicherheitsgewinn lukriert werden kann. Das volle Sicherungspotential der infrastrukturseitigen Einrichtungen kann"
+        },
+        {
+          "surface": "h",
+          "char_start": 22459,
+          "char_end": 22460,
+          "heading": "9.1.1 Zugbeeinflussung mittels PZB 90",
+          "page": 65,
+          "evidence": "em Ausfahr-, Zwischen-, Schutz- oder Deckungssignal größer als 1250 m und übersteigt die zulässige Geschwindigkeit 40km/h, wird empfohlen, dass ein 500 Hz-Magnet nachgerüstet wird. Ist eine durchgängige Überwachung gegeben (z.B. ein Signalna"
+        },
+        {
+          "surface": "h",
+          "char_start": 27043,
+          "char_end": 27044,
+          "heading": "VzG der Strecke 11411:",
+          "page": 70,
+          "evidence": "richtungen). ## VzG der Strecke 11411: Für die Str 11411 wird im VzG eine örtlich zulässige Geschwindigkeit von 120 km/h ausgewiesen. Die Weiche 75 (Abzww Süßenbrunn-Nord (in Sue)), bei der die Str 11411 von der Str 11601 abzweigt, ist jedo"
+        },
+        {
+          "surface": "h",
+          "char_start": 27226,
+          "char_end": 27227,
+          "heading": "VzG der Strecke 11411:",
+          "page": 70,
+          "evidence": "bei der die Str 11411 von der Str 11601 abzweigt, ist jedoch in der Ablenkung laut Weichentabelle nur mit maximal 60 km/h befahrbar. Gemäß § 11 Abs. 16 EisbBBV ist die örtlich zulässige Geschwindigkeit jene vom Eisenbahninfrastrukturunterneh"
+        }
+      ]
+    },
+    {
+      "name": "Gleis 521",
+      "surfaces": [
+        "Gleis 521",
+        "Bahnhofsgleis 521"
+      ],
+      "category": "track",
+      "relation": "site",
+      "relation_detail": "track of Z 29795",
+      "confidence": 1.0,
+      "mentions": [
+        {
+          "surface": "Gleis 521",
+          "char_start": 13204,
+          "char_end": 13213,
+          "heading": "3.5 Betriebsbehinderungen",
+          "page": 42,
+          "evidence": "eingerichtet. Für Züge des hochwertigen Personenverkehrs sowie Güterzüge wurde ein Umleitungsverkehr eingerichtet. Das Gleis 521 war bis 21. März 2017 um 10:15 Uhr gesperrt. ## 6.1 Betriebliche Situation Der aus Richtung Gänserndorf kommende Z 470"
+        },
+        {
+          "surface": "Gleis 521",
+          "char_start": 13620,
+          "char_end": 13629,
+          "heading": "6.1 Betriebliche Situation",
+          "page": 46,
+          "evidence": "rt von Gleis 301 in Richtung Gleis 011 zulässig war. Die Fahrstraße für den vom Bf Gerasdorf kommenden Z 29795 endet am Gleis 521 beim 'Halt' zeigenden AS 'H21'. Abbildung 16 Streckenspiegel ARAMIS Quelle: DU / SUB Abbildung 16 zeigt den ARAMIS Stec"
+        },
+        {
+          "surface": "Bahnhofsgleis 521",
+          "char_start": 26015,
+          "char_end": 26032,
+          "heading": "DA 30.04.23 Anlage 25:",
+          "page": 70,
+          "evidence": "Strecke auf eine andere Strecke übergehen können, oder sich die Anzahl der Streckengleise ändert. In der Definition des Bahnhofsgleis 521 als IB-Strecke 11411 wird eine Unstimmigkeit gesehen, da diese innerhalb des Bf Wien Süßenbrunn liegt. Aus den Erläuter"
+        }
+      ]
+    },
+    {
+      "name": "Gleis 301",
+      "surfaces": [
+        "Gleis 301"
+      ],
+      "category": "track",
+      "relation": "site",
+      "relation_detail": "route track of Z 47001",
+      "confidence": 1.0,
+      "mentions": [
+        {
+          "surface": "Gleis 301",
+          "char_start": 13507,
+          "char_end": 13516,
+          "heading": "6.1 Betriebliche Situation",
+          "page": 46,
+          "evidence": "che Fahrstraße für die Durchfahrt durch den Bf Wien Süßenbrunn. Das AS '301' signalisierte 'Frei', sodass die Fahrt von Gleis 301 in Richtung Gleis 011 zulässig war. Die Fahrstraße für den vom Bf Gerasdorf kommenden Z 29795 endet am Gleis 521 beim '"
+        }
+      ]
+    },
+    {
+      "name": "Gleis 011",
+      "surfaces": [
+        "Gleis 011"
+      ],
+      "category": "track",
+      "relation": "site",
+      "relation_detail": "destination track in station",
+      "confidence": 0.95,
+      "mentions": [
+        {
+          "surface": "Gleis 011",
+          "char_start": 13529,
+          "char_end": 13538,
+          "heading": "6.1 Betriebliche Situation",
+          "page": 46,
+          "evidence": "Durchfahrt durch den Bf Wien Süßenbrunn. Das AS '301' signalisierte 'Frei', sodass die Fahrt von Gleis 301 in Richtung Gleis 011 zulässig war. Die Fahrstraße für den vom Bf Gerasdorf kommenden Z 29795 endet am Gleis 521 beim 'Halt' zeigenden AS 'H2"
+        }
+      ]
+    },
+    {
+      "name": "Streckengleis 1",
+      "surfaces": [
+        "Streckengleis 1"
+      ],
+      "category": "track",
+      "relation": "site",
+      "relation_detail": "track in accident area",
+      "confidence": 0.95,
+      "mentions": [
+        {
+          "surface": "Streckengleis 1",
+          "char_start": 2402,
+          "char_end": 2417,
+          "heading": "Abbildung 3 VzG mit Ereignisstelle im km 0,060 der Strecke 11411",
+          "page": 15,
+          "evidence": "# Abbildung 3 VzG mit Ereignisstelle im km 0,060 der Strecke 11411 Quelle: IB / SUB Gemäß VzG ist im Vorfallsbereich am Streckengleis 1, Richtung 2, eine örtlich zulässige Geschwindigkeit von 120 km/h durch die durchgehende Linie und dem rechts daneben an"
+        }
+      ]
+    },
+    {
+      "name": "km 11,027",
+      "surfaces": [
+        "km 11,027",
+        "11,027"
+      ],
+      "category": "kilometre post",
+      "relation": "site",
+      "relation_detail": "accident site on line 11401",
+      "confidence": 1.0,
+      "mentions": [
+        {
+          "surface": "km 11,027",
+          "char_start": 677,
+          "char_end": 686,
+          "heading": "1.2 Örtlichkeit und örtliche Verhältnisse",
+          "page": 10,
+          "evidence": "enbrunn-Nord (in Sue)) - IB - Strecke 11601 (W.Mat.-Laxenburg (in Wbf)=Laa a.d.Thaya) - Bf Wien Süßenbrunn - Weiche 1 - km 11,027 (Strecke 11401) - km 0,060 (Strecke 11411) Die Ereignisstelle liegt auf dem Schnittpunkt der Strecke 11401 (Hauptbahn)"
+        },
+        {
+          "surface": "11,027",
+          "char_start": 680,
+          "char_end": 686,
+          "heading": "1.2 Örtlichkeit und örtliche Verhältnisse",
+          "page": 10,
+          "evidence": "runn-Nord (in Sue)) - IB - Strecke 11601 (W.Mat.-Laxenburg (in Wbf)=Laa a.d.Thaya) - Bf Wien Süßenbrunn - Weiche 1 - km 11,027 (Strecke 11401) - km 0,060 (Strecke 11411) Die Ereignisstelle liegt auf dem Schnittpunkt der Strecke 11401 (Hauptbahn)"
+        },
+        {
+          "surface": "km 11,027",
+          "char_start": 2269,
+          "char_end": 2278,
+          "heading": "1.2 Örtlichkeit und örtliche Verhältnisse",
+          "page": 11,
+          "evidence": "ze Eisenbahnlinien Wien Quelle: SUB Abbildung 1 zeigt eine Skizze der Eisenbahnlinien in Wien mit der Ereignisstelle im km 11,027. ## Abbildung 3 VzG mit Ereignisstelle im km 0,060 der Strecke 11411 Quelle: IB / SUB Gemäß VzG ist im Vorfallsbereich"
+        },
+        {
+          "surface": "11,027",
+          "char_start": 2272,
+          "char_end": 2278,
+          "heading": "1.2 Örtlichkeit und örtliche Verhältnisse",
+          "page": 11,
+          "evidence": "Eisenbahnlinien Wien Quelle: SUB Abbildung 1 zeigt eine Skizze der Eisenbahnlinien in Wien mit der Ereignisstelle im km 11,027. ## Abbildung 3 VzG mit Ereignisstelle im km 0,060 der Strecke 11411 Quelle: IB / SUB Gemäß VzG ist im Vorfallsbereich"
+        }
+      ]
+    },
+    {
+      "name": "km 0,060",
+      "surfaces": [
+        "km 0,060",
+        "0,060"
+      ],
+      "category": "kilometre post",
+      "relation": "site",
+      "relation_detail": "accident site on line 11411",
+      "confidence": 1.0,
+      "mentions": [
+        {
+          "surface": "km 0,060",
+          "char_start": 705,
+          "char_end": 713,
+          "heading": "1.2 Örtlichkeit und örtliche Verhältnisse",
+          "page": 10,
+          "evidence": "- Strecke 11601 (W.Mat.-Laxenburg (in Wbf)=Laa a.d.Thaya) - Bf Wien Süßenbrunn - Weiche 1 - km 11,027 (Strecke 11401) - km 0,060 (Strecke 11411) Die Ereignisstelle liegt auf dem Schnittpunkt der Strecke 11401 (Hauptbahn) von Wien Praterstern nach S"
+        },
+        {
+          "surface": "0,060",
+          "char_start": 708,
+          "char_end": 713,
+          "heading": "1.2 Örtlichkeit und örtliche Verhältnisse",
+          "page": 10,
+          "evidence": "trecke 11601 (W.Mat.-Laxenburg (in Wbf)=Laa a.d.Thaya) - Bf Wien Süßenbrunn - Weiche 1 - km 11,027 (Strecke 11401) - km 0,060 (Strecke 11411) Die Ereignisstelle liegt auf dem Schnittpunkt der Strecke 11401 (Hauptbahn) von Wien Praterstern nach S"
+        },
+        {
+          "surface": "km 0,060",
+          "char_start": 2322,
+          "char_end": 2330,
+          "heading": "Abbildung 3 VzG mit Ereignisstelle im km 0,060 der Strecke 11411",
+          "page": 15,
+          "evidence": "eine Skizze der Eisenbahnlinien in Wien mit der Ereignisstelle im km 11,027. ## Abbildung 3 VzG mit Ereignisstelle im km 0,060 der Strecke 11411 Quelle: IB / SUB Gemäß VzG ist im Vorfallsbereich am Streckengleis 1, Richtung 2, eine örtlich zuläss"
+        },
+        {
+          "surface": "0,060",
+          "char_start": 2325,
+          "char_end": 2330,
+          "heading": "Abbildung 3 VzG mit Ereignisstelle im km 0,060 der Strecke 11411",
+          "page": 15,
+          "evidence": "ne Skizze der Eisenbahnlinien in Wien mit der Ereignisstelle im km 11,027. ## Abbildung 3 VzG mit Ereignisstelle im km 0,060 der Strecke 11411 Quelle: IB / SUB Gemäß VzG ist im Vorfallsbereich am Streckengleis 1, Richtung 2, eine örtlich zuläss"
+        }
+      ]
+    },
+    {
+      "name": "km 0,413",
+      "surfaces": [
+        "km 0,413"
+      ],
+      "category": "kilometre post",
+      "relation": "site",
+      "relation_detail": "magnet position on line 11411",
+      "confidence": 1.0,
+      "mentions": [
+        {
+          "surface": "km 0,413",
+          "char_start": 1954,
+          "char_end": 1962,
+          "heading": "1.2 Örtlichkeit und örtliche Verhältnisse",
+          "page": 11,
+          "evidence": "usal) eingegangen. Das Zugsicherungssystem im Bf Wien Süßenbrunn ist streckenseitig mit PZBGleismagneten ausgeführt. Im km 0,413 der Strecke 11411, 300 m vor dem AS 'H21', ist ein 500 Hz PZB-Gleismagnet eingerichtet. Nach dem AS 'H21' mündet die St"
+        }
+      ]
+    },
+    {
+      "name": "km 17,900",
+      "surfaces": [
+        "km 17,900"
+      ],
+      "category": "kilometre post",
+      "relation": "route_point",
+      "relation_detail": "position of ES W on line 11601",
+      "confidence": 1.0,
+      "mentions": [
+        {
+          "surface": "km 17,900",
+          "char_start": 3029,
+          "char_end": 3038,
+          "heading": "Abbildung 3 VzG mit Ereignisstelle im km 0,060 der Strecke 11411",
+          "page": 15,
+          "evidence": "beschränkungen bzw. Herabsetzung der Geschwindigkeit im Weichenbereich dar. Der Bereich reicht vom Einfahrsignal 'W' im km 17,900 der Strecke 11601 bis zur Einmündung im km 0,000 der Strecke 11411 (= km 10,967 der Strecke 11401). Im VzG der Strecke"
+        }
+      ]
+    },
+    {
+      "name": "km 0,000",
+      "surfaces": [
+        "km 0,000"
+      ],
+      "category": "kilometre post",
+      "relation": "site",
+      "relation_detail": "junction point of line 11411",
+      "confidence": 1.0,
+      "mentions": [
+        {
+          "surface": "km 0,000",
+          "char_start": 3079,
+          "char_end": 3087,
+          "heading": "Abbildung 3 VzG mit Ereignisstelle im km 0,060 der Strecke 11411",
+          "page": 15,
+          "evidence": "it im Weichenbereich dar. Der Bereich reicht vom Einfahrsignal 'W' im km 17,900 der Strecke 11601 bis zur Einmündung im km 0,000 der Strecke 11411 (= km 10,967 der Strecke 11401). Im VzG der Strecke 11411 wird durch die durchgehende Linie eine örtl"
+        }
+      ]
+    },
+    {
+      "name": "km 10,967",
+      "surfaces": [
+        "km 10,967"
+      ],
+      "category": "kilometre post",
+      "relation": "site",
+      "relation_detail": "junction point on line 11401",
+      "confidence": 1.0,
+      "mentions": [
+        {
+          "surface": "km 10,967",
+          "char_start": 3109,
+          "char_end": 3118,
+          "heading": "Abbildung 3 VzG mit Ereignisstelle im km 0,060 der Strecke 11411",
+          "page": 15,
+          "evidence": "Bereich reicht vom Einfahrsignal 'W' im km 17,900 der Strecke 11601 bis zur Einmündung im km 0,000 der Strecke 11411 (= km 10,967 der Strecke 11401). Im VzG der Strecke 11411 wird durch die durchgehende Linie eine örtlich zulässige Geschwindigkeit v"
+        }
+      ]
+    },
+    {
+      "name": "km 10,935",
+      "surfaces": [
+        "km 10,935"
+      ],
+      "category": "kilometre post",
+      "relation": "site",
+      "relation_detail": "stopping position of Z 47001",
+      "confidence": 1.0,
+      "mentions": [
+        {
+          "surface": "km 10,935",
+          "char_start": 8093,
+          "char_end": 8102,
+          "heading": "2.1.2 Ist-Situation",
+          "page": 23,
+          "evidence": "ng links entgleiste (Rad ca. 3 cm von Schienenoberkante abgehoben). Nach der Kollision kam Z 47001 mit der Zugspitze im km 10,935 der Strecke 11401 zum Stillstand. Z 29795 kam 58 m nach dem AS 'H21' auf der Weiche 1 zum Stillstand. Abbildung 7 Fahrz"
+        }
+      ]
+    }
+  ]
+}

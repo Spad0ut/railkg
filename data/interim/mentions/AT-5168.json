@@ -1,0 +1,1753 @@
+{
+  "doc_id": "AT-5168",
+  "model_version": "gemini-3.7-flash",
+  "entities": [
+    {
+      "name": "13001",
+      "surfaces": [
+        "13001",
+        "Strecke 13001",
+        "Hauptbahn (Strecke 13001) Bf Wien Meidling - Bf Linz Hbf",
+        "Neubaustrecke Bf Wien Meidling - Bf Linz Hbf"
+      ],
+      "category": "line",
+      "relation": "site",
+      "relation_detail": "line of the accident location",
+      "confidence": 1.0,
+      "mentions": [
+        {
+          "surface": "Neubaustrecke Bf Wien Meidling - Bf Linz Hbf",
+          "char_start": 2137,
+          "char_end": 2181,
+          "heading": "1.2 Örtlichkeit",
+          "page": 9,
+          "evidence": ") Z Zug Zub Zugbegleiter, Zugbegleitmannschaft (Zugführer und Schaffner) ## 1.2 Örtlichkeit IM ÖBB-Infrastruktur AG - -Neubaustrecke Bf Wien Meidling - Bf Linz Hbf - -zwischen 'Üst Tfd U2' und 'Üst Tfd U4' - -ca. km 45,800 im Stierschweiffeldtunnel Abbildung 1: Skizze Eisenbahnlini"
+        },
+        {
+          "surface": "Hauptbahn (Strecke 13001) Bf Wien Meidling - Bf Linz Hbf",
+          "char_start": 2508,
+          "char_end": 2564,
+          "heading": "1.5 Örtliche Verhältnisse",
+          "page": 10,
+          "evidence": "## 1.5 Örtliche Verhältnisse Der Streckenabschnitt Bf Tullnerfeld - Knoten Wagram liegt auf der elektrisch betriebenen Hauptbahn (Strecke 13001) Bf Wien Meidling - Bf Linz Hbf. Der Streckenabschnitt ist zweigleisig mit Gleiswechselbetrieb. Die Strecke wurde mit ETCS betrieben. Die Fahrordnung i"
+        },
+        {
+          "surface": "Strecke 13001",
+          "char_start": 2519,
+          "char_end": 2532,
+          "heading": "1.5 Örtliche Verhältnisse",
+          "page": 10,
+          "evidence": "liche Verhältnisse Der Streckenabschnitt Bf Tullnerfeld - Knoten Wagram liegt auf der elektrisch betriebenen Hauptbahn (Strecke 13001) Bf Wien Meidling - Bf Linz Hbf. Der Streckenabschnitt ist zweigleisig mit Gleiswechselbetrieb. Die Strecke wurde mit E"
+        },
+        {
+          "surface": "13001",
+          "char_start": 2527,
+          "char_end": 2532,
+          "heading": "1.5 Örtliche Verhältnisse",
+          "page": 10,
+          "evidence": "rhältnisse Der Streckenabschnitt Bf Tullnerfeld - Knoten Wagram liegt auf der elektrisch betriebenen Hauptbahn (Strecke 13001) Bf Wien Meidling - Bf Linz Hbf. Der Streckenabschnitt ist zweigleisig mit Gleiswechselbetrieb. Die Strecke wurde mit E"
+        }
+      ]
+    },
+    {
+      "name": "Stierschweiffeldtunnel",
+      "surfaces": [
+        "Stierschweiffeldtunnel"
+      ],
+      "category": "tunnel",
+      "relation": "site",
+      "relation_detail": "tunnel where door detached and collision occurred",
+      "confidence": 1.0,
+      "mentions": [
+        {
+          "surface": "Stierschweiffeldtunnel",
+          "char_start": 2244,
+          "char_end": 2266,
+          "heading": "1.2 Örtlichkeit",
+          "page": 9,
+          "evidence": "ruktur AG - -Neubaustrecke Bf Wien Meidling - Bf Linz Hbf - -zwischen 'Üst Tfd U2' und 'Üst Tfd U4' - -ca. km 45,800 im Stierschweiffeldtunnel Abbildung 1: Skizze Eisenbahnlinien Österreich (Quelle SUB) Abbildung 2: Lageskizze Stierschweiffeldtunnel (Quelle IM"
+        },
+        {
+          "surface": "Stierschweiffeldtunnel",
+          "char_start": 2353,
+          "char_end": 2375,
+          "heading": "1.2 Örtlichkeit",
+          "page": 9,
+          "evidence": "45,800 im Stierschweiffeldtunnel Abbildung 1: Skizze Eisenbahnlinien Österreich (Quelle SUB) Abbildung 2: Lageskizze Stierschweiffeldtunnel (Quelle IM) ## 1.5 Örtliche Verhältnisse Der Streckenabschnitt Bf Tullnerfeld - Knoten Wagram liegt auf der elektrisch"
+        },
+        {
+          "surface": "Stierschweiffeldtunnel",
+          "char_start": 2805,
+          "char_end": 2827,
+          "heading": "1.5 Örtliche Verhältnisse",
+          "page": 10,
+          "evidence": "t rechts. Die beteiligten Züge befuhren das Regelgleis. Im Bereich der befahrenen Strecken zwischen Bf Wien Hbf und dem Stierschweiffeldtunnel gibt keine Betriebsstelle an der eine Zugbeobachtung erfolgt. Zu den befahrenen Zuglauf-Checkpoints (Heißläufer-, Festb"
+        },
+        {
+          "surface": "Stierschweiffeldtunnel",
+          "char_start": 3627,
+          "char_end": 3649,
+          "heading": "1.5 Örtliche Verhältnisse",
+          "page": 10,
+          "evidence": "nnspannung von 15 kV und einer Frequenz von 16,7 Hz betrieben. Abbildung 3: Skizze Flucht-,- Rettungs- und Randwege im Stierschweiffeldtunnel (Quelle IM) Das Tunnelbauwerk ist über die Portalbereiche und die Notausgänge ins Freie erreichbar. Zu den Portalen und"
+        },
+        {
+          "surface": "Stierschweiffeldtunnel",
+          "char_start": 4262,
+          "char_end": 4284,
+          "heading": "1.5 Örtliche Verhältnisse",
+          "page": 10,
+          "evidence": "Haselbach'), km 46,720 (NA 2 'Panzing'), km 47,282 (NA 3 'Untermiesting') und km 48,398 (NA 5 'Rassing Hofleiten'). Der Stierschweiffeldtunnel weist folgende technische Daten auf: Portal Ost, km 45,605 = km 45,660. Länge, km 45,605 = 3 293 m. Portal West, km 45"
+        },
+        {
+          "surface": "Stierschweiffeldtunnel",
+          "char_start": 10509,
+          "char_end": 10531,
+          "heading": "2.1 Allgemeines",
+          "page": 22,
+          "evidence": "Belastungstafel '1A' (siebenteilig) wurde eingehalten. ## 2.1 Allgemeines Bei der Einfahrt von Z 409 (Gleis 9) in den Stierschweiffeldtunnel (Ostportal) erfolgte eine Begegnung mit Z 63 (Gleis 7). Durch die bei der Begegnung aufgetretenen Druck- und Sogwellen"
+        },
+        {
+          "surface": "Stierschweiffeldtunnel",
+          "char_start": 12087,
+          "char_end": 12109,
+          "heading": "2.3 Chronologie der Ereignisse",
+          "page": 26,
+          "evidence": "Bf Wien Hbf. 13:08:27 Uhr, Beschreibung = Begegnung zwischen Z 409 (Gleis 9) und Z 63 (Gleis 7) im Bereich Ost- portal Stierschweiffeldtunnel.. 13:13:45 Uhr, Beschreibung = Kollision Z 90 mit verlorener Seiteneinstiegstür. Unmittelbar zuvor war eine Oberleitung"
+        },
+        {
+          "surface": "Stierschweiffeldtunnel",
+          "char_start": 16946,
+          "char_end": 16968,
+          "heading": "3.2 Schäden an der Infrastruktur",
+          "page": 28,
+          "evidence": "er örtlich zuständigen Stelle - ggf. über Vermittlung - unverzüglich zu melden. ## 3.2 Schäden an der Infrastruktur Im Stierschweiffeldtunnel wurden ca. im km 45,800 eine Einschlagspur an der Tunneldecke sowie eine Beschädigung eines Oberleitungsauslegers durch"
+        },
+        {
+          "surface": "Stierschweiffeldtunnel",
+          "char_start": 26029,
+          "char_end": 26051,
+          "heading": "10 Schlussfolgerungen",
+          "page": 49,
+          "evidence": "rdnungsgemäß verschlossene Seiteneinstiegstüre aus ihrer Führung gerissen. Die Türe kam ca. 150 m nach dem Ostportal im Stierschweiffeldtunnel auf dem Regelgleis der Fahrtrichtung nach St. Pölten Hbf zu liegen. Nach dem Erkennen des Schadens durch die betrieblic"
+        },
+        {
+          "surface": "Stierschweiffeldtunnel",
+          "char_start": 26629,
+          "char_end": 26651,
+          "heading": "10 Schlussfolgerungen",
+          "page": 49,
+          "evidence": "von Z 409. Eine Betätigung der Notbremseinrichtung war dadurch nicht erforderlich. Zwischenzeitlich kollidierte Z 90 im Stierschweiffeldtunnel ca. 150 m vom Ostportal entfernt mit der im Gleis liegenden Seiteinstiegstüre. Die zwei vorlaufenden Radsätze d"
+        },
+        {
+          "surface": "Stierschweiffeldtunnel",
+          "char_start": 36420,
+          "char_end": 36442,
+          "heading": "Nachträglich angeforderte Auskunft ÖBB-Personenverkehr AG, eingelangt am 09. August 2017:",
+          "page": 60,
+          "evidence": ", eingelangt am 09. August 2017: Bezugnehmend auf Ihre Mail vom 02.08.2017 bezüglich Kollision Z 90 mit Fahrzeugteil im Stierschweiffeldtunnel am 23. September 2016 ergeht hiermit von Seiten der Betriebsleitung ÖBBPersonenverkehr AG (ÖBB-PV AG) folgen"
+        }
+      ]
+    },
+    {
+      "name": "km 45,800",
+      "surfaces": [
+        "km 45,800",
+        "ca. km 45,800",
+        "ca. im km 45,800"
+      ],
+      "category": "kilometre post",
+      "relation": "site",
+      "relation_detail": "location of door loss and collision",
+      "confidence": 1.0,
+      "mentions": [
+        {
+          "surface": "ca. km 45,800",
+          "char_start": 2227,
+          "char_end": 2240,
+          "heading": "1.2 Örtlichkeit",
+          "page": 9,
+          "evidence": "it IM ÖBB-Infrastruktur AG - -Neubaustrecke Bf Wien Meidling - Bf Linz Hbf - -zwischen 'Üst Tfd U2' und 'Üst Tfd U4' - -ca. km 45,800 im Stierschweiffeldtunnel Abbildung 1: Skizze Eisenbahnlinien Österreich (Quelle SUB) Abbildung 2: Lageskizze Stiersc"
+        },
+        {
+          "surface": "km 45,800",
+          "char_start": 2231,
+          "char_end": 2240,
+          "heading": "1.2 Örtlichkeit",
+          "page": 9,
+          "evidence": "M ÖBB-Infrastruktur AG - -Neubaustrecke Bf Wien Meidling - Bf Linz Hbf - -zwischen 'Üst Tfd U2' und 'Üst Tfd U4' - -ca. km 45,800 im Stierschweiffeldtunnel Abbildung 1: Skizze Eisenbahnlinien Österreich (Quelle SUB) Abbildung 2: Lageskizze Stiersc"
+        },
+        {
+          "surface": "ca. im km 45,800",
+          "char_start": 11000,
+          "char_end": 11018,
+          "heading": "2.1 Allgemeines",
+          "page": 22,
+          "evidence": "Tunnelwand im Deckenbereich, beschädigte einen Ausleger der Oberleitung, wurde durch Z 409 mitgesogen und kam ca. im km 45,800 auf Gleis 9 zu liegen. Der nachfolgende Z 90 kollidierte mit der im Gleis 9 liegenden Türe ca. im km 45,800. Dabei"
+        },
+        {
+          "surface": "km 45,800",
+          "char_start": 11009,
+          "char_end": 11018,
+          "heading": "2.1 Allgemeines",
+          "page": 22,
+          "evidence": "nd im Deckenbereich, beschädigte einen Ausleger der Oberleitung, wurde durch Z 409 mitgesogen und kam ca. im km 45,800 auf Gleis 9 zu liegen. Der nachfolgende Z 90 kollidierte mit der im Gleis 9 liegenden Türe ca. im km 45,800. Dabei"
+        },
+        {
+          "surface": "ca. im km 45,800",
+          "char_start": 11115,
+          "char_end": 11131,
+          "heading": "2.1 Allgemeines",
+          "page": 22,
+          "evidence": "kam ca. im km 45,800 auf Gleis 9 zu liegen. Der nachfolgende Z 90 kollidierte mit der im Gleis 9 liegenden Türe ca. im km 45,800. Dabei fuhr Z 90 mit dem vorlaufenden Drehgestell (den ersten beiden Radsätzen) über die im Gleis liegende Türe. Danach"
+        },
+        {
+          "surface": "km 45,800",
+          "char_start": 11122,
+          "char_end": 11131,
+          "heading": "2.1 Allgemeines",
+          "page": 22,
+          "evidence": ". im km 45,800 auf Gleis 9 zu liegen. Der nachfolgende Z 90 kollidierte mit der im Gleis 9 liegenden Türe ca. im km 45,800. Dabei fuhr Z 90 mit dem vorlaufenden Drehgestell (den ersten beiden Radsätzen) über die im Gleis liegende Türe. Danach"
+        },
+        {
+          "surface": "ca. im km 45,800",
+          "char_start": 16976,
+          "char_end": 16992,
+          "heading": "3.2 Schäden an der Infrastruktur",
+          "page": 28,
+          "evidence": "- ggf. über Vermittlung - unverzüglich zu melden. ## 3.2 Schäden an der Infrastruktur Im Stierschweiffeldtunnel wurden ca. im km 45,800 eine Einschlagspur an der Tunneldecke sowie eine Beschädigung eines Oberleitungsauslegers durch die Seiteneinstiegstüre"
+        },
+        {
+          "surface": "km 45,800",
+          "char_start": 16983,
+          "char_end": 16992,
+          "heading": "3.2 Schäden an der Infrastruktur",
+          "page": 28,
+          "evidence": "über Vermittlung - unverzüglich zu melden. ## 3.2 Schäden an der Infrastruktur Im Stierschweiffeldtunnel wurden ca. im km 45,800 eine Einschlagspur an der Tunneldecke sowie eine Beschädigung eines Oberleitungsauslegers durch die Seiteneinstiegstüre"
+        }
+      ]
+    },
+    {
+      "name": "km 48,160",
+      "surfaces": [
+        "km 48,160",
+        "ca. im km 48,160"
+      ],
+      "category": "kilometre post",
+      "relation": "site",
+      "relation_detail": "standstill location of Z 90",
+      "confidence": 0.95,
+      "mentions": [
+        {
+          "surface": "ca. im km 48,160",
+          "char_start": 11581,
+          "char_end": 11597,
+          "heading": "2.1 Allgemeines",
+          "page": 22,
+          "evidence": "überrollt worden und zwischen drittem und vierten Radsatz von der Zugspitze beginnend an zum Liegen gekommen. Z 90 kam ca. im km 48,160 im Bereich des NA 4 zum Stillstand. Z 409 wurde im Bf Loosdorf angehalten und der beschädigte Wagen geräumt und abgeste"
+        },
+        {
+          "surface": "km 48,160",
+          "char_start": 11588,
+          "char_end": 11597,
+          "heading": "2.1 Allgemeines",
+          "page": 22,
+          "evidence": "llt worden und zwischen drittem und vierten Radsatz von der Zugspitze beginnend an zum Liegen gekommen. Z 90 kam ca. im km 48,160 im Bereich des NA 4 zum Stillstand. Z 409 wurde im Bf Loosdorf angehalten und der beschädigte Wagen geräumt und abgeste"
+        }
+      ]
+    },
+    {
+      "name": "km 47,836",
+      "surfaces": [
+        "km 47,836"
+      ],
+      "category": "kilometre post",
+      "relation": "site",
+      "relation_detail": "location of emergency exit NA 4",
+      "confidence": 0.9,
+      "mentions": [
+        {
+          "surface": "km 47,836",
+          "char_start": 3933,
+          "char_end": 3942,
+          "heading": "1.5 Örtliche Verhältnisse",
+          "page": 10,
+          "evidence": "fahrtswege mit Portal- bzw. Vorplätzen, die für Einsatzfahrzeuge ausgelegt sind. Der NA 4 'Obermiesting' liegt im km 47,836 rechts der Bahn und weist eine Überdeckung von 47,2 m auf. Diese Höhe kann durch einen Treppenbau bzw. eine Auf"
+        }
+      ]
+    },
+    {
+      "name": "Gleis 9",
+      "surfaces": [
+        "Gleis 9"
+      ],
+      "category": "track",
+      "relation": "site",
+      "relation_detail": "track where door fell and collision occurred",
+      "confidence": 1.0,
+      "mentions": [
+        {
+          "surface": "Gleis 9",
+          "char_start": 3130,
+          "char_end": 3137,
+          "heading": "1.5 Örtliche Verhältnisse",
+          "page": 10,
+          "evidence": "unnel, Wienerwaldtunnel und Reiserberg liegen keine Warn- oder Alarmmeldungen vor. Z 409 und Z 90 verkehrten auf Gleis 9, Z 63 auf Gleis 7. Der zuvor befahrene Bf Tullnerfeld ist mit einem elektronischen Stellwerk Bauart Siemens"
+        },
+        {
+          "surface": "Gleis 9",
+          "char_start": 10493,
+          "char_end": 10500,
+          "heading": "2.1 Allgemeines",
+          "page": 22,
+          "evidence": "Die Vorgabe laut Belastungstafel '1A' (siebenteilig) wurde eingehalten. ## 2.1 Allgemeines Bei der Einfahrt von Z 409 (Gleis 9) in den Stierschweiffeldtunnel (Ostportal) erfolgte eine Begegnung mit Z 63 (Gleis 7). Durch die bei der Begegnung aufg"
+        },
+        {
+          "surface": "Gleis 9",
+          "char_start": 11025,
+          "char_end": 11034,
+          "heading": "2.1 Allgemeines",
+          "page": 22,
+          "evidence": "ich, beschädigte einen Ausleger der Oberleitung, wurde durch Z 409 mitgesogen und kam ca. im km 45,800 auf Gleis 9 zu liegen. Der nachfolgende Z 90 kollidierte mit der im Gleis 9 liegenden Türe ca. im km 45,800. Dabei fuhr Z 90 mit d"
+        },
+        {
+          "surface": "Gleis 9",
+          "char_start": 11092,
+          "char_end": 11099,
+          "heading": "2.1 Allgemeines",
+          "page": 22,
+          "evidence": "409 mitgesogen und kam ca. im km 45,800 auf Gleis 9 zu liegen. Der nachfolgende Z 90 kollidierte mit der im Gleis 9 liegenden Türe ca. im km 45,800. Dabei fuhr Z 90 mit dem vorlaufenden Drehgestell (den ersten beiden Radsätzen) über di"
+        },
+        {
+          "surface": "Gleis 9",
+          "char_start": 12036,
+          "char_end": 12043,
+          "heading": "2.3 Chronologie der Ereignisse",
+          "page": 26,
+          "evidence": "lten Hbf. 12:50:49 Uhr, Beschreibung = Abfahrt Z 90 Bf Wien Hbf. 13:08:27 Uhr, Beschreibung = Begegnung zwischen Z 409 (Gleis 9) und Z 63 (Gleis 7) im Bereich Ost- portal Stierschweiffeldtunnel.. 13:13:45 Uhr, Beschreibung = Kollision Z 90 mit ver"
+        },
+        {
+          "surface": "Gleis 9",
+          "char_start": 13122,
+          "char_end": 13129,
+          "heading": "2.3 Chronologie der Ereignisse",
+          "page": 26,
+          "evidence": "reibung = Zub verständigten die Verkehrsleitung Schiene und den Tfzf von Z 409.. 13:22 Uhr, Beschreibung = Sperre des Gleis 9 zwischen 'Üst Tfd U2' und 'Üst Tfd U4' sowie Durchfüh- rung einer Aufklärungsfahrt mit Z 41983 auf Gleis 7.. 13:23 Uhr,"
+        },
+        {
+          "surface": "Gleis 9",
+          "char_start": 15298,
+          "char_end": 15305,
+          "heading": "2.3 Chronologie der Ereignisse",
+          "page": 27,
+          "evidence": "e Oberleitung auf mögliche Schäden überprüfen.. 19:10 Uhr, Beschreibung = Feststellung des Turmwagens: Ein Ausleger auf Gleis 9 wurde beschädigt.. 19:20 Uhr, Beschreibung = Ein zweiter Turmwagen trifft zur Unterstützung der Arbeiten an der Oberlei"
+        },
+        {
+          "surface": "Gleis 9",
+          "char_start": 15873,
+          "char_end": 15880,
+          "heading": "2.3 Chronologie der Ereignisse",
+          "page": 27,
+          "evidence": "= Der schadhafte Ausleger wurde repariert, der beschädigte Stromabnehmer von Z 90 wurde niedergebunden. Der Oberbau auf Gleis 9 wurde vom Bf Tullnerfeld bis zum Standort von Z 90 freigegeben.. 22:56 Uhr, Beschreibung = Die Oberleitung wurde einges"
+        }
+      ]
+    },
+    {
+      "name": "Gleis 7",
+      "surfaces": [
+        "Gleis 7"
+      ],
+      "category": "track",
+      "relation": "site",
+      "relation_detail": "track of encountering train Z 63",
+      "confidence": 0.95,
+      "mentions": [
+        {
+          "surface": "Gleis 7",
+          "char_start": 3148,
+          "char_end": 3155,
+          "heading": "1.5 Örtliche Verhältnisse",
+          "page": 10,
+          "evidence": "tunnel und Reiserberg liegen keine Warn- oder Alarmmeldungen vor. Z 409 und Z 90 verkehrten auf Gleis 9, Z 63 auf Gleis 7. Der zuvor befahrene Bf Tullnerfeld ist mit einem elektronischen Stellwerk Bauart Siemens mit EBO2 ausgerüs"
+        },
+        {
+          "surface": "Gleis 7",
+          "char_start": 10578,
+          "char_end": 10585,
+          "heading": "2.1 Allgemeines",
+          "page": 22,
+          "evidence": "meines Bei der Einfahrt von Z 409 (Gleis 9) in den Stierschweiffeldtunnel (Ostportal) erfolgte eine Begegnung mit Z 63 (Gleis 7). Durch die bei der Begegnung aufgetretenen Druck- und Sogwellen wurde die nicht ordnungsgemäß verschlossene und verrie"
+        },
+        {
+          "surface": "Gleis 7",
+          "char_start": 12055,
+          "char_end": 12062,
+          "heading": "2.3 Chronologie der Ereignisse",
+          "page": 26,
+          "evidence": "Uhr, Beschreibung = Abfahrt Z 90 Bf Wien Hbf. 13:08:27 Uhr, Beschreibung = Begegnung zwischen Z 409 (Gleis 9) und Z 63 (Gleis 7) im Bereich Ost- portal Stierschweiffeldtunnel.. 13:13:45 Uhr, Beschreibung = Kollision Z 90 mit verlorener Seiteneinst"
+        },
+        {
+          "surface": "Gleis 7",
+          "char_start": 13229,
+          "char_end": 13236,
+          "heading": "2.3 Chronologie der Ereignisse",
+          "page": 26,
+          "evidence": "= Sperre des Gleis 9 zwischen 'Üst Tfd U2' und 'Üst Tfd U4' sowie Durchfüh- rung einer Aufklärungsfahrt mit Z 41983 auf Gleis 7.. 13:23 Uhr, Beschreibung = Meldung Verkehrsleitung Schiene des RU 'Z 409 hat Außentüre verloren'.. 13:29 Uhr, Beschrei"
+        },
+        {
+          "surface": "Gleis 7",
+          "char_start": 14848,
+          "char_end": 14855,
+          "heading": "2.3 Chronologie der Ereignisse",
+          "page": 27,
+          "evidence": "30 x 10 cm sowie ein beschädigter Oberleitungsausleger dokumentiert.. 18:19 Uhr, Beschreibung = Der Hilfszug fährt auf Gleis 7 zu Z 90.. 18:40 Uhr, Beschreibung = Gemäß IM darf der in St. Pölten Frachtenbahnhof abgestellte Wagen aus Z 409 vorerst"
+        },
+        {
+          "surface": "Gleis 7",
+          "char_start": 31716,
+          "char_end": 31723,
+          "heading": "Stellungnahme bmvit IV/Sch2 Fachbereich Betrieb, eingelangt am 11. Juli 2017 (auszugsweise):",
+          "page": 57,
+          "evidence": "eignisse, 18:19 und 18:54 Uhr Ohne ergänzende Angaben ist nur schwer nachvoll- ziehbar, warum der Hilfszug um 18:19 auf Gleis 7 zu Z 90 gefahren ist, jedoch um 18:54 ein Einschalten der Oberleitung für den Betrieb des Hilfszuges nicht möglich war."
+        }
+      ]
+    },
+    {
+      "name": "NA 4 'Obermiesting'",
+      "surfaces": [
+        "NA 4 'Obermiesting'",
+        "NA 4",
+        "NA 4 'Notausstieg Obermiesting'",
+        "Notausstieg Obermiesting"
+      ],
+      "category": "other element",
+      "relation": "site",
+      "relation_detail": "evacuation location of Z 90",
+      "confidence": 0.95,
+      "mentions": [
+        {
+          "surface": "NA 4 'Obermiesting'",
+          "char_start": 3899,
+          "char_end": 3920,
+          "heading": "1.5 Örtliche Verhältnisse",
+          "page": 10,
+          "evidence": "tausgängen führen entsprechende Zufahrtswege mit Portal- bzw. Vorplätzen, die für Einsatzfahrzeuge ausgelegt sind. Der NA 4 'Obermiesting' liegt im km 47,836 rechts der Bahn und weist eine Überdeckung von 47,2 m auf. Diese Höhe kann durch einen Tr"
+        },
+        {
+          "surface": "NA 4",
+          "char_start": 3899,
+          "char_end": 3904,
+          "heading": "1.5 Örtliche Verhältnisse",
+          "page": 10,
+          "evidence": "tausgängen führen entsprechende Zufahrtswege mit Portal- bzw. Vorplätzen, die für Einsatzfahrzeuge ausgelegt sind. Der NA 4 'Obermiesting' liegt im km 47,836 rechts der Bahn und weist eine Überdeckung von 47,2 m auf. Diese Höhe kan"
+        },
+        {
+          "surface": "NA 4 'Obermiesting'",
+          "char_start": 4595,
+          "char_end": 4614,
+          "heading": "1.5 Örtliche Verhältnisse",
+          "page": 11,
+          "evidence": "gsneigung, km 45,605 = i = 3,3 ‰ (Steigung). max. Abstand sicherer Bereich, km 45,605 = 562 m. Aufzüge, km 45,605 = bei NA 4 'Obermiesting' (h > 30 m). Querschnitt, km 45,605 = kreisrund, ca. 77 m²; zweigleisig. Lichte Höhe über Schienen- oberkante, km 45,605"
+        },
+        {
+          "surface": "NA 4",
+          "char_start": 4595,
+          "char_end": 4599,
+          "heading": "1.5 Örtliche Verhältnisse",
+          "page": 11,
+          "evidence": "gsneigung, km 45,605 = i = 3,3 ‰ (Steigung). max. Abstand sicherer Bereich, km 45,605 = 562 m. Aufzüge, km 45,605 = bei NA 4 'Obermiesting' (h > 30 m). Querschnitt, km 45,605 = kreisrund, ca. 77 m²; zweigleisig. Lichte Höhe über Schienen- oberk"
+        },
+        {
+          "surface": "NA 4",
+          "char_start": 11613,
+          "char_end": 11617,
+          "heading": "2.1 Allgemeines",
+          "page": 22,
+          "evidence": "rittem und vierten Radsatz von der Zugspitze beginnend an zum Liegen gekommen. Z 90 kam ca. im km 48,160 im Bereich des NA 4 zum Stillstand. Z 409 wurde im Bf Loosdorf angehalten und der beschädigte Wagen geräumt und abgestellt. ## 2.3 Chronol"
+        },
+        {
+          "surface": "NA 4",
+          "char_start": 13842,
+          "char_end": 13846,
+          "heading": "2.3 Chronologie der Ereignisse",
+          "page": 26,
+          "evidence": "Abstellen des Wagens die Fahrt fortsetzen.. ca. 14:15 Uhr, Beschreibung = Externe Rettungskräfte und Polizei vor Ort am NA 4 'Notausstieg Ober- miesting'.. 14:20 Uhr, Beschreibung = SKl 98502 in 'Üst Tfd U4' eingetroffen.. ca. 14:50 Uhr, Beschr"
+        },
+        {
+          "surface": "NA 4",
+          "char_start": 14060,
+          "char_end": 14064,
+          "heading": "2.3 Chronologie der Ereignisse",
+          "page": 26,
+          "evidence": "en.. ca. 14:50 Uhr, Beschreibung = Beginn der Evakuierung der Fahrgäste mit Hilfe der externen Rettungskräfte durch den NA 4 'Notausstieg Obermiesting'.. 16:00 Uhr, Beschreibung = Der abgestellte Wagen im Bf Loosdorf wurde von der Polizei und d"
+        },
+        {
+          "surface": "NA 4 'Notausstieg Obermiesting'",
+          "char_start": 14060,
+          "char_end": 14091,
+          "heading": "2.3 Chronologie der Ereignisse",
+          "page": 26,
+          "evidence": "en.. ca. 14:50 Uhr, Beschreibung = Beginn der Evakuierung der Fahrgäste mit Hilfe der externen Rettungskräfte durch den NA 4 'Notausstieg Obermiesting'.. 16:00 Uhr, Beschreibung = Der abgestellte Wagen im Bf Loosdorf wurde von der Polizei und der Techni- schen Überwachun"
+        },
+        {
+          "surface": "Notausstieg Obermiesting",
+          "char_start": 14066,
+          "char_end": 14090,
+          "heading": "2.3 Chronologie der Ereignisse",
+          "page": 26,
+          "evidence": "a. 14:50 Uhr, Beschreibung = Beginn der Evakuierung der Fahrgäste mit Hilfe der externen Rettungskräfte durch den NA 4 'Notausstieg Obermiesting'.. 16:00 Uhr, Beschreibung = Der abgestellte Wagen im Bf Loosdorf wurde von der Polizei und der Techni- schen Überwachu"
+        },
+        {
+          "surface": "NA 4",
+          "char_start": 27146,
+          "char_end": 27150,
+          "heading": "10 Schlussfolgerungen",
+          "page": 49,
+          "evidence": "satz auf die Türe auf. Eine Evakuierung der Fahrgäste von Z 90 erfolgte mit Hilfe der externen Rettungskräfte durch den NA 4 'Notausstieg Obermiesting'. Betrieblich geschulte Mitarbeiter (Fahrgastbetreuer) hätten durch Betätigung der Notbremse"
+        },
+        {
+          "surface": "NA 4 'Notausstieg Obermiesting'",
+          "char_start": 27146,
+          "char_end": 27177,
+          "heading": "10 Schlussfolgerungen",
+          "page": 49,
+          "evidence": "satz auf die Türe auf. Eine Evakuierung der Fahrgäste von Z 90 erfolgte mit Hilfe der externen Rettungskräfte durch den NA 4 'Notausstieg Obermiesting'. Betrieblich geschulte Mitarbeiter (Fahrgastbetreuer) hätten durch Betätigung der Notbremse eine Alarmierung eingeleit"
+        },
+        {
+          "surface": "Notausstieg Obermiesting",
+          "char_start": 27152,
+          "char_end": 27176,
+          "heading": "10 Schlussfolgerungen",
+          "page": 49,
+          "evidence": "uf die Türe auf. Eine Evakuierung der Fahrgäste von Z 90 erfolgte mit Hilfe der externen Rettungskräfte durch den NA 4 'Notausstieg Obermiesting'. Betrieblich geschulte Mitarbeiter (Fahrgastbetreuer) hätten durch Betätigung der Notbremse eine Alarmierung eingelei"
+        }
+      ]
+    },
+    {
+      "name": "Üst Tfd U2",
+      "surfaces": [
+        "Üst Tfd U2",
+        "'Üst Tfd U2'"
+      ],
+      "category": "junction",
+      "relation": "section_endpoint",
+      "relation_detail": "section endpoint of the accident section",
+      "confidence": 0.95,
+      "mentions": [
+        {
+          "surface": "'Üst Tfd U2'",
+          "char_start": 2194,
+          "char_end": 2206,
+          "heading": "1.2 Örtlichkeit",
+          "page": 9,
+          "evidence": "und Schaffner) ## 1.2 Örtlichkeit IM ÖBB-Infrastruktur AG - -Neubaustrecke Bf Wien Meidling - Bf Linz Hbf - -zwischen 'Üst Tfd U2' und 'Üst Tfd U4' - -ca. km 45,800 im Stierschweiffeldtunnel Abbildung 1: Skizze Eisenbahnlinien Österreich (Quelle SUB"
+        },
+        {
+          "surface": "Üst Tfd U2",
+          "char_start": 2195,
+          "char_end": 2205,
+          "heading": "1.2 Örtlichkeit",
+          "page": 9,
+          "evidence": "und Schaffner) ## 1.2 Örtlichkeit IM ÖBB-Infrastruktur AG - -Neubaustrecke Bf Wien Meidling - Bf Linz Hbf - -zwischen 'Üst Tfd U2' und 'Üst Tfd U4' - -ca. km 45,800 im Stierschweiffeldtunnel Abbildung 1: Skizze Eisenbahnlinien Österreich (Quelle SU"
+        },
+        {
+          "surface": "'Üst Tfd U2'",
+          "char_start": 13139,
+          "char_end": 13151,
+          "heading": "2.3 Chronologie der Ereignisse",
+          "page": 26,
+          "evidence": "ständigten die Verkehrsleitung Schiene und den Tfzf von Z 409.. 13:22 Uhr, Beschreibung = Sperre des Gleis 9 zwischen 'Üst Tfd U2' und 'Üst Tfd U4' sowie Durchfüh- rung einer Aufklärungsfahrt mit Z 41983 auf Gleis 7.. 13:23 Uhr, Beschreibung = Meldun"
+        },
+        {
+          "surface": "Üst Tfd U2",
+          "char_start": 13140,
+          "char_end": 13150,
+          "heading": "2.3 Chronologie der Ereignisse",
+          "page": 26,
+          "evidence": "tändigten die Verkehrsleitung Schiene und den Tfzf von Z 409.. 13:22 Uhr, Beschreibung = Sperre des Gleis 9 zwischen 'Üst Tfd U2' und 'Üst Tfd U4' sowie Durchfüh- rung einer Aufklärungsfahrt mit Z 41983 auf Gleis 7.. 13:23 Uhr, Beschreibung = Meldu"
+        },
+        {
+          "surface": "'Üst Tfd U2'",
+          "char_start": 18029,
+          "char_end": 18041,
+          "heading": "7.1 Betriebliche Situation",
+          "page": 29,
+          "evidence": "t sich im Streckenabschnitt zwischen 'Üst Tfd U4' und 'Sbl Tfd 3', -  Z 63 befindet sich im Streckenabschnitt zwischen 'Üst Tfd U2' und 'Sbl Tfd 3' im Bereich der Begegnungsstelle am Tunnelportal und Verlust der Seiteneinstiegstür. -  Z 90 befindet s"
+        },
+        {
+          "surface": "Üst Tfd U2",
+          "char_start": 18030,
+          "char_end": 18040,
+          "heading": "7.1 Betriebliche Situation",
+          "page": 29,
+          "evidence": "sich im Streckenabschnitt zwischen 'Üst Tfd U4' und 'Sbl Tfd 3', -  Z 63 befindet sich im Streckenabschnitt zwischen 'Üst Tfd U2' und 'Sbl Tfd 3' im Bereich der Begegnungsstelle am Tunnelportal und Verlust der Seiteneinstiegstür. -  Z 90 befindet"
+        },
+        {
+          "surface": "'Üst Tfd U2'",
+          "char_start": 18251,
+          "char_end": 18263,
+          "heading": "7.1 Betriebliche Situation",
+          "page": 29,
+          "evidence": "stiegstür. -  Z 90 befindet sich in Tullnerfeld Ost. -  Begegnung Z 90 mit Z 63 im Abschnitt zwischen 'Sbl Tfd 1' und 'Üst Tfd U2'. -  Z 409 befindet sich im Streckenabschnitt zwischen 'Üst Tfd U4' und Knoten Wagram (WAT). Abbildung 24: Betriebliche"
+        },
+        {
+          "surface": "Üst Tfd U2",
+          "char_start": 18252,
+          "char_end": 18262,
+          "heading": "7.1 Betriebliche Situation",
+          "page": 29,
+          "evidence": "tiegstür. -  Z 90 befindet sich in Tullnerfeld Ost. -  Begegnung Z 90 mit Z 63 im Abschnitt zwischen 'Sbl Tfd 1' und 'Üst Tfd U2'. -  Z 409 befindet sich im Streckenabschnitt zwischen 'Üst Tfd U4' und Knoten Wagram (WAT). Abbildung 24: Betrieblich"
+        },
+        {
+          "surface": "'Üst Tfd U2'",
+          "char_start": 18620,
+          "char_end": 18632,
+          "heading": "7.1 Betriebliche Situation",
+          "page": 30,
+          "evidence": "sich im Streckenabschnitt zwischen Knoten Wagram und 'Sbl Wat 11'. -  Z 90 befindet sich im Streckenabschnitt zwischen 'Üst Tfd U2' und 'Sbl Tfd 3'. -  Z 63 befindet sich im Streckenabschnitt zwischen 'Sbl Tfd 1' und Bf Tullnerfeld. -  Z 409 befinde"
+        },
+        {
+          "surface": "Üst Tfd U2",
+          "char_start": 18621,
+          "char_end": 18631,
+          "heading": "7.1 Betriebliche Situation",
+          "page": 30,
+          "evidence": "ich im Streckenabschnitt zwischen Knoten Wagram und 'Sbl Wat 11'. -  Z 90 befindet sich im Streckenabschnitt zwischen 'Üst Tfd U2' und 'Sbl Tfd 3'. -  Z 63 befindet sich im Streckenabschnitt zwischen 'Sbl Tfd 1' und Bf Tullnerfeld. -  Z 409 befind"
+        }
+      ]
+    },
+    {
+      "name": "Üst Tfd U4",
+      "surfaces": [
+        "Üst Tfd U4",
+        "'Üst Tfd U4'"
+      ],
+      "category": "junction",
+      "relation": "section_endpoint",
+      "relation_detail": "section endpoint of the accident section",
+      "confidence": 0.95,
+      "mentions": [
+        {
+          "surface": "'Üst Tfd U4'",
+          "char_start": 2211,
+          "char_end": 2223,
+          "heading": "1.2 Örtlichkeit",
+          "page": 9,
+          "evidence": "## 1.2 Örtlichkeit IM ÖBB-Infrastruktur AG - -Neubaustrecke Bf Wien Meidling - Bf Linz Hbf - -zwischen 'Üst Tfd U2' und 'Üst Tfd U4' - -ca. km 45,800 im Stierschweiffeldtunnel Abbildung 1: Skizze Eisenbahnlinien Österreich (Quelle SUB) Abbildung 2: L"
+        },
+        {
+          "surface": "Üst Tfd U4",
+          "char_start": 2212,
+          "char_end": 2222,
+          "heading": "1.2 Örtlichkeit",
+          "page": 9,
+          "evidence": "# 1.2 Örtlichkeit IM ÖBB-Infrastruktur AG - -Neubaustrecke Bf Wien Meidling - Bf Linz Hbf - -zwischen 'Üst Tfd U2' und 'Üst Tfd U4' - -ca. km 45,800 im Stierschweiffeldtunnel Abbildung 1: Skizze Eisenbahnlinien Österreich (Quelle SUB) Abbildung 2:"
+        },
+        {
+          "surface": "'Üst Tfd U4'",
+          "char_start": 13156,
+          "char_end": 13168,
+          "heading": "2.3 Chronologie der Ereignisse",
+          "page": 26,
+          "evidence": "rkehrsleitung Schiene und den Tfzf von Z 409.. 13:22 Uhr, Beschreibung = Sperre des Gleis 9 zwischen 'Üst Tfd U2' und 'Üst Tfd U4' sowie Durchfüh- rung einer Aufklärungsfahrt mit Z 41983 auf Gleis 7.. 13:23 Uhr, Beschreibung = Meldung Verkehrsleitung"
+        },
+        {
+          "surface": "Üst Tfd U4",
+          "char_start": 13157,
+          "char_end": 13167,
+          "heading": "2.3 Chronologie der Ereignisse",
+          "page": 26,
+          "evidence": "kehrsleitung Schiene und den Tfzf von Z 409.. 13:22 Uhr, Beschreibung = Sperre des Gleis 9 zwischen 'Üst Tfd U2' und 'Üst Tfd U4' sowie Durchfüh- rung einer Aufklärungsfahrt mit Z 41983 auf Gleis 7.. 13:23 Uhr, Beschreibung = Meldung Verkehrsleitun"
+        },
+        {
+          "surface": "'Üst Tfd U4'",
+          "char_start": 13917,
+          "char_end": 13929,
+          "heading": "2.3 Chronologie der Ereignisse",
+          "page": 26,
+          "evidence": "xterne Rettungskräfte und Polizei vor Ort am NA 4 'Notausstieg Ober- miesting'.. 14:20 Uhr, Beschreibung = SKl 98502 in 'Üst Tfd U4' eingetroffen.. ca. 14:50 Uhr, Beschreibung = Beginn der Evakuierung der Fahrgäste mit Hilfe der externen Rettungskräfte"
+        },
+        {
+          "surface": "Üst Tfd U4",
+          "char_start": 13918,
+          "char_end": 13928,
+          "heading": "2.3 Chronologie der Ereignisse",
+          "page": 26,
+          "evidence": "terne Rettungskräfte und Polizei vor Ort am NA 4 'Notausstieg Ober- miesting'.. 14:20 Uhr, Beschreibung = SKl 98502 in 'Üst Tfd U4' eingetroffen.. ca. 14:50 Uhr, Beschreibung = Beginn der Evakuierung der Fahrgäste mit Hilfe der externen Rettungskräft"
+        },
+        {
+          "surface": "'Üst Tfd U4'",
+          "char_start": 17946,
+          "char_end": 17958,
+          "heading": "7.1 Betriebliche Situation",
+          "page": 29,
+          "evidence": "en. Abbildung 23: Betriebliche Situation 13:08:36 Uhr (Quelle IM) -  Z 409 befindet sich im Streckenabschnitt zwischen 'Üst Tfd U4' und 'Sbl Tfd 3', -  Z 63 befindet sich im Streckenabschnitt zwischen 'Üst Tfd U2' und 'Sbl Tfd 3' im Bereich der Begeg"
+        },
+        {
+          "surface": "Üst Tfd U4",
+          "char_start": 17947,
+          "char_end": 17957,
+          "heading": "7.1 Betriebliche Situation",
+          "page": 29,
+          "evidence": "n. Abbildung 23: Betriebliche Situation 13:08:36 Uhr (Quelle IM) -  Z 409 befindet sich im Streckenabschnitt zwischen 'Üst Tfd U4' und 'Sbl Tfd 3', -  Z 63 befindet sich im Streckenabschnitt zwischen 'Üst Tfd U2' und 'Sbl Tfd 3' im Bereich der Bege"
+        },
+        {
+          "surface": "'Üst Tfd U4'",
+          "char_start": 18319,
+          "char_end": 18331,
+          "heading": "7.1 Betriebliche Situation",
+          "page": 29,
+          "evidence": "Z 90 mit Z 63 im Abschnitt zwischen 'Sbl Tfd 1' und 'Üst Tfd U2'. -  Z 409 befindet sich im Streckenabschnitt zwischen 'Üst Tfd U4' und Knoten Wagram (WAT). Abbildung 24: Betriebliche Situation 13:10:51 Uhr (Quelle IM) Abbildung 25: Betriebliche Situa"
+        },
+        {
+          "surface": "Üst Tfd U4",
+          "char_start": 18320,
+          "char_end": 18330,
+          "heading": "7.1 Betriebliche Situation",
+          "page": 29,
+          "evidence": "90 mit Z 63 im Abschnitt zwischen 'Sbl Tfd 1' und 'Üst Tfd U2'. -  Z 409 befindet sich im Streckenabschnitt zwischen 'Üst Tfd U4' und Knoten Wagram (WAT). Abbildung 24: Betriebliche Situation 13:10:51 Uhr (Quelle IM) Abbildung 25: Betriebliche Situ"
+        },
+        {
+          "surface": "'Üst Tfd U4'",
+          "char_start": 18924,
+          "char_end": 18936,
+          "heading": "7.1 Betriebliche Situation",
+          "page": 30,
+          "evidence": "d Bf St. Pölten Hbf. -  Z 90 befindet sich nach der Kollision im Streckenabschnitt zwischen 'Sbl Tfd U3' und 'Üst Tfd U4'. -  Z 63 befindet sich im Streckenabschnitt zwischen Tullnerfeld Ost und 'Sbl Hdd 3'. -  Z 409 fährt um 13:14:49 Uhr"
+        },
+        {
+          "surface": "Üst Tfd U4",
+          "char_start": 18925,
+          "char_end": 18935,
+          "heading": "7.1 Betriebliche Situation",
+          "page": 30,
+          "evidence": "Bf St. Pölten Hbf. -  Z 90 befindet sich nach der Kollision im Streckenabschnitt zwischen 'Sbl Tfd U3' und 'Üst Tfd U4'. -  Z 63 befindet sich im Streckenabschnitt zwischen Tullnerfeld Ost und 'Sbl Hdd 3'. -  Z 409 fährt um 13:14:49 Uhr"
+        }
+      ]
+    },
+    {
+      "name": "Tullnerfeld",
+      "surfaces": [
+        "Tullnerfeld",
+        "Bf Tullnerfeld",
+        "Tullnerfeld Ost",
+        "Tfd",
+        "TFD"
+      ],
+      "category": "station",
+      "relation": "route_point",
+      "relation_detail": "station passed before the accident",
+      "confidence": 0.95,
+      "mentions": [
+        {
+          "surface": "Tfd",
+          "char_start": 1668,
+          "char_end": 1671,
+          "heading": "Verzeichnis der Abkürzungen und Begriffe",
+          "page": 4,
+          "evidence": "chungsstelle des Bundes Sbl Selbstblockstelle SKl Schwerkleinwagen, SKl-Fahrt TBS Türblockierung Seitenselektiv der ÖBB Tfd; TFD Tullnerfeld Tfz Triebfahrzeug TI Tren Italia Twg Triebwagen Tfzf Triebfahrzeugführer Üst Überleitstelle UTC Univer"
+        },
+        {
+          "surface": "TFD",
+          "char_start": 1673,
+          "char_end": 1676,
+          "heading": "Verzeichnis der Abkürzungen und Begriffe",
+          "page": 4,
+          "evidence": "sstelle des Bundes Sbl Selbstblockstelle SKl Schwerkleinwagen, SKl-Fahrt TBS Türblockierung Seitenselektiv der ÖBB Tfd; TFD Tullnerfeld Tfz Triebfahrzeug TI Tren Italia Twg Triebwagen Tfzf Triebfahrzeugführer Üst Überleitstelle UTC Universal T"
+        },
+        {
+          "surface": "Tullnerfeld",
+          "char_start": 1677,
+          "char_end": 1688,
+          "heading": "Verzeichnis der Abkürzungen und Begriffe",
+          "page": 4,
+          "evidence": "lle des Bundes Sbl Selbstblockstelle SKl Schwerkleinwagen, SKl-Fahrt TBS Türblockierung Seitenselektiv der ÖBB Tfd; TFD Tullnerfeld Tfz Triebfahrzeug TI Tren Italia Twg Triebwagen Tfzf Triebfahrzeugführer Üst Überleitstelle UTC Universal Time, Coordin"
+        },
+        {
+          "surface": "Tfd",
+          "char_start": 2199,
+          "char_end": 2202,
+          "heading": "1.2 Örtlichkeit",
+          "page": 9,
+          "evidence": "Schaffner) ## 1.2 Örtlichkeit IM ÖBB-Infrastruktur AG - -Neubaustrecke Bf Wien Meidling - Bf Linz Hbf - -zwischen 'Üst Tfd U2' und 'Üst Tfd U4' - -ca. km 45,800 im Stierschweiffeldtunnel Abbildung 1: Skizze Eisenbahnlinien Österreich (Quelle"
+        },
+        {
+          "surface": "Tfd",
+          "char_start": 2216,
+          "char_end": 2219,
+          "heading": "1.2 Örtlichkeit",
+          "page": 9,
+          "evidence": "2 Örtlichkeit IM ÖBB-Infrastruktur AG - -Neubaustrecke Bf Wien Meidling - Bf Linz Hbf - -zwischen 'Üst Tfd U2' und 'Üst Tfd U4' - -ca. km 45,800 im Stierschweiffeldtunnel Abbildung 1: Skizze Eisenbahnlinien Österreich (Quelle SUB) Abbildung"
+        },
+        {
+          "surface": "Bf Tullnerfeld",
+          "char_start": 2440,
+          "char_end": 2454,
+          "heading": "1.5 Örtliche Verhältnisse",
+          "page": 10,
+          "evidence": "le SUB) Abbildung 2: Lageskizze Stierschweiffeldtunnel (Quelle IM) ## 1.5 Örtliche Verhältnisse Der Streckenabschnitt Bf Tullnerfeld - Knoten Wagram liegt auf der elektrisch betriebenen Hauptbahn (Strecke 13001) Bf Wien Meidling - Bf Linz Hbf. Der Stre"
+        },
+        {
+          "surface": "Tullnerfeld",
+          "char_start": 2443,
+          "char_end": 2454,
+          "heading": "1.5 Örtliche Verhältnisse",
+          "page": 10,
+          "evidence": "SUB) Abbildung 2: Lageskizze Stierschweiffeldtunnel (Quelle IM) ## 1.5 Örtliche Verhältnisse Der Streckenabschnitt Bf Tullnerfeld - Knoten Wagram liegt auf der elektrisch betriebenen Hauptbahn (Strecke 13001) Bf Wien Meidling - Bf Linz Hbf. Der Stre"
+        },
+        {
+          "surface": "Bf Tullnerfeld",
+          "char_start": 3180,
+          "char_end": 3195,
+          "heading": "1.5 Örtliche Verhältnisse",
+          "page": 10,
+          "evidence": "keine Warn- oder Alarmmeldungen vor. Z 409 und Z 90 verkehrten auf Gleis 9, Z 63 auf Gleis 7. Der zuvor befahrene Bf Tullnerfeld ist mit einem elektronischen Stellwerk Bauart Siemens mit EBO2 ausgerüstet und wird durch die BFZ Wien, Fdl Ste"
+        },
+        {
+          "surface": "Tullnerfeld",
+          "char_start": 3184,
+          "char_end": 3195,
+          "heading": "1.5 Örtliche Verhältnisse",
+          "page": 10,
+          "evidence": "ne Warn- oder Alarmmeldungen vor. Z 409 und Z 90 verkehrten auf Gleis 9, Z 63 auf Gleis 7. Der zuvor befahrene Bf Tullnerfeld ist mit einem elektronischen Stellwerk Bauart Siemens mit EBO2 ausgerüstet und wird durch die BFZ Wien, Fdl Ste"
+        },
+        {
+          "surface": "Tfd",
+          "char_start": 13144,
+          "char_end": 13147,
+          "heading": "2.3 Chronologie der Ereignisse",
+          "page": 26,
+          "evidence": "igten die Verkehrsleitung Schiene und den Tfzf von Z 409.. 13:22 Uhr, Beschreibung = Sperre des Gleis 9 zwischen 'Üst Tfd U2' und 'Üst Tfd U4' sowie Durchfüh- rung einer Aufklärungsfahrt mit Z 41983 auf Gleis 7.. 13:23 Uhr, Beschreibung = Me"
+        },
+        {
+          "surface": "Tfd",
+          "char_start": 13161,
+          "char_end": 13164,
+          "heading": "2.3 Chronologie der Ereignisse",
+          "page": 26,
+          "evidence": "sleitung Schiene und den Tfzf von Z 409.. 13:22 Uhr, Beschreibung = Sperre des Gleis 9 zwischen 'Üst Tfd U2' und 'Üst Tfd U4' sowie Durchfüh- rung einer Aufklärungsfahrt mit Z 41983 auf Gleis 7.. 13:23 Uhr, Beschreibung = Meldung Verkehrslei"
+        },
+        {
+          "surface": "Tfd",
+          "char_start": 13922,
+          "char_end": 13925,
+          "heading": "2.3 Chronologie der Ereignisse",
+          "page": 26,
+          "evidence": "e Rettungskräfte und Polizei vor Ort am NA 4 'Notausstieg Ober- miesting'.. 14:20 Uhr, Beschreibung = SKl 98502 in 'Üst Tfd U4' eingetroffen.. ca. 14:50 Uhr, Beschreibung = Beginn der Evakuierung der Fahrgäste mit Hilfe der externen Rettungskr"
+        },
+        {
+          "surface": "Bf Tullnerfeld",
+          "char_start": 15891,
+          "char_end": 15905,
+          "heading": "2.3 Chronologie der Ereignisse",
+          "page": 27,
+          "evidence": "usleger wurde repariert, der beschädigte Stromabnehmer von Z 90 wurde niedergebunden. Der Oberbau auf Gleis 9 wurde vom Bf Tullnerfeld bis zum Standort von Z 90 freigegeben.. 22:56 Uhr, Beschreibung = Die Oberleitung wurde eingeschaltet und danach freige"
+        },
+        {
+          "surface": "Tullnerfeld",
+          "char_start": 15894,
+          "char_end": 15905,
+          "heading": "2.3 Chronologie der Ereignisse",
+          "page": 27,
+          "evidence": "eger wurde repariert, der beschädigte Stromabnehmer von Z 90 wurde niedergebunden. Der Oberbau auf Gleis 9 wurde vom Bf Tullnerfeld bis zum Standort von Z 90 freigegeben.. 22:56 Uhr, Beschreibung = Die Oberleitung wurde eingeschaltet und danach freige"
+        },
+        {
+          "surface": "Bf Tullnerfeld",
+          "char_start": 16268,
+          "char_end": 16282,
+          "heading": "2.3 Chronologie der Ereignisse",
+          "page": 27,
+          "evidence": "ch und der Tfzf hält Nachschau und behebt den Mangel.. 23:25 Uhr, Beschreibung = Abfahrt der Garnitur von Z 90 Richtung Bf Tullnerfeld. 23:40 Uhr, Beschreibung = Nach der Abfahrt der Garnitur von Z 90 wurde der Oberbau im Bereich der Stelle des Stillsta"
+        },
+        {
+          "surface": "Tullnerfeld",
+          "char_start": 16271,
+          "char_end": 16282,
+          "heading": "2.3 Chronologie der Ereignisse",
+          "page": 27,
+          "evidence": "und der Tfzf hält Nachschau und behebt den Mangel.. 23:25 Uhr, Beschreibung = Abfahrt der Garnitur von Z 90 Richtung Bf Tullnerfeld. 23:40 Uhr, Beschreibung = Nach der Abfahrt der Garnitur von Z 90 wurde der Oberbau im Bereich der Stelle des Stillsta"
+        },
+        {
+          "surface": "Bf Tullnerfeld",
+          "char_start": 16518,
+          "char_end": 16532,
+          "heading": "2.3 Chronologie der Ereignisse",
+          "page": 27,
+          "evidence": "lstands von Z 90 auf Schäden untersucht und anschließend frei- gegeben.. 23:47 Uhr, Beschreibung = Gleissperre zwischen Bf Tullnerfeld und Knoten Wagram aufgehoben. (Quelle IM und RU) Der SUB liegen keine Informationen bezüglich getroffener Entscheidunge"
+        },
+        {
+          "surface": "Tullnerfeld",
+          "char_start": 16521,
+          "char_end": 16532,
+          "heading": "2.3 Chronologie der Ereignisse",
+          "page": 27,
+          "evidence": "ands von Z 90 auf Schäden untersucht und anschließend frei- gegeben.. 23:47 Uhr, Beschreibung = Gleissperre zwischen Bf Tullnerfeld und Knoten Wagram aufgehoben. (Quelle IM und RU) Der SUB liegen keine Informationen bezüglich getroffener Entscheidunge"
+        },
+        {
+          "surface": "Tfd",
+          "char_start": 17951,
+          "char_end": 17954,
+          "heading": "7.1 Betriebliche Situation",
+          "page": 29,
+          "evidence": "bbildung 23: Betriebliche Situation 13:08:36 Uhr (Quelle IM) -  Z 409 befindet sich im Streckenabschnitt zwischen 'Üst Tfd U4' und 'Sbl Tfd 3', -  Z 63 befindet sich im Streckenabschnitt zwischen 'Üst Tfd U2' und 'Sbl Tfd 3' im Bereich der B"
+        },
+        {
+          "surface": "Tfd",
+          "char_start": 17968,
+          "char_end": 17971,
+          "heading": "7.1 Betriebliche Situation",
+          "page": 29,
+          "evidence": "iebliche Situation 13:08:36 Uhr (Quelle IM) -  Z 409 befindet sich im Streckenabschnitt zwischen 'Üst Tfd U4' und 'Sbl Tfd 3', -  Z 63 befindet sich im Streckenabschnitt zwischen 'Üst Tfd U2' und 'Sbl Tfd 3' im Bereich der Begegnungsstelle a"
+        },
+        {
+          "surface": "Tfd",
+          "char_start": 18034,
+          "char_end": 18037,
+          "heading": "7.1 Betriebliche Situation",
+          "page": 29,
+          "evidence": "h im Streckenabschnitt zwischen 'Üst Tfd U4' und 'Sbl Tfd 3', -  Z 63 befindet sich im Streckenabschnitt zwischen 'Üst Tfd U2' und 'Sbl Tfd 3' im Bereich der Begegnungsstelle am Tunnelportal und Verlust der Seiteneinstiegstür. -  Z 90 befind"
+        },
+        {
+          "surface": "Tfd",
+          "char_start": 18051,
+          "char_end": 18054,
+          "heading": "7.1 Betriebliche Situation",
+          "page": 29,
+          "evidence": "hnitt zwischen 'Üst Tfd U4' und 'Sbl Tfd 3', -  Z 63 befindet sich im Streckenabschnitt zwischen 'Üst Tfd U2' und 'Sbl Tfd 3' im Bereich der Begegnungsstelle am Tunnelportal und Verlust der Seiteneinstiegstür. -  Z 90 befindet sich in Tullne"
+        },
+        {
+          "surface": "Tullnerfeld",
+          "char_start": 18168,
+          "char_end": 18179,
+          "heading": "7.1 Betriebliche Situation",
+          "page": 29,
+          "evidence": "bl Tfd 3' im Bereich der Begegnungsstelle am Tunnelportal und Verlust der Seiteneinstiegstür. -  Z 90 befindet sich in Tullnerfeld Ost. -  Begegnung Z 90 mit Z 63 im Abschnitt zwischen 'Sbl Tfd 1' und 'Üst Tfd U2'. -  Z 409 befindet sich im Strecke"
+        },
+        {
+          "surface": "Tullnerfeld Ost",
+          "char_start": 18168,
+          "char_end": 18183,
+          "heading": "7.1 Betriebliche Situation",
+          "page": 29,
+          "evidence": "bl Tfd 3' im Bereich der Begegnungsstelle am Tunnelportal und Verlust der Seiteneinstiegstür. -  Z 90 befindet sich in Tullnerfeld Ost. -  Begegnung Z 90 mit Z 63 im Abschnitt zwischen 'Sbl Tfd 1' und 'Üst Tfd U2'. -  Z 409 befindet sich im Streckenabs"
+        },
+        {
+          "surface": "Tfd",
+          "char_start": 18240,
+          "char_end": 18243,
+          "heading": "7.1 Betriebliche Situation",
+          "page": 29,
+          "evidence": "r Seiteneinstiegstür. -  Z 90 befindet sich in Tullnerfeld Ost. -  Begegnung Z 90 mit Z 63 im Abschnitt zwischen 'Sbl Tfd 1' und 'Üst Tfd U2'. -  Z 409 befindet sich im Streckenabschnitt zwischen 'Üst Tfd U4' und Knoten Wagram (WAT). Abbild"
+        },
+        {
+          "surface": "Tfd",
+          "char_start": 18256,
+          "char_end": 18259,
+          "heading": "7.1 Betriebliche Situation",
+          "page": 29,
+          "evidence": "stür. -  Z 90 befindet sich in Tullnerfeld Ost. -  Begegnung Z 90 mit Z 63 im Abschnitt zwischen 'Sbl Tfd 1' und 'Üst Tfd U2'. -  Z 409 befindet sich im Streckenabschnitt zwischen 'Üst Tfd U4' und Knoten Wagram (WAT). Abbildung 24: Betriebl"
+        },
+        {
+          "surface": "Tfd",
+          "char_start": 18324,
+          "char_end": 18327,
+          "heading": "7.1 Betriebliche Situation",
+          "page": 29,
+          "evidence": "mit Z 63 im Abschnitt zwischen 'Sbl Tfd 1' und 'Üst Tfd U2'. -  Z 409 befindet sich im Streckenabschnitt zwischen 'Üst Tfd U4' und Knoten Wagram (WAT). Abbildung 24: Betriebliche Situation 13:10:51 Uhr (Quelle IM) Abbildung 25: Betriebliche S"
+        },
+        {
+          "surface": "Tfd",
+          "char_start": 18625,
+          "char_end": 18628,
+          "heading": "7.1 Betriebliche Situation",
+          "page": 30,
+          "evidence": "im Streckenabschnitt zwischen Knoten Wagram und 'Sbl Wat 11'. -  Z 90 befindet sich im Streckenabschnitt zwischen 'Üst Tfd U2' und 'Sbl Tfd 3'. -  Z 63 befindet sich im Streckenabschnitt zwischen 'Sbl Tfd 1' und Bf Tullnerfeld. -  Z 409 bef"
+        },
+        {
+          "surface": "Tfd",
+          "char_start": 18642,
+          "char_end": 18645,
+          "heading": "7.1 Betriebliche Situation",
+          "page": 30,
+          "evidence": "itt zwischen Knoten Wagram und 'Sbl Wat 11'. -  Z 90 befindet sich im Streckenabschnitt zwischen 'Üst Tfd U2' und 'Sbl Tfd 3'. -  Z 63 befindet sich im Streckenabschnitt zwischen 'Sbl Tfd 1' und Bf Tullnerfeld. -  Z 409 befindet sich im Str"
+        },
+        {
+          "surface": "Tfd",
+          "char_start": 18708,
+          "char_end": 18711,
+          "heading": "7.1 Betriebliche Situation",
+          "page": 30,
+          "evidence": "h im Streckenabschnitt zwischen 'Üst Tfd U2' und 'Sbl Tfd 3'. -  Z 63 befindet sich im Streckenabschnitt zwischen 'Sbl Tfd 1' und Bf Tullnerfeld. -  Z 409 befindet sich im Streckenabschnitt zwischen 'Sbl Wat 11' und Bf St. Pölten Hbf. -  Z"
+        },
+        {
+          "surface": "Bf Tullnerfeld",
+          "char_start": 18719,
+          "char_end": 18733,
+          "heading": "7.1 Betriebliche Situation",
+          "page": 30,
+          "evidence": "enabschnitt zwischen 'Üst Tfd U2' und 'Sbl Tfd 3'. -  Z 63 befindet sich im Streckenabschnitt zwischen 'Sbl Tfd 1' und Bf Tullnerfeld. -  Z 409 befindet sich im Streckenabschnitt zwischen 'Sbl Wat 11' und Bf St. Pölten Hbf. -  Z 90 befindet sich na"
+        },
+        {
+          "surface": "Tullnerfeld",
+          "char_start": 18722,
+          "char_end": 18733,
+          "heading": "7.1 Betriebliche Situation",
+          "page": 30,
+          "evidence": "bschnitt zwischen 'Üst Tfd U2' und 'Sbl Tfd 3'. -  Z 63 befindet sich im Streckenabschnitt zwischen 'Sbl Tfd 1' und Bf Tullnerfeld. -  Z 409 befindet sich im Streckenabschnitt zwischen 'Sbl Wat 11' und Bf St. Pölten Hbf. -  Z 90 befindet sich na"
+        },
+        {
+          "surface": "Tfd",
+          "char_start": 18911,
+          "char_end": 18914,
+          "heading": "7.1 Betriebliche Situation",
+          "page": 30,
+          "evidence": "bl Wat 11' und Bf St. Pölten Hbf. -  Z 90 befindet sich nach der Kollision im Streckenabschnitt zwischen 'Sbl Tfd U3' und 'Üst Tfd U4'. -  Z 63 befindet sich im Streckenabschnitt zwischen Tullnerfeld Ost und 'Sbl Hdd 3'. -  Z 409"
+        },
+        {
+          "surface": "Tfd",
+          "char_start": 18929,
+          "char_end": 18932,
+          "heading": "7.1 Betriebliche Situation",
+          "page": 30,
+          "evidence": "St. Pölten Hbf. -  Z 90 befindet sich nach der Kollision im Streckenabschnitt zwischen 'Sbl Tfd U3' und 'Üst Tfd U4'. -  Z 63 befindet sich im Streckenabschnitt zwischen Tullnerfeld Ost und 'Sbl Hdd 3'. -  Z 409 fährt um 13:14:49"
+        },
+        {
+          "surface": "Tullnerfeld",
+          "char_start": 18991,
+          "char_end": 19002,
+          "heading": "7.1 Betriebliche Situation",
+          "page": 30,
+          "evidence": "im Streckenabschnitt zwischen 'Sbl Tfd U3' und 'Üst Tfd U4'. -  Z 63 befindet sich im Streckenabschnitt zwischen Tullnerfeld Ost und 'Sbl Hdd 3'. -  Z 409 fährt um 13:14:49 Uhr im Bf St. Pölten Hbf durch. -  Z 409 hält außerplanmäßig um 13:29"
+        },
+        {
+          "surface": "Tullnerfeld Ost",
+          "char_start": 18991,
+          "char_end": 19006,
+          "heading": "7.1 Betriebliche Situation",
+          "page": 30,
+          "evidence": "im Streckenabschnitt zwischen 'Sbl Tfd U3' und 'Üst Tfd U4'. -  Z 63 befindet sich im Streckenabschnitt zwischen Tullnerfeld Ost und 'Sbl Hdd 3'. -  Z 409 fährt um 13:14:49 Uhr im Bf St. Pölten Hbf durch. -  Z 409 hält außerplanmäßig um 13:29:31"
+        }
+      ]
+    },
+    {
+      "name": "Wien Hbf",
+      "surfaces": [
+        "Wien Hbf",
+        "Bf Wien Hbf"
+      ],
+      "category": "station",
+      "relation": "route_point",
+      "relation_detail": "departure station of Z 409 and Z 90",
+      "confidence": 1.0,
+      "mentions": [
+        {
+          "surface": "Bf Wien Hbf",
+          "char_start": 2785,
+          "char_end": 2796,
+          "heading": "1.5 Örtliche Verhältnisse",
+          "page": 10,
+          "evidence": ". Die Fahrordnung ist rechts. Die beteiligten Züge befuhren das Regelgleis. Im Bereich der befahrenen Strecken zwischen Bf Wien Hbf und dem Stierschweiffeldtunnel gibt keine Betriebsstelle an der eine Zugbeobachtung erfolgt. Zu den befahrenen Zuglauf-"
+        },
+        {
+          "surface": "Wien Hbf",
+          "char_start": 2788,
+          "char_end": 2796,
+          "heading": "1.5 Örtliche Verhältnisse",
+          "page": 10,
+          "evidence": "ie Fahrordnung ist rechts. Die beteiligten Züge befuhren das Regelgleis. Im Bereich der befahrenen Strecken zwischen Bf Wien Hbf und dem Stierschweiffeldtunnel gibt keine Betriebsstelle an der eine Zugbeobachtung erfolgt. Zu den befahrenen Zuglauf-"
+        },
+        {
+          "surface": "Wien Hbf",
+          "char_start": 5312,
+          "char_end": 5320,
+          "heading": "1.6 Beteiligte Fahrten und Fahrzeuge",
+          "page": 12,
+          "evidence": "= Schnellzug. Zuglauf, D 409 = Moskva Belorusskaja - Smolensk - Minsk - Brest - Warswa Centralna - Bohumin - Breclav - Wien Hbf - Innsbruck Hbf - Bren- nero/Brenner - Verona P.N. - Milano C.le - Genova Principe - Nice Ville. Triebfahrzeug, Triebwa"
+        },
+        {
+          "surface": "Bf Wien Hbf",
+          "char_start": 11852,
+          "char_end": 11863,
+          "heading": "2.3 Chronologie der Ereignisse",
+          "page": 26,
+          "evidence": "ronologie der Ereignisse (einschließlich Sicherungsmaßnahmen und Freigaben) 12:41:17 Uhr, Beschreibung = Abfahrt Z 409 Bf Wien Hbf. 12:46:27 Uhr, Beschreibung = Abfahrt Z 63 Bf St. Pölten Hbf. 12:50:49 Uhr, Beschreibung = Abfahrt Z 90 Bf Wien Hbf. 13"
+        },
+        {
+          "surface": "Wien Hbf",
+          "char_start": 11855,
+          "char_end": 11863,
+          "heading": "2.3 Chronologie der Ereignisse",
+          "page": 26,
+          "evidence": "ologie der Ereignisse (einschließlich Sicherungsmaßnahmen und Freigaben) 12:41:17 Uhr, Beschreibung = Abfahrt Z 409 Bf Wien Hbf. 12:46:27 Uhr, Beschreibung = Abfahrt Z 63 Bf St. Pölten Hbf. 12:50:49 Uhr, Beschreibung = Abfahrt Z 90 Bf Wien Hbf. 13"
+        },
+        {
+          "surface": "Bf Wien Hbf",
+          "char_start": 11968,
+          "char_end": 11979,
+          "heading": "2.3 Chronologie der Ereignisse",
+          "page": 26,
+          "evidence": "409 Bf Wien Hbf. 12:46:27 Uhr, Beschreibung = Abfahrt Z 63 Bf St. Pölten Hbf. 12:50:49 Uhr, Beschreibung = Abfahrt Z 90 Bf Wien Hbf. 13:08:27 Uhr, Beschreibung = Begegnung zwischen Z 409 (Gleis 9) und Z 63 (Gleis 7) im Bereich Ost- portal Stierschweif"
+        },
+        {
+          "surface": "Wien Hbf",
+          "char_start": 11971,
+          "char_end": 11979,
+          "heading": "2.3 Chronologie der Ereignisse",
+          "page": 26,
+          "evidence": "Bf Wien Hbf. 12:46:27 Uhr, Beschreibung = Abfahrt Z 63 Bf St. Pölten Hbf. 12:50:49 Uhr, Beschreibung = Abfahrt Z 90 Bf Wien Hbf. 13:08:27 Uhr, Beschreibung = Begegnung zwischen Z 409 (Gleis 9) und Z 63 (Gleis 7) im Bereich Ost- portal Stierschweif"
+        },
+        {
+          "surface": "Bf Wien Hbf",
+          "char_start": 24754,
+          "char_end": 24765,
+          "heading": "10 Schlussfolgerungen",
+          "page": 49,
+          "evidence": "Zub der ÖBB-Personenverkehr AG wurde die betroffene Tür von Z 409 nicht abgesperrt. Die betroffene Tür wurde zuletzt im Bf Wien Hbf von einem Fahrgastbetreuer benützt und war zum Zeitpunkt des Vorfalles fehlerhaft abgesperrt, dadurch nicht ordnungsgem"
+        },
+        {
+          "surface": "Wien Hbf",
+          "char_start": 24757,
+          "char_end": 24765,
+          "heading": "10 Schlussfolgerungen",
+          "page": 49,
+          "evidence": "der ÖBB-Personenverkehr AG wurde die betroffene Tür von Z 409 nicht abgesperrt. Die betroffene Tür wurde zuletzt im Bf Wien Hbf von einem Fahrgastbetreuer benützt und war zum Zeitpunkt des Vorfalles fehlerhaft abgesperrt, dadurch nicht ordnungsgem"
+        }
+      ]
+    },
+    {
+      "name": "St. Pölten Hbf",
+      "surfaces": [
+        "St. Pölten Hbf",
+        "Bf St. Pölten Hbf"
+      ],
+      "category": "station",
+      "relation": "route_point",
+      "relation_detail": "departure station of Z 63 and passed by Z 409",
+      "confidence": 1.0,
+      "mentions": [
+        {
+          "surface": "Bf St. Pölten Hbf",
+          "char_start": 11907,
+          "char_end": 11924,
+          "heading": "2.3 Chronologie der Ereignisse",
+          "page": 26,
+          "evidence": "ahmen und Freigaben) 12:41:17 Uhr, Beschreibung = Abfahrt Z 409 Bf Wien Hbf. 12:46:27 Uhr, Beschreibung = Abfahrt Z 63 Bf St. Pölten Hbf. 12:50:49 Uhr, Beschreibung = Abfahrt Z 90 Bf Wien Hbf. 13:08:27 Uhr, Beschreibung = Begegnung zwischen Z 409 (Gleis 9)"
+        },
+        {
+          "surface": "St. Pölten Hbf",
+          "char_start": 11910,
+          "char_end": 11924,
+          "heading": "2.3 Chronologie der Ereignisse",
+          "page": 26,
+          "evidence": "en und Freigaben) 12:41:17 Uhr, Beschreibung = Abfahrt Z 409 Bf Wien Hbf. 12:46:27 Uhr, Beschreibung = Abfahrt Z 63 Bf St. Pölten Hbf. 12:50:49 Uhr, Beschreibung = Abfahrt Z 90 Bf Wien Hbf. 13:08:27 Uhr, Beschreibung = Begegnung zwischen Z 409 (Gleis 9)"
+        },
+        {
+          "surface": "Bf St. Pölten Hbf",
+          "char_start": 12310,
+          "char_end": 12327,
+          "heading": "2.3 Chronologie der Ereignisse",
+          "page": 26,
+          "evidence": "Unmittelbar zuvor war eine Oberleitungsstörung durch Z 90 feststellbar.. 13:14:49 Uhr, Beschreibung = Durchfahrt Z 409 Bf St. Pölten Hbf. ca. 13:15 Uhr, Beschreibung = Nach Durchfahrt von Z 409 im Bf St. Pölten Hbf erfolgte eine Aufforderung eines Fahrga"
+        },
+        {
+          "surface": "St. Pölten Hbf",
+          "char_start": 12313,
+          "char_end": 12327,
+          "heading": "2.3 Chronologie der Ereignisse",
+          "page": 26,
+          "evidence": "mittelbar zuvor war eine Oberleitungsstörung durch Z 90 feststellbar.. 13:14:49 Uhr, Beschreibung = Durchfahrt Z 409 Bf St. Pölten Hbf. ca. 13:15 Uhr, Beschreibung = Nach Durchfahrt von Z 409 im Bf St. Pölten Hbf erfolgte eine Aufforderung eines Fahrga"
+        },
+        {
+          "surface": "Bf St. Pölten Hbf",
+          "char_start": 12388,
+          "char_end": 12405,
+          "heading": "2.3 Chronologie der Ereignisse",
+          "page": 26,
+          "evidence": "4:49 Uhr, Beschreibung = Durchfahrt Z 409 Bf St. Pölten Hbf. ca. 13:15 Uhr, Beschreibung = Nach Durchfahrt von Z 409 im Bf St. Pölten Hbf erfolgte eine Aufforderung eines Fahrgastbetreuers des betroffenen Wagens von Z 409 an die Zub von Z 409 (diese befan"
+        },
+        {
+          "surface": "St. Pölten Hbf",
+          "char_start": 12391,
+          "char_end": 12405,
+          "heading": "2.3 Chronologie der Ereignisse",
+          "page": 26,
+          "evidence": "9 Uhr, Beschreibung = Durchfahrt Z 409 Bf St. Pölten Hbf. ca. 13:15 Uhr, Beschreibung = Nach Durchfahrt von Z 409 im Bf St. Pölten Hbf erfolgte eine Aufforderung eines Fahrgastbetreuers des betroffenen Wagens von Z 409 an die Zub von Z 409 (diese befan"
+        },
+        {
+          "surface": "Bf St. Pölten Hbf",
+          "char_start": 18806,
+          "char_end": 18823,
+          "heading": "7.1 Betriebliche Situation",
+          "page": 30,
+          "evidence": "schnitt zwischen 'Sbl Tfd 1' und Bf Tullnerfeld. -  Z 409 befindet sich im Streckenabschnitt zwischen 'Sbl Wat 11' und Bf St. Pölten Hbf. -  Z 90 befindet sich nach der Kollision im Streckenabschnitt zwischen 'Sbl Tfd U3' und 'Üst Tfd U4'. -  Z"
+        },
+        {
+          "surface": "St. Pölten Hbf",
+          "char_start": 18809,
+          "char_end": 18823,
+          "heading": "7.1 Betriebliche Situation",
+          "page": 30,
+          "evidence": "nitt zwischen 'Sbl Tfd 1' und Bf Tullnerfeld. -  Z 409 befindet sich im Streckenabschnitt zwischen 'Sbl Wat 11' und Bf St. Pölten Hbf. -  Z 90 befindet sich nach der Kollision im Streckenabschnitt zwischen 'Sbl Tfd U3' und 'Üst Tfd U4'. -  Z"
+        },
+        {
+          "surface": "Bf St. Pölten Hbf",
+          "char_start": 19059,
+          "char_end": 19076,
+          "heading": "7.1 Betriebliche Situation",
+          "page": 30,
+          "evidence": " Z 63 befindet sich im Streckenabschnitt zwischen Tullnerfeld Ost und 'Sbl Hdd 3'. -  Z 409 fährt um 13:14:49 Uhr im Bf St. Pölten Hbf durch. -  Z 409 hält außerplanmäßig um 13:29:31 Uhr im Bf Loosdorf. Abbildung 26: Betriebliche Situation 13:13:45 Uhr"
+        },
+        {
+          "surface": "St. Pölten Hbf",
+          "char_start": 19062,
+          "char_end": 19076,
+          "heading": "7.1 Betriebliche Situation",
+          "page": 30,
+          "evidence": "Z 63 befindet sich im Streckenabschnitt zwischen Tullnerfeld Ost und 'Sbl Hdd 3'. -  Z 409 fährt um 13:14:49 Uhr im Bf St. Pölten Hbf durch. -  Z 409 hält außerplanmäßig um 13:29:31 Uhr im Bf Loosdorf. Abbildung 26: Betriebliche Situation 13:13:45 Uhr"
+        },
+        {
+          "surface": "Bf St. Pölten Hbf",
+          "char_start": 20636,
+          "char_end": 20656,
+          "heading": "7.12 Verständigungskette",
+          "page": 46,
+          "evidence": "t sich nach dem Erkennen der fehlenden Seiteneinstiegstüre am letzten Wagen (nach der Durchfahrt von Z 409 im Bf St. Pölten Hbf um 13:14:49 Uhr) folgendes Bild: -  Ca. 13:15 Uhr Aufforderung eines Fahrgastbetreuers des letzten Wagens vo"
+        },
+        {
+          "surface": "St. Pölten Hbf",
+          "char_start": 20640,
+          "char_end": 20656,
+          "heading": "7.12 Verständigungskette",
+          "page": 46,
+          "evidence": "ch nach dem Erkennen der fehlenden Seiteneinstiegstüre am letzten Wagen (nach der Durchfahrt von Z 409 im Bf St. Pölten Hbf um 13:14:49 Uhr) folgendes Bild: -  Ca. 13:15 Uhr Aufforderung eines Fahrgastbetreuers des letzten Wagens vo"
+        },
+        {
+          "surface": "Bf St. Pölten Hbf",
+          "char_start": 21118,
+          "char_end": 21135,
+          "heading": "7.12 Verständigungskette",
+          "page": 46,
+          "evidence": "tbremse durch die Zub nicht erforderlich. -  13:30 - 13:40 Uhr erfolgte durch einen weiteren Zub die Verständigung des Bf St. Pölten Hbf und des Bf Prinzersdorf Die Kollision von Z 90 erfolgte um 13:13:45 Uhr. ## 7.13 Absperren der Türen Erfahrungsgemäß w"
+        },
+        {
+          "surface": "St. Pölten Hbf",
+          "char_start": 21121,
+          "char_end": 21135,
+          "heading": "7.12 Verständigungskette",
+          "page": 46,
+          "evidence": "emse durch die Zub nicht erforderlich. -  13:30 - 13:40 Uhr erfolgte durch einen weiteren Zub die Verständigung des Bf St. Pölten Hbf und des Bf Prinzersdorf Die Kollision von Z 90 erfolgte um 13:13:45 Uhr. ## 7.13 Absperren der Türen Erfahrungsgemäß w"
+        },
+        {
+          "surface": "St. Pölten Hbf",
+          "char_start": 26094,
+          "char_end": 26108,
+          "heading": "10 Schlussfolgerungen",
+          "page": 49,
+          "evidence": "gerissen. Die Türe kam ca. 150 m nach dem Ostportal im Stierschweiffeldtunnel auf dem Regelgleis der Fahrtrichtung nach St. Pölten Hbf zu liegen. Nach dem Erkennen des Schadens durch die betrieblich nicht geschulten Fahrgastbetreuer des am Zugschluss ger"
+        }
+      ]
+    },
+    {
+      "name": "Loosdorf",
+      "surfaces": [
+        "Loosdorf",
+        "Bf Loosdorf"
+      ],
+      "category": "small station",
+      "relation": "route_point",
+      "relation_detail": "unscheduled stop to detach damaged carriage",
+      "confidence": 0.95,
+      "mentions": [
+        {
+          "surface": "Bf Loosdorf",
+          "char_start": 11649,
+          "char_end": 11660,
+          "heading": "2.1 Allgemeines",
+          "page": 22,
+          "evidence": "ugspitze beginnend an zum Liegen gekommen. Z 90 kam ca. im km 48,160 im Bereich des NA 4 zum Stillstand. Z 409 wurde im Bf Loosdorf angehalten und der beschädigte Wagen geräumt und abgestellt. ## 2.3 Chronologie der Ereignisse (einschließlich Sicheru"
+        },
+        {
+          "surface": "Loosdorf",
+          "char_start": 11652,
+          "char_end": 11660,
+          "heading": "2.1 Allgemeines",
+          "page": 22,
+          "evidence": "pitze beginnend an zum Liegen gekommen. Z 90 kam ca. im km 48,160 im Bereich des NA 4 zum Stillstand. Z 409 wurde im Bf Loosdorf angehalten und der beschädigte Wagen geräumt und abgestellt. ## 2.3 Chronologie der Ereignisse (einschließlich Sicheru"
+        },
+        {
+          "surface": "Bf Loosdorf",
+          "char_start": 13392,
+          "char_end": 13403,
+          "heading": "2.3 Chronologie der Ereignisse",
+          "page": 26,
+          "evidence": "Verkehrsleitung Schiene des RU 'Z 409 hat Außentüre verloren'.. 13:29 Uhr, Beschreibung = Z 409 hält außerplanmäßig im Bf Loosdorf, der betroffene Wagen wurde da- nach geräumt, abgestellt und gesichert.. 13:30 Uhr, Beschreibung = Meldung durch Tfzf '"
+        },
+        {
+          "surface": "Loosdorf",
+          "char_start": 13395,
+          "char_end": 13403,
+          "heading": "2.3 Chronologie der Ereignisse",
+          "page": 26,
+          "evidence": "rkehrsleitung Schiene des RU 'Z 409 hat Außentüre verloren'.. 13:29 Uhr, Beschreibung = Z 409 hält außerplanmäßig im Bf Loosdorf, der betroffene Wagen wurde da- nach geräumt, abgestellt und gesichert.. 13:30 Uhr, Beschreibung = Meldung durch Tfzf '"
+        },
+        {
+          "surface": "Bf Loosdorf",
+          "char_start": 14145,
+          "char_end": 14156,
+          "heading": "2.3 Chronologie der Ereignisse",
+          "page": 26,
+          "evidence": "externen Rettungskräfte durch den NA 4 'Notausstieg Obermiesting'.. 16:00 Uhr, Beschreibung = Der abgestellte Wagen im Bf Loosdorf wurde von der Polizei und der Techni- schen Überwachung des IM freigegeben.. ca. 16:15 Uhr, Beschreibung = Evakuierung"
+        },
+        {
+          "surface": "Loosdorf",
+          "char_start": 14148,
+          "char_end": 14156,
+          "heading": "2.3 Chronologie der Ereignisse",
+          "page": 26,
+          "evidence": "ternen Rettungskräfte durch den NA 4 'Notausstieg Obermiesting'.. 16:00 Uhr, Beschreibung = Der abgestellte Wagen im Bf Loosdorf wurde von der Polizei und der Techni- schen Überwachung des IM freigegeben.. ca. 16:15 Uhr, Beschreibung = Evakuierung"
+        },
+        {
+          "surface": "Bf Loosdorf",
+          "char_start": 14382,
+          "char_end": 14393,
+          "heading": "2.3 Chronologie der Ereignisse",
+          "page": 27,
+          "evidence": "= Evakuierung von Z 90 beendet (laut Rettungsdienst 287 Personen). 16:31 Uhr, Beschreibung = Der abgestellte Wagen im Bf Loosdorf wurde nach St. Pölten Frachtenbahnhof überstellt und auf Gleis 407 abgestellt.. ca. 17:30 Uhr, Beschreibung = Vom IM bz"
+        },
+        {
+          "surface": "Loosdorf",
+          "char_start": 14385,
+          "char_end": 14393,
+          "heading": "2.3 Chronologie der Ereignisse",
+          "page": 27,
+          "evidence": "vakuierung von Z 90 beendet (laut Rettungsdienst 287 Personen). 16:31 Uhr, Beschreibung = Der abgestellte Wagen im Bf Loosdorf wurde nach St. Pölten Frachtenbahnhof überstellt und auf Gleis 407 abgestellt.. ca. 17:30 Uhr, Beschreibung = Vom IM bz"
+        },
+        {
+          "surface": "Bf Loosdorf",
+          "char_start": 19133,
+          "char_end": 19144,
+          "heading": "7.1 Betriebliche Situation",
+          "page": 30,
+          "evidence": "bl Hdd 3'. -  Z 409 fährt um 13:14:49 Uhr im Bf St. Pölten Hbf durch. -  Z 409 hält außerplanmäßig um 13:29:31 Uhr im Bf Loosdorf. Abbildung 26: Betriebliche Situation 13:13:45 Uhr (Quelle IM) ## 7.12 Verständigungskette Zitat DV V3 (auszugsweise):"
+        },
+        {
+          "surface": "Loosdorf",
+          "char_start": 19136,
+          "char_end": 19144,
+          "heading": "7.1 Betriebliche Situation",
+          "page": 30,
+          "evidence": "Hdd 3'. -  Z 409 fährt um 13:14:49 Uhr im Bf St. Pölten Hbf durch. -  Z 409 hält außerplanmäßig um 13:29:31 Uhr im Bf Loosdorf. Abbildung 26: Betriebliche Situation 13:13:45 Uhr (Quelle IM) ## 7.12 Verständigungskette Zitat DV V3 (auszugsweise):"
+        }
+      ]
+    },
+    {
+      "name": "Knoten Wagram",
+      "surfaces": [
+        "Knoten Wagram",
+        "WAT",
+        "Wat"
+      ],
+      "category": "junction",
+      "relation": "route_point",
+      "relation_detail": "junction passed by Z 409",
+      "confidence": 0.9,
+      "mentions": [
+        {
+          "surface": "Wat",
+          "char_start": 1925,
+          "char_end": 1928,
+          "heading": "Verzeichnis der Abkürzungen und Begriffe",
+          "page": 4,
+          "evidence": "dinated (Koordinierte Weltzeit) VK Vehicle Keeper (Fahrzeughalter) VzG Verzeichnis örtlich zulässiger Geschwindigkeiten Wat, WAT Knoten Wagram WEGH WEGH Group SpA (italienischer Hersteller von Fahrzeugkomponenten) Z Zug Zub Zugbegleiter, Zugbe"
+        },
+        {
+          "surface": "WAT",
+          "char_start": 1930,
+          "char_end": 1933,
+          "heading": "Verzeichnis der Abkürzungen und Begriffe",
+          "page": 4,
+          "evidence": "ed (Koordinierte Weltzeit) VK Vehicle Keeper (Fahrzeughalter) VzG Verzeichnis örtlich zulässiger Geschwindigkeiten Wat, WAT Knoten Wagram WEGH WEGH Group SpA (italienischer Hersteller von Fahrzeugkomponenten) Z Zug Zub Zugbegleiter, Zugbegleit"
+        },
+        {
+          "surface": "Knoten Wagram",
+          "char_start": 1934,
+          "char_end": 1947,
+          "heading": "Verzeichnis der Abkürzungen und Begriffe",
+          "page": 4,
+          "evidence": "Koordinierte Weltzeit) VK Vehicle Keeper (Fahrzeughalter) VzG Verzeichnis örtlich zulässiger Geschwindigkeiten Wat, WAT Knoten Wagram WEGH WEGH Group SpA (italienischer Hersteller von Fahrzeugkomponenten) Z Zug Zub Zugbegleiter, Zugbegleitmannschaft (Zu"
+        },
+        {
+          "surface": "Knoten Wagram",
+          "char_start": 2457,
+          "char_end": 2470,
+          "heading": "1.5 Örtliche Verhältnisse",
+          "page": 10,
+          "evidence": "2: Lageskizze Stierschweiffeldtunnel (Quelle IM) ## 1.5 Örtliche Verhältnisse Der Streckenabschnitt Bf Tullnerfeld - Knoten Wagram liegt auf der elektrisch betriebenen Hauptbahn (Strecke 13001) Bf Wien Meidling - Bf Linz Hbf. Der Streckenabschnitt is"
+        },
+        {
+          "surface": "Knoten Wagram",
+          "char_start": 16537,
+          "char_end": 16550,
+          "heading": "2.3 Chronologie der Ereignisse",
+          "page": 27,
+          "evidence": "f Schäden untersucht und anschließend frei- gegeben.. 23:47 Uhr, Beschreibung = Gleissperre zwischen Bf Tullnerfeld und Knoten Wagram aufgehoben. (Quelle IM und RU) Der SUB liegen keine Informationen bezüglich getroffener Entscheidungen und gesetzter Ha"
+        },
+        {
+          "surface": "Knoten Wagram",
+          "char_start": 18336,
+          "char_end": 18349,
+          "heading": "7.1 Betriebliche Situation",
+          "page": 29,
+          "evidence": "Abschnitt zwischen 'Sbl Tfd 1' und 'Üst Tfd U2'. -  Z 409 befindet sich im Streckenabschnitt zwischen 'Üst Tfd U4' und Knoten Wagram (WAT). Abbildung 24: Betriebliche Situation 13:10:51 Uhr (Quelle IM) Abbildung 25: Betriebliche Situation 13:12:33 Uhr"
+        },
+        {
+          "surface": "WAT",
+          "char_start": 18351,
+          "char_end": 18354,
+          "heading": "7.1 Betriebliche Situation",
+          "page": 29,
+          "evidence": "hen 'Sbl Tfd 1' und 'Üst Tfd U2'. -  Z 409 befindet sich im Streckenabschnitt zwischen 'Üst Tfd U4' und Knoten Wagram (WAT). Abbildung 24: Betriebliche Situation 13:10:51 Uhr (Quelle IM) Abbildung 25: Betriebliche Situation 13:12:33 Uhr (Quel"
+        },
+        {
+          "surface": "Knoten Wagram",
+          "char_start": 18535,
+          "char_end": 18548,
+          "heading": "7.1 Betriebliche Situation",
+          "page": 30,
+          "evidence": "IM) Abbildung 25: Betriebliche Situation 13:12:33 Uhr (Quelle IM) -  Z 409 befindet sich im Streckenabschnitt zwischen Knoten Wagram und 'Sbl Wat 11'. -  Z 90 befindet sich im Streckenabschnitt zwischen 'Üst Tfd U2' und 'Sbl Tfd 3'. -  Z 63 befindet"
+        },
+        {
+          "surface": "Wat",
+          "char_start": 18558,
+          "char_end": 18561,
+          "heading": "7.1 Betriebliche Situation",
+          "page": 30,
+          "evidence": "ebliche Situation 13:12:33 Uhr (Quelle IM) -  Z 409 befindet sich im Streckenabschnitt zwischen Knoten Wagram und 'Sbl Wat 11'. -  Z 90 befindet sich im Streckenabschnitt zwischen 'Üst Tfd U2' und 'Sbl Tfd 3'. -  Z 63 befindet sich im Strec"
+        },
+        {
+          "surface": "Wat",
+          "char_start": 18794,
+          "char_end": 18797,
+          "heading": "7.1 Betriebliche Situation",
+          "page": 30,
+          "evidence": "m Streckenabschnitt zwischen 'Sbl Tfd 1' und Bf Tullnerfeld. -  Z 409 befindet sich im Streckenabschnitt zwischen 'Sbl Wat 11' und Bf St. Pölten Hbf. -  Z 90 befindet sich nach der Kollision im Streckenabschnitt zwischen 'Sbl Tfd U3"
+        }
+      ]
+    },
+    {
+      "name": "Lainzertunnel",
+      "surfaces": [
+        "Lainzertunnel"
+      ],
+      "category": "tunnel",
+      "relation": "route_point",
+      "relation_detail": "checkpoint location passed by train",
+      "confidence": 0.9,
+      "mentions": [
+        {
+          "surface": "Lainzertunnel",
+          "char_start": 3002,
+          "char_end": 3015,
+          "heading": "1.5 Örtliche Verhältnisse",
+          "page": 10,
+          "evidence": "rfolgt. Zu den befahrenen Zuglauf-Checkpoints (Heißläufer-, Festbrems- und Scheibenbremsortungsanlagen) situiert bei Lainzertunnel, Wienerwaldtunnel und Reiserberg liegen keine Warn- oder Alarmmeldungen vor. Z 409 und Z 90 verkehrten auf Gleis"
+        }
+      ]
+    },
+    {
+      "name": "Wienerwaldtunnel",
+      "surfaces": [
+        "Wienerwaldtunnel"
+      ],
+      "category": "tunnel",
+      "relation": "route_point",
+      "relation_detail": "checkpoint location passed by train",
+      "confidence": 0.9,
+      "mentions": [
+        {
+          "surface": "Wienerwaldtunnel",
+          "char_start": 3018,
+          "char_end": 3034,
+          "heading": "1.5 Örtliche Verhältnisse",
+          "page": 10,
+          "evidence": "efahrenen Zuglauf-Checkpoints (Heißläufer-, Festbrems- und Scheibenbremsortungsanlagen) situiert bei Lainzertunnel, Wienerwaldtunnel und Reiserberg liegen keine Warn- oder Alarmmeldungen vor. Z 409 und Z 90 verkehrten auf Gleis 9, Z 63 auf Gleis"
+        }
+      ]
+    },
+    {
+      "name": "Moskva Belorusskaja",
+      "surfaces": [
+        "Moskva Belorusskaja"
+      ],
+      "category": "station",
+      "relation": "route_point",
+      "relation_detail": "origin station of D 409",
+      "confidence": 0.95,
+      "mentions": [
+        {
+          "surface": "Moskva Belorusskaja",
+          "char_start": 5224,
+          "char_end": 5243,
+          "heading": "1.6 Beteiligte Fahrten und Fahrzeuge",
+          "page": 12,
+          "evidence": "5,605 = beidseitig ca. alle 48 m ## 1.6 Beteiligte Fahrten und Fahrzeuge Zugart, D 409 = Schnellzug. Zuglauf, D 409 = Moskva Belorusskaja - Smolensk - Minsk - Brest - Warswa Centralna - Bohumin - Breclav - Wien Hbf - Innsbruck Hbf - Bren- nero/Brenner - Ver"
+        }
+      ]
+    },
+    {
+      "name": "Smolensk",
+      "surfaces": [
+        "Smolensk"
+      ],
+      "category": "station",
+      "relation": "route_point",
+      "relation_detail": "scheduled stop of D 409",
+      "confidence": 0.9,
+      "mentions": [
+        {
+          "surface": "Smolensk",
+          "char_start": 5246,
+          "char_end": 5254,
+          "heading": "1.6 Beteiligte Fahrten und Fahrzeuge",
+          "page": 12,
+          "evidence": "alle 48 m ## 1.6 Beteiligte Fahrten und Fahrzeuge Zugart, D 409 = Schnellzug. Zuglauf, D 409 = Moskva Belorusskaja - Smolensk - Minsk - Brest - Warswa Centralna - Bohumin - Breclav - Wien Hbf - Innsbruck Hbf - Bren- nero/Brenner - Verona P.N. -"
+        }
+      ]
+    },
+    {
+      "name": "Minsk",
+      "surfaces": [
+        "Minsk"
+      ],
+      "category": "station",
+      "relation": "route_point",
+      "relation_detail": "scheduled stop of D 409",
+      "confidence": 0.9,
+      "mentions": [
+        {
+          "surface": "Minsk",
+          "char_start": 5257,
+          "char_end": 5262,
+          "heading": "1.6 Beteiligte Fahrten und Fahrzeuge",
+          "page": 12,
+          "evidence": "## 1.6 Beteiligte Fahrten und Fahrzeuge Zugart, D 409 = Schnellzug. Zuglauf, D 409 = Moskva Belorusskaja - Smolensk - Minsk - Brest - Warswa Centralna - Bohumin - Breclav - Wien Hbf - Innsbruck Hbf - Bren- nero/Brenner - Verona P.N. - Milano C"
+        }
+      ]
+    },
+    {
+      "name": "Brest Zentralny",
+      "surfaces": [
+        "Brest Zentralny",
+        "Brest",
+        "Bjeraszje",
+        "Brześć"
+      ],
+      "category": "station",
+      "relation": "route_point",
+      "relation_detail": "scheduled stop and bogie exchange of D 409",
+      "confidence": 0.9,
+      "mentions": [
+        {
+          "surface": "Brest",
+          "char_start": 5265,
+          "char_end": 5270,
+          "heading": "1.6 Beteiligte Fahrten und Fahrzeuge",
+          "page": 12,
+          "evidence": "Beteiligte Fahrten und Fahrzeuge Zugart, D 409 = Schnellzug. Zuglauf, D 409 = Moskva Belorusskaja - Smolensk - Minsk - Brest - Warswa Centralna - Bohumin - Breclav - Wien Hbf - Innsbruck Hbf - Bren- nero/Brenner - Verona P.N. - Milano C.le - Ge"
+        },
+        {
+          "surface": "Bjeraszje",
+          "char_start": 6295,
+          "char_end": 6304,
+          "heading": "1.6 Beteiligte Fahrten und Fahrzeuge",
+          "page": 12,
+          "evidence": "Die Wagentechnische Untersuchung gemäß RIC Anlage 2 und VAMB erfolgte bei der Übernahme durch die PKP Intercity S.A. in Bjeraszje (Brze ść , Brest Zentralny) nach dem Wechsel der Drehgestelle. Zitat Stellungnahme des EVU zur fehlenden gültigen"
+        },
+        {
+          "surface": "Brześć",
+          "char_start": 6306,
+          "char_end": 6313,
+          "heading": "1.6 Beteiligte Fahrten und Fahrzeuge",
+          "page": 12,
+          "evidence": "chnische Untersuchung gemäß RIC Anlage 2 und VAMB erfolgte bei der Übernahme durch die PKP Intercity S.A. in Bjeraszje (Brze ść , Brest Zentralny) nach dem Wechsel der Drehgestelle. Zitat Stellungnahme des EVU zur fehlenden gültigen Eintrag"
+        },
+        {
+          "surface": "Brest Zentralny",
+          "char_start": 6316,
+          "char_end": 6331,
+          "heading": "1.6 Beteiligte Fahrten und Fahrzeuge",
+          "page": 12,
+          "evidence": "ntersuchung gemäß RIC Anlage 2 und VAMB erfolgte bei der Übernahme durch die PKP Intercity S.A. in Bjeraszje (Brze ść , Brest Zentralny) nach dem Wechsel der Drehgestelle. Zitat Stellungnahme des EVU zur fehlenden gültigen Eintragung im Europäisc"
+        },
+        {
+          "surface": "Brest",
+          "char_start": 6316,
+          "char_end": 6321,
+          "heading": "1.6 Beteiligte Fahrten und Fahrzeuge",
+          "page": 12,
+          "evidence": "ntersuchung gemäß RIC Anlage 2 und VAMB erfolgte bei der Übernahme durch die PKP Intercity S.A. in Bjeraszje (Brze ść , Brest Zentralny) nach dem Wechsel der Drehgestelle. Zitat Stellungnahme des EVU zur fehlenden gültigen Eintragung im"
+        }
+      ]
+    },
+    {
+      "name": "Warswa Centralna",
+      "surfaces": [
+        "Warswa Centralna"
+      ],
+      "category": "station",
+      "relation": "route_point",
+      "relation_detail": "scheduled stop of D 409",
+      "confidence": 0.9,
+      "mentions": [
+        {
+          "surface": "Warswa Centralna",
+          "char_start": 5273,
+          "char_end": 5289,
+          "heading": "1.6 Beteiligte Fahrten und Fahrzeuge",
+          "page": 12,
+          "evidence": "te Fahrten und Fahrzeuge Zugart, D 409 = Schnellzug. Zuglauf, D 409 = Moskva Belorusskaja - Smolensk - Minsk - Brest - Warswa Centralna - Bohumin - Breclav - Wien Hbf - Innsbruck Hbf - Bren- nero/Brenner - Verona P.N. - Milano C.le - Genova Principe - Nic"
+        }
+      ]
+    },
+    {
+      "name": "Bohumin",
+      "surfaces": [
+        "Bohumin"
+      ],
+      "category": "station",
+      "relation": "route_point",
+      "relation_detail": "scheduled stop of D 409",
+      "confidence": 0.9,
+      "mentions": [
+        {
+          "surface": "Bohumin",
+          "char_start": 5292,
+          "char_end": 5299,
+          "heading": "1.6 Beteiligte Fahrten und Fahrzeuge",
+          "page": 12,
+          "evidence": "zeuge Zugart, D 409 = Schnellzug. Zuglauf, D 409 = Moskva Belorusskaja - Smolensk - Minsk - Brest - Warswa Centralna - Bohumin - Breclav - Wien Hbf - Innsbruck Hbf - Bren- nero/Brenner - Verona P.N. - Milano C.le - Genova Principe - Nice Ville. T"
+        }
+      ]
+    },
+    {
+      "name": "Breclav",
+      "surfaces": [
+        "Breclav"
+      ],
+      "category": "station",
+      "relation": "route_point",
+      "relation_detail": "scheduled stop of D 409",
+      "confidence": 0.9,
+      "mentions": [
+        {
+          "surface": "Breclav",
+          "char_start": 5302,
+          "char_end": 5309,
+          "heading": "1.6 Beteiligte Fahrten und Fahrzeuge",
+          "page": 12,
+          "evidence": "art, D 409 = Schnellzug. Zuglauf, D 409 = Moskva Belorusskaja - Smolensk - Minsk - Brest - Warswa Centralna - Bohumin - Breclav - Wien Hbf - Innsbruck Hbf - Bren- nero/Brenner - Verona P.N. - Milano C.le - Genova Principe - Nice Ville. Triebfahrze"
+        }
+      ]
+    },
+    {
+      "name": "Innsbruck Hbf",
+      "surfaces": [
+        "Innsbruck Hbf"
+      ],
+      "category": "station",
+      "relation": "route_point",
+      "relation_detail": "scheduled stop of D 409",
+      "confidence": 0.9,
+      "mentions": [
+        {
+          "surface": "Innsbruck Hbf",
+          "char_start": 5323,
+          "char_end": 5336,
+          "heading": "1.6 Beteiligte Fahrten und Fahrzeuge",
+          "page": 12,
+          "evidence": "ug. Zuglauf, D 409 = Moskva Belorusskaja - Smolensk - Minsk - Brest - Warswa Centralna - Bohumin - Breclav - Wien Hbf - Innsbruck Hbf - Bren- nero/Brenner - Verona P.N. - Milano C.le - Genova Principe - Nice Ville. Triebfahrzeug, Triebwagen, Triebzug, D"
+        }
+      ]
+    },
+    {
+      "name": "Verona P.N.",
+      "surfaces": [
+        "Verona P.N."
+      ],
+      "category": "station",
+      "relation": "route_point",
+      "relation_detail": "scheduled stop of D 409",
+      "confidence": 0.9,
+      "mentions": [
+        {
+          "surface": "Verona P.N.",
+          "char_start": 5360,
+          "char_end": 5371,
+          "heading": "1.6 Beteiligte Fahrten und Fahrzeuge",
+          "page": 12,
+          "evidence": "aja - Smolensk - Minsk - Brest - Warswa Centralna - Bohumin - Breclav - Wien Hbf - Innsbruck Hbf - Bren- nero/Brenner - Verona P.N. - Milano C.le - Genova Principe - Nice Ville. Triebfahrzeug, Triebwagen, Triebzug, D 409 = 91 81 1116 171-0. Reisezugwa"
+        }
+      ]
+    },
+    {
+      "name": "Milano C.le",
+      "surfaces": [
+        "Milano C.le"
+      ],
+      "category": "station",
+      "relation": "route_point",
+      "relation_detail": "scheduled stop of D 409",
+      "confidence": 0.9,
+      "mentions": [
+        {
+          "surface": "Milano C.le",
+          "char_start": 5374,
+          "char_end": 5385,
+          "heading": "1.6 Beteiligte Fahrten und Fahrzeuge",
+          "page": 12,
+          "evidence": "- Minsk - Brest - Warswa Centralna - Bohumin - Breclav - Wien Hbf - Innsbruck Hbf - Bren- nero/Brenner - Verona P.N. - Milano C.le - Genova Principe - Nice Ville. Triebfahrzeug, Triebwagen, Triebzug, D 409 = 91 81 1116 171-0. Reisezugwagen, D 409 = 1"
+        }
+      ]
+    },
+    {
+      "name": "Genova Principe",
+      "surfaces": [
+        "Genova Principe"
+      ],
+      "category": "station",
+      "relation": "route_point",
+      "relation_detail": "scheduled stop of D 409",
+      "confidence": 0.9,
+      "mentions": [
+        {
+          "surface": "Genova Principe",
+          "char_start": 5388,
+          "char_end": 5403,
+          "heading": "1.6 Beteiligte Fahrten und Fahrzeuge",
+          "page": 12,
+          "evidence": "st - Warswa Centralna - Bohumin - Breclav - Wien Hbf - Innsbruck Hbf - Bren- nero/Brenner - Verona P.N. - Milano C.le - Genova Principe - Nice Ville. Triebfahrzeug, Triebwagen, Triebzug, D 409 = 91 81 1116 171-0. Reisezugwagen, D 409 = 12. Masse / Gesamtz"
+        }
+      ]
+    },
+    {
+      "name": "Nice Ville",
+      "surfaces": [
+        "Nice Ville"
+      ],
+      "category": "station",
+      "relation": "route_point",
+      "relation_detail": "destination station of D 409",
+      "confidence": 0.95,
+      "mentions": [
+        {
+          "surface": "Nice Ville",
+          "char_start": 5406,
+          "char_end": 5416,
+          "heading": "1.6 Beteiligte Fahrten und Fahrzeuge",
+          "page": 12,
+          "evidence": "lna - Bohumin - Breclav - Wien Hbf - Innsbruck Hbf - Bren- nero/Brenner - Verona P.N. - Milano C.le - Genova Principe - Nice Ville. Triebfahrzeug, Triebwagen, Triebzug, D 409 = 91 81 1116 171-0. Reisezugwagen, D 409 = 12. Masse / Gesamtzugmasse, D 40"
+        }
+      ]
+    }
+  ]
+}

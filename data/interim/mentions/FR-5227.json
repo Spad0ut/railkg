@@ -1,0 +1,2103 @@
+{
+  "doc_id": "FR-5227",
+  "model_version": "gemini-3.7-flash",
+  "entities": [
+    {
+      "name": "Antibes",
+      "surfaces": [
+        "Antibes",
+        "gare d'Antibes"
+      ],
+      "category": "station",
+      "relation": "site",
+      "relation_detail": "station where incident occurred",
+      "confidence": 1.0,
+      "mentions": [
+        {
+          "surface": "gare d'Antibes",
+          "char_start": 66,
+          "char_end": 82,
+          "heading": "Résumé",
+          "page": 11,
+          "evidence": "## Résumé Le lundi 26 décembre 2016 à 16 h 10, en gare d'Antibes, le TER n° 86036 Ventimiglia ̶ Cannes talonne à la vitesse de 15 km/h environ l'aiguille située sur la voie pr"
+        },
+        {
+          "surface": "Antibes",
+          "char_start": 75,
+          "char_end": 82,
+          "heading": "Résumé",
+          "page": 11,
+          "evidence": "## Résumé Le lundi 26 décembre 2016 à 16 h 10, en gare d'Antibes, le TER n° 86036 Ventimiglia ̶ Cannes talonne à la vitesse de 15 km/h environ l'aiguille située sur la voie pr"
+        },
+        {
+          "surface": "Antibes",
+          "char_start": 471,
+          "char_end": 478,
+          "heading": "Résumé",
+          "page": 11,
+          "evidence": "24 qui était fermé et qui n'a pas été observé par le conducteur. Mal renseigné par le conducteur, l'agent-circulation d'Antibes a estimé qu'il s'agissait d'un défaut de fonctionnement des installations du poste d'aiguillage mais"
+        },
+        {
+          "surface": "Antibes",
+          "char_start": 2789,
+          "char_end": 2796,
+          "heading": "2.2.1 Généralités - Utilisation",
+          "page": 16,
+          "evidence": "équipements permettant la circulation des trains dans les 2 sens sur chacune des voies. La section de ligne de Cannes à Antibes est à deux voies ; la section d'Antibes à Cagnes sur Mer est à 3 voies. Le poste d'Antibes est chargé d'assurer le lien"
+        },
+        {
+          "surface": "Antibes",
+          "char_start": 2829,
+          "char_end": 2836,
+          "heading": "2.2.1 Généralités - Utilisation",
+          "page": 16,
+          "evidence": "s trains dans les 2 sens sur chacune des voies. La section de ligne de Cannes à Antibes est à deux voies ; la section d'Antibes à Cagnes sur Mer est à 3 voies. Le poste d'Antibes est chargé d'assurer le lien entre ces 2 sections. La partie Cagnes-"
+        },
+        {
+          "surface": "Antibes",
+          "char_start": 2880,
+          "char_end": 2887,
+          "heading": "2.2.1 Généralités - Utilisation",
+          "page": 16,
+          "evidence": "section de ligne de Cannes à Antibes est à deux voies ; la section d'Antibes à Cagnes sur Mer est à 3 voies. Le poste d'Antibes est chargé d'assurer le lien entre ces 2 sections. La partie Cagnes-sur-Mer - Nice est gérée depuis Nice. ## 2.5 Des é"
+        },
+        {
+          "surface": "Antibes",
+          "char_start": 9721,
+          "char_end": 9728,
+          "heading": "3.1.1 Les déclarations du conducteur du TER",
+          "page": 25,
+          "evidence": "t un bruit inhabituel. Il l'interprète toutefois comme un son justifié par le franchissement de l'aiguille. À Antibes, il constate que l'écran du milieu de son tableau de bord est éteint. Il indique au poste d'aiguillage et a"
+        },
+        {
+          "surface": "Antibes",
+          "char_start": 9963,
+          "char_end": 9970,
+          "heading": "3.1.1 Les déclarations du conducteur du TER",
+          "page": 25,
+          "evidence": "t au régulateur, qui l'interrogent à l'aide de la radio sol-train, que le signal franchi à l'entrée d'Antibes présentait un avertissement. Il va continuer d'utiliser la VI pour respecter la vitesse de circulation. Il rapportera a"
+        },
+        {
+          "surface": "Antibes",
+          "char_start": 10739,
+          "char_end": 10746,
+          "heading": "3.1.3 Les déclarations de l'agent circulation",
+          "page": 26,
+          "evidence": "t circulation Les trains allant de Nice vers Cannes passent habituellement par la voie AN2 ; à cet effet, l'opérateur d'Antibes a commandé ces itinéraires en tracé permanent 6 ; c'est-à-dire que sans action nouvelle de sa part, tous les trains cir"
+        },
+        {
+          "surface": "gare d'Antibes",
+          "char_start": 12399,
+          "char_end": 12413,
+          "heading": "3.1.3 Les déclarations de l'agent circulation",
+          "page": 27,
+          "evidence": "tre sa position et l'état de la signalisation rencontrée : le conducteur déclare être à quai, voie AN2 en gare d'Antibes, et avoir eu un avertissement à l'entrée. Le TGV est, quant à lui, arrêté au C1326 qui s'est"
+        },
+        {
+          "surface": "Antibes",
+          "char_start": 12406,
+          "char_end": 12413,
+          "heading": "3.1.3 Les déclarations de l'agent circulation",
+          "page": 27,
+          "evidence": "a position et l'état de la signalisation rencontrée : le conducteur déclare être à quai, voie AN2 en gare d'Antibes, et avoir eu un avertissement à l'entrée. Le TGV est, quant à lui, arrêté au C1326 qui s'est"
+        },
+        {
+          "surface": "gare d'Antibes",
+          "char_start": 12875,
+          "char_end": 12889,
+          "heading": "3.1.4 Les déclarations de l'encadrement local de l'agent circulation",
+          "page": 27,
+          "evidence": "le le service de maintenance. ## 3.1.4 Les déclarations de l'encadrement local de l'agent circulation L'activité de la gare d'Antibes est élevée avec 150 trains environ par jour. L'agent circulation présent l'après-midi du 26 décembre a reçu une formati"
+        },
+        {
+          "surface": "Antibes",
+          "char_start": 12882,
+          "char_end": 12889,
+          "heading": "3.1.4 Les déclarations de l'encadrement local de l'agent circulation",
+          "page": 27,
+          "evidence": "ervice de maintenance. ## 3.1.4 Les déclarations de l'encadrement local de l'agent circulation L'activité de la gare d'Antibes est élevée avec 150 trains environ par jour. L'agent circulation présent l'après-midi du 26 décembre a reçu une formati"
+        },
+        {
+          "surface": "gare d'Antibes",
+          "char_start": 13129,
+          "char_end": 13143,
+          "heading": "3.1.4 Les déclarations de l'encadrement local de l'agent circulation",
+          "page": 27,
+          "evidence": "on initiale en début de carrière en 2003, mais n'avait jamais exercé le métier d'agent circulation avant son arrivée en gare d'Antibes en juin 2016. Un complément de formation personnalisée au poste de travail lui a donc été donné. De plus, il se perfect"
+        },
+        {
+          "surface": "Antibes",
+          "char_start": 13136,
+          "char_end": 13143,
+          "heading": "3.1.4 Les déclarations de l'encadrement local de l'agent circulation",
+          "page": 27,
+          "evidence": "iale en début de carrière en 2003, mais n'avait jamais exercé le métier d'agent circulation avant son arrivée en gare d'Antibes en juin 2016. Un complément de formation personnalisée au poste de travail lui a donc été donné. De plus, il se perfect"
+        },
+        {
+          "surface": "gare d'Antibes",
+          "char_start": 15718,
+          "char_end": 15732,
+          "heading": "3.2.1 L'examen des données de l'enregistreur de bord",
+          "page": 28,
+          "evidence": "donc répété comme tel, le TER reprend de la vitesse franchement, remontant à 45 km/h et il s'arrête 300 m plus loin en gare d'Antibes pour le service voyageurs. L'enregistrement ne montre pas de nouvelle particularité sur la suite du parcours. ## 3.2.4"
+        },
+        {
+          "surface": "Antibes",
+          "char_start": 15725,
+          "char_end": 15732,
+          "heading": "3.2.1 L'examen des données de l'enregistreur de bord",
+          "page": 28,
+          "evidence": "épété comme tel, le TER reprend de la vitesse franchement, remontant à 45 km/h et il s'arrête 300 m plus loin en gare d'Antibes pour le service voyageurs. L'enregistrement ne montre pas de nouvelle particularité sur la suite du parcours. ## 3.2.4"
+        },
+        {
+          "surface": "Antibes",
+          "char_start": 16068,
+          "char_end": 16075,
+          "heading": "3.2.4 Le service horaire",
+          "page": 30,
+          "evidence": "rculation réelle 8 Accident de Denguin du 17 juillet 2014 : voir rapport du BEA-TT, consultable par Internet Le poste d'Antibes se situe à l'interface d'une section à 2 voies avec une section à 3 voies ; il a en charge dans le sens M"
+        },
+        {
+          "surface": "Antibes",
+          "char_start": 17038,
+          "char_end": 17045,
+          "heading": "3.2.4 Le service horaire",
+          "page": 31,
+          "evidence": "sservir toutes les gares jusqu'à Cannes ; le TGV n° 6168, quant à lui, part de Nice à 15 h 47 pour rejoindre sans arrêt Antibes ; il dépasse le TER avant Biot. Ainsi c'est le TGV qui, le premier, arrive à Antibes et en repart ; le TER est immédiat"
+        },
+        {
+          "surface": "Antibes",
+          "char_start": 17123,
+          "char_end": 17130,
+          "heading": "3.2.4 Le service horaire",
+          "page": 31,
+          "evidence": "15 h 47 pour rejoindre sans arrêt Antibes ; il dépasse le TER avant Biot. Ainsi c'est le TGV qui, le premier, arrive à Antibes et en repart ; le TER est immédiatement derrière. Pour des raisons de commodité la gare d'Antibes a demandé au poste d'"
+        },
+        {
+          "surface": "gare d'Antibes",
+          "char_start": 17214,
+          "char_end": 17228,
+          "heading": "3.2.4 Le service horaire",
+          "page": 31,
+          "evidence": "GV qui, le premier, arrive à Antibes et en repart ; le TER est immédiatement derrière. Pour des raisons de commodité la gare d'Antibes a demandé au poste d'aiguillage que le TGV desserve la gare sur la voie AN2 plutôt que la voie ANC. La desserte côté bâ"
+        },
+        {
+          "surface": "Antibes",
+          "char_start": 17221,
+          "char_end": 17228,
+          "heading": "3.2.4 Le service horaire",
+          "page": 31,
+          "evidence": "le premier, arrive à Antibes et en repart ; le TER est immédiatement derrière. Pour des raisons de commodité la gare d'Antibes a demandé au poste d'aiguillage que le TGV desserve la gare sur la voie AN2 plutôt que la voie ANC. La desserte côté bâ"
+        },
+        {
+          "surface": "Antibes",
+          "char_start": 25447,
+          "char_end": 25454,
+          "heading": "Déroulé chronologique le 26 décembre 2016",
+          "page": 41,
+          "evidence": "s présent sur le DMI sans que cela ne perturbe le conducteur. - 15:45 Les itinéraires du poste d'aiguillage d'Antibes sont en tracé permanent pour la circulation des trains sur les voies AN1 et AN2. L'agent circulation prévoit"
+        },
+        {
+          "surface": "Antibes",
+          "char_start": 25592,
+          "char_end": 25599,
+          "heading": "Déroulé chronologique le 26 décembre 2016",
+          "page": 41,
+          "evidence": "é permanent pour la circulation des trains sur les voies AN1 et AN2. L'agent circulation prévoit de faire passer à Antibes d'abord le TGV qui arrive de Nice par la voie centrale : il supprime donc le tracé permanent sur l'itinéraire C1324 ver"
+        },
+        {
+          "surface": "gare d'Antibes",
+          "char_start": 31634,
+          "char_end": 31648,
+          "heading": "Déroulé chronologique le 26 décembre 2016",
+          "page": 43,
+          "evidence": "t courante. Le TGV circule avec 7 minutes de retard. Le TER circule à l'heure et se présente à 16 h 06 à l'entrée de la gare d'Antibes devant le TGV. - 16:07 Poursuivant ses investigations, l'agent circulation constate une alarme indiquant que l'aiguill"
+        },
+        {
+          "surface": "Antibes",
+          "char_start": 31641,
+          "char_end": 31648,
+          "heading": "Déroulé chronologique le 26 décembre 2016",
+          "page": 43,
+          "evidence": "nte. Le TGV circule avec 7 minutes de retard. Le TER circule à l'heure et se présente à 16 h 06 à l'entrée de la gare d'Antibes devant le TGV. - 16:07 Poursuivant ses investigations, l'agent circulation constate une alarme indiquant que l'aiguill"
+        },
+        {
+          "surface": "gare d'Antibes",
+          "char_start": 32157,
+          "char_end": 32171,
+          "heading": "Déroulé chronologique le 26 décembre 2016",
+          "page": 43,
+          "evidence": "e », signal à partir duquel il reprend de la vitesse franchement, remontant à 45 km/h et il s'arrête 300 m plus loin en gare d'Antibes à 16:09:16 (2 min 16 s de retard) pour le service voyageurs. Cette reprise de vitesse sur « voie libre » corrobore la r"
+        },
+        {
+          "surface": "Antibes",
+          "char_start": 32164,
+          "char_end": 32171,
+          "heading": "Déroulé chronologique le 26 décembre 2016",
+          "page": 43,
+          "evidence": "gnal à partir duquel il reprend de la vitesse franchement, remontant à 45 km/h et il s'arrête 300 m plus loin en gare d'Antibes à 16:09:16 (2 min 16 s de retard) pour le service voyageurs. Cette reprise de vitesse sur « voie libre » corrobore la r"
+        },
+        {
+          "surface": "Antibes",
+          "char_start": 32616,
+          "char_end": 32623,
+          "heading": "Déroulé chronologique le 26 décembre 2016",
+          "page": 43,
+          "evidence": "TER pour connaître sa position et l'état de la signalisation rencontrée : le conducteur déclare être à quai voie AN2 à Antibes et avoir observé un avertissement à l'entrée en gare. En forte hypothèse comme nous l'avons vu, le conducteur ne connaî"
+        },
+        {
+          "surface": "Antibes",
+          "char_start": 33985,
+          "char_end": 33992,
+          "heading": "Déroulé chronologique le 26 décembre 2016",
+          "page": 43,
+          "evidence": "hormis pour la voie AN2 rendue inutilisable du fait du talonnage de l'aiguillage 1310a. En parallèle, toujours arrêté à Antibes, le conducteur du TER constate l'extinction du DMI ERTMS ; mais sans que cela n'entraîne de sa part l'application du g"
+        },
+        {
+          "surface": "Antibes",
+          "char_start": 34365,
+          "char_end": 34372,
+          "heading": "Déroulé chronologique le 26 décembre 2016",
+          "page": 44,
+          "evidence": "rrêt, le TGV s'arrête devant le signal C1326, fermé depuis le franchissement du C1324 par le TER. - 16:11 Le TER quitte Antibes vers Cannes ; le conducteur du TER va continuer d'utiliser la VI pour respecter la vitesse de circulation. Il constate"
+        },
+        {
+          "surface": "Antibes",
+          "char_start": 34659,
+          "char_end": 34666,
+          "heading": "Déroulé chronologique le 26 décembre 2016",
+          "page": 44,
+          "evidence": "mais ne pourra indiquer ni où, ni quand. - 16:16 L'agent-circulation aiguille le TGV en direction de la voie centrale d'Antibes. - 16:25 Le TGV quitte la gare d'Antibes avec 21 minutes de retard. Les conséquences de cet évènement sont les suivante"
+        },
+        {
+          "surface": "gare d'Antibes",
+          "char_start": 34693,
+          "char_end": 34707,
+          "heading": "Déroulé chronologique le 26 décembre 2016",
+          "page": 44,
+          "evidence": "quand. - 16:16 L'agent-circulation aiguille le TGV en direction de la voie centrale d'Antibes. - 16:25 Le TGV quitte la gare d'Antibes avec 21 minutes de retard. Les conséquences de cet évènement sont les suivantes : - aucune victime n'est à déplorer. -"
+        },
+        {
+          "surface": "Antibes",
+          "char_start": 34700,
+          "char_end": 34707,
+          "heading": "Déroulé chronologique le 26 décembre 2016",
+          "page": 44,
+          "evidence": "- 16:16 L'agent-circulation aiguille le TGV en direction de la voie centrale d'Antibes. - 16:25 Le TGV quitte la gare d'Antibes avec 21 minutes de retard. Les conséquences de cet évènement sont les suivantes : - aucune victime n'est à déplorer. -"
+        },
+        {
+          "surface": "Antibes",
+          "char_start": 36372,
+          "char_end": 36379,
+          "heading": "5.4 L'absence de KVB",
+          "page": 48,
+          "evidence": "plutôt que de projeter une évolution de ce dispositif arrivé aujourd'hui à maturité. L'incident d'Antibes, dont on a vu que la cause est due à une succession de manquements du conducteur, ne nous"
+        },
+        {
+          "surface": "Antibes",
+          "char_start": 37857,
+          "char_end": 37864,
+          "heading": "5.6 Les actions de l'agent circulation",
+          "page": 50,
+          "evidence": "cette situation, l'agent circulation interroge le conducteur sur l'aspect de la signalisation rencontrée à l'entrée d'Antibes ; ce dernier lui répond qu'il a rencontré un avertissement sur le signal C1324 et que tout est normal. À partir de ces"
+        },
+        {
+          "surface": "Antibes",
+          "char_start": 38708,
+          "char_end": 38715,
+          "heading": "5.6 Les actions de l'agent circulation",
+          "page": 50,
+          "evidence": "eur de SNCF depuis une quinzaine d'années, il était nouveau dans un emploi d'agent circulation et nouveau à Antibes : il n'avait jamais eu à traiter un dérangement d'aiguille en réel. La formation reçue par l'agent circul"
+        },
+        {
+          "surface": "Antibes",
+          "char_start": 38933,
+          "char_end": 38940,
+          "heading": "5.6 Les actions de l'agent circulation",
+          "page": 50,
+          "evidence": "çue par l'agent circulation montre une adéquation imparfaite avec l'objectif de la tenue du poste d'agent circulation à Antibes. Plus généralement, l'examen du processus de formation suivie par cet agent montre que les agents nouveaux dans un empl"
+        },
+        {
+          "surface": "gare d'Antibes",
+          "char_start": 39346,
+          "char_end": 39360,
+          "heading": "6.1 Les causes de l'incident",
+          "page": 51,
+          "evidence": "auses de l'incident La cause directe du talonnage de l'aiguillage 1310a survenu le 26 décembre 2016 à 16 h 04 dans la gare d'Antibes est le franchissement par le train TER n° 86036 du signal carré présenté sur le panneau C1324. Le franchissement du"
+        },
+        {
+          "surface": "Antibes",
+          "char_start": 39353,
+          "char_end": 39360,
+          "heading": "6.1 Les causes de l'incident",
+          "page": 51,
+          "evidence": "e l'incident La cause directe du talonnage de l'aiguillage 1310a survenu le 26 décembre 2016 à 16 h 04 dans la gare d'Antibes est le franchissement par le train TER n° 86036 du signal carré présenté sur le panneau C1324. Le franchissement du"
+        },
+        {
+          "surface": "Antibes",
+          "char_start": 40845,
+          "char_end": 40852,
+          "heading": "6.1 Les causes de l'incident",
+          "page": 51,
+          "evidence": "diagnostic s'est révélé erroné. Sa formation n'était pas en adéquation avec la tenue d'un emploi d'agent circulation à Antibes. Le BEA-TT formule deux recommandations sur ces thèmes. ## Les principaux rôles du système KVB Le KVB est un système d"
+        }
+      ]
+    },
+    {
+      "name": "Ventimiglia",
+      "surfaces": [
+        "Ventimiglia"
+      ],
+      "category": "station",
+      "relation": "route_point",
+      "relation_detail": "origin of TER 86036",
+      "confidence": 1.0,
+      "mentions": [
+        {
+          "surface": "Ventimiglia",
+          "char_start": 106,
+          "char_end": 117,
+          "heading": "Résumé",
+          "page": 11,
+          "evidence": "## Résumé Le lundi 26 décembre 2016 à 16 h 10, en gare d'Antibes, le TER n° 86036 Ventimiglia ̶ Cannes talonne à la vitesse de 15 km/h environ l'aiguille située sur la voie principale AN2 et positionnée pour pe"
+        },
+        {
+          "surface": "Ventimiglia",
+          "char_start": 7735,
+          "char_end": 7746,
+          "heading": "3.1.1 Les déclarations du conducteur du TER",
+          "page": 25,
+          "evidence": "ducteur a pris la conduite de la rame Z55685 assurant la mission du TER n° 86033 au passage à Nice pour se diriger vers Ventimiglia ; le conducteur précédent a quitté la rame en indiquant que tout était normal. À Ventimiglia lors du changement de cabi"
+        },
+        {
+          "surface": "Ventimiglia",
+          "char_start": 7828,
+          "char_end": 7839,
+          "heading": "3.1.1 Les déclarations du conducteur du TER",
+          "page": 25,
+          "evidence": "Nice pour se diriger vers Ventimiglia ; le conducteur précédent a quitté la rame en indiquant que tout était normal. À Ventimiglia lors du changement de cabine de conduite pour le changement de sens de circulation, le conducteur initialise tous les e"
+        },
+        {
+          "surface": "Ventimiglia",
+          "char_start": 10309,
+          "char_end": 10320,
+          "heading": "3.1.1 Les déclarations du conducteur du TER",
+          "page": 25,
+          "evidence": ", ni quand. Il poursuivra normalement sa conduite des TER jusqu'à la fin de sa journée de service par un retour à Ventimiglia. 5 VI : Vitesse Imposée. Il s'agit d'un système régulateur de vitesse qui équipe classiquement les engins moteurs et au"
+        },
+        {
+          "surface": "Ventimiglia",
+          "char_start": 10483,
+          "char_end": 10494,
+          "heading": "3.1.1 Les déclarations du conducteur du TER",
+          "page": 25,
+          "evidence": "stème régulateur de vitesse qui équipe classiquement les engins moteurs et automoteurs Après une nuit au foyer-dépot de Ventimiglia, il reprend son service le lendemain matin et sera relevé lors de son passage à Menton. ## 3.1.3 Les déclarations de l"
+        },
+        {
+          "surface": "Ventimiglia",
+          "char_start": 16206,
+          "char_end": 16217,
+          "heading": "3.2.4 Le service horaire",
+          "page": 30,
+          "evidence": "l'interface d'une section à 2 voies avec une section à 3 voies ; il a en charge dans le sens Marseille - Ventimiglia la distribution des trains arrivant de Cannes sur les voies AN1 et ANC et dans l'autre sens la convergence des"
+        },
+        {
+          "surface": "Ventimiglia",
+          "char_start": 23014,
+          "char_end": 23025,
+          "heading": "Déroulé chronologique le 26 décembre 2016",
+          "page": 41,
+          "evidence": "bre 2016 - 12:28 Lors de la préparation de la cabine de conduite pour assurer le TER n° 86033, train allant de Cannes à Ventimiglia et qui précède le TER n° 86036, les deux équipements KVB redémarrent. Le KVB de la cabine de conduite utilisée pour ass"
+        },
+        {
+          "surface": "Ventimiglia",
+          "char_start": 23669,
+          "char_end": 23680,
+          "heading": "Déroulé chronologique le 26 décembre 2016",
+          "page": 41,
+          "evidence": "sur la cabine menante. - 13:04 Le conducteur prend la conduite de la rame Z55685 au passage à Nice pour se diriger vers Ventimiglia afin d'assurer la fin de la mission du TER n° 86033. Le conducteur précédent a quitté la rame en indiquant que tout éta"
+        },
+        {
+          "surface": "Ventimiglia",
+          "char_start": 23857,
+          "char_end": 23868,
+          "heading": "Déroulé chronologique le 26 décembre 2016",
+          "page": 41,
+          "evidence": "conducteur précédent a quitté la rame en indiquant que tout était normal ; ce qui était bien le cas pour lui. - 14:35 À Ventimiglia, après avoir changé d'extrémité, le conducteur procède à la mise en service de la cabine de conduite pour"
+        },
+        {
+          "surface": "Ventimiglia",
+          "char_start": 25158,
+          "char_end": 25169,
+          "heading": "Déroulé chronologique le 26 décembre 2016",
+          "page": 41,
+          "evidence": "écrans de contrôle, le conducteur n'a pas conscience que le système KVB n'est pas opérationnel. - 14:39 Le train quitte Ventimiglia. Le début de la mission n° 86036 s'effectue normalement. Le conducteur règle sa marche en utilisant la vitesse imposée"
+        },
+        {
+          "surface": "Ventimiglia",
+          "char_start": 28609,
+          "char_end": 28620,
+          "heading": "Déroulé chronologique le 26 décembre 2016",
+          "page": 42,
+          "evidence": "qui aurait dû provoquer automatiquement l'arrêt du TER, n'a pas pu agir car en dérangement depuis le départ du train de Ventimiglia. Après le franchissement, un détonateur appuyant la fermeture du carré C1324 a explosé. L'explosion du détonateur est"
+        }
+      ]
+    },
+    {
+      "name": "Cannes",
+      "surfaces": [
+        "Cannes"
+      ],
+      "category": "station",
+      "relation": "route_point",
+      "relation_detail": "destination of TER 86036",
+      "confidence": 1.0,
+      "mentions": [
+        {
+          "surface": "Cannes",
+          "char_start": 123,
+          "char_end": 129,
+          "heading": "Résumé",
+          "page": 11,
+          "evidence": "Résumé Le lundi 26 décembre 2016 à 16 h 10, en gare d'Antibes, le TER n° 86036 Ventimiglia ̶ Cannes talonne à la vitesse de 15 km/h environ l'aiguille située sur la voie principale AN2 et positionnée pour permettre le p"
+        },
+        {
+          "surface": "Cannes",
+          "char_start": 2645,
+          "char_end": 2651,
+          "heading": "2.2.1 Généralités - Utilisation",
+          "page": 16,
+          "evidence": "ente sont équipés d'un programmateur informatisé qui mémorise une succession d'itinéraires. La section Cannes - Nice dispose d'équipements permettant la circulation des trains dans les 2 sens sur chacune des voies. La section de"
+        },
+        {
+          "surface": "Cannes",
+          "char_start": 2780,
+          "char_end": 2786,
+          "heading": "2.2.1 Généralités - Utilisation",
+          "page": 16,
+          "evidence": "ispose d'équipements permettant la circulation des trains dans les 2 sens sur chacune des voies. La section de ligne de Cannes à Antibes est à deux voies ; la section d'Antibes à Cagnes sur Mer est à 3 voies. Le poste d'Antibes est chargé d'assur"
+        },
+        {
+          "surface": "Cannes",
+          "char_start": 10664,
+          "char_end": 10670,
+          "heading": "3.1.3 Les déclarations de l'agent circulation",
+          "page": 26,
+          "evidence": "a relevé lors de son passage à Menton. ## 3.1.3 Les déclarations de l'agent circulation Les trains allant de Nice vers Cannes passent habituellement par la voie AN2 ; à cet effet, l'opérateur d'Antibes a commandé ces itinéraires en tracé permane"
+        },
+        {
+          "surface": "Cannes",
+          "char_start": 16265,
+          "char_end": 16271,
+          "heading": "3.2.4 Le service horaire",
+          "page": 30,
+          "evidence": "oies ; il a en charge dans le sens Marseille - Ventimiglia la distribution des trains arrivant de Cannes sur les voies AN1 et ANC et dans l'autre sens la convergence des voies AN2 et ANC vers Marseille. Le service horaire an"
+        },
+        {
+          "surface": "Cannes",
+          "char_start": 16951,
+          "char_end": 16957,
+          "heading": "3.2.4 Le service horaire",
+          "page": 31,
+          "evidence": "rvice horaire prévoit que le TER n° 86036 quitte Nice à 15 h 35 par la voie AN2 pour desservir toutes les gares jusqu'à Cannes ; le TGV n° 6168, quant à lui, part de Nice à 15 h 47 pour rejoindre sans arrêt Antibes ; il dépasse le TER avant Biot."
+        },
+        {
+          "surface": "Cannes",
+          "char_start": 23005,
+          "char_end": 23011,
+          "heading": "Déroulé chronologique le 26 décembre 2016",
+          "page": 41,
+          "evidence": "26 décembre 2016 - 12:28 Lors de la préparation de la cabine de conduite pour assurer le TER n° 86033, train allant de Cannes à Ventimiglia et qui précède le TER n° 86036, les deux équipements KVB redémarrent. Le KVB de la cabine de conduite uti"
+        },
+        {
+          "surface": "Cannes",
+          "char_start": 24041,
+          "char_end": 24047,
+          "heading": "Déroulé chronologique le 26 décembre 2016",
+          "page": 41,
+          "evidence": "de à la mise en service de la cabine de conduite pour assurer le TER n° 86036 en direction de Cannes ; il initie tous les essais prévus, mais n'en regarde pas le déroulement. Du fait de la panne système apparue 2 heures"
+        },
+        {
+          "surface": "Cannes",
+          "char_start": 34378,
+          "char_end": 34384,
+          "heading": "Déroulé chronologique le 26 décembre 2016",
+          "page": 44,
+          "evidence": "s'arrête devant le signal C1326, fermé depuis le franchissement du C1324 par le TER. - 16:11 Le TER quitte Antibes vers Cannes ; le conducteur du TER va continuer d'utiliser la VI pour respecter la vitesse de circulation. Il constate avoir vu le"
+        }
+      ]
+    },
+    {
+      "name": "Nice",
+      "surfaces": [
+        "Nice"
+      ],
+      "category": "station",
+      "relation": "route_point",
+      "relation_detail": "origin of TGV and stop of TER",
+      "confidence": 1.0,
+      "mentions": [
+        {
+          "surface": "Nice",
+          "char_start": 2654,
+          "char_end": 2658,
+          "heading": "2.2.1 Généralités - Utilisation",
+          "page": 16,
+          "evidence": "t équipés d'un programmateur informatisé qui mémorise une succession d'itinéraires. La section Cannes - Nice dispose d'équipements permettant la circulation des trains dans les 2 sens sur chacune des voies. La section de ligne d"
+        },
+        {
+          "surface": "Nice",
+          "char_start": 2966,
+          "char_end": 2970,
+          "heading": "2.2.1 Généralités - Utilisation",
+          "page": 16,
+          "evidence": "sur Mer est à 3 voies. Le poste d'Antibes est chargé d'assurer le lien entre ces 2 sections. La partie Cagnes-sur-Mer - Nice est gérée depuis Nice. ## 2.5 Des éléments de signalisation Il existe, pour le respect des signaux d'autres boucles de"
+        },
+        {
+          "surface": "Nice",
+          "char_start": 2988,
+          "char_end": 2992,
+          "heading": "2.2.1 Généralités - Utilisation",
+          "page": 16,
+          "evidence": "Le poste d'Antibes est chargé d'assurer le lien entre ces 2 sections. La partie Cagnes-sur-Mer - Nice est gérée depuis Nice. ## 2.5 Des éléments de signalisation Il existe, pour le respect des signaux d'autres boucles de rattrapage que le KVB"
+        },
+        {
+          "surface": "Nice",
+          "char_start": 7709,
+          "char_end": 7713,
+          "heading": "3.1.1 Les déclarations du conducteur du TER",
+          "page": 25,
+          "evidence": "u conducteur du TER Le conducteur a pris la conduite de la rame Z55685 assurant la mission du TER n° 86033 au passage à Nice pour se diriger vers Ventimiglia ; le conducteur précédent a quitté la rame en indiquant que tout était normal. À Venti"
+        },
+        {
+          "surface": "Nice",
+          "char_start": 8989,
+          "char_end": 8993,
+          "heading": "3.1.1 Les déclarations du conducteur du TER",
+          "page": 25,
+          "evidence": "rêt à la gare de Biot, il règle son limitateur de vitesse à 27 km/h et repense à un appel téléphonique personnel reçu à Nice et auquel il n'a pas répondu. Le soleil est de face, nécessitant que le pare-soleil soit tiré très bas sur le pare-bris"
+        },
+        {
+          "surface": "Nice",
+          "char_start": 10654,
+          "char_end": 10658,
+          "heading": "3.1.3 Les déclarations de l'agent circulation",
+          "page": 26,
+          "evidence": "tin et sera relevé lors de son passage à Menton. ## 3.1.3 Les déclarations de l'agent circulation Les trains allant de Nice vers Cannes passent habituellement par la voie AN2 ; à cet effet, l'opérateur d'Antibes a commandé ces itinéraires en t"
+        },
+        {
+          "surface": "Nice",
+          "char_start": 16880,
+          "char_end": 16884,
+          "heading": "3.2.4 Le service horaire",
+          "page": 31,
+          "evidence": "utes les gares. Ce qui permet des vitesses moyennes plus élevées. Le service horaire prévoit que le TER n° 86036 quitte Nice à 15 h 35 par la voie AN2 pour desservir toutes les gares jusqu'à Cannes ; le TGV n° 6168, quant à lui, part de Nice à"
+        },
+        {
+          "surface": "Nice",
+          "char_start": 16997,
+          "char_end": 17001,
+          "heading": "3.2.4 Le service horaire",
+          "page": 31,
+          "evidence": "te Nice à 15 h 35 par la voie AN2 pour desservir toutes les gares jusqu'à Cannes ; le TGV n° 6168, quant à lui, part de Nice à 15 h 47 pour rejoindre sans arrêt Antibes ; il dépasse le TER avant Biot. Ainsi c'est le TGV qui, le premier, arrive"
+        },
+        {
+          "surface": "Nice",
+          "char_start": 17670,
+          "char_end": 17674,
+          "heading": "3.2.4 Le service horaire",
+          "page": 31,
+          "evidence": "uppose que le TGV respecte bien son horaire, ce qui n'est pas toujours le cas. Le 26 décembre 2016, le TGV est parti de Nice avec 5 minutes de retard, puis circule avec 7 minutes de retard ; il n'a pas rattrapé le TER. Le TER aurait dû attendre"
+        },
+        {
+          "surface": "Nice",
+          "char_start": 23643,
+          "char_end": 23647,
+          "heading": "Déroulé chronologique le 26 décembre 2016",
+          "page": 41,
+          "evidence": "ersiste, mais sans impact sur la cabine menante. - 13:04 Le conducteur prend la conduite de la rame Z55685 au passage à Nice pour se diriger vers Ventimiglia afin d'assurer la fin de la mission du TER n° 86033. Le conducteur précédent a quitté"
+        },
+        {
+          "surface": "Nice",
+          "char_start": 25629,
+          "char_end": 25633,
+          "heading": "Déroulé chronologique le 26 décembre 2016",
+          "page": 41,
+          "evidence": "des trains sur les voies AN1 et AN2. L'agent circulation prévoit de faire passer à Antibes d'abord le TGV qui arrive de Nice par la voie centrale : il supprime donc le tracé permanent sur l'itinéraire C1324 vers C1310. - 15:52 L'agent-circulati"
+        },
+        {
+          "surface": "Nice",
+          "char_start": 26871,
+          "char_end": 26875,
+          "heading": "Déroulé chronologique le 26 décembre 2016",
+          "page": 42,
+          "evidence": "la reprise de marche, il règle son limitateur de vitesse à 27 km/h et repense à un appel téléphonique personnel reçu à Nice et auquel il n'a pas répondu. La vitesse reste constante. L'enregistreur ATESS ne détecte aucune action du conducteur j"
+        }
+      ]
+    },
+    {
+      "name": "Biot",
+      "surfaces": [
+        "Biot",
+        "gare de Biot"
+      ],
+      "category": "passenger stop",
+      "relation": "route_point",
+      "relation_detail": "scheduled stop of TER 86036",
+      "confidence": 1.0,
+      "mentions": [
+        {
+          "surface": "gare de Biot",
+          "char_start": 8364,
+          "char_end": 8380,
+          "heading": "3.1.1 Les déclarations du conducteur du TER",
+          "page": 25,
+          "evidence": "lement. Le conducteur règle sa vitesse en utilisant la vitesse imposée (VI) 5 . Avant l'arrêt à la gare de Biot, la signalisation présente un avertissement, signal qui annonce au conducteur que le prochain sig"
+        },
+        {
+          "surface": "Biot",
+          "char_start": 8376,
+          "char_end": 8380,
+          "heading": "3.1.1 Les déclarations du conducteur du TER",
+          "page": 25,
+          "evidence": "onducteur règle sa vitesse en utilisant la vitesse imposée (VI) 5 . Avant l'arrêt à la gare de Biot, la signalisation présente un avertissement, signal qui annonce au conducteur que le prochain sig"
+        },
+        {
+          "surface": "Biot",
+          "char_start": 8667,
+          "char_end": 8671,
+          "heading": "3.1.1 Les déclarations du conducteur du TER",
+          "page": 25,
+          "evidence": "interprète cette signalisation de la façon suivante : il suit un train à distance d'espacement ; l'arrêt de son train à Biot et une vitesse lente après l'arrêt permettront au train précédent d'avancer et de dégager la voie ; l'ordre d'arrêt au"
+        },
+        {
+          "surface": "gare de Biot",
+          "char_start": 8878,
+          "char_end": 8890,
+          "heading": "3.1.1 Les déclarations du conducteur du TER",
+          "page": 25,
+          "evidence": "ger la voie ; l'ordre d'arrêt au signal suivant aura disparu, lui permettant de poursuivre sa route. Après l'arrêt à la gare de Biot, il règle son limitateur de vitesse à 27 km/h et repense à un appel téléphonique personnel reçu à Nice et auquel il n'a"
+        },
+        {
+          "surface": "Biot",
+          "char_start": 8886,
+          "char_end": 8890,
+          "heading": "3.1.1 Les déclarations du conducteur du TER",
+          "page": 25,
+          "evidence": "oie ; l'ordre d'arrêt au signal suivant aura disparu, lui permettant de poursuivre sa route. Après l'arrêt à la gare de Biot, il règle son limitateur de vitesse à 27 km/h et repense à un appel téléphonique personnel reçu à Nice et auquel il n'a"
+        },
+        {
+          "surface": "gare de Biot",
+          "char_start": 14132,
+          "char_end": 14144,
+          "heading": "3.2.1 L'examen des données de l'enregistreur de bord",
+          "page": 28,
+          "evidence": "egistrement ATESS de la rame Z55685. Les vitesses sont conformes aux limites en vigueur le jour de l'incident. Avant la gare de Biot, le signal 207,5 V.AN2 présentait l'avertissement. Il annonçait un signal fermé au panneau suivant, le signal C1324. Ce"
+        },
+        {
+          "surface": "Biot",
+          "char_start": 14140,
+          "char_end": 14144,
+          "heading": "3.2.1 L'examen des données de l'enregistreur de bord",
+          "page": 28,
+          "evidence": "ent ATESS de la rame Z55685. Les vitesses sont conformes aux limites en vigueur le jour de l'incident. Avant la gare de Biot, le signal 207,5 V.AN2 présentait l'avertissement. Il annonçait un signal fermé au panneau suivant, le signal C1324. Ce"
+        },
+        {
+          "surface": "Biot",
+          "char_start": 14528,
+          "char_end": 14532,
+          "heading": "3.2.1 L'examen des données de l'enregistreur de bord",
+          "page": 28,
+          "evidence": "evoir faire un acquittement ; cela montre également qu'il observait la signalisation. Après l'arrêt à Biot, le train circule à la vitesse de 27 km/h. Puis le signal C1324 a été enregistré fermé lors de son franchissement. Le s"
+        },
+        {
+          "surface": "Biot",
+          "char_start": 17072,
+          "char_end": 17076,
+          "heading": "3.2.4 Le service horaire",
+          "page": 31,
+          "evidence": "annes ; le TGV n° 6168, quant à lui, part de Nice à 15 h 47 pour rejoindre sans arrêt Antibes ; il dépasse le TER avant Biot. Ainsi c'est le TGV qui, le premier, arrive à Antibes et en repart ; le TER est immédiatement derrière. Pour des raison"
+        },
+        {
+          "surface": "gare de Biot",
+          "char_start": 26199,
+          "char_end": 26211,
+          "heading": "Déroulé chronologique le 26 décembre 2016",
+          "page": 41,
+          "evidence": "gnal C1324 vers le signal C1310. - 15:58 Le TER rencontre un avertissement sur le signal 207,5 V.AN2 avant l'arrêt à la gare de Biot ; ce signal annonce au conducteur que le prochain signal commandera l'arrêt. Le soleil est de face, nécessitant que le"
+        },
+        {
+          "surface": "Biot",
+          "char_start": 26207,
+          "char_end": 26211,
+          "heading": "Déroulé chronologique le 26 décembre 2016",
+          "page": 41,
+          "evidence": "24 vers le signal C1310. - 15:58 Le TER rencontre un avertissement sur le signal 207,5 V.AN2 avant l'arrêt à la gare de Biot ; ce signal annonce au conducteur que le prochain signal commandera l'arrêt. Le soleil est de face, nécessitant que le"
+        },
+        {
+          "surface": "gare de Biot",
+          "char_start": 26506,
+          "char_end": 26519,
+          "heading": "Déroulé chronologique le 26 décembre 2016",
+          "page": 42,
+          "evidence": "nducteur interprète cette signalisation de la façon suivante : il suit un train à distance d'espacement ; l'arrêt à la gare de Biot et une vitesse lente après l'arrêt permettront à ce train précédent d'avancer et de dégager la voie ; l'ordre d'arrêt a"
+        },
+        {
+          "surface": "Biot",
+          "char_start": 26515,
+          "char_end": 26519,
+          "heading": "Déroulé chronologique le 26 décembre 2016",
+          "page": 42,
+          "evidence": "interprète cette signalisation de la façon suivante : il suit un train à distance d'espacement ; l'arrêt à la gare de Biot et une vitesse lente après l'arrêt permettront à ce train précédent d'avancer et de dégager la voie ; l'ordre d'arrêt a"
+        },
+        {
+          "surface": "gare de Biot",
+          "char_start": 26726,
+          "char_end": 26738,
+          "heading": "Déroulé chronologique le 26 décembre 2016",
+          "page": 42,
+          "evidence": "gager la voie ; l'ordre d'arrêt au signal suivant aura disparu, lui permettant de poursuivre sa route. Il s'arrête à la gare de Biot ; puis, pour la reprise de marche, il règle son limitateur de vitesse à 27 km/h et repense à un appel téléphonique pers"
+        },
+        {
+          "surface": "Biot",
+          "char_start": 26734,
+          "char_end": 26738,
+          "heading": "Déroulé chronologique le 26 décembre 2016",
+          "page": 42,
+          "evidence": "voie ; l'ordre d'arrêt au signal suivant aura disparu, lui permettant de poursuivre sa route. Il s'arrête à la gare de Biot ; puis, pour la reprise de marche, il règle son limitateur de vitesse à 27 km/h et repense à un appel téléphonique pers"
+        },
+        {
+          "surface": "gare de Biot",
+          "char_start": 27047,
+          "char_end": 27059,
+          "heading": "Déroulé chronologique le 26 décembre 2016",
+          "page": 42,
+          "evidence": "tante. L'enregistreur ATESS ne détecte aucune action du conducteur jusqu'au franchissement du C1324 voie AN2. Après la gare de Biot, la voie s'inscrit en courbe à gauche. Bien que le soleil soit toujours rasant, il ne parvient plus directement de face"
+        },
+        {
+          "surface": "Biot",
+          "char_start": 27055,
+          "char_end": 27059,
+          "heading": "Déroulé chronologique le 26 décembre 2016",
+          "page": 42,
+          "evidence": "'enregistreur ATESS ne détecte aucune action du conducteur jusqu'au franchissement du C1324 voie AN2. Après la gare de Biot, la voie s'inscrit en courbe à gauche. Bien que le soleil soit toujours rasant, il ne parvient plus directement de face"
+        }
+      ]
+    },
+    {
+      "name": "voie principale AN2",
+      "surfaces": [
+        "voie principale AN2",
+        "voie AN2",
+        "AN2",
+        "voie 2"
+      ],
+      "category": "track",
+      "relation": "site",
+      "relation_detail": "track where switch was trailed",
+      "confidence": 1.0,
+      "mentions": [
+        {
+          "surface": "voie principale AN2",
+          "char_start": 195,
+          "char_end": 214,
+          "heading": "Résumé",
+          "page": 11,
+          "evidence": "Antibes, le TER n° 86036 Ventimiglia ̶ Cannes talonne à la vitesse de 15 km/h environ l'aiguille située sur la voie principale AN2 et positionnée pour permettre le passage d'un TGV arrivant voie centrale. Le talonnage est la conséquence du franchisse"
+        },
+        {
+          "surface": "AN2",
+          "char_start": 211,
+          "char_end": 214,
+          "heading": "Résumé",
+          "page": 11,
+          "evidence": "TER n° 86036 Ventimiglia ̶ Cannes talonne à la vitesse de 15 km/h environ l'aiguille située sur la voie principale AN2 et positionnée pour permettre le passage d'un TGV arrivant voie centrale. Le talonnage est la conséquence du franchisse"
+        },
+        {
+          "surface": "voie AN2",
+          "char_start": 1150,
+          "char_end": 1158,
+          "heading": "Résumé",
+          "page": 11,
+          "evidence": "ulant. Seule l'aiguille talonnée a été détériorée, rendant impossible son franchissement et donc la circulation sur la voie AN2. Le talonnage a été la conséquence immédiate du franchissement du signal fermé. Le franchissement du signal fermé a eu"
+        },
+        {
+          "surface": "AN2",
+          "char_start": 1155,
+          "char_end": 1158,
+          "heading": "Résumé",
+          "page": 11,
+          "evidence": ". Seule l'aiguille talonnée a été détériorée, rendant impossible son franchissement et donc la circulation sur la voie AN2. Le talonnage a été la conséquence immédiate du franchissement du signal fermé. Le franchissement du signal fermé a eu"
+        },
+        {
+          "surface": "voie AN2",
+          "char_start": 10701,
+          "char_end": 10709,
+          "heading": "3.1.3 Les déclarations de l'agent circulation",
+          "page": 26,
+          "evidence": ". ## 3.1.3 Les déclarations de l'agent circulation Les trains allant de Nice vers Cannes passent habituellement par la voie AN2 ; à cet effet, l'opérateur d'Antibes a commandé ces itinéraires en tracé permanent 6 ; c'est-à-dire que sans action nou"
+        },
+        {
+          "surface": "AN2",
+          "char_start": 10706,
+          "char_end": 10709,
+          "heading": "3.1.3 Les déclarations de l'agent circulation",
+          "page": 26,
+          "evidence": "3.1.3 Les déclarations de l'agent circulation Les trains allant de Nice vers Cannes passent habituellement par la voie AN2 ; à cet effet, l'opérateur d'Antibes a commandé ces itinéraires en tracé permanent 6 ; c'est-à-dire que sans action nou"
+        },
+        {
+          "surface": "voie AN2",
+          "char_start": 10875,
+          "char_end": 10883,
+          "heading": "3.1.3 Les déclarations de l'agent circulation",
+          "page": 26,
+          "evidence": "dé ces itinéraires en tracé permanent 6 ; c'est-à-dire que sans action nouvelle de sa part, tous les trains circuleront voie AN2. Vers 15 h 50, l'agent-circulation prépare le passage du TGV arrivant de la voie ANC vers la voie AN2 devant le TER. Po"
+        },
+        {
+          "surface": "AN2",
+          "char_start": 10880,
+          "char_end": 10883,
+          "heading": "3.1.3 Les déclarations de l'agent circulation",
+          "page": 26,
+          "evidence": "s itinéraires en tracé permanent 6 ; c'est-à-dire que sans action nouvelle de sa part, tous les trains circuleront voie AN2. Vers 15 h 50, l'agent-circulation prépare le passage du TGV arrivant de la voie ANC vers la voie AN2 devant le TER. Po"
+        },
+        {
+          "surface": "voie AN2",
+          "char_start": 10977,
+          "char_end": 10985,
+          "heading": "3.1.3 Les déclarations de l'agent circulation",
+          "page": 26,
+          "evidence": "rains circuleront voie AN2. Vers 15 h 50, l'agent-circulation prépare le passage du TGV arrivant de la voie ANC vers la voie AN2 devant le TER. Pour ce faire, l'agent-circulation supprime le tracé permanent sur l'itinéraire depuis le signal C1324 v"
+        },
+        {
+          "surface": "AN2",
+          "char_start": 10982,
+          "char_end": 10985,
+          "heading": "3.1.3 Les déclarations de l'agent circulation",
+          "page": 26,
+          "evidence": "circuleront voie AN2. Vers 15 h 50, l'agent-circulation prépare le passage du TGV arrivant de la voie ANC vers la voie AN2 devant le TER. Pour ce faire, l'agent-circulation supprime le tracé permanent sur l'itinéraire depuis le signal C1324 v"
+        },
+        {
+          "surface": "voie AN2",
+          "char_start": 11173,
+          "char_end": 11181,
+          "heading": "3.1.3 Les déclarations de l'agent circulation",
+          "page": 26,
+          "evidence": "permanent sur l'itinéraire depuis le signal C1324 vers le signal C1310 et commande l'itinéraire de la voie ANC vers la voie AN2, soit du signal C1326 vers le signal 1310 pour le TGV : il vérifie l'ouverture du signal de protection, ce qui lui perm"
+        },
+        {
+          "surface": "AN2",
+          "char_start": 11178,
+          "char_end": 11181,
+          "heading": "3.1.3 Les déclarations de l'agent circulation",
+          "page": 26,
+          "evidence": "anent sur l'itinéraire depuis le signal C1324 vers le signal C1310 et commande l'itinéraire de la voie ANC vers la voie AN2, soit du signal C1326 vers le signal 1310 pour le TGV : il vérifie l'ouverture du signal de protection, ce qui lui perm"
+        },
+        {
+          "surface": "voie AN2",
+          "char_start": 11424,
+          "char_end": 11432,
+          "heading": "3.1.3 Les déclarations de l'agent circulation",
+          "page": 26,
+          "evidence": "d'avoir l'assurance que tous les aiguillages sont positionnés correctement. Il prépare ensuite le passage du TER sur la voie AN2 derrière le TGV en enregistrant l'itinéraire depuis le signal C1324 vers le signal C1310. Vue n° 11 : les passages prév"
+        },
+        {
+          "surface": "AN2",
+          "char_start": 11429,
+          "char_end": 11432,
+          "heading": "3.1.3 Les déclarations de l'agent circulation",
+          "page": 26,
+          "evidence": "ir l'assurance que tous les aiguillages sont positionnés correctement. Il prépare ensuite le passage du TER sur la voie AN2 derrière le TGV en enregistrant l'itinéraire depuis le signal C1324 vers le signal C1310. Vue n° 11 : les passages prév"
+        },
+        {
+          "surface": "voie AN2",
+          "char_start": 12387,
+          "char_end": 12395,
+          "heading": "3.1.3 Les déclarations de l'agent circulation",
+          "page": 27,
+          "evidence": "our connaître sa position et l'état de la signalisation rencontrée : le conducteur déclare être à quai, voie AN2 en gare d'Antibes, et avoir eu un avertissement à l'entrée. Le TGV est, quant à lui, arrêté au C1"
+        },
+        {
+          "surface": "AN2",
+          "char_start": 12392,
+          "char_end": 12395,
+          "heading": "3.1.3 Les déclarations de l'agent circulation",
+          "page": 27,
+          "evidence": "connaître sa position et l'état de la signalisation rencontrée : le conducteur déclare être à quai, voie AN2 en gare d'Antibes, et avoir eu un avertissement à l'entrée. Le TGV est, quant à lui, arrêté au C1"
+        },
+        {
+          "surface": "AN2",
+          "char_start": 14164,
+          "char_end": 14167,
+          "heading": "3.2.1 L'examen des données de l'enregistreur de bord",
+          "page": 28,
+          "evidence": "685. Les vitesses sont conformes aux limites en vigueur le jour de l'incident. Avant la gare de Biot, le signal 207,5 V.AN2 présentait l'avertissement. Il annonçait un signal fermé au panneau suivant, le signal C1324. Cet avertissement, répété"
+        },
+        {
+          "surface": "AN2",
+          "char_start": 16343,
+          "char_end": 16346,
+          "heading": "3.2.4 Le service horaire",
+          "page": 30,
+          "evidence": "distribution des trains arrivant de Cannes sur les voies AN1 et ANC et dans l'autre sens la convergence des voies AN2 et ANC vers Marseille. Le service horaire annuel a été étudié en utilisant toutes les possibilités offertes par l'infra"
+        },
+        {
+          "surface": "AN2",
+          "char_start": 16577,
+          "char_end": 16580,
+          "heading": "3.2.4 Le service horaire",
+          "page": 31,
+          "evidence": "r l'infrastructure : - les trains de parcours locaux circulent sur les voies extérieures AN1 et AN2 et desservent toutes les gares ; - les trains de grands parcours circulent sur la voie centrale ANC lorsqu'elle est l"
+        },
+        {
+          "surface": "voie AN2",
+          "char_start": 16902,
+          "char_end": 16910,
+          "heading": "3.2.4 Le service horaire",
+          "page": 31,
+          "evidence": "permet des vitesses moyennes plus élevées. Le service horaire prévoit que le TER n° 86036 quitte Nice à 15 h 35 par la voie AN2 pour desservir toutes les gares jusqu'à Cannes ; le TGV n° 6168, quant à lui, part de Nice à 15 h 47 pour rejoindre san"
+        },
+        {
+          "surface": "AN2",
+          "char_start": 16907,
+          "char_end": 16910,
+          "heading": "3.2.4 Le service horaire",
+          "page": 31,
+          "evidence": "et des vitesses moyennes plus élevées. Le service horaire prévoit que le TER n° 86036 quitte Nice à 15 h 35 par la voie AN2 pour desservir toutes les gares jusqu'à Cannes ; le TGV n° 6168, quant à lui, part de Nice à 15 h 47 pour rejoindre san"
+        },
+        {
+          "surface": "voie AN2",
+          "char_start": 17296,
+          "char_end": 17304,
+          "heading": "3.2.4 Le service horaire",
+          "page": 31,
+          "evidence": "ère. Pour des raisons de commodité la gare d'Antibes a demandé au poste d'aiguillage que le TGV desserve la gare sur la voie AN2 plutôt que la voie ANC. La desserte côté bâtiment de la gare est plus pratique pour les clients : en effet l'accessibil"
+        },
+        {
+          "surface": "AN2",
+          "char_start": 17301,
+          "char_end": 17304,
+          "heading": "3.2.4 Le service horaire",
+          "page": 31,
+          "evidence": "Pour des raisons de commodité la gare d'Antibes a demandé au poste d'aiguillage que le TGV desserve la gare sur la voie AN2 plutôt que la voie ANC. La desserte côté bâtiment de la gare est plus pratique pour les clients : en effet l'accessibil"
+        },
+        {
+          "surface": "AN2",
+          "char_start": 25541,
+          "char_end": 25544,
+          "heading": "Déroulé chronologique le 26 décembre 2016",
+          "page": 41,
+          "evidence": "poste d'aiguillage d'Antibes sont en tracé permanent pour la circulation des trains sur les voies AN1 et AN2. L'agent circulation prévoit de faire passer à Antibes d'abord le TGV qui arrive de Nice par la voie centrale : il supp"
+        },
+        {
+          "surface": "voie AN2",
+          "char_start": 26013,
+          "char_end": 26021,
+          "heading": "Déroulé chronologique le 26 décembre 2016",
+          "page": 41,
+          "evidence": "i donne l'assurance que tous les aiguillages sont positionnés correctement. Il prépare ensuite le passage du TER sur la voie AN2 derrière le TGV en enregistrant l'itinéraire depuis le signal C1324 vers le signal C1310. - 15:58 Le TER rencontre un a"
+        },
+        {
+          "surface": "AN2",
+          "char_start": 26018,
+          "char_end": 26021,
+          "heading": "Déroulé chronologique le 26 décembre 2016",
+          "page": 41,
+          "evidence": "ne l'assurance que tous les aiguillages sont positionnés correctement. Il prépare ensuite le passage du TER sur la voie AN2 derrière le TGV en enregistrant l'itinéraire depuis le signal C1324 vers le signal C1310. - 15:58 Le TER rencontre un a"
+        },
+        {
+          "surface": "AN2",
+          "char_start": 26176,
+          "char_end": 26179,
+          "heading": "Déroulé chronologique le 26 décembre 2016",
+          "page": 41,
+          "evidence": "itinéraire depuis le signal C1324 vers le signal C1310. - 15:58 Le TER rencontre un avertissement sur le signal 207,5 V.AN2 avant l'arrêt à la gare de Biot ; ce signal annonce au conducteur que le prochain signal commandera l'arrêt. Le soleil"
+        },
+        {
+          "surface": "voie AN2",
+          "char_start": 27027,
+          "char_end": 27035,
+          "heading": "Déroulé chronologique le 26 décembre 2016",
+          "page": 42,
+          "evidence": "a vitesse reste constante. L'enregistreur ATESS ne détecte aucune action du conducteur jusqu'au franchissement du C1324 voie AN2. Après la gare de Biot, la voie s'inscrit en courbe à gauche. Bien que le soleil soit toujours rasant, il ne parvient"
+        },
+        {
+          "surface": "AN2",
+          "char_start": 27032,
+          "char_end": 27035,
+          "heading": "Déroulé chronologique le 26 décembre 2016",
+          "page": 42,
+          "evidence": "esse reste constante. L'enregistreur ATESS ne détecte aucune action du conducteur jusqu'au franchissement du C1324 voie AN2. Après la gare de Biot, la voie s'inscrit en courbe à gauche. Bien que le soleil soit toujours rasant, il ne parvient"
+        },
+        {
+          "surface": "voie AN2",
+          "char_start": 32605,
+          "char_end": 32613,
+          "heading": "Déroulé chronologique le 26 décembre 2016",
+          "page": 43,
+          "evidence": "appelle le TER pour connaître sa position et l'état de la signalisation rencontrée : le conducteur déclare être à quai voie AN2 à Antibes et avoir observé un avertissement à l'entrée en gare. En forte hypothèse comme nous l'avons vu, le conducteur"
+        },
+        {
+          "surface": "AN2",
+          "char_start": 32610,
+          "char_end": 32613,
+          "heading": "Déroulé chronologique le 26 décembre 2016",
+          "page": 43,
+          "evidence": "lle le TER pour connaître sa position et l'état de la signalisation rencontrée : le conducteur déclare être à quai voie AN2 à Antibes et avoir observé un avertissement à l'entrée en gare. En forte hypothèse comme nous l'avons vu, le conducteur"
+        },
+        {
+          "surface": "voie AN2",
+          "char_start": 33178,
+          "char_end": 33186,
+          "heading": "Déroulé chronologique le 26 décembre 2016",
+          "page": 43,
+          "evidence": "ontraire à la sécurité affecte le poste d'aiguillage : d'une part, il avait vérifié l'ouverture du signal C1326 vers la voie AN2 lors de la commande de l'itinéraire ; d'autre part le conducteur lui indique maintenant que le signal C1324 n'était p"
+        },
+        {
+          "surface": "AN2",
+          "char_start": 33183,
+          "char_end": 33186,
+          "heading": "Déroulé chronologique le 26 décembre 2016",
+          "page": 43,
+          "evidence": "ire à la sécurité affecte le poste d'aiguillage : d'une part, il avait vérifié l'ouverture du signal C1326 vers la voie AN2 lors de la commande de l'itinéraire ; d'autre part le conducteur lui indique maintenant que le signal C1324 n'était p"
+        },
+        {
+          "surface": "voie AN2",
+          "char_start": 33880,
+          "char_end": 33888,
+          "heading": "Déroulé chronologique le 26 décembre 2016",
+          "page": 43,
+          "evidence": "ire à la sécurité, l'agent circulation va poursuivre ses taches de circulation pour l'ensemble du poste, hormis pour la voie AN2 rendue inutilisable du fait du talonnage de l'aiguillage 1310a. En parallèle, toujours arrêté à Antibes, le conducteur"
+        },
+        {
+          "surface": "AN2",
+          "char_start": 33885,
+          "char_end": 33888,
+          "heading": "Déroulé chronologique le 26 décembre 2016",
+          "page": 43,
+          "evidence": "la sécurité, l'agent circulation va poursuivre ses taches de circulation pour l'ensemble du poste, hormis pour la voie AN2 rendue inutilisable du fait du talonnage de l'aiguillage 1310a. En parallèle, toujours arrêté à Antibes, le conducteur"
+        },
+        {
+          "surface": "voie 2",
+          "char_start": 36942,
+          "char_end": 36948,
+          "heading": "5.6 Les actions de l'agent circulation",
+          "page": 49,
+          "evidence": "avait préparé l'itinéraire pour le premier train à faire passer, c'est-à-dire le TGV arrivant de la voie ANC vers la voie 2, positionnant l'aiguille 1310a pour cet itinéraire. En franchissant fermé le signal C1324, le TER a franchi l'aiguille"
+        },
+        {
+          "surface": "voie 2",
+          "char_start": 38498,
+          "char_end": 38504,
+          "heading": "5.6 Les actions de l'agent circulation",
+          "page": 50,
+          "evidence": "gent circulation va poursuivre ses taches de circulation pour l'ensemble du poste, hormis pour la voie 2 rendue inutilisable du fait du talonnage de l'aiguillage 1310a. Bien que collaborateur de SNCF depuis une quinzaine d'a"
+        }
+      ]
+    },
+    {
+      "name": "voie ANC",
+      "surfaces": [
+        "voie ANC",
+        "voie centrale",
+        "ANC"
+      ],
+      "category": "track",
+      "relation": "site",
+      "relation_detail": "track used by incoming TGV",
+      "confidence": 1.0,
+      "mentions": [
+        {
+          "surface": "voie centrale",
+          "char_start": 274,
+          "char_end": 287,
+          "heading": "Résumé",
+          "page": 11,
+          "evidence": "15 km/h environ l'aiguille située sur la voie principale AN2 et positionnée pour permettre le passage d'un TGV arrivant voie centrale. Le talonnage est la conséquence du franchissement du carré C1324 qui était fermé et qui n'a pas été observé par le con"
+        },
+        {
+          "surface": "voie ANC",
+          "char_start": 10960,
+          "char_end": 10968,
+          "heading": "3.1.3 Les déclarations de l'agent circulation",
+          "page": 26,
+          "evidence": "part, tous les trains circuleront voie AN2. Vers 15 h 50, l'agent-circulation prépare le passage du TGV arrivant de la voie ANC vers la voie AN2 devant le TER. Pour ce faire, l'agent-circulation supprime le tracé permanent sur l'itinéraire depuis"
+        },
+        {
+          "surface": "ANC",
+          "char_start": 10965,
+          "char_end": 10968,
+          "heading": "3.1.3 Les déclarations de l'agent circulation",
+          "page": 26,
+          "evidence": ", tous les trains circuleront voie AN2. Vers 15 h 50, l'agent-circulation prépare le passage du TGV arrivant de la voie ANC vers la voie AN2 devant le TER. Pour ce faire, l'agent-circulation supprime le tracé permanent sur l'itinéraire depuis"
+        },
+        {
+          "surface": "voie ANC",
+          "char_start": 11156,
+          "char_end": 11164,
+          "heading": "3.1.3 Les déclarations de l'agent circulation",
+          "page": 26,
+          "evidence": "supprime le tracé permanent sur l'itinéraire depuis le signal C1324 vers le signal C1310 et commande l'itinéraire de la voie ANC vers la voie AN2, soit du signal C1326 vers le signal 1310 pour le TGV : il vérifie l'ouverture du signal de protection"
+        },
+        {
+          "surface": "ANC",
+          "char_start": 11161,
+          "char_end": 11164,
+          "heading": "3.1.3 Les déclarations de l'agent circulation",
+          "page": 26,
+          "evidence": "ime le tracé permanent sur l'itinéraire depuis le signal C1324 vers le signal C1310 et commande l'itinéraire de la voie ANC vers la voie AN2, soit du signal C1326 vers le signal 1310 pour le TGV : il vérifie l'ouverture du signal de protection"
+        },
+        {
+          "surface": "ANC",
+          "char_start": 16293,
+          "char_end": 16296,
+          "heading": "3.2.4 Le service horaire",
+          "page": 30,
+          "evidence": "dans le sens Marseille - Ventimiglia la distribution des trains arrivant de Cannes sur les voies AN1 et ANC et dans l'autre sens la convergence des voies AN2 et ANC vers Marseille. Le service horaire annuel a été étudié en util"
+        },
+        {
+          "surface": "ANC",
+          "char_start": 16350,
+          "char_end": 16353,
+          "heading": "3.2.4 Le service horaire",
+          "page": 30,
+          "evidence": "ibution des trains arrivant de Cannes sur les voies AN1 et ANC et dans l'autre sens la convergence des voies AN2 et ANC vers Marseille. Le service horaire annuel a été étudié en utilisant toutes les possibilités offertes par l'infrastructu"
+        },
+        {
+          "surface": "voie centrale",
+          "char_start": 16665,
+          "char_end": 16678,
+          "heading": "3.2.4 Le service horaire",
+          "page": 31,
+          "evidence": "oies extérieures AN1 et AN2 et desservent toutes les gares ; - les trains de grands parcours circulent sur la voie centrale ANC lorsqu'elle est libre, leur permettant de dépasser les trains s'arrêtant à toutes les gares. Ce qui permet des vite"
+        },
+        {
+          "surface": "ANC",
+          "char_start": 16679,
+          "char_end": 16682,
+          "heading": "3.2.4 Le service horaire",
+          "page": 31,
+          "evidence": "ures AN1 et AN2 et desservent toutes les gares ; - les trains de grands parcours circulent sur la voie centrale ANC lorsqu'elle est libre, leur permettant de dépasser les trains s'arrêtant à toutes les gares. Ce qui permet des vitesses"
+        },
+        {
+          "surface": "voie ANC",
+          "char_start": 17319,
+          "char_end": 17327,
+          "heading": "3.2.4 Le service horaire",
+          "page": 31,
+          "evidence": "e commodité la gare d'Antibes a demandé au poste d'aiguillage que le TGV desserve la gare sur la voie AN2 plutôt que la voie ANC. La desserte côté bâtiment de la gare est plus pratique pour les clients : en effet l'accessibilité du quai de la voie"
+        },
+        {
+          "surface": "ANC",
+          "char_start": 17324,
+          "char_end": 17327,
+          "heading": "3.2.4 Le service horaire",
+          "page": 31,
+          "evidence": "modité la gare d'Antibes a demandé au poste d'aiguillage que le TGV desserve la gare sur la voie AN2 plutôt que la voie ANC. La desserte côté bâtiment de la gare est plus pratique pour les clients : en effet l'accessibilité du quai de la voie"
+        },
+        {
+          "surface": "voie centrale",
+          "char_start": 17442,
+          "char_end": 17455,
+          "heading": "3.2.4 Le service horaire",
+          "page": 31,
+          "evidence": "e ANC. La desserte côté bâtiment de la gare est plus pratique pour les clients : en effet l'accessibilité du quai de la voie centrale est problématique pour les voyageurs avec bagages ainsi que pour les PMR. Cette organisation suppose que le TGV respect"
+        },
+        {
+          "surface": "voie centrale",
+          "char_start": 25641,
+          "char_end": 25654,
+          "heading": "Déroulé chronologique le 26 décembre 2016",
+          "page": 41,
+          "evidence": "ur les voies AN1 et AN2. L'agent circulation prévoit de faire passer à Antibes d'abord le TGV qui arrive de Nice par la voie centrale : il supprime donc le tracé permanent sur l'itinéraire C1324 vers C1310. - 15:52 L'agent-circulation commande l'itinér"
+        },
+        {
+          "surface": "ANC",
+          "char_start": 29299,
+          "char_end": 29302,
+          "heading": "Déroulé chronologique le 26 décembre 2016",
+          "page": 42,
+          "evidence": "GV. Les enclenchements de sécurité du poste d'aiguillage fonctionnant normalement, les signaux S207,5 V.ANC et C1326 au-devant du TGV se ferment automatiquement et immédiatement, le premier à l'avertissement et le second au car"
+        },
+        {
+          "surface": "ANC",
+          "char_start": 31344,
+          "char_end": 31347,
+          "heading": "Déroulé chronologique le 26 décembre 2016",
+          "page": 43,
+          "evidence": "n de l'avertissement annonçant le carré refermé depuis 40 secondes. Le conducteur du TGV ne voit pas le signal S207,5 V.ANC présenter l'indication « Voie libre », ni son passage de voie libre à l'avertissement : le conducteur du TGV va avoir u"
+        },
+        {
+          "surface": "voie centrale",
+          "char_start": 34643,
+          "char_end": 34656,
+          "heading": "Déroulé chronologique le 26 décembre 2016",
+          "page": 44,
+          "evidence": "cours de route, mais ne pourra indiquer ni où, ni quand. - 16:16 L'agent-circulation aiguille le TGV en direction de la voie centrale d'Antibes. - 16:25 Le TGV quitte la gare d'Antibes avec 21 minutes de retard. Les conséquences de cet évènement sont le"
+        },
+        {
+          "surface": "voie ANC",
+          "char_start": 36925,
+          "char_end": 36933,
+          "heading": "5.6 Les actions de l'agent circulation",
+          "page": 49,
+          "evidence": "agent circulation avait préparé l'itinéraire pour le premier train à faire passer, c'est-à-dire le TGV arrivant de la voie ANC vers la voie 2, positionnant l'aiguille 1310a pour cet itinéraire. En franchissant fermé le signal C1324, le TER a fran"
+        },
+        {
+          "surface": "ANC",
+          "char_start": 36930,
+          "char_end": 36933,
+          "heading": "5.6 Les actions de l'agent circulation",
+          "page": 49,
+          "evidence": "circulation avait préparé l'itinéraire pour le premier train à faire passer, c'est-à-dire le TGV arrivant de la voie ANC vers la voie 2, positionnant l'aiguille 1310a pour cet itinéraire. En franchissant fermé le signal C1324, le TER a fran"
+        },
+        {
+          "surface": "voie centrale",
+          "char_start": 40530,
+          "char_end": 40543,
+          "heading": "6.1 Les causes de l'incident",
+          "page": 51,
+          "evidence": "u signal d'arrêt mais leur prise en compte aurait évité le talonnage et le risque de convergence avec le TGV circulant voie centrale. L'agent circulation n'est pas partie prenante dans le talonnage de l'aiguillage 1310a. Mais au regard de son diagnosti"
+        }
+      ]
+    },
+    {
+      "name": "aiguille 1310a",
+      "surfaces": [
+        "aiguille située sur la voie principale AN2",
+        "aiguille 1310a",
+        "aiguillage 1310a",
+        "l'aiguille talonnée"
+      ],
+      "category": "switch",
+      "relation": "site",
+      "relation_detail": "switch trailed by TER",
+      "confidence": 1.0,
+      "mentions": [
+        {
+          "surface": "aiguille située sur la voie principale AN2",
+          "char_start": 172,
+          "char_end": 214,
+          "heading": "Résumé",
+          "page": 11,
+          "evidence": "h 10, en gare d'Antibes, le TER n° 86036 Ventimiglia ̶ Cannes talonne à la vitesse de 15 km/h environ l'aiguille située sur la voie principale AN2 et positionnée pour permettre le passage d'un TGV arrivant voie centrale. Le talonnage est la conséquence du franchisse"
+        },
+        {
+          "surface": "l'aiguille talonnée",
+          "char_start": 872,
+          "char_end": 891,
+          "heading": "Résumé",
+          "page": 11,
+          "evidence": "ré le franchissement du signal. Le TGV, qui était arrivé 5 minutes après, s'est arrêté normalement au signal protégeant l'aiguille talonnée et désormais hors service. Il a poursuivi sa route en empruntant un autre itinéraire. Il n'y a eu aucune victime ni d"
+        },
+        {
+          "surface": "l'aiguille talonnée",
+          "char_start": 1044,
+          "char_end": 1063,
+          "heading": "Résumé",
+          "page": 11,
+          "evidence": "poursuivi sa route en empruntant un autre itinéraire. Il n'y a eu aucune victime ni dégât au matériel roulant. Seule l'aiguille talonnée a été détériorée, rendant impossible son franchissement et donc la circulation sur la voie AN2. Le talonnage a été la c"
+        },
+        {
+          "surface": "aiguille 1310a",
+          "char_start": 11971,
+          "char_end": 11985,
+          "heading": "3.1.3 Les déclarations de l'agent circulation",
+          "page": 26,
+          "evidence": "libres, et une alarme générique d'anomalie de position des aiguillages. Poursuivant ses recherches, il constate que l'aiguille 1310a de l'itinéraire C1326 vers C1310 n'est plus en bonne position. 6 Tracé Permanent : ce mode de commande des itinéraires"
+        },
+        {
+          "surface": "aiguille 1310a",
+          "char_start": 12611,
+          "char_end": 12625,
+          "heading": "3.1.3 Les déclarations de l'agent circulation",
+          "page": 27,
+          "evidence": "lui, arrêté au C1326 qui s'est automatiquement refermé dès le C1324 franchi par le TER en association avec l'aiguille 1310a commandée à gauche. L'agent circulation conclut à un dysfonctionnement de son poste d'aiguillage contraire à la sécurit"
+        },
+        {
+          "surface": "aiguille 1310a",
+          "char_start": 22674,
+          "char_end": 22688,
+          "heading": "3.5.1 Le constat sur les actions effectuées",
+          "page": 39,
+          "evidence": "encadrement à fin de procéder à une enquête immédiate et appel à la maintenance pour diagnostiquer. Or, en dehors de l'aiguille 1310a inutilisable, il a poursuivi normalement son travail d'aiguillage, sans mesure autre que l'avis au se"
+        },
+        {
+          "surface": "aiguille 1310a",
+          "char_start": 30010,
+          "char_end": 30024,
+          "heading": "Déroulé chronologique le 26 décembre 2016",
+          "page": 42,
+          "evidence": "teur est en recherche d'une circulation devant lui. - 16:04:21 232 m après le franchissement du C1324, le TER talonne l'aiguille 1310a positionnée pour le passage du TGV. Le conducteur n'interprète pas le bruit anormal qu'il perçoit lors du franchissemen"
+        },
+        {
+          "surface": "aiguille 1310a",
+          "char_start": 30425,
+          "char_end": 30439,
+          "heading": "Déroulé chronologique le 26 décembre 2016",
+          "page": 43,
+          "evidence": "expérience du conducteur aurait dû l'alerter sur la problématique de « bruit bizarre ». Mais cela n'a pas été le cas. L'aiguille 1310a perd son contrôle de bonne position sur l'itinéraire C1326 vers C1310. Ce qui déclenche une alarme dans le poste d'aig"
+        },
+        {
+          "surface": "aiguillage 1310a",
+          "char_start": 31761,
+          "char_end": 31777,
+          "heading": "Déroulé chronologique le 26 décembre 2016",
+          "page": 43,
+          "evidence": "Antibes devant le TGV. - 16:07 Poursuivant ses investigations, l'agent circulation constate une alarme indiquant que l'aiguillage 1310a est en position anormale, alors que, lors de la dernière manœuvre pour préparer le passage du TGV, l'agent circulation"
+        },
+        {
+          "surface": "aiguillage 1310a",
+          "char_start": 33935,
+          "char_end": 33951,
+          "heading": "Déroulé chronologique le 26 décembre 2016",
+          "page": 43,
+          "evidence": "s taches de circulation pour l'ensemble du poste, hormis pour la voie AN2 rendue inutilisable du fait du talonnage de l'aiguillage 1310a. En parallèle, toujours arrêté à Antibes, le conducteur du TER constate l'extinction du DMI ERTMS ; mais sans que cela"
+        },
+        {
+          "surface": "aiguillage 1310a",
+          "char_start": 34913,
+          "char_end": 34929,
+          "heading": "Déroulé chronologique le 26 décembre 2016",
+          "page": 44,
+          "evidence": "ucune victime n'est à déplorer. - aucun dégât n'est à signaler sur les matériels roulants. - quelques constituants de l'aiguillage 1310a sont constatés détériorés et feront l'objet de réparations dans les semaines suivantes. Le retard du TGV a permis d'évi"
+        },
+        {
+          "surface": "aiguille 1310a",
+          "char_start": 36965,
+          "char_end": 36979,
+          "heading": "5.6 Les actions de l'agent circulation",
+          "page": 49,
+          "evidence": "aire pour le premier train à faire passer, c'est-à-dire le TGV arrivant de la voie ANC vers la voie 2, positionnant l'aiguille 1310a pour cet itinéraire. En franchissant fermé le signal C1324, le TER a franchi l'aiguille dans une position incompatible"
+        },
+        {
+          "surface": "aiguillage 1310a",
+          "char_start": 37504,
+          "char_end": 37520,
+          "heading": "5.6 Les actions de l'agent circulation",
+          "page": 50,
+          "evidence": "Puis deux minutes après le premier évènement, l'agent circulation a détecté un dérangement sur l'aiguillage 1310a : cet aiguillage n'était plus dans une position conforme alors que, lors de la dernière manœuvre pour préparer le passa"
+        },
+        {
+          "surface": "aiguillage 1310a",
+          "char_start": 38551,
+          "char_end": 38567,
+          "heading": "5.6 Les actions de l'agent circulation",
+          "page": 50,
+          "evidence": "de circulation pour l'ensemble du poste, hormis pour la voie 2 rendue inutilisable du fait du talonnage de l'aiguillage 1310a. Bien que collaborateur de SNCF depuis une quinzaine d'années, il était nouveau dans un emploi d'agent circulation"
+        },
+        {
+          "surface": "aiguillage 1310a",
+          "char_start": 39281,
+          "char_end": 39297,
+          "heading": "6.1 Les causes de l'incident",
+          "page": 51,
+          "evidence": "t le BEA-TT à formuler la recommandation ci-après : ## 6.1 Les causes de l'incident La cause directe du talonnage de l'aiguillage 1310a survenu le 26 décembre 2016 à 16 h 04 dans la gare d'Antibes est le franchissement par le train TER n° 86036 du signa"
+        },
+        {
+          "surface": "aiguillage 1310a",
+          "char_start": 40614,
+          "char_end": 40630,
+          "heading": "6.1 Les causes de l'incident",
+          "page": 51,
+          "evidence": "e convergence avec le TGV circulant voie centrale. L'agent circulation n'est pas partie prenante dans le talonnage de l'aiguillage 1310a. Mais au regard de son diagnostic sur la situation, ses actions ont été inappropriées ; et son diagnostic s'est révélé"
+        }
+      ]
+    },
+    {
+      "name": "carré C1324",
+      "surfaces": [
+        "carré C1324",
+        "signal C1324",
+        "C1324",
+        "panneau C1324"
+      ],
+      "category": "signal",
+      "relation": "site",
+      "relation_detail": "passed signal at danger",
+      "confidence": 1.0,
+      "mentions": [
+        {
+          "surface": "carré C1324",
+          "char_start": 342,
+          "char_end": 353,
+          "heading": "Résumé",
+          "page": 11,
+          "evidence": "tionnée pour permettre le passage d'un TGV arrivant voie centrale. Le talonnage est la conséquence du franchissement du carré C1324 qui était fermé et qui n'a pas été observé par le conducteur. Mal renseigné par le conducteur, l'agent-circulation d'An"
+        },
+        {
+          "surface": "C1324",
+          "char_start": 348,
+          "char_end": 353,
+          "heading": "Résumé",
+          "page": 11,
+          "evidence": "e pour permettre le passage d'un TGV arrivant voie centrale. Le talonnage est la conséquence du franchissement du carré C1324 qui était fermé et qui n'a pas été observé par le conducteur. Mal renseigné par le conducteur, l'agent-circulation d'An"
+        },
+        {
+          "surface": "signal C1324",
+          "char_start": 9367,
+          "char_end": 9379,
+          "heading": "3.1.1 Les déclarations du conducteur du TER",
+          "page": 25,
+          "evidence": "son sac posé sur le plancher de la cabine et se désaltérer. Le conducteur ne regarde pas l'indication présentée par le signal C1324. Il est surpris et étonné d'avoir une répétition « signal fermé » qui se déclenche au franchissement du signal. Toutefo"
+        },
+        {
+          "surface": "C1324",
+          "char_start": 9374,
+          "char_end": 9379,
+          "heading": "3.1.1 Les déclarations du conducteur du TER",
+          "page": 25,
+          "evidence": "c posé sur le plancher de la cabine et se désaltérer. Le conducteur ne regarde pas l'indication présentée par le signal C1324. Il est surpris et étonné d'avoir une répétition « signal fermé » qui se déclenche au franchissement du signal. Toutefo"
+        },
+        {
+          "surface": "signal C1324",
+          "char_start": 11091,
+          "char_end": 11103,
+          "heading": "3.1.3 Les déclarations de l'agent circulation",
+          "page": 26,
+          "evidence": "rs la voie AN2 devant le TER. Pour ce faire, l'agent-circulation supprime le tracé permanent sur l'itinéraire depuis le signal C1324 vers le signal C1310 et commande l'itinéraire de la voie ANC vers la voie AN2, soit du signal C1326 vers le signal 1310"
+        },
+        {
+          "surface": "C1324",
+          "char_start": 11098,
+          "char_end": 11103,
+          "heading": "3.1.3 Les déclarations de l'agent circulation",
+          "page": 26,
+          "evidence": "oie AN2 devant le TER. Pour ce faire, l'agent-circulation supprime le tracé permanent sur l'itinéraire depuis le signal C1324 vers le signal C1310 et commande l'itinéraire de la voie ANC vers la voie AN2, soit du signal C1326 vers le signal 1310"
+        },
+        {
+          "surface": "signal C1324",
+          "char_start": 11488,
+          "char_end": 11500,
+          "heading": "3.1.3 Les déclarations de l'agent circulation",
+          "page": 26,
+          "evidence": "rrectement. Il prépare ensuite le passage du TER sur la voie AN2 derrière le TGV en enregistrant l'itinéraire depuis le signal C1324 vers le signal C1310. Vue n° 11 : les passages prévus À 16 h 04, une alarme retentit dans le poste. L'agent-circulation"
+        },
+        {
+          "surface": "C1324",
+          "char_start": 11495,
+          "char_end": 11500,
+          "heading": "3.1.3 Les déclarations de l'agent circulation",
+          "page": 26,
+          "evidence": "ent. Il prépare ensuite le passage du TER sur la voie AN2 derrière le TGV en enregistrant l'itinéraire depuis le signal C1324 vers le signal C1310. Vue n° 11 : les passages prévus À 16 h 04, une alarme retentit dans le poste. L'agent-circulation"
+        },
+        {
+          "surface": "C1324",
+          "char_start": 12564,
+          "char_end": 12569,
+          "heading": "3.1.3 Les déclarations de l'agent circulation",
+          "page": 27,
+          "evidence": "à l'entrée. Le TGV est, quant à lui, arrêté au C1326 qui s'est automatiquement refermé dès le C1324 franchi par le TER en association avec l'aiguille 1310a commandée à gauche. L'agent circulation conclut à un dysfonctio"
+        },
+        {
+          "surface": "signal C1324",
+          "char_start": 14248,
+          "char_end": 14260,
+          "heading": "3.2.1 L'examen des données de l'enregistreur de bord",
+          "page": 28,
+          "evidence": "la gare de Biot, le signal 207,5 V.AN2 présentait l'avertissement. Il annonçait un signal fermé au panneau suivant, le signal C1324. Cet avertissement, répété fermé, a été acquitté immédiatement par le conducteur. Cette action réflexe montre que le co"
+        },
+        {
+          "surface": "C1324",
+          "char_start": 14255,
+          "char_end": 14260,
+          "heading": "3.2.1 L'examen des données de l'enregistreur de bord",
+          "page": 28,
+          "evidence": "e de Biot, le signal 207,5 V.AN2 présentait l'avertissement. Il annonçait un signal fermé au panneau suivant, le signal C1324. Cet avertissement, répété fermé, a été acquitté immédiatement par le conducteur. Cette action réflexe montre que le co"
+        },
+        {
+          "surface": "signal C1324",
+          "char_start": 14584,
+          "char_end": 14596,
+          "heading": "3.2.1 L'examen des données de l'enregistreur de bord",
+          "page": 28,
+          "evidence": "alement qu'il observait la signalisation. Après l'arrêt à Biot, le train circule à la vitesse de 27 km/h. Puis le signal C1324 a été enregistré fermé lors de son franchissement. Le système ATESS ne donne pas l'indication exacte du signal. Il se l"
+        },
+        {
+          "surface": "C1324",
+          "char_start": 14591,
+          "char_end": 14596,
+          "heading": "3.2.1 L'examen des données de l'enregistreur de bord",
+          "page": 28,
+          "evidence": "qu'il observait la signalisation. Après l'arrêt à Biot, le train circule à la vitesse de 27 km/h. Puis le signal C1324 a été enregistré fermé lors de son franchissement. Le système ATESS ne donne pas l'indication exacte du signal. Il se l"
+        },
+        {
+          "surface": "signal C1324",
+          "char_start": 14772,
+          "char_end": 14784,
+          "heading": "3.2.1 L'examen des données de l'enregistreur de bord",
+          "page": 28,
+          "evidence": "ystème ATESS ne donne pas l'indication exacte du signal. Il se limite à noter la nature restrictive de sa position : le signal C1324 ne présentait pas un feu vert, mais un Avertissement, un Carré ou un signal d'espacement fermé. Concernant la répétitio"
+        },
+        {
+          "surface": "C1324",
+          "char_start": 14779,
+          "char_end": 14784,
+          "heading": "3.2.1 L'examen des données de l'enregistreur de bord",
+          "page": 28,
+          "evidence": "ATESS ne donne pas l'indication exacte du signal. Il se limite à noter la nature restrictive de sa position : le signal C1324 ne présentait pas un feu vert, mais un Avertissement, un Carré ou un signal d'espacement fermé. Concernant la répétitio"
+        },
+        {
+          "surface": "signal C1324",
+          "char_start": 15133,
+          "char_end": 15145,
+          "heading": "3.2.1 L'examen des données de l'enregistreur de bord",
+          "page": 28,
+          "evidence": "dents : il se tenait prêt à les acquitter. Or l'enregistrement ATESS montre un temps de deux secondes pour acquitter le signal C1324. Cela indique que le conducteur a été surpris par cette répétition fermée : il ne se tenait pas prêt à acquitter car il"
+        },
+        {
+          "surface": "C1324",
+          "char_start": 15140,
+          "char_end": 15145,
+          "heading": "3.2.1 L'examen des données de l'enregistreur de bord",
+          "page": 28,
+          "evidence": "il se tenait prêt à les acquitter. Or l'enregistrement ATESS montre un temps de deux secondes pour acquitter le signal C1324. Cela indique que le conducteur a été surpris par cette répétition fermée : il ne se tenait pas prêt à acquitter car il"
+        },
+        {
+          "surface": "C1324",
+          "char_start": 17798,
+          "char_end": 17803,
+          "heading": "3.2.4 Le service horaire",
+          "page": 31,
+          "evidence": "c 5 minutes de retard, puis circule avec 7 minutes de retard ; il n'a pas rattrapé le TER. Le TER aurait dû attendre au C1324 quelques minutes le passage du TGV. ## 3.3.2 Dérangements et anomalies Le KVB est une boucle de rattrapage"
+        },
+        {
+          "surface": "C1324",
+          "char_start": 25710,
+          "char_end": 25715,
+          "heading": "Déroulé chronologique le 26 décembre 2016",
+          "page": 41,
+          "evidence": "à Antibes d'abord le TGV qui arrive de Nice par la voie centrale : il supprime donc le tracé permanent sur l'itinéraire C1324 vers C1310. - 15:52 L'agent-circulation commande l'itinéraire C1326 vers C1310 pour le TGV ; il vérifie à l'aide de se"
+        },
+        {
+          "surface": "signal C1324",
+          "char_start": 26077,
+          "char_end": 26089,
+          "heading": "Déroulé chronologique le 26 décembre 2016",
+          "page": 41,
+          "evidence": "rrectement. Il prépare ensuite le passage du TER sur la voie AN2 derrière le TGV en enregistrant l'itinéraire depuis le signal C1324 vers le signal C1310. - 15:58 Le TER rencontre un avertissement sur le signal 207,5 V.AN2 avant l'arrêt à la gare de Bi"
+        },
+        {
+          "surface": "C1324",
+          "char_start": 26084,
+          "char_end": 26089,
+          "heading": "Déroulé chronologique le 26 décembre 2016",
+          "page": 41,
+          "evidence": "ent. Il prépare ensuite le passage du TER sur la voie AN2 derrière le TGV en enregistrant l'itinéraire depuis le signal C1324 vers le signal C1310. - 15:58 Le TER rencontre un avertissement sur le signal 207,5 V.AN2 avant l'arrêt à la gare de Bi"
+        },
+        {
+          "surface": "C1324",
+          "char_start": 27021,
+          "char_end": 27026,
+          "heading": "Déroulé chronologique le 26 décembre 2016",
+          "page": 42,
+          "evidence": "ndu. La vitesse reste constante. L'enregistreur ATESS ne détecte aucune action du conducteur jusqu'au franchissement du C1324 voie AN2. Après la gare de Biot, la voie s'inscrit en courbe à gauche. Bien que le soleil soit toujours rasant, il ne"
+        },
+        {
+          "surface": "signal C1324",
+          "char_start": 27302,
+          "char_end": 27314,
+          "heading": "Déroulé chronologique le 26 décembre 2016",
+          "page": 42,
+          "evidence": "ais de la droite. La perception des indications portées par le signal est visible à 300 m. À une vitesse de 27 km/h, le signal C1324 est visible pendant 40 secondes environ. Le conducteur profite de cette faible vitesse sur une ligne droite pour pren"
+        },
+        {
+          "surface": "C1324",
+          "char_start": 27309,
+          "char_end": 27314,
+          "heading": "Déroulé chronologique le 26 décembre 2016",
+          "page": 42,
+          "evidence": "la droite. La perception des indications portées par le signal est visible à 300 m. À une vitesse de 27 km/h, le signal C1324 est visible pendant 40 secondes environ. Le conducteur profite de cette faible vitesse sur une ligne droite pour pren"
+        },
+        {
+          "surface": "C1324",
+          "char_start": 27693,
+          "char_end": 27698,
+          "heading": "Déroulé chronologique le 26 décembre 2016",
+          "page": 42,
+          "evidence": "te pas la VISA lui commandant une recherche active du signal annoncé. - 16:03:40 Le conducteur du TER franchit fermé le C1324 sans observation du signal. Il est surpris par le déclenchement d'une répétition « signal fermé » qui nécessite un acqu"
+        },
+        {
+          "surface": "C1324",
+          "char_start": 28143,
+          "char_end": 28148,
+          "heading": "Déroulé chronologique le 26 décembre 2016",
+          "page": 42,
+          "evidence": "ctué dans la même seconde, montrant qu'il s'y était préparé et donc regardait le signal contrairement à la situation du C1324. À cet instant, il aurait dû mettre en place les actions prévues en cas de perception d'une répétition inattendue, dont"
+        },
+        {
+          "surface": "carré C1324",
+          "char_start": 28687,
+          "char_end": 28698,
+          "heading": "Déroulé chronologique le 26 décembre 2016",
+          "page": 42,
+          "evidence": "dérangement depuis le départ du train de Ventimiglia. Après le franchissement, un détonateur appuyant la fermeture du carré C1324 a explosé. L'explosion du détonateur est cependant difficilement perceptible depuis la cabine de conduite insonorisée."
+        },
+        {
+          "surface": "C1324",
+          "char_start": 28693,
+          "char_end": 28698,
+          "heading": "Déroulé chronologique le 26 décembre 2016",
+          "page": 42,
+          "evidence": "gement depuis le départ du train de Ventimiglia. Après le franchissement, un détonateur appuyant la fermeture du carré C1324 a explosé. L'explosion du détonateur est cependant difficilement perceptible depuis la cabine de conduite insonorisée."
+        },
+        {
+          "surface": "C1324",
+          "char_start": 29453,
+          "char_end": 29458,
+          "heading": "Déroulé chronologique le 26 décembre 2016",
+          "page": 42,
+          "evidence": "erment automatiquement et immédiatement, le premier à l'avertissement et le second au carré. - 16:03:46 60 m en aval du C1324, le conducteur du TER effectue cependant un freinage pour descendre à la vitesse de 13 km/h mais sans a"
+        },
+        {
+          "surface": "C1324",
+          "char_start": 29986,
+          "char_end": 29991,
+          "heading": "Déroulé chronologique le 26 décembre 2016",
+          "page": 42,
+          "evidence": "ite montre que le conducteur est en recherche d'une circulation devant lui. - 16:04:21 232 m après le franchissement du C1324, le TER talonne l'aiguille 1310a positionnée pour le passage du TGV. Le conducteur n'interprète pas le bruit anormal qu"
+        },
+        {
+          "surface": "panneau C1324",
+          "char_start": 32776,
+          "char_end": 32791,
+          "heading": "Déroulé chronologique le 26 décembre 2016",
+          "page": 43,
+          "evidence": "t à l'entrée en gare. En forte hypothèse comme nous l'avons vu, le conducteur ne connaît pas le signal présenté sur le panneau C1324 : carré ou avertissement. À aucun moment, l'agent circulation n'envisage que le conducteur soit dans l'"
+        },
+        {
+          "surface": "C1324",
+          "char_start": 32786,
+          "char_end": 32791,
+          "heading": "Déroulé chronologique le 26 décembre 2016",
+          "page": 43,
+          "evidence": "ée en gare. En forte hypothèse comme nous l'avons vu, le conducteur ne connaît pas le signal présenté sur le panneau C1324 : carré ou avertissement. À aucun moment, l'agent circulation n'envisage que le conducteur soit dans l'"
+        },
+        {
+          "surface": "signal C1324",
+          "char_start": 33284,
+          "char_end": 33296,
+          "heading": "Déroulé chronologique le 26 décembre 2016",
+          "page": 43,
+          "evidence": "C1326 vers la voie AN2 lors de la commande de l'itinéraire ; d'autre part le conducteur lui indique maintenant que le signal C1324 n'était pas à l'indication « carré » mais à l'avertissement vers la même partie de voie ; or, l"
+        },
+        {
+          "surface": "C1324",
+          "char_start": 33291,
+          "char_end": 33296,
+          "heading": "Déroulé chronologique le 26 décembre 2016",
+          "page": 43,
+          "evidence": "ers la voie AN2 lors de la commande de l'itinéraire ; d'autre part le conducteur lui indique maintenant que le signal C1324 n'était pas à l'indication « carré » mais à l'avertissement vers la même partie de voie ; or, l"
+        },
+        {
+          "surface": "C1324",
+          "char_start": 34325,
+          "char_end": 34330,
+          "heading": "Déroulé chronologique le 26 décembre 2016",
+          "page": 44,
+          "evidence": "male de signalisation lui commandant l'arrêt, le TGV s'arrête devant le signal C1326, fermé depuis le franchissement du C1324 par le TER. - 16:11 Le TER quitte Antibes vers Cannes ; le conducteur du TER va continuer d'utiliser la VI pour respect"
+        },
+        {
+          "surface": "signal C1324",
+          "char_start": 37026,
+          "char_end": 37038,
+          "heading": "5.6 Les actions de l'agent circulation",
+          "page": 49,
+          "evidence": "GV arrivant de la voie ANC vers la voie 2, positionnant l'aiguille 1310a pour cet itinéraire. En franchissant fermé le signal C1324, le TER a franchi l'aiguille dans une position incompatible avec sa route. L'agent circulation a alors entendu une alar"
+        },
+        {
+          "surface": "C1324",
+          "char_start": 37033,
+          "char_end": 37038,
+          "heading": "5.6 Les actions de l'agent circulation",
+          "page": 49,
+          "evidence": "ivant de la voie ANC vers la voie 2, positionnant l'aiguille 1310a pour cet itinéraire. En franchissant fermé le signal C1324, le TER a franchi l'aiguille dans une position incompatible avec sa route. L'agent circulation a alors entendu une alar"
+        },
+        {
+          "surface": "signal C1324",
+          "char_start": 37931,
+          "char_end": 37943,
+          "heading": "5.6 Les actions de l'agent circulation",
+          "page": 50,
+          "evidence": "t de la signalisation rencontrée à l'entrée d'Antibes ; ce dernier lui répond qu'il a rencontré un avertissement sur le signal C1324 et que tout est normal. À partir de ces éléments, l'agent circulation ne met pas en doute la véracité des dires du cond"
+        },
+        {
+          "surface": "C1324",
+          "char_start": 37938,
+          "char_end": 37943,
+          "heading": "5.6 Les actions de l'agent circulation",
+          "page": 50,
+          "evidence": "signalisation rencontrée à l'entrée d'Antibes ; ce dernier lui répond qu'il a rencontré un avertissement sur le signal C1324 et que tout est normal. À partir de ces éléments, l'agent circulation ne met pas en doute la véracité des dires du cond"
+        },
+        {
+          "surface": "panneau C1324",
+          "char_start": 39441,
+          "char_end": 39454,
+          "heading": "6.1 Les causes de l'incident",
+          "page": 51,
+          "evidence": "e 2016 à 16 h 04 dans la gare d'Antibes est le franchissement par le train TER n° 86036 du signal carré présenté sur le panneau C1324. Le franchissement du signal carré est la conséquence du manque d'attention du conducteur du TER"
+        },
+        {
+          "surface": "C1324",
+          "char_start": 39449,
+          "char_end": 39454,
+          "heading": "6.1 Les causes de l'incident",
+          "page": 51,
+          "evidence": "16 h 04 dans la gare d'Antibes est le franchissement par le train TER n° 86036 du signal carré présenté sur le panneau C1324. Le franchissement du signal carré est la conséquence du manque d'attention du conducteur du TER"
+        }
+      ]
+    },
+    {
+      "name": "signal C1310",
+      "surfaces": [
+        "signal C1310",
+        "C1310",
+        "1310"
+      ],
+      "category": "signal",
+      "relation": "site",
+      "relation_detail": "signal passed after switch",
+      "confidence": 1.0,
+      "mentions": [
+        {
+          "surface": "signal C1310",
+          "char_start": 11112,
+          "char_end": 11124,
+          "heading": "3.1.3 Les déclarations de l'agent circulation",
+          "page": 26,
+          "evidence": "le TER. Pour ce faire, l'agent-circulation supprime le tracé permanent sur l'itinéraire depuis le signal C1324 vers le signal C1310 et commande l'itinéraire de la voie ANC vers la voie AN2, soit du signal C1326 vers le signal 1310 pour le TGV : il vér"
+        },
+        {
+          "surface": "C1310",
+          "char_start": 11119,
+          "char_end": 11124,
+          "heading": "3.1.3 Les déclarations de l'agent circulation",
+          "page": 26,
+          "evidence": ". Pour ce faire, l'agent-circulation supprime le tracé permanent sur l'itinéraire depuis le signal C1324 vers le signal C1310 et commande l'itinéraire de la voie ANC vers la voie AN2, soit du signal C1326 vers le signal 1310 pour le TGV : il vér"
+        },
+        {
+          "surface": "1310",
+          "char_start": 11219,
+          "char_end": 11223,
+          "heading": "3.1.3 Les déclarations de l'agent circulation",
+          "page": 26,
+          "evidence": "1324 vers le signal C1310 et commande l'itinéraire de la voie ANC vers la voie AN2, soit du signal C1326 vers le signal 1310 pour le TGV : il vérifie l'ouverture du signal de protection, ce qui lui permet d'avoir l'assurance que tous les aiguil"
+        },
+        {
+          "surface": "signal C1310",
+          "char_start": 11509,
+          "char_end": 11521,
+          "heading": "3.1.3 Les déclarations de l'agent circulation",
+          "page": 26,
+          "evidence": "e ensuite le passage du TER sur la voie AN2 derrière le TGV en enregistrant l'itinéraire depuis le signal C1324 vers le signal C1310. Vue n° 11 : les passages prévus À 16 h 04, une alarme retentit dans le poste. L'agent-circulation fait des recherches"
+        },
+        {
+          "surface": "C1310",
+          "char_start": 11516,
+          "char_end": 11521,
+          "heading": "3.1.3 Les déclarations de l'agent circulation",
+          "page": 26,
+          "evidence": "te le passage du TER sur la voie AN2 derrière le TGV en enregistrant l'itinéraire depuis le signal C1324 vers le signal C1310. Vue n° 11 : les passages prévus À 16 h 04, une alarme retentit dans le poste. L'agent-circulation fait des recherches"
+        },
+        {
+          "surface": "C1310",
+          "char_start": 12013,
+          "char_end": 12018,
+          "heading": "3.1.3 Les déclarations de l'agent circulation",
+          "page": 26,
+          "evidence": "e de position des aiguillages. Poursuivant ses recherches, il constate que l'aiguille 1310a de l'itinéraire C1326 vers C1310 n'est plus en bonne position. 6 Tracé Permanent : ce mode de commande des itinéraires permet aux trains de circuler san"
+        },
+        {
+          "surface": "C1310",
+          "char_start": 15573,
+          "char_end": 15578,
+          "heading": "3.2.1 L'examen des données de l'enregistreur de bord",
+          "page": 28,
+          "evidence": "itesse chute de moitié à environ 15 km/h, mais le train poursuit sa route. Lors du franchissement du signal suivant, le C1310 qui était ouvert et donc répété comme tel, le TER reprend de la vitesse franchement, remontant à 45 km/h et il s'arrête"
+        },
+        {
+          "surface": "C1310",
+          "char_start": 25721,
+          "char_end": 25726,
+          "heading": "Déroulé chronologique le 26 décembre 2016",
+          "page": 41,
+          "evidence": "'abord le TGV qui arrive de Nice par la voie centrale : il supprime donc le tracé permanent sur l'itinéraire C1324 vers C1310. - 15:52 L'agent-circulation commande l'itinéraire C1326 vers C1310 pour le TGV ; il vérifie à l'aide de ses contrôles"
+        },
+        {
+          "surface": "C1310",
+          "char_start": 25790,
+          "char_end": 25795,
+          "heading": "Déroulé chronologique le 26 décembre 2016",
+          "page": 41,
+          "evidence": "onc le tracé permanent sur l'itinéraire C1324 vers C1310. - 15:52 L'agent-circulation commande l'itinéraire C1326 vers C1310 pour le TGV ; il vérifie à l'aide de ses contrôles l'ouverture du signal de protection, ce qui lui donne l'assurance qu"
+        },
+        {
+          "surface": "signal C1310",
+          "char_start": 26098,
+          "char_end": 26110,
+          "heading": "Déroulé chronologique le 26 décembre 2016",
+          "page": 41,
+          "evidence": "e ensuite le passage du TER sur la voie AN2 derrière le TGV en enregistrant l'itinéraire depuis le signal C1324 vers le signal C1310. - 15:58 Le TER rencontre un avertissement sur le signal 207,5 V.AN2 avant l'arrêt à la gare de Biot ; ce signal annonc"
+        },
+        {
+          "surface": "C1310",
+          "char_start": 26105,
+          "char_end": 26110,
+          "heading": "Déroulé chronologique le 26 décembre 2016",
+          "page": 41,
+          "evidence": "te le passage du TER sur la voie AN2 derrière le TGV en enregistrant l'itinéraire depuis le signal C1324 vers le signal C1310. - 15:58 Le TER rencontre un avertissement sur le signal 207,5 V.AN2 avant l'arrêt à la gare de Biot ; ce signal annonc"
+        },
+        {
+          "surface": "C1310",
+          "char_start": 29153,
+          "char_end": 29158,
+          "heading": "Déroulé chronologique le 26 décembre 2016",
+          "page": 42,
+          "evidence": "expliquer en partie son manque de réaction. Le TER occupe alors la zone 1330 qui fait partie de l'itinéraire C1326 vers C1310 établi pour le TGV. Les enclenchements de sécurité du poste d'aiguillage fonctionnant normalement,"
+        },
+        {
+          "surface": "C1310",
+          "char_start": 30504,
+          "char_end": 30509,
+          "heading": "Déroulé chronologique le 26 décembre 2016",
+          "page": 43,
+          "evidence": "zarre ». Mais cela n'a pas été le cas. L'aiguille 1310a perd son contrôle de bonne position sur l'itinéraire C1326 vers C1310. Ce qui déclenche une alarme dans le poste d'aiguillage. L'agent-circulation fait des recherches sur l'origine de l'al"
+        },
+        {
+          "surface": "signal C1310",
+          "char_start": 32002,
+          "char_end": 32014,
+          "heading": "Déroulé chronologique le 26 décembre 2016",
+          "page": 43,
+          "evidence": "nt circulation avait bien vérifié l'aboutissement de la commande et la bonne position. En parallèle, le TER franchit le signal C1310 présentant « voie libre », signal à partir duquel il reprend de la vitesse franchement, remontant à 45 km/h et il s'arr"
+        },
+        {
+          "surface": "C1310",
+          "char_start": 32009,
+          "char_end": 32014,
+          "heading": "Déroulé chronologique le 26 décembre 2016",
+          "page": 43,
+          "evidence": "ulation avait bien vérifié l'aboutissement de la commande et la bonne position. En parallèle, le TER franchit le signal C1310 présentant « voie libre », signal à partir duquel il reprend de la vitesse franchement, remontant à 45 km/h et il s'arr"
+        }
+      ]
+    },
+    {
+      "name": "signal C1326",
+      "surfaces": [
+        "signal C1326",
+        "C1326"
+      ],
+      "category": "signal",
+      "relation": "site",
+      "relation_detail": "signal where TGV stopped",
+      "confidence": 1.0,
+      "mentions": [
+        {
+          "surface": "signal C1326",
+          "char_start": 11191,
+          "char_end": 11203,
+          "heading": "3.1.3 Les déclarations de l'agent circulation",
+          "page": 26,
+          "evidence": "tinéraire depuis le signal C1324 vers le signal C1310 et commande l'itinéraire de la voie ANC vers la voie AN2, soit du signal C1326 vers le signal 1310 pour le TGV : il vérifie l'ouverture du signal de protection, ce qui lui permet d'avoir l'assurance"
+        },
+        {
+          "surface": "C1326",
+          "char_start": 11198,
+          "char_end": 11203,
+          "heading": "3.1.3 Les déclarations de l'agent circulation",
+          "page": 26,
+          "evidence": "re depuis le signal C1324 vers le signal C1310 et commande l'itinéraire de la voie ANC vers la voie AN2, soit du signal C1326 vers le signal 1310 pour le TGV : il vérifie l'ouverture du signal de protection, ce qui lui permet d'avoir l'assurance"
+        },
+        {
+          "surface": "C1326",
+          "char_start": 12002,
+          "char_end": 12007,
+          "heading": "3.1.3 Les déclarations de l'agent circulation",
+          "page": 26,
+          "evidence": "e d'anomalie de position des aiguillages. Poursuivant ses recherches, il constate que l'aiguille 1310a de l'itinéraire C1326 vers C1310 n'est plus en bonne position. 6 Tracé Permanent : ce mode de commande des itinéraires permet aux trains de c"
+        },
+        {
+          "surface": "C1326",
+          "char_start": 12513,
+          "char_end": 12518,
+          "heading": "3.1.3 Les déclarations de l'agent circulation",
+          "page": 27,
+          "evidence": "N2 en gare d'Antibes, et avoir eu un avertissement à l'entrée. Le TGV est, quant à lui, arrêté au C1326 qui s'est automatiquement refermé dès le C1324 franchi par le TER en association avec l'aiguille 1310a commandée à"
+        },
+        {
+          "surface": "C1326",
+          "char_start": 25779,
+          "char_end": 25784,
+          "heading": "Déroulé chronologique le 26 décembre 2016",
+          "page": 41,
+          "evidence": "supprime donc le tracé permanent sur l'itinéraire C1324 vers C1310. - 15:52 L'agent-circulation commande l'itinéraire C1326 vers C1310 pour le TGV ; il vérifie à l'aide de ses contrôles l'ouverture du signal de protection, ce qui lui donne l'a"
+        },
+        {
+          "surface": "C1326",
+          "char_start": 29142,
+          "char_end": 29147,
+          "heading": "Déroulé chronologique le 26 décembre 2016",
+          "page": 42,
+          "evidence": "trouve et expliquer en partie son manque de réaction. Le TER occupe alors la zone 1330 qui fait partie de l'itinéraire C1326 vers C1310 établi pour le TGV. Les enclenchements de sécurité du poste d'aiguillage fonctionnant no"
+        },
+        {
+          "surface": "C1326",
+          "char_start": 29306,
+          "char_end": 29311,
+          "heading": "Déroulé chronologique le 26 décembre 2016",
+          "page": 42,
+          "evidence": "es enclenchements de sécurité du poste d'aiguillage fonctionnant normalement, les signaux S207,5 V.ANC et C1326 au-devant du TGV se ferment automatiquement et immédiatement, le premier à l'avertissement et le second au carré. - 16:"
+        },
+        {
+          "surface": "C1326",
+          "char_start": 30493,
+          "char_end": 30498,
+          "heading": "Déroulé chronologique le 26 décembre 2016",
+          "page": 43,
+          "evidence": "« bruit bizarre ». Mais cela n'a pas été le cas. L'aiguille 1310a perd son contrôle de bonne position sur l'itinéraire C1326 vers C1310. Ce qui déclenche une alarme dans le poste d'aiguillage. L'agent-circulation fait des recherches sur l'orig"
+        },
+        {
+          "surface": "C1326",
+          "char_start": 31121,
+          "char_end": 31126,
+          "heading": "Déroulé chronologique le 26 décembre 2016",
+          "page": 43,
+          "evidence": "t provoquées par l'arrivée inappropriée du TER en lieu et place du TGV. - 16:04:22 Le TGV attaque la zone d'approche du C1326. Le TGV est alors à une distance de 2 800 m environ du C1326, et à une distance de 1 400 m environ de l'avertissement a"
+        },
+        {
+          "surface": "C1326",
+          "char_start": 31182,
+          "char_end": 31187,
+          "heading": "Déroulé chronologique le 26 décembre 2016",
+          "page": 43,
+          "evidence": "ce du TGV. - 16:04:22 Le TGV attaque la zone d'approche du C1326. Le TGV est alors à une distance de 2 800 m environ du C1326, et à une distance de 1 400 m environ de l'avertissement annonçant le carré refermé depuis 40 secondes. Le conducteur d"
+        },
+        {
+          "surface": "signal C1326",
+          "char_start": 33157,
+          "char_end": 33169,
+          "heading": "Déroulé chronologique le 26 décembre 2016",
+          "page": 43,
+          "evidence": "e qu'un dérangement contraire à la sécurité affecte le poste d'aiguillage : d'une part, il avait vérifié l'ouverture du signal C1326 vers la voie AN2 lors de la commande de l'itinéraire ; d'autre part le conducteur lui indique maintenant que le signa"
+        },
+        {
+          "surface": "C1326",
+          "char_start": 33164,
+          "char_end": 33169,
+          "heading": "Déroulé chronologique le 26 décembre 2016",
+          "page": 43,
+          "evidence": "dérangement contraire à la sécurité affecte le poste d'aiguillage : d'une part, il avait vérifié l'ouverture du signal C1326 vers la voie AN2 lors de la commande de l'itinéraire ; d'autre part le conducteur lui indique maintenant que le signa"
+        },
+        {
+          "surface": "signal C1326",
+          "char_start": 34277,
+          "char_end": 34289,
+          "heading": "Déroulé chronologique le 26 décembre 2016",
+          "page": 44,
+          "evidence": "lle circonstance. - 16:09 Après une séquence normale de signalisation lui commandant l'arrêt, le TGV s'arrête devant le signal C1326, fermé depuis le franchissement du C1324 par le TER. - 16:11 Le TER quitte Antibes vers Cannes ; le conducteur du TER v"
+        },
+        {
+          "surface": "C1326",
+          "char_start": 34284,
+          "char_end": 34289,
+          "heading": "Déroulé chronologique le 26 décembre 2016",
+          "page": 44,
+          "evidence": "constance. - 16:09 Après une séquence normale de signalisation lui commandant l'arrêt, le TGV s'arrête devant le signal C1326, fermé depuis le franchissement du C1324 par le TER. - 16:11 Le TER quitte Antibes vers Cannes ; le conducteur du TER v"
+        }
+      ]
+    },
+    {
+      "name": "signal 207,5 V.AN2",
+      "surfaces": [
+        "signal 207,5 V.AN2"
+      ],
+      "category": "signal",
+      "relation": "route_point",
+      "relation_detail": "advance warning signal passed by TER",
+      "confidence": 1.0,
+      "mentions": [
+        {
+          "surface": "signal 207,5 V.AN2",
+          "char_start": 14149,
+          "char_end": 14167,
+          "heading": "3.2.1 L'examen des données de l'enregistreur de bord",
+          "page": 28,
+          "evidence": "de la rame Z55685. Les vitesses sont conformes aux limites en vigueur le jour de l'incident. Avant la gare de Biot, le signal 207,5 V.AN2 présentait l'avertissement. Il annonçait un signal fermé au panneau suivant, le signal C1324. Cet avertissement, répété"
+        },
+        {
+          "surface": "signal 207,5 V.AN2",
+          "char_start": 26161,
+          "char_end": 26179,
+          "heading": "Déroulé chronologique le 26 décembre 2016",
+          "page": 41,
+          "evidence": "enregistrant l'itinéraire depuis le signal C1324 vers le signal C1310. - 15:58 Le TER rencontre un avertissement sur le signal 207,5 V.AN2 avant l'arrêt à la gare de Biot ; ce signal annonce au conducteur que le prochain signal commandera l'arrêt. Le soleil"
+        }
+      ]
+    },
+    {
+      "name": "signal S207,5 V.ANC",
+      "surfaces": [
+        "signal S207,5 V.ANC",
+        "S207,5 V.ANC"
+      ],
+      "category": "signal",
+      "relation": "site",
+      "relation_detail": "advance signal closed before TGV",
+      "confidence": 1.0,
+      "mentions": [
+        {
+          "surface": "S207,5 V.ANC",
+          "char_start": 29290,
+          "char_end": 29302,
+          "heading": "Déroulé chronologique le 26 décembre 2016",
+          "page": 42,
+          "evidence": "le TGV. Les enclenchements de sécurité du poste d'aiguillage fonctionnant normalement, les signaux S207,5 V.ANC et C1326 au-devant du TGV se ferment automatiquement et immédiatement, le premier à l'avertissement et le second au car"
+        },
+        {
+          "surface": "signal S207,5 V.ANC",
+          "char_start": 31328,
+          "char_end": 31347,
+          "heading": "Déroulé chronologique le 26 décembre 2016",
+          "page": 43,
+          "evidence": "e 1 400 m environ de l'avertissement annonçant le carré refermé depuis 40 secondes. Le conducteur du TGV ne voit pas le signal S207,5 V.ANC présenter l'indication « Voie libre », ni son passage de voie libre à l'avertissement : le conducteur du TGV va avoir u"
+        },
+        {
+          "surface": "S207,5 V.ANC",
+          "char_start": 31335,
+          "char_end": 31347,
+          "heading": "Déroulé chronologique le 26 décembre 2016",
+          "page": 43,
+          "evidence": "m environ de l'avertissement annonçant le carré refermé depuis 40 secondes. Le conducteur du TGV ne voit pas le signal S207,5 V.ANC présenter l'indication « Voie libre », ni son passage de voie libre à l'avertissement : le conducteur du TGV va avoir u"
+        }
+      ]
+    },
+    {
+      "name": "207,5",
+      "surfaces": [
+        "207,5"
+      ],
+      "category": "kilometre post",
+      "relation": "route_point",
+      "relation_detail": "kilometre position of advance signals",
+      "confidence": 0.95,
+      "mentions": [
+        {
+          "surface": "207,5",
+          "char_start": 14156,
+          "char_end": 14161,
+          "heading": "3.2.1 L'examen des données de l'enregistreur de bord",
+          "page": 28,
+          "evidence": "rame Z55685. Les vitesses sont conformes aux limites en vigueur le jour de l'incident. Avant la gare de Biot, le signal 207,5 V.AN2 présentait l'avertissement. Il annonçait un signal fermé au panneau suivant, le signal C1324. Cet avertissement,"
+        },
+        {
+          "surface": "207,5",
+          "char_start": 26168,
+          "char_end": 26173,
+          "heading": "Déroulé chronologique le 26 décembre 2016",
+          "page": 41,
+          "evidence": "trant l'itinéraire depuis le signal C1324 vers le signal C1310. - 15:58 Le TER rencontre un avertissement sur le signal 207,5 V.AN2 avant l'arrêt à la gare de Biot ; ce signal annonce au conducteur que le prochain signal commandera l'arrêt. Le s"
+        }
+      ]
+    }
+  ]
+}

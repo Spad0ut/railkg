@@ -1,0 +1,31 @@
+# Versions are pinned via the lockfile.
+
+[tool.poetry]
+name = "railkg"
+version = "0.1.0"
+description = "Linking railway accident reports with the RINF infrastructure KG"
+authors = ["Yevhen Bilan"]
+packages = [{ include = "modules" }]
+
+[tool.poetry.dependencies]
+python = "^3.11"
+pyyaml = "*"                    # config.yaml
+pydantic = "*"                  # AccidentExtraction schema
+docling = "*"                   # PDF text extractor
+google-genai = "*"              # LLM extraction
+morph-kgc = "*"                 # RML materialization of the ERAIL backbone
+rapidfuzz = "*"                 # linking name scores
+pandas = "*"                    # tabular io
+pyarrow = "*"                   # parquet engine for pandas
+python-dotenv = "*"             # GEMINI_API_KEY from .env
+requests = "*"                  # HTTP to GraphDB and the ERA reports folder
+lingua-language-detector = "*"  # language ID on extracted text
+sentence-transformers = "*"     # semantic ranking of evidence sections
+bm25s = "*"                     # lexical ranking of evidence sections
+docling-core = "*"              # DoclingDocument and HybridChunker
+rdflib = "*"                    # entity graph materialization
+pyshacl = "<0.40"               # SHACL validation before upload; 0.40+ needs rdflib 7.3, morph-kgc pins <7.3
+
+[build-system]
+requires = ["poetry-core"]
+build-backend = "poetry.core.masonry.api"

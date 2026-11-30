@@ -1,0 +1,902 @@
+{
+  "doc_id": "DE-5284",
+  "model_version": "gemini-3.7-flash",
+  "entities": [
+    {
+      "name": "Meppen",
+      "surfaces": [
+        "Meppen",
+        "Bahnhof Meppen",
+        "Bf Meppen",
+        "Bf. Meppen"
+      ],
+      "category": "station",
+      "relation": "site",
+      "relation_detail": "accident station",
+      "confidence": 1.0,
+      "mentions": [
+        {
+          "surface": "Meppen",
+          "char_start": 139,
+          "char_end": 145,
+          "heading": "Gefährliches Ereignis im Eisenbahnbetrieb",
+          "page": 1,
+          "evidence": "ignis im Eisenbahnbetrieb Ereignisart:, 1 = Personenunfall. Datum:, 1 = 13.03.2017. Zeit:, 1 = 09:51 Uhr. Bahnhof:, 1 = Meppen. Gleis:, 1 = 1. Kilometer:, 1 = 259,100 ## Abkürzungsverzeichnis AEG, 1 = Allgemeines Eisenbahngesetz. BEU, 1 = Bunde"
+        },
+        {
+          "surface": "Bahnhof Meppen",
+          "char_start": 1334,
+          "char_end": 1348,
+          "heading": "1.1 Kurzbeschreibung des Ereignisses",
+          "page": 6,
+          "evidence": "gen 09:51 Uhr ereignete sich während der Fahrt des DPN 90275 auf dem Laufweg von Emden Hbf nach Münster (Westf.) Hbf im Bahnhof Meppen der Strecke 2931 (Hamm Pbf - Münster Hbf - Rheine - Emden Rbf) ein Personenunfall am bewegten Eisenbahnfahrzeug. Ein Mi"
+        },
+        {
+          "surface": "Meppen",
+          "char_start": 1342,
+          "char_end": 1348,
+          "heading": "1.1 Kurzbeschreibung des Ereignisses",
+          "page": 6,
+          "evidence": "1 Uhr ereignete sich während der Fahrt des DPN 90275 auf dem Laufweg von Emden Hbf nach Münster (Westf.) Hbf im Bahnhof Meppen der Strecke 2931 (Hamm Pbf - Münster Hbf - Rheine - Emden Rbf) ein Personenunfall am bewegten Eisenbahnfahrzeug. Ein Mi"
+        },
+        {
+          "surface": "Bf Meppen",
+          "char_start": 5229,
+          "char_end": 5238,
+          "heading": "3.1 Hergang",
+          "page": 10,
+          "evidence": "ernehmens (EVU) WestfalenBahn GmbH auf dem Laufweg von Emden Hbf Münster (Westf) Hbf bei der Ausfahrt aus dem Bf Meppen durch Gleis 1 in der Weiche 1, etwa in Streckenkilometer 259,1, eine Person. Zwei weitere Mitarbeiter konnten sich durc"
+        },
+        {
+          "surface": "Meppen",
+          "char_start": 5232,
+          "char_end": 5238,
+          "heading": "3.1 Hergang",
+          "page": 10,
+          "evidence": "ehmens (EVU) WestfalenBahn GmbH auf dem Laufweg von Emden Hbf Münster (Westf) Hbf bei der Ausfahrt aus dem Bf Meppen durch Gleis 1 in der Weiche 1, etwa in Streckenkilometer 259,1, eine Person. Zwei weitere Mitarbeiter konnten sich durc"
+        },
+        {
+          "surface": "Bahnhof Meppen",
+          "char_start": 5788,
+          "char_end": 5802,
+          "heading": "3.1 Hergang",
+          "page": 10,
+          "evidence": "n 08:45 Uhr beim Fahrdienstleiter (Fdl) und informierte diesen über die geplanten Instandhaltungsarbeiten an Weichen im Bahnhof Meppen. Diese Information wurde unter der laufenden Nummer 209 in das Arbeits- und Störungsbuch des Fdl Meppen, durch eine"
+        },
+        {
+          "surface": "Meppen",
+          "char_start": 5796,
+          "char_end": 5802,
+          "heading": "3.1 Hergang",
+          "page": 10,
+          "evidence": "Uhr beim Fahrdienstleiter (Fdl) und informierte diesen über die geplanten Instandhaltungsarbeiten an Weichen im Bahnhof Meppen. Diese Information wurde unter der laufenden Nummer 209 in das Arbeits- und Störungsbuch des Fdl Meppen, durch eine"
+        },
+        {
+          "surface": "Meppen",
+          "char_start": 5902,
+          "char_end": 5908,
+          "heading": "3.1 Hergang",
+          "page": 10,
+          "evidence": "en im Bahnhof Meppen. Diese Information wurde unter der laufenden Nummer 209 in das Arbeits- und Störungsbuch des Fdl Meppen, durch einen Mitarbeiter des Prins-Trupps, eingetragen. Als betriebliche Maßnahme wurde die Sperrung der jeweil"
+        },
+        {
+          "surface": "Meppen",
+          "char_start": 6743,
+          "char_end": 6749,
+          "heading": "3.1 Hergang",
+          "page": 10,
+          "evidence": "tung Emden. Die Ausfahrt des Zuges ab der benachbarten Betriebsstelle Haren erfolgte pünktlich gegen 09:44 Uhr. Der Fdl Meppen stellte daraufhin das Einfahrsignal (Esig) F für diesen Zug auf Fahrt. Das Ausfahrsignal (Asig) P1 (schützendes S"
+        },
+        {
+          "surface": "Meppen",
+          "char_start": 6914,
+          "char_end": 6920,
+          "heading": "3.1 Hergang",
+          "page": 10,
+          "evidence": "für diesen Zug auf Fahrt. Das Ausfahrsignal (Asig) P1 (schützendes Signal für die Weiche 1) wurde vom Fdl Meppen, gemäß des EIU internen EDV-Systems LeiDisN, um 09:45:40 Uhr in die Fahrtstellung gebracht. Gegen 09:49 Uhr fuhr der Zu"
+        },
+        {
+          "surface": "Bf. Meppen",
+          "char_start": 7059,
+          "char_end": 7069,
+          "heading": "3.1 Hergang",
+          "page": 11,
+          "evidence": "ernen EDV-Systems LeiDisN, um 09:45:40 Uhr in die Fahrtstellung gebracht. Gegen 09:49 Uhr fuhr der Zug nach Gleis 1 des Bf. Meppen ein und hielt am Bahnsteig. Etwa gegen 09:50 Uhr fuhr DPN 90275 wieder ab und beschleunigte auf die in diesem Bereich z"
+        },
+        {
+          "surface": "Meppen",
+          "char_start": 7063,
+          "char_end": 7069,
+          "heading": "3.1 Hergang",
+          "page": 11,
+          "evidence": "n EDV-Systems LeiDisN, um 09:45:40 Uhr in die Fahrtstellung gebracht. Gegen 09:49 Uhr fuhr der Zug nach Gleis 1 des Bf. Meppen ein und hielt am Bahnsteig. Etwa gegen 09:50 Uhr fuhr DPN 90275 wieder ab und beschleunigte auf die in diesem Bereich z"
+        },
+        {
+          "surface": "Bahnhof Meppen",
+          "char_start": 7287,
+          "char_end": 7301,
+          "heading": "3.1 Hergang",
+          "page": 11,
+          "evidence": "ie in diesem Bereich zulässige Höchstgeschwindigkeit von 100 km/h. Das Gleis beschreibt im Bereich der Ausfahrt aus dem Bahnhof Meppen einen leichten Rechtsbogen, welcher die Sichtweite auf den Fahrweg für den Tf einschränkt. Etwa in der Mitte des Gleisb"
+        },
+        {
+          "surface": "Meppen",
+          "char_start": 7295,
+          "char_end": 7301,
+          "heading": "3.1 Hergang",
+          "page": 11,
+          "evidence": "esem Bereich zulässige Höchstgeschwindigkeit von 100 km/h. Das Gleis beschreibt im Bereich der Ausfahrt aus dem Bahnhof Meppen einen leichten Rechtsbogen, welcher die Sichtweite auf den Fahrweg für den Tf einschränkt. Etwa in der Mitte des Gleisb"
+        },
+        {
+          "surface": "Bahnhof Meppen",
+          "char_start": 8802,
+          "char_end": 8816,
+          "heading": "4.1 Zusammenfassung von Aussagen",
+          "page": 13,
+          "evidence": "n dieser Schicht war die Zugleistung 90275 zu erbringen. Diese sei zunächst planmäßig verlaufen. Die Einfahrt in den Bahnhof Meppen sei mit der Signalisierung Vr1 und Hp1 erfolgt. Er habe dort pünktlich gehalten. Da das Ausfahrvorsignal bereits auf Vr"
+        },
+        {
+          "surface": "Meppen",
+          "char_start": 8810,
+          "char_end": 8816,
+          "heading": "4.1 Zusammenfassung von Aussagen",
+          "page": 13,
+          "evidence": "Schicht war die Zugleistung 90275 zu erbringen. Diese sei zunächst planmäßig verlaufen. Die Einfahrt in den Bahnhof Meppen sei mit der Signalisierung Vr1 und Hp1 erfolgt. Er habe dort pünktlich gehalten. Da das Ausfahrvorsignal bereits auf Vr"
+        },
+        {
+          "surface": "Meppen",
+          "char_start": 10532,
+          "char_end": 10538,
+          "heading": "4.3 Untersuchung der Infrastruktur",
+          "page": 14,
+          "evidence": "von 140 km/h und einem Bremsweg von 1000 m ausgerüstet. Ausschließlich der Vollständigkeit halber sei erwähnt, dass in Meppen eine eingleisige, als Nebenbahn betriebene, so genannte 'Meppen-Haselünner Eisenbahn' nach Essen(Oldenburg) abzweigt."
+        },
+        {
+          "surface": "Meppen",
+          "char_start": 10596,
+          "char_end": 10602,
+          "heading": "4.3 Untersuchung der Infrastruktur",
+          "page": 14,
+          "evidence": "ießlich der Vollständigkeit halber sei erwähnt, dass in Meppen eine eingleisige, als Nebenbahn betriebene, so genannte 'Meppen-Haselünner Eisenbahn' nach Essen(Oldenburg) abzweigt. Diese wird durch den Kreis Emsland / Emsländer Eisenbah"
+        },
+        {
+          "surface": "Bahnhof Meppen",
+          "char_start": 11401,
+          "char_end": 11416,
+          "heading": "4.4 Untersuchung der Leit- und Sicherungstechnik",
+          "page": 14,
+          "evidence": "ichsgrenze km 197,550 bis Salzbergen sowie von Aschendorf bis Ihrhove ständig eingerichtet. Im Jahre 1996 wurde im Bahnhof Meppen das Fahrdienstleiterstellwerk Mf in Betrieb genommen. Bis dahin waren zwei mechanische Stellwerke vorhanden. Das"
+        },
+        {
+          "surface": "Meppen",
+          "char_start": 11410,
+          "char_end": 11416,
+          "heading": "4.4 Untersuchung der Leit- und Sicherungstechnik",
+          "page": 14,
+          "evidence": "e km 197,550 bis Salzbergen sowie von Aschendorf bis Ihrhove ständig eingerichtet. Im Jahre 1996 wurde im Bahnhof Meppen das Fahrdienstleiterstellwerk Mf in Betrieb genommen. Bis dahin waren zwei mechanische Stellwerke vorhanden. Das"
+        },
+        {
+          "surface": "Meppen",
+          "char_start": 12341,
+          "char_end": 12347,
+          "heading": "4.4 Untersuchung der Leit- und Sicherungstechnik",
+          "page": 15,
+          "evidence": "ler und Anpassung auf Selbstblock 60 verbaut. Abb. 3: Stellpult Mf Die letzten technischen Überprüfungen des Stellwerks Meppen (Mf) und dessen Außenanlagen wurde regelmäßig durchgeführt. Erkenntnisse über Fehlfunktionen oder Störungen kon"
+        },
+        {
+          "surface": "Bahnhof Meppen",
+          "char_start": 12913,
+          "char_end": 12927,
+          "heading": "4.5 Untersuchung der betrieblichen Handlungen",
+          "page": 15,
+          "evidence": "er Strecke wird nach den Bestimmungen der Fahrdienstvorschrift DB Netz AG, Richtlinie (Ril) 408 durchgeführt. Im Bahnhof Meppen waren darüber hinaus unmittelbar vor dem Ereigniszeitpunkt folgende Gegebenheiten zu beachten: -  Ein Mitarbeiter Fahr"
+        },
+        {
+          "surface": "Meppen",
+          "char_start": 12921,
+          "char_end": 12927,
+          "heading": "4.5 Untersuchung der betrieblichen Handlungen",
+          "page": 15,
+          "evidence": "cke wird nach den Bestimmungen der Fahrdienstvorschrift DB Netz AG, Richtlinie (Ril) 408 durchgeführt. Im Bahnhof Meppen waren darüber hinaus unmittelbar vor dem Ereigniszeitpunkt folgende Gegebenheiten zu beachten: -  Ein Mitarbeiter Fahr"
+        },
+        {
+          "surface": "Meppen",
+          "char_start": 13263,
+          "char_end": 13269,
+          "heading": "4.5 Untersuchung der betrieblichen Handlungen",
+          "page": 15,
+          "evidence": "er Weiche 2 auszuführen. -  Die Betra F 250364 war in Kraft. Diese beinhaltete Vorarbeiten zur Kabelverlegung zwischen Meppen und Haren/Ems. Im Streckenabschnitt Meppen - Haren/Ems wurde der BÜ in km 268,096 durch einen Bahnübergangsposten (BÜP)"
+        },
+        {
+          "surface": "Meppen",
+          "char_start": 13306,
+          "char_end": 13312,
+          "heading": "4.5 Untersuchung der betrieblichen Handlungen",
+          "page": 15,
+          "evidence": "0364 war in Kraft. Diese beinhaltete Vorarbeiten zur Kabelverlegung zwischen Meppen und Haren/Ems. Im Streckenabschnitt Meppen - Haren/Ems wurde der BÜ in km 268,096 durch einen Bahnübergangsposten (BÜP) gesichert. -  Drei Mitarbeiter E-Technik"
+        },
+        {
+          "surface": "Meppen",
+          "char_start": 13942,
+          "char_end": 13948,
+          "heading": "4.5.1 Betriebliche Handlungen des Fdl",
+          "page": 16,
+          "evidence": "ug. Gegen 07:55 Uhr leitete ein mit der Ultraschallprüfung beauftragter Mitarbeiter Fahrbahn ein GSM-R-Gespräch zum Fdl Meppen ein. In diesem informierte der Mitarbeiter Fahrbahn den Fdl über die Arbeiten. In einem weiteren Gespräch gegen 08:05 U"
+        },
+        {
+          "surface": "Meppen",
+          "char_start": 16598,
+          "char_end": 16604,
+          "heading": "4.5.1 Betriebliche Handlungen des Fdl",
+          "page": 17,
+          "evidence": "cht. Das durch den Infrastrukturbetreiber vor dem Ereignis erstellte Belastungsprofil des Stellwerkspersonals Meppen Mf zeigt eine Auslastung im Zeitraum montags zwischen 09:00 Uhr und 10:00 Uhr von maximal 59%. Es waren keine weiteren"
+        },
+        {
+          "surface": "Meppen",
+          "char_start": 16936,
+          "char_end": 16942,
+          "heading": "4.5.1 Betriebliche Handlungen des Fdl",
+          "page": 17,
+          "evidence": "und Bauanweisung (Betra Nr. F 250364 - 17) in Kraft. Diese war für Vorarbeiten zur Kabelverlegung zwischen Meppen und Haren sowie im Bf Meppen, Gleis 2 notwendig. Die BÜ-Sicherungsanlage in km 268,096 war zeitweise außer Betrieb zu s"
+        },
+        {
+          "surface": "Bf Meppen",
+          "char_start": 16962,
+          "char_end": 16971,
+          "heading": "4.5.1 Betriebliche Handlungen des Fdl",
+          "page": 17,
+          "evidence": "Nr. F 250364 - 17) in Kraft. Diese war für Vorarbeiten zur Kabelverlegung zwischen Meppen und Haren sowie im Bf Meppen, Gleis 2 notwendig. Die BÜ-Sicherungsanlage in km 268,096 war zeitweise außer Betrieb zu setzen und durch BÜP zu sicher"
+        },
+        {
+          "surface": "Meppen",
+          "char_start": 16965,
+          "char_end": 16971,
+          "heading": "4.5.1 Betriebliche Handlungen des Fdl",
+          "page": 17,
+          "evidence": ". F 250364 - 17) in Kraft. Diese war für Vorarbeiten zur Kabelverlegung zwischen Meppen und Haren sowie im Bf Meppen, Gleis 2 notwendig. Die BÜ-Sicherungsanlage in km 268,096 war zeitweise außer Betrieb zu setzen und durch BÜP zu sicher"
+        },
+        {
+          "surface": "Meppen",
+          "char_start": 17787,
+          "char_end": 17793,
+          "heading": "4.5.3 Auswertung der Funkgesprächsaufzeichnungen",
+          "page": 18,
+          "evidence": "SM-R. Die beiden Gespräche werden auszugsweise dargestellt: Um 07:55 Uhr rief der Mitarbeiter Fahrbahn den Fdl Meppen an. GSM-R-Gespräch 07:55:58 Uhr - 07:56:47 Uhr: MA Fahrbahn: (...) die Weiche 2 Herzstück, da soll irgendwas ausgebro"
+        },
+        {
+          "surface": "Meppen",
+          "char_start": 19261,
+          "char_end": 19267,
+          "heading": "4.5.3 Auswertung der Funkgesprächsaufzeichnungen",
+          "page": 19,
+          "evidence": "hat. Das geführte Gespräch (Zeitraum: 09:36:50 Uhr bis 09:37:09 Uhr, Dauer 19 Sekunden) hatte folgenden Wortlaut: Fdl: Meppen MA LST: ja, NAME MA LST, guten Morgen NAME FDL Fdl: ach, du bist das, ach so, ich dachte schon, das wär' das wäre Haren"
+        },
+        {
+          "surface": "Meppen",
+          "char_start": 19747,
+          "char_end": 19753,
+          "heading": "4.5.3 Auswertung der Funkgesprächsaufzeichnungen",
+          "page": 19,
+          "evidence": "dl: jooh Um 09:39 Uhr meldete der Fdl Haren (Ems) den Zug DPN '90275 Haren voraussichtlich ab 44' fernmündlich beim Fdl Meppen und stellte außerdem sicher, dass auch der Bahnübergangsposten zum Sichern des BÜ an dem Gespräch teilnahm. Dieses Gesp"
+        },
+        {
+          "surface": "Meppen",
+          "char_start": 19969,
+          "char_end": 19975,
+          "heading": "4.5.3 Auswertung der Funkgesprächsaufzeichnungen",
+          "page": 19,
+          "evidence": "ch teilnahm. Dieses Gespräch steht jedoch in keinem kausalen Zusammenhang mit dem Ereignis. Welchen Tätigkeiten der Fdl Meppen zwischen den beiden Gesprächen nachgegangen ist kann nicht rekonstruiert werden. Arbeiten betrieblicher Art standen nic"
+        }
+      ]
+    },
+    {
+      "name": "2931",
+      "surfaces": [
+        "Strecke 2931",
+        "2931",
+        "Hamm Pbf - Münster Hbf - Rheine - Emden Rbf",
+        "Emden Hbf - Hamm (Westf.)"
+      ],
+      "category": "line",
+      "relation": "site",
+      "relation_detail": "accident line",
+      "confidence": 1.0,
+      "mentions": [
+        {
+          "surface": "Strecke 2931",
+          "char_start": 1353,
+          "char_end": 1365,
+          "heading": "1.1 Kurzbeschreibung des Ereignisses",
+          "page": 6,
+          "evidence": "nete sich während der Fahrt des DPN 90275 auf dem Laufweg von Emden Hbf nach Münster (Westf.) Hbf im Bahnhof Meppen der Strecke 2931 (Hamm Pbf - Münster Hbf - Rheine - Emden Rbf) ein Personenunfall am bewegten Eisenbahnfahrzeug. Ein Mitarbeiter des Eis"
+        },
+        {
+          "surface": "2931",
+          "char_start": 1361,
+          "char_end": 1365,
+          "heading": "1.1 Kurzbeschreibung des Ereignisses",
+          "page": 6,
+          "evidence": "h während der Fahrt des DPN 90275 auf dem Laufweg von Emden Hbf nach Münster (Westf.) Hbf im Bahnhof Meppen der Strecke 2931 (Hamm Pbf - Münster Hbf - Rheine - Emden Rbf) ein Personenunfall am bewegten Eisenbahnfahrzeug. Ein Mitarbeiter des Eis"
+        },
+        {
+          "surface": "Hamm Pbf - Münster Hbf - Rheine - Emden Rbf",
+          "char_start": 1367,
+          "char_end": 1410,
+          "heading": "1.1 Kurzbeschreibung des Ereignisses",
+          "page": 6,
+          "evidence": "end der Fahrt des DPN 90275 auf dem Laufweg von Emden Hbf nach Münster (Westf.) Hbf im Bahnhof Meppen der Strecke 2931 (Hamm Pbf - Münster Hbf - Rheine - Emden Rbf) ein Personenunfall am bewegten Eisenbahnfahrzeug. Ein Mitarbeiter des Eisenbahn-Infrastrukturunternehmens (EIU) DB Net"
+        },
+        {
+          "surface": "Emden Hbf - Hamm (Westf.)",
+          "char_start": 10140,
+          "char_end": 10165,
+          "heading": "4.3 Untersuchung der Infrastruktur",
+          "page": 13,
+          "evidence": "Bei der Eisenbahnstrecke handelt es sich um die im betroffenen Bereich zweigleisig ausgebaute elektrifizierte Hauptbahn Emden Hbf - Hamm (Westf.). Beim Infrastrukturbetreiber DB Netz AG wird die Strecke im Verzeichnis der örtlich zulässigen Geschwindigkei"
+        },
+        {
+          "surface": "2931",
+          "char_start": 10317,
+          "char_end": 10321,
+          "heading": "4.3 Untersuchung der Infrastruktur",
+          "page": 13,
+          "evidence": "Netz AG wird die Strecke im Verzeichnis der örtlich zulässigen Geschwindigkeiten (VzG) unter der VzG-Nummer 2931 geführt. Im betroffenen Bereich ist die Strecke für eine maximal zulässige Geschwindigkeit von 140 km/h und einem Brems"
+        },
+        {
+          "surface": "Strecke 2931",
+          "char_start": 11051,
+          "char_end": 11063,
+          "heading": "4.4 Untersuchung der Leit- und Sicherungstechnik",
+          "page": 14,
+          "evidence": "wurden der EUB im Rahmen dieses Ereignisses nicht bekannt. ## 4.4 Untersuchung der Leit- und Sicherungstechnik Auf der Strecke 2931 ist digitaler Zugfunk / GSM-R eingerichtet. Das Zugsicherungssystem Punktförmige Zugbeeinflussung ist vorhanden. Die Mö"
+        },
+        {
+          "surface": "2931",
+          "char_start": 11059,
+          "char_end": 11063,
+          "heading": "4.4 Untersuchung der Leit- und Sicherungstechnik",
+          "page": 14,
+          "evidence": "er EUB im Rahmen dieses Ereignisses nicht bekannt. ## 4.4 Untersuchung der Leit- und Sicherungstechnik Auf der Strecke 2931 ist digitaler Zugfunk / GSM-R eingerichtet. Das Zugsicherungssystem Punktförmige Zugbeeinflussung ist vorhanden. Die Mö"
+        }
+      ]
+    },
+    {
+      "name": "Gleis 1",
+      "surfaces": [
+        "Gleis 1"
+      ],
+      "category": "track",
+      "relation": "site",
+      "relation_detail": "accident track",
+      "confidence": 1.0,
+      "mentions": [
+        {
+          "surface": "Gleis 1",
+          "char_start": 5245,
+          "char_end": 5252,
+          "heading": "3.1 Hergang",
+          "page": 10,
+          "evidence": "WestfalenBahn GmbH auf dem Laufweg von Emden Hbf Münster (Westf) Hbf bei der Ausfahrt aus dem Bf Meppen durch Gleis 1 in der Weiche 1, etwa in Streckenkilometer 259,1, eine Person. Zwei weitere Mitarbeiter konnten sich durch einen Sprung"
+        },
+        {
+          "surface": "Gleis 1",
+          "char_start": 7047,
+          "char_end": 7054,
+          "heading": "3.1 Hergang",
+          "page": 11,
+          "evidence": "des EIU internen EDV-Systems LeiDisN, um 09:45:40 Uhr in die Fahrtstellung gebracht. Gegen 09:49 Uhr fuhr der Zug nach Gleis 1 des Bf. Meppen ein und hielt am Bahnsteig. Etwa gegen 09:50 Uhr fuhr DPN 90275 wieder ab und beschleunigte auf die in d"
+        }
+      ]
+    },
+    {
+      "name": "Weiche 1",
+      "surfaces": [
+        "Weiche 1",
+        "W1"
+      ],
+      "category": "switch",
+      "relation": "site",
+      "relation_detail": "accident switch",
+      "confidence": 1.0,
+      "mentions": [
+        {
+          "surface": "Weiche 1",
+          "char_start": 1602,
+          "char_end": 1610,
+          "heading": "1.1 Kurzbeschreibung des Ereignisses",
+          "page": 6,
+          "evidence": "Eisenbahn-Infrastrukturunternehmens (EIU) DB Netz AG wurde während der Ausführung von Weicheninspektionsarbeiten an der Weiche 1 vom oben genannten Zug erfasst, zwei weitere Mitarbeiter konnten sich rechtzeitig in Sicherheit bringen. ## 1.3 Ursach"
+        },
+        {
+          "surface": "Weiche 1",
+          "char_start": 1832,
+          "char_end": 1840,
+          "heading": "1.3 Ursachen",
+          "page": 6,
+          "evidence": "en. ## 1.3 Ursachen Ursächlich für den Personenunfall war die zugelassene Zugfahrt DPN 90275 über die formal gesperrte Weiche 1. Abb. 1: Blick aus dem Stellwerk Mf in Richtung Holthausen ## 2.1 Organisatorischer Hinweis Mit der Richtlinie RL 2004"
+        },
+        {
+          "surface": "Weiche 1",
+          "char_start": 5260,
+          "char_end": 5268,
+          "heading": "3.1 Hergang",
+          "page": 10,
+          "evidence": "GmbH auf dem Laufweg von Emden Hbf Münster (Westf) Hbf bei der Ausfahrt aus dem Bf Meppen durch Gleis 1 in der Weiche 1, etwa in Streckenkilometer 259,1, eine Person. Zwei weitere Mitarbeiter konnten sich durch einen Sprung rechtzeitig in"
+        },
+        {
+          "surface": "Weiche 1",
+          "char_start": 5607,
+          "char_end": 5615,
+          "heading": "3.1 Hergang",
+          "page": 10,
+          "evidence": "Trupps (ProjektInstandhaltung) des Eisenbahn-Infrastrukturbetreibers DB Netz AG war mit Instandhaltungsarbeiten an der Weiche 1 beschäftigt. Zuvor meldete sich der Prins-Trupp gegen 08:45 Uhr beim Fahrdienstleiter (Fdl) und informierte diesen über"
+        },
+        {
+          "surface": "Weiche 1",
+          "char_start": 6297,
+          "char_end": 6305,
+          "heading": "3.1 Hergang",
+          "page": 10,
+          "evidence": "lobal System for Mobile Communications - Railway) wurde ersichtlich, dass der Prins-Trupp um 09:36 Uhr die Sperrung der Weiche 1 gegen Befahren und Umstellen beantragte, um die Arbeiten durchzuführen. Der Fdl bestätigte diese Sperrung umgehend. Die"
+        },
+        {
+          "surface": "Weiche 1",
+          "char_start": 6550,
+          "char_end": 6558,
+          "heading": "3.1 Hergang",
+          "page": 10,
+          "evidence": "r dieses Telefonats betrug 29 Sekunden. Es ist davon auszugehen, dass der Prins-Trupp daraufhin mit den Arbeiten an der Weiche 1 begann. Zwischenzeitlich näherte sich der Zug DPN 90275 aus Richtung Emden. Die Ausfahrt des Zuges ab der benachbarten"
+        },
+        {
+          "surface": "Weiche 1",
+          "char_start": 6886,
+          "char_end": 6895,
+          "heading": "3.1 Hergang",
+          "page": 10,
+          "evidence": "n das Einfahrsignal (Esig) F für diesen Zug auf Fahrt. Das Ausfahrsignal (Asig) P1 (schützendes Signal für die Weiche 1) wurde vom Fdl Meppen, gemäß des EIU internen EDV-Systems LeiDisN, um 09:45:40 Uhr in die Fahrtstellung gebracht. Ge"
+        },
+        {
+          "surface": "Weiche 1",
+          "char_start": 7437,
+          "char_end": 7445,
+          "heading": "3.1 Hergang",
+          "page": 11,
+          "evidence": "Rechtsbogen, welcher die Sichtweite auf den Fahrweg für den Tf einschränkt. Etwa in der Mitte des Gleisbogens liegt die Weiche 1, an welcher der Prins-Trupp arbeitete. Beim Durchfahren des Gleisbogens erkannte der Tf des DPN 90275 plötzlich die Mit"
+        },
+        {
+          "surface": "Weiche 1",
+          "char_start": 7589,
+          "char_end": 7597,
+          "heading": "3.1 Hergang",
+          "page": 11,
+          "evidence": "rupp arbeitete. Beim Durchfahren des Gleisbogens erkannte der Tf des DPN 90275 plötzlich die Mitarbeiter im Bereich der Weiche 1. Trotz der eingeleiteten Schnellbremsung sowie der Abgabe des Achtungssignals Zp 1 durch den Triebfahrzeugführer, erfa"
+        },
+        {
+          "surface": "Weiche 1",
+          "char_start": 15388,
+          "char_end": 15397,
+          "heading": "4.5.1 Betriebliche Handlungen des Fdl",
+          "page": 16,
+          "evidence": "s dem Fernsprechbuch für häufig gegebene Meldungen war folgender Eintrag für den 13. März 2017 zu entnehmen: Weiche 1 aufgrund von Arbeiten durch 'Prinzen' (red. Anmerkung: Prins-Trupp) gesperrt. Vermerkte Uhrzeit ist 09:36 Uhr"
+        },
+        {
+          "surface": "Weiche 1",
+          "char_start": 15650,
+          "char_end": 15659,
+          "heading": "4.5.1 Betriebliche Handlungen des Fdl",
+          "page": 17,
+          "evidence": "ragender ist Prins eingetragen. Abb. 5: Fernsprechbuch für häufig gegebene Meldungen Hieraus geht hervor, dass die Weiche 1 aufgrund von Arbeiten des Prins-Trupps mit 09:36 Uhr formal gesperrt war. Es wurde eine Korrektur im Fernsprechbu"
+        },
+        {
+          "surface": "W1",
+          "char_start": 15859,
+          "char_end": 15861,
+          "heading": "4.5.1 Betriebliche Handlungen des Fdl",
+          "page": 17,
+          "evidence": "Es wurde eine Korrektur im Fernsprechbuch vorgenommen. Die eingetragene Ziffer der Weichenbezeichnung wurde von W2 auf W1 korrigiert. Wann die Einträge erfolgten konnte nicht geklärt werden. Die Kommunikation zwischen Arbeitsstelle und Fdl w"
+        },
+        {
+          "surface": "Weiche 1",
+          "char_start": 16310,
+          "char_end": 16318,
+          "heading": "4.5.1 Betriebliche Handlungen des Fdl",
+          "page": 17,
+          "evidence": "gen des mechanischen Stellwerkteils keine Hilfssperren gemäß Richtlinie 408.0403 angebracht. Auch die Weichentaste der Weiche 1 war nicht mit einem Vergreifschutz versehen, ein Merkhinweis ARB (Arbeitsstelle) war angebracht (siehe Abb.3). Der Merk"
+        },
+        {
+          "surface": "Weiche 1",
+          "char_start": 19081,
+          "char_end": 19089,
+          "heading": "4.5.3 Auswertung der Funkgesprächsaufzeichnungen",
+          "page": 19,
+          "evidence": "ächen wurde deutlich, dass die Mitarbeiter des PrinsTrupps die Weiche haben sperren lassen und der Fdl die Sperrung der Weiche 1, analog der Eintragung im Fernsprechbuch, bestätigt hat. Das geführte Gespräch (Zeitraum: 09:36:50 Uhr bis 09:37:09 Uhr"
+        },
+        {
+          "surface": "Weiche 1",
+          "char_start": 19452,
+          "char_end": 19460,
+          "heading": "4.5.3 Auswertung der Funkgesprächsaufzeichnungen",
+          "page": 19,
+          "evidence": "das, ach so, ich dachte schon, das wär' das wäre Haren, alles klar MA LST: ne, ich bin's, NAME MA LST, wir sind an der Weiche 1, die möchten wir gegen Befahren und Umstellen gesperrt haben Fdl: alles klar, dann ist mit jetziger Uhrzeit Weiche 1 ge"
+        },
+        {
+          "surface": "Weiche 1",
+          "char_start": 19569,
+          "char_end": 19577,
+          "heading": "4.5.3 Auswertung der Funkgesprächsaufzeichnungen",
+          "page": 19,
+          "evidence": "er Weiche 1, die möchten wir gegen Befahren und Umstellen gesperrt haben Fdl: alles klar, dann ist mit jetziger Uhrzeit Weiche 1 gesperrt, neä' MA LST: Weiche 1 gesperrt, danke Fdl: jooh Um 09:39 Uhr meldete der Fdl Haren (Ems) den Zug DPN '90275 H"
+        },
+        {
+          "surface": "Weiche 1",
+          "char_start": 19601,
+          "char_end": 19609,
+          "heading": "4.5.3 Auswertung der Funkgesprächsaufzeichnungen",
+          "page": 19,
+          "evidence": "en Befahren und Umstellen gesperrt haben Fdl: alles klar, dann ist mit jetziger Uhrzeit Weiche 1 gesperrt, neä' MA LST: Weiche 1 gesperrt, danke Fdl: jooh Um 09:39 Uhr meldete der Fdl Haren (Ems) den Zug DPN '90275 Haren voraussichtlich ab 44' fern"
+        }
+      ]
+    },
+    {
+      "name": "259,100",
+      "surfaces": [
+        "259,100",
+        "Streckenkilometer 259,1",
+        "259,1"
+      ],
+      "category": "kilometre post",
+      "relation": "site",
+      "relation_detail": "accident location",
+      "confidence": 1.0,
+      "mentions": [
+        {
+          "surface": "259,100",
+          "char_start": 178,
+          "char_end": 185,
+          "heading": "Gefährliches Ereignis im Eisenbahnbetrieb",
+          "page": 1,
+          "evidence": "1 = Personenunfall. Datum:, 1 = 13.03.2017. Zeit:, 1 = 09:51 Uhr. Bahnhof:, 1 = Meppen. Gleis:, 1 = 1. Kilometer:, 1 = 259,100 ## Abkürzungsverzeichnis AEG, 1 = Allgemeines Eisenbahngesetz. BEU, 1 = Bundesstelle für Eisenbahnunfalluntersuchung."
+        },
+        {
+          "surface": "Streckenkilometer 259,1",
+          "char_start": 5278,
+          "char_end": 5301,
+          "heading": "3.1 Hergang",
+          "page": 10,
+          "evidence": "Laufweg von Emden Hbf Münster (Westf) Hbf bei der Ausfahrt aus dem Bf Meppen durch Gleis 1 in der Weiche 1, etwa in Streckenkilometer 259,1, eine Person. Zwei weitere Mitarbeiter konnten sich durch einen Sprung rechtzeitig in Sicherheit bringen. Die Gleisrot"
+        },
+        {
+          "surface": "259,1",
+          "char_start": 5296,
+          "char_end": 5301,
+          "heading": "3.1 Hergang",
+          "page": 10,
+          "evidence": "n Hbf Münster (Westf) Hbf bei der Ausfahrt aus dem Bf Meppen durch Gleis 1 in der Weiche 1, etwa in Streckenkilometer 259,1, eine Person. Zwei weitere Mitarbeiter konnten sich durch einen Sprung rechtzeitig in Sicherheit bringen. Die Gleisrot"
+        }
+      ]
+    },
+    {
+      "name": "258,870",
+      "surfaces": [
+        "km 258,870",
+        "258,870"
+      ],
+      "category": "kilometre post",
+      "relation": "site",
+      "relation_detail": "train stopping point",
+      "confidence": 1.0,
+      "mentions": [
+        {
+          "surface": "km 258,870",
+          "char_start": 7907,
+          "char_end": 7917,
+          "heading": "3.1 Hergang",
+          "page": 11,
+          "evidence": "rins-Trupps. Das für die Arbeiten eingesetzte Messgerät (MessReg CDM) wurde zerstört. Der Zug kam mit der Spitze ca. in km 258,870 (ca. 230 m hinter der Unfallstelle) zum Halten. Gegen 09:52:05 Uhr (GSM-R-Zeit) leitete der Tf nach dem Stillstand des"
+        },
+        {
+          "surface": "258,870",
+          "char_start": 7910,
+          "char_end": 7917,
+          "heading": "3.1 Hergang",
+          "page": 11,
+          "evidence": "s-Trupps. Das für die Arbeiten eingesetzte Messgerät (MessReg CDM) wurde zerstört. Der Zug kam mit der Spitze ca. in km 258,870 (ca. 230 m hinter der Unfallstelle) zum Halten. Gegen 09:52:05 Uhr (GSM-R-Zeit) leitete der Tf nach dem Stillstand des"
+        }
+      ]
+    },
+    {
+      "name": "Emden Hbf",
+      "surfaces": [
+        "Emden Hbf",
+        "Emden"
+      ],
+      "category": "station",
+      "relation": "route_point",
+      "relation_detail": "train origin",
+      "confidence": 1.0,
+      "mentions": [
+        {
+          "surface": "Emden Hbf",
+          "char_start": 1295,
+          "char_end": 1304,
+          "heading": "1.1 Kurzbeschreibung des Ereignisses",
+          "page": 6,
+          "evidence": "eibung des Ereignisses Am 13.03.2017 gegen 09:51 Uhr ereignete sich während der Fahrt des DPN 90275 auf dem Laufweg von Emden Hbf nach Münster (Westf.) Hbf im Bahnhof Meppen der Strecke 2931 (Hamm Pbf - Münster Hbf - Rheine - Emden Rbf) ein Personen"
+        },
+        {
+          "surface": "Emden",
+          "char_start": 1295,
+          "char_end": 1300,
+          "heading": "1.1 Kurzbeschreibung des Ereignisses",
+          "page": 6,
+          "evidence": "eibung des Ereignisses Am 13.03.2017 gegen 09:51 Uhr ereignete sich während der Fahrt des DPN 90275 auf dem Laufweg von Emden Hbf nach Münster (Westf.) Hbf im Bahnhof Meppen der Strecke 2931 (Hamm Pbf - Münster Hbf - Rheine - Emden Rbf) ein Pers"
+        },
+        {
+          "surface": "Emden",
+          "char_start": 1401,
+          "char_end": 1406,
+          "heading": "1.1 Kurzbeschreibung des Ereignisses",
+          "page": 6,
+          "evidence": "m Laufweg von Emden Hbf nach Münster (Westf.) Hbf im Bahnhof Meppen der Strecke 2931 (Hamm Pbf - Münster Hbf - Rheine - Emden Rbf) ein Personenunfall am bewegten Eisenbahnfahrzeug. Ein Mitarbeiter des Eisenbahn-Infrastrukturunternehmens (EIU) DB"
+        },
+        {
+          "surface": "Emden Hbf",
+          "char_start": 5172,
+          "char_end": 5182,
+          "heading": "3.1 Hergang",
+          "page": 10,
+          "evidence": "ste die Zugfahrt DPN 90275 des EisenbahnVerkehrsunternehmens (EVU) WestfalenBahn GmbH auf dem Laufweg von Emden Hbf Münster (Westf) Hbf bei der Ausfahrt aus dem Bf Meppen durch Gleis 1 in der Weiche 1, etwa in Streckenkilometer 259,1,"
+        },
+        {
+          "surface": "Emden",
+          "char_start": 5172,
+          "char_end": 5177,
+          "heading": "3.1 Hergang",
+          "page": 10,
+          "evidence": "ste die Zugfahrt DPN 90275 des EisenbahnVerkehrsunternehmens (EVU) WestfalenBahn GmbH auf dem Laufweg von Emden Hbf Münster (Westf) Hbf bei der Ausfahrt aus dem Bf Meppen durch Gleis 1 in der Weiche 1, etwa in Streckenkilometer 2"
+        },
+        {
+          "surface": "Emden",
+          "char_start": 6628,
+          "char_end": 6633,
+          "heading": "3.1 Hergang",
+          "page": 10,
+          "evidence": "s-Trupp daraufhin mit den Arbeiten an der Weiche 1 begann. Zwischenzeitlich näherte sich der Zug DPN 90275 aus Richtung Emden. Die Ausfahrt des Zuges ab der benachbarten Betriebsstelle Haren erfolgte pünktlich gegen 09:44 Uhr. Der Fdl Meppen ste"
+        },
+        {
+          "surface": "Emden Hbf",
+          "char_start": 10140,
+          "char_end": 10149,
+          "heading": "4.3 Untersuchung der Infrastruktur",
+          "page": 13,
+          "evidence": "Bei der Eisenbahnstrecke handelt es sich um die im betroffenen Bereich zweigleisig ausgebaute elektrifizierte Hauptbahn Emden Hbf - Hamm (Westf.). Beim Infrastrukturbetreiber DB Netz AG wird die Strecke im Verzeichnis der örtlich zulässigen"
+        },
+        {
+          "surface": "Emden",
+          "char_start": 10140,
+          "char_end": 10145,
+          "heading": "4.3 Untersuchung der Infrastruktur",
+          "page": 13,
+          "evidence": "Bei der Eisenbahnstrecke handelt es sich um die im betroffenen Bereich zweigleisig ausgebaute elektrifizierte Hauptbahn Emden Hbf - Hamm (Westf.). Beim Infrastrukturbetreiber DB Netz AG wird die Strecke im Verzeichnis der örtlich zuläss"
+        }
+      ]
+    },
+    {
+      "name": "Münster (Westf.) Hbf",
+      "surfaces": [
+        "Münster (Westf.) Hbf",
+        "Münster (Westf) Hbf"
+      ],
+      "category": "station",
+      "relation": "route_point",
+      "relation_detail": "train destination",
+      "confidence": 1.0,
+      "mentions": [
+        {
+          "surface": "Münster (Westf.) Hbf",
+          "char_start": 1310,
+          "char_end": 1330,
+          "heading": "1.1 Kurzbeschreibung des Ereignisses",
+          "page": 6,
+          "evidence": "gnisses Am 13.03.2017 gegen 09:51 Uhr ereignete sich während der Fahrt des DPN 90275 auf dem Laufweg von Emden Hbf nach Münster (Westf.) Hbf im Bahnhof Meppen der Strecke 2931 (Hamm Pbf - Münster Hbf - Rheine - Emden Rbf) ein Personenunfall am bewegten Eisenba"
+        },
+        {
+          "surface": "Münster (Westf) Hbf",
+          "char_start": 5184,
+          "char_end": 5203,
+          "heading": "3.1 Hergang",
+          "page": 10,
+          "evidence": "gfahrt DPN 90275 des EisenbahnVerkehrsunternehmens (EVU) WestfalenBahn GmbH auf dem Laufweg von Emden Hbf Münster (Westf) Hbf bei der Ausfahrt aus dem Bf Meppen durch Gleis 1 in der Weiche 1, etwa in Streckenkilometer 259,1, eine Person. Zwei we"
+        }
+      ]
+    },
+    {
+      "name": "Haren (Ems)",
+      "surfaces": [
+        "Haren",
+        "Haren (Ems)",
+        "Haren/Ems"
+      ],
+      "category": "station",
+      "relation": "route_point",
+      "relation_detail": "previous station",
+      "confidence": 0.95,
+      "mentions": [
+        {
+          "surface": "Haren",
+          "char_start": 6693,
+          "char_end": 6698,
+          "heading": "3.1 Hergang",
+          "page": 10,
+          "evidence": "enzeitlich näherte sich der Zug DPN 90275 aus Richtung Emden. Die Ausfahrt des Zuges ab der benachbarten Betriebsstelle Haren erfolgte pünktlich gegen 09:44 Uhr. Der Fdl Meppen stellte daraufhin das Einfahrsignal (Esig) F für diesen Zug auf Fahr"
+        },
+        {
+          "surface": "Haren",
+          "char_start": 11962,
+          "char_end": 11967,
+          "heading": "4.4 Untersuchung der Leit- und Sicherungstechnik",
+          "page": 14,
+          "evidence": "chen 1 und 2 werden elektrisch (Relaistechnik) mit Hilfe eines Gleisbild-Bedienpultes (DrS2) bedient. Der Bahnhof Haren ist die benachbarte Betriebsstelle in nördlicher Richtung. Die Nachbarbetriebsstelle Holthausen ist südlich gelegen"
+        },
+        {
+          "surface": "Haren",
+          "char_start": 12098,
+          "char_end": 12103,
+          "heading": "4.4 Untersuchung der Leit- und Sicherungstechnik",
+          "page": 14,
+          "evidence": "benachbarte Betriebsstelle in nördlicher Richtung. Die Nachbarbetriebsstelle Holthausen ist südlich gelegen. Richtung Haren ist selbstständiger Streckenblock mit Anpassung auf Selbstblock 60 und in Richtung Holthausen Felderblock mit Achszähle"
+        },
+        {
+          "surface": "Haren",
+          "char_start": 13274,
+          "char_end": 13279,
+          "heading": "4.5 Untersuchung der betrieblichen Handlungen",
+          "page": 15,
+          "evidence": "auszuführen. -  Die Betra F 250364 war in Kraft. Diese beinhaltete Vorarbeiten zur Kabelverlegung zwischen Meppen und Haren/Ems. Im Streckenabschnitt Meppen - Haren/Ems wurde der BÜ in km 268,096 durch einen Bahnübergangsposten (BÜP) gesichert"
+        },
+        {
+          "surface": "Haren/Ems",
+          "char_start": 13274,
+          "char_end": 13283,
+          "heading": "4.5 Untersuchung der betrieblichen Handlungen",
+          "page": 15,
+          "evidence": "auszuführen. -  Die Betra F 250364 war in Kraft. Diese beinhaltete Vorarbeiten zur Kabelverlegung zwischen Meppen und Haren/Ems. Im Streckenabschnitt Meppen - Haren/Ems wurde der BÜ in km 268,096 durch einen Bahnübergangsposten (BÜP) gesichert. -"
+        },
+        {
+          "surface": "Haren",
+          "char_start": 13315,
+          "char_end": 13320,
+          "heading": "4.5 Untersuchung der betrieblichen Handlungen",
+          "page": 15,
+          "evidence": "in Kraft. Diese beinhaltete Vorarbeiten zur Kabelverlegung zwischen Meppen und Haren/Ems. Im Streckenabschnitt Meppen - Haren/Ems wurde der BÜ in km 268,096 durch einen Bahnübergangsposten (BÜP) gesichert. -  Drei Mitarbeiter E-Technik der DB N"
+        },
+        {
+          "surface": "Haren/Ems",
+          "char_start": 13315,
+          "char_end": 13324,
+          "heading": "4.5 Untersuchung der betrieblichen Handlungen",
+          "page": 15,
+          "evidence": "in Kraft. Diese beinhaltete Vorarbeiten zur Kabelverlegung zwischen Meppen und Haren/Ems. Im Streckenabschnitt Meppen - Haren/Ems wurde der BÜ in km 268,096 durch einen Bahnübergangsposten (BÜP) gesichert. -  Drei Mitarbeiter E-Technik der DB Netz"
+        },
+        {
+          "surface": "Haren",
+          "char_start": 16947,
+          "char_end": 16952,
+          "heading": "4.5.1 Betriebliche Handlungen des Fdl",
+          "page": 17,
+          "evidence": "eisung (Betra Nr. F 250364 - 17) in Kraft. Diese war für Vorarbeiten zur Kabelverlegung zwischen Meppen und Haren sowie im Bf Meppen, Gleis 2 notwendig. Die BÜ-Sicherungsanlage in km 268,096 war zeitweise außer Betrieb zu setzen und"
+        },
+        {
+          "surface": "Haren",
+          "char_start": 19382,
+          "char_end": 19387,
+          "heading": "4.5.3 Auswertung der Funkgesprächsaufzeichnungen",
+          "page": 19,
+          "evidence": "eppen MA LST: ja, NAME MA LST, guten Morgen NAME FDL Fdl: ach, du bist das, ach so, ich dachte schon, das wär' das wäre Haren, alles klar MA LST: ne, ich bin's, NAME MA LST, wir sind an der Weiche 1, die möchten wir gegen Befahren und Umstellen"
+        },
+        {
+          "surface": "Haren (Ems)",
+          "char_start": 19665,
+          "char_end": 19676,
+          "heading": "4.5.3 Auswertung der Funkgesprächsaufzeichnungen",
+          "page": 19,
+          "evidence": "st mit jetziger Uhrzeit Weiche 1 gesperrt, neä' MA LST: Weiche 1 gesperrt, danke Fdl: jooh Um 09:39 Uhr meldete der Fdl Haren (Ems) den Zug DPN '90275 Haren voraussichtlich ab 44' fernmündlich beim Fdl Meppen und stellte außerdem sicher, dass auch der"
+        },
+        {
+          "surface": "Haren",
+          "char_start": 19665,
+          "char_end": 19670,
+          "heading": "4.5.3 Auswertung der Funkgesprächsaufzeichnungen",
+          "page": 19,
+          "evidence": "st mit jetziger Uhrzeit Weiche 1 gesperrt, neä' MA LST: Weiche 1 gesperrt, danke Fdl: jooh Um 09:39 Uhr meldete der Fdl Haren (Ems) den Zug DPN '90275 Haren voraussichtlich ab 44' fernmündlich beim Fdl Meppen und stellte außerdem sicher, dass au"
+        },
+        {
+          "surface": "Haren",
+          "char_start": 19696,
+          "char_end": 19701,
+          "heading": "4.5.3 Auswertung der Funkgesprächsaufzeichnungen",
+          "page": 19,
+          "evidence": "1 gesperrt, neä' MA LST: Weiche 1 gesperrt, danke Fdl: jooh Um 09:39 Uhr meldete der Fdl Haren (Ems) den Zug DPN '90275 Haren voraussichtlich ab 44' fernmündlich beim Fdl Meppen und stellte außerdem sicher, dass auch der Bahnübergangsposten zum"
+        }
+      ]
+    },
+    {
+      "name": "Einfahrsignal F",
+      "surfaces": [
+        "Einfahrsignal (Esig) F",
+        "Einfahrsignal F",
+        "Esig F",
+        "F"
+      ],
+      "category": "signal",
+      "relation": "route_point",
+      "relation_detail": "entry signal passed by train",
+      "confidence": 0.95,
+      "mentions": [
+        {
+          "surface": "Einfahrsignal (Esig) F",
+          "char_start": 6772,
+          "char_end": 6794,
+          "heading": "3.1 Hergang",
+          "page": 10,
+          "evidence": "Zuges ab der benachbarten Betriebsstelle Haren erfolgte pünktlich gegen 09:44 Uhr. Der Fdl Meppen stellte daraufhin das Einfahrsignal (Esig) F für diesen Zug auf Fahrt. Das Ausfahrsignal (Asig) P1 (schützendes Signal für die Weiche 1) wurde vom Fdl"
+        },
+        {
+          "surface": "F",
+          "char_start": 6793,
+          "char_end": 6794,
+          "heading": "3.1 Hergang",
+          "page": 10,
+          "evidence": "rten Betriebsstelle Haren erfolgte pünktlich gegen 09:44 Uhr. Der Fdl Meppen stellte daraufhin das Einfahrsignal (Esig) F für diesen Zug auf Fahrt. Das Ausfahrsignal (Asig) P1 (schützendes Signal für die Weiche 1) wurde vom Fdl"
+        },
+        {
+          "surface": "F",
+          "char_start": 13182,
+          "char_end": 13183,
+          "heading": "4.5 Untersuchung der betrieblichen Handlungen",
+          "page": 15,
+          "evidence": "z AG war beauftragt und damit beschäftigt, eine Ultraschallprüfung am Herzstück der Weiche 2 auszuführen. -  Die Betra F 250364 war in Kraft. Diese beinhaltete Vorarbeiten zur Kabelverlegung zwischen Meppen und Haren/Ems. Im Streckenabschni"
+        },
+        {
+          "surface": "F",
+          "char_start": 16847,
+          "char_end": 16848,
+          "heading": "4.5.1 Betriebliche Handlungen des Fdl",
+          "page": 17,
+          "evidence": "rten im Bahnhof unterwegs. Zum Zeitpunkt war die bereits oben erwähnte Betriebs- und Bauanweisung (Betra Nr. F 250364 - 17) in Kraft. Diese war für Vorarbeiten zur Kabelverlegung zwischen Meppen und Haren sowie im Bf Mep"
+        }
+      ]
+    },
+    {
+      "name": "Ausfahrsignal P1",
+      "surfaces": [
+        "Ausfahrsignal (Asig) P1",
+        "Ausfahrsignal P1",
+        "Asig P1",
+        "P1"
+      ],
+      "category": "signal",
+      "relation": "route_point",
+      "relation_detail": "exit signal passed by train",
+      "confidence": 0.95,
+      "mentions": [
+        {
+          "surface": "Ausfahrsignal (Asig) P1",
+          "char_start": 6827,
+          "char_end": 6852,
+          "heading": "3.1 Hergang",
+          "page": 10,
+          "evidence": "pünktlich gegen 09:44 Uhr. Der Fdl Meppen stellte daraufhin das Einfahrsignal (Esig) F für diesen Zug auf Fahrt. Das Ausfahrsignal (Asig) P1 (schützendes Signal für die Weiche 1) wurde vom Fdl Meppen, gemäß des EIU internen EDV-Systems LeiDisN, um 09:"
+        },
+        {
+          "surface": "P1",
+          "char_start": 6850,
+          "char_end": 6852,
+          "heading": "3.1 Hergang",
+          "page": 10,
+          "evidence": "Uhr. Der Fdl Meppen stellte daraufhin das Einfahrsignal (Esig) F für diesen Zug auf Fahrt. Das Ausfahrsignal (Asig) P1 (schützendes Signal für die Weiche 1) wurde vom Fdl Meppen, gemäß des EIU internen EDV-Systems LeiDisN, um 09:"
+        }
+      ]
+    }
+  ]
+}

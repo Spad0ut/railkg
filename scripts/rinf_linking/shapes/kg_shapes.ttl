@@ -1,0 +1,43 @@
+# Shape constraints for the ERAIL backbone and the text-derived entity layer
+
+@prefix sh:     <http://www.w3.org/ns/shacl#> .
+@prefix xsd:    <http://www.w3.org/2001/XMLSchema#> .
+@prefix railkg: <https://w3id.org/railkg/> .
+
+railkg:OccurrenceShape
+    a sh:NodeShape ;
+    sh:targetClass railkg:Occurrence ;
+    sh:property [ sh:path railkg:occurrenceDate ; sh:datatype xsd:date ; sh:minCount 1 ; sh:maxCount 1 ] ;
+    sh:property [ sh:path railkg:country ; sh:pattern "^[A-Z]{2}$" ; sh:minCount 1 ; sh:maxCount 1 ] ;
+    sh:property [ sh:path railkg:occurrenceType ; sh:minCount 1 ] .
+
+railkg:ReportedEntityShape
+    a sh:NodeShape ;
+    sh:targetClass railkg:ReportedEntity ;
+    sh:property [ sh:path railkg:occurrence ; sh:nodeKind sh:IRI ; sh:minCount 1 ; sh:maxCount 1 ] ;
+    sh:property [ sh:path railkg:name ; sh:datatype xsd:string ; sh:minCount 1 ; sh:maxCount 1 ] ;
+    sh:property [ sh:path railkg:category ; sh:datatype xsd:string ; sh:minCount 1 ; sh:maxCount 1 ] ;
+    sh:property [ sh:path railkg:eraClass ; sh:nodeKind sh:IRI ; sh:minCount 1 ; sh:maxCount 1 ] ;
+    sh:property [ sh:path railkg:eraOpType ; sh:nodeKind sh:IRI ; sh:maxCount 1 ] ;
+    sh:property [ sh:path railkg:relation ; sh:in ( "site" "section_endpoint" "route_point" ) ; sh:minCount 1 ; sh:maxCount 1 ] ;
+    sh:property [ sh:path railkg:relationDetail ; sh:datatype xsd:string ; sh:maxCount 1 ] ;
+    sh:property [ sh:path railkg:sectionEndpoint ; sh:nodeKind sh:IRI ; sh:maxCount 2 ] ;
+    sh:property [ sh:path railkg:heading ; sh:datatype xsd:string ; sh:maxCount 1 ] ;
+    sh:property [ sh:path railkg:page ; sh:datatype xsd:integer ; sh:minCount 1 ; sh:maxCount 1 ] ;
+    sh:property [ sh:path railkg:evidenceText ; sh:datatype xsd:string ; sh:minCount 1 ; sh:maxCount 1 ] ;
+    sh:property [ sh:path railkg:confidence ; sh:datatype xsd:decimal ; sh:minInclusive 0.0 ; sh:maxInclusive 1.0 ; sh:minCount 1 ; sh:maxCount 1 ] ;
+    # Level 2 xor Level 3
+    sh:xone (
+        [ sh:property [ sh:path [ sh:inversePath railkg:entity ] ; sh:minCount 1 ] ;
+          sh:property [ sh:path railkg:nilReason ; sh:maxCount 0 ] ]
+        [ sh:property [ sh:path [ sh:inversePath railkg:entity ] ; sh:maxCount 0 ] ;
+          sh:property [ sh:path railkg:nilReason ; sh:in ( "no-candidate" "unresolved" "class-absent" "class-unlinked" ) ; sh:minCount 1 ; sh:maxCount 1 ] ]
+    ) .
+
+railkg:InfrastructureLinkShape
+    a sh:NodeShape ;
+    sh:targetClass railkg:InfrastructureLink ;
+    sh:property [ sh:path railkg:entity ; sh:nodeKind sh:IRI ; sh:minCount 1 ; sh:maxCount 1 ] ;
+    sh:property [ sh:path railkg:registerEntry ; sh:nodeKind sh:IRI ; sh:minCount 1 ; sh:maxCount 1 ] ;
+    sh:property [ sh:path railkg:confidence ; sh:datatype xsd:decimal ; sh:minInclusive 0.0 ; sh:maxInclusive 1.0 ; sh:minCount 1 ; sh:maxCount 1 ] ;
+    sh:property [ sh:path railkg:kmOffset ; sh:datatype xsd:decimal ; sh:minInclusive 0.0 ; sh:maxCount 1 ] .

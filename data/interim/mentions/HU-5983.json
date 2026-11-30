@@ -1,0 +1,281 @@
+{
+  "doc_id": "HU-5983",
+  "model_version": "gemini-3.7-flash",
+  "entities": [
+    {
+      "name": "Örvényes",
+      "surfaces": [
+        "Örvényes mh.",
+        "Örvényes"
+      ],
+      "category": "passenger stop",
+      "relation": "site",
+      "relation_detail": "fire on train at passenger stop",
+      "confidence": 1.0,
+      "mentions": [
+        {
+          "surface": "Örvényes",
+          "char_start": 3360,
+          "char_end": 3368,
+          "heading": "AZ ESET ÖSSZEFOGLALÁSA",
+          "page": 6,
+          "evidence": "gördülő állományban. Az eset időpontja, 1 = 2019. május 11.11:02. Az eset helye, 1 = Aszófő - Balatonakali - Dörgicse (Örvényes mh.). Vasúti rendszer típusa, 1 = országos. Mozgás típusa, 1 = vonat / személyszállító / regionális. Az eset kapcsán el"
+        },
+        {
+          "surface": "Örvényes mh.",
+          "char_start": 3360,
+          "char_end": 3372,
+          "heading": "AZ ESET ÖSSZEFOGLALÁSA",
+          "page": 6,
+          "evidence": "gördülő állományban. Az eset időpontja, 1 = 2019. május 11.11:02. Az eset helye, 1 = Aszófő - Balatonakali - Dörgicse (Örvényes mh.). Vasúti rendszer típusa, 1 = országos. Mozgás típusa, 1 = vonat / személyszállító / regionális. Az eset kapcsán elhuny"
+        },
+        {
+          "surface": "Örvényes",
+          "char_start": 4909,
+          "char_end": 4917,
+          "heading": "Az eset rövid áttekintése",
+          "page": 8,
+          "evidence": "A hátsó egységnek besorozott 95 55 1426 020-2 psz. motorkocsi, 'A' szekciójának motorterében tűz keletkezett, Örvényes megállóhelyen. A tűz oltását a mozdonyvezető azonnal megkezdte, 7db porral oltó felhasználásával a tüzet eloltotta. Az"
+        },
+        {
+          "surface": "Örvényes",
+          "char_start": 5702,
+          "char_end": 5710,
+          "heading": "1.1 Az esemény leírása",
+          "page": 9,
+          "evidence": "ekedő 9727 sz. személyszállító vonat 2 db 1426 sorozatú motorkocsikból volt összeállítva. A mozdonyvezető a vonatával Örvényes megállóhelyhez közeledett, amikor a visszapillantó tükörbe nézve észlelte, hogy a menetirány szerinti hátsó motorkocsi"
+        },
+        {
+          "surface": "Örvényes",
+          "char_start": 7553,
+          "char_end": 7561,
+          "heading": "1.4.1 Pályahálózati adatok",
+          "page": 10,
+          "evidence": "állították tovább. Az esemény következtében négy vonat összesen 398 percet késett. ## 1.4.1 Pályahálózati adatok Örvényes megállóhely Aszófő és Balatonakali-Dörgicse állomások között a MÁV 29 számú Szabadbattyán és Tapolca egyvágány"
+        },
+        {
+          "surface": "Örvényes",
+          "char_start": 11357,
+          "char_end": 11365,
+          "heading": "1.12.2 A jegyvizsgáló",
+          "page": 16,
+          "evidence": "időjárás nem volt hatással. ## 1.12.2 A jegyvizsgáló A jegyvizsgáló eseményjelentő lapján leírta, hogy a vonat Örvényes megállóhelyhez közeledett, Ő a vonat második egységében tartózkodott amikor gázolajszagot és füstöt észlelt."
+        },
+        {
+          "surface": "Örvényes",
+          "char_start": 11683,
+          "char_end": 11691,
+          "heading": "2.1.1 Az esemény előtti történések",
+          "page": 19,
+          "evidence": "ű, a feléje közeledő mozdonyvezetővel ezt azonnal közölte. ## 2.1.1 Az esemény előtti történések Tapolca állomás és Örvényes megállóhely között a vonattovábbítás során a motorkocsi üzemében nem történt olyan esemény, amely a tűz bekövetk"
+        },
+        {
+          "surface": "Örvényes",
+          "char_start": 12211,
+          "char_end": 12219,
+          "heading": "10:49:13",
+          "page": 19,
+          "evidence": "tú motorkocsik dízelmotorjainál alkalmazott résolajvezetékek korábban semmilyen hibát nem okoztak, ## 10:49:13 A vonat Örvényes megállóhelyre érkezett 1.5.2. Az MFB időadatai szerint a dízelmotor leállítása és az akkumulátor főkapcsoló kikapcsolás"
+        }
+      ]
+    },
+    {
+      "name": "Aszófő",
+      "surfaces": [
+        "Aszófő"
+      ],
+      "category": "station",
+      "relation": "section_endpoint",
+      "relation_detail": "endpoint of section containing accident site",
+      "confidence": 1.0,
+      "mentions": [
+        {
+          "surface": "Aszófő",
+          "char_start": 3326,
+          "char_end": 3332,
+          "heading": "AZ ESET ÖSSZEFOGLALÁSA",
+          "page": 6,
+          "evidence": "eset. Az eset jellege, 1 = Tűzeset gördülő állományban. Az eset időpontja, 1 = 2019. május 11.11:02. Az eset helye, 1 = Aszófő - Balatonakali - Dörgicse (Örvényes mh.). Vasúti rendszer típusa, 1 = országos. Mozgás típusa, 1 = vonat / személyszáll"
+        },
+        {
+          "surface": "Aszófő",
+          "char_start": 7576,
+          "char_end": 7582,
+          "heading": "1.4.1 Pályahálózati adatok",
+          "page": 10,
+          "evidence": "esemény következtében négy vonat összesen 398 percet késett. ## 1.4.1 Pályahálózati adatok Örvényes megállóhely Aszófő és Balatonakali-Dörgicse állomások között a MÁV 29 számú Szabadbattyán és Tapolca egyvágányú, nem villamosított"
+        }
+      ]
+    },
+    {
+      "name": "Balatonakali-Dörgicse",
+      "surfaces": [
+        "Balatonakali - Dörgicse",
+        "Balatonakali-Dörgicse"
+      ],
+      "category": "station",
+      "relation": "section_endpoint",
+      "relation_detail": "endpoint of section containing accident site",
+      "confidence": 1.0,
+      "mentions": [
+        {
+          "surface": "Balatonakali - Dörgicse",
+          "char_start": 3335,
+          "char_end": 3358,
+          "heading": "AZ ESET ÖSSZEFOGLALÁSA",
+          "page": 6,
+          "evidence": "eset jellege, 1 = Tűzeset gördülő állományban. Az eset időpontja, 1 = 2019. május 11.11:02. Az eset helye, 1 = Aszófő - Balatonakali - Dörgicse (Örvényes mh.). Vasúti rendszer típusa, 1 = országos. Mozgás típusa, 1 = vonat / személyszállító / regionális. Az eset"
+        },
+        {
+          "surface": "Balatonakali-Dörgicse",
+          "char_start": 7588,
+          "char_end": 7609,
+          "heading": "1.4.1 Pályahálózati adatok",
+          "page": 10,
+          "evidence": "övetkeztében négy vonat összesen 398 percet késett. ## 1.4.1 Pályahálózati adatok Örvényes megállóhely Aszófő és Balatonakali-Dörgicse állomások között a MÁV 29 számú Szabadbattyán és Tapolca egyvágányú, nem villamosított vonalán van. A vasútvonal a"
+        }
+      ]
+    },
+    {
+      "name": "29",
+      "surfaces": [
+        "29",
+        "29 számú Szabadbattyán és Tapolca"
+      ],
+      "category": "line",
+      "relation": "site",
+      "relation_detail": "railway line of the accident",
+      "confidence": 1.0,
+      "mentions": [
+        {
+          "surface": "29",
+          "char_start": 749,
+          "char_end": 751,
+          "heading": "Jelen vizsgálatot",
+          "page": 2,
+          "evidence": ". és a 24/2012. (V.8.) NFM rendelet együttesen az Európai Parlament és a Tanács 2004/49/EK irányelve (2004. április 29.) a közösségi vasutak biztonságáról valamint a vasúttársaságok engedélyezéséről szóló 95/18/EK tanácsi irányelv é"
+        },
+        {
+          "surface": "29",
+          "char_start": 1435,
+          "char_end": 1437,
+          "heading": "Jelen vizsgálatot",
+          "page": 2,
+          "evidence": "ijelöléséről, valamint a Közlekedésbiztonsági Szervezet jogutódlással való megszűnéséről szóló 230/2016. (VII. 29.) Korm. rendeleten alapul. ## Fenti szabályok szerint - -A Közlekedésbiztonsági Szervezetnek a súlyos vasúti balesetet"
+        },
+        {
+          "surface": "29",
+          "char_start": 7638,
+          "char_end": 7640,
+          "heading": "1.4.1 Pályahálózati adatok",
+          "page": 10,
+          "evidence": "tt. ## 1.4.1 Pályahálózati adatok Örvényes megállóhely Aszófő és Balatonakali-Dörgicse állomások között a MÁV 29 számú Szabadbattyán és Tapolca egyvágányú, nem villamosított vonalán van. A vasútvonal a Balaton északi partján fekszik"
+        },
+        {
+          "surface": "29 számú Szabadbattyán és Tapolca",
+          "char_start": 7638,
+          "char_end": 7671,
+          "heading": "1.4.1 Pályahálózati adatok",
+          "page": 10,
+          "evidence": "tt. ## 1.4.1 Pályahálózati adatok Örvényes megállóhely Aszófő és Balatonakali-Dörgicse állomások között a MÁV 29 számú Szabadbattyán és Tapolca egyvágányú, nem villamosított vonalán van. A vasútvonal a Balaton északi partján fekszik, nyári időszakban jelentős sze"
+        }
+      ]
+    },
+    {
+      "name": "Tapolca",
+      "surfaces": [
+        "Tapolca"
+      ],
+      "category": "station",
+      "relation": "route_point",
+      "relation_detail": "departure station of train 9727",
+      "confidence": 1.0,
+      "mentions": [
+        {
+          "surface": "Tapolca",
+          "char_start": 4652,
+          "char_end": 4659,
+          "heading": "Az eset rövid áttekintése",
+          "page": 8,
+          "evidence": "részek állapotát fényképfelvételeken rögzítette, azokat kiértékelte. ## Az eset rövid áttekintése 2019. május 11-én Tapolca és Székesfehérvár állomások között közlekedő 9727 sz. személyszállító vonat kettő DESIRO motorkocsiból volt össz"
+        },
+        {
+          "surface": "Tapolca",
+          "char_start": 5530,
+          "char_end": 5537,
+          "heading": "1.1 Az esemény leírása",
+          "page": 9,
+          "evidence": "e az esettel kapcsolatos tanulságokat a 3.6 pontban tárgyalja. ## 1.1 Az esemény leírása 2019. május 11-én a Tapolca és Székesfehérvár állomások között közlekedő 9727 sz. személyszállító vonat 2 db 1426 sorozatú motorkocsikból vo"
+        },
+        {
+          "surface": "Tapolca",
+          "char_start": 7664,
+          "char_end": 7671,
+          "heading": "1.4.1 Pályahálózati adatok",
+          "page": 10,
+          "evidence": "i adatok Örvényes megállóhely Aszófő és Balatonakali-Dörgicse állomások között a MÁV 29 számú Szabadbattyán és Tapolca egyvágányú, nem villamosított vonalán van. A vasútvonal a Balaton északi partján fekszik, nyári időszakban jelentős sze"
+        },
+        {
+          "surface": "Tapolca",
+          "char_start": 8411,
+          "char_end": 8418,
+          "heading": "1.5 A járművek jellemzői",
+          "page": 10,
+          "evidence": "gástípus:, 1 = vonat / személyszállító / regionális. Motorkocsi:, 1 = 95 55 1426 025-1, 95 55 1426 020-2. Útvonal:, 1 = Tapolca - Székesfehérvár. Kocsik:, 1 = 2 db. Hossz:, 1 = 84 m. Elegytömeg:, 1 = 164 t. Fékezett tömeg:, 1 = 252 t. Megfékezetts"
+        },
+        {
+          "surface": "Tapolca",
+          "char_start": 11661,
+          "char_end": 11668,
+          "heading": "2.1.1 Az esemény előtti történések",
+          "page": 19,
+          "evidence": "áz körül lángol a jármű, a feléje közeledő mozdonyvezetővel ezt azonnal közölte. ## 2.1.1 Az esemény előtti történések Tapolca állomás és Örvényes megállóhely között a vonattovábbítás során a motorkocsi üzemében nem történt olyan esemén"
+        }
+      ]
+    },
+    {
+      "name": "Székesfehérvár",
+      "surfaces": [
+        "Székesfehérvár"
+      ],
+      "category": "station",
+      "relation": "route_point",
+      "relation_detail": "destination station of train 9727",
+      "confidence": 1.0,
+      "mentions": [
+        {
+          "surface": "Székesfehérvár",
+          "char_start": 4665,
+          "char_end": 4679,
+          "heading": "Az eset rövid áttekintése",
+          "page": 8,
+          "evidence": "tát fényképfelvételeken rögzítette, azokat kiértékelte. ## Az eset rövid áttekintése 2019. május 11-én Tapolca és Székesfehérvár állomások között közlekedő 9727 sz. személyszállító vonat kettő DESIRO motorkocsiból volt összeállítva. A hátsó eg"
+        },
+        {
+          "surface": "Székesfehérvár",
+          "char_start": 5543,
+          "char_end": 5557,
+          "heading": "1.1 Az esemény leírása",
+          "page": 9,
+          "evidence": "l kapcsolatos tanulságokat a 3.6 pontban tárgyalja. ## 1.1 Az esemény leírása 2019. május 11-én a Tapolca és Székesfehérvár állomások között közlekedő 9727 sz. személyszállító vonat 2 db 1426 sorozatú motorkocsikból volt összeállítva. A m"
+        },
+        {
+          "surface": "Székesfehérvár",
+          "char_start": 7342,
+          "char_end": 7356,
+          "heading": "1.2.5 Egyéb vasúti kár",
+          "page": 9,
+          "evidence": "- ## 1.2.5 Egyéb vasúti kár A vonat utasait vonatpótló busszal Balatonfüred állomásig elszállították. Balatonfüred és Székesfehérvár állomások között a vonatot lemondták, az utasokat a 9715 sz. vonattal szállították tovább. Az esemény következt"
+        },
+        {
+          "surface": "Székesfehérvár",
+          "char_start": 8421,
+          "char_end": 8435,
+          "heading": "1.5 A járművek jellemzői",
+          "page": 10,
+          "evidence": "1 = vonat / személyszállító / regionális. Motorkocsi:, 1 = 95 55 1426 025-1, 95 55 1426 020-2. Útvonal:, 1 = Tapolca - Székesfehérvár. Kocsik:, 1 = 2 db. Hossz:, 1 = 84 m. Elegytömeg:, 1 = 164 t. Fékezett tömeg:, 1 = 252 t. Megfékezettség:, 1 = megfelel"
+        }
+      ]
+    }
+  ]
+}

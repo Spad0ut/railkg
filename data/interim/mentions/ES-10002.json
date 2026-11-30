@@ -1,0 +1,3240 @@
+{
+  "doc_id": "ES-10002",
+  "model_version": "gemini-3.7-flash",
+  "entities": [
+    {
+      "name": "Xeraco",
+      "surfaces": [
+        "Xeraco",
+        "Estación de Xeraco",
+        "estación de Xeraco",
+        "estaciones de Xeraco"
+      ],
+      "category": "station",
+      "relation": "site",
+      "relation_detail": "station where incident occurred",
+      "confidence": 1.0,
+      "mentions": [
+        {
+          "surface": "estaciones de Xeraco",
+          "char_start": 71,
+          "char_end": 91,
+          "heading": "1 RESUMEN",
+          "page": 5,
+          "evidence": "## 1 RESUMEN El incidente se produce el día 4 de marzo de 2020, en las estaciones de Xeraco y Tavernes (Valencia), y el trayecto entre ambas (que es de vía única). Inicialmente, el tren 24272 está situado en la"
+        },
+        {
+          "surface": "Xeraco",
+          "char_start": 85,
+          "char_end": 91,
+          "heading": "1 RESUMEN",
+          "page": 5,
+          "evidence": "## 1 RESUMEN El incidente se produce el día 4 de marzo de 2020, en las estaciones de Xeraco y Tavernes (Valencia), y el trayecto entre ambas (que es de vía única). Inicialmente, el tren 24272 está situado en la"
+        },
+        {
+          "surface": "estación de Xeraco",
+          "char_start": 223,
+          "char_end": 241,
+          "heading": "1 RESUMEN",
+          "page": 5,
+          "evidence": "(Valencia), y el trayecto entre ambas (que es de vía única). Inicialmente, el tren 24272 está situado en la vía 1 de la estación de Xeraco (Valencia), y se manda orden de establecimiento de itinerario de salida hacia Tavernes, con el bloqueo establecido de X"
+        },
+        {
+          "surface": "Xeraco",
+          "char_start": 235,
+          "char_end": 241,
+          "heading": "1 RESUMEN",
+          "page": 5,
+          "evidence": "y el trayecto entre ambas (que es de vía única). Inicialmente, el tren 24272 está situado en la vía 1 de la estación de Xeraco (Valencia), y se manda orden de establecimiento de itinerario de salida hacia Tavernes, con el bloqueo establecido de X"
+        },
+        {
+          "surface": "Xeraco",
+          "char_start": 360,
+          "char_end": 366,
+          "heading": "1 RESUMEN",
+          "page": 5,
+          "evidence": "o (Valencia), y se manda orden de establecimiento de itinerario de salida hacia Tavernes, con el bloqueo establecido de Xeraco a Tavernes * . No obstante, se verifica que la aguja A1 no comprueba en posición normal y permanece en posición"
+        },
+        {
+          "surface": "Xeraco",
+          "char_start": 825,
+          "char_end": 831,
+          "heading": "1 RESUMEN",
+          "page": 5,
+          "evidence": "n y poder expedirlo a Tavernes. En ese lapso de tiempo otro tren, el 24294, se encuentra ante la señal de entrada E2 de Xeraco. El tren 24272 sale de la vía 2 de Xeraco con autorización de rebase de señal S2/2 y orden de recono"
+        },
+        {
+          "surface": "Xeraco",
+          "char_start": 876,
+          "char_end": 882,
+          "heading": "1 RESUMEN",
+          "page": 5,
+          "evidence": "mpo otro tren, el 24294, se encuentra ante la señal de entrada E2 de Xeraco. El tren 24272 sale de la vía 2 de Xeraco con autorización de rebase de señal S2/2 y orden de reconocimiento de aguja A1, y circula en el trayecto Xera"
+        },
+        {
+          "surface": "Xeraco",
+          "char_start": 998,
+          "char_end": 1004,
+          "heading": "1 RESUMEN",
+          "page": 5,
+          "evidence": "raco con autorización de rebase de señal S2/2 y orden de reconocimiento de aguja A1, y circula en el trayecto Xeraco-Tavernes; otro tren, el 24279, ya está estacionado en la vía 2 de la estación Tavernes. Mientras tanto, el"
+        },
+        {
+          "surface": "Xeraco",
+          "char_start": 1206,
+          "char_end": 1212,
+          "heading": "1 RESUMEN",
+          "page": 5,
+          "evidence": "ión Tavernes. Mientras tanto, el tren 24294 (que circula a continuación del 24272) se estaciona en la vía 2 de Xeraco. Al tener que expedir los trenes de Xeraco hacia Tavernes con autorizaciones de rebase de las señales de salida por esa"
+        },
+        {
+          "surface": "Xeraco",
+          "char_start": 1249,
+          "char_end": 1255,
+          "heading": "1 RESUMEN",
+          "page": 5,
+          "evidence": "24294 (que circula a continuación del 24272) se estaciona en la vía 2 de Xeraco. Al tener que expedir los trenes de Xeraco hacia Tavernes con autorizaciones de rebase de las señales de salida por esa banda (debido a la avería en el desvío A1)"
+        },
+        {
+          "surface": "Xeraco",
+          "char_start": 1458,
+          "char_end": 1464,
+          "heading": "1 RESUMEN",
+          "page": 5,
+          "evidence": "(debido a la avería en el desvío A1), el RC del CTC desactiva los automatismos GRP (Gestión de Rutas y Prioridades) de Xeraco y de Gandía Mercancías, pero no de Tavernes. Mientras, el tren 24272 libera el último circuito del trayecto, y seguida"
+        },
+        {
+          "surface": "Xeraco",
+          "char_start": 1851,
+          "char_end": 1857,
+          "heading": "1 RESUMEN",
+          "page": 5,
+          "evidence": "el GRP de la estación de Tavernes (que no ha sido desactivado) establece automáticamente el bloqueo de Tavernes a Xeraco, y manda el itinerario de salida para el tren 24279, desde la vía 2 de Tavernes. A su vez, el RC del CTC, sin haber man"
+        },
+        {
+          "surface": "Xeraco",
+          "char_start": 2004,
+          "char_end": 2010,
+          "heading": "1 RESUMEN",
+          "page": 5,
+          "evidence": "salida para el tren 24279, desde la vía 2 de Tavernes. A su vez, el RC del CTC, sin haber mandado establecer bloqueo de Xeraco a Tavernes, autoriza al 24294 el rebase de la señal de salida S2/2 de Xeraco (lado Tavernes), con orden de reconocimien"
+        },
+        {
+          "surface": "Xeraco",
+          "char_start": 2081,
+          "char_end": 2087,
+          "heading": "1 RESUMEN",
+          "page": 5,
+          "evidence": "C, sin haber mandado establecer bloqueo de Xeraco a Tavernes, autoriza al 24294 el rebase de la señal de salida S2/2 de Xeraco (lado Tavernes), con orden de reconocimiento de aguja A1 a invertido. Seguidamente, el RC detecta que se ha producido l"
+        },
+        {
+          "surface": "Xeraco",
+          "char_start": 2249,
+          "char_end": 2255,
+          "heading": "1 RESUMEN",
+          "page": 5,
+          "evidence": "nto de aguja A1 a invertido. Seguidamente, el RC detecta que se ha producido la salida del tren 24279 de Tavernes hacia Xeraco, e inmediatamente ordena la detención del tren 24294 y, a continuación, la del tren 24279. El maquinista"
+        },
+        {
+          "surface": "Xeraco",
+          "char_start": 2475,
+          "char_end": 2481,
+          "heading": "1 RESUMEN",
+          "page": 5,
+          "evidence": "4279. El maquinista del tren 24294 confirma que se ha detenido y que no ha llegado a rebasar la señal de entrada E1 de Xeraco, por lo que se halla protegido por ésta. Por su parte el tren 24279 no ha llegado a rebasar la señal avanzada 417 que s"
+        },
+        {
+          "surface": "estación de Xeraco",
+          "char_start": 3929,
+          "char_end": 3949,
+          "heading": "2.2 ÁMBITO Y LÍMITES DE LA INVESTIGACIÓN",
+          "page": 8,
+          "evidence": ". En la posterior fase de investigación se ha ampliado el análisis al funcionamiento del enclavamiento de la estación de Xeraco y los procedimientos aplicados durante el incidente. ## 3.1.1 Descripción Tipo de suceso: Incidente operacional (inc"
+        },
+        {
+          "surface": "Xeraco",
+          "char_start": 3943,
+          "char_end": 3949,
+          "heading": "2.2 ÁMBITO Y LÍMITES DE LA INVESTIGACIÓN",
+          "page": 8,
+          "evidence": "ior fase de investigación se ha ampliado el análisis al funcionamiento del enclavamiento de la estación de Xeraco y los procedimientos aplicados durante el incidente. ## 3.1.1 Descripción Tipo de suceso: Incidente operacional (inc"
+        },
+        {
+          "surface": "Estación de Xeraco",
+          "char_start": 4165,
+          "char_end": 4183,
+          "heading": "3.1.1 Descripción",
+          "page": 12,
+          "evidence": "cidente operacional (incumplimiento de las normas de bloqueo) Día y Hora: Miércoles, 4 de marzo de 2020, 22:34 h Lugar: Estación de Xeraco Línea: 344 Gandía - Silla Tramo: Xeraco - Tavernes de la Valldigna Estación más cercana: Xeraco Municipio: Xeraco Provi"
+        },
+        {
+          "surface": "Xeraco",
+          "char_start": 4177,
+          "char_end": 4183,
+          "heading": "3.1.1 Descripción",
+          "page": 12,
+          "evidence": "acional (incumplimiento de las normas de bloqueo) Día y Hora: Miércoles, 4 de marzo de 2020, 22:34 h Lugar: Estación de Xeraco Línea: 344 Gandía - Silla Tramo: Xeraco - Tavernes de la Valldigna Estación más cercana: Xeraco Municipio: Xeraco Provi"
+        },
+        {
+          "surface": "Xeraco",
+          "char_start": 4217,
+          "char_end": 4223,
+          "heading": "3.1.1 Descripción",
+          "page": 12,
+          "evidence": "bloqueo) Día y Hora: Miércoles, 4 de marzo de 2020, 22:34 h Lugar: Estación de Xeraco Línea: 344 Gandía - Silla Tramo: Xeraco - Tavernes de la Valldigna Estación más cercana: Xeraco Municipio: Xeraco Provincia: Valencia Comunidad Comunidad Valen"
+        },
+        {
+          "surface": "Xeraco",
+          "char_start": 4273,
+          "char_end": 4279,
+          "heading": "3.1.1 Descripción",
+          "page": 12,
+          "evidence": "34 h Lugar: Estación de Xeraco Línea: 344 Gandía - Silla Tramo: Xeraco - Tavernes de la Valldigna Estación más cercana: Xeraco Municipio: Xeraco Provincia: Valencia Comunidad Comunidad Valenciana Figura 2: Mapa de situación Los hechos tuvieron lu"
+        },
+        {
+          "surface": "Xeraco",
+          "char_start": 4291,
+          "char_end": 4297,
+          "heading": "3.1.1 Descripción",
+          "page": 12,
+          "evidence": "ón de Xeraco Línea: 344 Gandía - Silla Tramo: Xeraco - Tavernes de la Valldigna Estación más cercana: Xeraco Municipio: Xeraco Provincia: Valencia Comunidad Comunidad Valenciana Figura 2: Mapa de situación Los hechos tuvieron lugar el día 4 de ma"
+        },
+        {
+          "surface": "estación de Xeraco",
+          "char_start": 4436,
+          "char_end": 4454,
+          "heading": "3.1.1 Descripción",
+          "page": 12,
+          "evidence": "a Comunidad Comunidad Valenciana Figura 2: Mapa de situación Los hechos tuvieron lugar el día 4 de marzo de 2020, en la estación de Xeraco perteneciente a la línea 344 Gandía a Silla, provincia de Valencia. Figura 3: Esquema de la línea Con el tren 24272 sit"
+        },
+        {
+          "surface": "Xeraco",
+          "char_start": 4448,
+          "char_end": 4454,
+          "heading": "3.1.1 Descripción",
+          "page": 12,
+          "evidence": "Comunidad Valenciana Figura 2: Mapa de situación Los hechos tuvieron lugar el día 4 de marzo de 2020, en la estación de Xeraco perteneciente a la línea 344 Gandía a Silla, provincia de Valencia. Figura 3: Esquema de la línea Con el tren 24272 sit"
+        },
+        {
+          "surface": "estación de Xeraco",
+          "char_start": 4597,
+          "char_end": 4615,
+          "heading": "3.1.1 Descripción",
+          "page": 12,
+          "evidence": "ea 344 Gandía a Silla, provincia de Valencia. Figura 3: Esquema de la línea Con el tren 24272 situado en la vía 1 de la estación de Xeraco se manda orden de itinerario de salida, pero no se establece la ruta de salida y la aguja A1 queda intermitente en el e"
+        },
+        {
+          "surface": "Xeraco",
+          "char_start": 4609,
+          "char_end": 4615,
+          "heading": "3.1.1 Descripción",
+          "page": 12,
+          "evidence": "a a Silla, provincia de Valencia. Figura 3: Esquema de la línea Con el tren 24272 situado en la vía 1 de la estación de Xeraco se manda orden de itinerario de salida, pero no se establece la ruta de salida y la aguja A1 queda intermitente en el e"
+        },
+        {
+          "surface": "Xeraco",
+          "char_start": 5448,
+          "char_end": 5454,
+          "heading": "3.1.1 Descripción",
+          "page": 13,
+          "evidence": "de la Valldigna (Tavernes) e informa de la correcta situación de la aguja. Con el tren 24272 circulando en el trayecto Xeraco-Tavernes y el tren 24279 estacionado en la vía 2 de la estación Tavernes (PK 36+976), el tren 24294 se estaciona en la"
+        },
+        {
+          "surface": "estación de Xeraco",
+          "char_start": 5586,
+          "char_end": 5604,
+          "heading": "3.1.1 Descripción",
+          "page": 13,
+          "evidence": "el tren 24279 estacionado en la vía 2 de la estación Tavernes (PK 36+976), el tren 24294 se estaciona en la vía 2 de la estación de Xeraco por la existencia de la avería citada en el desvío A1 de esta estación. El RC del CTC había desactivado los automatismo"
+        },
+        {
+          "surface": "Xeraco",
+          "char_start": 5598,
+          "char_end": 5604,
+          "heading": "3.1.1 Descripción",
+          "page": 13,
+          "evidence": "9 estacionado en la vía 2 de la estación Tavernes (PK 36+976), el tren 24294 se estaciona en la vía 2 de la estación de Xeraco por la existencia de la avería citada en el desvío A1 de esta estación. El RC del CTC había desactivado los automatismo"
+        },
+        {
+          "surface": "Xeraco",
+          "char_start": 5766,
+          "char_end": 5772,
+          "heading": "3.1.1 Descripción",
+          "page": 13,
+          "evidence": "el desvío A1 de esta estación. El RC del CTC había desactivado los automatismos GRP (Gestión de Rutas y Prioridades) de Xeraco y de Gandía Mercancías, pero no de Tavernes. Por ello, cuando el tren 24272 supera la señal de entrada E2 (PK 36+283) d"
+        },
+        {
+          "surface": "Xeraco",
+          "char_start": 6092,
+          "char_end": 6098,
+          "heading": "3.1.1 Descripción",
+          "page": 13,
+          "evidence": "GRP de esta estación lanza automáticamente la ruta al tren 24279 desde la vía 2 de Tavernes hacia la de Xeraco y casi simultáneamente al 24294 se le autoriza indebidamente el rebase de la señal S2/2 de Xeraco por el RC del CTC,"
+        },
+        {
+          "surface": "Xeraco",
+          "char_start": 6192,
+          "char_end": 6198,
+          "heading": "3.1.1 Descripción",
+          "page": 13,
+          "evidence": "nes hacia la de Xeraco y casi simultáneamente al 24294 se le autoriza indebidamente el rebase de la señal S2/2 de Xeraco por el RC del CTC, con reconocimiento de aguja A1. El maquinista del tren 24294 inicia el movimiento de salida desde la"
+        },
+        {
+          "surface": "Xeraco",
+          "char_start": 6328,
+          "char_end": 6334,
+          "heading": "3.1.1 Descripción",
+          "page": 14,
+          "evidence": "del CTC, con reconocimiento de aguja A1. El maquinista del tren 24294 inicia el movimiento de salida desde la vía 2 de Xeraco, reconoce y comunica la correcta posición de la aguja A1 al RC del CTC. En ese momento, éste se percata que ya circula"
+        },
+        {
+          "surface": "Xeraco",
+          "char_start": 6621,
+          "char_end": 6627,
+          "heading": "3.1.1 Descripción",
+          "page": 14,
+          "evidence": "ordena detenerse al tren 24294. Éste último maquinista confirma que se encuentra detenido entre las señales R1 y E1 de Xeraco. El RC del CTC también ordena al maquinista del tren 24279 su detención y que cambie de cabina para retroceder a Tavern"
+        },
+        {
+          "surface": "Xeraco",
+          "char_start": 7894,
+          "char_end": 7900,
+          "heading": "Descripción de la línea",
+          "page": 15,
+          "evidence": "/m2): 702 plazas/unidad. - Año de puesta en servicio: 1996. ## Descripción de la línea Las estaciones de Tavernes y de Xeraco se ubican en los PK 36+976 y PK 43+488 de la línea 344 Gandía a Silla respectivamente. El trayecto es de vía única elec"
+        },
+        {
+          "surface": "estaciones de Xeraco",
+          "char_start": 8211,
+          "char_end": 8231,
+          "heading": "Señalización, bloqueo y protección de tren",
+          "page": 16,
+          "evidence": "AU) con control de tráfico centralizado (CTC). ## Señalización, bloqueo y protección de tren Los enclavamientos de las estaciones de Xeraco y Tavernes son eléctricos. Todas las señales, excepto las de retroceso y maniobras, están dotadas de sus correspondient"
+        },
+        {
+          "surface": "Xeraco",
+          "char_start": 8225,
+          "char_end": 8231,
+          "heading": "Señalización, bloqueo y protección de tren",
+          "page": 16,
+          "evidence": "l de tráfico centralizado (CTC). ## Señalización, bloqueo y protección de tren Los enclavamientos de las estaciones de Xeraco y Tavernes son eléctricos. Todas las señales, excepto las de retroceso y maniobras, están dotadas de sus correspondient"
+        },
+        {
+          "surface": "estación de Xeraco",
+          "char_start": 9746,
+          "char_end": 9764,
+          "heading": "De la declaración del Responsable de Circulación:",
+          "page": 18,
+          "evidence": "te ## De la declaración del Responsable de Circulación: El RC del CTC realiza el cruce del tren 24272 y el 24277 en la estación de Xeraco: el primero (sentido Silla) espera en vía 1, mientras el segundo (sentido Gandía) pasa por la vía 2. Según el RC, las ó"
+        },
+        {
+          "surface": "Xeraco",
+          "char_start": 9758,
+          "char_end": 9764,
+          "heading": "De la declaración del Responsable de Circulación:",
+          "page": 18,
+          "evidence": "declaración del Responsable de Circulación: El RC del CTC realiza el cruce del tren 24272 y el 24277 en la estación de Xeraco: el primero (sentido Silla) espera en vía 1, mientras el segundo (sentido Gandía) pasa por la vía 2. Según el RC, las ó"
+        },
+        {
+          "surface": "Xeraco",
+          "char_start": 10421,
+          "char_end": 10427,
+          "heading": "De la declaración del Responsable de Circulación:",
+          "page": 18,
+          "evidence": "enes para apartado del primero en la estación de Catarroja. Tras el cruce de los trenes 24272 y 24277, el GRP de Xeraco actúa para lanzar el itinerario del tren 24272 desde vía 1 hacia Tavernes. No obstante, el RC observa que el cambio nº"
+        },
+        {
+          "surface": "estación de Xeraco",
+          "char_start": 10627,
+          "char_end": 10645,
+          "heading": "De la declaración del Responsable de Circulación:",
+          "page": 18,
+          "evidence": "bstante, el RC observa que el cambio nº 1 no da comprobación (parpadea). Ante esto desactiva el automatismo (GRP) de la estación de Xeraco y actúa sobre el DAI (Disolución Artificial de Itinerario) de vía 1. También intenta mover individualment"
+        },
+        {
+          "surface": "Xeraco",
+          "char_start": 10639,
+          "char_end": 10645,
+          "heading": "De la declaración del Responsable de Circulación:",
+          "page": 18,
+          "evidence": "RC observa que el cambio nº 1 no da comprobación (parpadea). Ante esto desactiva el automatismo (GRP) de la estación de Xeraco y actúa sobre el DAI (Disolución Artificial de Itinerario) de vía 1. También intenta mover individualment"
+        },
+        {
+          "surface": "Xeraco",
+          "char_start": 10964,
+          "char_end": 10970,
+          "heading": "De la declaración del Responsable de Circulación:",
+          "page": 18,
+          "evidence": "ninguna de ellas. Asimismo, desactiva el automatismo GRP de la estación de Gandía una vez que ha salido de ella, hacia Xeraco, el tren 24294. Debido al problema con el desvío, la salida de los trenes hacia Tavernes se tendría que hacer mediante"
+        },
+        {
+          "surface": "Xeraco",
+          "char_start": 11923,
+          "char_end": 11929,
+          "heading": "De la declaración del Responsable de Circulación:",
+          "page": 20,
+          "evidence": "vía 2 por el lado Gandía. Como en ese momento el tren 24294 (proveniente de Gandía) ya está detenido en la señal E2 de Xeraco, la maniobra se debe realizar autorizando rebase de señal S1/1. Una vez situado en la vía 2, el RC expide el tren 24272"
+        },
+        {
+          "surface": "Xeraco",
+          "char_start": 12468,
+          "char_end": 12474,
+          "heading": "De la declaración del Responsable de Circulación:",
+          "page": 21,
+          "evidence": "visto el espadín totalmente acoplado. El regulador le indica al RC que se pase también el tren 24294 por la vía 2 de Xeraco y que el 24279 espere en Tavernes. El RC hace entrar el tren 24294 en la vía 2 de Xeraco. El RC autoriza al tren 24294"
+        },
+        {
+          "surface": "Xeraco",
+          "char_start": 12557,
+          "char_end": 12563,
+          "heading": "De la declaración del Responsable de Circulación:",
+          "page": 21,
+          "evidence": "el tren 24294 por la vía 2 de Xeraco y que el 24279 espere en Tavernes. El RC hace entrar el tren 24294 en la vía 2 de Xeraco. El RC autoriza al tren 24294 el rebase de la señal de salida desde la vía 2, con reconocimiento de posición de agujas."
+        },
+        {
+          "surface": "Xeraco",
+          "char_start": 12875,
+          "char_end": 12881,
+          "heading": "De la declaración del Responsable de Circulación:",
+          "page": 27,
+          "evidence": "desvío A1 bien acoplado. Al acabar la anterior comunicación con el tren 24294 (sobre el reconocimiento del desvío A1 de Xeraco), el RC se percata que el tren 24279 había efectuado su salida de Tavernes. Tras la detención del tren 24294 llama al t"
+        },
+        {
+          "surface": "Xeraco",
+          "char_start": 13127,
+          "char_end": 13133,
+          "heading": "De la declaración del Responsable de Circulación:",
+          "page": 29,
+          "evidence": "279: en un principio no le contesta; repite llamada y ve que el tren avanza, pero las señales avanzadas y de entrada de Xeraco estaban en parada. No quiso utilizar la llamada de emergencia al tener la seguridad de que tren 24294 estaba detenido."
+        },
+        {
+          "surface": "Xeraco",
+          "char_start": 13386,
+          "char_end": 13392,
+          "heading": "De la declaración del Responsable de Circulación:",
+          "page": 29,
+          "evidence": "cogió la llamada y el RC le dijo que se detuviera, que lo tenían que hacer retroceder a Tavernes por una incidencia en Xeraco. Tras la detención de los trenes, ordena al maquinista del tren 24279 que cambie de cabina y que le avise cuando lo"
+        },
+        {
+          "surface": "Xeraco",
+          "char_start": 13796,
+          "char_end": 13802,
+          "heading": "De la declaración del maquinista del tren 24294:",
+          "page": 20,
+          "evidence": "la realizó su relevo. ## De la declaración del maquinista del tren 24294: Estaba detenido en la señal de entrada E2 de Xeraco desde las 21:50 horas aproximadamente (esta hora correspondería a cerca de las 21:53 en el registro videográ"
+        },
+        {
+          "surface": "Xeraco",
+          "char_start": 14658,
+          "char_end": 14664,
+          "heading": "De la declaración del maquinista del tren 24294:",
+          "page": 22,
+          "evidence": "alida. A las 22:09 horas aproximadamente (que corresponderían a las 22:12 del videográfico) se estaciona en Xeraco (vía 2), momento en el cual verifica que la radiotelefonía se podía usar, al estar libre el canal 66. A las 22:11 horas"
+        },
+        {
+          "surface": "Xeraco",
+          "char_start": 14985,
+          "char_end": 14991,
+          "heading": "De la declaración del maquinista del tren 24294:",
+          "page": 24,
+          "evidence": "l siguiente telefonema: 'de responsable de CTC a maquinista de el tren 24294 autorizo rebase de la señal salida S2/2 de Xeraco con marcha a la vista hasta la señal siguiente, reconociendo cambio nº1 a invertido'. El RC del CTC le comenta en ese m"
+        },
+        {
+          "surface": "estación de Xeraco",
+          "char_start": 16336,
+          "char_end": 16354,
+          "heading": "Conversación entre el Responsable de Circulación y el maquinista del tren 24272, iniciada hacia las 22:03 (22:00 hora del registrador):",
+          "page": 21,
+          "evidence": "registro videográfico), el RC del CTC autoriza al maquinista del tren 24272 el rebase de la señal de salida S2/2 de la estación de Xeraco con marcha a la vista hasta la señal siguiente, y reconociendo itinerario de cambio número 1 a invertido. ## Conversac"
+        },
+        {
+          "surface": "Xeraco",
+          "char_start": 16348,
+          "char_end": 16354,
+          "heading": "Conversación entre el Responsable de Circulación y el maquinista del tren 24272, iniciada hacia las 22:03 (22:00 hora del registrador):",
+          "page": 21,
+          "evidence": "deográfico), el RC del CTC autoriza al maquinista del tren 24272 el rebase de la señal de salida S2/2 de la estación de Xeraco con marcha a la vista hasta la señal siguiente, y reconociendo itinerario de cambio número 1 a invertido. ## Conversac"
+        },
+        {
+          "surface": "estación de Xeraco",
+          "char_start": 16768,
+          "char_end": 16786,
+          "heading": "Conversación entre el Responsable de Circulación y el maquinista del tren 24294, iniciada hacia las 22:10 (22:07 hora del registrador):",
+          "page": 24,
+          "evidence": "ador, aproximadamente 22:14 del videográfico), al maquinista del tren 24294, el rebase de la señal de salida S2/2 de la estación de Xeraco con marcha a la vista hasta la señal siguiente y reconociendo itinerario de cambio número 1 a invertido. #"
+        },
+        {
+          "surface": "Xeraco",
+          "char_start": 16780,
+          "char_end": 16786,
+          "heading": "Conversación entre el Responsable de Circulación y el maquinista del tren 24294, iniciada hacia las 22:10 (22:07 hora del registrador):",
+          "page": 24,
+          "evidence": "madamente 22:14 del videográfico), al maquinista del tren 24294, el rebase de la señal de salida S2/2 de la estación de Xeraco con marcha a la vista hasta la señal siguiente y reconociendo itinerario de cambio número 1 a invertido. #"
+        },
+        {
+          "surface": "estación de Xeraco",
+          "char_start": 17470,
+          "char_end": 17490,
+          "heading": "Datos del registrador de seguridad embarcado en el tren 24294:",
+          "page": 28,
+          "evidence": "o del CTC) ## Datos del registrador de seguridad embarcado en el tren 24294: El tren 24294 realiza parada en la estación de Xeraco. Una vez recibida (vía telefonema) autorización para rebasar la señal S2/2, reinicia la marcha, rebasa la señal y"
+        },
+        {
+          "surface": "Xeraco",
+          "char_start": 17484,
+          "char_end": 17490,
+          "heading": "Datos del registrador de seguridad embarcado en el tren 24294:",
+          "page": 28,
+          "evidence": "Datos del registrador de seguridad embarcado en el tren 24294: El tren 24294 realiza parada en la estación de Xeraco. Una vez recibida (vía telefonema) autorización para rebasar la señal S2/2, reinicia la marcha, rebasa la señal y"
+        },
+        {
+          "surface": "estación de Xeraco",
+          "char_start": 19318,
+          "char_end": 19336,
+          "heading": "4.2.2 Infraestructura",
+          "page": 34,
+          "evidence": "La infraestructura únicamente presentó un fallo, en los problemas de funcionamiento y acoplamiento del desvío A1 de la estación de Xeraco. Estos problemas aparecieron tras el paso del tren 24277 por la vía 2, en sentido Gandía, para cruzarse con el tren 242"
+        },
+        {
+          "surface": "Xeraco",
+          "char_start": 19330,
+          "char_end": 19336,
+          "heading": "4.2.2 Infraestructura",
+          "page": 34,
+          "evidence": "ructura únicamente presentó un fallo, en los problemas de funcionamiento y acoplamiento del desvío A1 de la estación de Xeraco. Estos problemas aparecieron tras el paso del tren 24277 por la vía 2, en sentido Gandía, para cruzarse con el tren 242"
+        },
+        {
+          "surface": "Xeraco",
+          "char_start": 20244,
+          "char_end": 20250,
+          "heading": "4.2.1.2. Expedición o paso de trenes.",
+          "page": 40,
+          "evidence": "e bloqueo, con dispositivos disponibles al efecto. Una vez que el GRP de Tavernes había tomado el bloqueo de Tavernes a Xeraco (apartado 3.2.1, punto 5), el RC no tenía bloqueado el cantón para poder expedir el tren 24294, pero aun así lo hizo co"
+        },
+        {
+          "surface": "estación de Xeraco",
+          "char_start": 22161,
+          "char_end": 22179,
+          "heading": "5.1 RESUMEN DEL ANÁLISIS Y CONCLUSIONES RELACIONADAS CON EL SUCESO",
+          "page": 45,
+          "evidence": "rme a lo previsto para garantizar la seguridad, existiendo únicamente una pérdida de comprobación en el cambio A1 de la estación de Xeraco, debida al deficiente estado del embrague del motor de accionamiento. - -Las comunicaciones funcionaron de forma correc"
+        },
+        {
+          "surface": "Xeraco",
+          "char_start": 22173,
+          "char_end": 22179,
+          "heading": "5.1 RESUMEN DEL ANÁLISIS Y CONCLUSIONES RELACIONADAS CON EL SUCESO",
+          "page": 45,
+          "evidence": "visto para garantizar la seguridad, existiendo únicamente una pérdida de comprobación en el cambio A1 de la estación de Xeraco, debida al deficiente estado del embrague del motor de accionamiento. - -Las comunicaciones funcionaron de forma correc"
+        },
+        {
+          "surface": "estación de Xeraco",
+          "char_start": 22358,
+          "char_end": 22376,
+          "heading": "5.1 RESUMEN DEL ANÁLISIS Y CONCLUSIONES RELACIONADAS CON EL SUCESO",
+          "page": 45,
+          "evidence": "ionamiento. - -Las comunicaciones funcionaron de forma correcta. - -Cuando el tren 24294 se estaciona en la vía 2 de la estación de Xeraco, por la existencia de una avería en el desvío A1 de la estación, el RC del CTC desactiva los automatismos (GRP) de Xera"
+        },
+        {
+          "surface": "Xeraco",
+          "char_start": 22370,
+          "char_end": 22376,
+          "heading": "5.1 RESUMEN DEL ANÁLISIS Y CONCLUSIONES RELACIONADAS CON EL SUCESO",
+          "page": 45,
+          "evidence": "- -Las comunicaciones funcionaron de forma correcta. - -Cuando el tren 24294 se estaciona en la vía 2 de la estación de Xeraco, por la existencia de una avería en el desvío A1 de la estación, el RC del CTC desactiva los automatismos (GRP) de Xera"
+        },
+        {
+          "surface": "Xeraco",
+          "char_start": 22492,
+          "char_end": 22498,
+          "heading": "5.1 RESUMEN DEL ANÁLISIS Y CONCLUSIONES RELACIONADAS CON EL SUCESO",
+          "page": 45,
+          "evidence": "raco, por la existencia de una avería en el desvío A1 de la estación, el RC del CTC desactiva los automatismos (GRP) de Xeraco y de Gandía Mercancías, pero no lo hace en Tavernes. Al no desactivar el GRP de Tavernes, este sistema continúa orden"
+        },
+        {
+          "surface": "Xeraco",
+          "char_start": 23000,
+          "char_end": 23006,
+          "heading": "5.1 RESUMEN DEL ANÁLISIS Y CONCLUSIONES RELACIONADAS CON EL SUCESO",
+          "page": 45,
+          "evidence": "el tren 24294. - -Al expedir el tren 24294 con autorización de rebase, cuando el GRP ha tomado el bloqueo de Tavernes a Xeraco, el RC del CTC incumple el artículo 4.2.1.2 del Reglamento de Circulación Ferroviaria. - -Además, al no desa"
+        },
+        {
+          "surface": "Xeraco",
+          "char_start": 23442,
+          "char_end": 23448,
+          "heading": "5.1 RESUMEN DEL ANÁLISIS Y CONCLUSIONES RELACIONADAS CON EL SUCESO",
+          "page": 45,
+          "evidence": "dos'. No obstante, puede considerarse que la consigna no es precisa al referirse a 'estaciones afectadas' (Xeraco) pero no a las colaterales (una de ellas Tavernes). Por otra parte, el RC reconoce en su declaración que confiaba en qu"
+        },
+        {
+          "surface": "Xeraco",
+          "char_start": 23635,
+          "char_end": 23641,
+          "heading": "5.1 RESUMEN DEL ANÁLISIS Y CONCLUSIONES RELACIONADAS CON EL SUCESO",
+          "page": 45,
+          "evidence": ", el RC reconoce en su declaración que confiaba en que con la circulación del tren 24272 se mantendría el bloqueo entre Xeraco y Tavernes. - -El tren 24279 se encontró las balizas de la señal 389 en vía libre y las de la señal 403 en anuncio de p"
+        },
+        {
+          "surface": "Xeraco",
+          "char_start": 24536,
+          "char_end": 24542,
+          "heading": "Causas directas e inmediatas del suceso:",
+          "page": 46,
+          "evidence": "humano del RC del CTC, que expidió el tren 24294 de manera indebida, al no tener establecido el bloqueo para éste entre Xeraco y Tavernes sin haber previamente desconectado el GRP de Tavernes [VER RECOMENDACIÓN nº 1]. Esto sucedió mientras el"
+        },
+        {
+          "surface": "Xeraco",
+          "char_start": 24810,
+          "char_end": 24816,
+          "heading": "Causas directas e inmediatas del suceso:",
+          "page": 46,
+          "evidence": "haber sido desconectado, había previamente establecido de manera automática el bloqueo en el sentido de Tavernes a Xeraco, y el itinerario y apertura de la señal de salida S1/2 de Tavernes para el tren 24279. ## 5.2 MEDIDAS ADOPTADAS DESDE"
+        },
+        {
+          "surface": "Xeraco",
+          "char_start": 25659,
+          "char_end": 25665,
+          "heading": "5.2 MEDIDAS ADOPTADAS DESDE EL SUCESO",
+          "page": 47,
+          "evidence": "nalizado (BAB) en toda la línea, la instalación de enclavamiento electrónico en todas las estaciones (incluidas Xeraco y Tavernes), la renovación de la señalización lateral y la adaptación del CTC. Esta renovación de la línea fue adjudica"
+        }
+      ]
+    },
+    {
+      "name": "Tavernes de la Valldigna",
+      "surfaces": [
+        "Tavernes",
+        "Tavernes de la Valldigna",
+        "estación Tavernes",
+        "estación de Tavernes",
+        "estaciones de Tavernes"
+      ],
+      "category": "station",
+      "relation": "site",
+      "relation_detail": "station where train 24279 was dispatched",
+      "confidence": 1.0,
+      "mentions": [
+        {
+          "surface": "Tavernes",
+          "char_start": 94,
+          "char_end": 102,
+          "heading": "1 RESUMEN",
+          "page": 5,
+          "evidence": "## 1 RESUMEN El incidente se produce el día 4 de marzo de 2020, en las estaciones de Xeraco y Tavernes (Valencia), y el trayecto entre ambas (que es de vía única). Inicialmente, el tren 24272 está situado en la vía 1 de la"
+        },
+        {
+          "surface": "Tavernes",
+          "char_start": 320,
+          "char_end": 328,
+          "heading": "1 RESUMEN",
+          "page": 5,
+          "evidence": "uado en la vía 1 de la estación de Xeraco (Valencia), y se manda orden de establecimiento de itinerario de salida hacia Tavernes, con el bloqueo establecido de Xeraco a Tavernes * . No obstante, se verifica que la aguja A1 no comprueba en posici"
+        },
+        {
+          "surface": "Tavernes",
+          "char_start": 369,
+          "char_end": 377,
+          "heading": "1 RESUMEN",
+          "page": 5,
+          "evidence": "ia), y se manda orden de establecimiento de itinerario de salida hacia Tavernes, con el bloqueo establecido de Xeraco a Tavernes * . No obstante, se verifica que la aguja A1 no comprueba en posición normal y permanece en posición invertida"
+        },
+        {
+          "surface": "Tavernes",
+          "char_start": 727,
+          "char_end": 735,
+          "heading": "1 RESUMEN",
+          "page": 5,
+          "evidence": "sición invertida a vía 2) y ejecuta diversas órdenes y actuaciones para posicionar en vía 2 al tren y poder expedirlo a Tavernes. En ese lapso de tiempo otro tren, el 24294, se encuentra ante la señal de entrada E2 de Xeraco. El tren 24272 sale"
+        },
+        {
+          "surface": "Tavernes",
+          "char_start": 1005,
+          "char_end": 1013,
+          "heading": "1 RESUMEN",
+          "page": 5,
+          "evidence": "on autorización de rebase de señal S2/2 y orden de reconocimiento de aguja A1, y circula en el trayecto Xeraco-Tavernes; otro tren, el 24279, ya está estacionado en la vía 2 de la estación Tavernes. Mientras tanto, el tren 242"
+        },
+        {
+          "surface": "estación Tavernes",
+          "char_start": 1081,
+          "char_end": 1099,
+          "heading": "1 RESUMEN",
+          "page": 5,
+          "evidence": "e aguja A1, y circula en el trayecto Xeraco-Tavernes; otro tren, el 24279, ya está estacionado en la vía 2 de la estación Tavernes. Mientras tanto, el tren 24294 (que circula a continuación del 24272) se estaciona en la vía 2 de Xeraco. Al te"
+        },
+        {
+          "surface": "Tavernes",
+          "char_start": 1091,
+          "char_end": 1099,
+          "heading": "1 RESUMEN",
+          "page": 5,
+          "evidence": ", y circula en el trayecto Xeraco-Tavernes; otro tren, el 24279, ya está estacionado en la vía 2 de la estación Tavernes. Mientras tanto, el tren 24294 (que circula a continuación del 24272) se estaciona en la vía 2 de Xeraco. Al te"
+        },
+        {
+          "surface": "Tavernes",
+          "char_start": 1262,
+          "char_end": 1270,
+          "heading": "1 RESUMEN",
+          "page": 5,
+          "evidence": "circula a continuación del 24272) se estaciona en la vía 2 de Xeraco. Al tener que expedir los trenes de Xeraco hacia Tavernes con autorizaciones de rebase de las señales de salida por esa banda (debido a la avería en el desvío A1), el RC del CTC"
+        },
+        {
+          "surface": "Tavernes",
+          "char_start": 1500,
+          "char_end": 1508,
+          "heading": "1 RESUMEN",
+          "page": 5,
+          "evidence": "RC del CTC desactiva los automatismos GRP (Gestión de Rutas y Prioridades) de Xeraco y de Gandía Mercancías, pero no de Tavernes. Mientras, el tren 24272 libera el último circuito del trayecto, y seguidamente, se estaciona en vía 1 de Tavernes."
+        },
+        {
+          "surface": "Tavernes",
+          "char_start": 1617,
+          "char_end": 1625,
+          "heading": "1 RESUMEN",
+          "page": 5,
+          "evidence": "de Tavernes. Mientras, el tren 24272 libera el último circuito del trayecto, y seguidamente, se estaciona en vía 1 de Tavernes. Debido a ello se produce entonces el desbloqueo automático del trayecto y a continuación el GRP de la"
+        },
+        {
+          "surface": "estación de Tavernes",
+          "char_start": 1746,
+          "char_end": 1766,
+          "heading": "1 RESUMEN",
+          "page": 5,
+          "evidence": "Debido a ello se produce entonces el desbloqueo automático del trayecto y a continuación el GRP de la estación de Tavernes (que no ha sido desactivado) establece automáticamente el bloqueo de Tavernes a Xeraco, y manda el itinerario de sa"
+        },
+        {
+          "surface": "Tavernes",
+          "char_start": 1758,
+          "char_end": 1766,
+          "heading": "1 RESUMEN",
+          "page": 5,
+          "evidence": "ello se produce entonces el desbloqueo automático del trayecto y a continuación el GRP de la estación de Tavernes (que no ha sido desactivado) establece automáticamente el bloqueo de Tavernes a Xeraco, y manda el itinerario de sa"
+        },
+        {
+          "surface": "Tavernes",
+          "char_start": 1840,
+          "char_end": 1848,
+          "heading": "1 RESUMEN",
+          "page": 5,
+          "evidence": "ntinuación el GRP de la estación de Tavernes (que no ha sido desactivado) establece automáticamente el bloqueo de Tavernes a Xeraco, y manda el itinerario de salida para el tren 24279, desde la vía 2 de Tavernes. A su vez, el RC del CTC, sin"
+        },
+        {
+          "surface": "Tavernes",
+          "char_start": 1929,
+          "char_end": 1937,
+          "heading": "1 RESUMEN",
+          "page": 5,
+          "evidence": "automáticamente el bloqueo de Tavernes a Xeraco, y manda el itinerario de salida para el tren 24279, desde la vía 2 de Tavernes. A su vez, el RC del CTC, sin haber mandado establecer bloqueo de Xeraco a Tavernes, autoriza al 24294 el rebase de la"
+        },
+        {
+          "surface": "Tavernes",
+          "char_start": 2013,
+          "char_end": 2021,
+          "heading": "1 RESUMEN",
+          "page": 5,
+          "evidence": "ra el tren 24279, desde la vía 2 de Tavernes. A su vez, el RC del CTC, sin haber mandado establecer bloqueo de Xeraco a Tavernes, autoriza al 24294 el rebase de la señal de salida S2/2 de Xeraco (lado Tavernes), con orden de reconocimiento de aguja"
+        },
+        {
+          "surface": "Tavernes",
+          "char_start": 2094,
+          "char_end": 2102,
+          "heading": "1 RESUMEN",
+          "page": 5,
+          "evidence": "mandado establecer bloqueo de Xeraco a Tavernes, autoriza al 24294 el rebase de la señal de salida S2/2 de Xeraco (lado Tavernes), con orden de reconocimiento de aguja A1 a invertido. Seguidamente, el RC detecta que se ha producido la salida del tr"
+        },
+        {
+          "surface": "Tavernes",
+          "char_start": 2234,
+          "char_end": 2242,
+          "heading": "1 RESUMEN",
+          "page": 5,
+          "evidence": "de reconocimiento de aguja A1 a invertido. Seguidamente, el RC detecta que se ha producido la salida del tren 24279 de Tavernes hacia Xeraco, e inmediatamente ordena la detención del tren 24294 y, a continuación, la del tren 24279."
+        },
+        {
+          "surface": "Tavernes",
+          "char_start": 2906,
+          "char_end": 2914,
+          "heading": "1 RESUMEN",
+          "page": 5,
+          "evidence": "bloqueo correspondiente con el tren 24279 ya expedido en sentido contrario, con su bloqueo establecido, por el GRP de Tavernes. ## 2.2 ÁMBITO Y LÍMITES DE LA INVESTIGACIÓN Las investigaciones llevadas a cabo por la CIAF tienen como fin"
+        },
+        {
+          "surface": "Tavernes de la Valldigna",
+          "char_start": 4226,
+          "char_end": 4250,
+          "heading": "3.1.1 Descripción",
+          "page": 12,
+          "evidence": "Día y Hora: Miércoles, 4 de marzo de 2020, 22:34 h Lugar: Estación de Xeraco Línea: 344 Gandía - Silla Tramo: Xeraco - Tavernes de la Valldigna Estación más cercana: Xeraco Municipio: Xeraco Provincia: Valencia Comunidad Comunidad Valenciana Figura 2: Mapa de sit"
+        },
+        {
+          "surface": "Tavernes",
+          "char_start": 4226,
+          "char_end": 4234,
+          "heading": "3.1.1 Descripción",
+          "page": 12,
+          "evidence": "Día y Hora: Miércoles, 4 de marzo de 2020, 22:34 h Lugar: Estación de Xeraco Línea: 344 Gandía - Silla Tramo: Xeraco - Tavernes de la Valldigna Estación más cercana: Xeraco Municipio: Xeraco Provincia: Valencia Comunidad Comunidad Valenciana Figur"
+        },
+        {
+          "surface": "Tavernes de la Valldigna",
+          "char_start": 5320,
+          "char_end": 5344,
+          "heading": "3.1.1 Descripción",
+          "page": 13,
+          "evidence": "se de la señal S2/2 y con reconocimiento de la aguja A1 en posición invertida. El maquinista inicia el movimiento hacia Tavernes de la Valldigna (Tavernes) e informa de la correcta situación de la aguja. Con el tren 24272 circulando en el trayecto Xeraco-Tavernes"
+        },
+        {
+          "surface": "Tavernes",
+          "char_start": 5320,
+          "char_end": 5328,
+          "heading": "3.1.1 Descripción",
+          "page": 13,
+          "evidence": "se de la señal S2/2 y con reconocimiento de la aguja A1 en posición invertida. El maquinista inicia el movimiento hacia Tavernes de la Valldigna (Tavernes) e informa de la correcta situación de la aguja. Con el tren 24272 circulando en el trayecto"
+        },
+        {
+          "surface": "Tavernes",
+          "char_start": 5346,
+          "char_end": 5354,
+          "heading": "3.1.1 Descripción",
+          "page": 13,
+          "evidence": "reconocimiento de la aguja A1 en posición invertida. El maquinista inicia el movimiento hacia Tavernes de la Valldigna (Tavernes) e informa de la correcta situación de la aguja. Con el tren 24272 circulando en el trayecto Xeraco-Tavernes y el tren"
+        },
+        {
+          "surface": "Tavernes",
+          "char_start": 5455,
+          "char_end": 5463,
+          "heading": "3.1.1 Descripción",
+          "page": 13,
+          "evidence": "Valldigna (Tavernes) e informa de la correcta situación de la aguja. Con el tren 24272 circulando en el trayecto Xeraco-Tavernes y el tren 24279 estacionado en la vía 2 de la estación Tavernes (PK 36+976), el tren 24294 se estaciona en la vía 2 de"
+        },
+        {
+          "surface": "estación Tavernes",
+          "char_start": 5510,
+          "char_end": 5527,
+          "heading": "3.1.1 Descripción",
+          "page": 13,
+          "evidence": "de la aguja. Con el tren 24272 circulando en el trayecto Xeraco-Tavernes y el tren 24279 estacionado en la vía 2 de la estación Tavernes (PK 36+976), el tren 24294 se estaciona en la vía 2 de la estación de Xeraco por la existencia de la avería citada en e"
+        },
+        {
+          "surface": "Tavernes",
+          "char_start": 5519,
+          "char_end": 5527,
+          "heading": "3.1.1 Descripción",
+          "page": 13,
+          "evidence": "uja. Con el tren 24272 circulando en el trayecto Xeraco-Tavernes y el tren 24279 estacionado en la vía 2 de la estación Tavernes (PK 36+976), el tren 24294 se estaciona en la vía 2 de la estación de Xeraco por la existencia de la avería citada en e"
+        },
+        {
+          "surface": "Tavernes",
+          "char_start": 5808,
+          "char_end": 5816,
+          "heading": "3.1.1 Descripción",
+          "page": 13,
+          "evidence": "TC había desactivado los automatismos GRP (Gestión de Rutas y Prioridades) de Xeraco y de Gandía Mercancías, pero no de Tavernes. Por ello, cuando el tren 24272 supera la señal de entrada E2 (PK 36+283) de Tavernes, se produce el desbloqueo automát"
+        },
+        {
+          "surface": "Tavernes",
+          "char_start": 5894,
+          "char_end": 5902,
+          "heading": "3.1.1 Descripción",
+          "page": 13,
+          "evidence": "de Gandía Mercancías, pero no de Tavernes. Por ello, cuando el tren 24272 supera la señal de entrada E2 (PK 36+283) de Tavernes, se produce el desbloqueo automático del trayecto y, seguidamente, el GRP de esta estación lanza automáticamente la r"
+        },
+        {
+          "surface": "Tavernes",
+          "char_start": 6067,
+          "char_end": 6075,
+          "heading": "3.1.1 Descripción",
+          "page": 13,
+          "evidence": "yecto y, seguidamente, el GRP de esta estación lanza automáticamente la ruta al tren 24279 desde la vía 2 de Tavernes hacia la de Xeraco y casi simultáneamente al 24294 se le autoriza indebidamente el rebase de la señal S2/2 de Xer"
+        },
+        {
+          "surface": "Tavernes",
+          "char_start": 6491,
+          "char_end": 6499,
+          "heading": "3.1.1 Descripción",
+          "page": 14,
+          "evidence": "ición de la aguja A1 al RC del CTC. En ese momento, éste se percata que ya circula por la misma vía el tren 24279 desde Tavernes y ordena detenerse al tren 24294. Éste último maquinista confirma que se encuentra detenido entre las señales R1 y E1 d"
+        },
+        {
+          "surface": "Tavernes",
+          "char_start": 6741,
+          "char_end": 6749,
+          "heading": "3.1.1 Descripción",
+          "page": 14,
+          "evidence": "Xeraco. El RC del CTC también ordena al maquinista del tren 24279 su detención y que cambie de cabina para retroceder a Tavernes. Este tren se detuvo antes de la señal 417 y a una distancia de unos 2.250 metros del tren 24294. ## Obras o trabajos"
+        },
+        {
+          "surface": "estaciones de Tavernes",
+          "char_start": 7866,
+          "char_end": 7888,
+          "heading": "Descripción de la línea",
+          "page": 15,
+          "evidence": "carga máxima (seis viajeros/m2): 702 plazas/unidad. - Año de puesta en servicio: 1996. ## Descripción de la línea Las estaciones de Tavernes y de Xeraco se ubican en los PK 36+976 y PK 43+488 de la línea 344 Gandía a Silla respectivamente. El trayecto es de ví"
+        },
+        {
+          "surface": "Tavernes",
+          "char_start": 7880,
+          "char_end": 7888,
+          "heading": "Descripción de la línea",
+          "page": 15,
+          "evidence": "(seis viajeros/m2): 702 plazas/unidad. - Año de puesta en servicio: 1996. ## Descripción de la línea Las estaciones de Tavernes y de Xeraco se ubican en los PK 36+976 y PK 43+488 de la línea 344 Gandía a Silla respectivamente. El trayecto es de ví"
+        },
+        {
+          "surface": "Tavernes",
+          "char_start": 8234,
+          "char_end": 8242,
+          "heading": "Señalización, bloqueo y protección de tren",
+          "page": 16,
+          "evidence": "ico centralizado (CTC). ## Señalización, bloqueo y protección de tren Los enclavamientos de las estaciones de Xeraco y Tavernes son eléctricos. Todas las señales, excepto las de retroceso y maniobras, están dotadas de sus correspondientes balizas"
+        },
+        {
+          "surface": "Tavernes",
+          "char_start": 10493,
+          "char_end": 10501,
+          "heading": "De la declaración del Responsable de Circulación:",
+          "page": 18,
+          "evidence": "el cruce de los trenes 24272 y 24277, el GRP de Xeraco actúa para lanzar el itinerario del tren 24272 desde vía 1 hacia Tavernes. No obstante, el RC observa que el cambio nº 1 no da comprobación (parpadea). Ante esto desactiva el automatismo (GRP)"
+        },
+        {
+          "surface": "Tavernes",
+          "char_start": 11051,
+          "char_end": 11059,
+          "heading": "De la declaración del Responsable de Circulación:",
+          "page": 19,
+          "evidence": "vez que ha salido de ella, hacia Xeraco, el tren 24294. Debido al problema con el desvío, la salida de los trenes hacia Tavernes se tendría que hacer mediante autorización de rebase. A continuación, el RC del CTC informa al maquinista del tren 2427"
+        },
+        {
+          "surface": "Tavernes",
+          "char_start": 12500,
+          "char_end": 12508,
+          "heading": "De la declaración del Responsable de Circulación:",
+          "page": 21,
+          "evidence": "coplado. El regulador le indica al RC que se pase también el tren 24294 por la vía 2 de Xeraco y que el 24279 espere en Tavernes. El RC hace entrar el tren 24294 en la vía 2 de Xeraco. El RC autoriza al tren 24294 el rebase de la señal de salida de"
+        },
+        {
+          "surface": "Tavernes",
+          "char_start": 12948,
+          "char_end": 12956,
+          "heading": "De la declaración del Responsable de Circulación:",
+          "page": 27,
+          "evidence": "4294 (sobre el reconocimiento del desvío A1 de Xeraco), el RC se percata que el tren 24279 había efectuado su salida de Tavernes. Tras la detención del tren 24294 llama al tren 24279: en un principio no le contesta; repite llamada y ve que el tren"
+        },
+        {
+          "surface": "Tavernes",
+          "char_start": 13355,
+          "char_end": 13363,
+          "heading": "De la declaración del Responsable de Circulación:",
+          "page": 29,
+          "evidence": "estaba detenido. El maquinista cogió la llamada y el RC le dijo que se detuviera, que lo tenían que hacer retroceder a Tavernes por una incidencia en Xeraco. Tras la detención de los trenes, ordena al maquinista del tren 24279 que cambie de cabina"
+        },
+        {
+          "surface": "Tavernes",
+          "char_start": 13556,
+          "char_end": 13564,
+          "heading": "De la declaración del Responsable de Circulación:",
+          "page": 30,
+          "evidence": "maquinista del tren 24279 que cambie de cabina y que le avise cuando lo hubiera hecho, para retrocederlo hasta Tavernes. Al maquinista del tren 24294 no le dio ninguna orden más tras la detención, ya que la operación posterior la reali"
+        },
+        {
+          "surface": "Tavernes",
+          "char_start": 14071,
+          "char_end": 14079,
+          "heading": "De la declaración del maquinista del tren 24294:",
+          "page": 20,
+          "evidence": "tos no habituales del tren que le precedía en la estación (el 24272, que como se ha visto, no pudo salir de vía 1 hacia Tavernes y tuvo que retroceder para realizar salida por la vía 2). Al estar el canal 66 de radiotelefonía ocupado, se puso en co"
+        },
+        {
+          "surface": "Tavernes",
+          "char_start": 15659,
+          "char_end": 15667,
+          "heading": "De la declaración del maquinista del tren 24294:",
+          "page": 31,
+          "evidence": "la marcha. El maquinista pregunta si está expedita la vía y el tren que estaba en el trayecto se encuentra apartado en Tavernes, respondiéndosele que sí, y que puede reanudar la marcha. En ese momento inicia la marcha. Durante la marcha (a las 22:"
+        },
+        {
+          "surface": "Tavernes",
+          "char_start": 15898,
+          "char_end": 15906,
+          "heading": "De la declaración del maquinista del tren 24294:",
+          "page": 31,
+          "evidence": "a las 22:49 horas -22:56 aproximadamente en el videográfico) recibió autorización de rebase de la señal avanzada 388 de Tavernes. Llegó a Tavernes a las 22:55 horas (alrededor de las 23:02 del videográfico). ## Conversación entre el Responsable de"
+        },
+        {
+          "surface": "Tavernes",
+          "char_start": 15916,
+          "char_end": 15924,
+          "heading": "De la declaración del maquinista del tren 24294:",
+          "page": 31,
+          "evidence": "-22:56 aproximadamente en el videográfico) recibió autorización de rebase de la señal avanzada 388 de Tavernes. Llegó a Tavernes a las 22:55 horas (alrededor de las 23:02 del videográfico). ## Conversación entre el Responsable de Circulación y el"
+        },
+        {
+          "surface": "estación de Tavernes",
+          "char_start": 17013,
+          "char_end": 17033,
+          "heading": "Datos del registrador de seguridad embarcado en el tren 24279:",
+          "page": 25,
+          "evidence": "invertido. ## Datos del registrador de seguridad embarcado en el tren 24279: El tren 24279, tras realizar parada en la estación de Tavernes y reiniciar la marcha, pasa por la señal 389 en vía libre y por la 403 en anuncio de parada. (al haber seguido circulan"
+        },
+        {
+          "surface": "Tavernes",
+          "char_start": 17025,
+          "char_end": 17033,
+          "heading": "Datos del registrador de seguridad embarcado en el tren 24279:",
+          "page": 25,
+          "evidence": "## Datos del registrador de seguridad embarcado en el tren 24279: El tren 24279, tras realizar parada en la estación de Tavernes y reiniciar la marcha, pasa por la señal 389 en vía libre y por la 403 en anuncio de parada. (al haber seguido circulan"
+        },
+        {
+          "surface": "Tavernes",
+          "char_start": 18200,
+          "char_end": 18208,
+          "heading": "Conversación entre el Responsable de Circulación y el maquinista del tren 24279, iniciada hacia las 22:17 (22:14 hora del registrador):",
+          "page": 30,
+          "evidence": "l tren 24279 que se detenga y tras éste confirmar la detención le ordena que se cambie de cabina que va a retroceder a Tavernes. ## 13. El CTC autoriza al tren 24294 para que continúe hacia Tavernes Conversación entre el Responsable de Circulació"
+        },
+        {
+          "surface": "Tavernes",
+          "char_start": 18272,
+          "char_end": 18280,
+          "heading": "13. El CTC autoriza al tren 24294 para que continúe hacia Tavernes",
+          "page": 31,
+          "evidence": "a que se cambie de cabina que va a retroceder a Tavernes. ## 13. El CTC autoriza al tren 24294 para que continúe hacia Tavernes Conversación entre el Responsable de Circulación entrante (tras el relevo) y el maquinista del tren 24294, iniciada hac"
+        },
+        {
+          "surface": "Tavernes",
+          "char_start": 18522,
+          "char_end": 18530,
+          "heading": "13. El CTC autoriza al tren 24294 para que continúe hacia Tavernes",
+          "page": 31,
+          "evidence": "las 22:36 (22:33 hora del registrador): El CTC se comunica con el maquinista del tren 24294 que ya puede avanzar hacia Tavernes. ## Administrador de la Infraestructura El administrador de la infraestructura en la que se produjo el suceso es Adif"
+        },
+        {
+          "surface": "Tavernes",
+          "char_start": 20197,
+          "char_end": 20205,
+          "heading": "4.2.1.2. Expedición o paso de trenes.",
+          "page": 40,
+          "evidence": "b) En BAU y BAB, se haya bloqueado el cantón de bloqueo, con dispositivos disponibles al efecto. Una vez que el GRP de Tavernes había tomado el bloqueo de Tavernes a Xeraco (apartado 3.2.1, punto 5), el RC no tenía bloqueado el cantón para poder e"
+        },
+        {
+          "surface": "Tavernes",
+          "char_start": 20233,
+          "char_end": 20241,
+          "heading": "4.2.1.2. Expedición o paso de trenes.",
+          "page": 40,
+          "evidence": "el cantón de bloqueo, con dispositivos disponibles al efecto. Una vez que el GRP de Tavernes había tomado el bloqueo de Tavernes a Xeraco (apartado 3.2.1, punto 5), el RC no tenía bloqueado el cantón para poder expedir el tren 24294, pero aun así l"
+        },
+        {
+          "surface": "Tavernes",
+          "char_start": 22542,
+          "char_end": 22550,
+          "heading": "5.1 RESUMEN DEL ANÁLISIS Y CONCLUSIONES RELACIONADAS CON EL SUCESO",
+          "page": 45,
+          "evidence": "A1 de la estación, el RC del CTC desactiva los automatismos (GRP) de Xeraco y de Gandía Mercancías, pero no lo hace en Tavernes. Al no desactivar el GRP de Tavernes, este sistema continúa ordenando el establecimiento del bloqueo y el itin"
+        },
+        {
+          "surface": "Tavernes",
+          "char_start": 22579,
+          "char_end": 22587,
+          "heading": "5.1 RESUMEN DEL ANÁLISIS Y CONCLUSIONES RELACIONADAS CON EL SUCESO",
+          "page": 45,
+          "evidence": "activa los automatismos (GRP) de Xeraco y de Gandía Mercancías, pero no lo hace en Tavernes. Al no desactivar el GRP de Tavernes, este sistema continúa ordenando el establecimiento del bloqueo y el itinerario de salida con la apertura"
+        },
+        {
+          "surface": "Tavernes",
+          "char_start": 22989,
+          "char_end": 22997,
+          "heading": "5.1 RESUMEN DEL ANÁLISIS Y CONCLUSIONES RELACIONADAS CON EL SUCESO",
+          "page": 45,
+          "evidence": "aquinista del tren 24294. - -Al expedir el tren 24294 con autorización de rebase, cuando el GRP ha tomado el bloqueo de Tavernes a Xeraco, el RC del CTC incumple el artículo 4.2.1.2 del Reglamento de Circulación Ferroviaria. - -Además, a"
+        },
+        {
+          "surface": "Tavernes",
+          "char_start": 23143,
+          "char_end": 23151,
+          "heading": "5.1 RESUMEN DEL ANÁLISIS Y CONCLUSIONES RELACIONADAS CON EL SUCESO",
+          "page": 45,
+          "evidence": "TC incumple el artículo 4.2.1.2 del Reglamento de Circulación Ferroviaria. - -Además, al no desactivar el GRP de Tavernes, el RC del CTC incumple la consigna del GRP AOI 28/17 , que indica que en caso de incidencias o averías el GRP debe se"
+        },
+        {
+          "surface": "Tavernes",
+          "char_start": 23490,
+          "char_end": 23498,
+          "heading": "5.1 RESUMEN DEL ANÁLISIS Y CONCLUSIONES RELACIONADAS CON EL SUCESO",
+          "page": 45,
+          "evidence": "a consigna no es precisa al referirse a 'estaciones afectadas' (Xeraco) pero no a las colaterales (una de ellas Tavernes). Por otra parte, el RC reconoce en su declaración que confiaba en que con la circulación del tren 24272 se mantendría"
+        },
+        {
+          "surface": "Tavernes",
+          "char_start": 23644,
+          "char_end": 23652,
+          "heading": "5.1 RESUMEN DEL ANÁLISIS Y CONCLUSIONES RELACIONADAS CON EL SUCESO",
+          "page": 45,
+          "evidence": "econoce en su declaración que confiaba en que con la circulación del tren 24272 se mantendría el bloqueo entre Xeraco y Tavernes. - -El tren 24279 se encontró las balizas de la señal 389 en vía libre y las de la señal 403 en anuncio de parada, ante"
+        },
+        {
+          "surface": "Tavernes",
+          "char_start": 24545,
+          "char_end": 24553,
+          "heading": "Causas directas e inmediatas del suceso:",
+          "page": 46,
+          "evidence": "l RC del CTC, que expidió el tren 24294 de manera indebida, al no tener establecido el bloqueo para éste entre Xeraco y Tavernes sin haber previamente desconectado el GRP de Tavernes [VER RECOMENDACIÓN nº 1]. Esto sucedió mientras el GRP de T"
+        },
+        {
+          "surface": "Tavernes",
+          "char_start": 24599,
+          "char_end": 24607,
+          "heading": "Causas directas e inmediatas del suceso:",
+          "page": 46,
+          "evidence": "bida, al no tener establecido el bloqueo para éste entre Xeraco y Tavernes sin haber previamente desconectado el GRP de Tavernes [VER RECOMENDACIÓN nº 1]. Esto sucedió mientras el GRP de Tavernes, al no haber sido desconectado, había p"
+        },
+        {
+          "surface": "Tavernes",
+          "char_start": 24672,
+          "char_end": 24680,
+          "heading": "Causas directas e inmediatas del suceso:",
+          "page": 46,
+          "evidence": "s sin haber previamente desconectado el GRP de Tavernes [VER RECOMENDACIÓN nº 1]. Esto sucedió mientras el GRP de Tavernes, al no haber sido desconectado, había previamente establecido de manera automática el bloqueo en el sentido de T"
+        },
+        {
+          "surface": "Tavernes",
+          "char_start": 24799,
+          "char_end": 24807,
+          "heading": "Causas directas e inmediatas del suceso:",
+          "page": 46,
+          "evidence": "s, al no haber sido desconectado, había previamente establecido de manera automática el bloqueo en el sentido de Tavernes a Xeraco, y el itinerario y apertura de la señal de salida S1/2 de Tavernes para el tren 24279. ## 5.2 MEDIDAS ADOPTAD"
+        },
+        {
+          "surface": "Tavernes",
+          "char_start": 24875,
+          "char_end": 24883,
+          "heading": "Causas directas e inmediatas del suceso:",
+          "page": 46,
+          "evidence": "nera automática el bloqueo en el sentido de Tavernes a Xeraco, y el itinerario y apertura de la señal de salida S1/2 de Tavernes para el tren 24279. ## 5.2 MEDIDAS ADOPTADAS DESDE EL SUCESO Por parte de Adif , el Responsable de Circulación"
+        },
+        {
+          "surface": "Tavernes",
+          "char_start": 25668,
+          "char_end": 25676,
+          "heading": "5.2 MEDIDAS ADOPTADAS DESDE EL SUCESO",
+          "page": 47,
+          "evidence": "(BAB) en toda la línea, la instalación de enclavamiento electrónico en todas las estaciones (incluidas Xeraco y Tavernes), la renovación de la señalización lateral y la adaptación del CTC. Esta renovación de la línea fue adjudicada por Adif"
+        }
+      ]
+    },
+    {
+      "name": "Gandía",
+      "surfaces": [
+        "Gandía",
+        "estación de Gandía"
+      ],
+      "category": "station",
+      "relation": "route_point",
+      "relation_detail": "origin station of train 24294",
+      "confidence": 1.0,
+      "mentions": [
+        {
+          "surface": "Gandía",
+          "char_start": 1470,
+          "char_end": 1476,
+          "heading": "1 RESUMEN",
+          "page": 5,
+          "evidence": "a avería en el desvío A1), el RC del CTC desactiva los automatismos GRP (Gestión de Rutas y Prioridades) de Xeraco y de Gandía Mercancías, pero no de Tavernes. Mientras, el tren 24272 libera el último circuito del trayecto, y seguidamente, se es"
+        },
+        {
+          "surface": "Gandía",
+          "char_start": 4195,
+          "char_end": 4201,
+          "heading": "3.1.1 Descripción",
+          "page": 12,
+          "evidence": "iento de las normas de bloqueo) Día y Hora: Miércoles, 4 de marzo de 2020, 22:34 h Lugar: Estación de Xeraco Línea: 344 Gandía - Silla Tramo: Xeraco - Tavernes de la Valldigna Estación más cercana: Xeraco Municipio: Xeraco Provincia: Valencia Com"
+        },
+        {
+          "surface": "Gandía",
+          "char_start": 4484,
+          "char_end": 4490,
+          "heading": "3.1.1 Descripción",
+          "page": 12,
+          "evidence": "de situación Los hechos tuvieron lugar el día 4 de marzo de 2020, en la estación de Xeraco perteneciente a la línea 344 Gandía a Silla, provincia de Valencia. Figura 3: Esquema de la línea Con el tren 24272 situado en la vía 1 de la estación de X"
+        },
+        {
+          "surface": "Gandía",
+          "char_start": 5112,
+          "char_end": 5118,
+          "heading": "3.1.1 Descripción",
+          "page": 13,
+          "evidence": "a invertido, se detiene e informa. El RC del CTC ordena entonces al maquinista retroceder y realizar maniobra por lado Gandía para pasarlo a vía 2. Desde ésta el tren 24272 se expide con autorización de rebase de la señal S2/2 y con reconocimien"
+        },
+        {
+          "surface": "Gandía",
+          "char_start": 5778,
+          "char_end": 5784,
+          "heading": "3.1.1 Descripción",
+          "page": 13,
+          "evidence": "de esta estación. El RC del CTC había desactivado los automatismos GRP (Gestión de Rutas y Prioridades) de Xeraco y de Gandía Mercancías, pero no de Tavernes. Por ello, cuando el tren 24272 supera la señal de entrada E2 (PK 36+283) de Tavernes,"
+        },
+        {
+          "surface": "Gandía",
+          "char_start": 7956,
+          "char_end": 7962,
+          "heading": "Descripción de la línea",
+          "page": 15,
+          "evidence": "# Descripción de la línea Las estaciones de Tavernes y de Xeraco se ubican en los PK 36+976 y PK 43+488 de la línea 344 Gandía a Silla respectivamente. El trayecto es de vía única electrificada, de ancho ibérico, dispone de ASFA y de bloqueo auto"
+        },
+        {
+          "surface": "Gandía",
+          "char_start": 9839,
+          "char_end": 9845,
+          "heading": "De la declaración del Responsable de Circulación:",
+          "page": 18,
+          "evidence": "ren 24272 y el 24277 en la estación de Xeraco: el primero (sentido Silla) espera en vía 1, mientras el segundo (sentido Gandía) pasa por la vía 2. Según el RC, las órdenes y operaciones en el CTC las realizó solo, y no existió ninguna dificultad"
+        },
+        {
+          "surface": "estación de Gandía",
+          "char_start": 10908,
+          "char_end": 10926,
+          "heading": "De la declaración del Responsable de Circulación:",
+          "page": 18,
+          "evidence": "posiciones, y el cambio continúa sin dar comprobación en ninguna de ellas. Asimismo, desactiva el automatismo GRP de la estación de Gandía una vez que ha salido de ella, hacia Xeraco, el tren 24294. Debido al problema con el desvío, la salida de los trenes h"
+        },
+        {
+          "surface": "Gandía",
+          "char_start": 10920,
+          "char_end": 10926,
+          "heading": "De la declaración del Responsable de Circulación:",
+          "page": 18,
+          "evidence": "y el cambio continúa sin dar comprobación en ninguna de ellas. Asimismo, desactiva el automatismo GRP de la estación de Gandía una vez que ha salido de ella, hacia Xeraco, el tren 24294. Debido al problema con el desvío, la salida de los trenes h"
+        },
+        {
+          "surface": "Gandía",
+          "char_start": 11822,
+          "char_end": 11828,
+          "heading": "De la declaración del Responsable de Circulación:",
+          "page": 20,
+          "evidence": "ena al maquinista del tren 24272 que retroceda por la vía 1, para realizar la maniobra para pasarlo a vía 2 por el lado Gandía. Como en ese momento el tren 24294 (proveniente de Gandía) ya está detenido en la señal E2 de Xeraco, la maniobra se de"
+        },
+        {
+          "surface": "Gandía",
+          "char_start": 11880,
+          "char_end": 11886,
+          "heading": "De la declaración del Responsable de Circulación:",
+          "page": 20,
+          "evidence": "1, para realizar la maniobra para pasarlo a vía 2 por el lado Gandía. Como en ese momento el tren 24294 (proveniente de Gandía) ya está detenido en la señal E2 de Xeraco, la maniobra se debe realizar autorizando rebase de señal S1/1. Una vez situ"
+        },
+        {
+          "surface": "Gandía",
+          "char_start": 19165,
+          "char_end": 19171,
+          "heading": "Administrador de la Infraestructura",
+          "page": 33,
+          "evidence": "oordinados por un supervisor. La banda de circulación afectada por el incidente era la de Valencia Fuente de San Luis a Gandía. ## 4.2.2 Infraestructura La infraestructura únicamente presentó un fallo, en los problemas de funcionamiento y acopla"
+        },
+        {
+          "surface": "Gandía",
+          "char_start": 19419,
+          "char_end": 19425,
+          "heading": "4.2.2 Infraestructura",
+          "page": 34,
+          "evidence": "el desvío A1 de la estación de Xeraco. Estos problemas aparecieron tras el paso del tren 24277 por la vía 2, en sentido Gandía, para cruzarse con el tren 24272, que esperaba en vía 1. El problema con el desvío fue inmediatamente detectado por el"
+        },
+        {
+          "surface": "Gandía",
+          "char_start": 22504,
+          "char_end": 22510,
+          "heading": "5.1 RESUMEN DEL ANÁLISIS Y CONCLUSIONES RELACIONADAS CON EL SUCESO",
+          "page": 45,
+          "evidence": "existencia de una avería en el desvío A1 de la estación, el RC del CTC desactiva los automatismos (GRP) de Xeraco y de Gandía Mercancías, pero no lo hace en Tavernes. Al no desactivar el GRP de Tavernes, este sistema continúa ordenando el es"
+        }
+      ]
+    },
+    {
+      "name": "344",
+      "surfaces": [
+        "344 Gandía - Silla",
+        "344 Gandía a Silla",
+        "línea 344 Gandía a Silla",
+        "344"
+      ],
+      "category": "line",
+      "relation": "site",
+      "relation_detail": "line where incident occurred",
+      "confidence": 1.0,
+      "mentions": [
+        {
+          "surface": "344",
+          "char_start": 4191,
+          "char_end": 4194,
+          "heading": "3.1.1 Descripción",
+          "page": 12,
+          "evidence": "plimiento de las normas de bloqueo) Día y Hora: Miércoles, 4 de marzo de 2020, 22:34 h Lugar: Estación de Xeraco Línea: 344 Gandía - Silla Tramo: Xeraco - Tavernes de la Valldigna Estación más cercana: Xeraco Municipio: Xeraco Provincia: Valen"
+        },
+        {
+          "surface": "344 Gandía - Silla",
+          "char_start": 4191,
+          "char_end": 4209,
+          "heading": "3.1.1 Descripción",
+          "page": 12,
+          "evidence": "plimiento de las normas de bloqueo) Día y Hora: Miércoles, 4 de marzo de 2020, 22:34 h Lugar: Estación de Xeraco Línea: 344 Gandía - Silla Tramo: Xeraco - Tavernes de la Valldigna Estación más cercana: Xeraco Municipio: Xeraco Provincia: Valencia Comunidad C"
+        },
+        {
+          "surface": "línea 344 Gandía a Silla",
+          "char_start": 4474,
+          "char_end": 4498,
+          "heading": "3.1.1 Descripción",
+          "page": 12,
+          "evidence": "a 2: Mapa de situación Los hechos tuvieron lugar el día 4 de marzo de 2020, en la estación de Xeraco perteneciente a la línea 344 Gandía a Silla, provincia de Valencia. Figura 3: Esquema de la línea Con el tren 24272 situado en la vía 1 de la estación de Xeraco se"
+        },
+        {
+          "surface": "344",
+          "char_start": 4480,
+          "char_end": 4483,
+          "heading": "3.1.1 Descripción",
+          "page": 12,
+          "evidence": "apa de situación Los hechos tuvieron lugar el día 4 de marzo de 2020, en la estación de Xeraco perteneciente a la línea 344 Gandía a Silla, provincia de Valencia. Figura 3: Esquema de la línea Con el tren 24272 situado en la vía 1 de la estaci"
+        },
+        {
+          "surface": "344 Gandía a Silla",
+          "char_start": 4480,
+          "char_end": 4498,
+          "heading": "3.1.1 Descripción",
+          "page": 12,
+          "evidence": "apa de situación Los hechos tuvieron lugar el día 4 de marzo de 2020, en la estación de Xeraco perteneciente a la línea 344 Gandía a Silla, provincia de Valencia. Figura 3: Esquema de la línea Con el tren 24272 situado en la vía 1 de la estación de Xeraco se"
+        },
+        {
+          "surface": "línea 344 Gandía a Silla",
+          "char_start": 7946,
+          "char_end": 7970,
+          "heading": "Descripción de la línea",
+          "page": 15,
+          "evidence": ": 1996. ## Descripción de la línea Las estaciones de Tavernes y de Xeraco se ubican en los PK 36+976 y PK 43+488 de la línea 344 Gandía a Silla respectivamente. El trayecto es de vía única electrificada, de ancho ibérico, dispone de ASFA y de bloqueo automático ("
+        },
+        {
+          "surface": "344",
+          "char_start": 7952,
+          "char_end": 7955,
+          "heading": "Descripción de la línea",
+          "page": 15,
+          "evidence": ". ## Descripción de la línea Las estaciones de Tavernes y de Xeraco se ubican en los PK 36+976 y PK 43+488 de la línea 344 Gandía a Silla respectivamente. El trayecto es de vía única electrificada, de ancho ibérico, dispone de ASFA y de bloqu"
+        },
+        {
+          "surface": "344 Gandía a Silla",
+          "char_start": 7952,
+          "char_end": 7970,
+          "heading": "Descripción de la línea",
+          "page": 15,
+          "evidence": ". ## Descripción de la línea Las estaciones de Tavernes y de Xeraco se ubican en los PK 36+976 y PK 43+488 de la línea 344 Gandía a Silla respectivamente. El trayecto es de vía única electrificada, de ancho ibérico, dispone de ASFA y de bloqueo automático ("
+        }
+      ]
+    },
+    {
+      "name": "aguja A1",
+      "surfaces": [
+        "aguja A1",
+        "desvío A1",
+        "cambio nº 1",
+        "desvío nº1",
+        "desvío 1",
+        "cambio A1",
+        "cambio número 1",
+        "A1"
+      ],
+      "category": "switch",
+      "relation": "site",
+      "relation_detail": "switch with detection failure",
+      "confidence": 1.0,
+      "mentions": [
+        {
+          "surface": "aguja A1",
+          "char_start": 414,
+          "char_end": 422,
+          "heading": "1 RESUMEN",
+          "page": 5,
+          "evidence": "tinerario de salida hacia Tavernes, con el bloqueo establecido de Xeraco a Tavernes * . No obstante, se verifica que la aguja A1 no comprueba en posición normal y permanece en posición invertida (hacia vía 2), según comprobación visual"
+        },
+        {
+          "surface": "A1",
+          "char_start": 420,
+          "char_end": 422,
+          "heading": "1 RESUMEN",
+          "page": 5,
+          "evidence": "rio de salida hacia Tavernes, con el bloqueo establecido de Xeraco a Tavernes * . No obstante, se verifica que la aguja A1 no comprueba en posición normal y permanece en posición invertida (hacia vía 2), según comprobación visual"
+        },
+        {
+          "surface": "aguja A1",
+          "char_start": 963,
+          "char_end": 971,
+          "heading": "1 RESUMEN",
+          "page": 5,
+          "evidence": "24272 sale de la vía 2 de Xeraco con autorización de rebase de señal S2/2 y orden de reconocimiento de aguja A1, y circula en el trayecto Xeraco-Tavernes; otro tren, el 24279, ya está estacionado en la vía 2 de la estación"
+        },
+        {
+          "surface": "A1",
+          "char_start": 969,
+          "char_end": 971,
+          "heading": "1 RESUMEN",
+          "page": 5,
+          "evidence": "sale de la vía 2 de Xeraco con autorización de rebase de señal S2/2 y orden de reconocimiento de aguja A1, y circula en el trayecto Xeraco-Tavernes; otro tren, el 24279, ya está estacionado en la vía 2 de la estación"
+        },
+        {
+          "surface": "desvío A1",
+          "char_start": 1365,
+          "char_end": 1374,
+          "heading": "1 RESUMEN",
+          "page": 5,
+          "evidence": "de Xeraco hacia Tavernes con autorizaciones de rebase de las señales de salida por esa banda (debido a la avería en el desvío A1), el RC del CTC desactiva los automatismos GRP (Gestión de Rutas y Prioridades) de Xeraco y de Gandía Mercancías, pero"
+        },
+        {
+          "surface": "A1",
+          "char_start": 1372,
+          "char_end": 1374,
+          "heading": "1 RESUMEN",
+          "page": 5,
+          "evidence": "aco hacia Tavernes con autorizaciones de rebase de las señales de salida por esa banda (debido a la avería en el desvío A1), el RC del CTC desactiva los automatismos GRP (Gestión de Rutas y Prioridades) de Xeraco y de Gandía Mercancías, pero"
+        },
+        {
+          "surface": "aguja A1",
+          "char_start": 2136,
+          "char_end": 2144,
+          "heading": "1 RESUMEN",
+          "page": 5,
+          "evidence": "ernes, autoriza al 24294 el rebase de la señal de salida S2/2 de Xeraco (lado Tavernes), con orden de reconocimiento de aguja A1 a invertido. Seguidamente, el RC detecta que se ha producido la salida del tren 24279 de Tavernes hacia Xeraco, e inme"
+        },
+        {
+          "surface": "A1",
+          "char_start": 2142,
+          "char_end": 2144,
+          "heading": "1 RESUMEN",
+          "page": 5,
+          "evidence": "autoriza al 24294 el rebase de la señal de salida S2/2 de Xeraco (lado Tavernes), con orden de reconocimiento de aguja A1 a invertido. Seguidamente, el RC detecta que se ha producido la salida del tren 24279 de Tavernes hacia Xeraco, e inme"
+        },
+        {
+          "surface": "aguja A1",
+          "char_start": 4700,
+          "char_end": 4708,
+          "heading": "3.1.1 Descripción",
+          "page": 12,
+          "evidence": "n la vía 1 de la estación de Xeraco se manda orden de itinerario de salida, pero no se establece la ruta de salida y la aguja A1 queda intermitente en el enclavamiento sin comprobar. Seguidamente, el RC del CTC informa al maquinista y le cursa tele"
+        },
+        {
+          "surface": "A1",
+          "char_start": 4706,
+          "char_end": 4708,
+          "heading": "3.1.1 Descripción",
+          "page": 12,
+          "evidence": "ía 1 de la estación de Xeraco se manda orden de itinerario de salida, pero no se establece la ruta de salida y la aguja A1 queda intermitente en el enclavamiento sin comprobar. Seguidamente, el RC del CTC informa al maquinista y le cursa tele"
+        },
+        {
+          "surface": "aguja A1",
+          "char_start": 4909,
+          "char_end": 4917,
+          "heading": "3.1.1 Descripción",
+          "page": 13,
+          "evidence": "C informa al maquinista y le cursa telefonema autorizando el rebase de la señal de salida S2/1 con reconocimiento de la aguja A1 a posición normal. El maquinista al llegar a la aguja verifica su posición a invertido, se detiene e informa. El RC del"
+        },
+        {
+          "surface": "A1",
+          "char_start": 4915,
+          "char_end": 4917,
+          "heading": "3.1.1 Descripción",
+          "page": 13,
+          "evidence": "rma al maquinista y le cursa telefonema autorizando el rebase de la señal de salida S2/1 con reconocimiento de la aguja A1 a posición normal. El maquinista al llegar a la aguja verifica su posición a invertido, se detiene e informa. El RC del"
+        },
+        {
+          "surface": "aguja A1",
+          "char_start": 5247,
+          "char_end": 5255,
+          "heading": "3.1.1 Descripción",
+          "page": 13,
+          "evidence": "arlo a vía 2. Desde ésta el tren 24272 se expide con autorización de rebase de la señal S2/2 y con reconocimiento de la aguja A1 en posición invertida. El maquinista inicia el movimiento hacia Tavernes de la Valldigna (Tavernes) e informa de la cor"
+        },
+        {
+          "surface": "A1",
+          "char_start": 5253,
+          "char_end": 5255,
+          "heading": "3.1.1 Descripción",
+          "page": 13,
+          "evidence": "vía 2. Desde ésta el tren 24272 se expide con autorización de rebase de la señal S2/2 y con reconocimiento de la aguja A1 en posición invertida. El maquinista inicia el movimiento hacia Tavernes de la Valldigna (Tavernes) e informa de la cor"
+        },
+        {
+          "surface": "desvío A1",
+          "char_start": 5649,
+          "char_end": 5658,
+          "heading": "3.1.1 Descripción",
+          "page": 13,
+          "evidence": "PK 36+976), el tren 24294 se estaciona en la vía 2 de la estación de Xeraco por la existencia de la avería citada en el desvío A1 de esta estación. El RC del CTC había desactivado los automatismos GRP (Gestión de Rutas y Prioridades) de Xeraco y de"
+        },
+        {
+          "surface": "A1",
+          "char_start": 5656,
+          "char_end": 5658,
+          "heading": "3.1.1 Descripción",
+          "page": 13,
+          "evidence": "76), el tren 24294 se estaciona en la vía 2 de la estación de Xeraco por la existencia de la avería citada en el desvío A1 de esta estación. El RC del CTC había desactivado los automatismos GRP (Gestión de Rutas y Prioridades) de Xeraco y de"
+        },
+        {
+          "surface": "aguja A1",
+          "char_start": 6240,
+          "char_end": 6248,
+          "heading": "3.1.1 Descripción",
+          "page": 13,
+          "evidence": "nte al 24294 se le autoriza indebidamente el rebase de la señal S2/2 de Xeraco por el RC del CTC, con reconocimiento de aguja A1. El maquinista del tren 24294 inicia el movimiento de salida desde la vía 2 de Xeraco, reconoce y comunica la correcta"
+        },
+        {
+          "surface": "A1",
+          "char_start": 6246,
+          "char_end": 6248,
+          "heading": "3.1.1 Descripción",
+          "page": 13,
+          "evidence": "24294 se le autoriza indebidamente el rebase de la señal S2/2 de Xeraco por el RC del CTC, con reconocimiento de aguja A1. El maquinista del tren 24294 inicia el movimiento de salida desde la vía 2 de Xeraco, reconoce y comunica la correcta"
+        },
+        {
+          "surface": "aguja A1",
+          "char_start": 6383,
+          "char_end": 6391,
+          "heading": "3.1.1 Descripción",
+          "page": 14,
+          "evidence": "del tren 24294 inicia el movimiento de salida desde la vía 2 de Xeraco, reconoce y comunica la correcta posición de la aguja A1 al RC del CTC. En ese momento, éste se percata que ya circula por la misma vía el tren 24279 desde Tavernes y ordena de"
+        },
+        {
+          "surface": "A1",
+          "char_start": 6389,
+          "char_end": 6391,
+          "heading": "3.1.1 Descripción",
+          "page": 14,
+          "evidence": "ren 24294 inicia el movimiento de salida desde la vía 2 de Xeraco, reconoce y comunica la correcta posición de la aguja A1 al RC del CTC. En ese momento, éste se percata que ya circula por la misma vía el tren 24279 desde Tavernes y ordena de"
+        },
+        {
+          "surface": "cambio nº 1",
+          "char_start": 10537,
+          "char_end": 10548,
+          "heading": "De la declaración del Responsable de Circulación:",
+          "page": 18,
+          "evidence": "de Xeraco actúa para lanzar el itinerario del tren 24272 desde vía 1 hacia Tavernes. No obstante, el RC observa que el cambio nº 1 no da comprobación (parpadea). Ante esto desactiva el automatismo (GRP) de la estación de Xeraco y actúa sobre el D"
+        },
+        {
+          "surface": "desvío A1",
+          "char_start": 10770,
+          "char_end": 10779,
+          "heading": "De la declaración del Responsable de Circulación:",
+          "page": 18,
+          "evidence": "ctúa sobre el DAI (Disolución Artificial de Itinerario) de vía 1. También intenta mover individualmente el desvío A1 a ambas posiciones, y el cambio continúa sin dar comprobación en ninguna de ellas. Asimismo, desactiva el automatismo G"
+        },
+        {
+          "surface": "A1",
+          "char_start": 10777,
+          "char_end": 10779,
+          "heading": "De la declaración del Responsable de Circulación:",
+          "page": 18,
+          "evidence": "obre el DAI (Disolución Artificial de Itinerario) de vía 1. También intenta mover individualmente el desvío A1 a ambas posiciones, y el cambio continúa sin dar comprobación en ninguna de ellas. Asimismo, desactiva el automatismo G"
+        },
+        {
+          "surface": "aguja A1",
+          "char_start": 11352,
+          "char_end": 11360,
+          "heading": "De la declaración del Responsable de Circulación:",
+          "page": 19,
+          "evidence": "comprueba, y le cursa telefonema autorizando el rebase de la señal de salida S2/1 (PK 43+287) con reconocimiento de la aguja A1 (PK 43+221) a posición normal. Al llegar a la aguja, el maquinista verifica su posición a invertido, se detiene e infor"
+        },
+        {
+          "surface": "A1",
+          "char_start": 11358,
+          "char_end": 11360,
+          "heading": "De la declaración del Responsable de Circulación:",
+          "page": 19,
+          "evidence": "ueba, y le cursa telefonema autorizando el rebase de la señal de salida S2/1 (PK 43+287) con reconocimiento de la aguja A1 (PK 43+221) a posición normal. Al llegar a la aguja, el maquinista verifica su posición a invertido, se detiene e infor"
+        },
+        {
+          "surface": "desvío nº1",
+          "char_start": 11664,
+          "char_end": 11674,
+          "heading": "De la declaración del Responsable de Circulación:",
+          "page": 20,
+          "evidence": "anda movimiento a posición normal, pero el maquinista le informa de que el desvío no se mueve. El RC del CTC bloquea el desvío nº1 en posición invertida y ordena al maquinista del tren 24272 que retroceda por la vía 1, para realizar la maniobra para"
+        },
+        {
+          "surface": "aguja A1",
+          "char_start": 12133,
+          "char_end": 12141,
+          "heading": "De la declaración del Responsable de Circulación:",
+          "page": 21,
+          "evidence": "la vía 2, el RC expide el tren 24272 con autorización de rebase de la señal S2/2 (PK 43+287) y con reconocimiento de la aguja A1 en posición invertida. Cuando el maquinista del tren 24272 pasa por el desvío 1 (en posición desviada) saliendo de vía"
+        },
+        {
+          "surface": "A1",
+          "char_start": 12139,
+          "char_end": 12141,
+          "heading": "De la declaración del Responsable de Circulación:",
+          "page": 21,
+          "evidence": "2, el RC expide el tren 24272 con autorización de rebase de la señal S2/2 (PK 43+287) y con reconocimiento de la aguja A1 en posición invertida. Cuando el maquinista del tren 24272 pasa por el desvío 1 (en posición desviada) saliendo de vía"
+        },
+        {
+          "surface": "desvío 1",
+          "char_start": 12213,
+          "char_end": 12221,
+          "heading": "De la declaración del Responsable de Circulación:",
+          "page": 21,
+          "evidence": "(PK 43+287) y con reconocimiento de la aguja A1 en posición invertida. Cuando el maquinista del tren 24272 pasa por el desvío 1 (en posición desviada) saliendo de vía 2, informa al RC de que la aguja estaba en posición correcta, pero"
+        },
+        {
+          "surface": "desvío A1",
+          "char_start": 12755,
+          "char_end": 12764,
+          "heading": "De la declaración del Responsable de Circulación:",
+          "page": 25,
+          "evidence": "vía 2, con reconocimiento de posición de agujas. El maquinista del tren 24294 le informa de que ha visto el espadín del desvío A1 bien acoplado. Al acabar la anterior comunicación con el tren 24294 (sobre el reconocimiento del desvío A1 de Xeraco),"
+        },
+        {
+          "surface": "A1",
+          "char_start": 12762,
+          "char_end": 12764,
+          "heading": "De la declaración del Responsable de Circulación:",
+          "page": 25,
+          "evidence": "con reconocimiento de posición de agujas. El maquinista del tren 24294 le informa de que ha visto el espadín del desvío A1 bien acoplado. Al acabar la anterior comunicación con el tren 24294 (sobre el reconocimiento del desvío A1 de Xeraco),"
+        },
+        {
+          "surface": "desvío A1",
+          "char_start": 12862,
+          "char_end": 12871,
+          "heading": "De la declaración del Responsable de Circulación:",
+          "page": 27,
+          "evidence": "espadín del desvío A1 bien acoplado. Al acabar la anterior comunicación con el tren 24294 (sobre el reconocimiento del desvío A1 de Xeraco), el RC se percata que el tren 24279 había efectuado su salida de Tavernes. Tras la detención del tren 24294"
+        },
+        {
+          "surface": "A1",
+          "char_start": 12869,
+          "char_end": 12871,
+          "heading": "De la declaración del Responsable de Circulación:",
+          "page": 27,
+          "evidence": "n del desvío A1 bien acoplado. Al acabar la anterior comunicación con el tren 24294 (sobre el reconocimiento del desvío A1 de Xeraco), el RC se percata que el tren 24279 había efectuado su salida de Tavernes. Tras la detención del tren 24294"
+        },
+        {
+          "surface": "cambio A1",
+          "char_start": 15307,
+          "char_end": 15317,
+          "heading": "De la declaración del maquinista del tren 24294:",
+          "page": 25,
+          "evidence": "a siguiente estación. Tras haber recibido la autorización del RC, inicia la marcha desde la vía 2, reconoce y rebasa el cambio A1, e informa al RC del CTC que el cambio se encontraba en la posición correcta (invertida). A las 22:29 ho"
+        },
+        {
+          "surface": "A1",
+          "char_start": 15315,
+          "char_end": 15317,
+          "heading": "De la declaración del maquinista del tren 24294:",
+          "page": 25,
+          "evidence": "nte estación. Tras haber recibido la autorización del RC, inicia la marcha desde la vía 2, reconoce y rebasa el cambio A1, e informa al RC del CTC que el cambio se encontraba en la posición correcta (invertida). A las 22:29 ho"
+        },
+        {
+          "surface": "cambio número 1",
+          "char_start": 16432,
+          "char_end": 16447,
+          "heading": "Conversación entre el Responsable de Circulación y el maquinista del tren 24272, iniciada hacia las 22:03 (22:00 hora del registrador):",
+          "page": 21,
+          "evidence": "al de salida S2/2 de la estación de Xeraco con marcha a la vista hasta la señal siguiente, y reconociendo itinerario de cambio número 1 a invertido. ## Conversación entre el Responsable de Circulación y el maquinista del tren 24294, iniciada hacia las 22"
+        },
+        {
+          "surface": "cambio número 1",
+          "char_start": 16872,
+          "char_end": 16889,
+          "heading": "Conversación entre el Responsable de Circulación y el maquinista del tren 24294, iniciada hacia las 22:10 (22:07 hora del registrador):",
+          "page": 24,
+          "evidence": "lida S2/2 de la estación de Xeraco con marcha a la vista hasta la señal siguiente y reconociendo itinerario de cambio número 1 a invertido. ## Datos del registrador de seguridad embarcado en el tren 24279: El tren 24279, tras realizar parada en"
+        },
+        {
+          "surface": "desvío A1",
+          "char_start": 19302,
+          "char_end": 19311,
+          "heading": "4.2.2 Infraestructura",
+          "page": 34,
+          "evidence": "Infraestructura La infraestructura únicamente presentó un fallo, en los problemas de funcionamiento y acoplamiento del desvío A1 de la estación de Xeraco. Estos problemas aparecieron tras el paso del tren 24277 por la vía 2, en sentido Gandía, para"
+        },
+        {
+          "surface": "A1",
+          "char_start": 19309,
+          "char_end": 19311,
+          "heading": "4.2.2 Infraestructura",
+          "page": 34,
+          "evidence": "structura La infraestructura únicamente presentó un fallo, en los problemas de funcionamiento y acoplamiento del desvío A1 de la estación de Xeraco. Estos problemas aparecieron tras el paso del tren 24277 por la vía 2, en sentido Gandía, para"
+        },
+        {
+          "surface": "cambio A1",
+          "char_start": 22145,
+          "char_end": 22154,
+          "heading": "5.1 RESUMEN DEL ANÁLISIS Y CONCLUSIONES RELACIONADAS CON EL SUCESO",
+          "page": 45,
+          "evidence": "rectamente conforme a lo previsto para garantizar la seguridad, existiendo únicamente una pérdida de comprobación en el cambio A1 de la estación de Xeraco, debida al deficiente estado del embrague del motor de accionamiento. - -Las comunicaciones fu"
+        },
+        {
+          "surface": "A1",
+          "char_start": 22152,
+          "char_end": 22154,
+          "heading": "5.1 RESUMEN DEL ANÁLISIS Y CONCLUSIONES RELACIONADAS CON EL SUCESO",
+          "page": 45,
+          "evidence": "nte conforme a lo previsto para garantizar la seguridad, existiendo únicamente una pérdida de comprobación en el cambio A1 de la estación de Xeraco, debida al deficiente estado del embrague del motor de accionamiento. - -Las comunicaciones fu"
+        },
+        {
+          "surface": "desvío A1",
+          "char_start": 22416,
+          "char_end": 22425,
+          "heading": "5.1 RESUMEN DEL ANÁLISIS Y CONCLUSIONES RELACIONADAS CON EL SUCESO",
+          "page": 45,
+          "evidence": "recta. - -Cuando el tren 24294 se estaciona en la vía 2 de la estación de Xeraco, por la existencia de una avería en el desvío A1 de la estación, el RC del CTC desactiva los automatismos (GRP) de Xeraco y de Gandía Mercancías, pero no lo hace en Tav"
+        },
+        {
+          "surface": "A1",
+          "char_start": 22423,
+          "char_end": 22425,
+          "heading": "5.1 RESUMEN DEL ANÁLISIS Y CONCLUSIONES RELACIONADAS CON EL SUCESO",
+          "page": 45,
+          "evidence": "- -Cuando el tren 24294 se estaciona en la vía 2 de la estación de Xeraco, por la existencia de una avería en el desvío A1 de la estación, el RC del CTC desactiva los automatismos (GRP) de Xeraco y de Gandía Mercancías, pero no lo hace en Tav"
+        }
+      ]
+    },
+    {
+      "name": "señal de salida S2/1",
+      "surfaces": [
+        "señal de salida S2/1",
+        "señal S2/1",
+        "S2/1"
+      ],
+      "category": "signal",
+      "relation": "site",
+      "relation_detail": "exit signal passed at danger with authorization",
+      "confidence": 1.0,
+      "mentions": [
+        {
+          "surface": "señal de salida S2/1",
+          "char_start": 4863,
+          "char_end": 4883,
+          "heading": "3.1.1 Descripción",
+          "page": 13,
+          "evidence": "ento sin comprobar. Seguidamente, el RC del CTC informa al maquinista y le cursa telefonema autorizando el rebase de la señal de salida S2/1 con reconocimiento de la aguja A1 a posición normal. El maquinista al llegar a la aguja verifica su posición a invertid"
+        },
+        {
+          "surface": "S2/1",
+          "char_start": 4879,
+          "char_end": 4883,
+          "heading": "3.1.1 Descripción",
+          "page": 13,
+          "evidence": "ar. Seguidamente, el RC del CTC informa al maquinista y le cursa telefonema autorizando el rebase de la señal de salida S2/1 con reconocimiento de la aguja A1 a posición normal. El maquinista al llegar a la aguja verifica su posición a invertid"
+        },
+        {
+          "surface": "señal de salida S2/1",
+          "char_start": 11294,
+          "char_end": 11314,
+          "heading": "De la declaración del Responsable de Circulación:",
+          "page": 19,
+          "evidence": "24272 (que espera la salida en vía 1) de que el desvío no comprueba, y le cursa telefonema autorizando el rebase de la señal de salida S2/1 (PK 43+287) con reconocimiento de la aguja A1 (PK 43+221) a posición normal. Al llegar a la aguja, el maquinista verifi"
+        },
+        {
+          "surface": "S2/1",
+          "char_start": 11310,
+          "char_end": 11314,
+          "heading": "De la declaración del Responsable de Circulación:",
+          "page": 19,
+          "evidence": "ra la salida en vía 1) de que el desvío no comprueba, y le cursa telefonema autorizando el rebase de la señal de salida S2/1 (PK 43+287) con reconocimiento de la aguja A1 (PK 43+221) a posición normal. Al llegar a la aguja, el maquinista verifi"
+        }
+      ]
+    },
+    {
+      "name": "señal de salida S2/2",
+      "surfaces": [
+        "señal S2/2",
+        "señal de salida S2/2",
+        "señal de salida S2/2 de Xeraco",
+        "S2/2"
+      ],
+      "category": "signal",
+      "relation": "site",
+      "relation_detail": "exit signal passed at danger with authorization",
+      "confidence": 1.0,
+      "mentions": [
+        {
+          "surface": "señal S2/2",
+          "char_start": 919,
+          "char_end": 930,
+          "heading": "1 RESUMEN",
+          "page": 5,
+          "evidence": "la señal de entrada E2 de Xeraco. El tren 24272 sale de la vía 2 de Xeraco con autorización de rebase de señal S2/2 y orden de reconocimiento de aguja A1, y circula en el trayecto Xeraco-Tavernes; otro tren, el 24279, ya está estaci"
+        },
+        {
+          "surface": "S2/2",
+          "char_start": 926,
+          "char_end": 930,
+          "heading": "1 RESUMEN",
+          "page": 5,
+          "evidence": "l de entrada E2 de Xeraco. El tren 24272 sale de la vía 2 de Xeraco con autorización de rebase de señal S2/2 y orden de reconocimiento de aguja A1, y circula en el trayecto Xeraco-Tavernes; otro tren, el 24279, ya está estaci"
+        },
+        {
+          "surface": "señal de salida S2/2",
+          "char_start": 2057,
+          "char_end": 2077,
+          "heading": "1 RESUMEN",
+          "page": 5,
+          "evidence": ". A su vez, el RC del CTC, sin haber mandado establecer bloqueo de Xeraco a Tavernes, autoriza al 24294 el rebase de la señal de salida S2/2 de Xeraco (lado Tavernes), con orden de reconocimiento de aguja A1 a invertido. Seguidamente, el RC detecta que se ha p"
+        },
+        {
+          "surface": "señal de salida S2/2 de Xeraco",
+          "char_start": 2057,
+          "char_end": 2087,
+          "heading": "1 RESUMEN",
+          "page": 5,
+          "evidence": ". A su vez, el RC del CTC, sin haber mandado establecer bloqueo de Xeraco a Tavernes, autoriza al 24294 el rebase de la señal de salida S2/2 de Xeraco (lado Tavernes), con orden de reconocimiento de aguja A1 a invertido. Seguidamente, el RC detecta que se ha producido l"
+        },
+        {
+          "surface": "S2/2",
+          "char_start": 2073,
+          "char_end": 2077,
+          "heading": "1 RESUMEN",
+          "page": 5,
+          "evidence": "C del CTC, sin haber mandado establecer bloqueo de Xeraco a Tavernes, autoriza al 24294 el rebase de la señal de salida S2/2 de Xeraco (lado Tavernes), con orden de reconocimiento de aguja A1 a invertido. Seguidamente, el RC detecta que se ha p"
+        },
+        {
+          "surface": "señal S2/2",
+          "char_start": 5209,
+          "char_end": 5219,
+          "heading": "3.1.1 Descripción",
+          "page": 13,
+          "evidence": "izar maniobra por lado Gandía para pasarlo a vía 2. Desde ésta el tren 24272 se expide con autorización de rebase de la señal S2/2 y con reconocimiento de la aguja A1 en posición invertida. El maquinista inicia el movimiento hacia Tavernes de la Vall"
+        },
+        {
+          "surface": "S2/2",
+          "char_start": 5215,
+          "char_end": 5219,
+          "heading": "3.1.1 Descripción",
+          "page": 13,
+          "evidence": "aniobra por lado Gandía para pasarlo a vía 2. Desde ésta el tren 24272 se expide con autorización de rebase de la señal S2/2 y con reconocimiento de la aguja A1 en posición invertida. El maquinista inicia el movimiento hacia Tavernes de la Vall"
+        },
+        {
+          "surface": "señal S2/2",
+          "char_start": 6178,
+          "char_end": 6188,
+          "heading": "3.1.1 Descripción",
+          "page": 13,
+          "evidence": "2 de Tavernes hacia la de Xeraco y casi simultáneamente al 24294 se le autoriza indebidamente el rebase de la señal S2/2 de Xeraco por el RC del CTC, con reconocimiento de aguja A1. El maquinista del tren 24294 inicia el movimiento de salid"
+        },
+        {
+          "surface": "S2/2",
+          "char_start": 6184,
+          "char_end": 6188,
+          "heading": "3.1.1 Descripción",
+          "page": 13,
+          "evidence": "e Tavernes hacia la de Xeraco y casi simultáneamente al 24294 se le autoriza indebidamente el rebase de la señal S2/2 de Xeraco por el RC del CTC, con reconocimiento de aguja A1. El maquinista del tren 24294 inicia el movimiento de salid"
+        },
+        {
+          "surface": "señal S2/2",
+          "char_start": 12083,
+          "char_end": 12093,
+          "heading": "De la declaración del Responsable de Circulación:",
+          "page": 21,
+          "evidence": "orizando rebase de señal S1/1. Una vez situado en la vía 2, el RC expide el tren 24272 con autorización de rebase de la señal S2/2 (PK 43+287) y con reconocimiento de la aguja A1 en posición invertida. Cuando el maquinista del tren 24272 pasa por el"
+        },
+        {
+          "surface": "S2/2",
+          "char_start": 12089,
+          "char_end": 12093,
+          "heading": "De la declaración del Responsable de Circulación:",
+          "page": 21,
+          "evidence": "do rebase de señal S1/1. Una vez situado en la vía 2, el RC expide el tren 24272 con autorización de rebase de la señal S2/2 (PK 43+287) y con reconocimiento de la aguja A1 en posición invertida. Cuando el maquinista del tren 24272 pasa por el"
+        },
+        {
+          "surface": "S2/2",
+          "char_start": 14977,
+          "char_end": 14981,
+          "heading": "De la declaración del maquinista del tren 24294:",
+          "page": 24,
+          "evidence": "efonía el siguiente telefonema: 'de responsable de CTC a maquinista de el tren 24294 autorizo rebase de la señal salida S2/2 de Xeraco con marcha a la vista hasta la señal siguiente, reconociendo cambio nº1 a invertido'. El RC del CTC le coment"
+        },
+        {
+          "surface": "señal de salida S2/2",
+          "char_start": 16309,
+          "char_end": 16329,
+          "heading": "Conversación entre el Responsable de Circulación y el maquinista del tren 24272, iniciada hacia las 22:03 (22:00 hora del registrador):",
+          "page": 21,
+          "evidence": "madamente las 22:07 del registro videográfico), el RC del CTC autoriza al maquinista del tren 24272 el rebase de la señal de salida S2/2 de la estación de Xeraco con marcha a la vista hasta la señal siguiente, y reconociendo itinerario de cambio número 1 a"
+        },
+        {
+          "surface": "S2/2",
+          "char_start": 16325,
+          "char_end": 16329,
+          "heading": "Conversación entre el Responsable de Circulación y el maquinista del tren 24272, iniciada hacia las 22:03 (22:00 hora del registrador):",
+          "page": 21,
+          "evidence": "22:07 del registro videográfico), el RC del CTC autoriza al maquinista del tren 24272 el rebase de la señal de salida S2/2 de la estación de Xeraco con marcha a la vista hasta la señal siguiente, y reconociendo itinerario de cambio número 1 a"
+        },
+        {
+          "surface": "señal de salida S2/2",
+          "char_start": 16741,
+          "char_end": 16761,
+          "heading": "Conversación entre el Responsable de Circulación y el maquinista del tren 24294, iniciada hacia las 22:10 (22:07 hora del registrador):",
+          "page": 24,
+          "evidence": "za (22:11 horas del registrador, aproximadamente 22:14 del videográfico), al maquinista del tren 24294, el rebase de la señal de salida S2/2 de la estación de Xeraco con marcha a la vista hasta la señal siguiente y reconociendo itinerario de cambio n"
+        },
+        {
+          "surface": "S2/2",
+          "char_start": 16757,
+          "char_end": 16761,
+          "heading": "Conversación entre el Responsable de Circulación y el maquinista del tren 24294, iniciada hacia las 22:10 (22:07 hora del registrador):",
+          "page": 24,
+          "evidence": "del registrador, aproximadamente 22:14 del videográfico), al maquinista del tren 24294, el rebase de la señal de salida S2/2 de la estación de Xeraco con marcha a la vista hasta la señal siguiente y reconociendo itinerario de cambio n"
+        },
+        {
+          "surface": "señal S2/2",
+          "char_start": 17560,
+          "char_end": 17570,
+          "heading": "Datos del registrador de seguridad embarcado en el tren 24294:",
+          "page": 28,
+          "evidence": "294 realiza parada en la estación de Xeraco. Una vez recibida (vía telefonema) autorización para rebasar la señal S2/2, reinicia la marcha, rebasa la señal y se detiene, antes de llegar a la señal E1 (PK 42+921). (al haber seguido circula"
+        },
+        {
+          "surface": "S2/2",
+          "char_start": 17566,
+          "char_end": 17570,
+          "heading": "Datos del registrador de seguridad embarcado en el tren 24294:",
+          "page": 28,
+          "evidence": "ealiza parada en la estación de Xeraco. Una vez recibida (vía telefonema) autorización para rebasar la señal S2/2, reinicia la marcha, rebasa la señal y se detiene, antes de llegar a la señal E1 (PK 42+921). (al haber seguido circula"
+        }
+      ]
+    },
+    {
+      "name": "señal S1/1",
+      "surfaces": [
+        "señal S1/1",
+        "S1/1"
+      ],
+      "category": "signal",
+      "relation": "site",
+      "relation_detail": "signal passed for shunting maneuver",
+      "confidence": 1.0,
+      "mentions": [
+        {
+          "surface": "señal S1/1",
+          "char_start": 11982,
+          "char_end": 11992,
+          "heading": "De la declaración del Responsable de Circulación:",
+          "page": 20,
+          "evidence": "4 (proveniente de Gandía) ya está detenido en la señal E2 de Xeraco, la maniobra se debe realizar autorizando rebase de señal S1/1. Una vez situado en la vía 2, el RC expide el tren 24272 con autorización de rebase de la señal S2/2 (PK 43+287) y con"
+        },
+        {
+          "surface": "S1/1",
+          "char_start": 11988,
+          "char_end": 11992,
+          "heading": "De la declaración del Responsable de Circulación:",
+          "page": 20,
+          "evidence": "veniente de Gandía) ya está detenido en la señal E2 de Xeraco, la maniobra se debe realizar autorizando rebase de señal S1/1. Una vez situado en la vía 2, el RC expide el tren 24272 con autorización de rebase de la señal S2/2 (PK 43+287) y con"
+        }
+      ]
+    },
+    {
+      "name": "señal de entrada E1 de Xeraco",
+      "surfaces": [
+        "señal de entrada E1 de Xeraco",
+        "señal de entrada E1",
+        "señal E1",
+        "señal E1 de Xeraco",
+        "E1"
+      ],
+      "category": "signal",
+      "relation": "site",
+      "relation_detail": "entrance signal protecting train 24294",
+      "confidence": 1.0,
+      "mentions": [
+        {
+          "surface": "señal de entrada E1 de Xeraco",
+          "char_start": 2452,
+          "char_end": 2481,
+          "heading": "1 RESUMEN",
+          "page": 5,
+          "evidence": "ción, la del tren 24279. El maquinista del tren 24294 confirma que se ha detenido y que no ha llegado a rebasar la señal de entrada E1 de Xeraco, por lo que se halla protegido por ésta. Por su parte el tren 24279 no ha llegado a rebasar la señal avanzada 417 que s"
+        },
+        {
+          "surface": "señal de entrada E1",
+          "char_start": 2452,
+          "char_end": 2471,
+          "heading": "1 RESUMEN",
+          "page": 5,
+          "evidence": "ción, la del tren 24279. El maquinista del tren 24294 confirma que se ha detenido y que no ha llegado a rebasar la señal de entrada E1 de Xeraco, por lo que se halla protegido por ésta. Por su parte el tren 24279 no ha llegado a rebasar la señal avanzada"
+        },
+        {
+          "surface": "E1",
+          "char_start": 2469,
+          "char_end": 2471,
+          "heading": "1 RESUMEN",
+          "page": 5,
+          "evidence": "ren 24279. El maquinista del tren 24294 confirma que se ha detenido y que no ha llegado a rebasar la señal de entrada E1 de Xeraco, por lo que se halla protegido por ésta. Por su parte el tren 24279 no ha llegado a rebasar la señal avanzada"
+        },
+        {
+          "surface": "E1",
+          "char_start": 6615,
+          "char_end": 6617,
+          "heading": "3.1.1 Descripción",
+          "page": 14,
+          "evidence": "rnes y ordena detenerse al tren 24294. Éste último maquinista confirma que se encuentra detenido entre las señales R1 y E1 de Xeraco. El RC del CTC también ordena al maquinista del tren 24279 su detención y que cambie de cabina para retrocede"
+        },
+        {
+          "surface": "señal E1",
+          "char_start": 17643,
+          "char_end": 17651,
+          "heading": "Datos del registrador de seguridad embarcado en el tren 24294:",
+          "page": 28,
+          "evidence": "fonema) autorización para rebasar la señal S2/2, reinicia la marcha, rebasa la señal y se detiene, antes de llegar a la señal E1 (PK 42+921). (al haber seguido circulando el tren, sólo se pudo obtener del registrador la memoria de largo recorrido -"
+        },
+        {
+          "surface": "E1",
+          "char_start": 17649,
+          "char_end": 17651,
+          "heading": "Datos del registrador de seguridad embarcado en el tren 24294:",
+          "page": 28,
+          "evidence": ") autorización para rebasar la señal S2/2, reinicia la marcha, rebasa la señal y se detiene, antes de llegar a la señal E1 (PK 42+921). (al haber seguido circulando el tren, sólo se pudo obtener del registrador la memoria de largo recorrido -"
+        },
+        {
+          "surface": "señal E1",
+          "char_start": 23964,
+          "char_end": 23972,
+          "heading": "5.1 RESUMEN DEL ANÁLISIS Y CONCLUSIONES RELACIONADAS CON EL SUCESO",
+          "page": 46,
+          "evidence": "ebería realizar parada ante la siguiente señal (al tener ésta que indicar 'parada') con el otro tren sin llegar a la señal E1. Así pues, no llegaron ambos trenes a ocupar simultáneamente el mismo cantón, por lo que no existió un riesgo in"
+        },
+        {
+          "surface": "E1",
+          "char_start": 23970,
+          "char_end": 23972,
+          "heading": "5.1 RESUMEN DEL ANÁLISIS Y CONCLUSIONES RELACIONADAS CON EL SUCESO",
+          "page": 46,
+          "evidence": "realizar parada ante la siguiente señal (al tener ésta que indicar 'parada') con el otro tren sin llegar a la señal E1. Así pues, no llegaron ambos trenes a ocupar simultáneamente el mismo cantón, por lo que no existió un riesgo in"
+        }
+      ]
+    },
+    {
+      "name": "señal de entrada E2 de Xeraco",
+      "surfaces": [
+        "señal de entrada E2 de Xeraco",
+        "señal de entrada E2",
+        "señal E2 de Xeraco",
+        "señal E2",
+        "E2"
+      ],
+      "category": "signal",
+      "relation": "site",
+      "relation_detail": "entrance signal where train 24294 waited",
+      "confidence": 1.0,
+      "mentions": [
+        {
+          "surface": "señal de entrada E2 de Xeraco",
+          "char_start": 802,
+          "char_end": 831,
+          "heading": "1 RESUMEN",
+          "page": 5,
+          "evidence": "icionar en vía 2 al tren y poder expedirlo a Tavernes. En ese lapso de tiempo otro tren, el 24294, se encuentra ante la señal de entrada E2 de Xeraco. El tren 24272 sale de la vía 2 de Xeraco con autorización de rebase de señal S2/2 y orden de recono"
+        },
+        {
+          "surface": "señal de entrada E2",
+          "char_start": 802,
+          "char_end": 821,
+          "heading": "1 RESUMEN",
+          "page": 5,
+          "evidence": "icionar en vía 2 al tren y poder expedirlo a Tavernes. En ese lapso de tiempo otro tren, el 24294, se encuentra ante la señal de entrada E2 de Xeraco. El tren 24272 sale de la vía 2 de Xeraco con autorización de rebase de señal S2/2 y orden"
+        },
+        {
+          "surface": "E2",
+          "char_start": 819,
+          "char_end": 821,
+          "heading": "1 RESUMEN",
+          "page": 5,
+          "evidence": "al tren y poder expedirlo a Tavernes. En ese lapso de tiempo otro tren, el 24294, se encuentra ante la señal de entrada E2 de Xeraco. El tren 24272 sale de la vía 2 de Xeraco con autorización de rebase de señal S2/2 y orden"
+        },
+        {
+          "surface": "señal de entrada E2",
+          "char_start": 5859,
+          "char_end": 5878,
+          "heading": "3.1.1 Descripción",
+          "page": 13,
+          "evidence": "de Rutas y Prioridades) de Xeraco y de Gandía Mercancías, pero no de Tavernes. Por ello, cuando el tren 24272 supera la señal de entrada E2 (PK 36+283) de Tavernes, se produce el desbloqueo automático del trayecto y, seguidamente, el GRP de esta estación lanz"
+        },
+        {
+          "surface": "E2",
+          "char_start": 5876,
+          "char_end": 5878,
+          "heading": "3.1.1 Descripción",
+          "page": 13,
+          "evidence": "dades) de Xeraco y de Gandía Mercancías, pero no de Tavernes. Por ello, cuando el tren 24272 supera la señal de entrada E2 (PK 36+283) de Tavernes, se produce el desbloqueo automático del trayecto y, seguidamente, el GRP de esta estación lanz"
+        },
+        {
+          "surface": "señal E2 de Xeraco",
+          "char_start": 11911,
+          "char_end": 11929,
+          "heading": "De la declaración del Responsable de Circulación:",
+          "page": 20,
+          "evidence": "ra pasarlo a vía 2 por el lado Gandía. Como en ese momento el tren 24294 (proveniente de Gandía) ya está detenido en la señal E2 de Xeraco, la maniobra se debe realizar autorizando rebase de señal S1/1. Una vez situado en la vía 2, el RC expide el tren 24272"
+        },
+        {
+          "surface": "señal E2",
+          "char_start": 11911,
+          "char_end": 11919,
+          "heading": "De la declaración del Responsable de Circulación:",
+          "page": 20,
+          "evidence": "ra pasarlo a vía 2 por el lado Gandía. Como en ese momento el tren 24294 (proveniente de Gandía) ya está detenido en la señal E2 de Xeraco, la maniobra se debe realizar autorizando rebase de señal S1/1. Una vez situado en la vía 2, el RC expide el"
+        },
+        {
+          "surface": "E2",
+          "char_start": 11917,
+          "char_end": 11919,
+          "heading": "De la declaración del Responsable de Circulación:",
+          "page": 20,
+          "evidence": "arlo a vía 2 por el lado Gandía. Como en ese momento el tren 24294 (proveniente de Gandía) ya está detenido en la señal E2 de Xeraco, la maniobra se debe realizar autorizando rebase de señal S1/1. Una vez situado en la vía 2, el RC expide el"
+        },
+        {
+          "surface": "señal de entrada E2 de Xeraco",
+          "char_start": 13773,
+          "char_end": 13802,
+          "heading": "De la declaración del maquinista del tren 24294:",
+          "page": 20,
+          "evidence": "la operación posterior la realizó su relevo. ## De la declaración del maquinista del tren 24294: Estaba detenido en la señal de entrada E2 de Xeraco desde las 21:50 horas aproximadamente (esta hora correspondería a cerca de las 21:53 en el registro videográ"
+        },
+        {
+          "surface": "señal de entrada E2",
+          "char_start": 13773,
+          "char_end": 13792,
+          "heading": "De la declaración del maquinista del tren 24294:",
+          "page": 20,
+          "evidence": "la operación posterior la realizó su relevo. ## De la declaración del maquinista del tren 24294: Estaba detenido en la señal de entrada E2 de Xeraco desde las 21:50 horas aproximadamente (esta hora correspondería a cerca de las 21:53 en el registro"
+        },
+        {
+          "surface": "E2",
+          "char_start": 13790,
+          "char_end": 13792,
+          "heading": "De la declaración del maquinista del tren 24294:",
+          "page": 20,
+          "evidence": "erior la realizó su relevo. ## De la declaración del maquinista del tren 24294: Estaba detenido en la señal de entrada E2 de Xeraco desde las 21:50 horas aproximadamente (esta hora correspondería a cerca de las 21:53 en el registro"
+        }
+      ]
+    },
+    {
+      "name": "señal de entrada E2 de Tavernes",
+      "surfaces": [
+        "señal de entrada E2 de Tavernes",
+        "señal de entrada E2 (PK 36+283) de Tavernes",
+        "señal de entrada E2",
+        "señal E2"
+      ],
+      "category": "signal",
+      "relation": "site",
+      "relation_detail": "entrance signal whose passage cleared block",
+      "confidence": 1.0,
+      "mentions": [
+        {
+          "surface": "señal de entrada E2",
+          "char_start": 802,
+          "char_end": 821,
+          "heading": "1 RESUMEN",
+          "page": 5,
+          "evidence": "icionar en vía 2 al tren y poder expedirlo a Tavernes. En ese lapso de tiempo otro tren, el 24294, se encuentra ante la señal de entrada E2 de Xeraco. El tren 24272 sale de la vía 2 de Xeraco con autorización de rebase de señal S2/2 y orden"
+        },
+        {
+          "surface": "señal de entrada E2 (PK 36+283) de Tavernes",
+          "char_start": 5859,
+          "char_end": 5902,
+          "heading": "3.1.1 Descripción",
+          "page": 13,
+          "evidence": "de Rutas y Prioridades) de Xeraco y de Gandía Mercancías, pero no de Tavernes. Por ello, cuando el tren 24272 supera la señal de entrada E2 (PK 36+283) de Tavernes, se produce el desbloqueo automático del trayecto y, seguidamente, el GRP de esta estación lanza automáticamente la r"
+        },
+        {
+          "surface": "señal de entrada E2",
+          "char_start": 5859,
+          "char_end": 5878,
+          "heading": "3.1.1 Descripción",
+          "page": 13,
+          "evidence": "de Rutas y Prioridades) de Xeraco y de Gandía Mercancías, pero no de Tavernes. Por ello, cuando el tren 24272 supera la señal de entrada E2 (PK 36+283) de Tavernes, se produce el desbloqueo automático del trayecto y, seguidamente, el GRP de esta estación lanz"
+        },
+        {
+          "surface": "señal E2",
+          "char_start": 11911,
+          "char_end": 11919,
+          "heading": "De la declaración del Responsable de Circulación:",
+          "page": 20,
+          "evidence": "ra pasarlo a vía 2 por el lado Gandía. Como en ese momento el tren 24294 (proveniente de Gandía) ya está detenido en la señal E2 de Xeraco, la maniobra se debe realizar autorizando rebase de señal S1/1. Una vez situado en la vía 2, el RC expide el"
+        },
+        {
+          "surface": "señal de entrada E2",
+          "char_start": 13773,
+          "char_end": 13792,
+          "heading": "De la declaración del maquinista del tren 24294:",
+          "page": 20,
+          "evidence": "la operación posterior la realizó su relevo. ## De la declaración del maquinista del tren 24294: Estaba detenido en la señal de entrada E2 de Xeraco desde las 21:50 horas aproximadamente (esta hora correspondería a cerca de las 21:53 en el registro"
+        }
+      ]
+    },
+    {
+      "name": "señal R1",
+      "surfaces": [
+        "señal R1",
+        "señales R1",
+        "R1"
+      ],
+      "category": "signal",
+      "relation": "site",
+      "relation_detail": "signal before which train 24294 stopped",
+      "confidence": 1.0,
+      "mentions": [
+        {
+          "surface": "señales R1",
+          "char_start": 6602,
+          "char_end": 6612,
+          "heading": "3.1.1 Descripción",
+          "page": 14,
+          "evidence": "79 desde Tavernes y ordena detenerse al tren 24294. Éste último maquinista confirma que se encuentra detenido entre las señales R1 y E1 de Xeraco. El RC del CTC también ordena al maquinista del tren 24279 su detención y que cambie de cabina para retr"
+        },
+        {
+          "surface": "R1",
+          "char_start": 6610,
+          "char_end": 6612,
+          "heading": "3.1.1 Descripción",
+          "page": 14,
+          "evidence": "Tavernes y ordena detenerse al tren 24294. Éste último maquinista confirma que se encuentra detenido entre las señales R1 y E1 de Xeraco. El RC del CTC también ordena al maquinista del tren 24279 su detención y que cambie de cabina para retr"
+        }
+      ]
+    },
+    {
+      "name": "señal avanzada 417",
+      "surfaces": [
+        "señal avanzada 417",
+        "señal 417",
+        "417"
+      ],
+      "category": "signal",
+      "relation": "site",
+      "relation_detail": "distant signal where train 24279 stopped",
+      "confidence": 1.0,
+      "mentions": [
+        {
+          "surface": "señal avanzada 417",
+          "char_start": 2577,
+          "char_end": 2595,
+          "heading": "1 RESUMEN",
+          "page": 5,
+          "evidence": "de entrada E1 de Xeraco, por lo que se halla protegido por ésta. Por su parte el tren 24279 no ha llegado a rebasar la señal avanzada 417 que se encuentra ordenando parada. * Para mayor claridad, ver croquis en página 17 (figura 5). Se produce un inciden"
+        },
+        {
+          "surface": "417",
+          "char_start": 2592,
+          "char_end": 2595,
+          "heading": "1 RESUMEN",
+          "page": 5,
+          "evidence": "de Xeraco, por lo que se halla protegido por ésta. Por su parte el tren 24279 no ha llegado a rebasar la señal avanzada 417 que se encuentra ordenando parada. * Para mayor claridad, ver croquis en página 17 (figura 5). Se produce un inciden"
+        },
+        {
+          "surface": "señal 417",
+          "char_start": 6783,
+          "char_end": 6792,
+          "heading": "3.1.1 Descripción",
+          "page": 14,
+          "evidence": "quinista del tren 24279 su detención y que cambie de cabina para retroceder a Tavernes. Este tren se detuvo antes de la señal 417 y a una distancia de unos 2.250 metros del tren 24294. ## Obras o trabajos en el lugar o cercanías No existían obras e"
+        },
+        {
+          "surface": "417",
+          "char_start": 6789,
+          "char_end": 6792,
+          "heading": "3.1.1 Descripción",
+          "page": 14,
+          "evidence": "ta del tren 24279 su detención y que cambie de cabina para retroceder a Tavernes. Este tren se detuvo antes de la señal 417 y a una distancia de unos 2.250 metros del tren 24294. ## Obras o trabajos en el lugar o cercanías No existían obras e"
+        }
+      ]
+    },
+    {
+      "name": "señal de salida S1/2",
+      "surfaces": [
+        "señal de salida S1/2 de Tavernes",
+        "señal de salida S1/2",
+        "señal S1/2",
+        "S1/2"
+      ],
+      "category": "signal",
+      "relation": "site",
+      "relation_detail": "exit signal cleared automatically by GRP",
+      "confidence": 1.0,
+      "mentions": [
+        {
+          "surface": "señal de salida S1/2",
+          "char_start": 24851,
+          "char_end": 24871,
+          "heading": "Causas directas e inmediatas del suceso:",
+          "page": 46,
+          "evidence": "amente establecido de manera automática el bloqueo en el sentido de Tavernes a Xeraco, y el itinerario y apertura de la señal de salida S1/2 de Tavernes para el tren 24279. ## 5.2 MEDIDAS ADOPTADAS DESDE EL SUCESO Por parte de Adif , el Responsable de C"
+        },
+        {
+          "surface": "señal de salida S1/2 de Tavernes",
+          "char_start": 24851,
+          "char_end": 24883,
+          "heading": "Causas directas e inmediatas del suceso:",
+          "page": 46,
+          "evidence": "amente establecido de manera automática el bloqueo en el sentido de Tavernes a Xeraco, y el itinerario y apertura de la señal de salida S1/2 de Tavernes para el tren 24279. ## 5.2 MEDIDAS ADOPTADAS DESDE EL SUCESO Por parte de Adif , el Responsable de Circulación"
+        },
+        {
+          "surface": "S1/2",
+          "char_start": 24867,
+          "char_end": 24871,
+          "heading": "Causas directas e inmediatas del suceso:",
+          "page": 46,
+          "evidence": "do de manera automática el bloqueo en el sentido de Tavernes a Xeraco, y el itinerario y apertura de la señal de salida S1/2 de Tavernes para el tren 24279. ## 5.2 MEDIDAS ADOPTADAS DESDE EL SUCESO Por parte de Adif , el Responsable de C"
+        }
+      ]
+    },
+    {
+      "name": "señal 389",
+      "surfaces": [
+        "señal 389",
+        "389"
+      ],
+      "category": "signal",
+      "relation": "site",
+      "relation_detail": "signal passed at clear by train 24279",
+      "confidence": 1.0,
+      "mentions": [
+        {
+          "surface": "señal 389",
+          "char_start": 17069,
+          "char_end": 17078,
+          "heading": "Datos del registrador de seguridad embarcado en el tren 24279:",
+          "page": 25,
+          "evidence": "ado en el tren 24279: El tren 24279, tras realizar parada en la estación de Tavernes y reiniciar la marcha, pasa por la señal 389 en vía libre y por la 403 en anuncio de parada. (al haber seguido circulando el tren, sólo se pudo obtener del registra"
+        },
+        {
+          "surface": "389",
+          "char_start": 17075,
+          "char_end": 17078,
+          "heading": "Datos del registrador de seguridad embarcado en el tren 24279:",
+          "page": 25,
+          "evidence": "el tren 24279: El tren 24279, tras realizar parada en la estación de Tavernes y reiniciar la marcha, pasa por la señal 389 en vía libre y por la 403 en anuncio de parada. (al haber seguido circulando el tren, sólo se pudo obtener del registra"
+        },
+        {
+          "surface": "señal 389",
+          "char_start": 23701,
+          "char_end": 23710,
+          "heading": "5.1 RESUMEN DEL ANÁLISIS Y CONCLUSIONES RELACIONADAS CON EL SUCESO",
+          "page": 45,
+          "evidence": "ulación del tren 24272 se mantendría el bloqueo entre Xeraco y Tavernes. - -El tren 24279 se encontró las balizas de la señal 389 en vía libre y las de la señal 403 en anuncio de parada, antes de detenerse en el cantón que protege esta última. Conse"
+        },
+        {
+          "surface": "389",
+          "char_start": 23707,
+          "char_end": 23710,
+          "heading": "5.1 RESUMEN DEL ANÁLISIS Y CONCLUSIONES RELACIONADAS CON EL SUCESO",
+          "page": 45,
+          "evidence": "n del tren 24272 se mantendría el bloqueo entre Xeraco y Tavernes. - -El tren 24279 se encontró las balizas de la señal 389 en vía libre y las de la señal 403 en anuncio de parada, antes de detenerse en el cantón que protege esta última. Conse"
+        }
+      ]
+    },
+    {
+      "name": "señal 403",
+      "surfaces": [
+        "señal 403",
+        "la 403",
+        "403"
+      ],
+      "category": "signal",
+      "relation": "site",
+      "relation_detail": "signal displaying caution passed by train 24279",
+      "confidence": 1.0,
+      "mentions": [
+        {
+          "surface": "la 403",
+          "char_start": 17098,
+          "char_end": 17104,
+          "heading": "Datos del registrador de seguridad embarcado en el tren 24279:",
+          "page": 25,
+          "evidence": "24279, tras realizar parada en la estación de Tavernes y reiniciar la marcha, pasa por la señal 389 en vía libre y por la 403 en anuncio de parada. (al haber seguido circulando el tren, sólo se pudo obtener del registrador la memoria de largo re"
+        },
+        {
+          "surface": "403",
+          "char_start": 17101,
+          "char_end": 17104,
+          "heading": "Datos del registrador de seguridad embarcado en el tren 24279:",
+          "page": 25,
+          "evidence": "279, tras realizar parada en la estación de Tavernes y reiniciar la marcha, pasa por la señal 389 en vía libre y por la 403 en anuncio de parada. (al haber seguido circulando el tren, sólo se pudo obtener del registrador la memoria de largo re"
+        },
+        {
+          "surface": "señal 403",
+          "char_start": 23736,
+          "char_end": 23745,
+          "heading": "5.1 RESUMEN DEL ANÁLISIS Y CONCLUSIONES RELACIONADAS CON EL SUCESO",
+          "page": 45,
+          "evidence": "a el bloqueo entre Xeraco y Tavernes. - -El tren 24279 se encontró las balizas de la señal 389 en vía libre y las de la señal 403 en anuncio de parada, antes de detenerse en el cantón que protege esta última. Consecuentemente, debería realizar parad"
+        },
+        {
+          "surface": "403",
+          "char_start": 23742,
+          "char_end": 23745,
+          "heading": "5.1 RESUMEN DEL ANÁLISIS Y CONCLUSIONES RELACIONADAS CON EL SUCESO",
+          "page": 45,
+          "evidence": "loqueo entre Xeraco y Tavernes. - -El tren 24279 se encontró las balizas de la señal 389 en vía libre y las de la señal 403 en anuncio de parada, antes de detenerse en el cantón que protege esta última. Consecuentemente, debería realizar parad"
+        }
+      ]
+    },
+    {
+      "name": "señal avanzada 388",
+      "surfaces": [
+        "señal avanzada 388 de Tavernes",
+        "señal avanzada 388",
+        "388"
+      ],
+      "category": "signal",
+      "relation": "site",
+      "relation_detail": "distant signal of Tavernes",
+      "confidence": 0.95,
+      "mentions": [
+        {
+          "surface": "señal avanzada 388",
+          "char_start": 15876,
+          "char_end": 15894,
+          "heading": "De la declaración del maquinista del tren 24294:",
+          "page": 31,
+          "evidence": "a. Durante la marcha (a las 22:49 horas -22:56 aproximadamente en el videográfico) recibió autorización de rebase de la señal avanzada 388 de Tavernes. Llegó a Tavernes a las 22:55 horas (alrededor de las 23:02 del videográfico). ## Conversación entre el Re"
+        },
+        {
+          "surface": "señal avanzada 388 de Tavernes",
+          "char_start": 15876,
+          "char_end": 15906,
+          "heading": "De la declaración del maquinista del tren 24294:",
+          "page": 31,
+          "evidence": "a. Durante la marcha (a las 22:49 horas -22:56 aproximadamente en el videográfico) recibió autorización de rebase de la señal avanzada 388 de Tavernes. Llegó a Tavernes a las 22:55 horas (alrededor de las 23:02 del videográfico). ## Conversación entre el Responsable de"
+        },
+        {
+          "surface": "388",
+          "char_start": 15891,
+          "char_end": 15894,
+          "heading": "De la declaración del maquinista del tren 24294:",
+          "page": 31,
+          "evidence": "archa (a las 22:49 horas -22:56 aproximadamente en el videográfico) recibió autorización de rebase de la señal avanzada 388 de Tavernes. Llegó a Tavernes a las 22:55 horas (alrededor de las 23:02 del videográfico). ## Conversación entre el Re"
+        }
+      ]
+    },
+    {
+      "name": "vía 1",
+      "surfaces": [
+        "vía 1",
+        "vía 1 de la estación de Xeraco"
+      ],
+      "category": "track",
+      "relation": "site",
+      "relation_detail": "track at Xeraco station",
+      "confidence": 1.0,
+      "mentions": [
+        {
+          "surface": "vía 1",
+          "char_start": 211,
+          "char_end": 216,
+          "heading": "1 RESUMEN",
+          "page": 5,
+          "evidence": "y Tavernes (Valencia), y el trayecto entre ambas (que es de vía única). Inicialmente, el tren 24272 está situado en la vía 1 de la estación de Xeraco (Valencia), y se manda orden de establecimiento de itinerario de salida hacia Tavernes, con el"
+        },
+        {
+          "surface": "vía 1 de la estación de Xeraco",
+          "char_start": 211,
+          "char_end": 241,
+          "heading": "1 RESUMEN",
+          "page": 5,
+          "evidence": "y Tavernes (Valencia), y el trayecto entre ambas (que es de vía única). Inicialmente, el tren 24272 está situado en la vía 1 de la estación de Xeraco (Valencia), y se manda orden de establecimiento de itinerario de salida hacia Tavernes, con el bloqueo establecido de X"
+        },
+        {
+          "surface": "vía 1",
+          "char_start": 1607,
+          "char_end": 1612,
+          "heading": "1 RESUMEN",
+          "page": 5,
+          "evidence": ", pero no de Tavernes. Mientras, el tren 24272 libera el último circuito del trayecto, y seguidamente, se estaciona en vía 1 de Tavernes. Debido a ello se produce entonces el desbloqueo automático del trayecto y a continuación e"
+        },
+        {
+          "surface": "vía 1",
+          "char_start": 4585,
+          "char_end": 4590,
+          "heading": "3.1.1 Descripción",
+          "page": 12,
+          "evidence": "nte a la línea 344 Gandía a Silla, provincia de Valencia. Figura 3: Esquema de la línea Con el tren 24272 situado en la vía 1 de la estación de Xeraco se manda orden de itinerario de salida, pero no se establece la ruta de salida y la aguja A1 q"
+        },
+        {
+          "surface": "vía 1 de la estación de Xeraco",
+          "char_start": 4585,
+          "char_end": 4615,
+          "heading": "3.1.1 Descripción",
+          "page": 12,
+          "evidence": "nte a la línea 344 Gandía a Silla, provincia de Valencia. Figura 3: Esquema de la línea Con el tren 24272 situado en la vía 1 de la estación de Xeraco se manda orden de itinerario de salida, pero no se establece la ruta de salida y la aguja A1 queda intermitente en el e"
+        },
+        {
+          "surface": "vía 1",
+          "char_start": 9803,
+          "char_end": 9808,
+          "heading": "De la declaración del Responsable de Circulación:",
+          "page": 18,
+          "evidence": "El RC del CTC realiza el cruce del tren 24272 y el 24277 en la estación de Xeraco: el primero (sentido Silla) espera en vía 1, mientras el segundo (sentido Gandía) pasa por la vía 2. Según el RC, las órdenes y operaciones en el CTC las realizó s"
+        },
+        {
+          "surface": "vía 1",
+          "char_start": 10481,
+          "char_end": 10486,
+          "heading": "De la declaración del Responsable de Circulación:",
+          "page": 18,
+          "evidence": "rroja. Tras el cruce de los trenes 24272 y 24277, el GRP de Xeraco actúa para lanzar el itinerario del tren 24272 desde vía 1 hacia Tavernes. No obstante, el RC observa que el cambio nº 1 no da comprobación (parpadea). Ante esto desactiva el aut"
+        },
+        {
+          "surface": "vía 1",
+          "char_start": 10718,
+          "char_end": 10724,
+          "heading": "De la declaración del Responsable de Circulación:",
+          "page": 18,
+          "evidence": "a el automatismo (GRP) de la estación de Xeraco y actúa sobre el DAI (Disolución Artificial de Itinerario) de vía 1. También intenta mover individualmente el desvío A1 a ambas posiciones, y el cambio continúa sin dar comprobación en"
+        },
+        {
+          "surface": "vía 1",
+          "char_start": 11206,
+          "char_end": 11211,
+          "heading": "De la declaración del Responsable de Circulación:",
+          "page": 19,
+          "evidence": "nte autorización de rebase. A continuación, el RC del CTC informa al maquinista del tren 24272 (que espera la salida en vía 1) de que el desvío no comprueba, y le cursa telefonema autorizando el rebase de la señal de salida S2/1 (PK 43+287) con"
+        },
+        {
+          "surface": "vía 1",
+          "char_start": 11756,
+          "char_end": 11761,
+          "heading": "De la declaración del Responsable de Circulación:",
+          "page": 20,
+          "evidence": "e. El RC del CTC bloquea el desvío nº1 en posición invertida y ordena al maquinista del tren 24272 que retroceda por la vía 1, para realizar la maniobra para pasarlo a vía 2 por el lado Gandía. Como en ese momento el tren 24294 (proveniente de G"
+        },
+        {
+          "surface": "vía 1",
+          "char_start": 14059,
+          "char_end": 14064,
+          "heading": "De la declaración del maquinista del tren 24294:",
+          "page": 20,
+          "evidence": "los movimientos no habituales del tren que le precedía en la estación (el 24272, que como se ha visto, no pudo salir de vía 1 hacia Tavernes y tuvo que retroceder para realizar salida por la vía 2). Al estar el canal 66 de radiotelefonía ocupado"
+        },
+        {
+          "surface": "vía 1",
+          "char_start": 19476,
+          "char_end": 19481,
+          "heading": "4.2.2 Infraestructura",
+          "page": 34,
+          "evidence": "arecieron tras el paso del tren 24277 por la vía 2, en sentido Gandía, para cruzarse con el tren 24272, que esperaba en vía 1. El problema con el desvío fue inmediatamente detectado por el CTC, al no mostrar comprobación en el videográfico. El"
+        }
+      ]
+    },
+    {
+      "name": "vía 2",
+      "surfaces": [
+        "vía 2",
+        "vía 2 de la estación de Xeraco",
+        "vía 2 de Xeraco"
+      ],
+      "category": "track",
+      "relation": "site",
+      "relation_detail": "track at Xeraco station",
+      "confidence": 1.0,
+      "mentions": [
+        {
+          "surface": "vía 2",
+          "char_start": 507,
+          "char_end": 513,
+          "heading": "1 RESUMEN",
+          "page": 5,
+          "evidence": "stante, se verifica que la aguja A1 no comprueba en posición normal y permanece en posición invertida (hacia vía 2), según comprobación visual del maquinista. Ante esto, el RC del CTC bloquea el cambio (en posición invertida a vía 2)"
+        },
+        {
+          "surface": "vía 2",
+          "char_start": 626,
+          "char_end": 631,
+          "heading": "1 RESUMEN",
+          "page": 5,
+          "evidence": "vía 2), según comprobación visual del maquinista. Ante esto, el RC del CTC bloquea el cambio (en posición invertida a vía 2) y ejecuta diversas órdenes y actuaciones para posicionar en vía 2 al tren y poder expedirlo a Tavernes. En ese lapso d"
+        },
+        {
+          "surface": "vía 2",
+          "char_start": 693,
+          "char_end": 698,
+          "heading": "1 RESUMEN",
+          "page": 5,
+          "evidence": "C del CTC bloquea el cambio (en posición invertida a vía 2) y ejecuta diversas órdenes y actuaciones para posicionar en vía 2 al tren y poder expedirlo a Tavernes. En ese lapso de tiempo otro tren, el 24294, se encuentra ante la señal de entrada"
+        },
+        {
+          "surface": "vía 2",
+          "char_start": 864,
+          "char_end": 870,
+          "heading": "1 RESUMEN",
+          "page": 5,
+          "evidence": "lapso de tiempo otro tren, el 24294, se encuentra ante la señal de entrada E2 de Xeraco. El tren 24272 sale de la vía 2 de Xeraco con autorización de rebase de señal S2/2 y orden de reconocimiento de aguja A1, y circula en el t"
+        },
+        {
+          "surface": "vía 2 de Xeraco",
+          "char_start": 864,
+          "char_end": 882,
+          "heading": "1 RESUMEN",
+          "page": 5,
+          "evidence": "lapso de tiempo otro tren, el 24294, se encuentra ante la señal de entrada E2 de Xeraco. El tren 24272 sale de la vía 2 de Xeraco con autorización de rebase de señal S2/2 y orden de reconocimiento de aguja A1, y circula en el trayecto Xera"
+        },
+        {
+          "surface": "vía 2",
+          "char_start": 1065,
+          "char_end": 1071,
+          "heading": "1 RESUMEN",
+          "page": 5,
+          "evidence": "reconocimiento de aguja A1, y circula en el trayecto Xeraco-Tavernes; otro tren, el 24279, ya está estacionado en la vía 2 de la estación Tavernes. Mientras tanto, el tren 24294 (que circula a continuación del 24272) se estaciona"
+        },
+        {
+          "surface": "vía 2",
+          "char_start": 1197,
+          "char_end": 1202,
+          "heading": "1 RESUMEN",
+          "page": 5,
+          "evidence": "la estación Tavernes. Mientras tanto, el tren 24294 (que circula a continuación del 24272) se estaciona en la vía 2 de Xeraco. Al tener que expedir los trenes de Xeraco hacia Tavernes con autorizaciones de rebase de las señales de sali"
+        },
+        {
+          "surface": "vía 2 de Xeraco",
+          "char_start": 1197,
+          "char_end": 1212,
+          "heading": "1 RESUMEN",
+          "page": 5,
+          "evidence": "la estación Tavernes. Mientras tanto, el tren 24294 (que circula a continuación del 24272) se estaciona en la vía 2 de Xeraco. Al tener que expedir los trenes de Xeraco hacia Tavernes con autorizaciones de rebase de las señales de salida por esa"
+        },
+        {
+          "surface": "vía 2",
+          "char_start": 1920,
+          "char_end": 1925,
+          "heading": "1 RESUMEN",
+          "page": 5,
+          "evidence": "establece automáticamente el bloqueo de Tavernes a Xeraco, y manda el itinerario de salida para el tren 24279, desde la vía 2 de Tavernes. A su vez, el RC del CTC, sin haber mandado establecer bloqueo de Xeraco a Tavernes, autoriza al 24294 el r"
+        },
+        {
+          "surface": "vía 2",
+          "char_start": 5134,
+          "char_end": 5139,
+          "heading": "3.1.1 Descripción",
+          "page": 13,
+          "evidence": "ne e informa. El RC del CTC ordena entonces al maquinista retroceder y realizar maniobra por lado Gandía para pasarlo a vía 2. Desde ésta el tren 24272 se expide con autorización de rebase de la señal S2/2 y con reconocimiento de la aguja A1 en"
+        },
+        {
+          "surface": "vía 2",
+          "char_start": 5498,
+          "char_end": 5503,
+          "heading": "3.1.1 Descripción",
+          "page": 13,
+          "evidence": "ta situación de la aguja. Con el tren 24272 circulando en el trayecto Xeraco-Tavernes y el tren 24279 estacionado en la vía 2 de la estación Tavernes (PK 36+976), el tren 24294 se estaciona en la vía 2 de la estación de Xeraco por la existencia"
+        },
+        {
+          "surface": "vía 2",
+          "char_start": 5574,
+          "char_end": 5579,
+          "heading": "3.1.1 Descripción",
+          "page": 13,
+          "evidence": "-Tavernes y el tren 24279 estacionado en la vía 2 de la estación Tavernes (PK 36+976), el tren 24294 se estaciona en la vía 2 de la estación de Xeraco por la existencia de la avería citada en el desvío A1 de esta estación. El RC del CTC había de"
+        },
+        {
+          "surface": "vía 2 de la estación de Xeraco",
+          "char_start": 5574,
+          "char_end": 5604,
+          "heading": "3.1.1 Descripción",
+          "page": 13,
+          "evidence": "-Tavernes y el tren 24279 estacionado en la vía 2 de la estación Tavernes (PK 36+976), el tren 24294 se estaciona en la vía 2 de la estación de Xeraco por la existencia de la avería citada en el desvío A1 de esta estación. El RC del CTC había desactivado los automatismo"
+        },
+        {
+          "surface": "vía 2",
+          "char_start": 6055,
+          "char_end": 6061,
+          "heading": "3.1.1 Descripción",
+          "page": 13,
+          "evidence": "tico del trayecto y, seguidamente, el GRP de esta estación lanza automáticamente la ruta al tren 24279 desde la vía 2 de Tavernes hacia la de Xeraco y casi simultáneamente al 24294 se le autoriza indebidamente el rebase de la señ"
+        },
+        {
+          "surface": "vía 2",
+          "char_start": 6319,
+          "char_end": 6324,
+          "heading": "3.1.1 Descripción",
+          "page": 14,
+          "evidence": "por el RC del CTC, con reconocimiento de aguja A1. El maquinista del tren 24294 inicia el movimiento de salida desde la vía 2 de Xeraco, reconoce y comunica la correcta posición de la aguja A1 al RC del CTC. En ese momento, éste se percata que y"
+        },
+        {
+          "surface": "vía 2 de Xeraco",
+          "char_start": 6319,
+          "char_end": 6334,
+          "heading": "3.1.1 Descripción",
+          "page": 14,
+          "evidence": "por el RC del CTC, con reconocimiento de aguja A1. El maquinista del tren 24294 inicia el movimiento de salida desde la vía 2 de Xeraco, reconoce y comunica la correcta posición de la aguja A1 al RC del CTC. En ese momento, éste se percata que ya circula"
+        },
+        {
+          "surface": "vía 2",
+          "char_start": 9859,
+          "char_end": 9864,
+          "heading": "De la declaración del Responsable de Circulación:",
+          "page": 18,
+          "evidence": "en la estación de Xeraco: el primero (sentido Silla) espera en vía 1, mientras el segundo (sentido Gandía) pasa por la vía 2. Según el RC, las órdenes y operaciones en el CTC las realizó solo, y no existió ninguna dificultad en la comunicación"
+        },
+        {
+          "surface": "vía 2",
+          "char_start": 11804,
+          "char_end": 11809,
+          "heading": "De la declaración del Responsable de Circulación:",
+          "page": 20,
+          "evidence": "ón invertida y ordena al maquinista del tren 24272 que retroceda por la vía 1, para realizar la maniobra para pasarlo a vía 2 por el lado Gandía. Como en ese momento el tren 24294 (proveniente de Gandía) ya está detenido en la señal E2 de Xeraco"
+        },
+        {
+          "surface": "vía 2",
+          "char_start": 12016,
+          "char_end": 12021,
+          "heading": "De la declaración del Responsable de Circulación:",
+          "page": 21,
+          "evidence": "detenido en la señal E2 de Xeraco, la maniobra se debe realizar autorizando rebase de señal S1/1. Una vez situado en la vía 2, el RC expide el tren 24272 con autorización de rebase de la señal S2/2 (PK 43+287) y con reconocimiento de la aguja A1"
+        },
+        {
+          "surface": "vía 2",
+          "char_start": 12257,
+          "char_end": 12262,
+          "heading": "De la declaración del Responsable de Circulación:",
+          "page": 21,
+          "evidence": "a A1 en posición invertida. Cuando el maquinista del tren 24272 pasa por el desvío 1 (en posición desviada) saliendo de vía 2, informa al RC de que la aguja estaba en posición correcta, pero no ha visto el espadín totalmente aco"
+        },
+        {
+          "surface": "vía 2",
+          "char_start": 12459,
+          "char_end": 12464,
+          "heading": "De la declaración del Responsable de Circulación:",
+          "page": 21,
+          "evidence": "no ha visto el espadín totalmente acoplado. El regulador le indica al RC que se pase también el tren 24294 por la vía 2 de Xeraco y que el 24279 espere en Tavernes. El RC hace entrar el tren 24294 en la vía 2 de Xeraco. El RC autoriza al t"
+        },
+        {
+          "surface": "vía 2 de Xeraco",
+          "char_start": 12459,
+          "char_end": 12474,
+          "heading": "De la declaración del Responsable de Circulación:",
+          "page": 21,
+          "evidence": "no ha visto el espadín totalmente acoplado. El regulador le indica al RC que se pase también el tren 24294 por la vía 2 de Xeraco y que el 24279 espere en Tavernes. El RC hace entrar el tren 24294 en la vía 2 de Xeraco. El RC autoriza al tren 24294"
+        },
+        {
+          "surface": "vía 2",
+          "char_start": 12548,
+          "char_end": 12553,
+          "heading": "De la declaración del Responsable de Circulación:",
+          "page": 21,
+          "evidence": "e también el tren 24294 por la vía 2 de Xeraco y que el 24279 espere en Tavernes. El RC hace entrar el tren 24294 en la vía 2 de Xeraco. El RC autoriza al tren 24294 el rebase de la señal de salida desde la vía 2, con reconocimiento de posición"
+        },
+        {
+          "surface": "vía 2 de Xeraco",
+          "char_start": 12548,
+          "char_end": 12563,
+          "heading": "De la declaración del Responsable de Circulación:",
+          "page": 21,
+          "evidence": "e también el tren 24294 por la vía 2 de Xeraco y que el 24279 espere en Tavernes. El RC hace entrar el tren 24294 en la vía 2 de Xeraco. El RC autoriza al tren 24294 el rebase de la señal de salida desde la vía 2, con reconocimiento de posición de agujas."
+        },
+        {
+          "surface": "vía 2",
+          "char_start": 12635,
+          "char_end": 12640,
+          "heading": "De la declaración del Responsable de Circulación:",
+          "page": 24,
+          "evidence": "hace entrar el tren 24294 en la vía 2 de Xeraco. El RC autoriza al tren 24294 el rebase de la señal de salida desde la vía 2, con reconocimiento de posición de agujas. El maquinista del tren 24294 le informa de que ha visto el espadín del desví"
+        },
+        {
+          "surface": "vía 2",
+          "char_start": 14130,
+          "char_end": 14135,
+          "heading": "De la declaración del maquinista del tren 24294:",
+          "page": 20,
+          "evidence": "el 24272, que como se ha visto, no pudo salir de vía 1 hacia Tavernes y tuvo que retroceder para realizar salida por la vía 2). Al estar el canal 66 de radiotelefonía ocupado, se puso en comunicación con el centro de gestión de cercanías (vía"
+        },
+        {
+          "surface": "vía 2",
+          "char_start": 14666,
+          "char_end": 14671,
+          "heading": "De la declaración del maquinista del tren 24294:",
+          "page": 22,
+          "evidence": "las 22:09 horas aproximadamente (que corresponderían a las 22:12 del videográfico) se estaciona en Xeraco (vía 2), momento en el cual verifica que la radiotelefonía se podía usar, al estar libre el canal 66. A las 22:11 horas (que c"
+        },
+        {
+          "surface": "vía 2",
+          "char_start": 15279,
+          "char_end": 15284,
+          "heading": "De la declaración del maquinista del tren 24294:",
+          "page": 25,
+          "evidence": "o contrario a su llegada a la siguiente estación. Tras haber recibido la autorización del RC, inicia la marcha desde la vía 2, reconoce y rebasa el cambio A1, e informa al RC del CTC que el cambio se encontraba en la posición cor"
+        },
+        {
+          "surface": "vía 2",
+          "char_start": 19401,
+          "char_end": 19406,
+          "heading": "4.2.2 Infraestructura",
+          "page": 34,
+          "evidence": "o y acoplamiento del desvío A1 de la estación de Xeraco. Estos problemas aparecieron tras el paso del tren 24277 por la vía 2, en sentido Gandía, para cruzarse con el tren 24272, que esperaba en vía 1. El problema con el desvío fue inmediatament"
+        },
+        {
+          "surface": "vía 2",
+          "char_start": 22346,
+          "char_end": 22351,
+          "heading": "5.1 RESUMEN DEL ANÁLISIS Y CONCLUSIONES RELACIONADAS CON EL SUCESO",
+          "page": 45,
+          "evidence": "motor de accionamiento. - -Las comunicaciones funcionaron de forma correcta. - -Cuando el tren 24294 se estaciona en la vía 2 de la estación de Xeraco, por la existencia de una avería en el desvío A1 de la estación, el RC del CTC desactiva los a"
+        },
+        {
+          "surface": "vía 2 de la estación de Xeraco",
+          "char_start": 22346,
+          "char_end": 22376,
+          "heading": "5.1 RESUMEN DEL ANÁLISIS Y CONCLUSIONES RELACIONADAS CON EL SUCESO",
+          "page": 45,
+          "evidence": "motor de accionamiento. - -Las comunicaciones funcionaron de forma correcta. - -Cuando el tren 24294 se estaciona en la vía 2 de la estación de Xeraco, por la existencia de una avería en el desvío A1 de la estación, el RC del CTC desactiva los automatismos (GRP) de Xera"
+        },
+        {
+          "surface": "vía 2",
+          "char_start": 22781,
+          "char_end": 22787,
+          "heading": "5.1 RESUMEN DEL ANÁLISIS Y CONCLUSIONES RELACIONADAS CON EL SUCESO",
+          "page": 45,
+          "evidence": "el itinerario de salida con la apertura de la señal correspondiente para el tren 24279, estacionado en vía 2, ajeno a la autorización de rebase que el RC del CTC estaba transmitiendo al maquinista del tren 24294. - -Al expedi"
+        }
+      ]
+    },
+    {
+      "name": "vía 2 de Tavernes",
+      "surfaces": [
+        "vía 2 de Tavernes",
+        "vía 2 de la estación Tavernes",
+        "vía 2"
+      ],
+      "category": "track",
+      "relation": "site",
+      "relation_detail": "track at Tavernes station",
+      "confidence": 1.0,
+      "mentions": [
+        {
+          "surface": "vía 2",
+          "char_start": 507,
+          "char_end": 513,
+          "heading": "1 RESUMEN",
+          "page": 5,
+          "evidence": "stante, se verifica que la aguja A1 no comprueba en posición normal y permanece en posición invertida (hacia vía 2), según comprobación visual del maquinista. Ante esto, el RC del CTC bloquea el cambio (en posición invertida a vía 2)"
+        },
+        {
+          "surface": "vía 2",
+          "char_start": 626,
+          "char_end": 631,
+          "heading": "1 RESUMEN",
+          "page": 5,
+          "evidence": "vía 2), según comprobación visual del maquinista. Ante esto, el RC del CTC bloquea el cambio (en posición invertida a vía 2) y ejecuta diversas órdenes y actuaciones para posicionar en vía 2 al tren y poder expedirlo a Tavernes. En ese lapso d"
+        },
+        {
+          "surface": "vía 2",
+          "char_start": 693,
+          "char_end": 698,
+          "heading": "1 RESUMEN",
+          "page": 5,
+          "evidence": "C del CTC bloquea el cambio (en posición invertida a vía 2) y ejecuta diversas órdenes y actuaciones para posicionar en vía 2 al tren y poder expedirlo a Tavernes. En ese lapso de tiempo otro tren, el 24294, se encuentra ante la señal de entrada"
+        },
+        {
+          "surface": "vía 2",
+          "char_start": 864,
+          "char_end": 870,
+          "heading": "1 RESUMEN",
+          "page": 5,
+          "evidence": "lapso de tiempo otro tren, el 24294, se encuentra ante la señal de entrada E2 de Xeraco. El tren 24272 sale de la vía 2 de Xeraco con autorización de rebase de señal S2/2 y orden de reconocimiento de aguja A1, y circula en el t"
+        },
+        {
+          "surface": "vía 2 de la estación Tavernes",
+          "char_start": 1065,
+          "char_end": 1099,
+          "heading": "1 RESUMEN",
+          "page": 5,
+          "evidence": "reconocimiento de aguja A1, y circula en el trayecto Xeraco-Tavernes; otro tren, el 24279, ya está estacionado en la vía 2 de la estación Tavernes. Mientras tanto, el tren 24294 (que circula a continuación del 24272) se estaciona en la vía 2 de Xeraco. Al te"
+        },
+        {
+          "surface": "vía 2",
+          "char_start": 1065,
+          "char_end": 1071,
+          "heading": "1 RESUMEN",
+          "page": 5,
+          "evidence": "reconocimiento de aguja A1, y circula en el trayecto Xeraco-Tavernes; otro tren, el 24279, ya está estacionado en la vía 2 de la estación Tavernes. Mientras tanto, el tren 24294 (que circula a continuación del 24272) se estaciona"
+        },
+        {
+          "surface": "vía 2",
+          "char_start": 1197,
+          "char_end": 1202,
+          "heading": "1 RESUMEN",
+          "page": 5,
+          "evidence": "la estación Tavernes. Mientras tanto, el tren 24294 (que circula a continuación del 24272) se estaciona en la vía 2 de Xeraco. Al tener que expedir los trenes de Xeraco hacia Tavernes con autorizaciones de rebase de las señales de sali"
+        },
+        {
+          "surface": "vía 2 de Tavernes",
+          "char_start": 1920,
+          "char_end": 1937,
+          "heading": "1 RESUMEN",
+          "page": 5,
+          "evidence": "establece automáticamente el bloqueo de Tavernes a Xeraco, y manda el itinerario de salida para el tren 24279, desde la vía 2 de Tavernes. A su vez, el RC del CTC, sin haber mandado establecer bloqueo de Xeraco a Tavernes, autoriza al 24294 el rebase de la"
+        },
+        {
+          "surface": "vía 2",
+          "char_start": 1920,
+          "char_end": 1925,
+          "heading": "1 RESUMEN",
+          "page": 5,
+          "evidence": "establece automáticamente el bloqueo de Tavernes a Xeraco, y manda el itinerario de salida para el tren 24279, desde la vía 2 de Tavernes. A su vez, el RC del CTC, sin haber mandado establecer bloqueo de Xeraco a Tavernes, autoriza al 24294 el r"
+        },
+        {
+          "surface": "vía 2",
+          "char_start": 5134,
+          "char_end": 5139,
+          "heading": "3.1.1 Descripción",
+          "page": 13,
+          "evidence": "ne e informa. El RC del CTC ordena entonces al maquinista retroceder y realizar maniobra por lado Gandía para pasarlo a vía 2. Desde ésta el tren 24272 se expide con autorización de rebase de la señal S2/2 y con reconocimiento de la aguja A1 en"
+        },
+        {
+          "surface": "vía 2 de la estación Tavernes",
+          "char_start": 5498,
+          "char_end": 5527,
+          "heading": "3.1.1 Descripción",
+          "page": 13,
+          "evidence": "ta situación de la aguja. Con el tren 24272 circulando en el trayecto Xeraco-Tavernes y el tren 24279 estacionado en la vía 2 de la estación Tavernes (PK 36+976), el tren 24294 se estaciona en la vía 2 de la estación de Xeraco por la existencia de la avería citada en e"
+        },
+        {
+          "surface": "vía 2",
+          "char_start": 5498,
+          "char_end": 5503,
+          "heading": "3.1.1 Descripción",
+          "page": 13,
+          "evidence": "ta situación de la aguja. Con el tren 24272 circulando en el trayecto Xeraco-Tavernes y el tren 24279 estacionado en la vía 2 de la estación Tavernes (PK 36+976), el tren 24294 se estaciona en la vía 2 de la estación de Xeraco por la existencia"
+        },
+        {
+          "surface": "vía 2",
+          "char_start": 5574,
+          "char_end": 5579,
+          "heading": "3.1.1 Descripción",
+          "page": 13,
+          "evidence": "-Tavernes y el tren 24279 estacionado en la vía 2 de la estación Tavernes (PK 36+976), el tren 24294 se estaciona en la vía 2 de la estación de Xeraco por la existencia de la avería citada en el desvío A1 de esta estación. El RC del CTC había de"
+        },
+        {
+          "surface": "vía 2 de Tavernes",
+          "char_start": 6055,
+          "char_end": 6075,
+          "heading": "3.1.1 Descripción",
+          "page": 13,
+          "evidence": "tico del trayecto y, seguidamente, el GRP de esta estación lanza automáticamente la ruta al tren 24279 desde la vía 2 de Tavernes hacia la de Xeraco y casi simultáneamente al 24294 se le autoriza indebidamente el rebase de la señal S2/2 de Xer"
+        },
+        {
+          "surface": "vía 2",
+          "char_start": 6055,
+          "char_end": 6061,
+          "heading": "3.1.1 Descripción",
+          "page": 13,
+          "evidence": "tico del trayecto y, seguidamente, el GRP de esta estación lanza automáticamente la ruta al tren 24279 desde la vía 2 de Tavernes hacia la de Xeraco y casi simultáneamente al 24294 se le autoriza indebidamente el rebase de la señ"
+        },
+        {
+          "surface": "vía 2",
+          "char_start": 6319,
+          "char_end": 6324,
+          "heading": "3.1.1 Descripción",
+          "page": 14,
+          "evidence": "por el RC del CTC, con reconocimiento de aguja A1. El maquinista del tren 24294 inicia el movimiento de salida desde la vía 2 de Xeraco, reconoce y comunica la correcta posición de la aguja A1 al RC del CTC. En ese momento, éste se percata que y"
+        },
+        {
+          "surface": "vía 2",
+          "char_start": 9859,
+          "char_end": 9864,
+          "heading": "De la declaración del Responsable de Circulación:",
+          "page": 18,
+          "evidence": "en la estación de Xeraco: el primero (sentido Silla) espera en vía 1, mientras el segundo (sentido Gandía) pasa por la vía 2. Según el RC, las órdenes y operaciones en el CTC las realizó solo, y no existió ninguna dificultad en la comunicación"
+        },
+        {
+          "surface": "vía 2",
+          "char_start": 11804,
+          "char_end": 11809,
+          "heading": "De la declaración del Responsable de Circulación:",
+          "page": 20,
+          "evidence": "ón invertida y ordena al maquinista del tren 24272 que retroceda por la vía 1, para realizar la maniobra para pasarlo a vía 2 por el lado Gandía. Como en ese momento el tren 24294 (proveniente de Gandía) ya está detenido en la señal E2 de Xeraco"
+        },
+        {
+          "surface": "vía 2",
+          "char_start": 12016,
+          "char_end": 12021,
+          "heading": "De la declaración del Responsable de Circulación:",
+          "page": 21,
+          "evidence": "detenido en la señal E2 de Xeraco, la maniobra se debe realizar autorizando rebase de señal S1/1. Una vez situado en la vía 2, el RC expide el tren 24272 con autorización de rebase de la señal S2/2 (PK 43+287) y con reconocimiento de la aguja A1"
+        },
+        {
+          "surface": "vía 2",
+          "char_start": 12257,
+          "char_end": 12262,
+          "heading": "De la declaración del Responsable de Circulación:",
+          "page": 21,
+          "evidence": "a A1 en posición invertida. Cuando el maquinista del tren 24272 pasa por el desvío 1 (en posición desviada) saliendo de vía 2, informa al RC de que la aguja estaba en posición correcta, pero no ha visto el espadín totalmente aco"
+        },
+        {
+          "surface": "vía 2",
+          "char_start": 12459,
+          "char_end": 12464,
+          "heading": "De la declaración del Responsable de Circulación:",
+          "page": 21,
+          "evidence": "no ha visto el espadín totalmente acoplado. El regulador le indica al RC que se pase también el tren 24294 por la vía 2 de Xeraco y que el 24279 espere en Tavernes. El RC hace entrar el tren 24294 en la vía 2 de Xeraco. El RC autoriza al t"
+        },
+        {
+          "surface": "vía 2",
+          "char_start": 12548,
+          "char_end": 12553,
+          "heading": "De la declaración del Responsable de Circulación:",
+          "page": 21,
+          "evidence": "e también el tren 24294 por la vía 2 de Xeraco y que el 24279 espere en Tavernes. El RC hace entrar el tren 24294 en la vía 2 de Xeraco. El RC autoriza al tren 24294 el rebase de la señal de salida desde la vía 2, con reconocimiento de posición"
+        },
+        {
+          "surface": "vía 2",
+          "char_start": 12635,
+          "char_end": 12640,
+          "heading": "De la declaración del Responsable de Circulación:",
+          "page": 24,
+          "evidence": "hace entrar el tren 24294 en la vía 2 de Xeraco. El RC autoriza al tren 24294 el rebase de la señal de salida desde la vía 2, con reconocimiento de posición de agujas. El maquinista del tren 24294 le informa de que ha visto el espadín del desví"
+        },
+        {
+          "surface": "vía 2",
+          "char_start": 14130,
+          "char_end": 14135,
+          "heading": "De la declaración del maquinista del tren 24294:",
+          "page": 20,
+          "evidence": "el 24272, que como se ha visto, no pudo salir de vía 1 hacia Tavernes y tuvo que retroceder para realizar salida por la vía 2). Al estar el canal 66 de radiotelefonía ocupado, se puso en comunicación con el centro de gestión de cercanías (vía"
+        },
+        {
+          "surface": "vía 2",
+          "char_start": 14666,
+          "char_end": 14671,
+          "heading": "De la declaración del maquinista del tren 24294:",
+          "page": 22,
+          "evidence": "las 22:09 horas aproximadamente (que corresponderían a las 22:12 del videográfico) se estaciona en Xeraco (vía 2), momento en el cual verifica que la radiotelefonía se podía usar, al estar libre el canal 66. A las 22:11 horas (que c"
+        },
+        {
+          "surface": "vía 2",
+          "char_start": 15279,
+          "char_end": 15284,
+          "heading": "De la declaración del maquinista del tren 24294:",
+          "page": 25,
+          "evidence": "o contrario a su llegada a la siguiente estación. Tras haber recibido la autorización del RC, inicia la marcha desde la vía 2, reconoce y rebasa el cambio A1, e informa al RC del CTC que el cambio se encontraba en la posición cor"
+        },
+        {
+          "surface": "vía 2",
+          "char_start": 19401,
+          "char_end": 19406,
+          "heading": "4.2.2 Infraestructura",
+          "page": 34,
+          "evidence": "o y acoplamiento del desvío A1 de la estación de Xeraco. Estos problemas aparecieron tras el paso del tren 24277 por la vía 2, en sentido Gandía, para cruzarse con el tren 24272, que esperaba en vía 1. El problema con el desvío fue inmediatament"
+        },
+        {
+          "surface": "vía 2",
+          "char_start": 22346,
+          "char_end": 22351,
+          "heading": "5.1 RESUMEN DEL ANÁLISIS Y CONCLUSIONES RELACIONADAS CON EL SUCESO",
+          "page": 45,
+          "evidence": "motor de accionamiento. - -Las comunicaciones funcionaron de forma correcta. - -Cuando el tren 24294 se estaciona en la vía 2 de la estación de Xeraco, por la existencia de una avería en el desvío A1 de la estación, el RC del CTC desactiva los a"
+        },
+        {
+          "surface": "vía 2",
+          "char_start": 22781,
+          "char_end": 22787,
+          "heading": "5.1 RESUMEN DEL ANÁLISIS Y CONCLUSIONES RELACIONADAS CON EL SUCESO",
+          "page": 45,
+          "evidence": "el itinerario de salida con la apertura de la señal correspondiente para el tren 24279, estacionado en vía 2, ajeno a la autorización de rebase que el RC del CTC estaba transmitiendo al maquinista del tren 24294. - -Al expedi"
+        }
+      ]
+    },
+    {
+      "name": "36+283",
+      "surfaces": [
+        "PK 36+283",
+        "36+283"
+      ],
+      "category": "kilometre post",
+      "relation": "site",
+      "relation_detail": "location of entrance signal E2 of Tavernes",
+      "confidence": 1.0,
+      "mentions": [
+        {
+          "surface": "PK 36+283",
+          "char_start": 5880,
+          "char_end": 5889,
+          "heading": "3.1.1 Descripción",
+          "page": 13,
+          "evidence": "s) de Xeraco y de Gandía Mercancías, pero no de Tavernes. Por ello, cuando el tren 24272 supera la señal de entrada E2 (PK 36+283) de Tavernes, se produce el desbloqueo automático del trayecto y, seguidamente, el GRP de esta estación lanza automátic"
+        },
+        {
+          "surface": "36+283",
+          "char_start": 5883,
+          "char_end": 5889,
+          "heading": "3.1.1 Descripción",
+          "page": 13,
+          "evidence": "de Xeraco y de Gandía Mercancías, pero no de Tavernes. Por ello, cuando el tren 24272 supera la señal de entrada E2 (PK 36+283) de Tavernes, se produce el desbloqueo automático del trayecto y, seguidamente, el GRP de esta estación lanza automátic"
+        }
+      ]
+    },
+    {
+      "name": "36+976",
+      "surfaces": [
+        "PK 36+976",
+        "36+976"
+      ],
+      "category": "kilometre post",
+      "relation": "site",
+      "relation_detail": "location of Tavernes station",
+      "confidence": 1.0,
+      "mentions": [
+        {
+          "surface": "PK 36+976",
+          "char_start": 5529,
+          "char_end": 5538,
+          "heading": "3.1.1 Descripción",
+          "page": 13,
+          "evidence": "l tren 24272 circulando en el trayecto Xeraco-Tavernes y el tren 24279 estacionado en la vía 2 de la estación Tavernes (PK 36+976), el tren 24294 se estaciona en la vía 2 de la estación de Xeraco por la existencia de la avería citada en el desvío A1"
+        },
+        {
+          "surface": "36+976",
+          "char_start": 5532,
+          "char_end": 5538,
+          "heading": "3.1.1 Descripción",
+          "page": 13,
+          "evidence": "ren 24272 circulando en el trayecto Xeraco-Tavernes y el tren 24279 estacionado en la vía 2 de la estación Tavernes (PK 36+976), el tren 24294 se estaciona en la vía 2 de la estación de Xeraco por la existencia de la avería citada en el desvío A1"
+        },
+        {
+          "surface": "PK 36+976",
+          "char_start": 7918,
+          "char_end": 7927,
+          "heading": "Descripción de la línea",
+          "page": 15,
+          "evidence": "- Año de puesta en servicio: 1996. ## Descripción de la línea Las estaciones de Tavernes y de Xeraco se ubican en los PK 36+976 y PK 43+488 de la línea 344 Gandía a Silla respectivamente. El trayecto es de vía única electrificada, de ancho ibérico"
+        },
+        {
+          "surface": "36+976",
+          "char_start": 7921,
+          "char_end": 7927,
+          "heading": "Descripción de la línea",
+          "page": 15,
+          "evidence": "Año de puesta en servicio: 1996. ## Descripción de la línea Las estaciones de Tavernes y de Xeraco se ubican en los PK 36+976 y PK 43+488 de la línea 344 Gandía a Silla respectivamente. El trayecto es de vía única electrificada, de ancho ibérico"
+        }
+      ]
+    },
+    {
+      "name": "42+921",
+      "surfaces": [
+        "PK 42+921",
+        "42+921"
+      ],
+      "category": "kilometre post",
+      "relation": "site",
+      "relation_detail": "location of entrance signal E1 of Xeraco",
+      "confidence": 1.0,
+      "mentions": [
+        {
+          "surface": "PK 42+921",
+          "char_start": 17653,
+          "char_end": 17662,
+          "heading": "Datos del registrador de seguridad embarcado en el tren 24294:",
+          "page": 28,
+          "evidence": "torización para rebasar la señal S2/2, reinicia la marcha, rebasa la señal y se detiene, antes de llegar a la señal E1 (PK 42+921). (al haber seguido circulando el tren, sólo se pudo obtener del registrador la memoria de largo recorrido -a las horas"
+        },
+        {
+          "surface": "42+921",
+          "char_start": 17656,
+          "char_end": 17662,
+          "heading": "Datos del registrador de seguridad embarcado en el tren 24294:",
+          "page": 28,
+          "evidence": "ización para rebasar la señal S2/2, reinicia la marcha, rebasa la señal y se detiene, antes de llegar a la señal E1 (PK 42+921). (al haber seguido circulando el tren, sólo se pudo obtener del registrador la memoria de largo recorrido -a las horas"
+        }
+      ]
+    },
+    {
+      "name": "43+221",
+      "surfaces": [
+        "PK 43+221",
+        "43+221"
+      ],
+      "category": "kilometre post",
+      "relation": "site",
+      "relation_detail": "location of switch A1",
+      "confidence": 1.0,
+      "mentions": [
+        {
+          "surface": "PK 43+221",
+          "char_start": 11362,
+          "char_end": 11371,
+          "heading": "De la declaración del Responsable de Circulación:",
+          "page": 19,
+          "evidence": ", y le cursa telefonema autorizando el rebase de la señal de salida S2/1 (PK 43+287) con reconocimiento de la aguja A1 (PK 43+221) a posición normal. Al llegar a la aguja, el maquinista verifica su posición a invertido, se detiene e informa al RC de"
+        },
+        {
+          "surface": "43+221",
+          "char_start": 11365,
+          "char_end": 11371,
+          "heading": "De la declaración del Responsable de Circulación:",
+          "page": 19,
+          "evidence": "le cursa telefonema autorizando el rebase de la señal de salida S2/1 (PK 43+287) con reconocimiento de la aguja A1 (PK 43+221) a posición normal. Al llegar a la aguja, el maquinista verifica su posición a invertido, se detiene e informa al RC de"
+        }
+      ]
+    },
+    {
+      "name": "43+287",
+      "surfaces": [
+        "PK 43+287",
+        "43+287"
+      ],
+      "category": "kilometre post",
+      "relation": "site",
+      "relation_detail": "location of signals S2/1 and S2/2",
+      "confidence": 1.0,
+      "mentions": [
+        {
+          "surface": "PK 43+287",
+          "char_start": 11316,
+          "char_end": 11325,
+          "heading": "De la declaración del Responsable de Circulación:",
+          "page": 19,
+          "evidence": "salida en vía 1) de que el desvío no comprueba, y le cursa telefonema autorizando el rebase de la señal de salida S2/1 (PK 43+287) con reconocimiento de la aguja A1 (PK 43+221) a posición normal. Al llegar a la aguja, el maquinista verifica su posic"
+        },
+        {
+          "surface": "43+287",
+          "char_start": 11319,
+          "char_end": 11325,
+          "heading": "De la declaración del Responsable de Circulación:",
+          "page": 19,
+          "evidence": "ida en vía 1) de que el desvío no comprueba, y le cursa telefonema autorizando el rebase de la señal de salida S2/1 (PK 43+287) con reconocimiento de la aguja A1 (PK 43+221) a posición normal. Al llegar a la aguja, el maquinista verifica su posic"
+        },
+        {
+          "surface": "PK 43+287",
+          "char_start": 12095,
+          "char_end": 12104,
+          "heading": "De la declaración del Responsable de Circulación:",
+          "page": 21,
+          "evidence": "ase de señal S1/1. Una vez situado en la vía 2, el RC expide el tren 24272 con autorización de rebase de la señal S2/2 (PK 43+287) y con reconocimiento de la aguja A1 en posición invertida. Cuando el maquinista del tren 24272 pasa por el desvío 1 (e"
+        },
+        {
+          "surface": "43+287",
+          "char_start": 12098,
+          "char_end": 12104,
+          "heading": "De la declaración del Responsable de Circulación:",
+          "page": 21,
+          "evidence": "de señal S1/1. Una vez situado en la vía 2, el RC expide el tren 24272 con autorización de rebase de la señal S2/2 (PK 43+287) y con reconocimiento de la aguja A1 en posición invertida. Cuando el maquinista del tren 24272 pasa por el desvío 1 (e"
+        }
+      ]
+    },
+    {
+      "name": "43+488",
+      "surfaces": [
+        "PK 43+488",
+        "43+488"
+      ],
+      "category": "kilometre post",
+      "relation": "site",
+      "relation_detail": "location of Xeraco station",
+      "confidence": 1.0,
+      "mentions": [
+        {
+          "surface": "PK 43+488",
+          "char_start": 7930,
+          "char_end": 7939,
+          "heading": "Descripción de la línea",
+          "page": 15,
+          "evidence": "esta en servicio: 1996. ## Descripción de la línea Las estaciones de Tavernes y de Xeraco se ubican en los PK 36+976 y PK 43+488 de la línea 344 Gandía a Silla respectivamente. El trayecto es de vía única electrificada, de ancho ibérico, dispone de"
+        },
+        {
+          "surface": "43+488",
+          "char_start": 7933,
+          "char_end": 7939,
+          "heading": "Descripción de la línea",
+          "page": 15,
+          "evidence": "a en servicio: 1996. ## Descripción de la línea Las estaciones de Tavernes y de Xeraco se ubican en los PK 36+976 y PK 43+488 de la línea 344 Gandía a Silla respectivamente. El trayecto es de vía única electrificada, de ancho ibérico, dispone de"
+        }
+      ]
+    }
+  ]
+}

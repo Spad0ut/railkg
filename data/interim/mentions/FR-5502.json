@@ -1,0 +1,2597 @@
+{
+  "doc_id": "FR-5502",
+  "model_version": "gemini-3.7-flash",
+  "entities": [
+    {
+      "name": "935 000",
+      "surfaces": [
+        "935 000",
+        "ligne 935 000 de Miramas à Marseille Saint-Charles via Port-de-Bouc",
+        "ligne de la côte bleue",
+        "ligne Miramas - Marseille via Port-de-Bouc"
+      ],
+      "category": "line",
+      "relation": "site",
+      "relation_detail": "line of occurrence",
+      "confidence": 1.0,
+      "mentions": [
+        {
+          "surface": "ligne 935 000 de Miramas à Marseille Saint-Charles via Port-de-Bouc",
+          "char_start": 2779,
+          "char_end": 2846,
+          "heading": "2.1 Situation géographique",
+          "page": 15,
+          "evidence": "r rattrapage a été évité. ## 2.1 Situation géographique Le tronçon de ligne « Martigues - L'Estaque » est situé sur la ligne 935 000 de Miramas à Marseille Saint-Charles via Port-de-Bouc. Cette ligne est désignée « ligne de la côte bleue ». Figure 1 : lignes ferroviaires de Miramas à Marseille Il s'agit d"
+        },
+        {
+          "surface": "935 000",
+          "char_start": 2785,
+          "char_end": 2792,
+          "heading": "2.1 Situation géographique",
+          "page": 15,
+          "evidence": "rapage a été évité. ## 2.1 Situation géographique Le tronçon de ligne « Martigues - L'Estaque » est situé sur la ligne 935 000 de Miramas à Marseille Saint-Charles via Port-de-Bouc. Cette ligne est désignée « ligne de la côte bleue ». Figure 1 :"
+        },
+        {
+          "surface": "ligne de la côte bleue",
+          "char_start": 2875,
+          "char_end": 2897,
+          "heading": "2.1 Situation géographique",
+          "page": 15,
+          "evidence": "aque » est situé sur la ligne 935 000 de Miramas à Marseille Saint-Charles via Port-de-Bouc. Cette ligne est désignée « ligne de la côte bleue ». Figure 1 : lignes ferroviaires de Miramas à Marseille Il s'agit d'une ligne à double voie non électrifiée sur laquel"
+        },
+        {
+          "surface": "ligne de la côte bleue",
+          "char_start": 8809,
+          "char_end": 8831,
+          "heading": "2.3.2 La grille horaire théorique des trains",
+          "page": 19,
+          "evidence": "-dessous présente la grille horaire type d'une journée de circulation (le 1 er septembre 2017) sur la ligne de la côte bleue dans le sens Martigues à Marseille Saint-Charles, c'est-à-dire sur la voie 1. Figure 2 : extrait de la base de donnée H"
+        },
+        {
+          "surface": "ligne Miramas - Marseille via Port-de-Bouc",
+          "char_start": 10306,
+          "char_end": 10348,
+          "heading": "2.4.2 Les installations de la gare de Martigues",
+          "page": 21,
+          "evidence": "APR : - de Martigues à La Mède avec l'embranchement Naphtachimie ; - de Martigues vers l'Estaque, sur la voie 1. Sur la ligne Miramas - Marseille via Port-de-Bouc (ligne de la côte bleue), le tronçon entre Martigues et l'Estaque est régulé pour la voie 1, dans le sens Martigues - l"
+        },
+        {
+          "surface": "ligne de la côte bleue",
+          "char_start": 10350,
+          "char_end": 10372,
+          "heading": "2.4.2 Les installations de la gare de Martigues",
+          "page": 21,
+          "evidence": "chement Naphtachimie ; - de Martigues vers l'Estaque, sur la voie 1. Sur la ligne Miramas - Marseille via Port-de-Bouc (ligne de la côte bleue), le tronçon entre Martigues et l'Estaque est régulé pour la voie 1, dans le sens Martigues - l'Estaque par l'AC de Mar"
+        },
+        {
+          "surface": "ligne de la côte bleue",
+          "char_start": 31959,
+          "char_end": 31981,
+          "heading": "3.4.4 Analyse sur l'organisation des transports.",
+          "page": 46,
+          "evidence": "ils pour repérer le positionnement des trains sur une ligne, et avait une vue d'ensemble du parcours. Sur ce tronçon de ligne de la côte bleue, la mission du régulateur incombe à l'agent-circulation de Martigues pour le sens impair voie 1 et celui du poste de Ma"
+        }
+      ]
+    },
+    {
+      "name": "voie 1",
+      "surfaces": [
+        "voie 1",
+        "V1"
+      ],
+      "category": "track",
+      "relation": "site",
+      "relation_detail": "track of occurrence",
+      "confidence": 1.0,
+      "mentions": [
+        {
+          "surface": "voie 1",
+          "char_start": 3117,
+          "char_end": 3123,
+          "heading": "2.1 Situation géographique",
+          "page": 15,
+          "evidence": "ectrifiée sur laquelle circulent environ 32 trains par jour. La vitesse maximale autorisée est de 100 km/h, sauf sur la voie 1 entre les gares de Carry-le-Rouet (pk 854+752) et Niolon (pk 863+894) où la vitesse maximale autorisée est de 80 km/h."
+        },
+        {
+          "surface": "voie 1",
+          "char_start": 8902,
+          "char_end": 8908,
+          "heading": "2.3.2 La grille horaire théorique des trains",
+          "page": 19,
+          "evidence": "er septembre 2017) sur la ligne de la côte bleue dans le sens Martigues à Marseille Saint-Charles, c'est-à-dire sur la voie 1. Figure 2 : extrait de la base de donnée HOUAT pour la journée du 1 er septembre 2017 N.B. : Le train 61423 est un tra"
+        },
+        {
+          "surface": "voie 1",
+          "char_start": 10291,
+          "char_end": 10297,
+          "heading": "2.4.2 Les installations de la gare de Martigues",
+          "page": 21,
+          "evidence": "tallations de BAPR : - de Martigues à La Mède avec l'embranchement Naphtachimie ; - de Martigues vers l'Estaque, sur la voie 1. Sur la ligne Miramas - Marseille via Port-de-Bouc (ligne de la côte bleue), le tronçon entre Martigues et l'Estaque es"
+        },
+        {
+          "surface": "voie 1",
+          "char_start": 10434,
+          "char_end": 10440,
+          "heading": "2.4.2 Les installations de la gare de Martigues",
+          "page": 21,
+          "evidence": "ramas - Marseille via Port-de-Bouc (ligne de la côte bleue), le tronçon entre Martigues et l'Estaque est régulé pour la voie 1, dans le sens Martigues - l'Estaque par l'AC de Martigues et pour la voie 2, dans le sens l'Estaque - Martigues par l'A"
+        },
+        {
+          "surface": "voie 1",
+          "char_start": 16080,
+          "char_end": 16086,
+          "heading": "3.1.2 Déclarations de l'agent-circulation de la gare de Martigues",
+          "page": 24,
+          "evidence": "garé momentanément sur le faisceau impair de la gare de Martigues. À 6 h 46 : le TER 879707 arrive en gare de Martigues voie 1 pour assurer la desserte voyageur de la gare de Martigues. Le conducteur avait appelé l'AC de Martigues pour lui signal"
+        },
+        {
+          "surface": "voie 1",
+          "char_start": 16510,
+          "char_end": 16516,
+          "heading": "3.1.2 Déclarations de l'agent-circulation de la gare de Martigues",
+          "page": 24,
+          "evidence": "Il a vérifié sur l'outil informatique de pointage des circulations « Oléron 10 » qu'aucune circulation n'a été expédiée voie 1 en direction de Marseille. De plus, il a obtenu confirmation auprès de l'AC de Marseille, par échange téléphonique,"
+        },
+        {
+          "surface": "voie 1",
+          "char_start": 16701,
+          "char_end": 16707,
+          "heading": "3.1.2 Déclarations de l'agent-circulation de la gare de Martigues",
+          "page": 24,
+          "evidence": "rès de l'AC de Marseille, par échange téléphonique, que le dernier train qui avait circulé sur la voie 1 était le TER 879753, et qu'il était arrivé complet à Marseille, la veille, le 17 août 2017 à 19 h 16. Il a, de même,"
+        },
+        {
+          "surface": "voie 1",
+          "char_start": 16888,
+          "char_end": 16894,
+          "heading": "3.1.2 Déclarations de l'agent-circulation de la gare de Martigues",
+          "page": 24,
+          "evidence": "ille, la veille, le 17 août 2017 à 19 h 16. Il a, de même, obtenu la confirmation qu'aucune procédure de travaux sur la voie 1 n'était en cours. L'AC de Martigues en a déduit que le « TV1 » était en dérangement, il a annoté le carnet de dérangeme"
+        },
+        {
+          "surface": "voie 1",
+          "char_start": 20972,
+          "char_end": 20978,
+          "heading": "3.1.2 Déclarations de l'agent-circulation de la gare de Martigues",
+          "page": 26,
+          "evidence": "libre » (c'est-à-dire feu vert). L'AC fige la situation, il prend les mesures pour arrêter et retenir les circulations voie 1. Il appelle ensuite le responsable d'astreinte. Le TER 879719 est arrêté au pk 857,4. L'AC de Martigues a déclaré que d"
+        },
+        {
+          "surface": "voie 1",
+          "char_start": 25130,
+          "char_end": 25136,
+          "heading": "3.4.2 La mise en application par l'AC de Martigues",
+          "page": 39,
+          "evidence": "te 1 de Marseille Saint-Charles ». Il a effectivement obtenu confirmation que le dernier train qui avait circulé sur la voie 1 était le TER 879753, qu'il était arrivé complet à Marseille, la veille, le 17 août 2017. Il a également obtenu la confi"
+        },
+        {
+          "surface": "voie 1",
+          "char_start": 25302,
+          "char_end": 25308,
+          "heading": "3.4.2 La mise en application par l'AC de Martigues",
+          "page": 39,
+          "evidence": "et à Marseille, la veille, le 17 août 2017. Il a également obtenu la confirmation qu'aucune procédure de travaux sur la voie 1 n'était en cours. L'AC a donc appliqué la partie gauche du tableau de l'article 216.3 vis-à-vis"
+        },
+        {
+          "surface": "voie 1",
+          "char_start": 32071,
+          "char_end": 32077,
+          "heading": "3.4.4 Analyse sur l'organisation des transports.",
+          "page": 46,
+          "evidence": "nçon de ligne de la côte bleue, la mission du régulateur incombe à l'agent-circulation de Martigues pour le sens impair voie 1 et celui du poste de Marseille Saint-Charles pour le sens pair voie 2. Les outils à disposition de l'AC (pointage via O"
+        },
+        {
+          "surface": "voie 1",
+          "char_start": 35240,
+          "char_end": 35246,
+          "heading": "3.4.4 Analyse sur l'organisation des transports.",
+          "page": 47,
+          "evidence": "ieux ; - la mise en place d'un cadencement à la demi-heure ; - le rôle de régulateur tenu par l'AC de Martigues pour la voie 1 sans outil lui permettant de visualiser le positionnement des TER ; - la suppression de la tenue du poste d'AC de l'Est"
+        },
+        {
+          "surface": "voie 1",
+          "char_start": 40122,
+          "char_end": 40130,
+          "heading": "4 Déroulé chronologique de l'incident",
+          "page": 49,
+          "evidence": "sponsable de l'établissement de maintenance de la voie appelle l'AC pour lui demander une « fermeture de la voie 1 » entre Martigues et l'Estaque. Cette intervention n'avait pas été programmée à l'avance. L'AC lui a répondu"
+        },
+        {
+          "surface": "voie 1",
+          "char_start": 44423,
+          "char_end": 44429,
+          "heading": "4 Déroulé chronologique de l'incident",
+          "page": 51,
+          "evidence": "à l'AC de Martigues pour l'aviser de l'incident. L'AC prend alors les mesures pour arrêter et retenir les trains sur la voie 1. Ce qu'il fait pour le TER 879723 qui venait de quitter la gare de Martigues en provoquant la fermeture d'urgence du si"
+        },
+        {
+          "surface": "voie 1",
+          "char_start": 45159,
+          "char_end": 45165,
+          "heading": "Cette situation correspond à un « rattrapage », représentant un risque de collision grave.",
+          "page": 51,
+          "evidence": "page », représentant un risque de collision grave. La situation est figée et la circulation des trains suspendue sur la voie 1. À la suite de l'opération de transbordement des voyageurs, le cadre d'astreinte traction prend le témoignage du conduc"
+        }
+      ]
+    },
+    {
+      "name": "Matheron",
+      "surfaces": [
+        "tunnel Matheron",
+        "tunnel de Matheron",
+        "Matheron"
+      ],
+      "category": "tunnel",
+      "relation": "site",
+      "relation_detail": "tunnel exited before near collision",
+      "confidence": 1.0,
+      "mentions": [
+        {
+          "surface": "tunnel Matheron",
+          "char_start": 141,
+          "char_end": 156,
+          "heading": "Résumé",
+          "page": 11,
+          "evidence": "18 août 2017 à 8 h 40 le conducteur du TER 879719 Miramas - Marseille Saint-Charles via Martigues, alors qu'il sort du tunnel Matheron, aperçoit les feux rouges arrière du TER 879715, circulant devant lui, sur la même voie. Le conducteur du TER 879719 dé"
+        },
+        {
+          "surface": "Matheron",
+          "char_start": 148,
+          "char_end": 156,
+          "heading": "Résumé",
+          "page": 11,
+          "evidence": "t 2017 à 8 h 40 le conducteur du TER 879719 Miramas - Marseille Saint-Charles via Martigues, alors qu'il sort du tunnel Matheron, aperçoit les feux rouges arrière du TER 879715, circulant devant lui, sur la même voie. Le conducteur du TER 879719 dé"
+        },
+        {
+          "surface": "tunnel Matheron",
+          "char_start": 2402,
+          "char_end": 2417,
+          "heading": "1.1 Les circonstances de l'accident",
+          "page": 13,
+          "evidence": "18 août 2017 à 8 h 40 le conducteur du TER 879719 Miramas - Marseille Saint-Charles via Martigues, alors qu'il sort du tunnel Matheron, aperçoit les feux rouges arrière du TER 879715, circulant devant lui sur la même voie. Le conducteur du TER 879719 déc"
+        },
+        {
+          "surface": "Matheron",
+          "char_start": 2409,
+          "char_end": 2417,
+          "heading": "1.1 Les circonstances de l'accident",
+          "page": 13,
+          "evidence": "t 2017 à 8 h 40 le conducteur du TER 879719 Miramas - Marseille Saint-Charles via Martigues, alors qu'il sort du tunnel Matheron, aperçoit les feux rouges arrière du TER 879715, circulant devant lui sur la même voie. Le conducteur du TER 879719 déc"
+        },
+        {
+          "surface": "tunnel Matheron",
+          "char_start": 13569,
+          "char_end": 13584,
+          "heading": "3.1.1 Déclarations de l'agent de conduite du TER 879719 (4 e TER)",
+          "page": 23,
+          "evidence": "yant LSSF s'est éteint et le conducteur a repris la marche normale, conformément aux règles de conduite. À la sortie du tunnel Matheron, point kilométrique 857,200, le conducteur a vu les feux rouges du TER 879715 situé vers le signal circulaire [A857,4]"
+        },
+        {
+          "surface": "Matheron",
+          "char_start": 13576,
+          "char_end": 13584,
+          "heading": "3.1.1 Déclarations de l'agent de conduite du TER 879719 (4 e TER)",
+          "page": 23,
+          "evidence": "SF s'est éteint et le conducteur a repris la marche normale, conformément aux règles de conduite. À la sortie du tunnel Matheron, point kilométrique 857,200, le conducteur a vu les feux rouges du TER 879715 situé vers le signal circulaire [A857,4]"
+        },
+        {
+          "surface": "tunnel de Matheron",
+          "char_start": 22224,
+          "char_end": 22242,
+          "heading": "Phase 6 :",
+          "page": 36,
+          "evidence": "vitesse de son train à la vitesse autorisée sur la ligne ; c'est-à-dire 100 puis 80 km/h sur ce tronçon. À la sortie du tunnel de Matheron, il aperçoit les feux arrière du train Régiolis qui le précède, il s'agit du TER 879715. Il procède à un freinage d'urg"
+        },
+        {
+          "surface": "Matheron",
+          "char_start": 22234,
+          "char_end": 22242,
+          "heading": "Phase 6 :",
+          "page": 36,
+          "evidence": "son train à la vitesse autorisée sur la ligne ; c'est-à-dire 100 puis 80 km/h sur ce tronçon. À la sortie du tunnel de Matheron, il aperçoit les feux arrière du train Régiolis qui le précède, il s'agit du TER 879715. Il procède à un freinage d'urg"
+        }
+      ]
+    },
+    {
+      "name": "857,400",
+      "surfaces": [
+        "857,400",
+        "857,4"
+      ],
+      "category": "kilometre post",
+      "relation": "site",
+      "relation_detail": "train stopping location",
+      "confidence": 1.0,
+      "mentions": [
+        {
+          "surface": "857,400",
+          "char_start": 345,
+          "char_end": 352,
+          "heading": "Résumé",
+          "page": 11,
+          "evidence": "i, sur la même voie. Le conducteur du TER 879719 déclenche le freinage d'urgence et s'arrête vers le point kilométrique 857,400 à environ 50 m du TER 879715. Le heurt par rattrapage a été évité. La cause de cet incident est le non-res"
+        },
+        {
+          "surface": "857,400",
+          "char_start": 2610,
+          "char_end": 2617,
+          "heading": "1.1 Les circonstances de l'accident",
+          "page": 13,
+          "evidence": "r la même voie. Le conducteur du TER 879719 déclenche le freinage d'urgence et s'arrête vers le point kilométrique (pk) 857,400 à environ 50 m du TER 879715. Le heurt par rattrapage a été évité. ## 2.1 Situation géographique Le tronçon de ligne «"
+        },
+        {
+          "surface": "857,4",
+          "char_start": 21058,
+          "char_end": 21063,
+          "heading": "3.1.2 Déclarations de l'agent-circulation de la gare de Martigues",
+          "page": 26,
+          "evidence": "rêter et retenir les circulations voie 1. Il appelle ensuite le responsable d'astreinte. Le TER 879719 est arrêté au pk 857,4. L'AC de Martigues a déclaré que durant la matinée, il a reçu un appel d'un agent de l'infrapôle lui demandant une « fe"
+        },
+        {
+          "surface": "857,4",
+          "char_start": 44247,
+          "char_end": 44252,
+          "heading": "4 Déroulé chronologique de l'incident",
+          "page": 50,
+          "evidence": "La Redonne-Ensuès, afin d'en assurer la desserte des voyageurs. Le TER 879719 est arrêté au droit du signal circulaire [857,4]. À 8 h 38, le conducteur du TER 879719 téléphone à l'AC de Martigues pour l'aviser de l'incident. L'AC prend alors les"
+        }
+      ]
+    },
+    {
+      "name": "857,200",
+      "surfaces": [
+        "857,200"
+      ],
+      "category": "kilometre post",
+      "relation": "site",
+      "relation_detail": "location of tunnel Matheron exit",
+      "confidence": 1.0,
+      "mentions": [
+        {
+          "surface": "857,200",
+          "char_start": 13605,
+          "char_end": 13612,
+          "heading": "3.1.1 Déclarations de l'agent de conduite du TER 879719 (4 e TER)",
+          "page": 23,
+          "evidence": "eur a repris la marche normale, conformément aux règles de conduite. À la sortie du tunnel Matheron, point kilométrique 857,200, le conducteur a vu les feux rouges du TER 879715 situé vers le signal circulaire [A857,4] du point kilométrique 857,47"
+        }
+      ]
+    },
+    {
+      "name": "A857,4",
+      "surfaces": [
+        "A857,4",
+        "857,4"
+      ],
+      "category": "signal",
+      "relation": "site",
+      "relation_detail": "signal at stopping location",
+      "confidence": 1.0,
+      "mentions": [
+        {
+          "surface": "A857,4",
+          "char_start": 13696,
+          "char_end": 13702,
+          "heading": "3.1.1 Déclarations de l'agent de conduite du TER 879719 (4 e TER)",
+          "page": 23,
+          "evidence": "Matheron, point kilométrique 857,200, le conducteur a vu les feux rouges du TER 879715 situé vers le signal circulaire [A857,4] du point kilométrique 857,470. 6 Il aurait en effet été normal, pour le conducteur, de voir l'in"
+        },
+        {
+          "surface": "A857,4",
+          "char_start": 14608,
+          "char_end": 14614,
+          "heading": "3.1.1 Déclarations de l'agent de conduite du TER 879719 (4 e TER)",
+          "page": 24,
+          "evidence": "éro », « enfoncé l'urgence et sifflé ». Le TER 879719 s'est arrêté devant le signal circulaire [A857,4]. le conducteur a déclaré que le TER qui le précédait était à environ 50 m devant le sien. Il a procédé à l'immobilisat"
+        },
+        {
+          "surface": "857,4",
+          "char_start": 21058,
+          "char_end": 21063,
+          "heading": "3.1.2 Déclarations de l'agent-circulation de la gare de Martigues",
+          "page": 26,
+          "evidence": "rêter et retenir les circulations voie 1. Il appelle ensuite le responsable d'astreinte. Le TER 879719 est arrêté au pk 857,4. L'AC de Martigues a déclaré que durant la matinée, il a reçu un appel d'un agent de l'infrapôle lui demandant une « fe"
+        },
+        {
+          "surface": "A857,4",
+          "char_start": 22509,
+          "char_end": 22515,
+          "heading": "Phase 6 :",
+          "page": 36,
+          "evidence": "la protection de son train, puis lance les avis réglementaires. Le TER 879719 s'arrête au niveau du panneau circulaire [A857,4]. Une analyse globale de l'ensemble des quatre trains sur les trois cantons, permet de constater que sur cette matinée,"
+        },
+        {
+          "surface": "857,4",
+          "char_start": 44247,
+          "char_end": 44252,
+          "heading": "4 Déroulé chronologique de l'incident",
+          "page": 50,
+          "evidence": "La Redonne-Ensuès, afin d'en assurer la desserte des voyageurs. Le TER 879719 est arrêté au droit du signal circulaire [857,4]. À 8 h 38, le conducteur du TER 879719 téléphone à l'AC de Martigues pour l'aviser de l'incident. L'AC prend alors les"
+        }
+      ]
+    },
+    {
+      "name": "857,470",
+      "surfaces": [
+        "857,470"
+      ],
+      "category": "kilometre post",
+      "relation": "site",
+      "relation_detail": "location of signal A857,4",
+      "confidence": 1.0,
+      "mentions": [
+        {
+          "surface": "857,470",
+          "char_start": 13726,
+          "char_end": 13733,
+          "heading": "3.1.1 Déclarations de l'agent de conduite du TER 879719 (4 e TER)",
+          "page": 23,
+          "evidence": "57,200, le conducteur a vu les feux rouges du TER 879715 situé vers le signal circulaire [A857,4] du point kilométrique 857,470. 6 Il aurait en effet été normal, pour le conducteur, de voir l'indication « avertissement »"
+        }
+      ]
+    },
+    {
+      "name": "S885",
+      "surfaces": [
+        "S885"
+      ],
+      "category": "signal",
+      "relation": "site",
+      "relation_detail": "block signal passed at clear into occupied canton",
+      "confidence": 1.0,
+      "mentions": [
+        {
+          "surface": "S885",
+          "char_start": 13118,
+          "char_end": 13122,
+          "heading": "3.1.1 Déclarations de l'agent de conduite du TER 879719 (4 e TER)",
+          "page": 23,
+          "evidence": "ement de Signal Fermé). Il s'attendait à voir l'indication « sémaphore » au signal suivant à savoir le [S885] et s'apprêtait à s'arrêter devant. Sa vitesse était réduite à 30 km/h. Le conducteur a déclaré avoir aperçu le signal"
+        },
+        {
+          "surface": "S885",
+          "char_start": 13243,
+          "char_end": 13247,
+          "heading": "3.1.1 Déclarations de l'agent de conduite du TER 879719 (4 e TER)",
+          "page": 23,
+          "evidence": "et s'apprêtait à s'arrêter devant. Sa vitesse était réduite à 30 km/h. Le conducteur a déclaré avoir aperçu le signal [S885] présentant l'indication « voie libre », et une personne avec un gilet orange, côté V2 dans une armoire électrique ouve"
+        },
+        {
+          "surface": "S885",
+          "char_start": 13437,
+          "char_end": 13441,
+          "heading": "3.1.1 Déclarations de l'agent de conduite du TER 879719 (4 e TER)",
+          "page": 23,
+          "evidence": "t orange, côté V2 dans une armoire électrique ouverte. Sa vitesse était d'environ 27 km/h. Au franchissement du signal [S885], le voyant LSSF s'est éteint et le conducteur a repris la marche normale, conformément aux règles de conduite. À la so"
+        },
+        {
+          "surface": "S885",
+          "char_start": 18840,
+          "char_end": 18844,
+          "heading": "3.1.2 Déclarations de l'agent-circulation de la gare de Martigues",
+          "page": 25,
+          "evidence": "s'assurer que le TER 879707 a dégagé le canton. À 7 h 29 : le conducteur du TER 879707 a appelé l'AC, depuis le signal [S885] présentant l'indication « sémaphore ». Il applique la même méthode pour le canton 885-889. À 7 h 42 : le TER 879715 ar"
+        },
+        {
+          "surface": "S885",
+          "char_start": 19223,
+          "char_end": 19227,
+          "heading": "3.1.2 Déclarations de l'agent-circulation de la gare de Martigues",
+          "page": 25,
+          "evidence": "sement » au signal [C865], « sémaphore » au signal [C877]. À 7 h 50 : le TER 879711, appelle l'AC depuis le signal [S885], présentant l'indication « sémaphore ». La même méthode est appliquée. À 8 h 12 : le TER 879715 appelle l'AC depu"
+        },
+        {
+          "surface": "S885",
+          "char_start": 19361,
+          "char_end": 19365,
+          "heading": "3.1.2 Déclarations de l'agent-circulation de la gare de Martigues",
+          "page": 25,
+          "evidence": "l'indication « sémaphore ». La même méthode est appliquée. À 8 h 12 : le TER 879715 appelle l'AC depuis le signal [S885], présentant l'indication « sémaphore ». La même méthode est appliquée. À 8 h 13 : le TER 879719 arrive à Mar"
+        },
+        {
+          "surface": "S885",
+          "char_start": 19909,
+          "char_end": 19913,
+          "heading": "3.1.2 Déclarations de l'agent-circulation de la gare de Martigues",
+          "page": 25,
+          "evidence": "TER 879719 de la gare de Martigues, l'AC de Martigues reçoit un appel de l'agent SE 11 qui se trouve au pied du signal [S885]. Celui-ci avise l'AC que ce signal présente l'indication « Voie Libre » et lui demande la dépêch"
+        },
+        {
+          "surface": "S885",
+          "char_start": 20339,
+          "char_end": 20343,
+          "heading": "3.1.2 Déclarations de l'agent-circulation de la gare de Martigues",
+          "page": 25,
+          "evidence": "TER 879719, l'AC a déclaré que le conducteur du 879719 est reparti et ne l'a pas appelé du signal [C877] ni du signal [S885] ». L'AC en a déduit qu'il avait continué normalement. 11 Agent SE : agent du service électrique chargé d'assurer la ma"
+        },
+        {
+          "surface": "S885",
+          "char_start": 20838,
+          "char_end": 20842,
+          "heading": "3.1.2 Déclarations de l'agent-circulation de la gare de Martigues",
+          "page": 26,
+          "evidence": "lui signale qu'il vient de s'arrêter à 50 m de la queue d'un train alors qu'il a franchi le signal d'entrée du canton [S885] à « voie libre » (c'est-à-dire feu vert). L'AC fige la situation, il prend les mesures pour arrêter et retenir les cir"
+        },
+        {
+          "surface": "S885",
+          "char_start": 21909,
+          "char_end": 21913,
+          "heading": "Phase 6 :",
+          "page": 36,
+          "evidence": "a propreté en gare, les modalités de remboursement. ## Phase 6 : Le conducteur du TER 879719 aperçoit alors le signal [S885] ouvert à « voie libre », il le franchit et reprend sa vitesse normale. Il dessert les gares de S"
+        },
+        {
+          "surface": "S885",
+          "char_start": 25756,
+          "char_end": 25760,
+          "heading": "3.4.2 La mise en application par l'AC de Martigues",
+          "page": 39,
+          "evidence": "re 'pénétrez en canton occupé' ». Le même scénario a été refait lors de l'arrêt de ce même TER 879707 devant le signal [S885] fermé. L'AC de Martigues n'a pas fait de nouvelle demande à l'AC de Marseille, car le TER 879707 est toujours le premi"
+        },
+        {
+          "surface": "S885",
+          "char_start": 28334,
+          "char_end": 28338,
+          "heading": "3.4.3 Analyse des écarts et des Facteurs Organisationnels et Humains (FOH)",
+          "page": 40,
+          "evidence": "ocuteurs : le conducteur du TER 879719 et l'agent SE ayant respectivement indiqué que le C865 et le S885 présentaient l'indication « voie libre » ; - En pénétrant dans un canton sur « sémaphore » un agent de conduite respe"
+        },
+        {
+          "surface": "S885",
+          "char_start": 39252,
+          "char_end": 39256,
+          "heading": "4 Déroulé chronologique de l'incident",
+          "page": 49,
+          "evidence": "nt la « marche à vue » sur l'ensemble du canton 877-885. À 7 h 29, le conducteur du TER 879707 signale que le signal [S885] au km 849,953 présente également l'indication « sémaphore ». L'AC demande au conducteur du TER 879707"
+        },
+        {
+          "surface": "S885",
+          "char_start": 40826,
+          "char_end": 40830,
+          "heading": "4 Déroulé chronologique de l'incident",
+          "page": 50,
+          "evidence": "l'AC donne l'ordre au conducteur du TER 879711 , d'appuyer sur le bouton « Pr Ar CE 885 » puis de franchir le signal [S885] présentant l'indication « sémaphore », sans avoir « acquis la présomption que le train précédent a dégagé le canton »."
+        },
+        {
+          "surface": "S885",
+          "char_start": 41495,
+          "char_end": 41499,
+          "heading": "4 Déroulé chronologique de l'incident",
+          "page": 50,
+          "evidence": ". À 8 h 12 , le conducteur du TER 879715 , appelle l'AC de Martigues depuis le téléphone se trouvant au pied du signal [S885] présentant l'indication « sémaphore ». L'AC donne l'ordre au conducteur du TER 879715, d'appuyer sur le bouton « Pr Ar"
+        },
+        {
+          "surface": "S885",
+          "char_start": 41657,
+          "char_end": 41661,
+          "heading": "4 Déroulé chronologique de l'incident",
+          "page": 50,
+          "evidence": "». L'AC donne l'ordre au conducteur du TER 879715, d'appuyer sur le bouton « Pr Ar CE 885 » puis de franchir le signal [S885] présentant l'indication « sémaphore », sans avoir « acquis la présomption que le train précédent a dégagé le canton »."
+        },
+        {
+          "surface": "S885",
+          "char_start": 43556,
+          "char_end": 43560,
+          "heading": "4 Déroulé chronologique de l'incident",
+          "page": 50,
+          "evidence": "e de service 19 . À 8 h 24 , le TER 879711 sort du canton 885-889. À cet instant, l'indication présentée par le signal [S885] passe de « sémaphore » à « voie libre » . À 8 h 27, le TER 879719 aperçoit le signal [S885] à « voie libre », il le fr"
+        },
+        {
+          "surface": "S885",
+          "char_start": 43648,
+          "char_end": 43652,
+          "heading": "4 Déroulé chronologique de l'incident",
+          "page": 50,
+          "evidence": "on présentée par le signal [S885] passe de « sémaphore » à « voie libre » . À 8 h 27, le TER 879719 aperçoit le signal [S885] à « voie libre », il le franchit et reprend sa vitesse nominale. 19 Le freinage de service permet au conducteur de réd"
+        },
+        {
+          "surface": "S885",
+          "char_start": 45394,
+          "char_end": 45398,
+          "heading": "Cette situation correspond à un « rattrapage », représentant un risque de collision grave.",
+          "page": 51,
+          "evidence": "e du conducteur du TER 879719 et relève les informations de la bande ATESS de l'engin. Il contrôle ainsi que le signal [S885] a bien été franchi à l'indication « voie libre ». La figure 14 ci-dessous reprend de façon chronologique la circulatio"
+        }
+      ]
+    },
+    {
+      "name": "849,953",
+      "surfaces": [
+        "849,953"
+      ],
+      "category": "kilometre post",
+      "relation": "site",
+      "relation_detail": "location of signal S885",
+      "confidence": 1.0,
+      "mentions": [
+        {
+          "surface": "849,953",
+          "char_start": 39264,
+          "char_end": 39271,
+          "heading": "4 Déroulé chronologique de l'incident",
+          "page": 49,
+          "evidence": "he à vue » sur l'ensemble du canton 877-885. À 7 h 29, le conducteur du TER 879707 signale que le signal [S885] au km 849,953 présente également l'indication « sémaphore ». L'AC demande au conducteur du TER 879707 d'appuyer sur l"
+        }
+      ]
+    },
+    {
+      "name": "canton 885-889",
+      "surfaces": [
+        "canton 885-889",
+        "885-889",
+        "canton 885889"
+      ],
+      "category": "block section",
+      "relation": "site",
+      "relation_detail": "block section of occurrence",
+      "confidence": 1.0,
+      "mentions": [
+        {
+          "surface": "canton 885-889",
+          "char_start": 18921,
+          "char_end": 18935,
+          "heading": "3.1.2 Déclarations de l'agent-circulation de la gare de Martigues",
+          "page": 25,
+          "evidence": "79707 a appelé l'AC, depuis le signal [S885] présentant l'indication « sémaphore ». Il applique la même méthode pour le canton 885-889. À 7 h 42 : le TER 879715 arrive en gare de Martigues. La même méthode est appliquée. Le conducteur a observé l"
+        },
+        {
+          "surface": "885-889",
+          "char_start": 18928,
+          "char_end": 18935,
+          "heading": "3.1.2 Déclarations de l'agent-circulation de la gare de Martigues",
+          "page": 25,
+          "evidence": "appelé l'AC, depuis le signal [S885] présentant l'indication « sémaphore ». Il applique la même méthode pour le canton 885-889. À 7 h 42 : le TER 879715 arrive en gare de Martigues. La même méthode est appliquée. Le conducteur a observé l"
+        },
+        {
+          "surface": "canton 885-889",
+          "char_start": 26678,
+          "char_end": 26692,
+          "heading": "3.4.2 La mise en application par l'AC de Martigues",
+          "page": 40,
+          "evidence": "'Pr Ar CE ' », et « de pénétrer en canton occupé ». L'AC a procédé ainsi pour le canton 877-885 mais également pour le canton 885-889. L'AC a reconnu s'être fait une représentation « mentale » de la succession des trains et de leur positionnement. De pl"
+        },
+        {
+          "surface": "885-889",
+          "char_start": 26685,
+          "char_end": 26692,
+          "heading": "3.4.2 La mise en application par l'AC de Martigues",
+          "page": 40,
+          "evidence": "CE ' », et « de pénétrer en canton occupé ». L'AC a procédé ainsi pour le canton 877-885 mais également pour le canton 885-889. L'AC a reconnu s'être fait une représentation « mentale » de la succession des trains et de leur positionnement. De pl"
+        },
+        {
+          "surface": "canton 885-889",
+          "char_start": 39484,
+          "char_end": 39498,
+          "heading": "4 Déroulé chronologique de l'incident",
+          "page": 49,
+          "evidence": "TER 879707 d'appuyer sur le bouton « Pr Ar CE 885 » (préparation du réarmement du système de compteur d'essieux sur le canton 885-889) et l'autorise verbalement à « pénétrer en canton occupé ». Le TER 879707 est toujours le premier train à circuler"
+        },
+        {
+          "surface": "885-889",
+          "char_start": 39491,
+          "char_end": 39498,
+          "heading": "4 Déroulé chronologique de l'incident",
+          "page": 49,
+          "evidence": "9707 d'appuyer sur le bouton « Pr Ar CE 885 » (préparation du réarmement du système de compteur d'essieux sur le canton 885-889) et l'autorise verbalement à « pénétrer en canton occupé ». Le TER 879707 est toujours le premier train à circuler"
+        },
+        {
+          "surface": "canton 885889",
+          "char_start": 41026,
+          "char_end": 41039,
+          "heading": "4 Déroulé chronologique de l'incident",
+          "page": 50,
+          "evidence": "que le train précédent a dégagé le canton ». Le conducteur du TER 879711, circule en « marche à vue » sur l'ensemble du canton 885889. À 8 h 09, le premier TER de la journée 879707 , sort du deuxième canton de BAPR, à savoir 885-889. Le conducteur a obs"
+        },
+        {
+          "surface": "885-889",
+          "char_start": 41131,
+          "char_end": 41138,
+          "heading": "4 Déroulé chronologique de l'incident",
+          "page": 50,
+          "evidence": "l'ensemble du canton 885889. À 8 h 09, le premier TER de la journée 879707 , sort du deuxième canton de BAPR, à savoir 885-889. Le conducteur a observé l'indication « voie libre » sur le signal [S889]. Il poursuit donc sa route à vitesse nominale"
+        },
+        {
+          "surface": "canton 885-889",
+          "char_start": 41856,
+          "char_end": 41870,
+          "heading": "4 Déroulé chronologique de l'incident",
+          "page": 50,
+          "evidence": "que le train précédent a dégagé le canton ». Le conducteur du TER 879715 circule en « marche à vue » sur l'ensemble du canton 885-889. Il pénètre dans le canton 885-889 en marche à vue alors que le TER 879711 est toujours dans ce même canton. Vers 8 h 1"
+        },
+        {
+          "surface": "885-889",
+          "char_start": 41863,
+          "char_end": 41870,
+          "heading": "4 Déroulé chronologique de l'incident",
+          "page": 50,
+          "evidence": "train précédent a dégagé le canton ». Le conducteur du TER 879715 circule en « marche à vue » sur l'ensemble du canton 885-889. Il pénètre dans le canton 885-889 en marche à vue alors que le TER 879711 est toujours dans ce même canton. Vers 8 h 1"
+        },
+        {
+          "surface": "canton 885-889",
+          "char_start": 41891,
+          "char_end": 41905,
+          "heading": "4 Déroulé chronologique de l'incident",
+          "page": 50,
+          "evidence": "canton ». Le conducteur du TER 879715 circule en « marche à vue » sur l'ensemble du canton 885-889. Il pénètre dans le canton 885-889 en marche à vue alors que le TER 879711 est toujours dans ce même canton. Vers 8 h 13 , le conducteur du TER 87971"
+        },
+        {
+          "surface": "885-889",
+          "char_start": 41898,
+          "char_end": 41905,
+          "heading": "4 Déroulé chronologique de l'incident",
+          "page": 50,
+          "evidence": "». Le conducteur du TER 879715 circule en « marche à vue » sur l'ensemble du canton 885-889. Il pénètre dans le canton 885-889 en marche à vue alors que le TER 879711 est toujours dans ce même canton. Vers 8 h 13 , le conducteur du TER 87971"
+        },
+        {
+          "surface": "canton 885-889",
+          "char_start": 43487,
+          "char_end": 43501,
+          "heading": "4 Déroulé chronologique de l'incident",
+          "page": 50,
+          "evidence": "avertissement » au signal circulaire [848,3] et déclenche un freinage de service 19 . À 8 h 24 , le TER 879711 sort du canton 885-889. À cet instant, l'indication présentée par le signal [S885] passe de « sémaphore » à « voie libre » . À 8 h 27, le TER"
+        },
+        {
+          "surface": "885-889",
+          "char_start": 43494,
+          "char_end": 43501,
+          "heading": "4 Déroulé chronologique de l'incident",
+          "page": 50,
+          "evidence": "ssement » au signal circulaire [848,3] et déclenche un freinage de service 19 . À 8 h 24 , le TER 879711 sort du canton 885-889. À cet instant, l'indication présentée par le signal [S885] passe de « sémaphore » à « voie libre » . À 8 h 27, le TER"
+        },
+        {
+          "surface": "canton 885-889",
+          "char_start": 45543,
+          "char_end": 45557,
+          "heading": "Cette situation correspond à un « rattrapage », représentant un risque de collision grave.",
+          "page": 51,
+          "evidence": "indication « voie libre ». La figure 14 ci-dessous reprend de façon chronologique la circulation des quatre TER dans le canton 885-889. Figure 14 : présentation du scénario des événements sur le canton 885-889 Suite à l'analyse globale, il est"
+        },
+        {
+          "surface": "885-889",
+          "char_start": 45550,
+          "char_end": 45557,
+          "heading": "Cette situation correspond à un « rattrapage », représentant un risque de collision grave.",
+          "page": 51,
+          "evidence": "ion « voie libre ». La figure 14 ci-dessous reprend de façon chronologique la circulation des quatre TER dans le canton 885-889. Figure 14 : présentation du scénario des événements sur le canton 885-889 Suite à l'analyse globale, il est"
+        },
+        {
+          "surface": "canton 885-889",
+          "char_start": 45618,
+          "char_end": 45632,
+          "heading": "Cette situation correspond à un « rattrapage », représentant un risque de collision grave.",
+          "page": 51,
+          "evidence": "ogique la circulation des quatre TER dans le canton 885-889. Figure 14 : présentation du scénario des événements sur le canton 885-889 Suite à l'analyse globale, il est avéré que le scénario qui s'est produit sur le canton 885"
+        },
+        {
+          "surface": "885-889",
+          "char_start": 45625,
+          "char_end": 45632,
+          "heading": "Cette situation correspond à un « rattrapage », représentant un risque de collision grave.",
+          "page": 51,
+          "evidence": "la circulation des quatre TER dans le canton 885-889. Figure 14 : présentation du scénario des événements sur le canton 885-889 Suite à l'analyse globale, il est avéré que le scénario qui s'est produit sur le canton 885"
+        },
+        {
+          "surface": "canton 885-889",
+          "char_start": 45742,
+          "char_end": 45756,
+          "heading": "Cette situation correspond à un « rattrapage », représentant un risque de collision grave.",
+          "page": 51,
+          "evidence": "on 885-889 Suite à l'analyse globale, il est avéré que le scénario qui s'est produit sur le canton 885-889, à savoir deux trains dans le même canton, s'est produit également sur les cantons 877-885 et 889-901. ## 1.2 - Foncti"
+        },
+        {
+          "surface": "885-889",
+          "char_start": 45749,
+          "char_end": 45756,
+          "heading": "Cette situation correspond à un « rattrapage », représentant un risque de collision grave.",
+          "page": 51,
+          "evidence": "889 Suite à l'analyse globale, il est avéré que le scénario qui s'est produit sur le canton 885-889, à savoir deux trains dans le même canton, s'est produit également sur les cantons 877-885 et 889-901. ## 1.2 - Foncti"
+        }
+      ]
+    },
+    {
+      "name": "Carry-le-Rouet",
+      "surfaces": [
+        "Carry-le-Rouet"
+      ],
+      "category": "small station",
+      "relation": "section_endpoint",
+      "relation_detail": "station preceding occurrence location",
+      "confidence": 1.0,
+      "mentions": [
+        {
+          "surface": "Carry-le-Rouet",
+          "char_start": 3143,
+          "char_end": 3157,
+          "heading": "2.1 Situation géographique",
+          "page": 15,
+          "evidence": "culent environ 32 trains par jour. La vitesse maximale autorisée est de 100 km/h, sauf sur la voie 1 entre les gares de Carry-le-Rouet (pk 854+752) et Niolon (pk 863+894) où la vitesse maximale autorisée est de 80 km/h. Ces deux gares encadrent celle de"
+        },
+        {
+          "surface": "Carry-le-Rouet",
+          "char_start": 22054,
+          "char_end": 22068,
+          "heading": "Phase 6 :",
+          "page": 36,
+          "evidence": "re », il le franchit et reprend sa vitesse normale. Il dessert les gares de Sausset-les-Pins et Carry-le-Rouet de façon nominale. Il maintient la vitesse de son train à la vitesse autorisée sur la ligne ; c'est-à-dire 100 puis 80"
+        }
+      ]
+    },
+    {
+      "name": "La Redonne-Ensuès",
+      "surfaces": [
+        "La Redonne-Ensuès"
+      ],
+      "category": "passenger stop",
+      "relation": "section_endpoint",
+      "relation_detail": "station following occurrence location",
+      "confidence": 1.0,
+      "mentions": [
+        {
+          "surface": "La Redonne-Ensuès",
+          "char_start": 3277,
+          "char_end": 3294,
+          "heading": "2.1 Situation géographique",
+          "page": 15,
+          "evidence": "(pk 854+752) et Niolon (pk 863+894) où la vitesse maximale autorisée est de 80 km/h. Ces deux gares encadrent celle de La Redonne-Ensuès (pk 858+708). La gare de Martigues est située au point kilométrique 839+300. Le tronçon de ligne, situé entre Mar"
+        },
+        {
+          "surface": "La Redonne-Ensuès",
+          "char_start": 44127,
+          "char_end": 44144,
+          "heading": "4 Déroulé chronologique de l'incident",
+          "page": 50,
+          "evidence": "8 h 34, le TER 879719 s'arrête d'urgence en observant les feux arrière du TER 879715 qui est en approche de la gare de La Redonne-Ensuès, afin d'en assurer la desserte des voyageurs. Le TER 879719 est arrêté au droit du signal circulaire [857,4]. À 8 h 38,"
+        }
+      ]
+    },
+    {
+      "name": "Miramas",
+      "surfaces": [
+        "Miramas"
+      ],
+      "category": "station",
+      "relation": "route_point",
+      "relation_detail": "origin station of train",
+      "confidence": 1.0,
+      "mentions": [
+        {
+          "surface": "Miramas",
+          "char_start": 72,
+          "char_end": 79,
+          "heading": "Résumé",
+          "page": 11,
+          "evidence": "## Résumé Le vendredi 18 août 2017 à 8 h 40 le conducteur du TER 879719 Miramas - Marseille Saint-Charles via Martigues, alors qu'il sort du tunnel Matheron, aperçoit les feux rouges arrière du TER 8"
+        },
+        {
+          "surface": "Miramas",
+          "char_start": 2333,
+          "char_end": 2340,
+          "heading": "1.1 Les circonstances de l'accident",
+          "page": 13,
+          "evidence": "sécurité commune. ## 1.1 Les circonstances de l'accident Le vendredi 18 août 2017 à 8 h 40 le conducteur du TER 879719 Miramas - Marseille Saint-Charles via Martigues, alors qu'il sort du tunnel Matheron, aperçoit les feux rouges arrière du TER 8"
+        },
+        {
+          "surface": "Miramas",
+          "char_start": 2796,
+          "char_end": 2803,
+          "heading": "2.1 Situation géographique",
+          "page": 15,
+          "evidence": "é évité. ## 2.1 Situation géographique Le tronçon de ligne « Martigues - L'Estaque » est situé sur la ligne 935 000 de Miramas à Marseille Saint-Charles via Port-de-Bouc. Cette ligne est désignée « ligne de la côte bleue ». Figure 1 : lignes ferr"
+        },
+        {
+          "surface": "Miramas",
+          "char_start": 2935,
+          "char_end": 2942,
+          "heading": "2.1 Situation géographique",
+          "page": 15,
+          "evidence": "Saint-Charles via Port-de-Bouc. Cette ligne est désignée « ligne de la côte bleue ». Figure 1 : lignes ferroviaires de Miramas à Marseille Il s'agit d'une ligne à double voie non électrifiée sur laquelle circulent environ 32 trains par jour. La v"
+        },
+        {
+          "surface": "Miramas",
+          "char_start": 10312,
+          "char_end": 10319,
+          "heading": "2.4.2 Les installations de la gare de Martigues",
+          "page": 21,
+          "evidence": "- de Martigues à La Mède avec l'embranchement Naphtachimie ; - de Martigues vers l'Estaque, sur la voie 1. Sur la ligne Miramas - Marseille via Port-de-Bouc (ligne de la côte bleue), le tronçon entre Martigues et l'Estaque est régulé pour la voie"
+        },
+        {
+          "surface": "Miramas",
+          "char_start": 15370,
+          "char_end": 15377,
+          "heading": "3.1.2 Déclarations de l'agent-circulation de la gare de Martigues",
+          "page": 24,
+          "evidence": "uis 5 mois. Il était auparavant chargé de manœuvre et réception des trains, dans les postes de voie de service B et C à Miramas. Il a assuré cette mission durant 20 ans. L'AC connaît les différentes consignes et sait les retrouver facilement pour"
+        },
+        {
+          "surface": "Miramas",
+          "char_start": 15942,
+          "char_end": 15949,
+          "heading": "3.1.2 Déclarations de l'agent-circulation de la gare de Martigues",
+          "page": 24,
+          "evidence": "ite, l'AC a assuré des manœuvres pour la sortie d'un autre train fret (n° 489506) afin de le faire partir en ligne vers Miramas. L'AC l'a garé momentanément sur le faisceau impair de la gare de Martigues. À 6 h 46 : le TER 879707 arrive en gare de"
+        },
+        {
+          "surface": "Miramas",
+          "char_start": 37608,
+          "char_end": 37615,
+          "heading": "4 Déroulé chronologique de l'incident",
+          "page": 49,
+          "evidence": "est en dérangement : le voyant TV1, à sa disposition dans le poste, est rouge. À 6 h 49 , le conducteur du TER 879707 (Miramas - Marseille via Port-de-Bouc) signale à l'agent-circulation (AC) de Martigues, être arrêté devant le signal [C877] (km"
+        },
+        {
+          "surface": "Miramas",
+          "char_start": 39860,
+          "char_end": 39867,
+          "heading": "4 Déroulé chronologique de l'incident",
+          "page": 49,
+          "evidence": "7 h 30, arrivée du train de fret 489506 depuis l'embranché Naphtachimie. Il sera dirigé vers la voie 2 en direction de Miramas à 7 h 44. À 7 h 43 , le conducteur du TER 879715 assure la desserte voyageur en gare de Martigues."
+        }
+      ]
+    },
+    {
+      "name": "Port-de-Bouc",
+      "surfaces": [
+        "Port-de-Bouc"
+      ],
+      "category": "small station",
+      "relation": "route_point",
+      "relation_detail": "station on train route",
+      "confidence": 0.95,
+      "mentions": [
+        {
+          "surface": "Port-de-Bouc",
+          "char_start": 2834,
+          "char_end": 2846,
+          "heading": "2.1 Situation géographique",
+          "page": 15,
+          "evidence": "e Le tronçon de ligne « Martigues - L'Estaque » est situé sur la ligne 935 000 de Miramas à Marseille Saint-Charles via Port-de-Bouc. Cette ligne est désignée « ligne de la côte bleue ». Figure 1 : lignes ferroviaires de Miramas à Marseille Il s'agit d"
+        },
+        {
+          "surface": "Port-de-Bouc",
+          "char_start": 9772,
+          "char_end": 9784,
+          "heading": "2.4.2 Les installations de la gare de Martigues",
+          "page": 21,
+          "evidence": "4 (PRG) commandant : - 35 itinéraires et 3 autorisations, sur la gare de Martigues ; - 20 itinéraires sur la gare de Port-de-Bouc. L'agent-circulation de Martigues assure également la commande : - du pont de Caronte (pont situé au-dessus de l'entrée"
+        },
+        {
+          "surface": "Port-de-Bouc",
+          "char_start": 10336,
+          "char_end": 10348,
+          "heading": "2.4.2 Les installations de la gare de Martigues",
+          "page": 21,
+          "evidence": "avec l'embranchement Naphtachimie ; - de Martigues vers l'Estaque, sur la voie 1. Sur la ligne Miramas - Marseille via Port-de-Bouc (ligne de la côte bleue), le tronçon entre Martigues et l'Estaque est régulé pour la voie 1, dans le sens Martigues - l"
+        },
+        {
+          "surface": "Port-de-Bouc",
+          "char_start": 37632,
+          "char_end": 37644,
+          "heading": "4 Déroulé chronologique de l'incident",
+          "page": 49,
+          "evidence": "voyant TV1, à sa disposition dans le poste, est rouge. À 6 h 49 , le conducteur du TER 879707 (Miramas - Marseille via Port-de-Bouc) signale à l'agent-circulation (AC) de Martigues, être arrêté devant le signal [C877] (km 840+475) qui présente l'indic"
+        }
+      ]
+    },
+    {
+      "name": "Martigues",
+      "surfaces": [
+        "Martigues"
+      ],
+      "category": "station",
+      "relation": "route_point",
+      "relation_detail": "scheduled stop of train",
+      "confidence": 1.0,
+      "mentions": [
+        {
+          "surface": "Martigues",
+          "char_start": 110,
+          "char_end": 119,
+          "heading": "Résumé",
+          "page": 11,
+          "evidence": "## Résumé Le vendredi 18 août 2017 à 8 h 40 le conducteur du TER 879719 Miramas - Marseille Saint-Charles via Martigues, alors qu'il sort du tunnel Matheron, aperçoit les feux rouges arrière du TER 879715, circulant devant lui, sur la même"
+        },
+        {
+          "surface": "Martigues",
+          "char_start": 528,
+          "char_end": 537,
+          "heading": "Résumé",
+          "page": 11,
+          "evidence": "été évité. La cause de cet incident est le non-respect, par l'agent-circulation de la gare de Martigues, de la procédure qui consiste, en situation de dérangement du système de cantonnement, à s'assurer que le canton est li"
+        },
+        {
+          "surface": "Martigues",
+          "char_start": 2371,
+          "char_end": 2380,
+          "heading": "1.1 Les circonstances de l'accident",
+          "page": 13,
+          "evidence": "ances de l'accident Le vendredi 18 août 2017 à 8 h 40 le conducteur du TER 879719 Miramas - Marseille Saint-Charles via Martigues, alors qu'il sort du tunnel Matheron, aperçoit les feux rouges arrière du TER 879715, circulant devant lui sur la même"
+        },
+        {
+          "surface": "Martigues",
+          "char_start": 2738,
+          "char_end": 2747,
+          "heading": "2.1 Situation géographique",
+          "page": 15,
+          "evidence": "à environ 50 m du TER 879715. Le heurt par rattrapage a été évité. ## 2.1 Situation géographique Le tronçon de ligne « Martigues - L'Estaque » est situé sur la ligne 935 000 de Miramas à Marseille Saint-Charles via Port-de-Bouc. Cette ligne est dés"
+        },
+        {
+          "surface": "Martigues",
+          "char_start": 3320,
+          "char_end": 3329,
+          "heading": "2.1 Situation géographique",
+          "page": 15,
+          "evidence": "vitesse maximale autorisée est de 80 km/h. Ces deux gares encadrent celle de La Redonne-Ensuès (pk 858+708). La gare de Martigues est située au point kilométrique 839+300. Le tronçon de ligne, situé entre Martigues et l'Estaque, est éq"
+        },
+        {
+          "surface": "Martigues",
+          "char_start": 3411,
+          "char_end": 3420,
+          "heading": "2.1 Situation géographique",
+          "page": 15,
+          "evidence": "uès (pk 858+708). La gare de Martigues est située au point kilométrique 839+300. Le tronçon de ligne, situé entre Martigues et l'Estaque, est équipé du système de cantonnement ou d'espacement des circulations appelé «"
+        },
+        {
+          "surface": "Martigues",
+          "char_start": 8845,
+          "char_end": 8854,
+          "heading": "2.3.2 La grille horaire théorique des trains",
+          "page": 19,
+          "evidence": "horaire type d'une journée de circulation (le 1 er septembre 2017) sur la ligne de la côte bleue dans le sens Martigues à Marseille Saint-Charles, c'est-à-dire sur la voie 1. Figure 2 : extrait de la base de donnée HOUAT pour la journée du"
+        },
+        {
+          "surface": "Martigues",
+          "char_start": 9161,
+          "char_end": 9170,
+          "heading": "2.3.2 La grille horaire théorique des trains",
+          "page": 20,
+          "evidence": "e TER 879703 ne circule que du lundi au vendredi, en dehors des périodes de vacances scolaires. Le 18 août 2017 , à Martigues, le premier train de voyageurs est le TER 879707 de 6 h 42. Le TER 879723, dont le départ était prévu à 8 h 42 n'a pas"
+        },
+        {
+          "surface": "Martigues",
+          "char_start": 9334,
+          "char_end": 9343,
+          "heading": "2.3.2 La grille horaire théorique des trains",
+          "page": 20,
+          "evidence": "879707 de 6 h 42. Le TER 879723, dont le départ était prévu à 8 h 42 n'a pas poursuivi sa mission au-delà de la gare de Martigues. En effet, à la suite de l'incident avec le TER 879719, pour la journée du 18 août 2017, le transport des voyageurs, de"
+        },
+        {
+          "surface": "Martigues",
+          "char_start": 9464,
+          "char_end": 9473,
+          "heading": "2.3.2 La grille horaire théorique des trains",
+          "page": 20,
+          "evidence": "En effet, à la suite de l'incident avec le TER 879719, pour la journée du 18 août 2017, le transport des voyageurs, de Martigues à Marseille Saint-Charles a été assuré par autocars. ## 2.4.2 Les installations de la gare de Martigues La gare de Mar"
+        },
+        {
+          "surface": "Martigues",
+          "char_start": 9569,
+          "char_end": 9578,
+          "heading": "2.4.2 Les installations de la gare de Martigues",
+          "page": 21,
+          "evidence": "voyageurs, de Martigues à Marseille Saint-Charles a été assuré par autocars. ## 2.4.2 Les installations de la gare de Martigues La gare de Martigues comporte un Poste tout Relais à câblage Géographique 4 (PRG) commandant : - 35 itinéraires et 3"
+        },
+        {
+          "surface": "Martigues",
+          "char_start": 9590,
+          "char_end": 9599,
+          "heading": "2.4.2 Les installations de la gare de Martigues",
+          "page": 21,
+          "evidence": "ues à Marseille Saint-Charles a été assuré par autocars. ## 2.4.2 Les installations de la gare de Martigues La gare de Martigues comporte un Poste tout Relais à câblage Géographique 4 (PRG) commandant : - 35 itinéraires et 3 autorisations, sur la"
+        },
+        {
+          "surface": "Martigues",
+          "char_start": 9728,
+          "char_end": 9737,
+          "heading": "2.4.2 Les installations de la gare de Martigues",
+          "page": 21,
+          "evidence": "un Poste tout Relais à câblage Géographique 4 (PRG) commandant : - 35 itinéraires et 3 autorisations, sur la gare de Martigues ; - 20 itinéraires sur la gare de Port-de-Bouc. L'agent-circulation de Martigues assure également la commande : - du po"
+        },
+        {
+          "surface": "Martigues",
+          "char_start": 9809,
+          "char_end": 9818,
+          "heading": "2.4.2 Les installations de la gare de Martigues",
+          "page": 21,
+          "evidence": "res et 3 autorisations, sur la gare de Martigues ; - 20 itinéraires sur la gare de Port-de-Bouc. L'agent-circulation de Martigues assure également la commande : - du pont de Caronte (pont situé au-dessus de l'entrée maritime de l'étang de Berre). La"
+        },
+        {
+          "surface": "Martigues",
+          "char_start": 10103,
+          "char_end": 10112,
+          "heading": "2.4.2 Les installations de la gare de Martigues",
+          "page": 21,
+          "evidence": "un agent sur place ; - des entrées et sorties des trains de fret sur le domaine de Fos-sur-Mer. L'agent-circulation de Martigues est également l'interlocuteur des conducteurs pour les installations de BAPR : - de Martigues à La Mède avec l'embranch"
+        },
+        {
+          "surface": "Martigues",
+          "char_start": 10197,
+          "char_end": 10206,
+          "heading": "2.4.2 Les installations de la gare de Martigues",
+          "page": 21,
+          "evidence": "r. L'agent-circulation de Martigues est également l'interlocuteur des conducteurs pour les installations de BAPR : - de Martigues à La Mède avec l'embranchement Naphtachimie ; - de Martigues vers l'Estaque, sur la voie 1. Sur la ligne Miramas - Mars"
+        },
+        {
+          "surface": "Martigues",
+          "char_start": 10258,
+          "char_end": 10267,
+          "heading": "2.4.2 Les installations de la gare de Martigues",
+          "page": 21,
+          "evidence": "teur des conducteurs pour les installations de BAPR : - de Martigues à La Mède avec l'embranchement Naphtachimie ; - de Martigues vers l'Estaque, sur la voie 1. Sur la ligne Miramas - Marseille via Port-de-Bouc (ligne de la côte bleue), le tronçon e"
+        },
+        {
+          "surface": "Martigues",
+          "char_start": 10392,
+          "char_end": 10401,
+          "heading": "2.4.2 Les installations de la gare de Martigues",
+          "page": 21,
+          "evidence": "l'Estaque, sur la voie 1. Sur la ligne Miramas - Marseille via Port-de-Bouc (ligne de la côte bleue), le tronçon entre Martigues et l'Estaque est régulé pour la voie 1, dans le sens Martigues - l'Estaque par l'AC de Martigues et pour la voie 2, dan"
+        },
+        {
+          "surface": "Martigues",
+          "char_start": 10455,
+          "char_end": 10464,
+          "heading": "2.4.2 Les installations de la gare de Martigues",
+          "page": 21,
+          "evidence": "Port-de-Bouc (ligne de la côte bleue), le tronçon entre Martigues et l'Estaque est régulé pour la voie 1, dans le sens Martigues - l'Estaque par l'AC de Martigues et pour la voie 2, dans le sens l'Estaque - Martigues par l'AC du poste de Marseille."
+        },
+        {
+          "surface": "Martigues",
+          "char_start": 10489,
+          "char_end": 10498,
+          "heading": "2.4.2 Les installations de la gare de Martigues",
+          "page": 21,
+          "evidence": "eue), le tronçon entre Martigues et l'Estaque est régulé pour la voie 1, dans le sens Martigues - l'Estaque par l'AC de Martigues et pour la voie 2, dans le sens l'Estaque - Martigues par l'AC du poste de Marseille. Ce dernier gère la télécommande d"
+        },
+        {
+          "surface": "Martigues",
+          "char_start": 10543,
+          "char_end": 10552,
+          "heading": "2.4.2 Les installations de la gare de Martigues",
+          "page": 21,
+          "evidence": "lé pour la voie 1, dans le sens Martigues - l'Estaque par l'AC de Martigues et pour la voie 2, dans le sens l'Estaque - Martigues par l'AC du poste de Marseille. Ce dernier gère la télécommande des installations de l'Estaque. L'agent-circulation de"
+        },
+        {
+          "surface": "Martigues",
+          "char_start": 10672,
+          "char_end": 10681,
+          "heading": "2.4.2 Les installations de la gare de Martigues",
+          "page": 21,
+          "evidence": "par l'AC du poste de Marseille. Ce dernier gère la télécommande des installations de l'Estaque. L'agent-circulation de Martigues reçoit des appels des téléphones situés sur les quais voyageurs. Les missions de l'agent-circulation de la gare d"
+        },
+        {
+          "surface": "Martigues",
+          "char_start": 10805,
+          "char_end": 10814,
+          "heading": "2.4.2 Les installations de la gare de Martigues",
+          "page": 21,
+          "evidence": "oit des appels des téléphones situés sur les quais voyageurs. Les missions de l'agent-circulation de la gare de Martigues sont définies dans une consigne locale de l'Établissement Infra Circulation (EIC) numérotée « EIC PACA DC 20150"
+        },
+        {
+          "surface": "Martigues",
+          "char_start": 11029,
+          "char_end": 11038,
+          "heading": "2.4.2 Les installations de la gare de Martigues",
+          "page": 21,
+          "evidence": "rotée « EIC PACA DC 20150 (S2A) », version 1 du 23/07/2014. Figure 4 : Table de Commande et de Contrôle (TCC) du PRG de Martigues 4 Le PRG est un poste dont le câblage est réalisé sur un modèle géographique des installations de la gare. L'agent-circ"
+        },
+        {
+          "surface": "Martigues",
+          "char_start": 12056,
+          "char_end": 12065,
+          "heading": "3.1.1 Déclarations de l'agent de conduite du TER 879719 (4 e TER)",
+          "page": 23,
+          "evidence": ", conformément à une procédure interne (TT 00035 : « suivi de l'agent »). Le conducteur a déclaré que lors de l'arrêt à Martigues, l'agent-circulation (AC) lui a fait part du dérangement de l'installation de BAPR. Il lui a précisé que le signal suiv"
+        },
+        {
+          "surface": "Martigues",
+          "char_start": 13892,
+          "char_end": 13901,
+          "heading": "3.1.1 Déclarations de l'agent de conduite du TER 879719 (4 e TER)",
+          "page": 23,
+          "evidence": "rmal, pour le conducteur, de voir l'indication « avertissement » sur le signal précédent la gare de Martigues, si le signal [C877] présentait l'indication « sémaphore ». 7 Lors du franchissement de l'indication « avertissement »,"
+        },
+        {
+          "surface": "Martigues",
+          "char_start": 14778,
+          "char_end": 14787,
+          "heading": "3.1.1 Déclarations de l'agent de conduite du TER 879719 (4 e TER)",
+          "page": 24,
+          "evidence": "précédait était à environ 50 m devant le sien. Il a procédé à l'immobilisation de son train, appelé l'AC de la gare de Martigues pour l'informer de ce rattrapage et lui a demandé d'en aviser le Poste 1 de Marseille afin de faire prévenir le cadre d"
+        },
+        {
+          "surface": "Martigues",
+          "char_start": 15032,
+          "char_end": 15041,
+          "heading": "3.1.1 Déclarations de l'agent de conduite du TER 879719 (4 e TER)",
+          "page": 24,
+          "evidence": "einte du service de la Traction. Il était 8 h 35. Le conducteur a déclaré qu'il a appelé, à nouveau, l'AC de la gare de Martigues pour avoir la confirmation qu'aucun train ne circulait dernière lui. ## 3.1.2 Déclarations de l'agent-circulation de l"
+        },
+        {
+          "surface": "Martigues",
+          "char_start": 15171,
+          "char_end": 15180,
+          "heading": "3.1.2 Déclarations de l'agent-circulation de la gare de Martigues",
+          "page": 24,
+          "evidence": "r la confirmation qu'aucun train ne circulait dernière lui. ## 3.1.2 Déclarations de l'agent-circulation de la gare de Martigues L'agent-circulation (AC) de Martigues assure cette mission en 3X8 depuis 5 mois. Il était auparavant chargé de manœuvre"
+        },
+        {
+          "surface": "Martigues",
+          "char_start": 15209,
+          "char_end": 15218,
+          "heading": "3.1.2 Déclarations de l'agent-circulation de la gare de Martigues",
+          "page": 24,
+          "evidence": "rculait dernière lui. ## 3.1.2 Déclarations de l'agent-circulation de la gare de Martigues L'agent-circulation (AC) de Martigues assure cette mission en 3X8 depuis 5 mois. Il était auparavant chargé de manœuvre et réception des trains, dans les pos"
+        },
+        {
+          "surface": "Martigues",
+          "char_start": 16016,
+          "char_end": 16025,
+          "heading": "3.1.2 Déclarations de l'agent-circulation de la gare de Martigues",
+          "page": 24,
+          "evidence": "489506) afin de le faire partir en ligne vers Miramas. L'AC l'a garé momentanément sur le faisceau impair de la gare de Martigues. À 6 h 46 : le TER 879707 arrive en gare de Martigues voie 1 pour assurer la desserte voyageur de la gare de Martigues."
+        },
+        {
+          "surface": "Martigues",
+          "char_start": 16070,
+          "char_end": 16079,
+          "heading": "3.1.2 Déclarations de l'agent-circulation de la gare de Martigues",
+          "page": 24,
+          "evidence": "L'AC l'a garé momentanément sur le faisceau impair de la gare de Martigues. À 6 h 46 : le TER 879707 arrive en gare de Martigues voie 1 pour assurer la desserte voyageur de la gare de Martigues. Le conducteur avait appelé l'AC de Martigues pour lui"
+        },
+        {
+          "surface": "Martigues",
+          "char_start": 16135,
+          "char_end": 16144,
+          "heading": "3.1.2 Déclarations de l'agent-circulation de la gare de Martigues",
+          "page": 24,
+          "evidence": "Martigues. À 6 h 46 : le TER 879707 arrive en gare de Martigues voie 1 pour assurer la desserte voyageur de la gare de Martigues. Le conducteur avait appelé l'AC de Martigues pour lui signaler qu'il avait vu l'indication « avertissement » au signal"
+        },
+        {
+          "surface": "Martigues",
+          "char_start": 16181,
+          "char_end": 16190,
+          "heading": "3.1.2 Déclarations de l'agent-circulation de la gare de Martigues",
+          "page": 24,
+          "evidence": "gare de Martigues voie 1 pour assurer la desserte voyageur de la gare de Martigues. Le conducteur avait appelé l'AC de Martigues pour lui signaler qu'il avait vu l'indication « avertissement » au signal [C865] 8 et lui a demandé s'il y avait une ci"
+        },
+        {
+          "surface": "Martigues",
+          "char_start": 16340,
+          "char_end": 16349,
+          "heading": "3.1.2 Déclarations de l'agent-circulation de la gare de Martigues",
+          "page": 24,
+          "evidence": "vu l'indication « avertissement » au signal [C865] 8 et lui a demandé s'il y avait une circulation devant lui. L'AC de Martigues a constaté que le TV1 9 était au rouge. Il a vérifié sur l'outil informatique de pointage des circulations « Oléron 10"
+        },
+        {
+          "surface": "Martigues",
+          "char_start": 16921,
+          "char_end": 16930,
+          "heading": "3.1.2 Déclarations de l'agent-circulation de la gare de Martigues",
+          "page": 24,
+          "evidence": "à 19 h 16. Il a, de même, obtenu la confirmation qu'aucune procédure de travaux sur la voie 1 n'était en cours. L'AC de Martigues en a déduit que le « TV1 » était en dérangement, il a annoté le carnet de dérangement et a appelé la supervision (centr"
+        },
+        {
+          "surface": "Martigues",
+          "char_start": 17120,
+          "char_end": 17129,
+          "heading": "3.1.2 Déclarations de l'agent-circulation de la gare de Martigues",
+          "page": 24,
+          "evidence": "t de dérangement et a appelé la supervision (centre d'appel de maintenance corrective). 8 Signal d'entrée de la gare de Martigues 9 Le TV1 (totalisateur de Voie 1) correspond à l'intervalle de BAPR entre les gares de Martigues et l'Estaque ; en ab"
+        },
+        {
+          "surface": "Martigues",
+          "char_start": 17218,
+          "char_end": 17227,
+          "heading": "3.1.2 Déclarations de l'agent-circulation de la gare de Martigues",
+          "page": 24,
+          "evidence": "'entrée de la gare de Martigues 9 Le TV1 (totalisateur de Voie 1) correspond à l'intervalle de BAPR entre les gares de Martigues et l'Estaque ; en absence de circulation dans cet intervalle, le voyant est vert, et, en présence d'une circulation ou"
+        },
+        {
+          "surface": "Martigues",
+          "char_start": 17472,
+          "char_end": 17481,
+          "heading": "3.1.2 Déclarations de l'agent-circulation de la gare de Martigues",
+          "page": 24,
+          "evidence": "as de dérangement, le voyant est rouge. Cet intervalle correspond à l'ensemble des 3 cantons de BAPR entre les gares de Martigues et l'Estaque. 10 Cet outil informatique OLERON pointe automatiquement les horaires de passage des trains à Martigues d'"
+        },
+        {
+          "surface": "Martigues",
+          "char_start": 17589,
+          "char_end": 17598,
+          "heading": "3.1.2 Déclarations de l'agent-circulation de la gare de Martigues",
+          "page": 24,
+          "evidence": "de Martigues et l'Estaque. 10 Cet outil informatique OLERON pointe automatiquement les horaires de passage des trains à Martigues d'une part et à l'Estaque d'autre part. Il permet de dispenser les agents-circulation de tenir un état des circulations"
+        },
+        {
+          "surface": "Martigues",
+          "char_start": 18600,
+          "char_end": 18609,
+          "heading": "3.1.2 Déclarations de l'agent-circulation de la gare de Martigues",
+          "page": 25,
+          "evidence": "pectant la « marche à vue » sur toute la longueur du canton. À 7 h 13 : le TER 879711 arrive en gare de Martigues après avoir rencontré l'avertissement au signal [C865]. L'AC lui explique la méthode et l'applique sans s'assurer"
+        },
+        {
+          "surface": "Martigues",
+          "char_start": 18980,
+          "char_end": 18989,
+          "heading": "3.1.2 Déclarations de l'agent-circulation de la gare de Martigues",
+          "page": 25,
+          "evidence": "ndication « sémaphore ». Il applique la même méthode pour le canton 885-889. À 7 h 42 : le TER 879715 arrive en gare de Martigues. La même méthode est appliquée. Le conducteur a observé la même séquence de signaux : « avertissement"
+        },
+        {
+          "surface": "Martigues",
+          "char_start": 19482,
+          "char_end": 19491,
+          "heading": "3.1.2 Déclarations de l'agent-circulation de la gare de Martigues",
+          "page": 25,
+          "evidence": "885], présentant l'indication « sémaphore ». La même méthode est appliquée. À 8 h 13 : le TER 879719 arrive à Martigues. L'AC explique au conducteur du TER 879719, ce qu'il a déjà explicité aux trois conducteurs précédents. Cepen"
+        },
+        {
+          "surface": "Martigues",
+          "char_start": 19814,
+          "char_end": 19823,
+          "heading": "3.1.2 Déclarations de l'agent-circulation de la gare de Martigues",
+          "page": 25,
+          "evidence": "ssement » au signal [C865] (signal précédant le signal [C877]). Puis, juste après le départ du TER 879719 de la gare de Martigues, l'AC de Martigues reçoit un appel de l'agent SE 11 qui se trouve au pied du signal [S885]. Celui-ci avise l'AC que c"
+        },
+        {
+          "surface": "Martigues",
+          "char_start": 19833,
+          "char_end": 19842,
+          "heading": "3.1.2 Déclarations de l'agent-circulation de la gare de Martigues",
+          "page": 25,
+          "evidence": "[C865] (signal précédant le signal [C877]). Puis, juste après le départ du TER 879719 de la gare de Martigues, l'AC de Martigues reçoit un appel de l'agent SE 11 qui se trouve au pied du signal [S885]. Celui-ci avise l'AC que ce signal présen"
+        },
+        {
+          "surface": "Martigues",
+          "char_start": 20706,
+          "char_end": 20715,
+          "heading": "3.1.2 Déclarations de l'agent-circulation de la gare de Martigues",
+          "page": 26,
+          "evidence": "ntant l'indication « sémaphore ». La même méthode est appliquée. À 8 h 38 : le conducteur du TER 879719 appelle l'AC de Martigues et lui signale qu'il vient de s'arrêter à 50 m de la queue d'un train alors qu'il a franchi le signal d'entrée du canto"
+        },
+        {
+          "surface": "Martigues",
+          "char_start": 21073,
+          "char_end": 21082,
+          "heading": "3.1.2 Déclarations de l'agent-circulation de la gare de Martigues",
+          "page": 26,
+          "evidence": "r les circulations voie 1. Il appelle ensuite le responsable d'astreinte. Le TER 879719 est arrêté au pk 857,4. L'AC de Martigues a déclaré que durant la matinée, il a reçu un appel d'un agent de l'infrapôle lui demandant une « fermeture de voie 12"
+        },
+        {
+          "surface": "Martigues",
+          "char_start": 23949,
+          "char_end": 23958,
+          "heading": "3.4.2 La mise en application par l'AC de Martigues",
+          "page": 39,
+          "evidence": "ire d'examiner la procédure de gestion du dérangement et sa mise en œuvre. ## 3.4.2 La mise en application par l'AC de Martigues L'AC de Martigues a conclu au dérangement de l'installation, quand il a constaté que le voyant « TV1 » était au rouge e"
+        },
+        {
+          "surface": "Martigues",
+          "char_start": 23967,
+          "char_end": 23976,
+          "heading": "3.4.2 La mise en application par l'AC de Martigues",
+          "page": 39,
+          "evidence": "procédure de gestion du dérangement et sa mise en œuvre. ## 3.4.2 La mise en application par l'AC de Martigues L'AC de Martigues a conclu au dérangement de l'installation, quand il a constaté que le voyant « TV1 » était au rouge en absence, a prior"
+        },
+        {
+          "surface": "Martigues",
+          "char_start": 24753,
+          "char_end": 24762,
+          "heading": "3.4.2 La mise en application par l'AC de Martigues",
+          "page": 39,
+          "evidence": "enance intervienne pour réaliser la relève du dérangement. Le TER 879707 est le premier train du matin à circuler entre Martigues et l'Estaque. L'AC connaissait la procédure EIC PACA IN 00540 et l'a appliquée correctement, à savoir : « acquérir la"
+        },
+        {
+          "surface": "Martigues",
+          "char_start": 25777,
+          "char_end": 25786,
+          "heading": "3.4.2 La mise en application par l'AC de Martigues",
+          "page": 39,
+          "evidence": "n occupé' ». Le même scénario a été refait lors de l'arrêt de ce même TER 879707 devant le signal [S885] fermé. L'AC de Martigues n'a pas fait de nouvelle demande à l'AC de Marseille, car le TER 879707 est toujours le premier train du matin. Lorsque"
+        },
+        {
+          "surface": "Martigues",
+          "char_start": 25973,
+          "char_end": 25982,
+          "heading": "3.4.2 La mise en application par l'AC de Martigues",
+          "page": 40,
+          "evidence": "79707 est toujours le premier train du matin. Lorsque les TER 879711, 879715 et 879719 assurent la desserte voyageurs à Martigues, le contrôle de libération TV1 est toujours rouge ; pour l'AC, l'installation est toujours en dérangement. L'AC don"
+        },
+        {
+          "surface": "Martigues",
+          "char_start": 28016,
+          "char_end": 28025,
+          "heading": "3.4.3 Analyse des écarts et des Facteurs Organisationnels et Humains (FOH)",
+          "page": 40,
+          "evidence": "uivantes : - Il a pris le temps d'expliciter l'incident et la démarche à chaque conducteur lors de son arrêt en gare de Martigues. En effet le poste de la gare de Martigues se trouve au droit de la tête du TER assurant la desserte voyageurs. Cependa"
+        },
+        {
+          "surface": "Martigues",
+          "char_start": 28059,
+          "char_end": 28068,
+          "heading": "3.4.3 Analyse des écarts et des Facteurs Organisationnels et Humains (FOH)",
+          "page": 40,
+          "evidence": "r l'incident et la démarche à chaque conducteur lors de son arrêt en gare de Martigues. En effet le poste de la gare de Martigues se trouve au droit de la tête du TER assurant la desserte voyageurs. Cependant, il n'a pas pris en compte les informati"
+        },
+        {
+          "surface": "Martigues",
+          "char_start": 29191,
+          "char_end": 29200,
+          "heading": "3.4.3 Analyse des écarts et des Facteurs Organisationnels et Humains (FOH)",
+          "page": 40,
+          "evidence": "ligne. L'outil OLERON ne pointe automatiquement le passage des trains qu'en deux points de ce tronçon équipé en BAPR : Martigues et l'Estaque. Le 18 août 2017, le TER 879707 a parcouru la distance entre Martigues et l'Estaque en - environ 1 h 30 mi"
+        },
+        {
+          "surface": "Martigues",
+          "char_start": 29275,
+          "char_end": 29284,
+          "heading": "3.4.3 Analyse des écarts et des Facteurs Organisationnels et Humains (FOH)",
+          "page": 40,
+          "evidence": "ints de ce tronçon équipé en BAPR : Martigues et l'Estaque. Le 18 août 2017, le TER 879707 a parcouru la distance entre Martigues et l'Estaque en - environ 1 h 30 min. Ce délai d'attente pour le dégagement du TV1 par un TER, est également incompat"
+        },
+        {
+          "surface": "Martigues",
+          "char_start": 32041,
+          "char_end": 32050,
+          "heading": "3.4.4 Analyse sur l'organisation des transports.",
+          "page": 46,
+          "evidence": "semble du parcours. Sur ce tronçon de ligne de la côte bleue, la mission du régulateur incombe à l'agent-circulation de Martigues pour le sens impair voie 1 et celui du poste de Marseille Saint-Charles pour le sens pair voie 2. Les outils à disposit"
+        },
+        {
+          "surface": "Martigues",
+          "char_start": 35222,
+          "char_end": 35231,
+          "heading": "3.4.4 Analyse sur l'organisation des transports.",
+          "page": 47,
+          "evidence": "à compteurs d'essieux ; - la mise en place d'un cadencement à la demi-heure ; - le rôle de régulateur tenu par l'AC de Martigues pour la voie 1 sans outil lui permettant de visualiser le positionnement des TER ; - la suppression de la tenue du post"
+        },
+        {
+          "surface": "Martigues",
+          "char_start": 37403,
+          "char_end": 37412,
+          "heading": "4 Déroulé chronologique de l'incident",
+          "page": 49,
+          "evidence": "s intéressant l'incident. Vers 6 h 40 , lors de l'arrivée du TER 879707 , l'agent-circulation (AC) de Martigues constate que le système de cantonnement à BAPR entre Martigues et l'Estaque est en dérangement : le voyant TV1, à sa di"
+        },
+        {
+          "surface": "Martigues",
+          "char_start": 37466,
+          "char_end": 37475,
+          "heading": "4 Déroulé chronologique de l'incident",
+          "page": 49,
+          "evidence": "du TER 879707 , l'agent-circulation (AC) de Martigues constate que le système de cantonnement à BAPR entre Martigues et l'Estaque est en dérangement : le voyant TV1, à sa disposition dans le poste, est rouge. À 6 h 49 , le conducteur du"
+        },
+        {
+          "surface": "Martigues",
+          "char_start": 37684,
+          "char_end": 37693,
+          "heading": "4 Déroulé chronologique de l'incident",
+          "page": 49,
+          "evidence": "ge. À 6 h 49 , le conducteur du TER 879707 (Miramas - Marseille via Port-de-Bouc) signale à l'agent-circulation (AC) de Martigues, être arrêté devant le signal [C877] (km 840+475) qui présente l'indication « sémaphore ». L'AC de Martigues s'assure a"
+        },
+        {
+          "surface": "Martigues",
+          "char_start": 37793,
+          "char_end": 37802,
+          "heading": "4 Déroulé chronologique de l'incident",
+          "page": 49,
+          "evidence": "on (AC) de Martigues, être arrêté devant le signal [C877] (km 840+475) qui présente l'indication « sémaphore ». L'AC de Martigues s'assure auprès du poste de Marseille que la voie est dégagée de toute circulation et qu'aucun travaux n'est en cours s"
+        },
+        {
+          "surface": "Martigues",
+          "char_start": 38070,
+          "char_end": 38079,
+          "heading": "4 Déroulé chronologique de l'incident",
+          "page": 49,
+          "evidence": "de l'article 216-3 de la consigne régionale EIC PACA IN00540 , à la suite de l'échange avec l'AC de Marseille, l'AC de Martigues demande au conducteur du TER 879707 d'appuyer sur le bouton « Pr Ar CE 877 » (préparation du réarmement du système de c"
+        },
+        {
+          "surface": "Martigues",
+          "char_start": 38465,
+          "char_end": 38474,
+          "heading": "4 Déroulé chronologique de l'incident",
+          "page": 49,
+          "evidence": "gnal et circule en respectant la « marche à vue » sur l'ensemble du canton. À 7 h 12, lors de la desserte de la gare de Martigues par le TER 879711 , l'AC explique au conducteur qu'un incident est en cours et rappelle la procédure. À 7 h 18 , le con"
+        },
+        {
+          "surface": "Martigues",
+          "char_start": 38727,
+          "char_end": 38736,
+          "heading": "4 Déroulé chronologique de l'incident",
+          "page": 49,
+          "evidence": "R 879711 est arrêté devant le signal [C877], présentant l'indication « sémaphore » et téléphone à l'AC de Martigues. L'AC demande au conducteur du TER 879711 d'appuyer sur le bouton « Pr Ar CE 877 » et l'autor"
+        },
+        {
+          "surface": "Martigues",
+          "char_start": 39976,
+          "char_end": 39985,
+          "heading": "4 Déroulé chronologique de l'incident",
+          "page": 49,
+          "evidence": "de Miramas à 7 h 44. À 7 h 43 , le conducteur du TER 879715 assure la desserte voyageur en gare de Martigues. À 7 h 45, un responsable de l'établissement de maintenance de la voie appelle l'AC pour lui demander une « ferme"
+        },
+        {
+          "surface": "Martigues",
+          "char_start": 40143,
+          "char_end": 40152,
+          "heading": "4 Déroulé chronologique de l'incident",
+          "page": 49,
+          "evidence": "ssement de maintenance de la voie appelle l'AC pour lui demander une « fermeture de la voie 1 » entre Martigues et l'Estaque. Cette intervention n'avait pas été programmée à l'avance. L'AC lui a répondu que la situation était"
+        },
+        {
+          "surface": "Martigues",
+          "char_start": 41434,
+          "char_end": 41443,
+          "heading": "4 Déroulé chronologique de l'incident",
+          "page": 50,
+          "evidence": "harles à 8 h 38 pour une arrivée initialement prévue à 7 h 33. À 8 h 12 , le conducteur du TER 879715 , appelle l'AC de Martigues depuis le téléphone se trouvant au pied du signal [S885] présentant l'indication « sémaphore ». L'AC donne l'ordre au c"
+        },
+        {
+          "surface": "Martigues",
+          "char_start": 42066,
+          "char_end": 42075,
+          "heading": "4 Déroulé chronologique de l'incident",
+          "page": 50,
+          "evidence": "est toujours dans ce même canton. Vers 8 h 13 , le conducteur du TER 879719 assure la desserte voyageur en gare de Martigues. L'AC évoque l'incident, notamment la présentation de l'indication « sémaphore » au signal [C877] ainsi"
+        },
+        {
+          "surface": "Martigues",
+          "char_start": 42394,
+          "char_end": 42403,
+          "heading": "4 Déroulé chronologique de l'incident",
+          "page": 50,
+          "evidence": "ependant pas rencontré de séquence d'arrêt (indication « avertissement » au signal [C865], avant la gare de Martigues) et que la signalisation présentée est normale. À 8 h 15 , le conducteur du TER 879719 observe l'indication «"
+        },
+        {
+          "surface": "Martigues",
+          "char_start": 42935,
+          "char_end": 42944,
+          "heading": "4 Déroulé chronologique de l'incident",
+          "page": 50,
+          "evidence": "ie de trains. À 8 h 21 , le conducteur du TER 879711 est arrêté au pied du signal [S889] fermé et se présente à l'AC de Martigues par téléphone. Ce dernier lui donne l'ordre d'appuyer sur le bouton « Pr Ar CE 889 » et de franchir le signal [S889] fe"
+        },
+        {
+          "surface": "Martigues",
+          "char_start": 44313,
+          "char_end": 44322,
+          "heading": "4 Déroulé chronologique de l'incident",
+          "page": 51,
+          "evidence": "TER 879719 est arrêté au droit du signal circulaire [857,4]. À 8 h 38, le conducteur du TER 879719 téléphone à l'AC de Martigues pour l'aviser de l'incident. L'AC prend alors les mesures pour arrêter et retenir les trains sur la voie 1. Ce qu'il fa"
+        },
+        {
+          "surface": "Martigues",
+          "char_start": 44497,
+          "char_end": 44506,
+          "heading": "4 Déroulé chronologique de l'incident",
+          "page": 51,
+          "evidence": "res pour arrêter et retenir les trains sur la voie 1. Ce qu'il fait pour le TER 879723 qui venait de quitter la gare de Martigues en provoquant la fermeture d'urgence du signal [C877]. À 8 h 44, sur ordre de l'AC, le TER 879715 franchit le signal [S"
+        }
+      ]
+    },
+    {
+      "name": "839+300",
+      "surfaces": [
+        "839+300"
+      ],
+      "category": "kilometre post",
+      "relation": "route_point",
+      "relation_detail": "location of Martigues station",
+      "confidence": 1.0,
+      "mentions": [
+        {
+          "surface": "839+300",
+          "char_start": 3363,
+          "char_end": 3370,
+          "heading": "2.1 Situation géographique",
+          "page": 15,
+          "evidence": "Ces deux gares encadrent celle de La Redonne-Ensuès (pk 858+708). La gare de Martigues est située au point kilométrique 839+300. Le tronçon de ligne, situé entre Martigues et l'Estaque, est équipé du système de cantonnement o"
+        }
+      ]
+    },
+    {
+      "name": "C865",
+      "surfaces": [
+        "C865"
+      ],
+      "category": "signal",
+      "relation": "route_point",
+      "relation_detail": "entry signal before Martigues",
+      "confidence": 1.0,
+      "mentions": [
+        {
+          "surface": "C865",
+          "char_start": 12430,
+          "char_end": 12434,
+          "heading": "3.1.1 Déclarations de l'agent de conduite du TER 879719 (4 e TER)",
+          "page": 23,
+          "evidence": "hone de voie situé à côté du signal. Le conducteur a répondu qu'il n'a pas eu l'indication « avertissement » au signal [C865], précédant l'arrivée en gare 6 . Lors de sa remise en marche, le conducteur a constaté que le signal [C877] ne présent"
+        },
+        {
+          "surface": "C865",
+          "char_start": 16266,
+          "char_end": 16270,
+          "heading": "3.1.2 Déclarations de l'agent-circulation de la gare de Martigues",
+          "page": 24,
+          "evidence": "Le conducteur avait appelé l'AC de Martigues pour lui signaler qu'il avait vu l'indication « avertissement » au signal [C865] 8 et lui a demandé s'il y avait une circulation devant lui. L'AC de Martigues a constaté que le TV1 9 était au rouge."
+        },
+        {
+          "surface": "C865",
+          "char_start": 18665,
+          "char_end": 18669,
+          "heading": "3.1.2 Déclarations de l'agent-circulation de la gare de Martigues",
+          "page": 25,
+          "evidence": "h 13 : le TER 879711 arrive en gare de Martigues après avoir rencontré l'avertissement au signal [C865]. L'AC lui explique la méthode et l'applique sans s'assurer que le TER 879707 a dégagé le canton. À 7 h 29 : le conduct"
+        },
+        {
+          "surface": "C865",
+          "char_start": 19125,
+          "char_end": 19129,
+          "heading": "3.1.2 Déclarations de l'agent-circulation de la gare de Martigues",
+          "page": 25,
+          "evidence": "e est appliquée. Le conducteur a observé la même séquence de signaux : « avertissement » au signal [C865], « sémaphore » au signal [C877]. À 7 h 50 : le TER 879711, appelle l'AC depuis le signal [S885], présentant l'indica"
+        },
+        {
+          "surface": "C865",
+          "char_start": 19715,
+          "char_end": 19719,
+          "heading": "3.1.2 Déclarations de l'agent-circulation de la gare de Martigues",
+          "page": 25,
+          "evidence": "récédents. Cependant le conducteur du TER 879719 lui précise qu'il n'a pas vu l'indication « avertissement » au signal [C865] (signal précédant le signal [C877]). Puis, juste après le départ du TER 879719 de la gare de Martigues, l'AC de Martig"
+        },
+        {
+          "surface": "C865",
+          "char_start": 28317,
+          "char_end": 28321,
+          "heading": "3.4.3 Analyse des écarts et des Facteurs Organisationnels et Humains (FOH)",
+          "page": 40,
+          "evidence": "es par ses interlocuteurs : le conducteur du TER 879719 et l'agent SE ayant respectivement indiqué que le C865 et le S885 présentaient l'indication « voie libre » ; - En pénétrant dans un canton sur « sémaphore » un agent"
+        },
+        {
+          "surface": "C865",
+          "char_start": 42370,
+          "char_end": 42374,
+          "heading": "4 Déroulé chronologique de l'incident",
+          "page": 50,
+          "evidence": "nforme qu'il n'a cependant pas rencontré de séquence d'arrêt (indication « avertissement » au signal [C865], avant la gare de Martigues) et que la signalisation présentée est normale. À 8 h 15 , le conducteur du TER 87"
+        }
+      ]
+    },
+    {
+      "name": "C877",
+      "surfaces": [
+        "C877"
+      ],
+      "category": "signal",
+      "relation": "route_point",
+      "relation_detail": "exit signal passed at Martigues",
+      "confidence": 1.0,
+      "mentions": [
+        {
+          "surface": "C877",
+          "char_start": 12190,
+          "char_end": 12194,
+          "heading": "3.1.1 Déclarations de l'agent de conduite du TER 879719 (4 e TER)",
+          "page": 23,
+          "evidence": "gent-circulation (AC) lui a fait part du dérangement de l'installation de BAPR. Il lui a précisé que le signal suivant [C877] devrait présenter l'indication « sémaphore » et qu'il lui faudra le rappeler depuis le téléphone"
+        },
+        {
+          "surface": "C877",
+          "char_start": 12538,
+          "char_end": 12542,
+          "heading": "3.1.1 Déclarations de l'agent de conduite du TER 879719 (4 e TER)",
+          "page": 23,
+          "evidence": "au signal [C865], précédant l'arrivée en gare 6 . Lors de sa remise en marche, le conducteur a constaté que le signal [C877] ne présentait pas l'indication « sémaphore », mais l'indication « voie libre », il a donc poursuivi sa route normaleme"
+        },
+        {
+          "surface": "C877",
+          "char_start": 13917,
+          "char_end": 13921,
+          "heading": "3.1.1 Déclarations de l'agent de conduite du TER 879719 (4 e TER)",
+          "page": 23,
+          "evidence": "cteur, de voir l'indication « avertissement » sur le signal précédent la gare de Martigues, si le signal [C877] présentait l'indication « sémaphore ». 7 Lors du franchissement de l'indication « avertissement », un signal lumineux"
+        },
+        {
+          "surface": "C877",
+          "char_start": 17849,
+          "char_end": 17853,
+          "heading": "3.1.2 Déclarations de l'agent-circulation de la gare de Martigues",
+          "page": 24,
+          "evidence": "e passage et n° des trains) manuellement. L'AC a expliqué au conducteur du TER 879707, qu'il devrait voir, au signal [C877], l'indication « sémaphore » et qu'il allait devoir l'appeler depuis le téléphone situé au pied du signal afin d'ap"
+        },
+        {
+          "surface": "C877",
+          "char_start": 18264,
+          "char_end": 18268,
+          "heading": "3.1.2 Déclarations de l'agent-circulation de la gare de Martigues",
+          "page": 25,
+          "evidence": "du BAPR pour la compréhension de ce qui suit Le conducteur du TER 879707, s'est effectivement arrêté devant le signal [C877] et conformément à l'ordre de l'AC, a appuyé sur le bouton de préparation à l'armement du compteur d'essieux « Pr Ar CE"
+        },
+        {
+          "surface": "C877",
+          "char_start": 18451,
+          "char_end": 18455,
+          "heading": "3.1.2 Déclarations de l'agent-circulation de la gare de Martigues",
+          "page": 25,
+          "evidence": "préparation à l'armement du compteur d'essieux « Pr Ar CE ». À 7 h 00 : le conducteur du TER 879707 franchit le signal [C877] fermé et circule en respectant la « marche à vue » sur toute la longueur du canton. À 7 h 13 : le TER 879711 a"
+        },
+        {
+          "surface": "C877",
+          "char_start": 19157,
+          "char_end": 19161,
+          "heading": "3.1.2 Déclarations de l'agent-circulation de la gare de Martigues",
+          "page": 25,
+          "evidence": "a observé la même séquence de signaux : « avertissement » au signal [C865], « sémaphore » au signal [C877]. À 7 h 50 : le TER 879711, appelle l'AC depuis le signal [S885], présentant l'indication « sémaphore ». La même méth"
+        },
+        {
+          "surface": "C877",
+          "char_start": 19750,
+          "char_end": 19754,
+          "heading": "3.1.2 Déclarations de l'agent-circulation de la gare de Martigues",
+          "page": 25,
+          "evidence": "du TER 879719 lui précise qu'il n'a pas vu l'indication « avertissement » au signal [C865] (signal précédant le signal [C877]). Puis, juste après le départ du TER 879719 de la gare de Martigues, l'AC de Martigues reçoit un appel de l'agent SE 1"
+        },
+        {
+          "surface": "C877",
+          "char_start": 20319,
+          "char_end": 20323,
+          "heading": "3.1.2 Déclarations de l'agent-circulation de la gare de Martigues",
+          "page": 25,
+          "evidence": ". Après le départ du TER 879719, l'AC a déclaré que le conducteur du 879719 est reparti et ne l'a pas appelé du signal [C877] ni du signal [S885] ». L'AC en a déduit qu'il avait continué normalement. 11 Agent SE : agent du service électrique ch"
+        },
+        {
+          "surface": "C877",
+          "char_start": 37725,
+          "char_end": 37729,
+          "heading": "4 Déroulé chronologique de l'incident",
+          "page": 49,
+          "evidence": "7 (Miramas - Marseille via Port-de-Bouc) signale à l'agent-circulation (AC) de Martigues, être arrêté devant le signal [C877] (km 840+475) qui présente l'indication « sémaphore ». L'AC de Martigues s'assure auprès du poste de Marseille que la v"
+        },
+        {
+          "surface": "C877",
+          "char_start": 38645,
+          "char_end": 38649,
+          "heading": "4 Déroulé chronologique de l'incident",
+          "page": 49,
+          "evidence": "'un incident est en cours et rappelle la procédure. À 7 h 18 , le conducteur du TER 879711 est arrêté devant le signal [C877], présentant l'indication « sémaphore » et téléphone à l'AC de Martigues. L'AC demande au conducteu"
+        },
+        {
+          "surface": "C877",
+          "char_start": 40449,
+          "char_end": 40453,
+          "heading": "4 Déroulé chronologique de l'incident",
+          "page": 50,
+          "evidence": "'AC donne l'ordre au conducteur du TER 879715 , d'appuyer sur le bouton « Pr Ar CE 877 » puis de franchir le signal [C877] présentant l'indication « sémaphore », sans avoir « acquis la présomption que le train précédent a dégagé le canton »."
+        },
+        {
+          "surface": "C877",
+          "char_start": 42184,
+          "char_end": 42188,
+          "heading": "4 Déroulé chronologique de l'incident",
+          "page": 50,
+          "evidence": "e Martigues. L'AC évoque l'incident, notamment la présentation de l'indication « sémaphore » au signal [C877] ainsi que la procédure qui sera appliquée. Le conducteur l'informe qu'il n'a cependant pas rencontré de"
+        },
+        {
+          "surface": "C877",
+          "char_start": 42552,
+          "char_end": 42556,
+          "heading": "4 Déroulé chronologique de l'incident",
+          "page": 50,
+          "evidence": "sentée est normale. À 8 h 15 , le conducteur du TER 879719 observe l'indication « voie libre » au signal [C877]. Il poursuit sa route à la vitesse nominale soit 100 km/h sur cette portion de ligne. L'agent SE appelle l'AC afin de"
+        },
+        {
+          "surface": "C877",
+          "char_start": 44555,
+          "char_end": 44559,
+          "heading": "4 Déroulé chronologique de l'incident",
+          "page": 51,
+          "evidence": "u'il fait pour le TER 879723 qui venait de quitter la gare de Martigues en provoquant la fermeture d'urgence du signal [C877]. À 8 h 44, sur ordre de l'AC, le TER 879715 franchit le signal [S889] au « sémaphore », après avoir appuyé sur le bout"
+        }
+      ]
+    },
+    {
+      "name": "840+475",
+      "surfaces": [
+        "840+475"
+      ],
+      "category": "kilometre post",
+      "relation": "route_point",
+      "relation_detail": "location of signal C877",
+      "confidence": 1.0,
+      "mentions": [
+        {
+          "surface": "840+475",
+          "char_start": 37735,
+          "char_end": 37742,
+          "heading": "4 Déroulé chronologique de l'incident",
+          "page": 49,
+          "evidence": "- Marseille via Port-de-Bouc) signale à l'agent-circulation (AC) de Martigues, être arrêté devant le signal [C877] (km 840+475) qui présente l'indication « sémaphore ». L'AC de Martigues s'assure auprès du poste de Marseille que la voie est dégag"
+        }
+      ]
+    },
+    {
+      "name": "canton 877-885",
+      "surfaces": [
+        "canton 877-885",
+        "877-885"
+      ],
+      "category": "block section",
+      "relation": "route_point",
+      "relation_detail": "block section traversed by train",
+      "confidence": 0.95,
+      "mentions": [
+        {
+          "surface": "canton 877-885",
+          "char_start": 26640,
+          "char_end": 26654,
+          "heading": "3.4.2 La mise en application par l'AC de Martigues",
+          "page": 40,
+          "evidence": "ation d'armement du compteur d'essieux 'Pr Ar CE ' », et « de pénétrer en canton occupé ». L'AC a procédé ainsi pour le canton 877-885 mais également pour le canton 885-889. L'AC a reconnu s'être fait une représentation « mentale » de la succession des t"
+        },
+        {
+          "surface": "877-885",
+          "char_start": 26647,
+          "char_end": 26654,
+          "heading": "3.4.2 La mise en application par l'AC de Martigues",
+          "page": 40,
+          "evidence": "'armement du compteur d'essieux 'Pr Ar CE ' », et « de pénétrer en canton occupé ». L'AC a procédé ainsi pour le canton 877-885 mais également pour le canton 885-889. L'AC a reconnu s'être fait une représentation « mentale » de la succession des t"
+        },
+        {
+          "surface": "canton 877-885",
+          "char_start": 38224,
+          "char_end": 38238,
+          "heading": "4 Déroulé chronologique de l'incident",
+          "page": 49,
+          "evidence": "TER 879707 d'appuyer sur le bouton « Pr Ar CE 877 » (préparation du réarmement du système de compteur d'essieux sur le canton 877-885) et l'autorise verbalement à « pénétrer en canton occupé ». Le conducteur du TER 879707 franchit le signal et circu"
+        },
+        {
+          "surface": "877-885",
+          "char_start": 38231,
+          "char_end": 38238,
+          "heading": "4 Déroulé chronologique de l'incident",
+          "page": 49,
+          "evidence": "9707 d'appuyer sur le bouton « Pr Ar CE 877 » (préparation du réarmement du système de compteur d'essieux sur le canton 877-885) et l'autorise verbalement à « pénétrer en canton occupé ». Le conducteur du TER 879707 franchit le signal et circu"
+        },
+        {
+          "surface": "canton 877-885",
+          "char_start": 39173,
+          "char_end": 39187,
+          "heading": "4 Déroulé chronologique de l'incident",
+          "page": 49,
+          "evidence": "ppuie sur le bouton « Pr Ar CE 877 », franchit le signal et circule en respectant la « marche à vue » sur l'ensemble du canton 877-885. À 7 h 29, le conducteur du TER 879707 signale que le signal [S885] au km 849,953 présente également l'indication"
+        },
+        {
+          "surface": "877-885",
+          "char_start": 39180,
+          "char_end": 39187,
+          "heading": "4 Déroulé chronologique de l'incident",
+          "page": 49,
+          "evidence": "ur le bouton « Pr Ar CE 877 », franchit le signal et circule en respectant la « marche à vue » sur l'ensemble du canton 877-885. À 7 h 29, le conducteur du TER 879707 signale que le signal [S885] au km 849,953 présente également l'indication"
+        },
+        {
+          "surface": "canton 877-885",
+          "char_start": 40637,
+          "char_end": 40651,
+          "heading": "4 Déroulé chronologique de l'incident",
+          "page": 50,
+          "evidence": "présomption que le train précédent a dégagé le canton ». Le conducteur du TER 879715 circule en « marche à vue » sur le canton 877-885, tout comme le conducteur du TER 879711. À 7 h 52 , l'AC donne l'ordre au conducteur du TER 879711 , d'appuyer sur"
+        },
+        {
+          "surface": "877-885",
+          "char_start": 40644,
+          "char_end": 40651,
+          "heading": "4 Déroulé chronologique de l'incident",
+          "page": 50,
+          "evidence": "tion que le train précédent a dégagé le canton ». Le conducteur du TER 879715 circule en « marche à vue » sur le canton 877-885, tout comme le conducteur du TER 879711. À 7 h 52 , l'AC donne l'ordre au conducteur du TER 879711 , d'appuyer sur"
+        },
+        {
+          "surface": "877-885",
+          "char_start": 45840,
+          "char_end": 45847,
+          "heading": "Cette situation correspond à un « rattrapage », représentant un risque de collision grave.",
+          "page": 51,
+          "evidence": "produit sur le canton 885-889, à savoir deux trains dans le même canton, s'est produit également sur les cantons 877-885 et 889-901. ## 1.2 - Fonctionnement Un train est autorisé à pénétrer dans un canton libre de toute"
+        }
+      ]
+    },
+    {
+      "name": "La Couronne",
+      "surfaces": [
+        "La Couronne"
+      ],
+      "category": "passenger stop",
+      "relation": "route_point",
+      "relation_detail": "station passed by train",
+      "confidence": 1.0,
+      "mentions": [
+        {
+          "surface": "La Couronne",
+          "char_start": 12721,
+          "char_end": 12732,
+          "heading": "3.1.1 Déclarations de l'agent de conduite du TER 879719 (4 e TER)",
+          "page": 23,
+          "evidence": "cation « voie libre », il a donc poursuivi sa route normalement et assuré les dessertes des voyageurs. Après la gare de La Couronne, le signal circulaire [A848,3] situé au point kilométrique 848,304 présentait l'indication « avertissement », il a effe"
+        }
+      ]
+    },
+    {
+      "name": "A848,3",
+      "surfaces": [
+        "A848,3",
+        "848,3"
+      ],
+      "category": "signal",
+      "relation": "route_point",
+      "relation_detail": "advance signal passed by train",
+      "confidence": 1.0,
+      "mentions": [
+        {
+          "surface": "A848,3",
+          "char_start": 12756,
+          "char_end": 12762,
+          "heading": "3.1.1 Déclarations de l'agent de conduite du TER 879719 (4 e TER)",
+          "page": 23,
+          "evidence": "ursuivi sa route normalement et assuré les dessertes des voyageurs. Après la gare de La Couronne, le signal circulaire [A848,3] situé au point kilométrique 848,304 présentait l'indication « avertissement », il a effectué un freinage de service, a"
+        },
+        {
+          "surface": "848,3",
+          "char_start": 43406,
+          "char_end": 43411,
+          "heading": "4 Déroulé chronologique de l'incident",
+          "page": 50,
+          "evidence": "t à fait normal des installations. À 8 h 23, le TER 879719 observe l'indication « avertissement » au signal circulaire [848,3] et déclenche un freinage de service 19 . À 8 h 24 , le TER 879711 sort du canton 885-889. À cet instant, l'indication"
+        }
+      ]
+    },
+    {
+      "name": "848,304",
+      "surfaces": [
+        "848,304"
+      ],
+      "category": "kilometre post",
+      "relation": "route_point",
+      "relation_detail": "location of signal A848,3",
+      "confidence": 1.0,
+      "mentions": [
+        {
+          "surface": "848,304",
+          "char_start": 12792,
+          "char_end": 12799,
+          "heading": "3.1.1 Déclarations de l'agent de conduite du TER 879719 (4 e TER)",
+          "page": 23,
+          "evidence": "ré les dessertes des voyageurs. Après la gare de La Couronne, le signal circulaire [A848,3] situé au point kilométrique 848,304 présentait l'indication « avertissement », il a effectué un freinage de service, acquitté le franchissement de l'averti"
+        }
+      ]
+    },
+    {
+      "name": "Sausset-les-Pins",
+      "surfaces": [
+        "Sausset-les-Pins"
+      ],
+      "category": "passenger stop",
+      "relation": "route_point",
+      "relation_detail": "scheduled stop of train",
+      "confidence": 1.0,
+      "mentions": [
+        {
+          "surface": "Sausset-les-Pins",
+          "char_start": 22032,
+          "char_end": 22048,
+          "heading": "Phase 6 :",
+          "page": 36,
+          "evidence": "5] ouvert à « voie libre », il le franchit et reprend sa vitesse normale. Il dessert les gares de Sausset-les-Pins et Carry-le-Rouet de façon nominale. Il maintient la vitesse de son train à la vitesse autorisée sur la ligne ; c'est"
+        }
+      ]
+    },
+    {
+      "name": "854+752",
+      "surfaces": [
+        "854+752"
+      ],
+      "category": "kilometre post",
+      "relation": "route_point",
+      "relation_detail": "location of Carry-le-Rouet station",
+      "confidence": 1.0,
+      "mentions": [
+        {
+          "surface": "854+752",
+          "char_start": 3162,
+          "char_end": 3169,
+          "heading": "2.1 Situation géographique",
+          "page": 15,
+          "evidence": "rains par jour. La vitesse maximale autorisée est de 100 km/h, sauf sur la voie 1 entre les gares de Carry-le-Rouet (pk 854+752) et Niolon (pk 863+894) où la vitesse maximale autorisée est de 80 km/h. Ces deux gares encadrent celle de La Redonne-E"
+        }
+      ]
+    },
+    {
+      "name": "858+708",
+      "surfaces": [
+        "858+708"
+      ],
+      "category": "kilometre post",
+      "relation": "route_point",
+      "relation_detail": "location of La Redonne-Ensuès",
+      "confidence": 1.0,
+      "mentions": [
+        {
+          "surface": "858+708",
+          "char_start": 3299,
+          "char_end": 3306,
+          "heading": "2.1 Situation géographique",
+          "page": 15,
+          "evidence": "n (pk 863+894) où la vitesse maximale autorisée est de 80 km/h. Ces deux gares encadrent celle de La Redonne-Ensuès (pk 858+708). La gare de Martigues est située au point kilométrique 839+300. Le tronçon de ligne, situé entre Martigues et"
+        }
+      ]
+    },
+    {
+      "name": "S889",
+      "surfaces": [
+        "S889"
+      ],
+      "category": "signal",
+      "relation": "route_point",
+      "relation_detail": "block signal on train route",
+      "confidence": 0.9,
+      "mentions": [
+        {
+          "surface": "S889",
+          "char_start": 20574,
+          "char_end": 20578,
+          "heading": "3.1.2 Déclarations de l'agent-circulation de la gare de Martigues",
+          "page": 25,
+          "evidence": "rer la maintenance corrective sur les installations du TV1. À 8 h 21 : le TER 879711 appelle l'AC depuis le signal [S889], présentant l'indication « sémaphore ». La même méthode est appliquée. À 8 h 38 : le conducteur du TER 879719 appelle"
+        },
+        {
+          "surface": "S889",
+          "char_start": 41207,
+          "char_end": 41211,
+          "heading": "4 Déroulé chronologique de l'incident",
+          "page": 50,
+          "evidence": ", sort du deuxième canton de BAPR, à savoir 885-889. Le conducteur a observé l'indication « voie libre » sur le signal [S889]. Il poursuit donc sa route à vitesse nominale de la ligne. Il arrivera à la gare de Marseille Saint-Charles à 8 h 38 p"
+        },
+        {
+          "surface": "S889",
+          "char_start": 42898,
+          "char_end": 42902,
+          "heading": "4 Déroulé chronologique de l'incident",
+          "page": 50,
+          "evidence": "doit d'abord laisser passer la batterie de trains. À 8 h 21 , le conducteur du TER 879711 est arrêté au pied du signal [S889] fermé et se présente à l'AC de Martigues par téléphone. Ce dernier lui donne l'ordre d'appuyer sur le bouton « Pr Ar C"
+        },
+        {
+          "surface": "S889",
+          "char_start": 43056,
+          "char_end": 43060,
+          "heading": "4 Déroulé chronologique de l'incident",
+          "page": 50,
+          "evidence": "artigues par téléphone. Ce dernier lui donne l'ordre d'appuyer sur le bouton « Pr Ar CE 889 » et de franchir le signal [S889] fermé. L'AC a donné cet ordre, alors que le canton n'était pas en dérangement et que l'indication « sémaphore » sur le"
+        },
+        {
+          "surface": "S889",
+          "char_start": 43189,
+          "char_end": 43193,
+          "heading": "4 Déroulé chronologique de l'incident",
+          "page": 50,
+          "evidence": "L'AC a donné cet ordre, alors que le canton n'était pas en dérangement et que l'indication « sémaphore » sur le signal [S889] était due à la présence du TER 879707 dans le canton, dans le cadre d'un fonctionnement tout à fait normal des install"
+        },
+        {
+          "surface": "S889",
+          "char_start": 44625,
+          "char_end": 44629,
+          "heading": "4 Déroulé chronologique de l'incident",
+          "page": 51,
+          "evidence": "s en provoquant la fermeture d'urgence du signal [C877]. À 8 h 44, sur ordre de l'AC, le TER 879715 franchit le signal [S889] au « sémaphore », après avoir appuyé sur le bouton « Pr Ar CE 889 ». Cet ordre a été donné par l'AC, alors que les ins"
+        },
+        {
+          "surface": "S889",
+          "char_start": 44865,
+          "char_end": 44869,
+          "heading": "4 Déroulé chronologique de l'incident",
+          "page": 51,
+          "evidence": "installations du canton 889-901 fonctionnent parfaitement et que l'indication « sémaphore » au signal [S889] est due à la présence du TER 879711 dans le canton, dans le cadre d'un fonctionnement tout à fait normal des installat"
+        }
+      ]
+    },
+    {
+      "name": "canton 889-901",
+      "surfaces": [
+        "canton 889-901",
+        "889-901"
+      ],
+      "category": "block section",
+      "relation": "route_point",
+      "relation_detail": "block section on train route",
+      "confidence": 0.9,
+      "mentions": [
+        {
+          "surface": "canton 889-901",
+          "char_start": 44767,
+          "char_end": 44783,
+          "heading": "4 Déroulé chronologique de l'incident",
+          "page": 51,
+          "evidence": ", après avoir appuyé sur le bouton « Pr Ar CE 889 ». Cet ordre a été donné par l'AC, alors que les installations du canton 889-901 fonctionnent parfaitement et que l'indication « sémaphore » au signal [S889] est due à la présence du TER 879"
+        },
+        {
+          "surface": "889-901",
+          "char_start": 44776,
+          "char_end": 44783,
+          "heading": "4 Déroulé chronologique de l'incident",
+          "page": 51,
+          "evidence": "voir appuyé sur le bouton « Pr Ar CE 889 ». Cet ordre a été donné par l'AC, alors que les installations du canton 889-901 fonctionnent parfaitement et que l'indication « sémaphore » au signal [S889] est due à la présence du TER 879"
+        },
+        {
+          "surface": "889-901",
+          "char_start": 45851,
+          "char_end": 45858,
+          "heading": "Cette situation correspond à un « rattrapage », représentant un risque de collision grave.",
+          "page": 51,
+          "evidence": "sur le canton 885-889, à savoir deux trains dans le même canton, s'est produit également sur les cantons 877-885 et 889-901. ## 1.2 - Fonctionnement Un train est autorisé à pénétrer dans un canton libre de toute circulat"
+        }
+      ]
+    },
+    {
+      "name": "Niolon",
+      "surfaces": [
+        "Niolon"
+      ],
+      "category": "passenger stop",
+      "relation": "route_point",
+      "relation_detail": "station on train route",
+      "confidence": 0.95,
+      "mentions": [
+        {
+          "surface": "Niolon",
+          "char_start": 3174,
+          "char_end": 3180,
+          "heading": "2.1 Situation géographique",
+          "page": 15,
+          "evidence": "ur. La vitesse maximale autorisée est de 100 km/h, sauf sur la voie 1 entre les gares de Carry-le-Rouet (pk 854+752) et Niolon (pk 863+894) où la vitesse maximale autorisée est de 80 km/h. Ces deux gares encadrent celle de La Redonne-Ensuès (pk 8"
+        }
+      ]
+    },
+    {
+      "name": "863+894",
+      "surfaces": [
+        "863+894"
+      ],
+      "category": "kilometre post",
+      "relation": "route_point",
+      "relation_detail": "location of Niolon station",
+      "confidence": 0.95,
+      "mentions": [
+        {
+          "surface": "863+894",
+          "char_start": 3185,
+          "char_end": 3192,
+          "heading": "2.1 Situation géographique",
+          "page": 15,
+          "evidence": "sse maximale autorisée est de 100 km/h, sauf sur la voie 1 entre les gares de Carry-le-Rouet (pk 854+752) et Niolon (pk 863+894) où la vitesse maximale autorisée est de 80 km/h. Ces deux gares encadrent celle de La Redonne-Ensuès (pk 858+708). La"
+        }
+      ]
+    },
+    {
+      "name": "L'Estaque",
+      "surfaces": [
+        "L'Estaque",
+        "l'Estaque"
+      ],
+      "category": "station",
+      "relation": "route_point",
+      "relation_detail": "station on train route",
+      "confidence": 1.0,
+      "mentions": [
+        {
+          "surface": "L'Estaque",
+          "char_start": 2750,
+          "char_end": 2759,
+          "heading": "2.1 Situation géographique",
+          "page": 15,
+          "evidence": "m du TER 879715. Le heurt par rattrapage a été évité. ## 2.1 Situation géographique Le tronçon de ligne « Martigues - L'Estaque » est situé sur la ligne 935 000 de Miramas à Marseille Saint-Charles via Port-de-Bouc. Cette ligne est désignée « lign"
+        },
+        {
+          "surface": "l'Estaque",
+          "char_start": 3428,
+          "char_end": 3437,
+          "heading": "2.1 Situation géographique",
+          "page": 15,
+          "evidence": "La gare de Martigues est située au point kilométrique 839+300. Le tronçon de ligne, situé entre Martigues et l'Estaque, est équipé du système de cantonnement ou d'espacement des circulations appelé « block automati"
+        },
+        {
+          "surface": "l'Estaque",
+          "char_start": 10273,
+          "char_end": 10282,
+          "heading": "2.4.2 Les installations de la gare de Martigues",
+          "page": 21,
+          "evidence": "teurs pour les installations de BAPR : - de Martigues à La Mède avec l'embranchement Naphtachimie ; - de Martigues vers l'Estaque, sur la voie 1. Sur la ligne Miramas - Marseille via Port-de-Bouc (ligne de la côte bleue), le tronçon entre Martigues"
+        },
+        {
+          "surface": "l'Estaque",
+          "char_start": 10405,
+          "char_end": 10414,
+          "heading": "2.4.2 Les installations de la gare de Martigues",
+          "page": 21,
+          "evidence": "ur la voie 1. Sur la ligne Miramas - Marseille via Port-de-Bouc (ligne de la côte bleue), le tronçon entre Martigues et l'Estaque est régulé pour la voie 1, dans le sens Martigues - l'Estaque par l'AC de Martigues et pour la voie 2, dans le sens l'E"
+        },
+        {
+          "surface": "l'Estaque",
+          "char_start": 10467,
+          "char_end": 10476,
+          "heading": "2.4.2 Les installations de la gare de Martigues",
+          "page": 21,
+          "evidence": "c (ligne de la côte bleue), le tronçon entre Martigues et l'Estaque est régulé pour la voie 1, dans le sens Martigues - l'Estaque par l'AC de Martigues et pour la voie 2, dans le sens l'Estaque - Martigues par l'AC du poste de Marseille. Ce dernier"
+        },
+        {
+          "surface": "l'Estaque",
+          "char_start": 10531,
+          "char_end": 10540,
+          "heading": "2.4.2 Les installations de la gare de Martigues",
+          "page": 21,
+          "evidence": "que est régulé pour la voie 1, dans le sens Martigues - l'Estaque par l'AC de Martigues et pour la voie 2, dans le sens l'Estaque - Martigues par l'AC du poste de Marseille. Ce dernier gère la télécommande des installations de l'Estaque. L'agent-cir"
+        },
+        {
+          "surface": "l'Estaque",
+          "char_start": 10638,
+          "char_end": 10647,
+          "heading": "2.4.2 Les installations de la gare de Martigues",
+          "page": 21,
+          "evidence": "dans le sens l'Estaque - Martigues par l'AC du poste de Marseille. Ce dernier gère la télécommande des installations de l'Estaque. L'agent-circulation de Martigues reçoit des appels des téléphones situés sur les quais voyageurs. Les missions de l'ag"
+        },
+        {
+          "surface": "l'Estaque",
+          "char_start": 17231,
+          "char_end": 17240,
+          "heading": "3.1.2 Déclarations de l'agent-circulation de la gare de Martigues",
+          "page": 24,
+          "evidence": "gare de Martigues 9 Le TV1 (totalisateur de Voie 1) correspond à l'intervalle de BAPR entre les gares de Martigues et l'Estaque ; en absence de circulation dans cet intervalle, le voyant est vert, et, en présence d'une circulation ou en cas de dé"
+        },
+        {
+          "surface": "l'Estaque",
+          "char_start": 17485,
+          "char_end": 17494,
+          "heading": "3.1.2 Déclarations de l'agent-circulation de la gare de Martigues",
+          "page": 24,
+          "evidence": "ment, le voyant est rouge. Cet intervalle correspond à l'ensemble des 3 cantons de BAPR entre les gares de Martigues et l'Estaque. 10 Cet outil informatique OLERON pointe automatiquement les horaires de passage des trains à Martigues d'une part et à"
+        },
+        {
+          "surface": "l'Estaque",
+          "char_start": 17615,
+          "char_end": 17624,
+          "heading": "3.1.2 Déclarations de l'agent-circulation de la gare de Martigues",
+          "page": 24,
+          "evidence": "10 Cet outil informatique OLERON pointe automatiquement les horaires de passage des trains à Martigues d'une part et à l'Estaque d'autre part. Il permet de dispenser les agents-circulation de tenir un état des circulations (horaire de passage et n°"
+        },
+        {
+          "surface": "l'Estaque",
+          "char_start": 24766,
+          "char_end": 24775,
+          "heading": "3.4.2 La mise en application par l'AC de Martigues",
+          "page": 39,
+          "evidence": "ienne pour réaliser la relève du dérangement. Le TER 879707 est le premier train du matin à circuler entre Martigues et l'Estaque. L'AC connaissait la procédure EIC PACA IN 00540 et l'a appliquée correctement, à savoir : « acquérir la présomptio"
+        },
+        {
+          "surface": "l'Estaque",
+          "char_start": 29204,
+          "char_end": 29213,
+          "heading": "3.4.3 Analyse des écarts et des Facteurs Organisationnels et Humains (FOH)",
+          "page": 40,
+          "evidence": "il OLERON ne pointe automatiquement le passage des trains qu'en deux points de ce tronçon équipé en BAPR : Martigues et l'Estaque. Le 18 août 2017, le TER 879707 a parcouru la distance entre Martigues et l'Estaque en - environ 1 h 30 min. Ce délai d"
+        },
+        {
+          "surface": "l'Estaque",
+          "char_start": 29288,
+          "char_end": 29297,
+          "heading": "3.4.3 Analyse des écarts et des Facteurs Organisationnels et Humains (FOH)",
+          "page": 40,
+          "evidence": "onçon équipé en BAPR : Martigues et l'Estaque. Le 18 août 2017, le TER 879707 a parcouru la distance entre Martigues et l'Estaque en - environ 1 h 30 min. Ce délai d'attente pour le dégagement du TV1 par un TER, est également incompatible avec"
+        },
+        {
+          "surface": "l'Estaque",
+          "char_start": 35361,
+          "char_end": 35370,
+          "heading": "3.4.4 Analyse sur l'organisation des transports.",
+          "page": 47,
+          "evidence": "oie 1 sans outil lui permettant de visualiser le positionnement des TER ; - la suppression de la tenue du poste d'AC de l'Estaque reporté auprès de l'AC de Marseille, augmentant ainsi le délai de dégagement du tronçon en BAPR. Compte tenu des évolut"
+        },
+        {
+          "surface": "l'Estaque",
+          "char_start": 37479,
+          "char_end": 37488,
+          "heading": "4 Déroulé chronologique de l'incident",
+          "page": 49,
+          "evidence": "79707 , l'agent-circulation (AC) de Martigues constate que le système de cantonnement à BAPR entre Martigues et l'Estaque est en dérangement : le voyant TV1, à sa disposition dans le poste, est rouge. À 6 h 49 , le conducteur du TER 879707 ("
+        },
+        {
+          "surface": "l'Estaque",
+          "char_start": 40160,
+          "char_end": 40169,
+          "heading": "4 Déroulé chronologique de l'incident",
+          "page": 49,
+          "evidence": "nance de la voie appelle l'AC pour lui demander une « fermeture de la voie 1 » entre Martigues et l'Estaque. Cette intervention n'avait pas été programmée à l'avance. L'AC lui a répondu que la situation était perturbée et qu'"
+        }
+      ]
+    },
+    {
+      "name": "Marseille Saint-Charles",
+      "surfaces": [
+        "Marseille Saint-Charles",
+        "Marseille"
+      ],
+      "category": "passenger terminal",
+      "relation": "route_point",
+      "relation_detail": "destination station of train",
+      "confidence": 1.0,
+      "mentions": [
+        {
+          "surface": "Marseille Saint-Charles",
+          "char_start": 82,
+          "char_end": 105,
+          "heading": "Résumé",
+          "page": 11,
+          "evidence": "## Résumé Le vendredi 18 août 2017 à 8 h 40 le conducteur du TER 879719 Miramas - Marseille Saint-Charles via Martigues, alors qu'il sort du tunnel Matheron, aperçoit les feux rouges arrière du TER 879715, circulant devant lu"
+        },
+        {
+          "surface": "Marseille",
+          "char_start": 82,
+          "char_end": 91,
+          "heading": "Résumé",
+          "page": 11,
+          "evidence": "## Résumé Le vendredi 18 août 2017 à 8 h 40 le conducteur du TER 879719 Miramas - Marseille Saint-Charles via Martigues, alors qu'il sort du tunnel Matheron, aperçoit les feux rouges arrière du TER 879715, circu"
+        },
+        {
+          "surface": "Marseille Saint-Charles",
+          "char_start": 2343,
+          "char_end": 2366,
+          "heading": "1.1 Les circonstances de l'accident",
+          "page": 13,
+          "evidence": "ommune. ## 1.1 Les circonstances de l'accident Le vendredi 18 août 2017 à 8 h 40 le conducteur du TER 879719 Miramas - Marseille Saint-Charles via Martigues, alors qu'il sort du tunnel Matheron, aperçoit les feux rouges arrière du TER 879715, circulant devant lu"
+        },
+        {
+          "surface": "Marseille",
+          "char_start": 2343,
+          "char_end": 2352,
+          "heading": "1.1 Les circonstances de l'accident",
+          "page": 13,
+          "evidence": "ommune. ## 1.1 Les circonstances de l'accident Le vendredi 18 août 2017 à 8 h 40 le conducteur du TER 879719 Miramas - Marseille Saint-Charles via Martigues, alors qu'il sort du tunnel Matheron, aperçoit les feux rouges arrière du TER 879715, circu"
+        },
+        {
+          "surface": "Marseille Saint-Charles",
+          "char_start": 2806,
+          "char_end": 2829,
+          "heading": "2.1 Situation géographique",
+          "page": 15,
+          "evidence": "## 2.1 Situation géographique Le tronçon de ligne « Martigues - L'Estaque » est situé sur la ligne 935 000 de Miramas à Marseille Saint-Charles via Port-de-Bouc. Cette ligne est désignée « ligne de la côte bleue ». Figure 1 : lignes ferroviaires de Miramas à Mars"
+        },
+        {
+          "surface": "Marseille",
+          "char_start": 2806,
+          "char_end": 2815,
+          "heading": "2.1 Situation géographique",
+          "page": 15,
+          "evidence": "## 2.1 Situation géographique Le tronçon de ligne « Martigues - L'Estaque » est situé sur la ligne 935 000 de Miramas à Marseille Saint-Charles via Port-de-Bouc. Cette ligne est désignée « ligne de la côte bleue ». Figure 1 : lignes ferroviaires de"
+        },
+        {
+          "surface": "Marseille",
+          "char_start": 2945,
+          "char_end": 2954,
+          "heading": "2.1 Situation géographique",
+          "page": 15,
+          "evidence": "rles via Port-de-Bouc. Cette ligne est désignée « ligne de la côte bleue ». Figure 1 : lignes ferroviaires de Miramas à Marseille Il s'agit d'une ligne à double voie non électrifiée sur laquelle circulent environ 32 trains par jour. La vitesse maxim"
+        },
+        {
+          "surface": "Marseille Saint-Charles",
+          "char_start": 8857,
+          "char_end": 8880,
+          "heading": "2.3.2 La grille horaire théorique des trains",
+          "page": 19,
+          "evidence": "pe d'une journée de circulation (le 1 er septembre 2017) sur la ligne de la côte bleue dans le sens Martigues à Marseille Saint-Charles, c'est-à-dire sur la voie 1. Figure 2 : extrait de la base de donnée HOUAT pour la journée du 1 er septembre 2017 N.B."
+        },
+        {
+          "surface": "Marseille",
+          "char_start": 8857,
+          "char_end": 8866,
+          "heading": "2.3.2 La grille horaire théorique des trains",
+          "page": 19,
+          "evidence": "pe d'une journée de circulation (le 1 er septembre 2017) sur la ligne de la côte bleue dans le sens Martigues à Marseille Saint-Charles, c'est-à-dire sur la voie 1. Figure 2 : extrait de la base de donnée HOUAT pour la journée du 1 er septe"
+        },
+        {
+          "surface": "Marseille Saint-Charles",
+          "char_start": 9476,
+          "char_end": 9499,
+          "heading": "2.3.2 La grille horaire théorique des trains",
+          "page": 20,
+          "evidence": "la suite de l'incident avec le TER 879719, pour la journée du 18 août 2017, le transport des voyageurs, de Martigues à Marseille Saint-Charles a été assuré par autocars. ## 2.4.2 Les installations de la gare de Martigues La gare de Martigues comporte un Poste t"
+        },
+        {
+          "surface": "Marseille",
+          "char_start": 9476,
+          "char_end": 9485,
+          "heading": "2.3.2 La grille horaire théorique des trains",
+          "page": 20,
+          "evidence": "la suite de l'incident avec le TER 879719, pour la journée du 18 août 2017, le transport des voyageurs, de Martigues à Marseille Saint-Charles a été assuré par autocars. ## 2.4.2 Les installations de la gare de Martigues La gare de Martigues compo"
+        },
+        {
+          "surface": "Marseille",
+          "char_start": 10322,
+          "char_end": 10331,
+          "heading": "2.4.2 Les installations de la gare de Martigues",
+          "page": 21,
+          "evidence": "gues à La Mède avec l'embranchement Naphtachimie ; - de Martigues vers l'Estaque, sur la voie 1. Sur la ligne Miramas - Marseille via Port-de-Bouc (ligne de la côte bleue), le tronçon entre Martigues et l'Estaque est régulé pour la voie 1, dans le s"
+        },
+        {
+          "surface": "Marseille",
+          "char_start": 10574,
+          "char_end": 10583,
+          "heading": "2.4.2 Les installations de la gare de Martigues",
+          "page": 21,
+          "evidence": "Martigues - l'Estaque par l'AC de Martigues et pour la voie 2, dans le sens l'Estaque - Martigues par l'AC du poste de Marseille. Ce dernier gère la télécommande des installations de l'Estaque. L'agent-circulation de Martigues reçoit des appels des"
+        },
+        {
+          "surface": "Marseille",
+          "char_start": 14864,
+          "char_end": 14873,
+          "heading": "3.1.1 Déclarations de l'agent de conduite du TER 879719 (4 e TER)",
+          "page": 24,
+          "evidence": "train, appelé l'AC de la gare de Martigues pour l'informer de ce rattrapage et lui a demandé d'en aviser le Poste 1 de Marseille afin de faire prévenir le cadre d'astreinte du service de la Traction. Il était 8 h 35. Le conducteur a déclaré qu'il a"
+        },
+        {
+          "surface": "Marseille",
+          "char_start": 16533,
+          "char_end": 16542,
+          "heading": "3.1.2 Déclarations de l'agent-circulation de la gare de Martigues",
+          "page": 24,
+          "evidence": "l informatique de pointage des circulations « Oléron 10 » qu'aucune circulation n'a été expédiée voie 1 en direction de Marseille. De plus, il a obtenu confirmation auprès de l'AC de Marseille, par échange téléphonique, que le dernier trai"
+        },
+        {
+          "surface": "Marseille",
+          "char_start": 16596,
+          "char_end": 16605,
+          "heading": "3.1.2 Déclarations de l'agent-circulation de la gare de Martigues",
+          "page": 24,
+          "evidence": "cune circulation n'a été expédiée voie 1 en direction de Marseille. De plus, il a obtenu confirmation auprès de l'AC de Marseille, par échange téléphonique, que le dernier train qui avait circulé sur la voie 1 était le TER 87"
+        },
+        {
+          "surface": "Marseille",
+          "char_start": 16763,
+          "char_end": 16772,
+          "heading": "3.1.2 Déclarations de l'agent-circulation de la gare de Martigues",
+          "page": 24,
+          "evidence": "le dernier train qui avait circulé sur la voie 1 était le TER 879753, et qu'il était arrivé complet à Marseille, la veille, le 17 août 2017 à 19 h 16. Il a, de même, obtenu la confirmation qu'aucune procédure de travaux sur la voie"
+        },
+        {
+          "surface": "Marseille Saint-Charles",
+          "char_start": 25018,
+          "char_end": 25041,
+          "heading": "3.4.2 La mise en application par l'AC de Martigues",
+          "page": 39,
+          "evidence": "que le train précédent a dégagé le canton concerné en interrogeant l'agent-circulation du Poste 1 de Marseille Saint-Charles ». Il a effectivement obtenu confirmation que le dernier train qui avait circulé sur la voie 1 était le TER 879753, qu'"
+        },
+        {
+          "surface": "Marseille",
+          "char_start": 25018,
+          "char_end": 25027,
+          "heading": "3.4.2 La mise en application par l'AC de Martigues",
+          "page": 39,
+          "evidence": "que le train précédent a dégagé le canton concerné en interrogeant l'agent-circulation du Poste 1 de Marseille Saint-Charles ». Il a effectivement obtenu confirmation que le dernier train qui avait circulé sur la voie 1 était le T"
+        },
+        {
+          "surface": "Marseille",
+          "char_start": 25187,
+          "char_end": 25196,
+          "heading": "3.4.2 La mise en application par l'AC de Martigues",
+          "page": 39,
+          "evidence": "enu confirmation que le dernier train qui avait circulé sur la voie 1 était le TER 879753, qu'il était arrivé complet à Marseille, la veille, le 17 août 2017. Il a également obtenu la confirmation qu'aucune procédure de travaux sur la voie 1 n'était"
+        },
+        {
+          "surface": "Marseille",
+          "char_start": 25830,
+          "char_end": 25839,
+          "heading": "3.4.2 La mise en application par l'AC de Martigues",
+          "page": 39,
+          "evidence": "arrêt de ce même TER 879707 devant le signal [S885] fermé. L'AC de Martigues n'a pas fait de nouvelle demande à l'AC de Marseille, car le TER 879707 est toujours le premier train du matin. Lorsque les TER 879711, 879715 et 879719 assurent la dessert"
+        },
+        {
+          "surface": "Marseille Saint-Charles",
+          "char_start": 26397,
+          "char_end": 26420,
+          "heading": "3.4.2 La mise en application par l'AC de Martigues",
+          "page": 40,
+          "evidence": "rir la présomption que le train précédent a dégagé le canton concerné en interrogeant l'agent-circulation du Poste 1 de Marseille Saint-Charles » et, néanmoins, donne verbalement les ordres aux conducteurs « d'actionner le dispositif de préparation d'armement du"
+        },
+        {
+          "surface": "Marseille",
+          "char_start": 26397,
+          "char_end": 26406,
+          "heading": "3.4.2 La mise en application par l'AC de Martigues",
+          "page": 40,
+          "evidence": "rir la présomption que le train précédent a dégagé le canton concerné en interrogeant l'agent-circulation du Poste 1 de Marseille Saint-Charles » et, néanmoins, donne verbalement les ordres aux conducteurs « d'actionner le dispositif de préparation"
+        },
+        {
+          "surface": "Marseille Saint-Charles",
+          "char_start": 29959,
+          "char_end": 29982,
+          "heading": "3.4.3 Analyse des écarts et des Facteurs Organisationnels et Humains (FOH)",
+          "page": 41,
+          "evidence": "tic et la relève du dérangement, d'attendre le passage de la batterie de trains ; - Attendre la confirmation de l'AC de Marseille Saint-Charles est incompatible avec le cadencement à la demi-heure et la satisfaction des clients. ## 3.4.4 Analyse sur l'organisati"
+        },
+        {
+          "surface": "Marseille",
+          "char_start": 29959,
+          "char_end": 29968,
+          "heading": "3.4.3 Analyse des écarts et des Facteurs Organisationnels et Humains (FOH)",
+          "page": 41,
+          "evidence": "tic et la relève du dérangement, d'attendre le passage de la batterie de trains ; - Attendre la confirmation de l'AC de Marseille Saint-Charles est incompatible avec le cadencement à la demi-heure et la satisfaction des clients. ## 3.4.4 Analyse su"
+        },
+        {
+          "surface": "Marseille Saint-Charles",
+          "char_start": 32099,
+          "char_end": 32122,
+          "heading": "3.4.4 Analyse sur l'organisation des transports.",
+          "page": 46,
+          "evidence": "ue, la mission du régulateur incombe à l'agent-circulation de Martigues pour le sens impair voie 1 et celui du poste de Marseille Saint-Charles pour le sens pair voie 2. Les outils à disposition de l'AC (pointage via OLERON), ne permettent pas de positionner les"
+        },
+        {
+          "surface": "Marseille",
+          "char_start": 32099,
+          "char_end": 32108,
+          "heading": "3.4.4 Analyse sur l'organisation des transports.",
+          "page": 46,
+          "evidence": "ue, la mission du régulateur incombe à l'agent-circulation de Martigues pour le sens impair voie 1 et celui du poste de Marseille Saint-Charles pour le sens pair voie 2. Les outils à disposition de l'AC (pointage via OLERON), ne permettent pas de po"
+        },
+        {
+          "surface": "Marseille",
+          "char_start": 35397,
+          "char_end": 35406,
+          "heading": "3.4.4 Analyse sur l'organisation des transports.",
+          "page": 47,
+          "evidence": "isualiser le positionnement des TER ; - la suppression de la tenue du poste d'AC de l'Estaque reporté auprès de l'AC de Marseille, augmentant ainsi le délai de dégagement du tronçon en BAPR. Compte tenu des évolutions d'exploitation, régulièrement s"
+        },
+        {
+          "surface": "Marseille",
+          "char_start": 37618,
+          "char_end": 37627,
+          "heading": "4 Déroulé chronologique de l'incident",
+          "page": 49,
+          "evidence": "rangement : le voyant TV1, à sa disposition dans le poste, est rouge. À 6 h 49 , le conducteur du TER 879707 (Miramas - Marseille via Port-de-Bouc) signale à l'agent-circulation (AC) de Martigues, être arrêté devant le signal [C877] (km 840+475) qui"
+        },
+        {
+          "surface": "Marseille",
+          "char_start": 37831,
+          "char_end": 37840,
+          "heading": "4 Déroulé chronologique de l'incident",
+          "page": 49,
+          "evidence": "nt le signal [C877] (km 840+475) qui présente l'indication « sémaphore ». L'AC de Martigues s'assure auprès du poste de Marseille que la voie est dégagée de toute circulation et qu'aucun travaux n'est en cours sur la ligne. Dans le respect de l'arti"
+        },
+        {
+          "surface": "Marseille",
+          "char_start": 38051,
+          "char_end": 38060,
+          "heading": "4 Déroulé chronologique de l'incident",
+          "page": 49,
+          "evidence": "ne. Dans le respect de l'article 216-3 de la consigne régionale EIC PACA IN00540 , à la suite de l'échange avec l'AC de Marseille, l'AC de Martigues demande au conducteur du TER 879707 d'appuyer sur le bouton « Pr Ar CE 877 » (préparation du réarmem"
+        },
+        {
+          "surface": "Marseille",
+          "char_start": 39728,
+          "char_end": 39737,
+          "heading": "4 Déroulé chronologique de l'incident",
+          "page": 49,
+          "evidence": "circuler sur cette portion de ligne. Dans ce cas précis, l'AC n'a pas lieu de renouveler sa demande à l'AC du poste de Marseille. À 7 h 30, arrivée du train de fret 489506 depuis l'embranché Naphtachimie. Il sera dirigé vers la voie 2 en direction"
+        },
+        {
+          "surface": "Marseille Saint-Charles",
+          "char_start": 41297,
+          "char_end": 41320,
+          "heading": "4 Déroulé chronologique de l'incident",
+          "page": 50,
+          "evidence": "« voie libre » sur le signal [S889]. Il poursuit donc sa route à vitesse nominale de la ligne. Il arrivera à la gare de Marseille Saint-Charles à 8 h 38 pour une arrivée initialement prévue à 7 h 33. À 8 h 12 , le conducteur du TER 879715 , appelle l'AC de Martig"
+        },
+        {
+          "surface": "Marseille",
+          "char_start": 41297,
+          "char_end": 41306,
+          "heading": "4 Déroulé chronologique de l'incident",
+          "page": 50,
+          "evidence": "« voie libre » sur le signal [S889]. Il poursuit donc sa route à vitesse nominale de la ligne. Il arrivera à la gare de Marseille Saint-Charles à 8 h 38 pour une arrivée initialement prévue à 7 h 33. À 8 h 12 , le conducteur du TER 879715 , appelle"
+        }
+      ]
+    }
+  ]
+}

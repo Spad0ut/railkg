@@ -1,0 +1,259 @@
+{
+  "doc_id": "HU-10177",
+  "model_version": "gemini-3.7-flash",
+  "entities": [
+    {
+      "name": "Bárca",
+      "surfaces": [
+        "Bárca",
+        "Bárca station"
+      ],
+      "category": "station",
+      "relation": "site",
+      "relation_detail": "site of train breakaway",
+      "confidence": 1.0,
+      "mentions": [
+        {
+          "surface": "Bárca",
+          "char_start": 2394,
+          "char_end": 2399,
+          "heading": "1. SUMMARY",
+          "page": 3,
+          "evidence": "RY On 10 January 2022, the freight train № 47920, which was leaving for Slovakia via Hidasnémeti station, broke away at Bárca station in Slovakia at 20:56, during the walk-around check of the locomotive, and rolled back into Hungary. The Slovaki"
+        },
+        {
+          "surface": "Bárca station",
+          "char_start": 2394,
+          "char_end": 2407,
+          "heading": "1. SUMMARY",
+          "page": 3,
+          "evidence": "RY On 10 January 2022, the freight train № 47920, which was leaving for Slovakia via Hidasnémeti station, broke away at Bárca station in Slovakia at 20:56, during the walk-around check of the locomotive, and rolled back into Hungary. The Slovakian railw"
+        },
+        {
+          "surface": "Bárca",
+          "char_start": 4783,
+          "char_end": 4788,
+          "heading": "5.1.1 Direct causes",
+          "page": 4,
+          "evidence": "the end of the train № 47920 closed but engaged, remained in the 'running' position, so during the walk-around check at Bárca station, Slovakia, the main brake of the train set was filled up due to the refilling and the air brake go"
+        },
+        {
+          "surface": "Bárca station",
+          "char_start": 4783,
+          "char_end": 4796,
+          "heading": "5.1.1 Direct causes",
+          "page": 4,
+          "evidence": "the end of the train № 47920 closed but engaged, remained in the 'running' position, so during the walk-around check at Bárca station, Slovakia, the main brake of the train set was filled up due to the refilling and the air brake got releas"
+        },
+        {
+          "surface": "Bárca",
+          "char_start": 5056,
+          "char_end": 5061,
+          "heading": "5.1.1 Direct causes",
+          "page": 4,
+          "evidence": "Hidasnémeti, the pre-departure brake test of the train № 47920 was unprofessional; - c) during the walk-around check at Bárca station, the train № 47920 was not secured against running away. ## 5.1.2 Indirect causes Acts, mistakes, events or co"
+        },
+        {
+          "surface": "Bárca station",
+          "char_start": 5056,
+          "char_end": 5069,
+          "heading": "5.1.1 Direct causes",
+          "page": 4,
+          "evidence": "Hidasnémeti, the pre-departure brake test of the train № 47920 was unprofessional; - c) during the walk-around check at Bárca station, the train № 47920 was not secured against running away. ## 5.1.2 Indirect causes Acts, mistakes, events or conditions"
+        }
+      ]
+    },
+    {
+      "name": "Hidasnémeti",
+      "surfaces": [
+        "Hidasnémeti",
+        "Hidasnémeti station",
+        "Hidasnémeti Station"
+      ],
+      "category": "station",
+      "relation": "site",
+      "relation_detail": "runaway train passed through",
+      "confidence": 1.0,
+      "mentions": [
+        {
+          "surface": "Hidasnémeti",
+          "char_start": 82,
+          "char_end": 93,
+          "heading": "FINAL REPORT",
+          "page": 1,
+          "evidence": "## FINAL REPORT 2022-0049-5 (HU-10177) Railway Incident / Runaway th January 2022 Hidasnémeti - Hidasnémeti oh. (Zsujta mh.), 10 ## Basic principles of the safety investigation The purpose of the safety investiga"
+        },
+        {
+          "surface": "Hidasnémeti",
+          "char_start": 96,
+          "char_end": 107,
+          "heading": "FINAL REPORT",
+          "page": 1,
+          "evidence": "## FINAL REPORT 2022-0049-5 (HU-10177) Railway Incident / Runaway th January 2022 Hidasnémeti - Hidasnémeti oh. (Zsujta mh.), 10 ## Basic principles of the safety investigation The purpose of the safety investigation fulfille"
+        },
+        {
+          "surface": "Hidasnémeti",
+          "char_start": 2359,
+          "char_end": 2370,
+          "heading": "1. SUMMARY",
+          "page": 3,
+          "evidence": "accident or incident. ## 1. SUMMARY On 10 January 2022, the freight train № 47920, which was leaving for Slovakia via Hidasnémeti station, broke away at Bárca station in Slovakia at 20:56, during the walk-around check of the locomotive, and rolled b"
+        },
+        {
+          "surface": "Hidasnémeti station",
+          "char_start": 2359,
+          "char_end": 2378,
+          "heading": "1. SUMMARY",
+          "page": 3,
+          "evidence": "accident or incident. ## 1. SUMMARY On 10 January 2022, the freight train № 47920, which was leaving for Slovakia via Hidasnémeti station, broke away at Bárca station in Slovakia at 20:56, during the walk-around check of the locomotive, and rolled back into"
+        },
+        {
+          "surface": "Hidasnémeti",
+          "char_start": 2555,
+          "char_end": 2566,
+          "heading": "1. SUMMARY",
+          "page": 3,
+          "evidence": "g the walk-around check of the locomotive, and rolled back into Hungary. The Slovakian railway staff tried to inform Hidasnémeti about the runaway train, but due to language problems they were unable to get the message through. Hidasn"
+        },
+        {
+          "surface": "Hidasnémeti",
+          "char_start": 2680,
+          "char_end": 2691,
+          "heading": "1. SUMMARY",
+          "page": 3,
+          "evidence": "németi about the runaway train, but due to language problems they were unable to get the message through. Hidasnémeti Station only realised the emergency when the train entered the station, and it was only by a lucky co"
+        },
+        {
+          "surface": "Hidasnémeti Station",
+          "char_start": 2680,
+          "char_end": 2700,
+          "heading": "1. SUMMARY",
+          "page": 3,
+          "evidence": "németi about the runaway train, but due to language problems they were unable to get the message through. Hidasnémeti Station only realised the emergency when the train entered the station, and it was only by a lucky coincidence"
+        },
+        {
+          "surface": "Hidasnémeti",
+          "char_start": 3588,
+          "char_end": 3599,
+          "heading": "1. SUMMARY",
+          "page": 3,
+          "evidence": "he emergency in Hungary. It was found that the cause of the breakaway was related to the activity before the train left Hidasnémeti station, because the necessary personnel was not provided for the brake test, so the driver performed it alone, unprofe"
+        },
+        {
+          "surface": "Hidasnémeti station",
+          "char_start": 3588,
+          "char_end": 3607,
+          "heading": "1. SUMMARY",
+          "page": 3,
+          "evidence": "he emergency in Hungary. It was found that the cause of the breakaway was related to the activity before the train left Hidasnémeti station, because the necessary personnel was not provided for the brake test, so the driver performed it alone, unprofessionall"
+        },
+        {
+          "surface": "Hidasnémeti",
+          "char_start": 4936,
+          "char_end": 4947,
+          "heading": "5.1.1 Direct causes",
+          "page": 4,
+          "evidence": "in brake of the train set was filled up due to the refilling and the air brake got released (4.2.1); - b) in Hidasnémeti, the pre-departure brake test of the train № 47920 was unprofessional; - c) during the walk-around check at Bárca stati"
+        },
+        {
+          "surface": "Hidasnémeti",
+          "char_start": 10666,
+          "char_end": 10677,
+          "heading": "6.2 BA2022-0049-5-02",
+          "page": 6,
+          "evidence": "2-0049-5-02 In the course of the investigation, the IC found that the mobile phone used by the traffic controller in Hidasnémeti - even for traffic communication - was equipped with a voice recording service, but the recorded audio material"
+        },
+        {
+          "surface": "Hidasnémeti",
+          "char_start": 11332,
+          "char_end": 11343,
+          "heading": "6.2 BA2022-0049-5-02",
+          "page": 6,
+          "evidence": "Zrt. ensure that the audio recording of the communication equipment (including service mobile phones) used at Hidasnémeti station is properly implemented, including the purpose of making their voice material available. The Railway Auth"
+        },
+        {
+          "surface": "Hidasnémeti station",
+          "char_start": 11332,
+          "char_end": 11351,
+          "heading": "6.2 BA2022-0049-5-02",
+          "page": 6,
+          "evidence": "Zrt. ensure that the audio recording of the communication equipment (including service mobile phones) used at Hidasnémeti station is properly implemented, including the purpose of making their voice material available. The Railway Authority Di"
+        }
+      ]
+    },
+    {
+      "name": "Hidasnémeti oh.",
+      "surfaces": [
+        "Hidasnémeti oh."
+      ],
+      "category": "border point",
+      "relation": "site",
+      "relation_detail": "state border crossing point",
+      "confidence": 0.95,
+      "mentions": [
+        {
+          "surface": "Hidasnémeti oh.",
+          "char_start": 96,
+          "char_end": 111,
+          "heading": "FINAL REPORT",
+          "page": 1,
+          "evidence": "## FINAL REPORT 2022-0049-5 (HU-10177) Railway Incident / Runaway th January 2022 Hidasnémeti - Hidasnémeti oh. (Zsujta mh.), 10 ## Basic principles of the safety investigation The purpose of the safety investigation fulfilled b"
+        }
+      ]
+    },
+    {
+      "name": "Zsujta",
+      "surfaces": [
+        "Zsujta mh.",
+        "Zsujta station",
+        "Zsujta"
+      ],
+      "category": "passenger stop",
+      "relation": "site",
+      "relation_detail": "runaway train stopped before stop",
+      "confidence": 1.0,
+      "mentions": [
+        {
+          "surface": "Zsujta",
+          "char_start": 113,
+          "char_end": 119,
+          "heading": "FINAL REPORT",
+          "page": 1,
+          "evidence": "## FINAL REPORT 2022-0049-5 (HU-10177) Railway Incident / Runaway th January 2022 Hidasnémeti - Hidasnémeti oh. (Zsujta mh.), 10 ## Basic principles of the safety investigation The purpose of the safety investigation fulfilled by Trans"
+        },
+        {
+          "surface": "Zsujta mh.",
+          "char_start": 113,
+          "char_end": 123,
+          "heading": "FINAL REPORT",
+          "page": 1,
+          "evidence": "## FINAL REPORT 2022-0049-5 (HU-10177) Railway Incident / Runaway th January 2022 Hidasnémeti - Hidasnémeti oh. (Zsujta mh.), 10 ## Basic principles of the safety investigation The purpose of the safety investigation fulfilled by Transport"
+        },
+        {
+          "surface": "Zsujta",
+          "char_start": 3167,
+          "char_end": 3173,
+          "heading": "1. SUMMARY",
+          "page": 3,
+          "evidence": "ain based on guesswork, but this process was not managed well either. The train stopped on the open line before Zsujta station due to the terrain, but this was only brought to the attention of the traffic control staff 34 minutes later. A"
+        },
+        {
+          "surface": "Zsujta station",
+          "char_start": 3167,
+          "char_end": 3181,
+          "heading": "1. SUMMARY",
+          "page": 3,
+          "evidence": "ain based on guesswork, but this process was not managed well either. The train stopped on the open line before Zsujta station due to the terrain, but this was only brought to the attention of the traffic control staff 34 minutes later. As the"
+        },
+        {
+          "surface": "Zsujta",
+          "char_start": 8896,
+          "char_end": 8902,
+          "heading": "5.4 Proven procedures, good practices",
+          "page": 5,
+          "evidence": "ous outcome that, - a) anticipating the possibility that the runaway rolling stock could get over the slope between Zsujta and Gönc, the staff took safety measures on the rest of the railway line as well; ## 5.5 Lessons learnt As rega"
+        }
+      ]
+    }
+  ]
+}

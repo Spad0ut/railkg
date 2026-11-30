@@ -1,0 +1,9 @@
+# ERA classes with an entry, per source graph
+
+PREFIX era: <http://data.europa.eu/949/>
+
+SELECT DISTINCT ?graph (STRAFTER(STR(?class), STR(era:)) AS ?era_class)
+WHERE {
+  GRAPH ?graph { ?entry a ?class }
+  FILTER(STRSTARTS(STR(?class), STR(era:)))
+}

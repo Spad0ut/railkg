@@ -1,0 +1,629 @@
+{
+  "doc_id": "BG-5100",
+  "model_version": "gemini-3.7-flash",
+  "entities": [
+    {
+      "name": "Burgas",
+      "surfaces": [
+        "Burgas",
+        "Burgas railway station"
+      ],
+      "category": "station",
+      "relation": "route_point",
+      "relation_detail": "origin of fast train 3622",
+      "confidence": 1.0,
+      "mentions": [
+        {
+          "surface": "Burgas",
+          "char_start": 2183,
+          "char_end": 2189,
+          "heading": "1. Established facts and circumstances in the process of investigation.",
+          "page": 2,
+          "evidence": "sed of four carriages (3 second class, and one first class) serviced by electrical locomotive No 44085.9, was moving in Burgas - Karlovo - Sofia direction as per the Train operation schedule (TOS). The train was handled by the II-nd cabin of loco"
+        },
+        {
+          "surface": "Burgas",
+          "char_start": 2714,
+          "char_end": 2720,
+          "heading": "1. Established facts and circumstances in the process of investigation.",
+          "page": 2,
+          "evidence": "s of 'Territorial Center for Passenger Services- Sofia' at 'BDZ - Passenger services' Ltd. The train departed from Burgas railway station, scheduled at 8:55 a.m., and was moving respecting the traffic speeds and times of arrival and"
+        },
+        {
+          "surface": "Burgas railway station",
+          "char_start": 2714,
+          "char_end": 2738,
+          "heading": "1. Established facts and circumstances in the process of investigation.",
+          "page": 2,
+          "evidence": "s of 'Territorial Center for Passenger Services- Sofia' at 'BDZ - Passenger services' Ltd. The train departed from Burgas railway station, scheduled at 8:55 a.m., and was moving respecting the traffic speeds and times of arrival and departure from st"
+        },
+        {
+          "surface": "Burgas",
+          "char_start": 10719,
+          "char_end": 10725,
+          "heading": "6. Circumstances, preceding the accident in terms of track, signalling equipment, catenary, rolling stock etc.",
+          "page": 4,
+          "evidence": "d accident. - 6.4. Catenary: - regular with no connection to the occurred accident; - 6.5. Train composition station: - Burgas; - 6.6. Communication technique and telecommunications interfaces: technically regular; - 6.7. Profile, geometry and tr"
+        }
+      ]
+    },
+    {
+      "name": "Karlovo",
+      "surfaces": [
+        "Karlovo"
+      ],
+      "category": "station",
+      "relation": "route_point",
+      "relation_detail": "station on route",
+      "confidence": 0.95,
+      "mentions": [
+        {
+          "surface": "Karlovo",
+          "char_start": 2192,
+          "char_end": 2199,
+          "heading": "1. Established facts and circumstances in the process of investigation.",
+          "page": 2,
+          "evidence": "ur carriages (3 second class, and one first class) serviced by electrical locomotive No 44085.9, was moving in Burgas - Karlovo - Sofia direction as per the Train operation schedule (TOS). The train was handled by the II-nd cabin of locomotive No"
+        },
+        {
+          "surface": "Karlovo",
+          "char_start": 16927,
+          "char_end": 16934,
+          "heading": "Cancelled trains:",
+          "page": 6,
+          "evidence": "tion Kazanlak Zimnitsa; - train No 30132, railway undertaking BDZ - PS Ltd. - along the section Zimnitsa Karlovo; ## Appointed trains: - train No 82208, railway undertaking BDZ - PS Ltd.; - train No 30391, railway undertaking BDZ -"
+        }
+      ]
+    },
+    {
+      "name": "Sofia",
+      "surfaces": [
+        "Sofia"
+      ],
+      "category": "station",
+      "relation": "route_point",
+      "relation_detail": "destination of fast train 3622",
+      "confidence": 0.95,
+      "mentions": [
+        {
+          "surface": "Sofia",
+          "char_start": 2202,
+          "char_end": 2207,
+          "heading": "1. Established facts and circumstances in the process of investigation.",
+          "page": 2,
+          "evidence": "es (3 second class, and one first class) serviced by electrical locomotive No 44085.9, was moving in Burgas - Karlovo - Sofia direction as per the Train operation schedule (TOS). The train was handled by the II-nd cabin of locomotive No 44085.9"
+        },
+        {
+          "surface": "Sofia",
+          "char_start": 2433,
+          "char_end": 2438,
+          "heading": "1. Established facts and circumstances in the process of investigation.",
+          "page": 2,
+          "evidence": "ve No 44085.9 by locomotive crew consisting of an engine driver and an assistant engine driver locomotive, employees of Sofia Locomotive Depot - 'BDZ - Passenger services' Ltd. The traffic crew, which served the train consisted of Head"
+        },
+        {
+          "surface": "Sofia",
+          "char_start": 2644,
+          "char_end": 2649,
+          "heading": "1. Established facts and circumstances in the process of investigation.",
+          "page": 2,
+          "evidence": "the train consisted of Head of train and conductor -employees of 'Territorial Center for Passenger Services- Sofia' at 'BDZ - Passenger services' Ltd. The train departed from Burgas railway station, scheduled at 8:55 a.m.,"
+        },
+        {
+          "surface": "Sofia",
+          "char_start": 12426,
+          "char_end": 12431,
+          "heading": "8. Fulfilment of the procedures and technologies for rolling stock service within the railway undertaking system before and during the accident.",
+          "page": 5,
+          "evidence": "iness mobile phones. The electrical locomotive No 44085.9 was manufactured in 1976 and assigned to the Locomotive Depot Sofia and was placed into service in 1977. The balance value of the electrical locomotive on 16/06/2016 was 2 726 130 042 BGN"
+        },
+        {
+          "surface": "Sofia",
+          "char_start": 15119,
+          "char_end": 15124,
+          "heading": "9.2. Status after the accident.",
+          "page": 6,
+          "evidence": "lures and damages caused to the locomotive: Locomotive No 44085.9 is owned by 'BDZ- Passenger services' Ltd., Sofia Depot. During the inspection performed in Plovdiv Depot by the Commission for investigation, the following"
+        }
+      ]
+    },
+    {
+      "name": "Kazanlak",
+      "surfaces": [
+        "Kazanlak",
+        "Kazanlak railway station",
+        "Kazanlak station"
+      ],
+      "category": "station",
+      "relation": "route_point",
+      "relation_detail": "scheduled stop of fast train 3622",
+      "confidence": 1.0,
+      "mentions": [
+        {
+          "surface": "Kazanlak",
+          "char_start": 2918,
+          "char_end": 2926,
+          "heading": "1. Established facts and circumstances in the process of investigation.",
+          "page": 2,
+          "evidence": "he traffic speeds and times of arrival and departure from stations in accordance with TOS. During the train movement to Kazanlak railway station there were not found any failures by the locomotive and traffic crews as well as by the traffic manager"
+        },
+        {
+          "surface": "Kazanlak railway station",
+          "char_start": 2918,
+          "char_end": 2942,
+          "heading": "1. Established facts and circumstances in the process of investigation.",
+          "page": 2,
+          "evidence": "he traffic speeds and times of arrival and departure from stations in accordance with TOS. During the train movement to Kazanlak railway station there were not found any failures by the locomotive and traffic crews as well as by the traffic managers on duty and sw"
+        },
+        {
+          "surface": "Kazanlak",
+          "char_start": 3149,
+          "char_end": 3157,
+          "heading": "1. Established facts and circumstances in the process of investigation.",
+          "page": 2,
+          "evidence": "e traffic managers on duty and switchmen on duty at the stations the train passed through. Within the stopover at the Kazanlak station, the locomotive crew made an inspection of the engine compartment, draft gear and roof equipment of th"
+        },
+        {
+          "surface": "Kazanlak station",
+          "char_start": 3149,
+          "char_end": 3166,
+          "heading": "1. Established facts and circumstances in the process of investigation.",
+          "page": 2,
+          "evidence": "e traffic managers on duty and switchmen on duty at the stations the train passed through. Within the stopover at the Kazanlak station, the locomotive crew made an inspection of the engine compartment, draft gear and roof equipment of the locomot"
+        },
+        {
+          "surface": "Kazanlak",
+          "char_start": 3403,
+          "char_end": 3411,
+          "heading": "1. Established facts and circumstances in the process of investigation.",
+          "page": 2,
+          "evidence": "motive, during which were not found any failures (shown by the explanations given). The train departed on schedule from Kazanlak station at 12:07 p.m. with regular exit signal and departure order given by the traffic manager on duty. After the trai"
+        },
+        {
+          "surface": "Kazanlak station",
+          "char_start": 3403,
+          "char_end": 3419,
+          "heading": "1. Established facts and circumstances in the process of investigation.",
+          "page": 2,
+          "evidence": "motive, during which were not found any failures (shown by the explanations given). The train departed on schedule from Kazanlak station at 12:07 p.m. with regular exit signal and departure order given by the traffic manager on duty. After the train depart"
+        },
+        {
+          "surface": "Kazanlak",
+          "char_start": 7299,
+          "char_end": 7307,
+          "heading": "1. Established facts and circumstances in the process of investigation.",
+          "page": 3,
+          "evidence": "at about 14:20 p.m. In order to ensure the movement of FT No 3622 with passengers traveling to the final station, from Kazanlak station was sent locomotive No 44 132 to service the train. After performing shunting with the train composition from t"
+        },
+        {
+          "surface": "Kazanlak station",
+          "char_start": 7299,
+          "char_end": 7315,
+          "heading": "1. Established facts and circumstances in the process of investigation.",
+          "page": 3,
+          "evidence": "at about 14:20 p.m. In order to ensure the movement of FT No 3622 with passengers traveling to the final station, from Kazanlak station was sent locomotive No 44 132 to service the train. After performing shunting with the train composition from the secon"
+        },
+        {
+          "surface": "Kazanlak",
+          "char_start": 16812,
+          "char_end": 16820,
+          "heading": "Cancelled trains:",
+          "page": 6,
+          "evidence": "king BRC AD + 77 min.; ## Cancelled trains: - train No 30133, railway undertaking BDZ - PS Ltd. - along the section Kazanlak Zimnitsa; - train No 30132, railway undertaking BDZ - PS Ltd. - along the section Zimnitsa Karlovo; ##"
+        }
+      ]
+    },
+    {
+      "name": "Dunavtsi",
+      "surfaces": [
+        "Dunavtsi",
+        "Dunavtsi station"
+      ],
+      "category": "station",
+      "relation": "route_point",
+      "relation_detail": "station passed through before fire",
+      "confidence": 1.0,
+      "mentions": [
+        {
+          "surface": "Dunavtsi",
+          "char_start": 3743,
+          "char_end": 3751,
+          "heading": "1. Established facts and circumstances in the process of investigation.",
+          "page": 3,
+          "evidence": "until it left the station area, but did not notice anything unusual within its movement. The traffic manager on duty at Dunavtsi station prepared a route for transit pass through the train station and went out to give a signal to the engine driver"
+        },
+        {
+          "surface": "Dunavtsi station",
+          "char_start": 3743,
+          "char_end": 3759,
+          "heading": "1. Established facts and circumstances in the process of investigation.",
+          "page": 3,
+          "evidence": "until it left the station area, but did not notice anything unusual within its movement. The traffic manager on duty at Dunavtsi station prepared a route for transit pass through the train station and went out to give a signal to the engine driver for its"
+        },
+        {
+          "surface": "Dunavtsi",
+          "char_start": 4547,
+          "char_end": 4555,
+          "heading": "1. Established facts and circumstances in the process of investigation.",
+          "page": 3,
+          "evidence": "e station and to inspect the locomotive in order to find out where the smoke was coming from. During the movement along Dunavtsi - Sahrane interstation while was approaching the levelcrossing at km 193 +384 the engine driver reduced the tra"
+        },
+        {
+          "surface": "Dunavtsi",
+          "char_start": 8473,
+          "char_end": 8481,
+          "heading": "2.3. Station employees:",
+          "page": 4,
+          "evidence": "division - branch Plodiv (TOSAM-Plovdiv), SE NRIC - with 5 years of work experience; - 2.3.3. ,,Traffic manager' - Dunavtsi station - an employee of Train operation and station activity management division - branch Plodiv (TOSAM-Plovdiv), SE N"
+        },
+        {
+          "surface": "Dunavtsi station",
+          "char_start": 8473,
+          "char_end": 8489,
+          "heading": "2.3. Station employees:",
+          "page": 4,
+          "evidence": "division - branch Plodiv (TOSAM-Plovdiv), SE NRIC - with 5 years of work experience; - 2.3.3. ,,Traffic manager' - Dunavtsi station - an employee of Train operation and station activity management division - branch Plodiv (TOSAM-Plovdiv), SE NRIC - wi"
+        },
+        {
+          "surface": "Dunavtsi",
+          "char_start": 8674,
+          "char_end": 8682,
+          "heading": "2.3. Station employees:",
+          "page": 4,
+          "evidence": "division - branch Plodiv (TOSAM-Plovdiv), SE NRIC - with 26 years of work experience; - 2.3.4. ,,Switchman on duty' - Dunavtsi station - an employee of Train operation and station activity management division - branch Plodiv (TOSAM-Plovdiv), SE N"
+        },
+        {
+          "surface": "Dunavtsi station",
+          "char_start": 8674,
+          "char_end": 8690,
+          "heading": "2.3. Station employees:",
+          "page": 4,
+          "evidence": "division - branch Plodiv (TOSAM-Plovdiv), SE NRIC - with 26 years of work experience; - 2.3.4. ,,Switchman on duty' - Dunavtsi station - an employee of Train operation and station activity management division - branch Plodiv (TOSAM-Plovdiv), SE NRIC - wi"
+        }
+      ]
+    },
+    {
+      "name": "km 193 +384",
+      "surfaces": [
+        "km 193 +384"
+      ],
+      "category": "level crossing",
+      "relation": "route_point",
+      "relation_detail": "level crossing passed before fire",
+      "confidence": 0.95,
+      "mentions": [
+        {
+          "surface": "km 193 +384",
+          "char_start": 4624,
+          "char_end": 4636,
+          "heading": "1. Established facts and circumstances in the process of investigation.",
+          "page": 3,
+          "evidence": "was coming from. During the movement along Dunavtsi - Sahrane interstation while was approaching the levelcrossing at km 193 +384 the engine driver reduced the train speed of to 12 km/h, because the automatic level-crossing signalling (A"
+        }
+      ]
+    },
+    {
+      "name": "km 193 +384",
+      "surfaces": [
+        "km 193 +384"
+      ],
+      "category": "kilometre post",
+      "relation": "route_point",
+      "relation_detail": "kilometre position of level crossing",
+      "confidence": 0.95,
+      "mentions": [
+        {
+          "surface": "km 193 +384",
+          "char_start": 4624,
+          "char_end": 4636,
+          "heading": "1. Established facts and circumstances in the process of investigation.",
+          "page": 3,
+          "evidence": "was coming from. During the movement along Dunavtsi - Sahrane interstation while was approaching the levelcrossing at km 193 +384 the engine driver reduced the train speed of to 12 km/h, because the automatic level-crossing signalling (A"
+        }
+      ]
+    },
+    {
+      "name": "Sahrane",
+      "surfaces": [
+        "Sahrane",
+        "Sahrane station"
+      ],
+      "category": "station",
+      "relation": "site",
+      "relation_detail": "station where train stopped and was extinguished",
+      "confidence": 1.0,
+      "mentions": [
+        {
+          "surface": "Sahrane",
+          "char_start": 4285,
+          "char_end": 4292,
+          "heading": "1. Established facts and circumstances in the process of investigation.",
+          "page": 3,
+          "evidence": "the interstation, the traffic manager on duty informed the train dispatcher and the traffic manager on duty at the next Sahrane station on the train condition. The train dispatcher ordered to the traffic manager on duty at Sahrane station to stop"
+        },
+        {
+          "surface": "Sahrane station",
+          "char_start": 4285,
+          "char_end": 4300,
+          "heading": "1. Established facts and circumstances in the process of investigation.",
+          "page": 3,
+          "evidence": "the interstation, the traffic manager on duty informed the train dispatcher and the traffic manager on duty at the next Sahrane station on the train condition. The train dispatcher ordered to the traffic manager on duty at Sahrane station to stop the trai"
+        },
+        {
+          "surface": "Sahrane",
+          "char_start": 4388,
+          "char_end": 4395,
+          "heading": "1. Established facts and circumstances in the process of investigation.",
+          "page": 3,
+          "evidence": "duty at the next Sahrane station on the train condition. The train dispatcher ordered to the traffic manager on duty at Sahrane station to stop the train in the station and to inspect the locomotive in order to find out where the smoke was coming"
+        },
+        {
+          "surface": "Sahrane station",
+          "char_start": 4388,
+          "char_end": 4403,
+          "heading": "1. Established facts and circumstances in the process of investigation.",
+          "page": 3,
+          "evidence": "duty at the next Sahrane station on the train condition. The train dispatcher ordered to the traffic manager on duty at Sahrane station to stop the train in the station and to inspect the locomotive in order to find out where the smoke was coming from. Du"
+        },
+        {
+          "surface": "Sahrane",
+          "char_start": 4558,
+          "char_end": 4565,
+          "heading": "1. Established facts and circumstances in the process of investigation.",
+          "page": 3,
+          "evidence": "nd to inspect the locomotive in order to find out where the smoke was coming from. During the movement along Dunavtsi - Sahrane interstation while was approaching the levelcrossing at km 193 +384 the engine driver reduced the train speed"
+        },
+        {
+          "surface": "Sahrane",
+          "char_start": 5693,
+          "char_end": 5700,
+          "heading": "1. Established facts and circumstances in the process of investigation.",
+          "page": 3,
+          "evidence": "favourable terrain for train access to the train of firefighting automobiles, and the nearby located entrance signal of Sahrane station, departed again as he speeded up to 50 km/h, and at 12:25 p.m. stopped at station. At the time of movement to t"
+        },
+        {
+          "surface": "Sahrane station",
+          "char_start": 5693,
+          "char_end": 5708,
+          "heading": "1. Established facts and circumstances in the process of investigation.",
+          "page": 3,
+          "evidence": "favourable terrain for train access to the train of firefighting automobiles, and the nearby located entrance signal of Sahrane station, departed again as he speeded up to 50 km/h, and at 12:25 p.m. stopped at station. At the time of movement to the stati"
+        },
+        {
+          "surface": "Sahrane",
+          "char_start": 5925,
+          "char_end": 5932,
+          "heading": "1. Established facts and circumstances in the process of investigation.",
+          "page": 3,
+          "evidence": "f movement to the station the engine driver informed the Head of the train for the situation. The train was accepted in Sahrane station on the Second main track. After the train stopping, the locomotive crew took action for uncoupling the locomoti"
+        },
+        {
+          "surface": "Sahrane station",
+          "char_start": 5925,
+          "char_end": 5940,
+          "heading": "1. Established facts and circumstances in the process of investigation.",
+          "page": 3,
+          "evidence": "f movement to the station the engine driver informed the Head of the train for the situation. The train was accepted in Sahrane station on the Second main track. After the train stopping, the locomotive crew took action for uncoupling the locomotive from"
+        },
+        {
+          "surface": "Sahrane",
+          "char_start": 7459,
+          "char_end": 7466,
+          "heading": "1. Established facts and circumstances in the process of investigation.",
+          "page": 3,
+          "evidence": "44 132 to service the train. After performing shunting with the train composition from the second to the third track in Sahrane station, the train continued its journey in the direction and departed at 15:26 p.m. with a delay of 178 minutes. The b"
+        },
+        {
+          "surface": "Sahrane station",
+          "char_start": 7459,
+          "char_end": 7474,
+          "heading": "1. Established facts and circumstances in the process of investigation.",
+          "page": 3,
+          "evidence": "44 132 to service the train. After performing shunting with the train composition from the second to the third track in Sahrane station, the train continued its journey in the direction and departed at 15:26 p.m. with a delay of 178 minutes. The burned lo"
+        },
+        {
+          "surface": "Sahrane",
+          "char_start": 7651,
+          "char_end": 7658,
+          "heading": "1. Established facts and circumstances in the process of investigation.",
+          "page": 3,
+          "evidence": "parted at 15:26 p.m. with a delay of 178 minutes. The burned locomotive No 44085.9 remained on the second main track in Sahrane station. On 17.06.2016, at 18:26 p.m. the locomotive departed to Plovdiv Locomotive Depot. As a result from the occurre"
+        },
+        {
+          "surface": "Sahrane station",
+          "char_start": 7651,
+          "char_end": 7666,
+          "heading": "1. Established facts and circumstances in the process of investigation.",
+          "page": 3,
+          "evidence": "parted at 15:26 p.m. with a delay of 178 minutes. The burned locomotive No 44085.9 remained on the second main track in Sahrane station. On 17.06.2016, at 18:26 p.m. the locomotive departed to Plovdiv Locomotive Depot. As a result from the occurred fire t"
+        },
+        {
+          "surface": "Sahrane",
+          "char_start": 7825,
+          "char_end": 7832,
+          "heading": "1. Established facts and circumstances in the process of investigation.",
+          "page": 3,
+          "evidence": "motive departed to Plovdiv Locomotive Depot. As a result from the occurred fire the traffic on the second main track in Sahrane station was suspended from 15:24 p.m. on 16/06/2016 to 18:26 p.m. on 17/06/2016. ## 2.3. Station employees: - 2.3.1. ,"
+        },
+        {
+          "surface": "Sahrane station",
+          "char_start": 7825,
+          "char_end": 7840,
+          "heading": "1. Established facts and circumstances in the process of investigation.",
+          "page": 3,
+          "evidence": "motive departed to Plovdiv Locomotive Depot. As a result from the occurred fire the traffic on the second main track in Sahrane station was suspended from 15:24 p.m. on 16/06/2016 to 18:26 p.m. on 17/06/2016. ## 2.3. Station employees: - 2.3.1. ,,Traffic"
+        },
+        {
+          "surface": "Sahrane",
+          "char_start": 7971,
+          "char_end": 7978,
+          "heading": "2.3. Station employees:",
+          "page": 4,
+          "evidence": "ded from 15:24 p.m. on 16/06/2016 to 18:26 p.m. on 17/06/2016. ## 2.3. Station employees: - 2.3.1. ,,Traffic manager' -Sahrane station - an employee of Train operation and station activity management division - branch Plodiv (TOSAM-Plovdiv)"
+        },
+        {
+          "surface": "Sahrane station",
+          "char_start": 7971,
+          "char_end": 7986,
+          "heading": "2.3. Station employees:",
+          "page": 4,
+          "evidence": "ded from 15:24 p.m. on 16/06/2016 to 18:26 p.m. on 17/06/2016. ## 2.3. Station employees: - 2.3.1. ,,Traffic manager' -Sahrane station - an employee of Train operation and station activity management division - branch Plodiv (TOSAM-Plovdiv), State"
+        },
+        {
+          "surface": "Sahrane",
+          "char_start": 8261,
+          "char_end": 8268,
+          "heading": "2.3. Station employees:",
+          "page": 4,
+          "evidence": "rastructure company' (SE NRIC)- with 28 years of work experience; - 2.3.2. ,,Switchman - level crossing guard' - Sahrane station - an employee of Train operation and station activity management division - branch Plodiv (TOSAM"
+        },
+        {
+          "surface": "Sahrane station",
+          "char_start": 8261,
+          "char_end": 8277,
+          "heading": "2.3. Station employees:",
+          "page": 4,
+          "evidence": "rastructure company' (SE NRIC)- with 28 years of work experience; - 2.3.2. ,,Switchman - level crossing guard' - Sahrane station - an employee of Train operation and station activity management division - branch Plodiv (TOSAM-Plovdiv)"
+        },
+        {
+          "surface": "Sahrane",
+          "char_start": 10880,
+          "char_end": 10887,
+          "heading": "6. Circumstances, preceding the accident in terms of track, signalling equipment, catenary, rolling stock etc.",
+          "page": 4,
+          "evidence": "d telecommunications interfaces: technically regular; - 6.7. Profile, geometry and track layout: - the train stopped in Sahrane station on the Second main track in straight-line section without inclination; - 6.8. Rolling stock: The electrical loc"
+        },
+        {
+          "surface": "Sahrane station",
+          "char_start": 10880,
+          "char_end": 10895,
+          "heading": "6. Circumstances, preceding the accident in terms of track, signalling equipment, catenary, rolling stock etc.",
+          "page": 4,
+          "evidence": "d telecommunications interfaces: technically regular; - 6.7. Profile, geometry and track layout: - the train stopped in Sahrane station on the Second main track in straight-line section without inclination; - 6.8. Rolling stock: The electrical locomotive"
+        },
+        {
+          "surface": "Sahrane",
+          "char_start": 14462,
+          "char_end": 14469,
+          "heading": "9.1. Status before the accident.",
+          "page": 6,
+          "evidence": "accident. Railway infrastructure before, during, and after the accident was regular. - 9.1.1. Switches The switches in Sahrane station were regular - don't have relation to the accident. - 9.1.2. Signalling Route relay interlocking (RRI) in Sahra"
+        },
+        {
+          "surface": "Sahrane station",
+          "char_start": 14462,
+          "char_end": 14477,
+          "heading": "9.1. Status before the accident.",
+          "page": 6,
+          "evidence": "accident. Railway infrastructure before, during, and after the accident was regular. - 9.1.1. Switches The switches in Sahrane station were regular - don't have relation to the accident. - 9.1.2. Signalling Route relay interlocking (RRI) in Sahrane stati"
+        },
+        {
+          "surface": "Sahrane",
+          "char_start": 14584,
+          "char_end": 14591,
+          "heading": "9.1. Status before the accident.",
+          "page": 6,
+          "evidence": "hrane station were regular - don't have relation to the accident. - 9.1.2. Signalling Route relay interlocking (RRI) in Sahrane station - regular. - 9.1.3 Catenary - regular; - 9.1.4. Rolling stock Before the accident, electrical locomotive No 440"
+        },
+        {
+          "surface": "Sahrane station",
+          "char_start": 14584,
+          "char_end": 14599,
+          "heading": "9.1. Status before the accident.",
+          "page": 6,
+          "evidence": "hrane station were regular - don't have relation to the accident. - 9.1.2. Signalling Route relay interlocking (RRI) in Sahrane station - regular. - 9.1.3 Catenary - regular; - 9.1.4. Rolling stock Before the accident, electrical locomotive No 44085.9 of"
+        },
+        {
+          "surface": "Sahrane",
+          "char_start": 16455,
+          "char_end": 16462,
+          "heading": "9.2. Status after the accident.",
+          "page": 6,
+          "evidence": "e train circulation: As a result from the occurred accident the train movement on the 2 -nd main track in Sahrane station was interrupted from 15:24 p.m. on 16.06.2016 to 18:26 p.m. on 17.06.2016. - 9.2.6.1. Caused train delay: ## D"
+        },
+        {
+          "surface": "Sahrane station",
+          "char_start": 16455,
+          "char_end": 16470,
+          "heading": "9.2. Status after the accident.",
+          "page": 6,
+          "evidence": "e train circulation: As a result from the occurred accident the train movement on the 2 -nd main track in Sahrane station was interrupted from 15:24 p.m. on 16.06.2016 to 18:26 p.m. on 17.06.2016. - 9.2.6.1. Caused train delay: ## Delayed t"
+        }
+      ]
+    },
+    {
+      "name": "Second main track",
+      "surfaces": [
+        "Second main track",
+        "second main track",
+        "2 -nd main track"
+      ],
+      "category": "track",
+      "relation": "site",
+      "relation_detail": "track where burning train stopped",
+      "confidence": 1.0,
+      "mentions": [
+        {
+          "surface": "Second main track",
+          "char_start": 5948,
+          "char_end": 5965,
+          "heading": "1. Established facts and circumstances in the process of investigation.",
+          "page": 3,
+          "evidence": "on the engine driver informed the Head of the train for the situation. The train was accepted in Sahrane station on the Second main track. After the train stopping, the locomotive crew took action for uncoupling the locomotive from the coaches and for movin"
+        },
+        {
+          "surface": "second main track",
+          "char_start": 7630,
+          "char_end": 7647,
+          "heading": "1. Established facts and circumstances in the process of investigation.",
+          "page": 3,
+          "evidence": "the direction and departed at 15:26 p.m. with a delay of 178 minutes. The burned locomotive No 44085.9 remained on the second main track in Sahrane station. On 17.06.2016, at 18:26 p.m. the locomotive departed to Plovdiv Locomotive Depot. As a result from"
+        },
+        {
+          "surface": "second main track",
+          "char_start": 7804,
+          "char_end": 7821,
+          "heading": "1. Established facts and circumstances in the process of investigation.",
+          "page": 3,
+          "evidence": "t 18:26 p.m. the locomotive departed to Plovdiv Locomotive Depot. As a result from the occurred fire the traffic on the second main track in Sahrane station was suspended from 15:24 p.m. on 16/06/2016 to 18:26 p.m. on 17/06/2016. ## 2.3. Station employees:"
+        },
+        {
+          "surface": "Second main track",
+          "char_start": 10903,
+          "char_end": 10920,
+          "heading": "6. Circumstances, preceding the accident in terms of track, signalling equipment, catenary, rolling stock etc.",
+          "page": 4,
+          "evidence": "terfaces: technically regular; - 6.7. Profile, geometry and track layout: - the train stopped in Sahrane station on the Second main track in straight-line section without inclination; - 6.8. Rolling stock: The electrical locomotive No 44085.9, which service"
+        },
+        {
+          "surface": "2 -nd main track",
+          "char_start": 16433,
+          "char_end": 16450,
+          "heading": "9.2. Status after the accident.",
+          "page": 6,
+          "evidence": ".6. Interruption of the train circulation: As a result from the occurred accident the train movement on the 2 -nd main track in Sahrane station was interrupted from 15:24 p.m. on 16.06.2016 to 18:26 p.m. on 17.06.2016. - 9.2.6.1. Caused train"
+        }
+      ]
+    },
+    {
+      "name": "third track",
+      "surfaces": [
+        "third track"
+      ],
+      "category": "track",
+      "relation": "site",
+      "relation_detail": "track where coaches were shunted",
+      "confidence": 0.9,
+      "mentions": [
+        {
+          "surface": "third track",
+          "char_start": 7444,
+          "char_end": 7455,
+          "heading": "1. Established facts and circumstances in the process of investigation.",
+          "page": 3,
+          "evidence": "locomotive No 44 132 to service the train. After performing shunting with the train composition from the second to the third track in Sahrane station, the train continued its journey in the direction and departed at 15:26 p.m. with a delay of 178 min"
+        }
+      ]
+    }
+  ]
+}

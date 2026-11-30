@@ -1,0 +1,998 @@
+{
+  "doc_id": "HU-10548",
+  "model_version": "gemini-3.7-flash",
+  "entities": [
+    {
+      "name": "Kaposmérő",
+      "surfaces": [
+        "Kaposmérő",
+        "Kaposmérő állomás",
+        "Kaposmérő állomáson",
+        "Kaposmérőn",
+        "Kaposmérőre",
+        "Kaposmérőt"
+      ],
+      "category": "station",
+      "relation": "site",
+      "relation_detail": "station of occurrence",
+      "confidence": 1.0,
+      "mentions": [
+        {
+          "surface": "Kaposmérő",
+          "char_start": 1135,
+          "char_end": 1144,
+          "heading": "1. ÖSSZEFOGLALÁS",
+          "page": 5,
+          "evidence": "i kimutatás (vonatösszeállítási adatokat tartalmazó dokumentum) ## 1. ÖSSZEFOGLALÁS 2024. május 8-án 23 óra 03 perckor Kaposmérő állomáson a menetrend szerint áthaladó 8251 sz. vonatot előzetes értesítés nélkül a 45991-2 sz. tehervonattal"
+        },
+        {
+          "surface": "Kaposmérő állomáson",
+          "char_start": 1135,
+          "char_end": 1154,
+          "heading": "1. ÖSSZEFOGLALÁS",
+          "page": 5,
+          "evidence": "i kimutatás (vonatösszeállítási adatokat tartalmazó dokumentum) ## 1. ÖSSZEFOGLALÁS 2024. május 8-án 23 óra 03 perckor Kaposmérő állomáson a menetrend szerint áthaladó 8251 sz. vonatot előzetes értesítés nélkül a 45991-2 sz. tehervonattal elfoglalt"
+        },
+        {
+          "surface": "Kaposmérő",
+          "char_start": 2571,
+          "char_end": 2580,
+          "heading": "3.1 Az esemény leírása",
+          "page": 8,
+          "evidence": "sével kapcsolatos szabályok, eljárások felülvizsgálatára. ## 3.1 Az esemény leírása 2024. május 8-án 23 óra 03 perckor Kaposmérő állomáson a menetrend szerint áthaladó 8251 sz. vonatot előzetes értesítés nélkül a 45991-2 sz. tehervonattal"
+        },
+        {
+          "surface": "Kaposmérő állomáson",
+          "char_start": 2571,
+          "char_end": 2590,
+          "heading": "3.1 Az esemény leírása",
+          "page": 8,
+          "evidence": "sével kapcsolatos szabályok, eljárások felülvizsgálatára. ## 3.1 Az esemény leírása 2024. május 8-án 23 óra 03 perckor Kaposmérő állomáson a menetrend szerint áthaladó 8251 sz. vonatot előzetes értesítés nélkül a 45991-2 sz. tehervonattal elfoglalt"
+        },
+        {
+          "surface": "Kaposmérő",
+          "char_start": 2973,
+          "char_end": 2982,
+          "heading": "3.1.2 Az esemény időpontja és helye",
+          "page": 8,
+          "evidence": "ény időpontja és helye Az esemény időpontja: 2024. május 8. 23:03 Helye: országos vasúti pályahálózat 41 sz. vasútvonal Kaposmérő állomás (III. vágány) 1. ábra: az esemény helye (térkép: ArcGIS WorldTopoMap) ## 3.1.3 Az esemény helyszíne Az esemén"
+        },
+        {
+          "surface": "Kaposmérő állomás",
+          "char_start": 2973,
+          "char_end": 2990,
+          "heading": "3.1.2 Az esemény időpontja és helye",
+          "page": 8,
+          "evidence": "ény időpontja és helye Az esemény időpontja: 2024. május 8. 23:03 Helye: országos vasúti pályahálózat 41 sz. vasútvonal Kaposmérő állomás (III. vágány) 1. ábra: az esemény helye (térkép: ArcGIS WorldTopoMap) ## 3.1.3 Az esemény helyszíne Az esemény a Do"
+        },
+        {
+          "surface": "Kaposmérő",
+          "char_start": 3187,
+          "char_end": 3196,
+          "heading": "3.1.3 Az esemény helyszíne",
+          "page": 8,
+          "evidence": "1.3 Az esemény helyszíne Az esemény a Dombóvár - Kaposvár - Gyékényes egyvágányos, villamosított vasútvonalon, Kaposmérő állomáson történt. Az állomás a névadó település szélén helyezkedik el, 4 vonatfogadó fővágánnyal és egy rakodóvágánnya"
+        },
+        {
+          "surface": "Kaposmérő állomáson",
+          "char_start": 3187,
+          "char_end": 3206,
+          "heading": "3.1.3 Az esemény helyszíne",
+          "page": 8,
+          "evidence": "1.3 Az esemény helyszíne Az esemény a Dombóvár - Kaposvár - Gyékényes egyvágányos, villamosított vasútvonalon, Kaposmérő állomáson történt. Az állomás a névadó település szélén helyezkedik el, 4 vonatfogadó fővágánnyal és egy rakodóvágánnyal rendelke"
+        },
+        {
+          "surface": "Kaposmérő",
+          "char_start": 4588,
+          "char_end": 4597,
+          "heading": "3.1.8 Az infrastruktúra",
+          "page": 10,
+          "evidence": "onnyal továbbított 45991-2 sz. tehervonat: kocsiszám: 28 db hossz: 452 m elegytömeg: 2279 t ## 3.1.8 Az infrastruktúra Kaposmérő állomás Siemens-Halske típusú, mechanikus, többközpontos biztosítóberendezéssel rendelkezik, amely a menettervi fü"
+        },
+        {
+          "surface": "Kaposmérő állomás",
+          "char_start": 4588,
+          "char_end": 4605,
+          "heading": "3.1.8 Az infrastruktúra",
+          "page": 10,
+          "evidence": "onnyal továbbított 45991-2 sz. tehervonat: kocsiszám: 28 db hossz: 452 m elegytömeg: 2279 t ## 3.1.8 Az infrastruktúra Kaposmérő állomás Siemens-Halske típusú, mechanikus, többközpontos biztosítóberendezéssel rendelkezik, amely a menettervi függőségek"
+        },
+        {
+          "surface": "Kaposmérőt",
+          "char_start": 6027,
+          "char_end": 6037,
+          "heading": "3.2.1 Az esemény előtti történések",
+          "page": 11,
+          "evidence": "állomások között - az eset idején is fennálló - vágányzár kezdődött a vonalszakasz teljes kizárásával. Emiatt a Kaposmérőt érintő tehervonati forgalom megnövekedett. Kaposmérő állomás IV. vágányára érkezett 28 db üres gabonaszállító kocs"
+        },
+        {
+          "surface": "Kaposmérő",
+          "char_start": 6081,
+          "char_end": 6090,
+          "heading": "3.2.1 Az esemény előtti történések",
+          "page": 11,
+          "evidence": "yzár kezdődött a vonalszakasz teljes kizárásával. Emiatt a Kaposmérőt érintő tehervonati forgalom megnövekedett. Kaposmérő állomás IV. vágányára érkezett 28 db üres gabonaszállító kocsi, tárolásra. ## Az eset napján (2024.05.08.) 19:53,"
+        },
+        {
+          "surface": "Kaposmérő állomás",
+          "char_start": 6081,
+          "char_end": 6098,
+          "heading": "3.2.1 Az esemény előtti történések",
+          "page": 11,
+          "evidence": "yzár kezdődött a vonalszakasz teljes kizárásával. Emiatt a Kaposmérőt érintő tehervonati forgalom megnövekedett. Kaposmérő állomás IV. vágányára érkezett 28 db üres gabonaszállító kocsi, tárolásra. ## Az eset napján (2024.05.08.) 19:53, 1 = A 4"
+        },
+        {
+          "surface": "Kaposmérő",
+          "char_start": 6246,
+          "char_end": 6255,
+          "heading": "Az eset napján (2024.05.08.)",
+          "page": 11,
+          "evidence": "db üres gabonaszállító kocsi, tárolásra. ## Az eset napján (2024.05.08.) 19:53, 1 = A 47991-2 számú vonat áthaladt Kaposmérő állomáson.. 20:18, 1 = A 45991-2 számú vonat áthaladt Kaposmérő állomáson (előző napi, 2024.05.07-i vonatszám). 3. 20:5"
+        },
+        {
+          "surface": "Kaposmérő állomáson",
+          "char_start": 6246,
+          "char_end": 6265,
+          "heading": "Az eset napján (2024.05.08.)",
+          "page": 11,
+          "evidence": "db üres gabonaszállító kocsi, tárolásra. ## Az eset napján (2024.05.08.) 19:53, 1 = A 47991-2 számú vonat áthaladt Kaposmérő állomáson.. 20:18, 1 = A 45991-2 számú vonat áthaladt Kaposmérő állomáson (előző napi, 2024.05.07-i vonatszám). 3. 20:54, 1 = A 4"
+        },
+        {
+          "surface": "Kaposmérő",
+          "char_start": 6310,
+          "char_end": 6319,
+          "heading": "Az eset napján (2024.05.08.)",
+          "page": 11,
+          "evidence": "(2024.05.08.) 19:53, 1 = A 47991-2 számú vonat áthaladt Kaposmérő állomáson.. 20:18, 1 = A 45991-2 számú vonat áthaladt Kaposmérő állomáson (előző napi, 2024.05.07-i vonatszám). 3. 20:54, 1 = A 48911-2 számú vonat kb. 20 perc tartózkodás után tovább"
+        },
+        {
+          "surface": "Kaposmérő állomáson",
+          "char_start": 6310,
+          "char_end": 6329,
+          "heading": "Az eset napján (2024.05.08.)",
+          "page": 11,
+          "evidence": "(2024.05.08.) 19:53, 1 = A 47991-2 számú vonat áthaladt Kaposmérő állomáson.. 20:18, 1 = A 45991-2 számú vonat áthaladt Kaposmérő állomáson (előző napi, 2024.05.07-i vonatszám). 3. 20:54, 1 = A 48911-2 számú vonat kb. 20 perc tartózkodás után továbbindult Kap"
+        },
+        {
+          "surface": "Kaposmérő",
+          "char_start": 6446,
+          "char_end": 6455,
+          "heading": "Az eset napján (2024.05.08.)",
+          "page": 11,
+          "evidence": "son (előző napi, 2024.05.07-i vonatszám). 3. 20:54, 1 = A 48911-2 számú vonat kb. 20 perc tartózkodás után továbbindult Kaposmérő állomásról.. 21:31, 1 = A 45991-2 (2024.05.08-i vonatszám) engedélykérést követően elindult Kaposvárról Kaposmérő felé."
+        },
+        {
+          "surface": "Kaposmérő",
+          "char_start": 6560,
+          "char_end": 6569,
+          "heading": "Az eset napján (2024.05.08.)",
+          "page": 11,
+          "evidence": "ndult Kaposmérő állomásról.. 21:31, 1 = A 45991-2 (2024.05.08-i vonatszám) engedélykérést követően elindult Kaposvárról Kaposmérő felé. 4 21:36 21:43 3 Kapella, atlasz 4 1023313187994 hangrögzítő Kaposváron 5 1023313188007 hangrögzítő Kiskorpád á"
+        },
+        {
+          "surface": "Kaposmérő",
+          "char_start": 6907,
+          "char_end": 6916,
+          "heading": "Az eset napján (2024.05.08.)",
+          "page": 11,
+          "evidence": "21:42-kor, meghallgatás 8 mv meghallg. 9 mindkét mozdonyvezető elmondása helyben, Vb tapasztalata a helyszíni szemlén Kaposmérő állomás forgalmi szolgálattevője megpróbált engedélyt kérni Kiskorpád állomástól egy következő vonat részére, azo"
+        },
+        {
+          "surface": "Kaposmérő állomás",
+          "char_start": 6907,
+          "char_end": 6924,
+          "heading": "Az eset napján (2024.05.08.)",
+          "page": 11,
+          "evidence": "21:42-kor, meghallgatás 8 mv meghallg. 9 mindkét mozdonyvezető elmondása helyben, Vb tapasztalata a helyszíni szemlén Kaposmérő állomás forgalmi szolgálattevője megpróbált engedélyt kérni Kiskorpád állomástól egy következő vonat részére, azonban a"
+        },
+        {
+          "surface": "Kaposmérő",
+          "char_start": 7148,
+          "char_end": 7157,
+          "heading": "Az eset napján (2024.05.08.)",
+          "page": 11,
+          "evidence": "re, azonban a vonal telítettsége miatt Kiskorpád állomáson csak egy szabad vágány volt, ezért nem fogadta a vonatot. Kaposmérő közölte, hogy akkor megállítja azt, és kérte, hogy Kiskorpád jelentkezzen, ha majd a vonatot fogadni tudja. Erre Kiskor"
+        },
+        {
+          "surface": "Kaposmérő",
+          "char_start": 7370,
+          "char_end": 7379,
+          "heading": "Az eset napján (2024.05.08.)",
+          "page": 11,
+          "evidence": "fogadni tudja. Erre Kiskorpád ígéretet tett. 5 A beszélgetésben nem hangzik el vonatszám, nem derül ki, hogy Kaposmérő melyik vonat részére kérne engedélyt. A forgalmi helyzet alapján azonban a Vb bizonyos abban, hogy a 45991-2 sz. teherv"
+        },
+        {
+          "surface": "Kaposmérőn",
+          "char_start": 7523,
+          "char_end": 7533,
+          "heading": "Az eset napján (2024.05.08.)",
+          "page": 11,
+          "evidence": "rne engedélyt. A forgalmi helyzet alapján azonban a Vb bizonyos abban, hogy a 45991-2 sz. tehervonatról van szó. Ezután Kaposmérőn a forgalmi szolgálattevő elrendelte a váltókezelőknek a 45991-2 sz. tehervonat bejárati vágányútjának beállítását a III"
+        },
+        {
+          "surface": "Kaposmérőt",
+          "char_start": 8579,
+          "char_end": 8589,
+          "heading": "Az eset napján (2024.05.08.)",
+          "page": 12,
+          "evidence": "özt megindultak, így Kiskorpád állomáson egy vágány felszabadult, a forgalmi szolgálattevő azonban nem értesítette Kaposmérőt arról, hogy ő is továbbküldhetné a nála feltartóztatott tehervonatot. ## 3.2.2 Az esemény lefolyása 22:45, 1 = . 22:4"
+        },
+        {
+          "surface": "Kaposmérő",
+          "char_start": 8716,
+          "char_end": 8725,
+          "heading": "3.2.2 Az esemény lefolyása",
+          "page": 12,
+          "evidence": "hogy ő is továbbküldhetné a nála feltartóztatott tehervonatot. ## 3.2.2 Az esemény lefolyása 22:45, 1 = . 22:45, 2 = Kaposmérő engedélyt adott Kaposvárnak a menetrend szerint közlekedő 8208 sz. személyvonat részére.. 22:53, 1 = Kaposmérő engedély"
+        },
+        {
+          "surface": "Kaposmérő",
+          "char_start": 8827,
+          "char_end": 8836,
+          "heading": "3.2.2 Az esemény lefolyása",
+          "page": 12,
+          "evidence": ":45, 2 = Kaposmérő engedélyt adott Kaposvárnak a menetrend szerint közlekedő 8208 sz. személyvonat részére.. 22:53, 1 = Kaposmérő engedélyt adott Kiskorpád állomásnak a 8251 sz. vonat részére, melynek indulását 22:58-ra becsülte Kiskorpád. 11. 22:53"
+        },
+        {
+          "surface": "Kaposmérőre",
+          "char_start": 9059,
+          "char_end": 9070,
+          "heading": "3.2.2 Az esemény lefolyása",
+          "page": 12,
+          "evidence": "korpád. 11. 22:53, 2 = . , 1 = Mindezek folytán a két vonat keresztezésének helye a menetrend szerinti Kaposvár helyett Kaposmérőre módosult.. , 2 = Mindezek folytán a két vonat keresztezésének helye a menetrend szerinti Kaposvár helyett Kaposmérőre m"
+        },
+        {
+          "surface": "Kaposmérőre",
+          "char_start": 9177,
+          "char_end": 9188,
+          "heading": "3.2.2 Az esemény lefolyása",
+          "page": 12,
+          "evidence": "t Kaposmérőre módosult.. , 2 = Mindezek folytán a két vonat keresztezésének helye a menetrend szerinti Kaposvár helyett Kaposmérőre módosult.. 22:56, 1 = . 22:56, 2 = A 8208 sz. vonat menetrend szerint elindult Kaposvárról. Kaposvár indulási időközl"
+        },
+        {
+          "surface": "Kaposmérő",
+          "char_start": 9318,
+          "char_end": 9327,
+          "heading": "3.2.2 Az esemény lefolyása",
+          "page": 12,
+          "evidence": ". 22:56, 1 = . 22:56, 2 = A 8208 sz. vonat menetrend szerint elindult Kaposvárról. Kaposvár indulási időközlést adott Kaposmérő részére, majd ugyanezen beszélgetésben engedélyt is adott a késett 8251 sz. vonat indítására. 12. 22:57, 1 = A 8251 sz."
+        },
+        {
+          "surface": "Kaposmérő",
+          "char_start": 10779,
+          "char_end": 10788,
+          "heading": "3.2.2 Az esemény lefolyása",
+          "page": 13,
+          "evidence": "dték a 8251 sz. vonat bejárati vágányútjának beállítását.. , 2 = kb. 23:01:30 14, 1 = A 8251 mozdonyvezetője észlelte Kaposmérő 'Megállj!' jelzést adó bejárati jelzőjének előjelzőjét, ezért kifuttatott, majd üzemi fékezést kezdeményezett.. 23:01:5"
+        },
+        {
+          "surface": "Kaposmérő",
+          "char_start": 13572,
+          "char_end": 13581,
+          "heading": "3.2.3 Az eseményt követő történések",
+          "page": 14,
+          "evidence": "g. 24 Ezt a területi főüzemirányító továbbította Kaposmérőnek. 19 13188284 hangrögzítő 20 22290883 hangrögzítő Kaposmérő IP 21 22290885 hangrögzítő Kaposmérő IP 22 Kaposmérő IP hangrögzitő 22290886, 22290891 23 hangrögzítő+3869-0002 kép"
+        },
+        {
+          "surface": "Kaposmérő",
+          "char_start": 13610,
+          "char_end": 13619,
+          "heading": "3.2.3 Az eseményt követő történések",
+          "page": 14,
+          "evidence": "tó továbbította Kaposmérőnek. 19 13188284 hangrögzítő 20 22290883 hangrögzítő Kaposmérő IP 21 22290885 hangrögzítő Kaposmérő IP 22 Kaposmérő IP hangrögzitő 22290886, 22290891 23 hangrögzítő+3869-0002 kép számláló állás - naplóban nincs nyoma"
+        },
+        {
+          "surface": "Kaposmérő",
+          "char_start": 13627,
+          "char_end": 13636,
+          "heading": "3.2.3 Az eseményt követő történések",
+          "page": 14,
+          "evidence": "Kaposmérőnek. 19 13188284 hangrögzítő 20 22290883 hangrögzítő Kaposmérő IP 21 22290885 hangrögzítő Kaposmérő IP 22 Kaposmérő IP hangrögzitő 22290886, 22290891 23 hangrögzítő+3869-0002 kép számláló állás - naplóban nincs nyoma 24 0994222290885"
+        },
+        {
+          "surface": "Kaposmérő",
+          "char_start": 13769,
+          "char_end": 13778,
+          "heading": "3.2.3 Az eseményt követő történések",
+          "page": 15,
+          "evidence": "tő 22290886, 22290891 23 hangrögzítő+3869-0002 kép számláló állás - naplóban nincs nyoma 24 0994222290885 hangrögzítő Kaposmérő jelezte, hogy ez esetben a 8208 sz. vonatot lezáratlan vágányúton fogja bejáratni. 25 23:19, 1 = Az eseményt bejelente"
+        },
+        {
+          "surface": "Kaposmérőre",
+          "char_start": 14062,
+          "char_end": 14073,
+          "heading": "3.2.3 Az eseményt követő történések",
+          "page": 15,
+          "evidence": "lentették a KBSZ-nek. kb. 23:20-30, 1 = . kb. 23:20-30, 2 = Döntés született arról, hogy a 8208 sz. vonat nem járhat be Kaposmérőre, helyette a vezérlőkocsiból vezetve visszaközlekedik Kaposvárra. 26. 01:00, 1 = . 01:00, 2 = A vezérlőkocsi üzemképtele"
+        },
+        {
+          "surface": "Kaposmérő",
+          "char_start": 14952,
+          "char_end": 14961,
+          "heading": "3.2.3 Az eseményt követő történések",
+          "page": 15,
+          "evidence": "51 sz. vonat átállást követően a mozdony napivizsgájának lejárta miatt előfogattal vontatva, 276 perc késéssel elindult Kaposmérő állomásról.. 03:20, 2 = A 8251 sz. vonat átállást követően a mozdony napivizsgájának lejárta miatt előfogattal vontatv"
+        },
+        {
+          "surface": "Kaposmérő",
+          "char_start": 15111,
+          "char_end": 15120,
+          "heading": "3.2.3 Az eseményt követő történések",
+          "page": 15,
+          "evidence": "1 sz. vonat átállást követően a mozdony napivizsgájának lejárta miatt előfogattal vontatva, 276 perc késéssel elindult Kaposmérő állomásról.. 04:54, 1 = A Vb a helyszíni szemlét befejezte.. 04:54, 2 = A Vb a helyszíni szemlét befejezte. ## 4.1.3 A"
+        },
+        {
+          "surface": "Kaposmérő",
+          "char_start": 16272,
+          "char_end": 16281,
+          "heading": "4.2.1 A biztosítóberendezés",
+          "page": 17,
+          "evidence": "ztésre, a magyar vasúthálózat sok pontján alkalmazzák, több helyen fejlesztéseken is átesett (például fényjelzők). Kaposmérő állomáson komolyabb módosítás és kiegészítés nélkül üzemel. A berendezés szolgáltatásai az alábbiak: -  a vált"
+        },
+        {
+          "surface": "Kaposmérő állomáson",
+          "char_start": 16272,
+          "char_end": 16291,
+          "heading": "4.2.1 A biztosítóberendezés",
+          "page": 17,
+          "evidence": "ztésre, a magyar vasúthálózat sok pontján alkalmazzák, több helyen fejlesztéseken is átesett (például fényjelzők). Kaposmérő állomáson komolyabb módosítás és kiegészítés nélkül üzemel. A berendezés szolgáltatásai az alábbiak: -  a váltók és jelz"
+        },
+        {
+          "surface": "Kaposmérő",
+          "char_start": 24253,
+          "char_end": 24262,
+          "heading": "4.5.2 2019. június 28. Budapest-Déli pályaudvar (2019-0697-5)",
+          "page": 26,
+          "evidence": "elő alacsony sebesség miatt a másik szerelvénytől biztonságos távolságra meg tudott állni. Budapest-Déli pályaudvaron Kaposmérő állomáshoz hasonlóan többközpontos biztosítóberendezés üzemel, mely a legtöbb vágány foglaltságát nem ellenő"
+        }
+      ]
+    },
+    {
+      "name": "III. vágány",
+      "surfaces": [
+        "III. vágány",
+        "III. vágányra",
+        "III. vágányon",
+        "III. vágányról"
+      ],
+      "category": "track",
+      "relation": "site",
+      "relation_detail": "track of occurrence",
+      "confidence": 1.0,
+      "mentions": [
+        {
+          "surface": "III. vágányra",
+          "char_start": 1275,
+          "char_end": 1288,
+          "heading": "1. ÖSSZEFOGLALÁS",
+          "page": 5,
+          "evidence": "a menetrend szerint áthaladó 8251 sz. vonatot előzetes értesítés nélkül a 45991-2 sz. tehervonattal elfoglalt III. vágányra fogadták, a személyszállító vonat mozdonyvezetője a vonatát a tehervonat előtt kb. 100 méterrel állította meg. A 8251 s"
+        },
+        {
+          "surface": "III. vágányon",
+          "char_start": 1445,
+          "char_end": 1458,
+          "heading": "1. ÖSSZEFOGLALÁS",
+          "page": 5,
+          "evidence": "zdonyvezetője a vonatát a tehervonat előtt kb. 100 méterrel állította meg. A 8251 sz. vonat menetrend szerint áthalad a III. vágányon, ezúttal azonban meg kellett állítani vonatkeresztezés céljából, továbbá a III. vágány egy forgalmi okból, akkor már kb"
+        },
+        {
+          "surface": "III. vágány",
+          "char_start": 1534,
+          "char_end": 1545,
+          "heading": "1. ÖSSZEFOGLALÁS",
+          "page": 5,
+          "evidence": "at menetrend szerint áthalad a III. vágányon, ezúttal azonban meg kellett állítani vonatkeresztezés céljából, továbbá a III. vágány egy forgalmi okból, akkor már kb. 1 órája várakozó tehervonattal volt elfoglalva. A forgalmi szolgálattevő tévedésbő"
+        },
+        {
+          "surface": "III. vágányra",
+          "char_start": 1723,
+          "char_end": 1736,
+          "heading": "1. ÖSSZEFOGLALÁS",
+          "page": 5,
+          "evidence": "onattal volt elfoglalva. A forgalmi szolgálattevő tévedésből azonban a szabad II. vágány helyett a megszokott III. vágányra állíttatta be a vonat vágányútját. Az állomáson működő biztosítóberendezés nem ellenőrzi a vágányok foglaltságát, ezért"
+        },
+        {
+          "surface": "III. vágány",
+          "char_start": 2187,
+          "char_end": 2198,
+          "heading": "1. ÖSSZEFOGLALÁS",
+          "page": 5,
+          "evidence": "ismerte fel. Az állomáson rendszeresített emlékezettámogató eszközöket, biztosítóberendezésbe helyezhető akadályokat a III. vágány vonatkozásában nem használták. Az ütközés elkerülését az tette lehetővé, hogy a vonat a bejárati váltókörzetben lévő se"
+        },
+        {
+          "surface": "III. vágányra",
+          "char_start": 2711,
+          "char_end": 2724,
+          "heading": "3.1 Az esemény leírása",
+          "page": 8,
+          "evidence": "a menetrend szerint áthaladó 8251 sz. vonatot előzetes értesítés nélkül a 45991-2 sz. tehervonattal elfoglalt III. vágányra fogadták, a személyszállító vonat mozdonyvezetője a vonatát a tehervonat előtt kb. 100 méterrel állította meg. ## 3.1."
+        },
+        {
+          "surface": "III. vágány",
+          "char_start": 2992,
+          "char_end": 3003,
+          "heading": "3.1.2 Az esemény időpontja és helye",
+          "page": 8,
+          "evidence": "lye Az esemény időpontja: 2024. május 8. 23:03 Helye: országos vasúti pályahálózat 41 sz. vasútvonal Kaposmérő állomás (III. vágány) 1. ábra: az esemény helye (térkép: ArcGIS WorldTopoMap) ## 3.1.3 Az esemény helyszíne Az esemény a Dombóvár - Ka"
+        },
+        {
+          "surface": "III. vágány",
+          "char_start": 3352,
+          "char_end": 3363,
+          "heading": "3.1.3 Az esemény helyszíne",
+          "page": 8,
+          "evidence": "adó település szélén helyezkedik el, 4 vonatfogadó fővágánnyal és egy rakodóvágánnyal rendelkezik, az átmenő fővágány a III. vágány. Szomszédos állomásai kezdőpont felé Kaposvár, végpont felé Kiskorpád, mindkét állomásközben egy-egy megállóhely találh"
+        },
+        {
+          "surface": "III. vágány",
+          "char_start": 5475,
+          "char_end": 5486,
+          "heading": "3.1.8 Az infrastruktúra",
+          "page": 10,
+          "evidence": "zők, melyekre a bejárati jelzővel egyesített háromfogalmú alak előjelzők adnak előjelzést. Az átmenő fővágány a III. vágány, azonban utasperon csak az I. és a II. vágány között található, így a menetrend szerint megálló személyvonatokat ide ke"
+        },
+        {
+          "surface": "III. vágányra",
+          "char_start": 7650,
+          "char_end": 7663,
+          "heading": "Az eset napján (2024.05.08.)",
+          "page": 11,
+          "evidence": "rőn a forgalmi szolgálattevő elrendelte a váltókezelőknek a 45991-2 sz. tehervonat bejárati vágányútjának beállítását a III. vágányra, amit először az I-es, majd a II-es váltókezelő is visszaismételt. A 45991-2 tehervonat megérkezett az állomás II"
+        },
+        {
+          "surface": "III. vágányra",
+          "char_start": 9754,
+          "char_end": 9767,
+          "heading": "3.2.2 Az esemény lefolyása",
+          "page": 12,
+          "evidence": "= . 22:59 13, 1 = A forgalmi szolgálattevő egy, három résztvevős beszélgetésben elrendelte a 8251 sz. vonat bejáratát a III. vágányra, majd a 8208 be-, és kijáratát a II. vágányra/ról, végül a 8251 kijáratát a III. vágányról. Az I-es váltókezelő a ren"
+        },
+        {
+          "surface": "III. vágányról",
+          "char_start": 9844,
+          "char_end": 9858,
+          "heading": "3.2.2 Az esemény lefolyása",
+          "page": 12,
+          "evidence": "a 8251 sz. vonat bejáratát a III. vágányra, majd a 8208 be-, és kijáratát a II. vágányra/ról, végül a 8251 kijáratát a III. vágányról. Az I-es váltókezelő a rendelkezést visszaismételte.. 22:59 13, 2 = A forgalmi szolgálattevő egy, három résztvevős be"
+        },
+        {
+          "surface": "III. vágányra",
+          "char_start": 10031,
+          "char_end": 10044,
+          "heading": "3.2.2 Az esemény lefolyása",
+          "page": 12,
+          "evidence": "e.. 22:59 13, 2 = A forgalmi szolgálattevő egy, három résztvevős beszélgetésben elrendelte a 8251 sz. vonat bejáratát a III. vágányra, majd a 8208 be-, és kijáratát a II. vágányra/ról, végül a 8251 kijáratát a III. vágányról. Az I-es váltókezelő a rende"
+        },
+        {
+          "surface": "III. vágányról",
+          "char_start": 10121,
+          "char_end": 10135,
+          "heading": "3.2.2 Az esemény lefolyása",
+          "page": 12,
+          "evidence": "a 8251 sz. vonat bejáratát a III. vágányra, majd a 8208 be-, és kijáratát a II. vágányra/ról, végül a 8251 kijáratát a III. vágányról. Az I-es váltókezelő a rendelkezést visszaismételte.. , 1 = A beszélgetés egyik résztvevője sem azonosította, hogy a II"
+        },
+        {
+          "surface": "III. vágány",
+          "char_start": 10253,
+          "char_end": 10264,
+          "heading": "3.2.2 Az esemény lefolyása",
+          "page": 12,
+          "evidence": "ól. Az I-es váltókezelő a rendelkezést visszaismételte.. , 1 = A beszélgetés egyik résztvevője sem azonosította, hogy a III. vágány foglalt (a 45991- 2 sz. vonat által).. , 2 = A beszélgetés egyik résztvevője sem azonosította, hogy a III. vágány fogla"
+        },
+        {
+          "surface": "III. vágány",
+          "char_start": 10367,
+          "char_end": 10378,
+          "heading": "3.2.2 Az esemény lefolyása",
+          "page": 12,
+          "evidence": "ogy a III. vágány foglalt (a 45991- 2 sz. vonat által).. , 2 = A beszélgetés egyik résztvevője sem azonosította, hogy a III. vágány foglalt (a 45991- 2 sz. vonat által).. , 1 = A hangfelvételek alapján nem igazolható, hogy a rendelkezést a II-es vált"
+        },
+        {
+          "surface": "III. vágányon",
+          "char_start": 11838,
+          "char_end": 11851,
+          "heading": "3.2.2 Az esemény lefolyása",
+          "page": 13,
+          "evidence": "pontja és helye nem állapítható meg, mivel a folyamatosan fenntartott fékezés. 23:03:12, 1 = A 8251 sz. vonat megállt a III. vágányon, körülbelül 120 méterre a vele szemben álló 45991-2 sz. tehervonattól. A vonat vége az első érintett váltó biztonsági"
+        },
+        {
+          "surface": "III. vágány",
+          "char_start": 14622,
+          "char_end": 14633,
+          "heading": "3.2.3 Az eseményt követő történések",
+          "page": 15,
+          "evidence": "zín bontásához.. 01:25, 2 = A Vb hozzájárult a helyszín bontásához.. 01:47, 1 = A 8251 sz. vonatot bejáratták a foglalt III. vágány biztonsági határjelzőjén belülre, és a forgalom megindult.. 01:47, 2 = A 8251 sz. vonatot bejáratták a foglalt III. vág"
+        },
+        {
+          "surface": "III. vágány",
+          "char_start": 14745,
+          "char_end": 14756,
+          "heading": "3.2.3 Az eseményt követő történések",
+          "page": 15,
+          "evidence": ". vágány biztonsági határjelzőjén belülre, és a forgalom megindult.. 01:47, 2 = A 8251 sz. vonatot bejáratták a foglalt III. vágány biztonsági határjelzőjén belülre, és a forgalom megindult.. 03:20, 1 = A 8251 sz. vonat átállást követően a mozdony nap"
+        },
+        {
+          "surface": "III. vágányon",
+          "char_start": 17882,
+          "char_end": 17895,
+          "heading": "4.2.3 A vonat elejének megjelölése",
+          "page": 18,
+          "evidence": "tételezik. A Kezelési Szabályzata azonban elavult, ezt a 4.4.5 fejezet elemzi. ## 4.2.3 A vonat elejének megjelölése A III. vágányon forgalmi okból álló vonat eleje egyetlen fehér fénnyel volt megjelölve, eltérően az F.1. sz. Jelzési Utasításban 28 el"
+        },
+        {
+          "surface": "III. vágányon",
+          "char_start": 20770,
+          "char_end": 20784,
+          "heading": "A forgalmi szolgálattevő",
+          "page": 19,
+          "evidence": "is tesz (akár a rendelkezői székből a nyitott ajtón keresztül is látható) 29 . Jelen helyzetben azonban a III. vágányon álló 45991-2 sz. vonat kocsijai és a IV. vágányon már napok óta álló szerelvény kocsijai egyformák voltak, ezér"
+        },
+        {
+          "surface": "III. vágány",
+          "char_start": 20975,
+          "char_end": 20986,
+          "heading": "A forgalmi szolgálattevő",
+          "page": 19,
+          "evidence": "a álló szerelvény kocsijai egyformák voltak, ezért kitekintve a látkép érdemben nem tért el a napok óta megszokottól, a III. vágány foglaltsága felületes kitekintés esetén nem volt szembeötlő. Mindezek mellett az esemény idején a késett, menetrend sze"
+        },
+        {
+          "surface": "III. vágányon",
+          "char_start": 22215,
+          "char_end": 22228,
+          "heading": "4.4.4 Áthaladó vonat megállítása",
+          "page": 24,
+          "evidence": "valójában áthalad a vonat. Az eseményben érintett 8251 sz. vonat menetrend szerint áthaladó vonat, ezért szokott a III. vágányon közlekedni. A mozdonyvezető számára a 'Megállj!' jelzésre utaló előjelző nem jelentette azt, hogy az állomáson nem fog"
+        },
+        {
+          "surface": "III. vágányra",
+          "char_start": 25471,
+          "char_end": 25484,
+          "heading": "5.1.1 Ok-okozati tényezők",
+          "page": 27,
+          "evidence": "a) a forgalmi szolgálattevő a vonat bejárati vágányútjának beállítását tévesen - a II. vágány helyett a foglalt III. vágányra rendelte el (3.2.2); - b) a forgalmi személyzet a vonat vágányútjának beállítása előtt nem győződött meg annak szabad v"
+        }
+      ]
+    },
+    {
+      "name": "41",
+      "surfaces": [
+        "41",
+        "41 sz. vasútvonal",
+        "Dombóvár - Kaposvár - Gyékényes"
+      ],
+      "category": "line",
+      "relation": "site",
+      "relation_detail": "line of occurrence",
+      "confidence": 1.0,
+      "mentions": [
+        {
+          "surface": "41",
+          "char_start": 2955,
+          "char_end": 2957,
+          "heading": "3.1.2 Az esemény időpontja és helye",
+          "page": 8,
+          "evidence": "## 3.1.2 Az esemény időpontja és helye Az esemény időpontja: 2024. május 8. 23:03 Helye: országos vasúti pályahálózat 41 sz. vasútvonal Kaposmérő állomás (III. vágány) 1. ábra: az esemény helye (térkép: ArcGIS WorldTopoMap) ## 3.1.3 Az ese"
+        },
+        {
+          "surface": "41 sz. vasútvonal",
+          "char_start": 2955,
+          "char_end": 2972,
+          "heading": "3.1.2 Az esemény időpontja és helye",
+          "page": 8,
+          "evidence": "## 3.1.2 Az esemény időpontja és helye Az esemény időpontja: 2024. május 8. 23:03 Helye: országos vasúti pályahálózat 41 sz. vasútvonal Kaposmérő állomás (III. vágány) 1. ábra: az esemény helye (térkép: ArcGIS WorldTopoMap) ## 3.1.3 Az esemény helyszíne"
+        },
+        {
+          "surface": "Dombóvár - Kaposvár - Gyékényes",
+          "char_start": 3108,
+          "char_end": 3143,
+          "heading": "3.1.3 Az esemény helyszíne",
+          "page": 8,
+          "evidence": "ás (III. vágány) 1. ábra: az esemény helye (térkép: ArcGIS WorldTopoMap) ## 3.1.3 Az esemény helyszíne Az esemény a Dombóvár - Kaposvár - Gyékényes egyvágányos, villamosított vasútvonalon, Kaposmérő állomáson történt. Az állomás a névadó település szélén helyezkedi"
+        },
+        {
+          "surface": "41",
+          "char_start": 11281,
+          "char_end": 11283,
+          "heading": "3.2.2 Az esemény lefolyása",
+          "page": 13,
+          "evidence": "észlelte, hogy a bejárati jelzőn továbbhaladást engedélyező jelzés van, ezért a vonat sebességét növelni kezdte.. 23:02:41 17, 1 = A 8251 sz. vonat elhaladt a bejárati jelző mellett 70-72 km/h sebességgel 18 , majd a mozdonyvezető üzemi fék"
+        }
+      ]
+    },
+    {
+      "name": "Gyékényes",
+      "surfaces": [
+        "Gyékényes",
+        "Gyékényesről",
+        "Gyékényesre"
+      ],
+      "category": "station",
+      "relation": "route_point",
+      "relation_detail": "origin of passenger train and destination of freight train",
+      "confidence": 1.0,
+      "mentions": [
+        {
+          "surface": "Gyékényes",
+          "char_start": 3134,
+          "char_end": 3143,
+          "heading": "3.1.3 Az esemény helyszíne",
+          "page": 8,
+          "evidence": "az esemény helye (térkép: ArcGIS WorldTopoMap) ## 3.1.3 Az esemény helyszíne Az esemény a Dombóvár - Kaposvár - Gyékényes egyvágányos, villamosított vasútvonalon, Kaposmérő állomáson történt. Az állomás a névadó település szélén helyezkedi"
+        },
+        {
+          "surface": "Gyékényesről",
+          "char_start": 3980,
+          "char_end": 3992,
+          "heading": "3.1.7 A vonatok",
+          "page": 9,
+          "evidence": "lt szélcsendes idő volt jellemző, a távolbalátás nem volt korlátozott ## 3.1.7 A vonatok Az eseményben érintett volt a Gyékényesről Dombóvárra közlekedő 91 55 0433 159-5 psz. mozdonnyal továbbított 8251 sz. regionális személyszállító vonat: kocsiszám"
+        },
+        {
+          "surface": "Gyékényesre",
+          "char_start": 4420,
+          "char_end": 4431,
+          "heading": "3.1.7 A vonatok",
+          "page": 9,
+          "evidence": "miatt a késés nincs erre kódolva, de az esemény miatt legalább 5 tehervonat kényszerült feltartóztatásra. Rétszilasról Gyékényesre közlekedő 91 80 6186 352-1 psz. mozdonnyal továbbított 45991-2 sz. tehervonat: kocsiszám: 28 db hossz: 452 m elegytömeg"
+        },
+        {
+          "surface": "Gyékényes",
+          "char_start": 5897,
+          "char_end": 5906,
+          "heading": "3.2.1 Az esemény előtti történések",
+          "page": 11,
+          "evidence": "felsővezetékkel, vonatbefolyásolás nincs kiépítve. ## 3.2.1 Az esemény előtti történések 2024.05.02. Murakeresztúr és Gyékényes állomások között - az eset idején is fennálló - vágányzár kezdődött a vonalszakasz teljes kizárásával. Emiatt a"
+        },
+        {
+          "surface": "Gyékényesről",
+          "char_start": 8384,
+          "char_end": 8396,
+          "heading": "Az eset napján (2024.05.08.)",
+          "page": 12,
+          "evidence": "t 9 . 22:01 22:15 A 8251 sz. személyszállító vonat az érkező vonatpótló autóbusz késése miatt 25 perc késéssel elindult Gyékényesről. 10 A Gyékényes felé tartó, várakozó tehervonatok egy állomásközt megindultak, így Kiskorpád állomáson egy vágány f"
+        },
+        {
+          "surface": "Gyékényes",
+          "char_start": 8403,
+          "char_end": 8412,
+          "heading": "Az eset napján (2024.05.08.)",
+          "page": 12,
+          "evidence": "8251 sz. személyszállító vonat az érkező vonatpótló autóbusz késése miatt 25 perc késéssel elindult Gyékényesről. 10 A Gyékényes felé tartó, várakozó tehervonatok egy állomásközt megindultak, így Kiskorpád állomáson egy vágány felszabadult, a"
+        },
+        {
+          "surface": "Gyékényesre",
+          "char_start": 14329,
+          "char_end": 14340,
+          "heading": "3.2.3 Az eseményt követő történések",
+          "page": 15,
+          "evidence": "l a vonatot Kaposvár állomás tolatómozdonyával húzták vissza, később azonban, a pálya felszabadulása után leközlekedett Gyékényesre.. 01:10, 1 = A KBSZ vizsgálóbizottsága a helyszínre érkezett.. 01:10, 2 = A KBSZ vizsgálóbizottsága a helyszínre érke"
+        }
+      ]
+    },
+    {
+      "name": "Dombóvár",
+      "surfaces": [
+        "Dombóvár",
+        "Dombóvárra"
+      ],
+      "category": "station",
+      "relation": "route_point",
+      "relation_detail": "destination of passenger train",
+      "confidence": 1.0,
+      "mentions": [
+        {
+          "surface": "Dombóvár",
+          "char_start": 3108,
+          "char_end": 3116,
+          "heading": "3.1.3 Az esemény helyszíne",
+          "page": 8,
+          "evidence": "ás (III. vágány) 1. ábra: az esemény helye (térkép: ArcGIS WorldTopoMap) ## 3.1.3 Az esemény helyszíne Az esemény a Dombóvár - Kaposvár - Gyékényes egyvágányos, villamosított vasútvonalon, Kaposmérő állomáson történt. Az állomás a névadó"
+        },
+        {
+          "surface": "Dombóvárra",
+          "char_start": 3993,
+          "char_end": 4003,
+          "heading": "3.1.7 A vonatok",
+          "page": 9,
+          "evidence": "s idő volt jellemző, a távolbalátás nem volt korlátozott ## 3.1.7 A vonatok Az eseményben érintett volt a Gyékényesről Dombóvárra közlekedő 91 55 0433 159-5 psz. mozdonnyal továbbított 8251 sz. regionális személyszállító vonat: kocsiszám: 3 db hoss"
+        }
+      ]
+    },
+    {
+      "name": "Rétszilas",
+      "surfaces": [
+        "Rétszilas",
+        "Rétszilasról"
+      ],
+      "category": "station",
+      "relation": "route_point",
+      "relation_detail": "origin of freight train",
+      "confidence": 1.0,
+      "mentions": [
+        {
+          "surface": "Rétszilasról",
+          "char_start": 4407,
+          "char_end": 4419,
+          "heading": "3.1.7 A vonatok",
+          "page": 9,
+          "evidence": "v menetrendje miatt a késés nincs erre kódolva, de az esemény miatt legalább 5 tehervonat kényszerült feltartóztatásra. Rétszilasról Gyékényesre közlekedő 91 80 6186 352-1 psz. mozdonnyal továbbított 45991-2 sz. tehervonat: kocsiszám: 28 db hossz: 452"
+        }
+      ]
+    },
+    {
+      "name": "Kaposvár",
+      "surfaces": [
+        "Kaposvár",
+        "Kaposvárról",
+        "Kaposvár állomás",
+        "Kaposvárnak",
+        "Kaposvárra"
+      ],
+      "category": "station",
+      "relation": "route_point",
+      "relation_detail": "departure station of freight train",
+      "confidence": 1.0,
+      "mentions": [
+        {
+          "surface": "Kaposvár",
+          "char_start": 3121,
+          "char_end": 3129,
+          "heading": "3.1.3 Az esemény helyszíne",
+          "page": 8,
+          "evidence": "ny) 1. ábra: az esemény helye (térkép: ArcGIS WorldTopoMap) ## 3.1.3 Az esemény helyszíne Az esemény a Dombóvár - Kaposvár - Gyékényes egyvágányos, villamosított vasútvonalon, Kaposmérő állomáson történt. Az állomás a névadó település szé"
+        },
+        {
+          "surface": "Kaposvár",
+          "char_start": 3401,
+          "char_end": 3409,
+          "heading": "3.1.3 Az esemény helyszíne",
+          "page": 8,
+          "evidence": "ó fővágánnyal és egy rakodóvágánnyal rendelkezik, az átmenő fővágány a III. vágány. Szomszédos állomásai kezdőpont felé Kaposvár, végpont felé Kiskorpád, mindkét állomásközben egy-egy megállóhely található. Az állomás kezdőponti oldalán egy tel"
+        },
+        {
+          "surface": "Kaposvárról",
+          "char_start": 6548,
+          "char_end": 6559,
+          "heading": "Az eset napján (2024.05.08.)",
+          "page": 11,
+          "evidence": "után továbbindult Kaposmérő állomásról.. 21:31, 1 = A 45991-2 (2024.05.08-i vonatszám) engedélykérést követően elindult Kaposvárról Kaposmérő felé. 4 21:36 21:43 3 Kapella, atlasz 4 1023313187994 hangrögzítő Kaposváron 5 1023313188007 hangrögzítő K"
+        },
+        {
+          "surface": "Kaposvárnak",
+          "char_start": 8742,
+          "char_end": 8753,
+          "heading": "3.2.2 Az esemény lefolyása",
+          "page": 12,
+          "evidence": "a nála feltartóztatott tehervonatot. ## 3.2.2 Az esemény lefolyása 22:45, 1 = . 22:45, 2 = Kaposmérő engedélyt adott Kaposvárnak a menetrend szerint közlekedő 8208 sz. személyvonat részére.. 22:53, 1 = Kaposmérő engedélyt adott Kiskorpád állomásnak"
+        },
+        {
+          "surface": "Kaposvár",
+          "char_start": 9042,
+          "char_end": 9050,
+          "heading": "3.2.2 Az esemény lefolyása",
+          "page": 12,
+          "evidence": "8-ra becsülte Kiskorpád. 11. 22:53, 2 = . , 1 = Mindezek folytán a két vonat keresztezésének helye a menetrend szerinti Kaposvár helyett Kaposmérőre módosult.. , 2 = Mindezek folytán a két vonat keresztezésének helye a menetrend szerinti Kaposvár h"
+        },
+        {
+          "surface": "Kaposvár",
+          "char_start": 9160,
+          "char_end": 9168,
+          "heading": "3.2.2 Az esemény lefolyása",
+          "page": 12,
+          "evidence": "i Kaposvár helyett Kaposmérőre módosult.. , 2 = Mindezek folytán a két vonat keresztezésének helye a menetrend szerinti Kaposvár helyett Kaposmérőre módosult.. 22:56, 1 = . 22:56, 2 = A 8208 sz. vonat menetrend szerint elindult Kaposvárról. Kapos"
+        },
+        {
+          "surface": "Kaposvárról",
+          "char_start": 9270,
+          "char_end": 9281,
+          "heading": "3.2.2 Az esemény lefolyása",
+          "page": 12,
+          "evidence": "szerinti Kaposvár helyett Kaposmérőre módosult.. 22:56, 1 = . 22:56, 2 = A 8208 sz. vonat menetrend szerint elindult Kaposvárról. Kaposvár indulási időközlést adott Kaposmérő részére, majd ugyanezen beszélgetésben engedélyt is adott a késett 8251 s"
+        },
+        {
+          "surface": "Kaposvár",
+          "char_start": 9283,
+          "char_end": 9291,
+          "heading": "3.2.2 Az esemény lefolyása",
+          "page": 12,
+          "evidence": "osvár helyett Kaposmérőre módosult.. 22:56, 1 = . 22:56, 2 = A 8208 sz. vonat menetrend szerint elindult Kaposvárról. Kaposvár indulási időközlést adott Kaposmérő részére, majd ugyanezen beszélgetésben engedélyt is adott a késett 8251 sz. vonat i"
+        },
+        {
+          "surface": "Kaposvárra",
+          "char_start": 14127,
+          "char_end": 14137,
+          "heading": "3.2.3 Az eseményt követő történések",
+          "page": 15,
+          "evidence": "s született arról, hogy a 8208 sz. vonat nem járhat be Kaposmérőre, helyette a vezérlőkocsiból vezetve visszaközlekedik Kaposvárra. 26. 01:00, 1 = . 01:00, 2 = A vezérlőkocsi üzemképtelensége miatt végül a vonatot Kaposvár állomás tolatómozdonyával h"
+        },
+        {
+          "surface": "Kaposvár",
+          "char_start": 14221,
+          "char_end": 14229,
+          "heading": "3.2.3 Az eseményt követő történések",
+          "page": 15,
+          "evidence": "vezetve visszaközlekedik Kaposvárra. 26. 01:00, 1 = . 01:00, 2 = A vezérlőkocsi üzemképtelensége miatt végül a vonatot Kaposvár állomás tolatómozdonyával húzták vissza, később azonban, a pálya felszabadulása után leközlekedett Gyékényesre.. 01:10,"
+        },
+        {
+          "surface": "Kaposvár állomás",
+          "char_start": 14221,
+          "char_end": 14237,
+          "heading": "3.2.3 Az eseményt követő történések",
+          "page": 15,
+          "evidence": "vezetve visszaközlekedik Kaposvárra. 26. 01:00, 1 = . 01:00, 2 = A vezérlőkocsi üzemképtelensége miatt végül a vonatot Kaposvár állomás tolatómozdonyával húzták vissza, később azonban, a pálya felszabadulása után leközlekedett Gyékényesre.. 01:10, 1 = A K"
+        }
+      ]
+    },
+    {
+      "name": "Kiskorpád",
+      "surfaces": [
+        "Kiskorpád",
+        "Kiskorpád állomástól",
+        "Kiskorpád állomáson",
+        "Kiskorpád állomásnak",
+        "Kiskorpádról",
+        "Kiskorpád állomás",
+        "Kiskorpád felé"
+      ],
+      "category": "station",
+      "relation": "route_point",
+      "relation_detail": "previous station of passenger train",
+      "confidence": 1.0,
+      "mentions": [
+        {
+          "surface": "Kiskorpád",
+          "char_start": 3424,
+          "char_end": 3433,
+          "heading": "3.1.3 Az esemény helyszíne",
+          "page": 8,
+          "evidence": "kodóvágánnyal rendelkezik, az átmenő fővágány a III. vágány. Szomszédos állomásai kezdőpont felé Kaposvár, végpont felé Kiskorpád, mindkét állomásközben egy-egy megállóhely található. Az állomás kezdőponti oldalán egy teljes csapórudas sorompó"
+        },
+        {
+          "surface": "Kiskorpád",
+          "char_start": 6678,
+          "char_end": 6687,
+          "heading": "Az eset napján (2024.05.08.)",
+          "page": 11,
+          "evidence": "l Kaposmérő felé. 4 21:36 21:43 3 Kapella, atlasz 4 1023313187994 hangrögzítő Kaposváron 5 1023313188007 hangrögzítő Kiskorpád állomáson 6 bakter meghallg+magnón csöngetés 21:43kor 7 fejrovatos napló + 13188021 hangrögzítő, 21:42-kor, meghallga"
+        },
+        {
+          "surface": "Kiskorpád állomáson",
+          "char_start": 6678,
+          "char_end": 6697,
+          "heading": "Az eset napján (2024.05.08.)",
+          "page": 11,
+          "evidence": "l Kaposmérő felé. 4 21:36 21:43 3 Kapella, atlasz 4 1023313187994 hangrögzítő Kaposváron 5 1023313188007 hangrögzítő Kiskorpád állomáson 6 bakter meghallg+magnón csöngetés 21:43kor 7 fejrovatos napló + 13188021 hangrögzítő, 21:42-kor, meghallgatás 8 mv"
+        },
+        {
+          "surface": "Kiskorpád",
+          "char_start": 6977,
+          "char_end": 6986,
+          "heading": "Az eset napján (2024.05.08.)",
+          "page": 11,
+          "evidence": "dása helyben, Vb tapasztalata a helyszíni szemlén Kaposmérő állomás forgalmi szolgálattevője megpróbált engedélyt kérni Kiskorpád állomástól egy következő vonat részére, azonban a vonal telítettsége miatt Kiskorpád állomáson csak egy szabad"
+        },
+        {
+          "surface": "Kiskorpád állomástól",
+          "char_start": 6977,
+          "char_end": 6998,
+          "heading": "Az eset napján (2024.05.08.)",
+          "page": 11,
+          "evidence": "dása helyben, Vb tapasztalata a helyszíni szemlén Kaposmérő állomás forgalmi szolgálattevője megpróbált engedélyt kérni Kiskorpád állomástól egy következő vonat részére, azonban a vonal telítettsége miatt Kiskorpád állomáson csak egy szabad vágány volt,"
+        },
+        {
+          "surface": "Kiskorpád",
+          "char_start": 7070,
+          "char_end": 7079,
+          "heading": "Az eset napján (2024.05.08.)",
+          "page": 11,
+          "evidence": "megpróbált engedélyt kérni Kiskorpád állomástól egy következő vonat részére, azonban a vonal telítettsége miatt Kiskorpád állomáson csak egy szabad vágány volt, ezért nem fogadta a vonatot. Kaposmérő közölte, hogy akkor megállítja azt, és ké"
+        },
+        {
+          "surface": "Kiskorpád állomáson",
+          "char_start": 7070,
+          "char_end": 7089,
+          "heading": "Az eset napján (2024.05.08.)",
+          "page": 11,
+          "evidence": "megpróbált engedélyt kérni Kiskorpád állomástól egy következő vonat részére, azonban a vonal telítettsége miatt Kiskorpád állomáson csak egy szabad vágány volt, ezért nem fogadta a vonatot. Kaposmérő közölte, hogy akkor megállítja azt, és kérte, hogy"
+        },
+        {
+          "surface": "Kiskorpád",
+          "char_start": 7209,
+          "char_end": 7218,
+          "heading": "Az eset napján (2024.05.08.)",
+          "page": 11,
+          "evidence": "csak egy szabad vágány volt, ezért nem fogadta a vonatot. Kaposmérő közölte, hogy akkor megállítja azt, és kérte, hogy Kiskorpád jelentkezzen, ha majd a vonatot fogadni tudja. Erre Kiskorpád ígéretet tett. 5 A beszélgetésben nem hangzik el von"
+        },
+        {
+          "surface": "Kiskorpád",
+          "char_start": 7271,
+          "char_end": 7280,
+          "heading": "Az eset napján (2024.05.08.)",
+          "page": 11,
+          "evidence": "osmérő közölte, hogy akkor megállítja azt, és kérte, hogy Kiskorpád jelentkezzen, ha majd a vonatot fogadni tudja. Erre Kiskorpád ígéretet tett. 5 A beszélgetésben nem hangzik el vonatszám, nem derül ki, hogy Kaposmérő melyik vonat részére"
+        },
+        {
+          "surface": "Kiskorpád",
+          "char_start": 8480,
+          "char_end": 8489,
+          "heading": "Az eset napján (2024.05.08.)",
+          "page": 12,
+          "evidence": "perc késéssel elindult Gyékényesről. 10 A Gyékényes felé tartó, várakozó tehervonatok egy állomásközt megindultak, így Kiskorpád állomáson egy vágány felszabadult, a forgalmi szolgálattevő azonban nem értesítette Kaposmérőt arról, hogy ő is to"
+        },
+        {
+          "surface": "Kiskorpád állomáson",
+          "char_start": 8480,
+          "char_end": 8500,
+          "heading": "Az eset napján (2024.05.08.)",
+          "page": 12,
+          "evidence": "perc késéssel elindult Gyékényesről. 10 A Gyékényes felé tartó, várakozó tehervonatok egy állomásközt megindultak, így Kiskorpád állomáson egy vágány felszabadult, a forgalmi szolgálattevő azonban nem értesítette Kaposmérőt arról, hogy ő is továbbküldhet"
+        },
+        {
+          "surface": "Kiskorpád",
+          "char_start": 8853,
+          "char_end": 8862,
+          "heading": "3.2.2 Az esemény lefolyása",
+          "page": 12,
+          "evidence": "yt adott Kaposvárnak a menetrend szerint közlekedő 8208 sz. személyvonat részére.. 22:53, 1 = Kaposmérő engedélyt adott Kiskorpád állomásnak a 8251 sz. vonat részére, melynek indulását 22:58-ra becsülte Kiskorpád. 11. 22:53, 2 = . , 1 = Mindezek fol"
+        },
+        {
+          "surface": "Kiskorpád állomásnak",
+          "char_start": 8853,
+          "char_end": 8873,
+          "heading": "3.2.2 Az esemény lefolyása",
+          "page": 12,
+          "evidence": "yt adott Kaposvárnak a menetrend szerint közlekedő 8208 sz. személyvonat részére.. 22:53, 1 = Kaposmérő engedélyt adott Kiskorpád állomásnak a 8251 sz. vonat részére, melynek indulását 22:58-ra becsülte Kiskorpád. 11. 22:53, 2 = . , 1 = Mindezek folytán a két"
+        },
+        {
+          "surface": "Kiskorpád",
+          "char_start": 8936,
+          "char_end": 8945,
+          "heading": "3.2.2 Az esemény lefolyása",
+          "page": 12,
+          "evidence": "22:53, 1 = Kaposmérő engedélyt adott Kiskorpád állomásnak a 8251 sz. vonat részére, melynek indulását 22:58-ra becsülte Kiskorpád. 11. 22:53, 2 = . , 1 = Mindezek folytán a két vonat keresztezésének helye a menetrend szerinti Kaposvár helyett Kaposm"
+        },
+        {
+          "surface": "Kiskorpádról",
+          "char_start": 9480,
+          "char_end": 9492,
+          "heading": "3.2.2 Az esemény lefolyása",
+          "page": 12,
+          "evidence": "tésben engedélyt is adott a késett 8251 sz. vonat indítására. 12. 22:57, 1 = A 8251 sz. vonat 20 perc késéssel elindult Kiskorpádról. Ezt a forgalmi szolgálattevő jelentette Kaposmérőnek, és ugyanezen beszélgetésben engedélyt is adott a 8208 sz. vonat"
+        },
+        {
+          "surface": "Kiskorpád",
+          "char_start": 13056,
+          "char_end": 13065,
+          "heading": "3.2.3 Az eseményt követő történések",
+          "page": 14,
+          "evidence": "t, hogy a bejárati vágányutat oldják, és a 8208 sz. vonatot leközlekedtessék (de ha a 8251-es úgy állt meg, hogy Kiskorpád felé a pályát kizárja, akkor legalább járassák be). - 23:14 A forgalmi szolgálattevő megpróbálta a kényszeroldó n"
+        },
+        {
+          "surface": "Kiskorpád felé",
+          "char_start": 13056,
+          "char_end": 13071,
+          "heading": "3.2.3 Az eseményt követő történések",
+          "page": 14,
+          "evidence": "t, hogy a bejárati vágányutat oldják, és a 8208 sz. vonatot leközlekedtessék (de ha a 8251-es úgy állt meg, hogy Kiskorpád felé a pályát kizárja, akkor legalább járassák be). - 23:14 A forgalmi szolgálattevő megpróbálta a kényszeroldó nyomógo"
+        },
+        {
+          "surface": "Kiskorpád",
+          "char_start": 16783,
+          "char_end": 16792,
+          "heading": "4.2.1 A biztosítóberendezés",
+          "page": 17,
+          "evidence": "tal a forgalmi szolgálattevő gépi úton ellenőrzi; -  a bejárati vágányutak minden esetben, a kijárati vágányutak pedig Kiskorpád állomás felé korai oldást megakadályozó oldó szigeteltsínnel rendelkeznek. Az állomás a fentiek szerint a 100 évvel kor"
+        },
+        {
+          "surface": "Kiskorpád állomás",
+          "char_start": 16783,
+          "char_end": 16800,
+          "heading": "4.2.1 A biztosítóberendezés",
+          "page": 17,
+          "evidence": "tal a forgalmi szolgálattevő gépi úton ellenőrzi; -  a bejárati vágányutak minden esetben, a kijárati vágányutak pedig Kiskorpád állomás felé korai oldást megakadályozó oldó szigeteltsínnel rendelkeznek. Az állomás a fentiek szerint a 100 évvel korábbi elv"
+        }
+      ]
+    }
+  ]
+}

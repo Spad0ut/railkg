@@ -1,0 +1,785 @@
+{
+  "doc_id": "DE-6158",
+  "model_version": "gemini-3.7-flash",
+  "entities": [
+    {
+      "name": "4630",
+      "surfaces": [
+        "4630",
+        "Strecke Tübingen - Sigmaringen",
+        "Tübingen - Sigmaringen"
+      ],
+      "category": "line",
+      "relation": "site",
+      "relation_detail": "accident line",
+      "confidence": 1.0,
+      "mentions": [
+        {
+          "surface": "4630",
+          "char_start": 243,
+          "char_end": 247,
+          "heading": "Gefährliches Ereignis im Eisenbahnbetrieb",
+          "page": 1,
+          "evidence": "hr. Benachbarte Betriebsstellen:, Störung am Fahrzeug = Storzingen - Inzigkofen. Streckennummer:, Störung am Fahrzeug = 4630. Kilometer:, Störung am Fahrzeug = 80,450 Störung am Fahrzeug, 24.10.2019, Storzingen - Inzigkofen Veröffentlicht durch"
+        },
+        {
+          "surface": "Strecke Tübingen - Sigmaringen",
+          "char_start": 6880,
+          "char_end": 6910,
+          "heading": "3.1 Lage und Beschreibung des Ereignisortes",
+          "page": 10,
+          "evidence": "0 m durch den Hönbergtunnel und weiter in Richtung Sigmaringen. ## 3.1 Lage und Beschreibung des Ereignisortes Bei der Strecke Tübingen - Sigmaringen handelte es sich um eine eingleisige nichtelektrifizierte Hauptbahn mit einer maximal zulässigen Höchstgeschwindigkeit"
+        },
+        {
+          "surface": "Tübingen - Sigmaringen",
+          "char_start": 6888,
+          "char_end": 6910,
+          "heading": "3.1 Lage und Beschreibung des Ereignisortes",
+          "page": 10,
+          "evidence": "h den Hönbergtunnel und weiter in Richtung Sigmaringen. ## 3.1 Lage und Beschreibung des Ereignisortes Bei der Strecke Tübingen - Sigmaringen handelte es sich um eine eingleisige nichtelektrifizierte Hauptbahn mit einer maximal zulässigen Höchstgeschwindigkeit"
+        },
+        {
+          "surface": "4630",
+          "char_start": 7420,
+          "char_end": 7424,
+          "heading": "3.1 Lage und Beschreibung des Ereignisortes",
+          "page": 10,
+          "evidence": "ausge statet. Die Strecke wurde im Verzeichnis der örtlich zulässigen Geschwindigkeiten (VzG) unter der Streckennummer 4630 geführt. Bedingt durch die zu überwindenden Höhenunterschiede zwischen Neckartal, Schwäbischer Alb und Donautal bestand"
+        },
+        {
+          "surface": "Tübingen - Sigmaringen",
+          "char_start": 19671,
+          "char_end": 19693,
+          "heading": "4.7 Untersuchung von Fahrzeugen",
+          "page": 26,
+          "evidence": "Zugsicherungssystem, 1 = PZB und GNT. Bremsbauart, 1 = KE-R-A-Mg-H (D) Die Fahrzeuge wurden auf der Strecke Stutgart - Tübingen - Sigmaringen - Aulendorf überwiegend in Mehrfachtrak�on eingesetzt. Die Triebwagen sind mit einer automa�schen Scharfenbergkupplung"
+        }
+      ]
+    },
+    {
+      "name": "Storzingen",
+      "surfaces": [
+        "Storzingen",
+        "Bf Storzingen"
+      ],
+      "category": "station",
+      "relation": "section_endpoint",
+      "relation_detail": "section endpoint",
+      "confidence": 1.0,
+      "mentions": [
+        {
+          "surface": "Storzingen",
+          "char_start": 179,
+          "char_end": 189,
+          "heading": "Gefährliches Ereignis im Eisenbahnbetrieb",
+          "page": 1,
+          "evidence": "g am Fahrzeug = 24.10.2019. Zeit:, Störung am Fahrzeug = 14:41 Uhr. Benachbarte Betriebsstellen:, Störung am Fahrzeug = Storzingen - Inzigkofen. Streckennummer:, Störung am Fahrzeug = 4630. Kilometer:, Störung am Fahrzeug = 80,450 Störung am Fahrzeug"
+        },
+        {
+          "surface": "Storzingen",
+          "char_start": 323,
+          "char_end": 333,
+          "heading": "Gefährliches Ereignis im Eisenbahnbetrieb",
+          "page": 1,
+          "evidence": "Streckennummer:, Störung am Fahrzeug = 4630. Kilometer:, Störung am Fahrzeug = 80,450 Störung am Fahrzeug, 24.10.2019, Storzingen - Inzigkofen Veröffentlicht durch: Bundesstelle für Eisenbahnunfalluntersuchung Heinemannstraße 6 53175 Bonn ## 1.1 Or"
+        },
+        {
+          "surface": "Storzingen",
+          "char_start": 2285,
+          "char_end": 2295,
+          "heading": "Störung am Fahrzeug, 24.10.2019, Storzingen - Inzigkofen",
+          "page": 8,
+          "evidence": "be von Sicherheitsempfehlungen. Die Vorschläge der Untersuchungsstelle zur Vermei- ## Störung am Fahrzeug, 24.10.2019, Storzingen - Inzigkofen dung von Unfällen und Verbesserung der Sicherheit im Eisenbahnverkehr werden der Sicherheitsbehörde und, s"
+        },
+        {
+          "surface": "Storzingen",
+          "char_start": 6652,
+          "char_end": 6662,
+          "heading": "2.1 Kurzbeschreibung des Ereignisses",
+          "page": 9,
+          "evidence": "onstruieren. ## 2.1 Kurzbeschreibung des Ereignisses Am 24.10.2019 gegen 14:41 Uhr rollte zwischen den Betriebsstellen Storzingen und Inzigkofen die mit Reisenden besetzte vordere Triebwageneinheit des IRE 3257 führerlos ca. 470 m durch den Hönbergt"
+        },
+        {
+          "surface": "Bf Storzingen",
+          "char_start": 7743,
+          "char_end": 7756,
+          "heading": "3.1 Lage und Beschreibung des Ereignisortes",
+          "page": 10,
+          "evidence": ": Lageplan 1 Der Ereignisort befand sich, wie im Lageplan und Gleislageskizze zu erkennen, zwischen den Betriebsstellen Bf Storzingen und der Abzweigstelle (Abzw) Inzigkofen im Bereich des 326 m langen Hönbergtunnels. Vor und im Tunnel herrschte ein Gef"
+        },
+        {
+          "surface": "Storzingen",
+          "char_start": 7746,
+          "char_end": 7756,
+          "heading": "3.1 Lage und Beschreibung des Ereignisortes",
+          "page": 10,
+          "evidence": "ageplan 1 Der Ereignisort befand sich, wie im Lageplan und Gleislageskizze zu erkennen, zwischen den Betriebsstellen Bf Storzingen und der Abzweigstelle (Abzw) Inzigkofen im Bereich des 326 m langen Hönbergtunnels. Vor und im Tunnel herrschte ein Gef"
+        },
+        {
+          "surface": "Storzingen",
+          "char_start": 12733,
+          "char_end": 12743,
+          "heading": "4.5 Untersuchung der betrieblichen Abläufe des Infrastrukturbetreibers",
+          "page": 18,
+          "evidence": "chehen . ## 4.5 Untersuchung der betrieblichen Abläufe des Infrastrukturbetreibers Zuständig für den Stre ckenabschnit Storzingen - Inzigkofen waren die Fdl der angrenzenden Zugmeldestellen Bf Storzingen und Abzw Inzigkofen. Der Bf Storzingen verfüg"
+        },
+        {
+          "surface": "Bf Storzingen",
+          "char_start": 12804,
+          "char_end": 12817,
+          "heading": "4.5 Untersuchung der betrieblichen Abläufe des Infrastrukturbetreibers",
+          "page": 18,
+          "evidence": "urbetreibers Zuständig für den Stre ckenabschnit Storzingen - Inzigkofen waren die Fdl der angrenzenden Zugmeldestellen Bf Storzingen und Abzw Inzigkofen. Der Bf Storzingen verfügte über ein mechanisches Stellwerk und wurde örtlich bedient. Die Abzw Inz"
+        },
+        {
+          "surface": "Storzingen",
+          "char_start": 12807,
+          "char_end": 12817,
+          "heading": "4.5 Untersuchung der betrieblichen Abläufe des Infrastrukturbetreibers",
+          "page": 18,
+          "evidence": "etreibers Zuständig für den Stre ckenabschnit Storzingen - Inzigkofen waren die Fdl der angrenzenden Zugmeldestellen Bf Storzingen und Abzw Inzigkofen. Der Bf Storzingen verfügte über ein mechanisches Stellwerk und wurde örtlich bedient. Die Abzw Inz"
+        },
+        {
+          "surface": "Bf Storzingen",
+          "char_start": 12843,
+          "char_end": 12856,
+          "heading": "4.5 Untersuchung der betrieblichen Abläufe des Infrastrukturbetreibers",
+          "page": 18,
+          "evidence": "nabschnit Storzingen - Inzigkofen waren die Fdl der angrenzenden Zugmeldestellen Bf Storzingen und Abzw Inzigkofen. Der Bf Storzingen verfügte über ein mechanisches Stellwerk und wurde örtlich bedient. Die Abzw Inzigkofen wurde vom Fdl des elektronische"
+        },
+        {
+          "surface": "Storzingen",
+          "char_start": 12846,
+          "char_end": 12856,
+          "heading": "4.5 Untersuchung der betrieblichen Abläufe des Infrastrukturbetreibers",
+          "page": 18,
+          "evidence": "schnit Storzingen - Inzigkofen waren die Fdl der angrenzenden Zugmeldestellen Bf Storzingen und Abzw Inzigkofen. Der Bf Storzingen verfügte über ein mechanisches Stellwerk und wurde örtlich bedient. Die Abzw Inzigkofen wurde vom Fdl des elektronische"
+        },
+        {
+          "surface": "Storzingen",
+          "char_start": 13843,
+          "char_end": 13853,
+          "heading": "4.5 Untersuchung der betrieblichen Abläufe des Infrastrukturbetreibers",
+          "page": 19,
+          "evidence": "ung des ca. 1,6 km vor dem Zug befindlichen Blocksignals 1A der Abzw Inzigkofen zurück (siehe Gleislageskizze). Der Fdl Storzingen wurde um 14:55 Uhr von der Zugbegleiterin über das gefährliche Ereignis informiert. Als zuständiger Fdl für das Strecke"
+        },
+        {
+          "surface": "Storzingen",
+          "char_start": 13980,
+          "char_end": 13990,
+          "heading": "4.5 Untersuchung der betrieblichen Abläufe des Infrastrukturbetreibers",
+          "page": 19,
+          "evidence": "um 14:55 Uhr von der Zugbegleiterin über das gefährliche Ereignis informiert. Als zuständiger Fdl für das Streckengleis Storzingen - Inzigkofen sperrte er die Strecke um 15:00 Uhr entsprechend Ril 408.0471 und informierte die N o�allleitstelle . Dies"
+        },
+        {
+          "surface": "Storzingen",
+          "char_start": 17133,
+          "char_end": 17143,
+          "heading": "4.6.3 Auswertung Diagnosespeicher führendes Fahrzeug",
+          "page": 22,
+          "evidence": "hneten Uhrzeiten waren um 39 Sekunden zur EFR-Aufzeichnung versetzt. Für die Zugfahrt ab Stutgart Hbf über Tübingen bis Storzingen waren keine Fehlermeldungen aufgezeichnet. Gemäß Abb. 7 erschien um 14:13:25 Uhr (entspricht EFR-Zeit 14:14:04 Uhr in K"
+        },
+        {
+          "surface": "Storzingen",
+          "char_start": 23275,
+          "char_end": 23285,
+          "heading": "5.1 Ereignisrekonstruktion",
+          "page": 29,
+          "evidence": "r in Doppeltrak�on verkehrende IRE 3257 erhielt bei seiner Fahrt von Stutgart nach Sigmaringen auf dem Streckenabschnit Storzingen - Inzigkofen aufgrund einer Kontaktstörung in der E-Kupplung eine Störmeldung über eine unzulässige Zugtrennung. In der"
+        }
+      ]
+    },
+    {
+      "name": "Inzigkofen",
+      "surfaces": [
+        "Inzigkofen",
+        "Abzweigstelle (Abzw) Inzigkofen",
+        "Abzw Inzigkofen"
+      ],
+      "category": "junction",
+      "relation": "section_endpoint",
+      "relation_detail": "section endpoint",
+      "confidence": 1.0,
+      "mentions": [
+        {
+          "surface": "Inzigkofen",
+          "char_start": 192,
+          "char_end": 202,
+          "heading": "Gefährliches Ereignis im Eisenbahnbetrieb",
+          "page": 1,
+          "evidence": "= 24.10.2019. Zeit:, Störung am Fahrzeug = 14:41 Uhr. Benachbarte Betriebsstellen:, Störung am Fahrzeug = Storzingen - Inzigkofen. Streckennummer:, Störung am Fahrzeug = 4630. Kilometer:, Störung am Fahrzeug = 80,450 Störung am Fahrzeug, 24.10.2019,"
+        },
+        {
+          "surface": "Inzigkofen",
+          "char_start": 336,
+          "char_end": 346,
+          "heading": "Gefährliches Ereignis im Eisenbahnbetrieb",
+          "page": 1,
+          "evidence": "er:, Störung am Fahrzeug = 4630. Kilometer:, Störung am Fahrzeug = 80,450 Störung am Fahrzeug, 24.10.2019, Storzingen - Inzigkofen Veröffentlicht durch: Bundesstelle für Eisenbahnunfalluntersuchung Heinemannstraße 6 53175 Bonn ## 1.1 Organisatorisch"
+        },
+        {
+          "surface": "Inzigkofen",
+          "char_start": 2298,
+          "char_end": 2308,
+          "heading": "Störung am Fahrzeug, 24.10.2019, Storzingen - Inzigkofen",
+          "page": 8,
+          "evidence": "heitsempfehlungen. Die Vorschläge der Untersuchungsstelle zur Vermei- ## Störung am Fahrzeug, 24.10.2019, Storzingen - Inzigkofen dung von Unfällen und Verbesserung der Sicherheit im Eisenbahnverkehr werden der Sicherheitsbehörde und, soweit erforde"
+        },
+        {
+          "surface": "Inzigkofen",
+          "char_start": 5517,
+          "char_end": 5527,
+          "heading": "Störung am Fahrzeug, 24.10.2019, Storzingen - Inzigkofen",
+          "page": 31,
+          "evidence": "lles in Richtung Sigmaringen rollte der Triebwagen mit einer rela�v geringen und konstanten Geschwindigkeit in Richtung Inzigkofen. Dies bewirkte das regelmäßige automa�sche An legen der Mg-Bremse beim Überschreiten der Ansprechgeschwindigkeit durch"
+        },
+        {
+          "surface": "Inzigkofen",
+          "char_start": 6667,
+          "char_end": 6677,
+          "heading": "2.1 Kurzbeschreibung des Ereignisses",
+          "page": 9,
+          "evidence": "# 2.1 Kurzbeschreibung des Ereignisses Am 24.10.2019 gegen 14:41 Uhr rollte zwischen den Betriebsstellen Storzingen und Inzigkofen die mit Reisenden besetzte vordere Triebwageneinheit des IRE 3257 führerlos ca. 470 m durch den Hönbergtunnel und weite"
+        },
+        {
+          "surface": "Abzweigstelle (Abzw) Inzigkofen",
+          "char_start": 7765,
+          "char_end": 7796,
+          "heading": "3.1 Lage und Beschreibung des Ereignisortes",
+          "page": 10,
+          "evidence": "nisort befand sich, wie im Lageplan und Gleislageskizze zu erkennen, zwischen den Betriebsstellen Bf Storzingen und der Abzweigstelle (Abzw) Inzigkofen im Bereich des 326 m langen Hönbergtunnels. Vor und im Tunnel herrschte ein Gefälle von -8,34 ‰ in Richtung Inzigkofen."
+        },
+        {
+          "surface": "Inzigkofen",
+          "char_start": 7786,
+          "char_end": 7796,
+          "heading": "3.1 Lage und Beschreibung des Ereignisortes",
+          "page": 10,
+          "evidence": "ie im Lageplan und Gleislageskizze zu erkennen, zwischen den Betriebsstellen Bf Storzingen und der Abzweigstelle (Abzw) Inzigkofen im Bereich des 326 m langen Hönbergtunnels. Vor und im Tunnel herrschte ein Gefälle von -8,34 ‰ in Richtung Inzigkofen."
+        },
+        {
+          "surface": "Inzigkofen",
+          "char_start": 7905,
+          "char_end": 7915,
+          "heading": "3.1 Lage und Beschreibung des Ereignisortes",
+          "page": 10,
+          "evidence": "Inzigkofen im Bereich des 326 m langen Hönbergtunnels. Vor und im Tunnel herrschte ein Gefälle von -8,34 ‰ in Richtung Inzigkofen. Die zulässige Geschwindigkeit im Bereich des Ereignisortes betrug gemäß VzG und den Fahrplanangaben im Buchfahrplan de"
+        },
+        {
+          "surface": "Inzigkofen",
+          "char_start": 12746,
+          "char_end": 12756,
+          "heading": "4.5 Untersuchung der betrieblichen Abläufe des Infrastrukturbetreibers",
+          "page": 18,
+          "evidence": "4.5 Untersuchung der betrieblichen Abläufe des Infrastrukturbetreibers Zuständig für den Stre ckenabschnit Storzingen - Inzigkofen waren die Fdl der angrenzenden Zugmeldestellen Bf Storzingen und Abzw Inzigkofen. Der Bf Storzingen verfügte über ein m"
+        },
+        {
+          "surface": "Abzw Inzigkofen",
+          "char_start": 12822,
+          "char_end": 12837,
+          "heading": "4.5 Untersuchung der betrieblichen Abläufe des Infrastrukturbetreibers",
+          "page": 18,
+          "evidence": "ndig für den Stre ckenabschnit Storzingen - Inzigkofen waren die Fdl der angrenzenden Zugmeldestellen Bf Storzingen und Abzw Inzigkofen. Der Bf Storzingen verfügte über ein mechanisches Stellwerk und wurde örtlich bedient. Die Abzw Inzigkofen wurde vom Fd"
+        },
+        {
+          "surface": "Inzigkofen",
+          "char_start": 12827,
+          "char_end": 12837,
+          "heading": "4.5 Untersuchung der betrieblichen Abläufe des Infrastrukturbetreibers",
+          "page": 18,
+          "evidence": "für den Stre ckenabschnit Storzingen - Inzigkofen waren die Fdl der angrenzenden Zugmeldestellen Bf Storzingen und Abzw Inzigkofen. Der Bf Storzingen verfügte über ein mechanisches Stellwerk und wurde örtlich bedient. Die Abzw Inzigkofen wurde vom Fd"
+        },
+        {
+          "surface": "Abzw Inzigkofen",
+          "char_start": 12929,
+          "char_end": 12944,
+          "heading": "4.5 Untersuchung der betrieblichen Abläufe des Infrastrukturbetreibers",
+          "page": 18,
+          "evidence": "orzingen und Abzw Inzigkofen. Der Bf Storzingen verfügte über ein mechanisches Stellwerk und wurde örtlich bedient. Die Abzw Inzigkofen wurde vom Fdl des elektronischen Stellwerks (Estw) in Sigmaringen ferngestellt. Die Strecke verfügte über selbstä�gen S"
+        },
+        {
+          "surface": "Inzigkofen",
+          "char_start": 12934,
+          "char_end": 12944,
+          "heading": "4.5 Untersuchung der betrieblichen Abläufe des Infrastrukturbetreibers",
+          "page": 18,
+          "evidence": "gen und Abzw Inzigkofen. Der Bf Storzingen verfügte über ein mechanisches Stellwerk und wurde örtlich bedient. Die Abzw Inzigkofen wurde vom Fdl des elektronischen Stellwerks (Estw) in Sigmaringen ferngestellt. Die Strecke verfügte über selbstä�gen S"
+        },
+        {
+          "surface": "Abzw Inzigkofen",
+          "char_start": 13787,
+          "char_end": 13802,
+          "heading": "4.5 Untersuchung der betrieblichen Abläufe des Infrastrukturbetreibers",
+          "page": 18,
+          "evidence": "dem Tf nahm darau�i n der Fdl Sigmaringen die Fahrtstellung des ca. 1,6 km vor dem Zug befindlichen Blocksignals 1A der Abzw Inzigkofen zurück (siehe Gleislageskizze). Der Fdl Storzingen wurde um 14:55 Uhr von der Zugbegleiterin über das gefährliche Ereig"
+        },
+        {
+          "surface": "Inzigkofen",
+          "char_start": 13792,
+          "char_end": 13802,
+          "heading": "4.5 Untersuchung der betrieblichen Abläufe des Infrastrukturbetreibers",
+          "page": 18,
+          "evidence": "f nahm darau�i n der Fdl Sigmaringen die Fahrtstellung des ca. 1,6 km vor dem Zug befindlichen Blocksignals 1A der Abzw Inzigkofen zurück (siehe Gleislageskizze). Der Fdl Storzingen wurde um 14:55 Uhr von der Zugbegleiterin über das gefährliche Ereig"
+        },
+        {
+          "surface": "Inzigkofen",
+          "char_start": 13993,
+          "char_end": 14003,
+          "heading": "4.5 Untersuchung der betrieblichen Abläufe des Infrastrukturbetreibers",
+          "page": 19,
+          "evidence": "von der Zugbegleiterin über das gefährliche Ereignis informiert. Als zuständiger Fdl für das Streckengleis Storzingen - Inzigkofen sperrte er die Strecke um 15:00 Uhr entsprechend Ril 408.0471 und informierte die N o�allleitstelle . Diese war diesbez"
+        },
+        {
+          "surface": "Inzigkofen",
+          "char_start": 23288,
+          "char_end": 23298,
+          "heading": "5.1 Ereignisrekonstruktion",
+          "page": 29,
+          "evidence": "ak�on verkehrende IRE 3257 erhielt bei seiner Fahrt von Stutgart nach Sigmaringen auf dem Streckenabschnit Storzingen - Inzigkofen aufgrund einer Kontaktstörung in der E-Kupplung eine Störmeldung über eine unzulässige Zugtrennung. In deren Folge löst"
+        },
+        {
+          "surface": "Abzw Inzigkofen",
+          "char_start": 24382,
+          "char_end": 24397,
+          "heading": "5.1 Ereignisrekonstruktion",
+          "page": 29,
+          "evidence": "er zu rechnen war, stellte der Fdl Sigmaringen in Abs�mmung mit dem Tf das noch vor dem Zug liegende Blocksignal 1A der Abzw Inzigkofen wieder auf Halt. Der Tf informierte die Zugbegleiterin, die sich darau�in in den Führerstand begab und begann mit der S"
+        },
+        {
+          "surface": "Inzigkofen",
+          "char_start": 24387,
+          "char_end": 24397,
+          "heading": "5.1 Ereignisrekonstruktion",
+          "page": 29,
+          "evidence": "rechnen war, stellte der Fdl Sigmaringen in Abs�mmung mit dem Tf das noch vor dem Zug liegende Blocksignal 1A der Abzw Inzigkofen wieder auf Halt. Der Tf informierte die Zugbegleiterin, die sich darau�in in den Führerstand begab und begann mit der S"
+        }
+      ]
+    },
+    {
+      "name": "Hönbergtunnel",
+      "surfaces": [
+        "Hönbergtunnel",
+        "Hönbergtunnels"
+      ],
+      "category": "tunnel",
+      "relation": "site",
+      "relation_detail": "tunnel where runaway occurred",
+      "confidence": 1.0,
+      "mentions": [
+        {
+          "surface": "Hönbergtunnel",
+          "char_start": 6774,
+          "char_end": 6787,
+          "heading": "2.1 Kurzbeschreibung des Ereignisses",
+          "page": 9,
+          "evidence": "orzingen und Inzigkofen die mit Reisenden besetzte vordere Triebwageneinheit des IRE 3257 führerlos ca. 470 m durch den Hönbergtunnel und weiter in Richtung Sigmaringen. ## 3.1 Lage und Beschreibung des Ereignisortes Bei der Strecke Tübingen - Sigmarin"
+        },
+        {
+          "surface": "Hönbergtunnels",
+          "char_start": 7825,
+          "char_end": 7839,
+          "heading": "3.1 Lage und Beschreibung des Ereignisortes",
+          "page": 10,
+          "evidence": "rkennen, zwischen den Betriebsstellen Bf Storzingen und der Abzweigstelle (Abzw) Inzigkofen im Bereich des 326 m langen Hönbergtunnels. Vor und im Tunnel herrschte ein Gefälle von -8,34 ‰ in Richtung Inzigkofen. Die zulässige Geschwindigkeit im Bereich d"
+        },
+        {
+          "surface": "Hönbergtunnel",
+          "char_start": 9224,
+          "char_end": 9237,
+          "heading": "4.1.1 Stellungnahme des Tf",
+          "page": 15,
+          "evidence": "wangsbremsung erhalten. Auf dem maschinentechnischen Display (MTD) seien beide Fahrzeuge angezeigt worden. Kurz vor dem Hönbergtunnel habe er wieder diese Meldung und eine Zwangsbremsung erhalten. Nachdem der Zug stand, habe er den Fahrdienstleiter (Fdl"
+        },
+        {
+          "surface": "Hönbergtunnel",
+          "char_start": 13593,
+          "char_end": 13606,
+          "heading": "4.5 Untersuchung der betrieblichen Abläufe des Infrastrukturbetreibers",
+          "page": 18,
+          "evidence": "en Fdl Sigmaringen über den erneuten Halt wegen einer Störmeldung. Der Tf teilte dabei sowohl seinen Standort am Hönbergtunnel als auch den Beginn der Störungssuche mit. In Abs�mmung mit dem Tf nahm darau�i n der Fdl Sigmaringen die Fahrtstellung"
+        },
+        {
+          "surface": "Hönbergtunnel",
+          "char_start": 16056,
+          "char_end": 16069,
+          "heading": "4.6.1 Auswertung EFR führendes Fahrzeug",
+          "page": 20,
+          "evidence": "e auf eine weitere Zwangsbremsung hindeutete. Der Zug kam um 14:17:32 Uhr nach 115 m bei km 80,450 mit der Zugspitze im Hönbergtunnel erneut zum S�llstand. Im weiteren Verlauf war die Spur ' Lu� ' durchgehend nicht gezeichnet, d. h. der Druck der HLL la"
+        },
+        {
+          "surface": "Hönbergtunnel",
+          "char_start": 24088,
+          "char_end": 24101,
+          "heading": "5.1 Ereignisrekonstruktion",
+          "page": 29,
+          "evidence": "ahrzeugsei�g eingeleiteten Zwangsbremsung wieder zum S�llstand. Die Zugspitze der ersten Einheit befand sich bereits im Hönbergtunnel ca. in km 80,450. Der Tf informierte den zuständigen Fdl Sigmaringen von der erneuten Störung und der nun beabsich�gten"
+        }
+      ]
+    },
+    {
+      "name": "80,450",
+      "surfaces": [
+        "80,450",
+        "km 80,450"
+      ],
+      "category": "kilometre post",
+      "relation": "site",
+      "relation_detail": "start of runaway movement",
+      "confidence": 1.0,
+      "mentions": [
+        {
+          "surface": "80,450",
+          "char_start": 283,
+          "char_end": 289,
+          "heading": "Gefährliches Ereignis im Eisenbahnbetrieb",
+          "page": 1,
+          "evidence": "g am Fahrzeug = Storzingen - Inzigkofen. Streckennummer:, Störung am Fahrzeug = 4630. Kilometer:, Störung am Fahrzeug = 80,450 Störung am Fahrzeug, 24.10.2019, Storzingen - Inzigkofen Veröffentlicht durch: Bundesstelle für Eisenbahnunfalluntersuc"
+        },
+        {
+          "surface": "km 80,450",
+          "char_start": 16025,
+          "char_end": 16034,
+          "heading": "4.6.1 Auswertung EFR führendes Fahrzeug",
+          "page": 20,
+          "evidence": "kung in der HLL registriert, die auf eine weitere Zwangsbremsung hindeutete. Der Zug kam um 14:17:32 Uhr nach 115 m bei km 80,450 mit der Zugspitze im Hönbergtunnel erneut zum S�llstand. Im weiteren Verlauf war die Spur ' Lu� ' durchgehend nicht gez"
+        },
+        {
+          "surface": "80,450",
+          "char_start": 16028,
+          "char_end": 16034,
+          "heading": "4.6.1 Auswertung EFR führendes Fahrzeug",
+          "page": 20,
+          "evidence": "g in der HLL registriert, die auf eine weitere Zwangsbremsung hindeutete. Der Zug kam um 14:17:32 Uhr nach 115 m bei km 80,450 mit der Zugspitze im Hönbergtunnel erneut zum S�llstand. Im weiteren Verlauf war die Spur ' Lu� ' durchgehend nicht gez"
+        },
+        {
+          "surface": "km 80,450",
+          "char_start": 24109,
+          "char_end": 24118,
+          "heading": "5.1 Ereignisrekonstruktion",
+          "page": 29,
+          "evidence": "teten Zwangsbremsung wieder zum S�llstand. Die Zugspitze der ersten Einheit befand sich bereits im Hönbergtunnel ca. in km 80,450. Der Tf informierte den zuständigen Fdl Sigmaringen von der erneuten Störung und der nun beabsich�gten Störungssuche. D"
+        },
+        {
+          "surface": "80,450",
+          "char_start": 24112,
+          "char_end": 24118,
+          "heading": "5.1 Ereignisrekonstruktion",
+          "page": 29,
+          "evidence": "en Zwangsbremsung wieder zum S�llstand. Die Zugspitze der ersten Einheit befand sich bereits im Hönbergtunnel ca. in km 80,450. Der Tf informierte den zuständigen Fdl Sigmaringen von der erneuten Störung und der nun beabsich�gten Störungssuche. D"
+        }
+      ]
+    },
+    {
+      "name": "80,920",
+      "surfaces": [
+        "80,920",
+        "km 80,920"
+      ],
+      "category": "kilometre post",
+      "relation": "site",
+      "relation_detail": "end of runaway movement",
+      "confidence": 1.0,
+      "mentions": [
+        {
+          "surface": "km 80,920",
+          "char_start": 27243,
+          "char_end": 27252,
+          "heading": "5.1 Ereignisrekonstruktion",
+          "page": 30,
+          "evidence": "peicherbremse anlegen. Das Fahrzeug kam nach 9 min 16 s ca. um 14:50 Uhr nach einer zurückgelegten Strecke von 470 m in km 80,920 wieder zum S�llstand."
+        },
+        {
+          "surface": "80,920",
+          "char_start": 27246,
+          "char_end": 27252,
+          "heading": "5.1 Ereignisrekonstruktion",
+          "page": 30,
+          "evidence": "cherbremse anlegen. Das Fahrzeug kam nach 9 min 16 s ca. um 14:50 Uhr nach einer zurückgelegten Strecke von 470 m in km 80,920 wieder zum S�llstand."
+        }
+      ]
+    },
+    {
+      "name": "79,36",
+      "surfaces": [
+        "79,36",
+        "km 79,36"
+      ],
+      "category": "kilometre post",
+      "relation": "route_point",
+      "relation_detail": "location of initial emergency brake",
+      "confidence": 0.95,
+      "mentions": [
+        {
+          "surface": "km 79,36",
+          "char_start": 15489,
+          "char_end": 15497,
+          "heading": "4.6.1 Auswertung EFR führendes Fahrzeug",
+          "page": 20,
+          "evidence": "im folgenden Streckenabschnit nicht überschritten. Um 14:14:04 Uhr wurde bei einer Geschwindigkeit von 99 km/h ca. in km 79,36 eine starke Druckabsenkung in der HLL registriert. Die Ursache dieser Zwangsbremsung ist aus dieser Datenspeicherung he"
+        },
+        {
+          "surface": "79,36",
+          "char_start": 15492,
+          "char_end": 15497,
+          "heading": "4.6.1 Auswertung EFR führendes Fahrzeug",
+          "page": 20,
+          "evidence": "folgenden Streckenabschnit nicht überschritten. Um 14:14:04 Uhr wurde bei einer Geschwindigkeit von 99 km/h ca. in km 79,36 eine starke Druckabsenkung in der HLL registriert. Die Ursache dieser Zwangsbremsung ist aus dieser Datenspeicherung he"
+        }
+      ]
+    },
+    {
+      "name": "79,6",
+      "surfaces": [
+        "79,6",
+        "Streckenkilometer 79,6"
+      ],
+      "category": "kilometre post",
+      "relation": "route_point",
+      "relation_detail": "initial stop location",
+      "confidence": 0.95,
+      "mentions": [
+        {
+          "surface": "Streckenkilometer 79,6",
+          "char_start": 15683,
+          "char_end": 15705,
+          "heading": "4.6.1 Auswertung EFR führendes Fahrzeug",
+          "page": 20,
+          "evidence": "eser Zwangsbremsung ist aus dieser Datenspeicherung heraus nicht erkennbar. In der Folge kam der Zug nach 280 m ca. bei Streckenkilometer 79,6 um 14:14:41 Uhr zum S�llstand. Nachdem der Druck der HLL wieder aufgefüllt war, wurde die Fahrt um 14:16:06 Uhr wieder"
+        },
+        {
+          "surface": "79,6",
+          "char_start": 15701,
+          "char_end": 15705,
+          "heading": "4.6.1 Auswertung EFR führendes Fahrzeug",
+          "page": 20,
+          "evidence": "g ist aus dieser Datenspeicherung heraus nicht erkennbar. In der Folge kam der Zug nach 280 m ca. bei Streckenkilometer 79,6 um 14:14:41 Uhr zum S�llstand. Nachdem der Druck der HLL wieder aufgefüllt war, wurde die Fahrt um 14:16:06 Uhr wieder"
+        }
+      ]
+    },
+    {
+      "name": "Blocksignal 1A",
+      "surfaces": [
+        "Blocksignals 1A",
+        "Blocksignal 1A"
+      ],
+      "category": "signal",
+      "relation": "route_point",
+      "relation_detail": "signal ahead reset to stop",
+      "confidence": 0.95,
+      "mentions": [
+        {
+          "surface": "Blocksignals 1A",
+          "char_start": 13767,
+          "char_end": 13782,
+          "heading": "4.5 Untersuchung der betrieblichen Abläufe des Infrastrukturbetreibers",
+          "page": 18,
+          "evidence": "t. In Abs�mmung mit dem Tf nahm darau�i n der Fdl Sigmaringen die Fahrtstellung des ca. 1,6 km vor dem Zug befindlichen Blocksignals 1A der Abzw Inzigkofen zurück (siehe Gleislageskizze). Der Fdl Storzingen wurde um 14:55 Uhr von der Zugbegleiterin über d"
+        },
+        {
+          "surface": "Blocksignal 1A",
+          "char_start": 24363,
+          "char_end": 24377,
+          "heading": "5.1 Ereignisrekonstruktion",
+          "page": 29,
+          "evidence": "einer längeren Dauer zu rechnen war, stellte der Fdl Sigmaringen in Abs�mmung mit dem Tf das noch vor dem Zug liegende Blocksignal 1A der Abzw Inzigkofen wieder auf Halt. Der Tf informierte die Zugbegleiterin, die sich darau�in in den Führerstand begab"
+        }
+      ]
+    },
+    {
+      "name": "Tübingen",
+      "surfaces": [
+        "Tübingen"
+      ],
+      "category": "station",
+      "relation": "route_point",
+      "relation_detail": "intermediate route station",
+      "confidence": 0.95,
+      "mentions": [
+        {
+          "surface": "Tübingen",
+          "char_start": 4891,
+          "char_end": 4899,
+          "heading": "Störung am Fahrzeug, 24.10.2019, Storzingen - Inzigkofen",
+          "page": 31,
+          "evidence": "ichtlich nicht nachhal�g besei�gt werden. Die gleichar�ge Störung offenbarte sich auf der sehr bogenreichen Strecke von Tübingen nach Sigmaringen erneut und löste die Ereigniskete aus. Die von der Überwachungseinrichtung de s VT diagnos�zierten Zug"
+        },
+        {
+          "surface": "Tübingen",
+          "char_start": 6888,
+          "char_end": 6896,
+          "heading": "3.1 Lage und Beschreibung des Ereignisortes",
+          "page": 10,
+          "evidence": "h den Hönbergtunnel und weiter in Richtung Sigmaringen. ## 3.1 Lage und Beschreibung des Ereignisortes Bei der Strecke Tübingen - Sigmaringen handelte es sich um eine eingleisige nichtelektrifizierte Hauptbahn mit einer maximal zulässigen Höchstge"
+        },
+        {
+          "surface": "Tübingen",
+          "char_start": 17120,
+          "char_end": 17128,
+          "heading": "4.6.3 Auswertung Diagnosespeicher führendes Fahrzeug",
+          "page": 22,
+          "evidence": "Die aufgezeichneten Uhrzeiten waren um 39 Sekunden zur EFR-Aufzeichnung versetzt. Für die Zugfahrt ab Stutgart Hbf über Tübingen bis Storzingen waren keine Fehlermeldungen aufgezeichnet. Gemäß Abb. 7 erschien um 14:13:25 Uhr (entspricht EFR-Zeit 14"
+        },
+        {
+          "surface": "Tübingen",
+          "char_start": 19671,
+          "char_end": 19679,
+          "heading": "4.7 Untersuchung von Fahrzeugen",
+          "page": 26,
+          "evidence": "Zugsicherungssystem, 1 = PZB und GNT. Bremsbauart, 1 = KE-R-A-Mg-H (D) Die Fahrzeuge wurden auf der Strecke Stutgart - Tübingen - Sigmaringen - Aulendorf überwiegend in Mehrfachtrak�on eingesetzt. Die Triebwagen sind mit einer automa�schen Scharfe"
+        }
+      ]
+    },
+    {
+      "name": "Albstadt-Ebingen",
+      "surfaces": [
+        "Albstadt-Ebingen"
+      ],
+      "category": "station",
+      "relation": "route_point",
+      "relation_detail": "last scheduled stop",
+      "confidence": 1.0,
+      "mentions": [
+        {
+          "surface": "Albstadt-Ebingen",
+          "char_start": 15294,
+          "char_end": 15310,
+          "heading": "4.6.1 Auswertung EFR führendes Fahrzeug",
+          "page": 20,
+          "evidence": "hfahrplans. Abbildung 5: EFR-Geschwindigkeit führendes Fahrzeug Um 14:01:36 Uhr war die Abfahrt am letzten Haltebahnhof Albstadt-Ebingen registriert. Die zulässigen Höchstgeschwindigkeiten wurden im folgenden Streckenabschnit nicht überschritten. Um 14:14"
+        }
+      ]
+    },
+    {
+      "name": "Sigmaringen",
+      "surfaces": [
+        "Sigmaringen"
+      ],
+      "category": "station",
+      "relation": "route_point",
+      "relation_detail": "train destination",
+      "confidence": 1.0,
+      "mentions": [
+        {
+          "surface": "Sigmaringen",
+          "char_start": 3224,
+          "char_end": 3235,
+          "heading": "Störung am Fahrzeug, 24.10.2019, Storzingen - Inzigkofen",
+          "page": 17,
+          "evidence": "teils nicht mehr evakuiert. Diese wurden mit dem zweiten Zugteil nach Räumung der Strecke durch den ersten Zugteil nach Sigmaringen befördert. Im weiteren Verlauf des Ereignisses hate der Tf es entgegen mehrerer Vorgaben im Regelwerk versäumt, vor Ver"
+        },
+        {
+          "surface": "Sigmaringen",
+          "char_start": 4905,
+          "char_end": 4916,
+          "heading": "Störung am Fahrzeug, 24.10.2019, Storzingen - Inzigkofen",
+          "page": 31,
+          "evidence": "nachhal�g besei�gt werden. Die gleichar�ge Störung offenbarte sich auf der sehr bogenreichen Strecke von Tübingen nach Sigmaringen erneut und löste die Ereigniskete aus. Die von der Überwachungseinrichtung de s VT diagnos�zierten Zugtrennung führte z"
+        },
+        {
+          "surface": "Sigmaringen",
+          "char_start": 5414,
+          "char_end": 5425,
+          "heading": "Störung am Fahrzeug, 24.10.2019, Storzingen - Inzigkofen",
+          "page": 31,
+          "evidence": "hrdungen einen Sicherheitsgewinn dar und ist demzufolge nicht zu beanstanden. Trotz des deutlichen Gefälles in Richtung Sigmaringen rollte der Triebwagen mit einer rela�v geringen und konstanten Geschwindigkeit in Richtung Inzigkofen. Dies bewirkte da"
+        },
+        {
+          "surface": "Sigmaringen",
+          "char_start": 6811,
+          "char_end": 6822,
+          "heading": "2.1 Kurzbeschreibung des Ereignisses",
+          "page": 9,
+          "evidence": "nden besetzte vordere Triebwageneinheit des IRE 3257 führerlos ca. 470 m durch den Hönbergtunnel und weiter in Richtung Sigmaringen. ## 3.1 Lage und Beschreibung des Ereignisortes Bei der Strecke Tübingen - Sigmaringen handelte es sich um eine eingle"
+        },
+        {
+          "surface": "Sigmaringen",
+          "char_start": 6899,
+          "char_end": 6910,
+          "heading": "3.1 Lage und Beschreibung des Ereignisortes",
+          "page": 10,
+          "evidence": "rgtunnel und weiter in Richtung Sigmaringen. ## 3.1 Lage und Beschreibung des Ereignisortes Bei der Strecke Tübingen - Sigmaringen handelte es sich um eine eingleisige nichtelektrifizierte Hauptbahn mit einer maximal zulässigen Höchstgeschwindigkeit"
+        },
+        {
+          "surface": "Sigmaringen",
+          "char_start": 9359,
+          "char_end": 9370,
+          "heading": "4.1.1 Stellungnahme des Tf",
+          "page": 15,
+          "evidence": "abe er wieder diese Meldung und eine Zwangsbremsung erhalten. Nachdem der Zug stand, habe er den Fahrdienstleiter (Fdl) Sigmaringen informiert, dass er eine Störungssuche durchführen müsse. Um den Kuppelzustand visuell zu überprüfen, sei er nach hinte"
+        },
+        {
+          "surface": "Sigmaringen",
+          "char_start": 12999,
+          "char_end": 13010,
+          "heading": "4.5 Untersuchung der betrieblichen Abläufe des Infrastrukturbetreibers",
+          "page": 18,
+          "evidence": "anisches Stellwerk und wurde örtlich bedient. Die Abzw Inzigkofen wurde vom Fdl des elektronischen Stellwerks (Estw) in Sigmaringen ferngestellt. Die Strecke verfügte über selbstä�gen Streckenblock. Die Zugfunkgespräche im Zusammenhang mit dem Ereigni"
+        },
+        {
+          "surface": "Sigmaringen",
+          "char_start": 13196,
+          "char_end": 13207,
+          "heading": "4.5 Untersuchung der betrieblichen Abläufe des Infrastrukturbetreibers",
+          "page": 18,
+          "evidence": ". Die Zugfunkgespräche im Zusammenhang mit dem Ereignis liegen der BEU vor und wurden ausgewertet. Der Fdl im Estw Sigmaringen wurde vom Tf des IRE 3257 über Zugfunk um 14:14 Uhr über die erste Zwangsbremsung informiert. Um 14:16 Uhr ert"
+        },
+        {
+          "surface": "Sigmaringen",
+          "char_start": 13482,
+          "char_end": 13493,
+          "heading": "4.5 Untersuchung der betrieblichen Abläufe des Infrastrukturbetreibers",
+          "page": 18,
+          "evidence": "Weiterfahrt nachdem dieser seine Fahrbereitscha� mitgeteilt hate. Um 14:17 Uhr informierte der Tf den Fdl Sigmaringen über den erneuten Halt wegen einer Störmeldung. Der Tf teilte dabei sowohl seinen Standort am Hönbergtunnel als au"
+        },
+        {
+          "surface": "Sigmaringen",
+          "char_start": 13697,
+          "char_end": 13708,
+          "heading": "4.5 Untersuchung der betrieblichen Abläufe des Infrastrukturbetreibers",
+          "page": 18,
+          "evidence": "nen Standort am Hönbergtunnel als auch den Beginn der Störungssuche mit. In Abs�mmung mit dem Tf nahm darau�i n der Fdl Sigmaringen die Fahrtstellung des ca. 1,6 km vor dem Zug befindlichen Blocksignals 1A der Abzw Inzigkofen zurück (siehe Gleislagesk"
+        },
+        {
+          "surface": "Sigmaringen",
+          "char_start": 19682,
+          "char_end": 19693,
+          "heading": "4.7 Untersuchung von Fahrzeugen",
+          "page": 26,
+          "evidence": "ngssystem, 1 = PZB und GNT. Bremsbauart, 1 = KE-R-A-Mg-H (D) Die Fahrzeuge wurden auf der Strecke Stutgart - Tübingen - Sigmaringen - Aulendorf überwiegend in Mehrfachtrak�on eingesetzt. Die Triebwagen sind mit einer automa�schen Scharfenbergkupplung"
+        },
+        {
+          "surface": "Sigmaringen",
+          "char_start": 23238,
+          "char_end": 23249,
+          "heading": "5.1 Ereignisrekonstruktion",
+          "page": 29,
+          "evidence": "rt. ## 5.1 Ereignisrekonstruktion Der in Doppeltrak�on verkehrende IRE 3257 erhielt bei seiner Fahrt von Stutgart nach Sigmaringen auf dem Streckenabschnit Storzingen - Inzigkofen aufgrund einer Kontaktstörung in der E-Kupplung eine Störmeldung über"
+        },
+        {
+          "surface": "Sigmaringen",
+          "char_start": 23511,
+          "char_end": 23522,
+          "heading": "5.1 Ereignisrekonstruktion",
+          "page": 29,
+          "evidence": "ennung. In deren Folge löste das Fahrzeu g intern eine Zwangsbremsung bis zum S�llstand aus. Der Tf informierte den Fdl Sigmaringen über den Halt auf der freien Strecke. Nach dem Qui�eren der Störung au f dem MTD konnte der Tf um 14:16 Uhr wieder weit"
+        },
+        {
+          "surface": "Sigmaringen",
+          "char_start": 24159,
+          "char_end": 24170,
+          "heading": "5.1 Ereignisrekonstruktion",
+          "page": 29,
+          "evidence": "spitze der ersten Einheit befand sich bereits im Hönbergtunnel ca. in km 80,450. Der Tf informierte den zuständigen Fdl Sigmaringen von der erneuten Störung und der nun beabsich�gten Störungssuche. Da mit einer längeren Dauer zu rechnen war, stellte d"
+        },
+        {
+          "surface": "Sigmaringen",
+          "char_start": 24297,
+          "char_end": 24308,
+          "heading": "5.1 Ereignisrekonstruktion",
+          "page": 29,
+          "evidence": "r erneuten Störung und der nun beabsich�gten Störungssuche. Da mit einer längeren Dauer zu rechnen war, stellte der Fdl Sigmaringen in Abs�mmung mit dem Tf das noch vor dem Zug liegende Blocksignal 1A der Abzw Inzigkofen wieder auf Halt. Der Tf inform"
+        }
+      ]
+    }
+  ]
+}

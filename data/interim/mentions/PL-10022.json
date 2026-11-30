@@ -1,0 +1,1823 @@
+{
+  "doc_id": "PL-10022",
+  "model_version": "gemini-3.7-flash",
+  "entities": [
+    {
+      "name": "Szczecin Port Centralny",
+      "surfaces": [
+        "Szczecin Port Centralny"
+      ],
+      "category": "station",
+      "relation": "route_point",
+      "relation_detail": "origin of train no. 844000",
+      "confidence": 1.0,
+      "mentions": [
+        {
+          "surface": "Szczecin Port Centralny",
+          "char_start": 100,
+          "char_end": 123,
+          "heading": "Type of event:",
+          "page": 4,
+          "evidence": "## Type of event: Event description: Railway incident. Train no. 844000 riding on the route between Szczecin Port Centralny - Chałupki operated by the railway undertaking PKP Cargo S.A. entered Gogolin station at the permissive signal on semap"
+        },
+        {
+          "surface": "Szczecin Port Centralny",
+          "char_start": 5459,
+          "char_end": 5482,
+          "heading": "1.1. Description of the event type",
+          "page": 11,
+          "evidence": "n station. ## 1.1. Description of the event type Railway incident consisting in the entry of a train no. 844000, route Szczecin Port Centralny - Chałupki of the carrier PKP Cargo S.A., served by electric traction on the enabling signal on the semaphore Z 1/2 on"
+        },
+        {
+          "surface": "Szczecin Port Centralny",
+          "char_start": 8851,
+          "char_end": 8874,
+          "heading": "1.7. Description and identifiers of trains and their composition including associated rolling stock and registration numbers",
+          "page": 13,
+          "evidence": "ains and their composition including associated rolling stock and registration numbers Train no. 844000 on the route of Szczecin Port Centralny - Chałupki of the carrier PKP Cargo S.A. consisted of an electric locomotive, series ET22-932 and 22 loaded, covered Ha"
+        },
+        {
+          "surface": "Szczecin Port Centralny",
+          "char_start": 37391,
+          "char_end": 37414,
+          "heading": "1. Summary of analysis and conclusions on the causes of the incident",
+          "page": 30,
+          "evidence": "ysis and conclusions on the causes of the incident The Investigation Team discovered: - Train no. 844000 of the route Szczecin Port Centralny - Chałupki of the carrier PKP Cargo S.A. entered Gogolin station on the permissive signal on semaphore Z 1/2 on the fi"
+        }
+      ]
+    },
+    {
+      "name": "Chałupki",
+      "surfaces": [
+        "Chałupki"
+      ],
+      "category": "station",
+      "relation": "route_point",
+      "relation_detail": "destination of train no. 844000",
+      "confidence": 1.0,
+      "mentions": [
+        {
+          "surface": "Chałupki",
+          "char_start": 126,
+          "char_end": 134,
+          "heading": "Type of event:",
+          "page": 4,
+          "evidence": "e of event: Event description: Railway incident. Train no. 844000 riding on the route between Szczecin Port Centralny - Chałupki operated by the railway undertaking PKP Cargo S.A. entered Gogolin station at the permissive signal on semaphore Z 1/2"
+        },
+        {
+          "surface": "Chałupki",
+          "char_start": 5485,
+          "char_end": 5493,
+          "heading": "1.1. Description of the event type",
+          "page": 11,
+          "evidence": "ption of the event type Railway incident consisting in the entry of a train no. 844000, route Szczecin Port Centralny - Chałupki of the carrier PKP Cargo S.A., served by electric traction on the enabling signal on the semaphore Z 1/2 on the non-ele"
+        },
+        {
+          "surface": "Chałupki",
+          "char_start": 8877,
+          "char_end": 8885,
+          "heading": "1.7. Description and identifiers of trains and their composition including associated rolling stock and registration numbers",
+          "page": 13,
+          "evidence": "including associated rolling stock and registration numbers Train no. 844000 on the route of Szczecin Port Centralny - Chałupki of the carrier PKP Cargo S.A. consisted of an electric locomotive, series ET22-932 and 22 loaded, covered Habbiins, H,"
+        },
+        {
+          "surface": "Chałupki",
+          "char_start": 37418,
+          "char_end": 37426,
+          "heading": "1. Summary of analysis and conclusions on the causes of the incident",
+          "page": 30,
+          "evidence": "causes of the incident The Investigation Team discovered: - Train no. 844000 of the route Szczecin Port Centralny - Chałupki of the carrier PKP Cargo S.A. entered Gogolin station on the permissive signal on semaphore Z 1/2 on the fixed route, c"
+        }
+      ]
+    },
+    {
+      "name": "Gogolin",
+      "surfaces": [
+        "Gogolin",
+        "Gogolin station"
+      ],
+      "category": "station",
+      "relation": "site",
+      "relation_detail": "incident station",
+      "confidence": 1.0,
+      "mentions": [
+        {
+          "surface": "Gogolin",
+          "char_start": 194,
+          "char_end": 201,
+          "heading": "Type of event:",
+          "page": 4,
+          "evidence": "ding on the route between Szczecin Port Centralny - Chałupki operated by the railway undertaking PKP Cargo S.A. entered Gogolin station at the permissive signal on semaphore Z 1/2 on the hardened track of the route, travelling from 2 6. This train"
+        },
+        {
+          "surface": "Gogolin station",
+          "char_start": 194,
+          "char_end": 209,
+          "heading": "Type of event:",
+          "page": 4,
+          "evidence": "ding on the route between Szczecin Port Centralny - Chałupki operated by the railway undertaking PKP Cargo S.A. entered Gogolin station at the permissive signal on semaphore Z 1/2 on the hardened track of the route, travelling from 2 6. This train moved o"
+        },
+        {
+          "surface": "Gogolin",
+          "char_start": 934,
+          "char_end": 941,
+          "heading": "Type of event:",
+          "page": 4,
+          "evidence": "Event date: 05.02.2021, 09:37 a.m. Event location: Railway line no. 136 Kędzierzyn Koźle - Opole Groszowice track no. 6 Gogolin station, 22,400 km (50.497464N, 18.014500E). ## 6. Description of the level of cooperation proposed by the units invol"
+        },
+        {
+          "surface": "Gogolin station",
+          "char_start": 934,
+          "char_end": 949,
+          "heading": "Type of event:",
+          "page": 4,
+          "evidence": "Event date: 05.02.2021, 09:37 a.m. Event location: Railway line no. 136 Kędzierzyn Koźle - Opole Groszowice track no. 6 Gogolin station, 22,400 km (50.497464N, 18.014500E). ## 6. Description of the level of cooperation proposed by the units involved in t"
+        },
+        {
+          "surface": "Gogolin",
+          "char_start": 2181,
+          "char_end": 2188,
+          "heading": "10. Other information relevant to the proceedings",
+          "page": 9,
+          "evidence": "after the incident. After 09:30, the point operator received information from the train dispatcher on duty at Gogolin station that a runway had been prepared for a freight train from the direction of Górażdże on track 6. The point operat"
+        },
+        {
+          "surface": "Gogolin station",
+          "char_start": 2181,
+          "char_end": 2196,
+          "heading": "10. Other information relevant to the proceedings",
+          "page": 9,
+          "evidence": "after the incident. After 09:30, the point operator received information from the train dispatcher on duty at Gogolin station that a runway had been prepared for a freight train from the direction of Górażdże on track 6. The point operator prepa"
+        },
+        {
+          "surface": "Gogolin",
+          "char_start": 4925,
+          "char_end": 4932,
+          "heading": "10. Other information relevant to the proceedings",
+          "page": 10,
+          "evidence": "train stopped behind a junction on track no. 8. After the train had stopped, the driver contacted the dispatcher at the Gogolin station as well as his dispatcher about the incident over the radio. He remained in the locomotive while waiting for th"
+        },
+        {
+          "surface": "Gogolin station",
+          "char_start": 4925,
+          "char_end": 4940,
+          "heading": "10. Other information relevant to the proceedings",
+          "page": 10,
+          "evidence": "train stopped behind a junction on track no. 8. After the train had stopped, the driver contacted the dispatcher at the Gogolin station as well as his dispatcher about the incident over the radio. He remained in the locomotive while waiting for the arriva"
+        },
+        {
+          "surface": "Gogolin",
+          "char_start": 5333,
+          "char_end": 5340,
+          "heading": "10. Other information relevant to the proceedings",
+          "page": 10,
+          "evidence": "s to two carriages and the locomotive due to a power failure. The internal train schedule did not provide for a stop at Gogolin station. ## 1.1. Description of the event type Railway incident consisting in the entry of a train no. 844000, route S"
+        },
+        {
+          "surface": "Gogolin station",
+          "char_start": 5333,
+          "char_end": 5348,
+          "heading": "10. Other information relevant to the proceedings",
+          "page": 10,
+          "evidence": "s to two carriages and the locomotive due to a power failure. The internal train schedule did not provide for a stop at Gogolin station. ## 1.1. Description of the event type Railway incident consisting in the entry of a train no. 844000, route Szczecin"
+        },
+        {
+          "surface": "Gogolin",
+          "char_start": 5646,
+          "char_end": 5653,
+          "heading": "1.1. Description of the event type",
+          "page": 11,
+          "evidence": "erved by electric traction on the enabling signal on the semaphore Z 1/2 on the non-electrified side track no. 8 of the Gogolin station, instead of on the main additional track no. 6 due to an incorrectly set switch of the turnout switch no. 42 on"
+        },
+        {
+          "surface": "Gogolin station",
+          "char_start": 5646,
+          "char_end": 5661,
+          "heading": "1.1. Description of the event type",
+          "page": 11,
+          "evidence": "erved by electric traction on the enabling signal on the semaphore Z 1/2 on the non-electrified side track no. 8 of the Gogolin station, instead of on the main additional track no. 6 due to an incorrectly set switch of the turnout switch no. 42 on the rou"
+        },
+        {
+          "surface": "Gogolin",
+          "char_start": 6015,
+          "char_end": 6022,
+          "heading": "1.2. Date, exact time and place of event",
+          "page": 11,
+          "evidence": "irection back to track 6). ## 1.2. Date, exact time and place of event The incident occurred on 05.02.2021 at 09:37 at Gogolin station on track no. 6, at 22.40 km of railway line no. 136 Kędzierzyn Koźle - Opole Groszowice, area of executive sign"
+        },
+        {
+          "surface": "Gogolin station",
+          "char_start": 6015,
+          "char_end": 6030,
+          "heading": "1.2. Date, exact time and place of event",
+          "page": 11,
+          "evidence": "irection back to track 6). ## 1.2. Date, exact time and place of event The incident occurred on 05.02.2021 at 09:37 at Gogolin station on track no. 6, at 22.40 km of railway line no. 136 Kędzierzyn Koźle - Opole Groszowice, area of executive signal box G"
+        },
+        {
+          "surface": "Gogolin",
+          "char_start": 6486,
+          "char_end": 6493,
+          "heading": "1.2. Date, exact time and place of event",
+          "page": 11,
+          "evidence": "of the site (source: Geoportal). The incident occurred in the district operated from executive control station Gg-2 at Gogolin station. The weather conditions at the time of the incident did not limit visibility or affect the occurrence of the in"
+        },
+        {
+          "surface": "Gogolin station",
+          "char_start": 6486,
+          "char_end": 6501,
+          "heading": "1.2. Date, exact time and place of event",
+          "page": 11,
+          "evidence": "of the site (source: Geoportal). The incident occurred in the district operated from executive control station Gg-2 at Gogolin station. The weather conditions at the time of the incident did not limit visibility or affect the occurrence of the incident."
+        },
+        {
+          "surface": "Gogolin",
+          "char_start": 6925,
+          "char_end": 6932,
+          "heading": "1.5. Description of other effects, including the impact of the event on the regular activities of the entities involved",
+          "page": 13,
+          "evidence": "g the impact of the event on the regular activities of the entities involved Train traffic on track 2 of the Górażdże - Gogolin route was suspended from 09:55 to 11:30 due to the incident. 9 trains were delayed for a total of 444 minutes. Replacem"
+        },
+        {
+          "surface": "Gogolin",
+          "char_start": 7341,
+          "char_end": 7348,
+          "heading": "1.6. Identification of persons, their functions and entities involved, including possible links with contractors or other relevant parties",
+          "page": 13,
+          "evidence": "rties The Investigation Team identified persons directly linked to the event: - the point operator of the point Gg2 at Gogolin station - an employee of PKP PLK S.A. Zakład Linii Kolejowych w Opolu, Sekcja Eksploatacji Opole Główne, - train dispat"
+        },
+        {
+          "surface": "Gogolin station",
+          "char_start": 7341,
+          "char_end": 7356,
+          "heading": "1.6. Identification of persons, their functions and entities involved, including possible links with contractors or other relevant parties",
+          "page": 13,
+          "evidence": "rties The Investigation Team identified persons directly linked to the event: - the point operator of the point Gg2 at Gogolin station - an employee of PKP PLK S.A. Zakład Linii Kolejowych w Opolu, Sekcja Eksploatacji Opole Główne, - train dispatcher of"
+        },
+        {
+          "surface": "Gogolin",
+          "char_start": 7498,
+          "char_end": 7505,
+          "heading": "1.6. Identification of persons, their functions and entities involved, including possible links with contractors or other relevant parties",
+          "page": 13,
+          "evidence": "PLK S.A. Zakład Linii Kolejowych w Opolu, Sekcja Eksploatacji Opole Główne, - train dispatcher of the command box Gg at Gogolin station - an employee of PKP PLK S.A. Zakład Linii Kolejowych w Opolu, Sekcja Eksploatacji Opole Główne, - train driver"
+        },
+        {
+          "surface": "Gogolin station",
+          "char_start": 7498,
+          "char_end": 7513,
+          "heading": "1.6. Identification of persons, their functions and entities involved, including possible links with contractors or other relevant parties",
+          "page": 13,
+          "evidence": "PLK S.A. Zakład Linii Kolejowych w Opolu, Sekcja Eksploatacji Opole Główne, - train dispatcher of the command box Gg at Gogolin station - an employee of PKP PLK S.A. Zakład Linii Kolejowych w Opolu, Sekcja Eksploatacji Opole Główne, - train driver of the"
+        },
+        {
+          "surface": "Gogolin",
+          "char_start": 12793,
+          "char_end": 12800,
+          "heading": "1.9. All other information relevant to the description of the event and background information",
+          "page": 17,
+          "evidence": "box contains an entry stating that the book must be maintained in in full due to investment works being carried out at Gogolin station and adjacent routes. On the day of the incident, telephone instructions and reporting on the preparation of rou"
+        },
+        {
+          "surface": "Gogolin station",
+          "char_start": 12793,
+          "char_end": 12808,
+          "heading": "1.9. All other information relevant to the description of the event and background information",
+          "page": 17,
+          "evidence": "box contains an entry stating that the book must be maintained in in full due to investment works being carried out at Gogolin station and adjacent routes. On the day of the incident, telephone instructions and reporting on the preparation of route route"
+        },
+        {
+          "surface": "Gogolin",
+          "char_start": 12947,
+          "char_end": 12954,
+          "heading": "1.9. All other information relevant to the description of the event and background information",
+          "page": 17,
+          "evidence": "s. On the day of the incident, telephone instructions and reporting on the preparation of route routes were in force at Gogolin station. The conditions were not observed by the train dispatcher and the point operator. The Investigation Team found"
+        },
+        {
+          "surface": "Gogolin station",
+          "char_start": 12947,
+          "char_end": 12962,
+          "heading": "1.9. All other information relevant to the description of the event and background information",
+          "page": 17,
+          "evidence": "s. On the day of the incident, telephone instructions and reporting on the preparation of route routes were in force at Gogolin station. The conditions were not observed by the train dispatcher and the point operator. The Investigation Team found the abov"
+        },
+        {
+          "surface": "Gogolin",
+          "char_start": 13422,
+          "char_end": 13429,
+          "heading": "2.1. The chain of discrete events leading up to the event, including: actions taken by the persons involved; operation of rolling stock and technical installations; operation of the operating system",
+          "page": 17,
+          "evidence": "s; operation of the operating system On 05.02.2021 at 09:20 a.m., a WMB-10 motor trolley No. 175 entered track No. 2 of Gogolin station as train no. 669234. After the motor trolley entered track no. 2, the signaller instructed the point operator t"
+        },
+        {
+          "surface": "Gogolin station",
+          "char_start": 13422,
+          "char_end": 13437,
+          "heading": "2.1. The chain of discrete events leading up to the event, including: actions taken by the persons involved; operation of rolling stock and technical installations; operation of the operating system",
+          "page": 17,
+          "evidence": "s; operation of the operating system On 05.02.2021 at 09:20 a.m., a WMB-10 motor trolley No. 175 entered track No. 2 of Gogolin station as train no. 669234. After the motor trolley entered track no. 2, the signaller instructed the point operator to carry"
+        },
+        {
+          "surface": "Gogolin",
+          "char_start": 15311,
+          "char_end": 15318,
+          "heading": "2.1. The chain of discrete events leading up to the event, including: actions taken by the persons involved; operation of rolling stock and technical installations; operation of the operating system",
+          "page": 18,
+          "evidence": "e the enabling signal on the home signal Z 1/2 . The driver of train no. 844000, was observing the route while entering Gogolin station and when he noticed that the route was pointing to the non-electrified track, he implemented sudden braking and"
+        },
+        {
+          "surface": "Gogolin station",
+          "char_start": 15311,
+          "char_end": 15326,
+          "heading": "2.1. The chain of discrete events leading up to the event, including: actions taken by the persons involved; operation of rolling stock and technical installations; operation of the operating system",
+          "page": 18,
+          "evidence": "e the enabling signal on the home signal Z 1/2 . The driver of train no. 844000, was observing the route while entering Gogolin station and when he noticed that the route was pointing to the non-electrified track, he implemented sudden braking and lowered"
+        },
+        {
+          "surface": "Gogolin",
+          "char_start": 15832,
+          "char_end": 15839,
+          "heading": "2.1. The chain of discrete events leading up to the event, including: actions taken by the persons involved; operation of rolling stock and technical installations; operation of the operating system",
+          "page": 18,
+          "evidence": "the efforts of the rescue and emergency services After stopping and securing the train, the engine driver notified the Gogolin station train dispatcher and the PKP Cargo S.A. dispatcher about the incident. The police were informed immediately af"
+        },
+        {
+          "surface": "Gogolin station",
+          "char_start": 15832,
+          "char_end": 15847,
+          "heading": "2.1. The chain of discrete events leading up to the event, including: actions taken by the persons involved; operation of rolling stock and technical installations; operation of the operating system",
+          "page": 18,
+          "evidence": "the efforts of the rescue and emergency services After stopping and securing the train, the engine driver notified the Gogolin station train dispatcher and the PKP Cargo S.A. dispatcher about the incident. The police were informed immediately after the"
+        },
+        {
+          "surface": "Gogolin",
+          "char_start": 21569,
+          "char_end": 21576,
+          "heading": "Procedure SMS-PW-11: Cooperation with the contractors of investment works",
+          "page": 20,
+          "evidence": "er. In particular, the conformity of the project documentation with the actual condition of the signalling equipment at Gogolin station was not adequately inspected, as documented by: -  The lack of interdependence of the switch of turnout no. 42"
+        },
+        {
+          "surface": "Gogolin station",
+          "char_start": 21569,
+          "char_end": 21584,
+          "heading": "Procedure SMS-PW-11: Cooperation with the contractors of investment works",
+          "page": 20,
+          "evidence": "er. In particular, the conformity of the project documentation with the actual condition of the signalling equipment at Gogolin station was not adequately inspected, as documented by: -  The lack of interdependence of the switch of turnout no. 42 on the"
+        },
+        {
+          "surface": "Gogolin",
+          "char_start": 22003,
+          "char_end": 22010,
+          "heading": "Procedure SMS-PW-11: Cooperation with the contractors of investment works",
+          "page": 20,
+          "evidence": "the enabling signal on the home signal Z 1/2 . -  The lack of the 'active key control board' at the signal box Gg2 at Gogolin station for switch locks built on non-independent switches on the routes. -  Placing the active keys for the switch lo"
+        },
+        {
+          "surface": "Gogolin station",
+          "char_start": 22003,
+          "char_end": 22018,
+          "heading": "Procedure SMS-PW-11: Cooperation with the contractors of investment works",
+          "page": 20,
+          "evidence": "the enabling signal on the home signal Z 1/2 . -  The lack of the 'active key control board' at the signal box Gg2 at Gogolin station for switch locks built on non-independent switches on the routes. -  Placing the active keys for the switch locks buil"
+        },
+        {
+          "surface": "Gogolin",
+          "char_start": 24818,
+          "char_end": 24825,
+          "heading": "Rolling stock.",
+          "page": 21,
+          "evidence": "ore and after the incident. The driving parameters of the train between 09:30 and 09:40 on the route between Górażdże - Gogolin are shown in the graph below with a description. Figure 4 - Diagram of the ET22-932 locomotive running parameters The d"
+        },
+        {
+          "surface": "Gogolin",
+          "char_start": 27109,
+          "char_end": 27116,
+          "heading": "Rolling stock.",
+          "page": 23,
+          "evidence": "e of SHP and CA vigilance buttons, distance travelled approximately 400 metres; - -09:36'30 - 09:40 locomotive stops at Gogolin station. The distance travelled during the recorded time, approximately 3,800 m. ## Technical installations - control"
+        },
+        {
+          "surface": "Gogolin station",
+          "char_start": 27109,
+          "char_end": 27124,
+          "heading": "Rolling stock.",
+          "page": 23,
+          "evidence": "e of SHP and CA vigilance buttons, distance travelled approximately 400 metres; - -09:36'30 - 09:40 locomotive stops at Gogolin station. The distance travelled during the recorded time, approximately 3,800 m. ## Technical installations - control and comm"
+        },
+        {
+          "surface": "Gogolin",
+          "char_start": 27328,
+          "char_end": 27335,
+          "heading": "Technical installations - control and command and signalling equipment.",
+          "page": 23,
+          "evidence": "cal installations - control and command and signalling equipment. On the day of the incident, works were carried out on Gogolin station in connection with the task: 'Works on the E30 railway line on the section Kędzierzyn Koźle - Opole Zachodnie i"
+        },
+        {
+          "surface": "Gogolin station",
+          "char_start": 27328,
+          "char_end": 27343,
+          "heading": "Technical installations - control and command and signalling equipment.",
+          "page": 23,
+          "evidence": "cal installations - control and command and signalling equipment. On the day of the incident, works were carried out on Gogolin station in connection with the task: 'Works on the E30 railway line on the section Kędzierzyn Koźle - Opole Zachodnie in the sc"
+        },
+        {
+          "surface": "Gogolin",
+          "char_start": 28365,
+          "char_end": 28372,
+          "heading": "Technical installations - control and command and signalling equipment.",
+          "page": 23,
+          "evidence": "losed with a pin lock in the default position (directing to track no. 6). Figure 5 - A section of the schematic plan of Gogolin station Figure 6 - A fragment of the signal relay circuit of main signal Z Figure 7 -- A fragment of Pu block release c"
+        },
+        {
+          "surface": "Gogolin station",
+          "char_start": 28365,
+          "char_end": 28380,
+          "heading": "Technical installations - control and command and signalling equipment.",
+          "page": 23,
+          "evidence": "losed with a pin lock in the default position (directing to track no. 6). Figure 5 - A section of the schematic plan of Gogolin station Figure 6 - A fragment of the signal relay circuit of main signal Z Figure 7 -- A fragment of Pu block release circuits"
+        },
+        {
+          "surface": "Gogolin",
+          "char_start": 37465,
+          "char_end": 37472,
+          "heading": "1. Summary of analysis and conclusions on the causes of the incident",
+          "page": 30,
+          "evidence": "discovered: - Train no. 844000 of the route Szczecin Port Centralny - Chałupki of the carrier PKP Cargo S.A. entered Gogolin station on the permissive signal on semaphore Z 1/2 on the fixed route, carrying out the route from 2 6. This train was"
+        },
+        {
+          "surface": "Gogolin station",
+          "char_start": 37465,
+          "char_end": 37480,
+          "heading": "1. Summary of analysis and conclusions on the causes of the incident",
+          "page": 30,
+          "evidence": "discovered: - Train no. 844000 of the route Szczecin Port Centralny - Chałupki of the carrier PKP Cargo S.A. entered Gogolin station on the permissive signal on semaphore Z 1/2 on the fixed route, carrying out the route from 2 6. This train was moving"
+        },
+        {
+          "surface": "Gogolin",
+          "char_start": 38252,
+          "char_end": 38259,
+          "heading": "1. Summary of analysis and conclusions on the causes of the incident",
+          "page": 30,
+          "evidence": "le due to the failure of the dependency circuits on the electrical path. - On the day of the incident, train traffic at Gogolin station was being operated under the Temporary Regulations for the reconstruction of control and command and signalling"
+        },
+        {
+          "surface": "Gogolin station",
+          "char_start": 38252,
+          "char_end": 38267,
+          "heading": "1. Summary of analysis and conclusions on the causes of the incident",
+          "page": 30,
+          "evidence": "le due to the failure of the dependency circuits on the electrical path. - On the day of the incident, train traffic at Gogolin station was being operated under the Temporary Regulations for the reconstruction of control and command and signalling equipme"
+        },
+        {
+          "surface": "Gogolin",
+          "char_start": 39641,
+          "char_end": 39648,
+          "heading": "1. Summary of analysis and conclusions on the causes of the incident",
+          "page": 30,
+          "evidence": "was no proper check of the conformity of the project documentation with the actual state of the signalling equipment at Gogolin station. The Investigation Team concluded that contributing factors to the incident included: -  The lack of the 'acti"
+        },
+        {
+          "surface": "Gogolin station",
+          "char_start": 39641,
+          "char_end": 39656,
+          "heading": "1. Summary of analysis and conclusions on the causes of the incident",
+          "page": 30,
+          "evidence": "was no proper check of the conformity of the project documentation with the actual state of the signalling equipment at Gogolin station. The Investigation Team concluded that contributing factors to the incident included: -  The lack of the 'active key c"
+        },
+        {
+          "surface": "Gogolin",
+          "char_start": 39815,
+          "char_end": 39822,
+          "heading": "1. Summary of analysis and conclusions on the causes of the incident",
+          "page": 30,
+          "evidence": "contributing factors to the incident included: -  The lack of the 'active key control board' at the signal box Gg2 at Gogolin station for switch locks built on non-independent switches on the routes. -  Placing the active keys for the switch lo"
+        },
+        {
+          "surface": "Gogolin station",
+          "char_start": 39815,
+          "char_end": 39830,
+          "heading": "1. Summary of analysis and conclusions on the causes of the incident",
+          "page": 30,
+          "evidence": "contributing factors to the incident included: -  The lack of the 'active key control board' at the signal box Gg2 at Gogolin station for switch locks built on non-independent switches on the routes. -  Placing the active keys for the switch locks buil"
+        }
+      ]
+    },
+    {
+      "name": "Górażdże",
+      "surfaces": [
+        "Górażdże"
+      ],
+      "category": "station",
+      "relation": "route_point",
+      "relation_detail": "train approached from Górażdże",
+      "confidence": 1.0,
+      "mentions": [
+        {
+          "surface": "Górażdże",
+          "char_start": 2271,
+          "char_end": 2279,
+          "heading": "10. Other information relevant to the proceedings",
+          "page": 9,
+          "evidence": "e train dispatcher on duty at Gogolin station that a runway had been prepared for a freight train from the direction of Górażdże on track 6. The point operator prepared the runway for the freight train on track 6 and checked that he had prepared th"
+        },
+        {
+          "surface": "Górażdże",
+          "char_start": 6914,
+          "char_end": 6922,
+          "heading": "1.5. Description of other effects, including the impact of the event on the regular activities of the entities involved",
+          "page": 13,
+          "evidence": "s, including the impact of the event on the regular activities of the entities involved Train traffic on track 2 of the Górażdże - Gogolin route was suspended from 09:55 to 11:30 due to the incident. 9 trains were delayed for a total of 444 minutes"
+        },
+        {
+          "surface": "Górażdże",
+          "char_start": 11019,
+          "char_end": 11027,
+          "heading": "1.8. Description of the relevant parts of the infrastructure and signalling - track type, switch, interlocking, signal, train protection systems",
+          "page": 14,
+          "evidence": "osed, sealed, - -command receiving instrument On Z 2 6 unlocked, dial colour white, - -route confirming box Pu Z 1 from Górażdże on tracks 2, 4, 6 - blocked, dial colour white. - b) on the ground: The light semaphore Z l/2 displays the signal S1 's"
+        },
+        {
+          "surface": "Górażdże",
+          "char_start": 21768,
+          "char_end": 21776,
+          "heading": "Procedure SMS-PW-11: Cooperation with the contractors of investment works",
+          "page": 20,
+          "evidence": "interdependence of the switch of turnout no. 42 on the mechanical and electrical path in the train route from 2 6 from Górażdże to track 6 and in the route for entrances to track 4 of points 39ab and 39cd, which allowed to communicate the enabling"
+        },
+        {
+          "surface": "Górażdże",
+          "char_start": 24807,
+          "char_end": 24815,
+          "heading": "Rolling stock.",
+          "page": 21,
+          "evidence": "diately before and after the incident. The driving parameters of the train between 09:30 and 09:40 on the route between Górażdże - Gogolin are shown in the graph below with a description. Figure 4 - Diagram of the ET22-932 locomotive running parame"
+        },
+        {
+          "surface": "Górażdże",
+          "char_start": 28219,
+          "char_end": 28227,
+          "heading": "Technical installations - control and command and signalling equipment.",
+          "page": 23,
+          "evidence": "the Temporary Regulation no. 12/2018, the switch of turnout no. 42 must be dependent in the train route from 2 6 'from Górażdże to track 6' and closed with a pin lock in the default position (directing to track no. 6). Figure 5 - A section of the"
+        }
+      ]
+    },
+    {
+      "name": "136",
+      "surfaces": [
+        "Railway line no. 136 Kędzierzyn Koźle - Opole Groszowice",
+        "railway line no. 136",
+        "line no. 136"
+      ],
+      "category": "line",
+      "relation": "site",
+      "relation_detail": "incident line",
+      "confidence": 1.0,
+      "mentions": [
+        {
+          "surface": "Railway line no. 136 Kędzierzyn Koźle - Opole Groszowice",
+          "char_start": 865,
+          "char_end": 921,
+          "heading": "Type of event:",
+          "page": 4,
+          "evidence": "p behind the points of turnout no. 39ab on track no. 8 at 22.455 km. Event date: 05.02.2021, 09:37 a.m. Event location: Railway line no. 136 Kędzierzyn Koźle - Opole Groszowice track no. 6 Gogolin station, 22,400 km (50.497464N, 18.014500E). ## 6. Description of the level of cooperation propose"
+        },
+        {
+          "surface": "line no. 136",
+          "char_start": 873,
+          "char_end": 885,
+          "heading": "Type of event:",
+          "page": 4,
+          "evidence": "the points of turnout no. 39ab on track no. 8 at 22.455 km. Event date: 05.02.2021, 09:37 a.m. Event location: Railway line no. 136 Kędzierzyn Koźle - Opole Groszowice track no. 6 Gogolin station, 22,400 km (50.497464N, 18.014500E). ## 6. Description"
+        },
+        {
+          "surface": "136",
+          "char_start": 882,
+          "char_end": 885,
+          "heading": "Type of event:",
+          "page": 4,
+          "evidence": "ts of turnout no. 39ab on track no. 8 at 22.455 km. Event date: 05.02.2021, 09:37 a.m. Event location: Railway line no. 136 Kędzierzyn Koźle - Opole Groszowice track no. 6 Gogolin station, 22,400 km (50.497464N, 18.014500E). ## 6. Description"
+        },
+        {
+          "surface": "railway line no. 136",
+          "char_start": 6062,
+          "char_end": 6082,
+          "heading": "1.2. Date, exact time and place of event",
+          "page": 11,
+          "evidence": "time and place of event The incident occurred on 05.02.2021 at 09:37 at Gogolin station on track no. 6, at 22.40 km of railway line no. 136 Kędzierzyn Koźle - Opole Groszowice, area of executive signal box Gg2. - 1.3. Description of the site of the inci"
+        },
+        {
+          "surface": "line no. 136",
+          "char_start": 6070,
+          "char_end": 6082,
+          "heading": "1.2. Date, exact time and place of event",
+          "page": 11,
+          "evidence": "d place of event The incident occurred on 05.02.2021 at 09:37 at Gogolin station on track no. 6, at 22.40 km of railway line no. 136 Kędzierzyn Koźle - Opole Groszowice, area of executive signal box Gg2. - 1.3. Description of the site of the inci"
+        },
+        {
+          "surface": "136",
+          "char_start": 6079,
+          "char_end": 6082,
+          "heading": "1.2. Date, exact time and place of event",
+          "page": 11,
+          "evidence": "f event The incident occurred on 05.02.2021 at 09:37 at Gogolin station on track no. 6, at 22.40 km of railway line no. 136 Kędzierzyn Koźle - Opole Groszowice, area of executive signal box Gg2. - 1.3. Description of the site of the inci"
+        },
+        {
+          "surface": "railway line no. 136",
+          "char_start": 27470,
+          "char_end": 27490,
+          "heading": "Technical installations - control and command and signalling equipment.",
+          "page": 23,
+          "evidence": "nection with the task: 'Works on the E30 railway line on the section Kędzierzyn Koźle - Opole Zachodnie in the scope of railway line no. 136 from -0.206 km to 37.511 km and line no. 132 from 94.281 km to 97.210 km' in accordance with the agreement no. 90/106/0"
+        },
+        {
+          "surface": "line no. 136",
+          "char_start": 27478,
+          "char_end": 27490,
+          "heading": "Technical installations - control and command and signalling equipment.",
+          "page": 23,
+          "evidence": "with the task: 'Works on the E30 railway line on the section Kędzierzyn Koźle - Opole Zachodnie in the scope of railway line no. 136 from -0.206 km to 37.511 km and line no. 132 from 94.281 km to 97.210 km' in accordance with the agreement no. 90/106/0"
+        },
+        {
+          "surface": "136",
+          "char_start": 27487,
+          "char_end": 27490,
+          "heading": "Technical installations - control and command and signalling equipment.",
+          "page": 23,
+          "evidence": "task: 'Works on the E30 railway line on the section Kędzierzyn Koźle - Opole Zachodnie in the scope of railway line no. 136 from -0.206 km to 37.511 km and line no. 132 from 94.281 km to 97.210 km' in accordance with the agreement no. 90/106/0"
+        }
+      ]
+    },
+    {
+      "name": "22,400 km",
+      "surfaces": [
+        "22,400 km",
+        "22.40 km"
+      ],
+      "category": "kilometre post",
+      "relation": "site",
+      "relation_detail": "incident location",
+      "confidence": 1.0,
+      "mentions": [
+        {
+          "surface": "22,400 km",
+          "char_start": 951,
+          "char_end": 960,
+          "heading": "Type of event:",
+          "page": 4,
+          "evidence": ".2021, 09:37 a.m. Event location: Railway line no. 136 Kędzierzyn Koźle - Opole Groszowice track no. 6 Gogolin station, 22,400 km (50.497464N, 18.014500E). ## 6. Description of the level of cooperation proposed by the units involved in the procedur"
+        },
+        {
+          "surface": "22.40 km",
+          "char_start": 6050,
+          "char_end": 6058,
+          "heading": "1.2. Date, exact time and place of event",
+          "page": 11,
+          "evidence": "Date, exact time and place of event The incident occurred on 05.02.2021 at 09:37 at Gogolin station on track no. 6, at 22.40 km of railway line no. 136 Kędzierzyn Koźle - Opole Groszowice, area of executive signal box Gg2. - 1.3. Description of"
+        }
+      ]
+    },
+    {
+      "name": "22.455 km",
+      "surfaces": [
+        "22.455 km"
+      ],
+      "category": "kilometre post",
+      "relation": "site",
+      "relation_detail": "stopping point of train",
+      "confidence": 1.0,
+      "mentions": [
+        {
+          "surface": "22.455 km",
+          "char_start": 803,
+          "char_end": 812,
+          "heading": "Type of event:",
+          "page": 4,
+          "evidence": "e pantographs. The front end of train no. 844000 came to a stop behind the points of turnout no. 39ab on track no. 8 at 22.455 km. Event date: 05.02.2021, 09:37 a.m. Event location: Railway line no. 136 Kędzierzyn Koźle - Opole Groszowice track no."
+        },
+        {
+          "surface": "22.455 km",
+          "char_start": 15508,
+          "char_end": 15517,
+          "heading": "2.1. The chain of discrete events leading up to the event, including: actions taken by the persons involved; operation of rolling stock and technical installations; operation of the operating system",
+          "page": 18,
+          "evidence": "ectrified track, he implemented sudden braking and lowered the pantograph. The front of the train stopped on track 8 at 22.455 km. - 2.2. The sequence of events from the occurrence of the incident until the end of the emergency services' operations,"
+        }
+      ]
+    },
+    {
+      "name": "semaphore Z 1/2",
+      "surfaces": [
+        "semaphore Z 1/2",
+        "semaphore Z l/2",
+        "home signal Z 1/2",
+        "main signal Z",
+        "Z 1/2",
+        "Z l/2"
+      ],
+      "category": "signal",
+      "relation": "site",
+      "relation_detail": "permissive signal displayed",
+      "confidence": 1.0,
+      "mentions": [
+        {
+          "surface": "semaphore Z 1/2",
+          "char_start": 238,
+          "char_end": 253,
+          "heading": "Type of event:",
+          "page": 4,
+          "evidence": "ralny - Chałupki operated by the railway undertaking PKP Cargo S.A. entered Gogolin station at the permissive signal on semaphore Z 1/2 on the hardened track of the route, travelling from 2 6. This train moved on an incorrectly prepared route. The incorre"
+        },
+        {
+          "surface": "Z 1/2",
+          "char_start": 248,
+          "char_end": 253,
+          "heading": "Type of event:",
+          "page": 4,
+          "evidence": "ałupki operated by the railway undertaking PKP Cargo S.A. entered Gogolin station at the permissive signal on semaphore Z 1/2 on the hardened track of the route, travelling from 2 6. This train moved on an incorrectly prepared route. The incorre"
+        },
+        {
+          "surface": "semaphore Z 1/2",
+          "char_start": 5583,
+          "char_end": 5598,
+          "heading": "1.1. Description of the event type",
+          "page": 11,
+          "evidence": "ecin Port Centralny - Chałupki of the carrier PKP Cargo S.A., served by electric traction on the enabling signal on the semaphore Z 1/2 on the non-electrified side track no. 8 of the Gogolin station, instead of on the main additional track no. 6 due to an"
+        },
+        {
+          "surface": "Z 1/2",
+          "char_start": 5593,
+          "char_end": 5598,
+          "heading": "1.1. Description of the event type",
+          "page": 11,
+          "evidence": "Centralny - Chałupki of the carrier PKP Cargo S.A., served by electric traction on the enabling signal on the semaphore Z 1/2 on the non-electrified side track no. 8 of the Gogolin station, instead of on the main additional track no. 6 due to an"
+        },
+        {
+          "surface": "Z l/2",
+          "char_start": 10810,
+          "char_end": 10815,
+          "heading": "1.8. Description of the relevant parts of the infrastructure and signalling - track type, switch, interlocking, signal, train protection systems",
+          "page": 14,
+          "evidence": "; 47/48 - plus position, - route lever from 2 6 - repositioned; other levers in default positions, - semaphore repeater Z l/2 - illuminates red, other semaphore repeaters - preventing signal, - signal box - closed, sealed, - -command receiving i"
+        },
+        {
+          "surface": "semaphore Z l/2",
+          "char_start": 11106,
+          "char_end": 11121,
+          "heading": "1.8. Description of the relevant parts of the infrastructure and signalling - track type, switch, interlocking, signal, train protection systems",
+          "page": 14,
+          "evidence": "route confirming box Pu Z 1 from Górażdże on tracks 2, 4, 6 - blocked, dial colour white. - b) on the ground: The light semaphore Z l/2 displays the signal S1 'stop,' the other semaphores display the signal S1 'stop'. - c) indoor equipment: Premises close"
+        },
+        {
+          "surface": "Z l/2",
+          "char_start": 11116,
+          "char_end": 11121,
+          "heading": "1.8. Description of the relevant parts of the infrastructure and signalling - track type, switch, interlocking, signal, train protection systems",
+          "page": 14,
+          "evidence": "irming box Pu Z 1 from Górażdże on tracks 2, 4, 6 - blocked, dial colour white. - b) on the ground: The light semaphore Z l/2 displays the signal S1 'stop,' the other semaphores display the signal S1 'stop'. - c) indoor equipment: Premises close"
+        },
+        {
+          "surface": "semaphore Z 1/2",
+          "char_start": 14966,
+          "char_end": 14981,
+          "heading": "2.1. The chain of discrete events leading up to the event, including: actions taken by the persons involved; operation of rolling stock and technical installations; operation of the operating system",
+          "page": 18,
+          "evidence": "oughout the entire time. At 09:33, the point operator received the order to prepare the route for train no. 844000 from semaphore Z 1/2 on track no. 6. After preparing the runway, he moved the route lever from 2 6 to the end position and blocked the runwa"
+        },
+        {
+          "surface": "Z 1/2",
+          "char_start": 14976,
+          "char_end": 14981,
+          "heading": "2.1. The chain of discrete events leading up to the event, including: actions taken by the persons involved; operation of rolling stock and technical installations; operation of the operating system",
+          "page": 18,
+          "evidence": "e entire time. At 09:33, the point operator received the order to prepare the route for train no. 844000 from semaphore Z 1/2 on track no. 6. After preparing the runway, he moved the route lever from 2 6 to the end position and blocked the runwa"
+        },
+        {
+          "surface": "home signal Z 1/2",
+          "char_start": 15220,
+          "char_end": 15237,
+          "heading": "2.1. The chain of discrete events leading up to the event, including: actions taken by the persons involved; operation of rolling stock and technical installations; operation of the operating system",
+          "page": 18,
+          "evidence": "ay restraining block PuZ 1 . At 09:36 he received an order from the train dispatcher to give the enabling signal on the home signal Z 1/2 . The driver of train no. 844000, was observing the route while entering Gogolin station and when he noticed that the r"
+        },
+        {
+          "surface": "Z 1/2",
+          "char_start": 15232,
+          "char_end": 15237,
+          "heading": "2.1. The chain of discrete events leading up to the event, including: actions taken by the persons involved; operation of rolling stock and technical installations; operation of the operating system",
+          "page": 18,
+          "evidence": "ng block PuZ 1 . At 09:36 he received an order from the train dispatcher to give the enabling signal on the home signal Z 1/2 . The driver of train no. 844000, was observing the route while entering Gogolin station and when he noticed that the r"
+        },
+        {
+          "surface": "home signal Z 1/2",
+          "char_start": 21911,
+          "char_end": 21928,
+          "heading": "Procedure SMS-PW-11: Cooperation with the contractors of investment works",
+          "page": 20,
+          "evidence": "in the route for entrances to track 4 of points 39ab and 39cd, which allowed to communicate the enabling signal on the home signal Z 1/2 . -  The lack of the 'active key control board' at the signal box Gg2 at Gogolin station for switch locks built on non"
+        },
+        {
+          "surface": "Z 1/2",
+          "char_start": 21923,
+          "char_end": 21928,
+          "heading": "Procedure SMS-PW-11: Cooperation with the contractors of investment works",
+          "page": 20,
+          "evidence": "e for entrances to track 4 of points 39ab and 39cd, which allowed to communicate the enabling signal on the home signal Z 1/2 . -  The lack of the 'active key control board' at the signal box Gg2 at Gogolin station for switch locks built on non"
+        },
+        {
+          "surface": "main signal Z",
+          "char_start": 28434,
+          "char_end": 28447,
+          "heading": "Technical installations - control and command and signalling equipment.",
+          "page": 23,
+          "evidence": "6). Figure 5 - A section of the schematic plan of Gogolin station Figure 6 - A fragment of the signal relay circuit of main signal Z Figure 7 -- A fragment of Pu block release circuits and valve over the end block Figure 9 - An extract from the locking"
+        },
+        {
+          "surface": "semaphore Z 1/2",
+          "char_start": 37509,
+          "char_end": 37524,
+          "heading": "1. Summary of analysis and conclusions on the causes of the incident",
+          "page": 30,
+          "evidence": "e Szczecin Port Centralny - Chałupki of the carrier PKP Cargo S.A. entered Gogolin station on the permissive signal on semaphore Z 1/2 on the fixed route, carrying out the route from 2 6. This train was moving along an incorrectly set route. The incorrec"
+        },
+        {
+          "surface": "Z 1/2",
+          "char_start": 37519,
+          "char_end": 37524,
+          "heading": "1. Summary of analysis and conclusions on the causes of the incident",
+          "page": 30,
+          "evidence": "Port Centralny - Chałupki of the carrier PKP Cargo S.A. entered Gogolin station on the permissive signal on semaphore Z 1/2 on the fixed route, carrying out the route from 2 6. This train was moving along an incorrectly set route. The incorrec"
+        },
+        {
+          "surface": "home signal Z 1/2",
+          "char_start": 38104,
+          "char_end": 38121,
+          "heading": "1. Summary of analysis and conclusions on the causes of the incident",
+          "page": 30,
+          "evidence": "f the motor power trolley who were not authorised to set the route for train no. 669234. - The permission signal at the home signal Z 1/2 was possible due to the failure of the dependency circuits on the electrical path. - On the day of the incident, train"
+        },
+        {
+          "surface": "Z 1/2",
+          "char_start": 38116,
+          "char_end": 38121,
+          "heading": "1. Summary of analysis and conclusions on the causes of the incident",
+          "page": 30,
+          "evidence": "power trolley who were not authorised to set the route for train no. 669234. - The permission signal at the home signal Z 1/2 was possible due to the failure of the dependency circuits on the electrical path. - On the day of the incident, train"
+        }
+      ]
+    },
+    {
+      "name": "track no. 6",
+      "surfaces": [
+        "track no. 6",
+        "main auxiliary track no. 6",
+        "track 6",
+        "main additional track no. 6"
+      ],
+      "category": "track",
+      "relation": "site",
+      "relation_detail": "intended track",
+      "confidence": 1.0,
+      "mentions": [
+        {
+          "surface": "main auxiliary track no. 6",
+          "char_start": 555,
+          "char_end": 581,
+          "heading": "Type of event:",
+          "page": 4,
+          "evidence": "y) was set in the direction of turnout no. 39ab, and later towards non-electrified side track no. 8. instead of towards main auxiliary track no. 6. Having noticed the improperly prepared route, the train driver started immediate stop and lowered the pantographs. The"
+        },
+        {
+          "surface": "track no. 6",
+          "char_start": 570,
+          "char_end": 581,
+          "heading": "Type of event:",
+          "page": 4,
+          "evidence": "he direction of turnout no. 39ab, and later towards non-electrified side track no. 8. instead of towards main auxiliary track no. 6. Having noticed the improperly prepared route, the train driver started immediate stop and lowered the pantographs. The"
+        },
+        {
+          "surface": "track no. 6",
+          "char_start": 922,
+          "char_end": 933,
+          "heading": "Type of event:",
+          "page": 4,
+          "evidence": "22.455 km. Event date: 05.02.2021, 09:37 a.m. Event location: Railway line no. 136 Kędzierzyn Koźle - Opole Groszowice track no. 6 Gogolin station, 22,400 km (50.497464N, 18.014500E). ## 6. Description of the level of cooperation proposed by the uni"
+        },
+        {
+          "surface": "track 6",
+          "char_start": 2283,
+          "char_end": 2290,
+          "heading": "10. Other information relevant to the proceedings",
+          "page": 9,
+          "evidence": "atcher on duty at Gogolin station that a runway had been prepared for a freight train from the direction of Górażdże on track 6. The point operator prepared the runway for the freight train on track 6 and checked that he had prepared the runway co"
+        },
+        {
+          "surface": "track 6",
+          "char_start": 2356,
+          "char_end": 2363,
+          "heading": "10. Other information relevant to the proceedings",
+          "page": 10,
+          "evidence": "reight train from the direction of Górażdże on track 6. The point operator prepared the runway for the freight train on track 6 and checked that he had prepared the runway correctly by moving the runway rod to the end position. Having serviced the"
+        },
+        {
+          "surface": "track 6",
+          "char_start": 2995,
+          "char_end": 3002,
+          "heading": "10. Other information relevant to the proceedings",
+          "page": 10,
+          "evidence": "lowered the pantograph. The point operator informed the train dispatcher that the train had entered track 8 instead of track 6. After the train had entered track 8, the point operator realised that the key for point 42 was missing and that its po"
+        },
+        {
+          "surface": "track no. 6",
+          "char_start": 4648,
+          "char_end": 4659,
+          "heading": "10. Other information relevant to the proceedings",
+          "page": 10,
+          "evidence": "g the station. The switch of the turnout was set for running in the direction to non-electrified track no. 8 instead of track no. 6. He immediately applied emergency braking and at the same time emergency lowered the pantograph before the overhead con"
+        },
+        {
+          "surface": "main additional track no. 6",
+          "char_start": 5681,
+          "char_end": 5708,
+          "heading": "1.1. Description of the event type",
+          "page": 11,
+          "evidence": "nabling signal on the semaphore Z 1/2 on the non-electrified side track no. 8 of the Gogolin station, instead of on the main additional track no. 6 due to an incorrectly set switch of the turnout switch no. 42 on the route from 2 6 (the switch was put in the straight"
+        },
+        {
+          "surface": "track no. 6",
+          "char_start": 5697,
+          "char_end": 5708,
+          "heading": "1.1. Description of the event type",
+          "page": 11,
+          "evidence": "n the semaphore Z 1/2 on the non-electrified side track no. 8 of the Gogolin station, instead of on the main additional track no. 6 due to an incorrectly set switch of the turnout switch no. 42 on the route from 2 6 (the switch was put in the straight"
+        },
+        {
+          "surface": "track 6",
+          "char_start": 5912,
+          "char_end": 5919,
+          "heading": "1.1. Description of the event type",
+          "page": 11,
+          "evidence": "(the switch was put in the straight position towards track 8, and not in the default position in the direction back to track 6). ## 1.2. Date, exact time and place of event The incident occurred on 05.02.2021 at 09:37 at Gogolin station on track"
+        },
+        {
+          "surface": "track no. 6",
+          "char_start": 6034,
+          "char_end": 6045,
+          "heading": "1.2. Date, exact time and place of event",
+          "page": 11,
+          "evidence": "ack 6). ## 1.2. Date, exact time and place of event The incident occurred on 05.02.2021 at 09:37 at Gogolin station on track no. 6, at 22.40 km of railway line no. 136 Kędzierzyn Koźle - Opole Groszowice, area of executive signal box Gg2. - 1.3. Desc"
+        },
+        {
+          "surface": "track no. 6",
+          "char_start": 13590,
+          "char_end": 13601,
+          "heading": "2.1. The chain of discrete events leading up to the event, including: actions taken by the persons involved; operation of rolling stock and technical installations; operation of the operating system",
+          "page": 17,
+          "evidence": "otor trolley entered track no. 2, the signaller instructed the point operator to carry out shunting from track no. 2 to track no. 6 and later to track no. 8, and to issue the keys of turnouts no. 39 and 42 and the lever for manual adjustment of switch"
+        },
+        {
+          "surface": "track no. 6",
+          "char_start": 14985,
+          "char_end": 14996,
+          "heading": "2.1. The chain of discrete events leading up to the event, including: actions taken by the persons involved; operation of rolling stock and technical installations; operation of the operating system",
+          "page": 18,
+          "evidence": "time. At 09:33, the point operator received the order to prepare the route for train no. 844000 from semaphore Z 1/2 on track no. 6. After preparing the runway, he moved the route lever from 2 6 to the end position and blocked the runway restraining b"
+        },
+        {
+          "surface": "track 6",
+          "char_start": 21780,
+          "char_end": 21787,
+          "heading": "Procedure SMS-PW-11: Cooperation with the contractors of investment works",
+          "page": 20,
+          "evidence": "ence of the switch of turnout no. 42 on the mechanical and electrical path in the train route from 2 6 from Górażdże to track 6 and in the route for entrances to track 4 of points 39ab and 39cd, which allowed to communicate the enabling signal on"
+        },
+        {
+          "surface": "track 6",
+          "char_start": 28231,
+          "char_end": 28238,
+          "heading": "Technical installations - control and command and signalling equipment.",
+          "page": 23,
+          "evidence": "ry Regulation no. 12/2018, the switch of turnout no. 42 must be dependent in the train route from 2 6 'from Górażdże to track 6' and closed with a pin lock in the default position (directing to track no. 6). Figure 5 - A section of the schematic p"
+        },
+        {
+          "surface": "track no. 6",
+          "char_start": 28305,
+          "char_end": 28316,
+          "heading": "Technical installations - control and command and signalling equipment.",
+          "page": 23,
+          "evidence": "in the train route from 2 6 'from Górażdże to track 6' and closed with a pin lock in the default position (directing to track no. 6). Figure 5 - A section of the schematic plan of Gogolin station Figure 6 - A fragment of the signal relay circuit of ma"
+        },
+        {
+          "surface": "main auxiliary track no. 6",
+          "char_start": 37829,
+          "char_end": 37855,
+          "heading": "1. Summary of analysis and conclusions on the causes of the incident",
+          "page": 30,
+          "evidence": "et towards the direction of turnout no. 39ab, and then towards the non-electrified side track no. 8, instead of towards main auxiliary track no. 6. - Issuing of an order by the point operator on duty to hand over the keys of the locks of points 39ab and 42 to the pe"
+        },
+        {
+          "surface": "track no. 6",
+          "char_start": 37844,
+          "char_end": 37855,
+          "heading": "1. Summary of analysis and conclusions on the causes of the incident",
+          "page": 30,
+          "evidence": "direction of turnout no. 39ab, and then towards the non-electrified side track no. 8, instead of towards main auxiliary track no. 6. - Issuing of an order by the point operator on duty to hand over the keys of the locks of points 39ab and 42 to the pe"
+        }
+      ]
+    },
+    {
+      "name": "track no. 8",
+      "surfaces": [
+        "track no. 8",
+        "non-electrified side track no. 8",
+        "side track no. 8",
+        "side track 8",
+        "track 8"
+      ],
+      "category": "track",
+      "relation": "site",
+      "relation_detail": "erroneously entered track",
+      "confidence": 1.0,
+      "mentions": [
+        {
+          "surface": "non-electrified side track no. 8",
+          "char_start": 502,
+          "char_end": 534,
+          "heading": "Type of event:",
+          "page": 4,
+          "evidence": "switch of turnout no. 42 (not dependent in the journey) was set in the direction of turnout no. 39ab, and later towards non-electrified side track no. 8. instead of towards main auxiliary track no. 6. Having noticed the improperly prepared route, the train driver started"
+        },
+        {
+          "surface": "side track no. 8",
+          "char_start": 518,
+          "char_end": 534,
+          "heading": "Type of event:",
+          "page": 4,
+          "evidence": "t no. 42 (not dependent in the journey) was set in the direction of turnout no. 39ab, and later towards non-electrified side track no. 8. instead of towards main auxiliary track no. 6. Having noticed the improperly prepared route, the train driver started"
+        },
+        {
+          "surface": "track no. 8",
+          "char_start": 523,
+          "char_end": 534,
+          "heading": "Type of event:",
+          "page": 4,
+          "evidence": "42 (not dependent in the journey) was set in the direction of turnout no. 39ab, and later towards non-electrified side track no. 8. instead of towards main auxiliary track no. 6. Having noticed the improperly prepared route, the train driver started"
+        },
+        {
+          "surface": "track no. 8",
+          "char_start": 788,
+          "char_end": 799,
+          "heading": "Type of event:",
+          "page": 4,
+          "evidence": "and lowered the pantographs. The front end of train no. 844000 came to a stop behind the points of turnout no. 39ab on track no. 8 at 22.455 km. Event date: 05.02.2021, 09:37 a.m. Event location: Railway line no. 136 Kędzierzyn Koźle - Opole Groszowi"
+        },
+        {
+          "surface": "track no. 8",
+          "char_start": 2760,
+          "char_end": 2771,
+          "heading": "10. Other information relevant to the proceedings",
+          "page": 10,
+          "evidence": "proceeded to observe the approaching train. The point operator, noticed that the train started to brake and stopped on track no. 8. The locomotive and two wagons remained off the overhead line. Before entering side track 8, the driver lowered the pan"
+        },
+        {
+          "surface": "side track 8",
+          "char_start": 2851,
+          "char_end": 2863,
+          "heading": "10. Other information relevant to the proceedings",
+          "page": 10,
+          "evidence": "rted to brake and stopped on track no. 8. The locomotive and two wagons remained off the overhead line. Before entering side track 8, the driver lowered the pantograph. The point operator informed the train dispatcher that the train had entered track 8"
+        },
+        {
+          "surface": "track 8",
+          "char_start": 2856,
+          "char_end": 2863,
+          "heading": "10. Other information relevant to the proceedings",
+          "page": 10,
+          "evidence": "to brake and stopped on track no. 8. The locomotive and two wagons remained off the overhead line. Before entering side track 8, the driver lowered the pantograph. The point operator informed the train dispatcher that the train had entered track 8"
+        },
+        {
+          "surface": "track 8",
+          "char_start": 2976,
+          "char_end": 2983,
+          "heading": "10. Other information relevant to the proceedings",
+          "page": 10,
+          "evidence": "track 8, the driver lowered the pantograph. The point operator informed the train dispatcher that the train had entered track 8 instead of track 6. After the train had entered track 8, the point operator realised that the key for point 42 was miss"
+        },
+        {
+          "surface": "track 8",
+          "char_start": 3032,
+          "char_end": 3039,
+          "heading": "10. Other information relevant to the proceedings",
+          "page": 10,
+          "evidence": "erator informed the train dispatcher that the train had entered track 8 instead of track 6. After the train had entered track 8, the point operator realised that the key for point 42 was missing and that its position is unknown. The point operato"
+        },
+        {
+          "surface": "track no. 8",
+          "char_start": 3941,
+          "char_end": 3952,
+          "heading": "10. Other information relevant to the proceedings",
+          "page": 10,
+          "evidence": "ould have been built in at turnout no. 42. In such case, the dependencies would not have allowed entry onto track no. 8. The mechanical and electrical dependencies would have worked and prevented entry onto track no. 8. The design company"
+        },
+        {
+          "surface": "track no. 8",
+          "char_start": 4040,
+          "char_end": 4051,
+          "heading": "10. Other information relevant to the proceedings",
+          "page": 10,
+          "evidence": "e allowed entry onto track no. 8. The mechanical and electrical dependencies would have worked and prevented entry onto track no. 8. The design company Sabel had only a contract for the design work of the signalling equipment on the section Opole Gros"
+        },
+        {
+          "surface": "track no. 8",
+          "char_start": 4625,
+          "char_end": 4636,
+          "heading": "10. Other information relevant to the proceedings",
+          "page": 10,
+          "evidence": "ut switch while entering the station. The switch of the turnout was set for running in the direction to non-electrified track no. 8 instead of track no. 6. He immediately applied emergency braking and at the same time emergency lowered the pantograph"
+        },
+        {
+          "surface": "track no. 8",
+          "char_start": 4840,
+          "char_end": 4851,
+          "heading": "10. Other information relevant to the proceedings",
+          "page": 10,
+          "evidence": "me emergency lowered the pantograph before the overhead contact line terminated. The train stopped behind a junction on track no. 8. After the train had stopped, the driver contacted the dispatcher at the Gogolin station as well as his dispatcher abou"
+        },
+        {
+          "surface": "non-electrified side track no. 8",
+          "char_start": 5606,
+          "char_end": 5638,
+          "heading": "1.1. Description of the event type",
+          "page": 11,
+          "evidence": "hałupki of the carrier PKP Cargo S.A., served by electric traction on the enabling signal on the semaphore Z 1/2 on the non-electrified side track no. 8 of the Gogolin station, instead of on the main additional track no. 6 due to an incorrectly set switch of the turnout s"
+        },
+        {
+          "surface": "side track no. 8",
+          "char_start": 5622,
+          "char_end": 5638,
+          "heading": "1.1. Description of the event type",
+          "page": 11,
+          "evidence": "arrier PKP Cargo S.A., served by electric traction on the enabling signal on the semaphore Z 1/2 on the non-electrified side track no. 8 of the Gogolin station, instead of on the main additional track no. 6 due to an incorrectly set switch of the turnout s"
+        },
+        {
+          "surface": "track no. 8",
+          "char_start": 5627,
+          "char_end": 5638,
+          "heading": "1.1. Description of the event type",
+          "page": 11,
+          "evidence": "r PKP Cargo S.A., served by electric traction on the enabling signal on the semaphore Z 1/2 on the non-electrified side track no. 8 of the Gogolin station, instead of on the main additional track no. 6 due to an incorrectly set switch of the turnout s"
+        },
+        {
+          "surface": "track 8",
+          "char_start": 5846,
+          "char_end": 5853,
+          "heading": "1.1. Description of the event type",
+          "page": 11,
+          "evidence": "ctly set switch of the turnout switch no. 42 on the route from 2 6 (the switch was put in the straight position towards track 8, and not in the default position in the direction back to track 6). ## 1.2. Date, exact time and place of event The in"
+        },
+        {
+          "surface": "track no. 8",
+          "char_start": 10281,
+          "char_end": 10292,
+          "heading": "1.8. Description of the relevant parts of the infrastructure and signalling - track type, switch, interlocking, signal, train protection systems",
+          "page": 14,
+          "evidence": "irects to switch 42 (minus position), turnout no. 42 - directs to switch 39 (minus position), turnout 39ab - directs to track no. 8 (minus position). 2. Control and command and signalling equipment and their indications: - a) at the traffic station Me"
+        },
+        {
+          "surface": "track no. 8",
+          "char_start": 13615,
+          "char_end": 13626,
+          "heading": "2.1. The chain of discrete events leading up to the event, including: actions taken by the persons involved; operation of rolling stock and technical installations; operation of the operating system",
+          "page": 17,
+          "evidence": "k no. 2, the signaller instructed the point operator to carry out shunting from track no. 2 to track no. 6 and later to track no. 8, and to issue the keys of turnouts no. 39 and 42 and the lever for manual adjustment of switch drives to the personnel"
+        },
+        {
+          "surface": "track no. 8",
+          "char_start": 13983,
+          "char_end": 13994,
+          "heading": "2.1. The chain of discrete events leading up to the event, including: actions taken by the persons involved; operation of rolling stock and technical installations; operation of the operating system",
+          "page": 17,
+          "evidence": "o. 42 into the position pointing towards turnout no. 39 and the turnout lever no. 39cd to the position pointing towards track no. 8 using a crank, and later manually shifted turnout switch no. 39ab into the position pointing towards track no. 8 using"
+        },
+        {
+          "surface": "track no. 8",
+          "char_start": 14096,
+          "char_end": 14107,
+          "heading": "2.1. The chain of discrete events leading up to the event, including: actions taken by the persons involved; operation of rolling stock and technical installations; operation of the operating system",
+          "page": 17,
+          "evidence": "owards track no. 8 using a crank, and later manually shifted turnout switch no. 39ab into the position pointing towards track no. 8 using a steel crowbar. After performing these operations, he gave the hand shunting signal 'com hither,' and later the"
+        },
+        {
+          "surface": "track no. 8",
+          "char_start": 14260,
+          "char_end": 14271,
+          "heading": "2.1. The chain of discrete events leading up to the event, including: actions taken by the persons involved; operation of rolling stock and technical installations; operation of the operating system",
+          "page": 18,
+          "evidence": "forming these operations, he gave the hand shunting signal 'com hither,' and later the motor-powered trolley drove onto track no. 8. After stopping on track no. 8, the employee repositioned the switch of turnout no. 39ab back into position"
+        },
+        {
+          "surface": "track no. 8",
+          "char_start": 14291,
+          "char_end": 14302,
+          "heading": "2.1. The chain of discrete events leading up to the event, including: actions taken by the persons involved; operation of rolling stock and technical installations; operation of the operating system",
+          "page": 18,
+          "evidence": "ve the hand shunting signal 'com hither,' and later the motor-powered trolley drove onto track no. 8. After stopping on track no. 8, the employee repositioned the switch of turnout no. 39ab back into position towards track no. 28 termi"
+        },
+        {
+          "surface": "track no. 8",
+          "char_start": 14684,
+          "char_end": 14695,
+          "heading": "2.1. The chain of discrete events leading up to the event, including: actions taken by the persons involved; operation of rolling stock and technical installations; operation of the operating system",
+          "page": 18,
+          "evidence": "he coal. After shunting was complete, the switch of turnout no. 42 remained in the position pointing towards track no. 8, while the switch of turnout no. 39ab remained in the position pointing towards track no. 28. The keys and the valve re"
+        },
+        {
+          "surface": "track 8",
+          "char_start": 15497,
+          "char_end": 15504,
+          "heading": "2.1. The chain of discrete events leading up to the event, including: actions taken by the persons involved; operation of rolling stock and technical installations; operation of the operating system",
+          "page": 18,
+          "evidence": "the non-electrified track, he implemented sudden braking and lowered the pantograph. The front of the train stopped on track 8 at 22.455 km. - 2.2. The sequence of events from the occurrence of the incident until the end of the emergency services"
+        },
+        {
+          "surface": "non-electrified side track no. 8",
+          "char_start": 37776,
+          "char_end": 37808,
+          "heading": "1. Summary of analysis and conclusions on the causes of the incident",
+          "page": 30,
+          "evidence": "ch of turnout no. 42 (not dependent in the run) was set towards the direction of turnout no. 39ab, and then towards the non-electrified side track no. 8, instead of towards main auxiliary track no. 6. - Issuing of an order by the point operator on duty to hand over the ke"
+        },
+        {
+          "surface": "side track no. 8",
+          "char_start": 37792,
+          "char_end": 37808,
+          "heading": "1. Summary of analysis and conclusions on the causes of the incident",
+          "page": 30,
+          "evidence": ". 42 (not dependent in the run) was set towards the direction of turnout no. 39ab, and then towards the non-electrified side track no. 8, instead of towards main auxiliary track no. 6. - Issuing of an order by the point operator on duty to hand over the ke"
+        },
+        {
+          "surface": "track no. 8",
+          "char_start": 37797,
+          "char_end": 37808,
+          "heading": "1. Summary of analysis and conclusions on the causes of the incident",
+          "page": 30,
+          "evidence": "(not dependent in the run) was set towards the direction of turnout no. 39ab, and then towards the non-electrified side track no. 8, instead of towards main auxiliary track no. 6. - Issuing of an order by the point operator on duty to hand over the ke"
+        }
+      ]
+    },
+    {
+      "name": "track no. 2",
+      "surfaces": [
+        "track no. 2",
+        "track 2"
+      ],
+      "category": "track",
+      "relation": "route_point",
+      "relation_detail": "approach track",
+      "confidence": 0.95,
+      "mentions": [
+        {
+          "surface": "track no. 2",
+          "char_start": 1744,
+          "char_end": 1755,
+          "heading": "10. Other information relevant to the proceedings",
+          "page": 9,
+          "evidence": "disruptions between 07:00 and 09:30 a.m. Between 09:30 and 09:35, an auxiliary vehicle (motor trolley) was shunted from track no. 2 to tracks no. 6 and 8 and further to track no. 28 to unload coal to fuel station Gg2. Prior to entering the track at th"
+        },
+        {
+          "surface": "track 2",
+          "char_start": 6899,
+          "char_end": 6906,
+          "heading": "1.5. Description of other effects, including the impact of the event on the regular activities of the entities involved",
+          "page": 13,
+          "evidence": "of other effects, including the impact of the event on the regular activities of the entities involved Train traffic on track 2 of the Górażdże - Gogolin route was suspended from 09:55 to 11:30 due to the incident. 9 trains were delayed for a tota"
+        },
+        {
+          "surface": "track no. 2",
+          "char_start": 13491,
+          "char_end": 13502,
+          "heading": "2.1. The chain of discrete events leading up to the event, including: actions taken by the persons involved; operation of rolling stock and technical installations; operation of the operating system",
+          "page": 17,
+          "evidence": "MB-10 motor trolley No. 175 entered track No. 2 of Gogolin station as train no. 669234. After the motor trolley entered track no. 2, the signaller instructed the point operator to carry out shunting from track no. 2 to track no. 6 and later to track n"
+        },
+        {
+          "surface": "track no. 2",
+          "char_start": 13575,
+          "char_end": 13586,
+          "heading": "2.1. The chain of discrete events leading up to the event, including: actions taken by the persons involved; operation of rolling stock and technical installations; operation of the operating system",
+          "page": 17,
+          "evidence": "34. After the motor trolley entered track no. 2, the signaller instructed the point operator to carry out shunting from track no. 2 to track no. 6 and later to track no. 8, and to issue the keys of turnouts no. 39 and 42 and the lever for manual adjus"
+        },
+        {
+          "surface": "track no. 2",
+          "char_start": 31726,
+          "char_end": 31737,
+          "heading": "5. Previous incidents of a similar nature",
+          "page": 28,
+          "evidence": "znań. The entry of train no. 771008 Odebruecke - Września with locomotive 3E-007 (DB Cargo Rail Polska S. A.) from line track no. 2 onto station track no. 1 without overhead line at Kostrzyn Wlkp station. Damage to the second pantograph. Direct cause:"
+        },
+        {
+          "surface": "track no. 2",
+          "char_start": 32292,
+          "char_end": 32303,
+          "heading": "5. Previous incidents of a similar nature",
+          "page": 28,
+          "evidence": "the route Szczecinek - Szczecin Główny departed from Złocieniec station pursuant to written order 'S' from the station track no. 2, which does not have an exit semaphore, towards Jankowo Pomorskie station. The point operator incorrectly prepared the"
+        },
+        {
+          "surface": "track no. 2",
+          "char_start": 32469,
+          "char_end": 32480,
+          "heading": "5. Previous incidents of a similar nature",
+          "page": 28,
+          "evidence": "ds Jankowo Pomorskie station. The point operator incorrectly prepared the route of the train; he arranged the route for track no. 2 instead of track no. 1. The train APM 88247 entered track no. 2 instead of track no. 1 at the Złocieniec - Jankowo Pomo"
+        },
+        {
+          "surface": "track no. 2",
+          "char_start": 32533,
+          "char_end": 32544,
+          "heading": "5. Previous incidents of a similar nature",
+          "page": 28,
+          "evidence": "pared the route of the train; he arranged the route for track no. 2 instead of track no. 1. The train APM 88247 entered track no. 2 instead of track no. 1 at the Złocieniec - Jankowo Pomorskie route in the opposite direction to the main one. Train ZXS"
+        },
+        {
+          "surface": "track no. 2",
+          "char_start": 33140,
+          "char_end": 33151,
+          "heading": "5. Previous incidents of a similar nature",
+          "page": 28,
+          "evidence": "pped approximately 600 metres from each other. -  Direct cause: departure of train APM 88247 from Złocienec station on track no. 2 instead of track no. 1 on the Zlocieniec - Jankowo Pomorskie line. Root cause: the point operator prepared the signal b"
+        },
+        {
+          "surface": "track no. 2",
+          "char_start": 33334,
+          "char_end": 33345,
+          "heading": "5. Previous incidents of a similar nature",
+          "page": 28,
+          "evidence": "ine. Root cause: the point operator prepared the signal box 'Zł1' of the route for the exit of the train APM 88247 from track no. 2 of Złocieniec station which does not have an exit semaphore to track no. 2 instead of track no. 1 on Złocieniec - Janko"
+        },
+        {
+          "surface": "track no. 2",
+          "char_start": 33409,
+          "char_end": 33420,
+          "heading": "5. Previous incidents of a similar nature",
+          "page": 28,
+          "evidence": "ute for the exit of the train APM 88247 from track no. 2 of Złocieniec station which does not have an exit semaphore to track no. 2 instead of track no. 1 on Złocieniec - Jankowo Pomorskie route. Indirect causes: 1. The train dispatcher and the point"
+        },
+        {
+          "surface": "track no. 2",
+          "char_start": 34765,
+          "char_end": 34776,
+          "heading": "5. Previous incidents of a similar nature",
+          "page": 29,
+          "evidence": ") and the train was not stopped by the train driver after departure from Złocieniec station, while continuing to run on track no. 2 - left, opposite to the main track despite receiving a written order 'S' at Zlocieniec station, and failure to take act"
+        },
+        {
+          "surface": "track no. 2",
+          "char_start": 35197,
+          "char_end": 35208,
+          "heading": "5. Previous incidents of a similar nature",
+          "page": 29,
+          "evidence": "ation downplayed the information received from the driver of train APM 88247 regarding the presence of the train on the track no. 2 Złocieniec - Jankowo Pomorskie. 7. The train dispatcher at Jankowo Pomorskie station ignored the indications"
+        },
+        {
+          "surface": "track no. 2",
+          "char_start": 35392,
+          "char_end": 35403,
+          "heading": "5. Previous incidents of a similar nature",
+          "page": 29,
+          "evidence": "Jankowo Pomorskie station ignored the indications on the ' buttons and repeaters box ' regarding the fact that track no. 2 was occupied and the track no. 1 was unoccupied in spite of the blocking being set on the track no. 1 from the station"
+        },
+        {
+          "surface": "track no. 2",
+          "char_start": 35719,
+          "char_end": 35730,
+          "heading": "5. Previous incidents of a similar nature",
+          "page": 29,
+          "evidence": "2 train was permitted to depart pursuant to the written order 'S' by the station master of Jankowo Pomorskie station on track no. 2, without making sure that the track is unoccupied, in spite of the set direction of blockade on track no. 2 towards Zło"
+        },
+        {
+          "surface": "track no. 2",
+          "char_start": 35827,
+          "char_end": 35838,
+          "heading": "5. Previous incidents of a similar nature",
+          "page": 29,
+          "evidence": "station on track no. 2, without making sure that the track is unoccupied, in spite of the set direction of blockade on track no. 2 towards Złocieniec (§ 22 section 7 item 1) point d) of Ir-1 Instruction). 7. Systemic cause: inconsistency in the Ir-1"
+        }
+      ]
+    },
+    {
+      "name": "turnout no. 42",
+      "surfaces": [
+        "turnout no. 42",
+        "switch of turnout no. 42",
+        "turnout 42",
+        "point 42",
+        "turnout switch no. 42",
+        "switch no. 42"
+      ],
+      "category": "switch",
+      "relation": "site",
+      "relation_detail": "incorrectly set switch",
+      "confidence": 1.0,
+      "mentions": [
+        {
+          "surface": "switch of turnout no. 42",
+          "char_start": 382,
+          "char_end": 406,
+          "heading": "Type of event:",
+          "page": 4,
+          "evidence": "ardened track of the route, travelling from 2 6. This train moved on an incorrectly prepared route. The incorrectly set switch of turnout no. 42 (not dependent in the journey) was set in the direction of turnout no. 39ab, and later towards non-electrified side tra"
+        },
+        {
+          "surface": "turnout no. 42",
+          "char_start": 392,
+          "char_end": 406,
+          "heading": "Type of event:",
+          "page": 4,
+          "evidence": "ack of the route, travelling from 2 6. This train moved on an incorrectly prepared route. The incorrectly set switch of turnout no. 42 (not dependent in the journey) was set in the direction of turnout no. 39ab, and later towards non-electrified side tra"
+        },
+        {
+          "surface": "point 42",
+          "char_start": 3086,
+          "char_end": 3094,
+          "heading": "10. Other information relevant to the proceedings",
+          "page": 10,
+          "evidence": "d entered track 8 instead of track 6. After the train had entered track 8, the point operator realised that the key for point 42 was missing and that its position is unknown. The point operator was very surprised that it was possible to display th"
+        },
+        {
+          "surface": "point 42",
+          "char_start": 3305,
+          "char_end": 3314,
+          "heading": "10. Other information relevant to the proceedings",
+          "page": 10,
+          "evidence": "it was possible to display the permit signal on the semaphore and the equipment allowed this. He stated that point 42 should be dependent in accordance with the dependency table. A week after the incident, the turnout 42 was conditio"
+        },
+        {
+          "surface": "turnout 42",
+          "char_start": 3411,
+          "char_end": 3421,
+          "heading": "10. Other information relevant to the proceedings",
+          "page": 10,
+          "evidence": "stated that point 42 should be dependent in accordance with the dependency table. A week after the incident, the turnout 42 was conditioned from the route. The designer of the equipment learned about the incident from the contractor, i.e., POR"
+        },
+        {
+          "surface": "turnout no. 42",
+          "char_start": 3854,
+          "char_end": 3870,
+          "heading": "10. Other information relevant to the proceedings",
+          "page": 10,
+          "evidence": "018, an electric drive giving control in the equipment at the Gg2 signal box should have been built in at turnout no. 42. In such case, the dependencies would not have allowed entry onto track no. 8. The mechanical and electrical depend"
+        },
+        {
+          "surface": "turnout switch no. 42",
+          "char_start": 5749,
+          "char_end": 5770,
+          "heading": "1.1. Description of the event type",
+          "page": 11,
+          "evidence": "ack no. 8 of the Gogolin station, instead of on the main additional track no. 6 due to an incorrectly set switch of the turnout switch no. 42 on the route from 2 6 (the switch was put in the straight position towards track 8, and not in the default position in"
+        },
+        {
+          "surface": "switch no. 42",
+          "char_start": 5757,
+          "char_end": 5770,
+          "heading": "1.1. Description of the event type",
+          "page": 11,
+          "evidence": "8 of the Gogolin station, instead of on the main additional track no. 6 due to an incorrectly set switch of the turnout switch no. 42 on the route from 2 6 (the switch was put in the straight position towards track 8, and not in the default position in"
+        },
+        {
+          "surface": "turnout no. 42",
+          "char_start": 10199,
+          "char_end": 10213,
+          "heading": "1.8. Description of the relevant parts of the infrastructure and signalling - track type, switch, interlocking, signal, train protection systems",
+          "page": 14,
+          "evidence": ", turnout no. 301ab - directs to switch 45 (minus position), turnout no. 301cd - directs to switch 42 (minus position), turnout no. 42 - directs to switch 39 (minus position), turnout 39ab - directs to track no. 8 (minus position). 2. Control and command"
+        },
+        {
+          "surface": "turnout no. 42",
+          "char_start": 12098,
+          "char_end": 12112,
+          "heading": "1.9. All other information relevant to the description of the event and background information",
+          "page": 17,
+          "evidence": "the Gg and Gg2 control stations, the Investigation Team discovered broken seals for the manual movement of the lever of turnout no. 42 and the keys for turnout 39ab, 42. The description in part one was made by the point operator at station Gg2 and the"
+        },
+        {
+          "surface": "turnout no. 42",
+          "char_start": 13854,
+          "char_end": 13868,
+          "heading": "2.1. The chain of discrete events leading up to the event, including: actions taken by the persons involved; operation of rolling stock and technical installations; operation of the operating system",
+          "page": 17,
+          "evidence": "e personnel of the motor trolley. During the shunting operations, the employee of the motor trolley turned the point of turnout no. 42 into the position pointing towards turnout no. 39 and the turnout lever no. 39cd to the position pointing towards track"
+        },
+        {
+          "surface": "switch of turnout no. 42",
+          "char_start": 14613,
+          "char_end": 14641,
+          "heading": "2.1. The chain of discrete events leading up to the event, including: actions taken by the persons involved; operation of rolling stock and technical installations; operation of the operating system",
+          "page": 18,
+          "evidence": "r'. After entering on the track, the workers proceeded to unload the coal. After shunting was complete, the switch of turnout no. 42 remained in the position pointing towards track no. 8, while the switch of turnout no. 39ab remained in the position po"
+        },
+        {
+          "surface": "turnout no. 42",
+          "char_start": 14625,
+          "char_end": 14641,
+          "heading": "2.1. The chain of discrete events leading up to the event, including: actions taken by the persons involved; operation of rolling stock and technical installations; operation of the operating system",
+          "page": 18,
+          "evidence": "tering on the track, the workers proceeded to unload the coal. After shunting was complete, the switch of turnout no. 42 remained in the position pointing towards track no. 8, while the switch of turnout no. 39ab remained in the position po"
+        },
+        {
+          "surface": "switch of turnout no. 42",
+          "char_start": 21672,
+          "char_end": 21696,
+          "heading": "Procedure SMS-PW-11: Cooperation with the contractors of investment works",
+          "page": 20,
+          "evidence": "ing equipment at Gogolin station was not adequately inspected, as documented by: -  The lack of interdependence of the switch of turnout no. 42 on the mechanical and electrical path in the train route from 2 6 from Górażdże to track 6 and in the route for entranc"
+        },
+        {
+          "surface": "turnout no. 42",
+          "char_start": 21682,
+          "char_end": 21696,
+          "heading": "Procedure SMS-PW-11: Cooperation with the contractors of investment works",
+          "page": 20,
+          "evidence": "ent at Gogolin station was not adequately inspected, as documented by: -  The lack of interdependence of the switch of turnout no. 42 on the mechanical and electrical path in the train route from 2 6 from Górażdże to track 6 and in the route for entranc"
+        },
+        {
+          "surface": "turnout no. 42",
+          "char_start": 22984,
+          "char_end": 22998,
+          "heading": "Procedure SMS-PW-11: Cooperation with the contractors of investment works",
+          "page": 20,
+          "evidence": "gement during works on railroad tracks - the locking sheet and schematic plan for this phase required the dependency of turnout no. 42 on the key road, while factually there was no dependency of it for the route from 2 4, from 2 6, which was not disclose"
+        },
+        {
+          "surface": "turnout no. 42",
+          "char_start": 23580,
+          "char_end": 23594,
+          "heading": "Procedure SMS-PW-11: Cooperation with the contractors of investment works",
+          "page": 20,
+          "evidence": "gement during works on railroad tracks - the locking sheet and schematic plan for this phase required the dependency of turnout no. 42 on the key road, while factually there was no dependency of it for the route from 2 4, from 2 6, which was not disclose"
+        },
+        {
+          "surface": "switch of turnout no. 42",
+          "char_start": 28142,
+          "char_end": 28166,
+          "heading": "Technical installations - control and command and signalling equipment.",
+          "page": 23,
+          "evidence": "ole. In accordance with the detailed design for the completion of stage 27 of the Temporary Regulation no. 12/2018, the switch of turnout no. 42 must be dependent in the train route from 2 6 'from Górażdże to track 6' and closed with a pin lock in the default posi"
+        },
+        {
+          "surface": "turnout no. 42",
+          "char_start": 28152,
+          "char_end": 28166,
+          "heading": "Technical installations - control and command and signalling equipment.",
+          "page": 23,
+          "evidence": "cordance with the detailed design for the completion of stage 27 of the Temporary Regulation no. 12/2018, the switch of turnout no. 42 must be dependent in the train route from 2 6 'from Górażdże to track 6' and closed with a pin lock in the default posi"
+        },
+        {
+          "surface": "turnout no. 42",
+          "char_start": 30050,
+          "char_end": 30064,
+          "heading": "Technical installations - control and command and signalling equipment.",
+          "page": 25,
+          "evidence": "drafted on 09.11.2020 and remained in force after the completion of stage 27, while the setting and control circuits of turnout no. 42 were designed on 17.02.2021 (after the event), while at the same time the switch no. 42 with coupling 39ab was not incl"
+        },
+        {
+          "surface": "switch no. 42",
+          "char_start": 30139,
+          "char_end": 30152,
+          "heading": "Technical installations - control and command and signalling equipment.",
+          "page": 25,
+          "evidence": "etting and control circuits of turnout no. 42 were designed on 17.02.2021 (after the event), while at the same time the switch no. 42 with coupling 39ab was not included, despite it being planned in the design of the signal box (electromagnetic lock 39a"
+        },
+        {
+          "surface": "switch of turnout no. 42",
+          "char_start": 37652,
+          "char_end": 37676,
+          "heading": "1. Summary of analysis and conclusions on the causes of the incident",
+          "page": 30,
+          "evidence": "fixed route, carrying out the route from 2 6. This train was moving along an incorrectly set route. The incorrectly set switch of turnout no. 42 (not dependent in the run) was set towards the direction of turnout no. 39ab, and then towards the non-electrified side"
+        },
+        {
+          "surface": "turnout no. 42",
+          "char_start": 37662,
+          "char_end": 37676,
+          "heading": "1. Summary of analysis and conclusions on the causes of the incident",
+          "page": 30,
+          "evidence": "e, carrying out the route from 2 6. This train was moving along an incorrectly set route. The incorrectly set switch of turnout no. 42 (not dependent in the run) was set towards the direction of turnout no. 39ab, and then towards the non-electrified side"
+        },
+        {
+          "surface": "turnout no. 42",
+          "char_start": 40964,
+          "char_end": 40978,
+          "heading": "1. Summary of analysis and conclusions on the causes of the incident",
+          "page": 30,
+          "evidence": "gement during works on railroad tracks - the locking sheet and schematic plan for this phase required the dependency of turnout no. 42 on the key road, while factually there was no dependency of it for the route from 2 4, from 2 6, which was not disclose"
+        }
+      ]
+    },
+    {
+      "name": "turnout no. 39ab",
+      "surfaces": [
+        "turnout no. 39ab",
+        "points of turnout no. 39ab",
+        "turnout 39ab",
+        "turnout switch no. 39ab",
+        "switch of turnout no. 39ab"
+      ],
+      "category": "switch",
+      "relation": "site",
+      "relation_detail": "switch leading towards track 8",
+      "confidence": 1.0,
+      "mentions": [
+        {
+          "surface": "turnout no. 39ab",
+          "char_start": 466,
+          "char_end": 482,
+          "heading": "Type of event:",
+          "page": 4,
+          "evidence": "prepared route. The incorrectly set switch of turnout no. 42 (not dependent in the journey) was set in the direction of turnout no. 39ab, and later towards non-electrified side track no. 8. instead of towards main auxiliary track no. 6. Having noticed the"
+        },
+        {
+          "surface": "points of turnout no. 39ab",
+          "char_start": 758,
+          "char_end": 784,
+          "heading": "Type of event:",
+          "page": 4,
+          "evidence": "driver started immediate stop and lowered the pantographs. The front end of train no. 844000 came to a stop behind the points of turnout no. 39ab on track no. 8 at 22.455 km. Event date: 05.02.2021, 09:37 a.m. Event location: Railway line no. 136 Kędzierzyn Koźle -"
+        },
+        {
+          "surface": "turnout no. 39ab",
+          "char_start": 768,
+          "char_end": 784,
+          "heading": "Type of event:",
+          "page": 4,
+          "evidence": "arted immediate stop and lowered the pantographs. The front end of train no. 844000 came to a stop behind the points of turnout no. 39ab on track no. 8 at 22.455 km. Event date: 05.02.2021, 09:37 a.m. Event location: Railway line no. 136 Kędzierzyn Koźle -"
+        },
+        {
+          "surface": "turnout 39ab",
+          "char_start": 10255,
+          "char_end": 10267,
+          "heading": "1.8. Description of the relevant parts of the infrastructure and signalling - track type, switch, interlocking, signal, train protection systems",
+          "page": 14,
+          "evidence": "on), turnout no. 301cd - directs to switch 42 (minus position), turnout no. 42 - directs to switch 39 (minus position), turnout 39ab - directs to track no. 8 (minus position). 2. Control and command and signalling equipment and their indications: - a)"
+        },
+        {
+          "surface": "turnout 39ab",
+          "char_start": 12130,
+          "char_end": 12142,
+          "heading": "1.9. All other information relevant to the description of the event and background information",
+          "page": 17,
+          "evidence": "the Investigation Team discovered broken seals for the manual movement of the lever of turnout no. 42 and the keys for turnout 39ab, 42. The description in part one was made by the point operator at station Gg2 and the description in part one"
+        },
+        {
+          "surface": "turnout switch no. 39ab",
+          "char_start": 14037,
+          "char_end": 14060,
+          "heading": "2.1. The chain of discrete events leading up to the event, including: actions taken by the persons involved; operation of rolling stock and technical installations; operation of the operating system",
+          "page": 17,
+          "evidence": "9 and the turnout lever no. 39cd to the position pointing towards track no. 8 using a crank, and later manually shifted turnout switch no. 39ab into the position pointing towards track no. 8 using a steel crowbar. After performing these operations, he gave the ha"
+        },
+        {
+          "surface": "switch of turnout no. 39ab",
+          "char_start": 14339,
+          "char_end": 14369,
+          "heading": "2.1. The chain of discrete events leading up to the event, including: actions taken by the persons involved; operation of rolling stock and technical installations; operation of the operating system",
+          "page": 18,
+          "evidence": "ter the motor-powered trolley drove onto track no. 8. After stopping on track no. 8, the employee repositioned the switch of turnout no. 39ab back into position towards track no. 28 terminated by a protective rib and gave the hand shunting signal 'come h"
+        },
+        {
+          "surface": "turnout no. 39ab",
+          "char_start": 14351,
+          "char_end": 14369,
+          "heading": "2.1. The chain of discrete events leading up to the event, including: actions taken by the persons involved; operation of rolling stock and technical installations; operation of the operating system",
+          "page": 18,
+          "evidence": "r-powered trolley drove onto track no. 8. After stopping on track no. 8, the employee repositioned the switch of turnout no. 39ab back into position towards track no. 28 terminated by a protective rib and gave the hand shunting signal 'come h"
+        },
+        {
+          "surface": "switch of turnout no. 39ab",
+          "char_start": 14707,
+          "char_end": 14733,
+          "heading": "2.1. The chain of discrete events leading up to the event, including: actions taken by the persons involved; operation of rolling stock and technical installations; operation of the operating system",
+          "page": 18,
+          "evidence": "ing was complete, the switch of turnout no. 42 remained in the position pointing towards track no. 8, while the switch of turnout no. 39ab remained in the position pointing towards track no. 28. The keys and the valve remained on the motor trolley throughout"
+        },
+        {
+          "surface": "turnout no. 39ab",
+          "char_start": 14717,
+          "char_end": 14733,
+          "heading": "2.1. The chain of discrete events leading up to the event, including: actions taken by the persons involved; operation of rolling stock and technical installations; operation of the operating system",
+          "page": 18,
+          "evidence": "complete, the switch of turnout no. 42 remained in the position pointing towards track no. 8, while the switch of turnout no. 39ab remained in the position pointing towards track no. 28. The keys and the valve remained on the motor trolley throughout"
+        },
+        {
+          "surface": "turnout no. 39ab",
+          "char_start": 37737,
+          "char_end": 37753,
+          "heading": "1. Summary of analysis and conclusions on the causes of the incident",
+          "page": 30,
+          "evidence": "tly set route. The incorrectly set switch of turnout no. 42 (not dependent in the run) was set towards the direction of turnout no. 39ab, and then towards the non-electrified side track no. 8, instead of towards main auxiliary track no. 6. - Issuing of an"
+        }
+      ]
+    },
+    {
+      "name": "turnout no. 48",
+      "surfaces": [
+        "turnout no. 48"
+      ],
+      "category": "switch",
+      "relation": "site",
+      "relation_detail": "turnout on route",
+      "confidence": 0.9,
+      "mentions": [
+        {
+          "surface": "turnout no. 48",
+          "char_start": 9952,
+          "char_end": 9966,
+          "heading": "1.8. Description of the relevant parts of the infrastructure and signalling - track type, switch, interlocking, signal, train protection systems",
+          "page": 14,
+          "evidence": "infrastructure and signalling - track type, switch, interlocking, signal, train protection systems 1. Tracks, turnouts: turnout no. 48 - directs to the switch of turnout 45 (plus position), turnout no. 45 - directs to switch 301ab (minus position), turno"
+        }
+      ]
+    },
+    {
+      "name": "turnout no. 45",
+      "surfaces": [
+        "turnout no. 45",
+        "switch 45"
+      ],
+      "category": "switch",
+      "relation": "site",
+      "relation_detail": "turnout on route",
+      "confidence": 0.9,
+      "mentions": [
+        {
+          "surface": "turnout no. 45",
+          "char_start": 10022,
+          "char_end": 10036,
+          "heading": "1.8. Description of the relevant parts of the infrastructure and signalling - track type, switch, interlocking, signal, train protection systems",
+          "page": 14,
+          "evidence": "al, train protection systems 1. Tracks, turnouts: turnout no. 48 - directs to the switch of turnout 45 (plus position), turnout no. 45 - directs to switch 301ab (minus position), turnout no. 301ab - directs to switch 45 (minus position), turnout no. 301c"
+        },
+        {
+          "surface": "switch 45",
+          "char_start": 10112,
+          "char_end": 10121,
+          "heading": "1.8. Description of the relevant parts of the infrastructure and signalling - track type, switch, interlocking, signal, train protection systems",
+          "page": 14,
+          "evidence": "f turnout 45 (plus position), turnout no. 45 - directs to switch 301ab (minus position), turnout no. 301ab - directs to switch 45 (minus position), turnout no. 301cd - directs to switch 42 (minus position), turnout no. 42 - directs to switch 39 (min"
+        }
+      ]
+    },
+    {
+      "name": "turnout no. 301ab",
+      "surfaces": [
+        "turnout no. 301ab",
+        "switch 301ab"
+      ],
+      "category": "switch",
+      "relation": "site",
+      "relation_detail": "turnout on route",
+      "confidence": 0.9,
+      "mentions": [
+        {
+          "surface": "switch 301ab",
+          "char_start": 10050,
+          "char_end": 10062,
+          "heading": "1.8. Description of the relevant parts of the infrastructure and signalling - track type, switch, interlocking, signal, train protection systems",
+          "page": 14,
+          "evidence": "1. Tracks, turnouts: turnout no. 48 - directs to the switch of turnout 45 (plus position), turnout no. 45 - directs to switch 301ab (minus position), turnout no. 301ab - directs to switch 45 (minus position), turnout no. 301cd - directs to switch 42 ("
+        },
+        {
+          "surface": "turnout no. 301ab",
+          "char_start": 10081,
+          "char_end": 10098,
+          "heading": "1.8. Description of the relevant parts of the infrastructure and signalling - track type, switch, interlocking, signal, train protection systems",
+          "page": 14,
+          "evidence": "o. 48 - directs to the switch of turnout 45 (plus position), turnout no. 45 - directs to switch 301ab (minus position), turnout no. 301ab - directs to switch 45 (minus position), turnout no. 301cd - directs to switch 42 (minus position), turnout no. 42 - di"
+        }
+      ]
+    },
+    {
+      "name": "turnout no. 301cd",
+      "surfaces": [
+        "turnout no. 301cd",
+        "switch 301cd"
+      ],
+      "category": "switch",
+      "relation": "site",
+      "relation_detail": "turnout on route",
+      "confidence": 0.9,
+      "mentions": [
+        {
+          "surface": "turnout no. 301cd",
+          "char_start": 10140,
+          "char_end": 10157,
+          "heading": "1.8. Description of the relevant parts of the infrastructure and signalling - track type, switch, interlocking, signal, train protection systems",
+          "page": 14,
+          "evidence": ", turnout no. 45 - directs to switch 301ab (minus position), turnout no. 301ab - directs to switch 45 (minus position), turnout no. 301cd - directs to switch 42 (minus position), turnout no. 42 - directs to switch 39 (minus position), turnout 39ab - directs"
+        }
+      ]
+    }
+  ]
+}

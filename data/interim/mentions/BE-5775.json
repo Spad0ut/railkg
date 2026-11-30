@@ -1,0 +1,950 @@
+{
+  "doc_id": "BE-5775",
+  "model_version": "gemini-3.7-flash",
+  "entities": [
+    {
+      "name": "Bruxelles-Nord",
+      "surfaces": [
+        "Bruxelles-Nord",
+        "Brussel-Noord"
+      ],
+      "category": "station",
+      "relation": "site",
+      "relation_detail": "station of uncoupling and runaway occurrence",
+      "confidence": 0.98,
+      "mentions": [
+        {
+          "surface": "Bruxelles-Nord",
+          "char_start": 33,
+          "char_end": 47,
+          "heading": "Lieu de l'événement :",
+          "page": 3,
+          "evidence": "## Lieu de l'événement : Gare de Bruxelles-Nord, dans le faisceau côté Schaerbeek. ## Trains : Train E2178, composé de 2 rames automotrices AM08 \"Desiro\" (08564 + 081"
+        },
+        {
+          "surface": "Bruxelles-Nord",
+          "char_start": 1186,
+          "char_end": 1200,
+          "heading": "2.1.1. DESCRIPTION SUCCINCTE DE L'ÉVÉNEMENT",
+          "page": 4,
+          "evidence": "mbeek pour remorquer les rames avariées à 9h03. Vers 10h14, le train composé des 5 automotrices démarre vers la gare de Bruxelles-Nord, où le train arrive vers 10h59. Un conducteur est dépêché sur le quai de Bruxelles-Nord pour désaccoupler les 3 premièr"
+        },
+        {
+          "surface": "Bruxelles-Nord",
+          "char_start": 1274,
+          "char_end": 1288,
+          "heading": "2.1.1. DESCRIPTION SUCCINCTE DE L'ÉVÉNEMENT",
+          "page": 4,
+          "evidence": "otrices démarre vers la gare de Bruxelles-Nord, où le train arrive vers 10h59. Un conducteur est dépêché sur le quai de Bruxelles-Nord pour désaccoupler les 3 premières automotrices (08210 + 08051 + 08083) et les conduire à Alost. Les 2 automotrices avar"
+        },
+        {
+          "surface": "Bruxelles-Nord",
+          "char_start": 1555,
+          "char_end": 1569,
+          "heading": "2.1.1. DESCRIPTION SUCCINCTE DE L'ÉVÉNEMENT",
+          "page": 4,
+          "evidence": "t être conduites vers les ateliers de Schaerbeek par le conducteur du train E2178. Le conducteur dépêché sur le quai de Bruxelles-Nord entreprend le désaccouplement depuis la queue du train remorqueur : une fois désaccouplées, les 2 automotrices de queue"
+        },
+        {
+          "surface": "Bruxelles-Nord",
+          "char_start": 2299,
+          "char_end": 2313,
+          "heading": "2.1.1. DESCRIPTION SUCCINCTE DE L'ÉVÉNEMENT",
+          "page": 4,
+          "evidence": "'intervention du conducteur du train E2232, les automotrices échappées s'immobilisent à environ 800 mètres des quais de Bruxelles-Nord où le désaccouplement a été opéré. ## 2.1.2. LOCALISATION -  La panne du train E2178 a lieu au PANG de Essene-Lombeek"
+        },
+        {
+          "surface": "Bruxelles-Nord",
+          "char_start": 2506,
+          "char_end": 2520,
+          "heading": "2.1.2. LOCALISATION",
+          "page": 5,
+          "evidence": "du train E2178 a lieu au PANG de Essene-Lombeek. -  La manœuvre de désaccouplement des 2 rames est exécutée en gare de Bruxelles-Nord -  \u0007 L'échappement et la dérive des 2 rames se produit au départ de la gare de Bruxelles-Nord, en direction de Schaerb"
+        },
+        {
+          "surface": "Bruxelles-Nord",
+          "char_start": 2601,
+          "char_end": 2615,
+          "heading": "2.1.2. LOCALISATION",
+          "page": 5,
+          "evidence": "est exécutée en gare de Bruxelles-Nord -  \u0007 L'échappement et la dérive des 2 rames se produit au départ de la gare de Bruxelles-Nord, en direction de Schaerbeek, dans le grill de Bruxelles-Nord côté Schaerbeek. Illustration : Voies entre les gares de B"
+        },
+        {
+          "surface": "Bruxelles-Nord",
+          "char_start": 2662,
+          "char_end": 2676,
+          "heading": "2.1.2. LOCALISATION",
+          "page": 5,
+          "evidence": "t la dérive des 2 rames se produit au départ de la gare de Bruxelles-Nord, en direction de Schaerbeek, dans le grill de Bruxelles-Nord côté Schaerbeek. Illustration : Voies entre les gares de Bruxelles-Nord et de Schaerbeek. ## 2.1.5. CONDUITE DE L'ENQU"
+        },
+        {
+          "surface": "Bruxelles-Nord",
+          "char_start": 2734,
+          "char_end": 2748,
+          "heading": "2.1.2. LOCALISATION",
+          "page": 5,
+          "evidence": "d, en direction de Schaerbeek, dans le grill de Bruxelles-Nord côté Schaerbeek. Illustration : Voies entre les gares de Bruxelles-Nord et de Schaerbeek. ## 2.1.5. CONDUITE DE L'ENQUÊTE L'enquête s'articule sur : - l'analyse de documents techniques et r"
+        },
+        {
+          "surface": "Bruxelles-Nord",
+          "char_start": 7623,
+          "char_end": 7637,
+          "heading": "2.2.4.1. EBP - TOUT-RELAIS - ENCLENCHEMENT",
+          "page": 12,
+          "evidence": "trices (freinage de service, freinage d'urgence). ## 2.2.4.1. EBP - TOUT-RELAIS - ENCLENCHEMENT Image EBP de la zone \" Bruxelles-Nord \". Le poste de signalisation de Bruxelles-Nord gère la zone où s'est déroulé l'accident. Le système de signalisation fo"
+        },
+        {
+          "surface": "Bruxelles-Nord",
+          "char_start": 7670,
+          "char_end": 7684,
+          "heading": "2.2.4.1. EBP - TOUT-RELAIS - ENCLENCHEMENT",
+          "page": 12,
+          "evidence": "). ## 2.2.4.1. EBP - TOUT-RELAIS - ENCLENCHEMENT Image EBP de la zone \" Bruxelles-Nord \". Le poste de signalisation de Bruxelles-Nord gère la zone où s'est déroulé l'accident. Le système de signalisation fonctionne en EBP/PLP. Une installation EBP fonct"
+        },
+        {
+          "surface": "Bruxelles-Nord",
+          "char_start": 11683,
+          "char_end": 11697,
+          "heading": "2.2.5. MOYEN DE COMMUNICATIONS",
+          "page": 12,
+          "evidence": "llustration : GSM-R dans la cabine de conduite d'une AM08. Une alarme a pu être lancée par le poste de signalisation de Bruxelles-Nord lorsque l'échappement a été constaté. 8 \u0007 Le secteur ferroviaire a utilisé successivement les enclenchements mécaniques"
+        },
+        {
+          "surface": "Bruxelles-Nord",
+          "char_start": 13855,
+          "char_end": 13869,
+          "heading": "3.5.1. ARRIVÉE DU TRAIN À LA GARE DE BRUXELLES-NORD",
+          "page": 17,
+          "evidence": "oriser le départ d'un train dans une telle situation. Le 24/04, un agent Infrabel est présent sur le quai de la gare de Bruxelles-Nord pour gérer cette situation. ## 3.5.2.1. FREINS DE PARKING SUR LE TRAIN En vue de la préparation du désaccouplement, et"
+        },
+        {
+          "surface": "Bruxelles-Nord",
+          "char_start": 14574,
+          "char_end": 14588,
+          "heading": "3.5.3.1. SUIVI SUR LES IMAGES EBP",
+          "page": 17,
+          "evidence": "les rames s'échappent, l'agent du GI présent sur le quai signale immédiatement l'incident au poste de signalisation de Bruxelles-Nord (block 8). Le poste de signalisation de Bruxelles-Nord lance une alarme via GSMR sur les zones FBN + L0 + YJos 10 , ave"
+        },
+        {
+          "surface": "Bruxelles-Nord",
+          "char_start": 14629,
+          "char_end": 14643,
+          "heading": "3.5.3.1. SUIVI SUR LES IMAGES EBP",
+          "page": 17,
+          "evidence": "ai signale immédiatement l'incident au poste de signalisation de Bruxelles-Nord (block 8). Le poste de signalisation de Bruxelles-Nord lance une alarme via GSMR sur les zones FBN + L0 + YJos 10 , avec un message vocal dans les 2 langues \"Alarm alarm, sto"
+        },
+        {
+          "surface": "Brussel-Noord",
+          "char_start": 14778,
+          "char_end": 14791,
+          "heading": "3.5.3.1. SUIVI SUR LES IMAGES EBP",
+          "page": 17,
+          "evidence": "me via GSMR sur les zones FBN + L0 + YJos 10 , avec un message vocal dans les 2 langues \"Alarm alarm, stop alle verkeer Brussel-Noord; alarme alarme, stoppez toutes les circulations à Bruxelles-Nord\". Tous les trains se trouvant dans ces zones ont reçu"
+        },
+        {
+          "surface": "Bruxelles-Nord",
+          "char_start": 14842,
+          "char_end": 14856,
+          "heading": "3.5.3.1. SUIVI SUR LES IMAGES EBP",
+          "page": 17,
+          "evidence": "ocal dans les 2 langues \"Alarm alarm, stop alle verkeer Brussel-Noord; alarme alarme, stoppez toutes les circulations à Bruxelles-Nord\". Tous les trains se trouvant dans ces zones ont reçu l'alarme. Au niveau des images EBP, l'agent du mouvement au poste"
+        },
+        {
+          "surface": "Bruxelles-Nord",
+          "char_start": 14997,
+          "char_end": 15011,
+          "heading": "3.5.3.1. SUIVI SUR LES IMAGES EBP",
+          "page": 18,
+          "evidence": "trouvant dans ces zones ont reçu l'alarme. Au niveau des images EBP, l'agent du mouvement au poste de signalisation de Bruxelles-Nord aperçoit une occupation d'une section en amont du signal K4-F.8 et la libération d'une section en amont du signal H4-E."
+        },
+        {
+          "surface": "Bruxelles-Nord",
+          "char_start": 15338,
+          "char_end": 15352,
+          "heading": "3.5.3.1. SUIVI SUR LES IMAGES EBP",
+          "page": 18,
+          "evidence": "l'absence d'itinéraire tracé, cela entraîne l'affichage d'un DOBMI 11 sur les écrans EBP du poste de signalisation de Bruxelles-Nord : le système EBP met automatiquement des protections sur la voie IV. Image EBP : les rames s'échappent et commencent à"
+        },
+        {
+          "surface": "Bruxelles-Nord",
+          "char_start": 16037,
+          "char_end": 16051,
+          "heading": "3.5.3.2. ALARME GSM-R",
+          "page": 18,
+          "evidence": "et le train évolue vers Schaerbeek (voie 255). Le train E17907, un train de la SNCB à vide, était à l'arrêt en gare de Bruxelles-Nord au pied d'un signal fermé lorsqu'il a reçu l'alarme GSM-R émise par le Traffic Control. Juste après avoir reçu l'alarme"
+        },
+        {
+          "surface": "Bruxelles-Nord",
+          "char_start": 18199,
+          "char_end": 18213,
+          "heading": "4.1. COMPTE RENDU FINAL DE LA CHAÎNE D'ÉVÉNEMENTS",
+          "page": 21,
+          "evidence": "st envoyé vers le PANG de Essene-Lombeek. Les rames du train E2178 doivent être remorquées (en mode \"véhicule\") jusqu'à Bruxelles-Nord où elles seront désaccouplées du train remorqueur et ensuite amenées par leurs propres moyens jusqu'au faisceau de Scha"
+        },
+        {
+          "surface": "Bruxelles-Nord",
+          "char_start": 18637,
+          "char_end": 18651,
+          "heading": "4.1. COMPTE RENDU FINAL DE LA CHAÎNE D'ÉVÉNEMENTS",
+          "page": 21,
+          "evidence": "s 3 automotrices du train assurant le remorquage. Les 2 rames avariées sont remorquées par les 3 rames jusqu'en gare de Bruxelles-Nord. Un conducteur est dépêché sur place pour désaccoupler les 2 automotrices avariées, qui seront ensuite conduites vers l"
+        },
+        {
+          "surface": "Bruxelles-Nord",
+          "char_start": 19558,
+          "char_end": 19572,
+          "heading": "4.1. COMPTE RENDU FINAL DE LA CHAÎNE D'ÉVÉNEMENTS",
+          "page": 22,
+          "evidence": "ne puisse les arrêter. L'agent du GI présent sur le quai signale immédiatement l'incident au poste de signalisation de Bruxelles-Nord (block 8). Le poste de signalisation de Bruxelles-Nord lance une alarme via GSM R, avec un message vocal dans les 2 lan"
+        },
+        {
+          "surface": "Bruxelles-Nord",
+          "char_start": 19613,
+          "char_end": 19627,
+          "heading": "4.1. COMPTE RENDU FINAL DE LA CHAÎNE D'ÉVÉNEMENTS",
+          "page": 22,
+          "evidence": "ai signale immédiatement l'incident au poste de signalisation de Bruxelles-Nord (block 8). Le poste de signalisation de Bruxelles-Nord lance une alarme via GSM R, avec un message vocal dans les 2 langues \" Alarm alarm, stop alle verkeer Brussel-Noord; al"
+        },
+        {
+          "surface": "Brussel-Noord",
+          "char_start": 19730,
+          "char_end": 19743,
+          "heading": "4.1. COMPTE RENDU FINAL DE LA CHAÎNE D'ÉVÉNEMENTS",
+          "page": 22,
+          "evidence": "de Bruxelles-Nord lance une alarme via GSM R, avec un message vocal dans les 2 langues \" Alarm alarm, stop alle verkeer Brussel-Noord; alarme alarme, stoppez toutes les circulations à Bruxelles-Nord \" . Tous les trains se trouvant dans ces zones reçoive"
+        },
+        {
+          "surface": "Bruxelles-Nord",
+          "char_start": 19794,
+          "char_end": 19808,
+          "heading": "4.1. COMPTE RENDU FINAL DE LA CHAÎNE D'ÉVÉNEMENTS",
+          "page": 22,
+          "evidence": "cal dans les 2 langues \" Alarm alarm, stop alle verkeer Brussel-Noord; alarme alarme, stoppez toutes les circulations à Bruxelles-Nord \" . Tous les trains se trouvant dans ces zones reçoivent l'alarme. Le train E17907, un train de la SNCB à vide, était à"
+        },
+        {
+          "surface": "Bruxelles-Nord",
+          "char_start": 19948,
+          "char_end": 19962,
+          "heading": "4.1. COMPTE RENDU FINAL DE LA CHAÎNE D'ÉVÉNEMENTS",
+          "page": 22,
+          "evidence": "se trouvant dans ces zones reçoivent l'alarme. Le train E17907, un train de la SNCB à vide, était à l'arrêt en gare de Bruxelles-Nord au pied d'un signal fermé lorsqu'il a reçu l'alarme GSM-R. Juste après avoir reçu l'alarme, le signal devant le train E"
+        },
+        {
+          "surface": "Bruxelles-Nord",
+          "char_start": 20541,
+          "char_end": 20555,
+          "heading": "4.1. COMPTE RENDU FINAL DE LA CHAÎNE D'ÉVÉNEMENTS",
+          "page": 22,
+          "evidence": "ain 17907 n'occasionnant que peu de dégâts. Les automotrices échappées s'immobilisent à environ 800 mètres des quais de Bruxelles-Nord. Le conducteur du train E2232 a arrêté son train lorsqu'il a reçu l'alarme GSM-R : à l'arrêt à l'entrée de la gare de B"
+        },
+        {
+          "surface": "Bruxelles-Nord",
+          "char_start": 20674,
+          "char_end": 20688,
+          "heading": "4.1. COMPTE RENDU FINAL DE LA CHAÎNE D'ÉVÉNEMENTS",
+          "page": 22,
+          "evidence": "d. Le conducteur du train E2232 a arrêté son train lorsqu'il a reçu l'alarme GSM-R : à l'arrêt à l'entrée de la gare de Bruxelles-Nord, il a pu suivre l'échappement des 2 rames et la prise en écharpe. Voyant les rames échappées s'arrêter, il sécurise son"
+        },
+        {
+          "surface": "Bruxelles-Nord",
+          "char_start": 22151,
+          "char_end": 22165,
+          "heading": "4.2.2.1. TRAIN EN DÉTRESSE",
+          "page": 22,
+          "evidence": "raffic Control, en accord avec la CTC décide alors d'envoyer un autre train pour évacuer les deux rames vers la gare de Bruxelles-Nord, d'où elles pourront être amenées par leurs propres moyens (la rame 08118 remorquant la rame 08564 en mode \"véhicule\")"
+        },
+        {
+          "surface": "Bruxelles-Nord",
+          "char_start": 23838,
+          "char_end": 23852,
+          "heading": "4.2.2.2. ACCOUPLEMENT DES TRAINS",
+          "page": 23,
+          "evidence": "la vitesse du convoi est limitée à 80km/h. Les 2 rames avariées sont alors remorquées par les 3 rames jusqu'en gare de Bruxelles-Nord."
+        }
+      ]
+    },
+    {
+      "name": "aiguillage 03BF",
+      "surfaces": [
+        "aiguillage 03BF",
+        "03BF"
+      ],
+      "category": "switch",
+      "relation": "site",
+      "relation_detail": "trailed during runaway",
+      "confidence": 0.95,
+      "mentions": [
+        {
+          "surface": "aiguillage 03BF",
+          "char_start": 11955,
+          "char_end": 11970,
+          "heading": "2.3.3. INFRASTRUCTURE",
+          "page": 13,
+          "evidence": "ts électriques (relais électriques) et enfin les enclenchements électroniques/informatiques ## 2.3.3. INFRASTRUCTURE L'aiguillage 03BF a été talonné durant la dérive. ## 3.4.1. AVARIE DU TRAIN E2178 Les 2 automotrices (08564 et 08118) du train E2178 son"
+        },
+        {
+          "surface": "03BF",
+          "char_start": 11966,
+          "char_end": 11970,
+          "heading": "2.3.3. INFRASTRUCTURE",
+          "page": 13,
+          "evidence": "ues (relais électriques) et enfin les enclenchements électroniques/informatiques ## 2.3.3. INFRASTRUCTURE L'aiguillage 03BF a été talonné durant la dérive. ## 3.4.1. AVARIE DU TRAIN E2178 Les 2 automotrices (08564 et 08118) du train E2178 son"
+        }
+      ]
+    },
+    {
+      "name": "voie IV",
+      "surfaces": [
+        "voie IV"
+      ],
+      "category": "track",
+      "relation": "site",
+      "relation_detail": "track of uncoupling and runaway",
+      "confidence": 0.95,
+      "mentions": [
+        {
+          "surface": "voie IV",
+          "char_start": 14357,
+          "char_end": 14364,
+          "heading": "3.5.3.1. SUIVI SUR LES IMAGES EBP",
+          "page": 17,
+          "evidence": "R LES IMAGES EBP Juste avant la procédure de désaccouplement, l'image EBP est la suivante : le train E2178 se trouve en voie IV. Image EBP : sur la voie IV, le train E2178 avant la manœuvre de désaccouplement. Lorsque les rames s'échappent, l'agen"
+        },
+        {
+          "surface": "voie IV",
+          "char_start": 14385,
+          "char_end": 14392,
+          "heading": "3.5.3.1. SUIVI SUR LES IMAGES EBP",
+          "page": 17,
+          "evidence": "la procédure de désaccouplement, l'image EBP est la suivante : le train E2178 se trouve en voie IV. Image EBP : sur la voie IV, le train E2178 avant la manœuvre de désaccouplement. Lorsque les rames s'échappent, l'agent du GI présent sur le quai"
+        },
+        {
+          "surface": "voie IV",
+          "char_start": 15413,
+          "char_end": 15420,
+          "heading": "3.5.3.1. SUIVI SUR LES IMAGES EBP",
+          "page": 18,
+          "evidence": "les écrans EBP du poste de signalisation de Bruxelles-Nord : le système EBP met automatiquement des protections sur la voie IV. Image EBP : les rames s'échappent et commencent à occuper la section entre le signal J4E et le signal K4F. Illustratio"
+        }
+      ]
+    },
+    {
+      "name": "voie 255",
+      "surfaces": [
+        "voie 255"
+      ],
+      "category": "track",
+      "relation": "site",
+      "relation_detail": "track occupied by train E17907",
+      "confidence": 0.92,
+      "mentions": [
+        {
+          "surface": "voie 255",
+          "char_start": 15954,
+          "char_end": 15962,
+          "heading": "3.5.3.2. ALARME GSM-R",
+          "page": 18,
+          "evidence": "alors que les rames s'échappent, le signal K1F est au passage pour le train E17907 et le train évolue vers Schaerbeek (voie 255). Le train E17907, un train de la SNCB à vide, était à l'arrêt en gare de Bruxelles-Nord au pied d'un signal fermé lors"
+        }
+      ]
+    },
+    {
+      "name": "signal K4-F.8",
+      "surfaces": [
+        "signal K4-F.8",
+        "signal K4F"
+      ],
+      "category": "signal",
+      "relation": "site",
+      "relation_detail": "signal at runaway area",
+      "confidence": 0.9,
+      "mentions": [
+        {
+          "surface": "signal K4-F.8",
+          "char_start": 15062,
+          "char_end": 15075,
+          "heading": "3.5.3.1. SUIVI SUR LES IMAGES EBP",
+          "page": 18,
+          "evidence": "EBP, l'agent du mouvement au poste de signalisation de Bruxelles-Nord aperçoit une occupation d'une section en amont du signal K4-F.8 et la libération d'une section en amont du signal H4-E.8. Les rames échappées sont détectées par les appareils de détec"
+        },
+        {
+          "surface": "signal K4F",
+          "char_start": 15517,
+          "char_end": 15527,
+          "heading": "3.5.3.1. SUIVI SUR LES IMAGES EBP",
+          "page": 18,
+          "evidence": "tections sur la voie IV. Image EBP : les rames s'échappent et commencent à occuper la section entre le signal J4E et le signal K4F. Illustration d'un message d'erreur DOBMI apparaissant sur l'écran EBP. 11 \u0007 DOBMI = Detectie/Détection Ontijdige Beweg"
+        }
+      ]
+    },
+    {
+      "name": "signal H4-E.8",
+      "surfaces": [
+        "signal H4-E.8"
+      ],
+      "category": "signal",
+      "relation": "site",
+      "relation_detail": "signal at runaway area",
+      "confidence": 0.9,
+      "mentions": [
+        {
+          "surface": "signal H4-E.8",
+          "char_start": 15119,
+          "char_end": 15132,
+          "heading": "3.5.3.1. SUIVI SUR LES IMAGES EBP",
+          "page": 18,
+          "evidence": "uxelles-Nord aperçoit une occupation d'une section en amont du signal K4-F.8 et la libération d'une section en amont du signal H4-E.8. Les rames échappées sont détectées par les appareils de détection dans les voies. En l'absence d'itinéraire tracé, cel"
+        }
+      ]
+    },
+    {
+      "name": "signal J4E",
+      "surfaces": [
+        "signal J4E"
+      ],
+      "category": "signal",
+      "relation": "site",
+      "relation_detail": "signal at runaway area",
+      "confidence": 0.9,
+      "mentions": [
+        {
+          "surface": "signal J4E",
+          "char_start": 15500,
+          "char_end": 15510,
+          "heading": "3.5.3.1. SUIVI SUR LES IMAGES EBP",
+          "page": 18,
+          "evidence": "tiquement des protections sur la voie IV. Image EBP : les rames s'échappent et commencent à occuper la section entre le signal J4E et le signal K4F. Illustration d'un message d'erreur DOBMI apparaissant sur l'écran EBP. 11 \u0007 DOBMI = Detectie/Détectio"
+        }
+      ]
+    },
+    {
+      "name": "signal K1F",
+      "surfaces": [
+        "signal K1F"
+      ],
+      "category": "signal",
+      "relation": "site",
+      "relation_detail": "signal cleared for train E17907",
+      "confidence": 0.9,
+      "mentions": [
+        {
+          "surface": "signal K1F",
+          "char_start": 15871,
+          "char_end": 15881,
+          "heading": "3.5.3.2. ALARME GSM-R",
+          "page": 18,
+          "evidence": "pour lequel un itinéraire n'a pas été tracé). ## 3.5.3.2. ALARME GSM-R Image EBP : alors que les rames s'échappent, le signal K1F est au passage pour le train E17907 et le train évolue vers Schaerbeek (voie 255). Le train E17907, un train de la SNCB"
+        }
+      ]
+    },
+    {
+      "name": "Essene-Lombeek",
+      "surfaces": [
+        "Essene-Lombeek",
+        "EsseneLombeek"
+      ],
+      "category": "passenger stop",
+      "relation": "route_point",
+      "relation_detail": "breakdown location of train E2178",
+      "confidence": 0.95,
+      "mentions": [
+        {
+          "surface": "Essene-Lombeek",
+          "char_start": 626,
+          "char_end": 640,
+          "heading": "2.1.1. DESCRIPTION SUCCINCTE DE L'ÉVÉNEMENT",
+          "page": 4,
+          "evidence": "## 2.1.1. DESCRIPTION SUCCINCTE DE L'ÉVÉNEMENT Le mardi 24 avril 2018 vers 8h01, au point d'arrêt non gardé (PANG) de Essene-Lombeek, le train E2178 composé de deux automotrices AM08 Desiro (08118 + 08564) est à l'arrêt suite à un problème au pantograp"
+        },
+        {
+          "surface": "Essene-Lombeek",
+          "char_start": 1057,
+          "char_end": 1071,
+          "heading": "2.1.1. DESCRIPTION SUCCINCTE DE L'ÉVÉNEMENT",
+          "page": 4,
+          "evidence": "ices AM08 Desiro (08210 + 08051 + 08083) arrive à Ternat à 8h41. Il est envoyé depuis la gare de Ternat vers le PANG de Essene-Lombeek pour remorquer les rames avariées à 9h03. Vers 10h14, le train composé des 5 automotrices démarre vers la gare de Bruxe"
+        },
+        {
+          "surface": "Essene-Lombeek",
+          "char_start": 2419,
+          "char_end": 2433,
+          "heading": "2.1.2. LOCALISATION",
+          "page": 5,
+          "evidence": "Bruxelles-Nord où le désaccouplement a été opéré. ## 2.1.2. LOCALISATION -  La panne du train E2178 a lieu au PANG de Essene-Lombeek. -  La manœuvre de désaccouplement des 2 rames est exécutée en gare de Bruxelles-Nord -  \u0007 L'échappement et la dérive"
+        },
+        {
+          "surface": "Essene-Lombeek",
+          "char_start": 6123,
+          "char_end": 6137,
+          "heading": "2.2.2.3. AUTRES TRAINS IMPACTÉS",
+          "page": 7,
+          "evidence": "## 2.2.2.3. AUTRES TRAINS IMPACTÉS Derrière le train E2178, deux trains circulent sur la ligne 50 entre Denderleeuw et Essene-Lombeek : - le train E7954 (Kortrijk - Bruxelles-Midi) ; - le train E7016 (Aalst - Bruxelles-Midi). Lorsque le train E2178 se"
+        },
+        {
+          "surface": "EsseneLombeek",
+          "char_start": 12218,
+          "char_end": 12231,
+          "heading": "3.4.1. AVARIE DU TRAIN E2178",
+          "page": 15,
+          "evidence": "vice depuis environ 5h du matin. Vers 8h01, alors que le train E2178 doit repartir du point d'arrêt non gardé (PANG) de EsseneLombeek après un arrêt commercial, une défaillance technique survient au système de commande du pantographe de l'AM08564. Suite"
+        },
+        {
+          "surface": "EsseneLombeek",
+          "char_start": 16731,
+          "char_end": 16744,
+          "heading": "4.1. COMPTE RENDU FINAL DE LA CHAÎNE D'ÉVÉNEMENTS",
+          "page": 21,
+          "evidence": "vice depuis environ 5h du matin. Vers 8h01, alors que le train E2178 doit repartir du point d'arrêt non gardé (PANG) de EsseneLombeek sur la ligne 50 après un arrêt commercial, un problème technique survient au niveau du système de gestion des pantograp"
+        },
+        {
+          "surface": "Essene-Lombeek",
+          "char_start": 17417,
+          "char_end": 17431,
+          "heading": "4.1. COMPTE RENDU FINAL DE LA CHAÎNE D'ÉVÉNEMENTS",
+          "page": 21,
+          "evidence": "ain est immobilisé. Derrière le train E2178, sur la même ligne 50, deux trains se trouvent bloqués entre Denderleeuw et Essene-Lombeek : - le train E7954 (Kortrijk - Bruxelles-Midi), qui se déclare en détresse un peu plus tard ; - le train E7016 (Aalst"
+        },
+        {
+          "surface": "Essene-Lombeek",
+          "char_start": 17784,
+          "char_end": 17798,
+          "heading": "4.1. COMPTE RENDU FINAL DE LA CHAÎNE D'ÉVÉNEMENTS",
+          "page": 21,
+          "evidence": "fin de dégager au plus vite une voie obstruée par un train en détresse : le train E2057 se trouve à Ternat (non loin de Essene-Lombeek) et est également composé d'automotrices AM08. La compatibilité est donc assurée et l'accouplement est réalisable par l"
+        },
+        {
+          "surface": "Essene-Lombeek",
+          "char_start": 18105,
+          "char_end": 18119,
+          "heading": "4.1. COMPTE RENDU FINAL DE LA CHAÎNE D'ÉVÉNEMENTS",
+          "page": 21,
+          "evidence": "rain E2057 est annulé, les passagers du train 2057 sont débarqués à Ternat et le train E2057 est envoyé vers le PANG de Essene-Lombeek. Les rames du train E2178 doivent être remorquées (en mode \"véhicule\") jusqu'à Bruxelles-Nord où elles seront désaccoup"
+        },
+        {
+          "surface": "Essene-Lombeek",
+          "char_start": 21550,
+          "char_end": 21564,
+          "heading": "4.2.2.1. TRAIN EN DÉTRESSE",
+          "page": 22,
+          "evidence": "rain E2178 déclare son train en détresse en accord avec le Traffic Control. Le train est à l'arrêt à hauteur du PANG de Essene-Lombeek. En conséquence, deux autres trains circulant sur la ligne 50 entre Denderleeuw et Essene-Lombeek - le train E7954 (Kor"
+        },
+        {
+          "surface": "Essene-Lombeek",
+          "char_start": 21648,
+          "char_end": 21662,
+          "heading": "4.2.2.1. TRAIN EN DÉTRESSE",
+          "page": 22,
+          "evidence": "à hauteur du PANG de Essene-Lombeek. En conséquence, deux autres trains circulant sur la ligne 50 entre Denderleeuw et Essene-Lombeek - le train E7954 (Kortrijk - Bruxelles-Midi) et le train E7016 (Aalst - Bruxelles-Midi) - se retrouvent immobilisés. Se"
+        },
+        {
+          "surface": "Essene-Lombeek",
+          "char_start": 22667,
+          "char_end": 22681,
+          "heading": "4.2.2.1. TRAIN EN DÉTRESSE",
+          "page": 22,
+          "evidence": ": il est décidé d'annuler le train et de débarquer les passagers en gare de Ternat. Le train est envoyé vers le PANG de Essene-Lombeek . A Essene-Lombeek, le personnel de bord demande aux passagers de descendre sur le quai pour réaliser l'accouplement."
+        },
+        {
+          "surface": "Essene-Lombeek",
+          "char_start": 22686,
+          "char_end": 22700,
+          "heading": "4.2.2.1. TRAIN EN DÉTRESSE",
+          "page": 22,
+          "evidence": "nnuler le train et de débarquer les passagers en gare de Ternat. Le train est envoyé vers le PANG de Essene-Lombeek . A Essene-Lombeek, le personnel de bord demande aux passagers de descendre sur le quai pour réaliser l'accouplement. ## 4.2.2.2. ACCOUPL"
+        }
+      ]
+    },
+    {
+      "name": "Ternat",
+      "surfaces": [
+        "Ternat"
+      ],
+      "category": "station",
+      "relation": "route_point",
+      "relation_detail": "origin of rescue movement",
+      "confidence": 0.95,
+      "mentions": [
+        {
+          "surface": "Ternat",
+          "char_start": 987,
+          "char_end": 993,
+          "heading": "2.1.1. DESCRIPTION SUCCINCTE DE L'ÉVÉNEMENT",
+          "page": 4,
+          "evidence": "en détresse à 8h46. Le train de voyageurs E2057 composé de 3 automotrices AM08 Desiro (08210 + 08051 + 08083) arrive à Ternat à 8h41. Il est envoyé depuis la gare de Ternat vers le PANG de Essene-Lombeek pour remorquer les rames avariées à 9h03."
+        },
+        {
+          "surface": "Ternat",
+          "char_start": 1034,
+          "char_end": 1040,
+          "heading": "2.1.1. DESCRIPTION SUCCINCTE DE L'ÉVÉNEMENT",
+          "page": 4,
+          "evidence": "7 composé de 3 automotrices AM08 Desiro (08210 + 08051 + 08083) arrive à Ternat à 8h41. Il est envoyé depuis la gare de Ternat vers le PANG de Essene-Lombeek pour remorquer les rames avariées à 9h03. Vers 10h14, le train composé des 5 automotrice"
+        },
+        {
+          "surface": "Ternat",
+          "char_start": 17764,
+          "char_end": 17770,
+          "heading": "4.1. COMPTE RENDU FINAL DE LA CHAÎNE D'ÉVÉNEMENTS",
+          "page": 21,
+          "evidence": "à mettre en œuvre afin de dégager au plus vite une voie obstruée par un train en détresse : le train E2057 se trouve à Ternat (non loin de Essene-Lombeek) et est également composé d'automotrices AM08. La compatibilité est donc assurée et l'accou"
+        },
+        {
+          "surface": "Ternat",
+          "char_start": 18053,
+          "char_end": 18059,
+          "heading": "4.1. COMPTE RENDU FINAL DE LA CHAÎNE D'ÉVÉNEMENTS",
+          "page": 21,
+          "evidence": "toma- tiques GF équipant les automotrices AM08. Le train E2057 est annulé, les passagers du train 2057 sont débarqués à Ternat et le train E2057 est envoyé vers le PANG de Essene-Lombeek. Les rames du train E2178 doivent être remorquées (en mode"
+        },
+        {
+          "surface": "Ternat",
+          "char_start": 22623,
+          "char_end": 22629,
+          "heading": "4.2.2.1. TRAIN EN DÉTRESSE",
+          "page": 22,
+          "evidence": "ces AM08. Le train est cependant en service : il est décidé d'annuler le train et de débarquer les passagers en gare de Ternat. Le train est envoyé vers le PANG de Essene-Lombeek . A Essene-Lombeek, le personnel de bord demande aux passagers de d"
+        }
+      ]
+    },
+    {
+      "name": "Schaerbeek",
+      "surfaces": [
+        "Schaerbeek",
+        "ateliers de Schaerbeek",
+        "faisceau de Schaerbeek"
+      ],
+      "category": "station",
+      "relation": "route_point",
+      "relation_detail": "destination of uncoupled railcars and train E17907",
+      "confidence": 0.95,
+      "mentions": [
+        {
+          "surface": "Schaerbeek",
+          "char_start": 71,
+          "char_end": 81,
+          "heading": "Lieu de l'événement :",
+          "page": 3,
+          "evidence": "## Lieu de l'événement : Gare de Bruxelles-Nord, dans le faisceau côté Schaerbeek. ## Trains : Train E2178, composé de 2 rames automotrices AM08 \"Desiro\" (08564 + 08118). Train E2057, composé de 3 ram"
+        },
+        {
+          "surface": "ateliers de Schaerbeek",
+          "char_start": 1461,
+          "char_end": 1483,
+          "heading": "2.1.1. DESCRIPTION SUCCINCTE DE L'ÉVÉNEMENT",
+          "page": 4,
+          "evidence": "0 + 08051 + 08083) et les conduire à Alost. Les 2 automotrices avariées (08118 + 08564) doivent être conduites vers les ateliers de Schaerbeek par le conducteur du train E2178. Le conducteur dépêché sur le quai de Bruxelles-Nord entreprend le désaccouplement dep"
+        },
+        {
+          "surface": "Schaerbeek",
+          "char_start": 1473,
+          "char_end": 1483,
+          "heading": "2.1.1. DESCRIPTION SUCCINCTE DE L'ÉVÉNEMENT",
+          "page": 4,
+          "evidence": "08083) et les conduire à Alost. Les 2 automotrices avariées (08118 + 08564) doivent être conduites vers les ateliers de Schaerbeek par le conducteur du train E2178. Le conducteur dépêché sur le quai de Bruxelles-Nord entreprend le désaccouplement dep"
+        },
+        {
+          "surface": "Schaerbeek",
+          "char_start": 2633,
+          "char_end": 2643,
+          "heading": "2.1.2. LOCALISATION",
+          "page": 5,
+          "evidence": "es-Nord -  \u0007 L'échappement et la dérive des 2 rames se produit au départ de la gare de Bruxelles-Nord, en direction de Schaerbeek, dans le grill de Bruxelles-Nord côté Schaerbeek. Illustration : Voies entre les gares de Bruxelles-Nord et de Schaerbe"
+        },
+        {
+          "surface": "Schaerbeek",
+          "char_start": 2682,
+          "char_end": 2692,
+          "heading": "2.1.2. LOCALISATION",
+          "page": 5,
+          "evidence": "mes se produit au départ de la gare de Bruxelles-Nord, en direction de Schaerbeek, dans le grill de Bruxelles-Nord côté Schaerbeek. Illustration : Voies entre les gares de Bruxelles-Nord et de Schaerbeek. ## 2.1.5. CONDUITE DE L'ENQUÊTE L'enquête s'"
+        },
+        {
+          "surface": "Schaerbeek",
+          "char_start": 2755,
+          "char_end": 2765,
+          "heading": "2.1.2. LOCALISATION",
+          "page": 5,
+          "evidence": "haerbeek, dans le grill de Bruxelles-Nord côté Schaerbeek. Illustration : Voies entre les gares de Bruxelles-Nord et de Schaerbeek. ## 2.1.5. CONDUITE DE L'ENQUÊTE L'enquête s'articule sur : - l'analyse de documents techniques et réglementaires; -"
+        },
+        {
+          "surface": "Schaerbeek",
+          "char_start": 13459,
+          "char_end": 13469,
+          "heading": "3.5.1. ARRIVÉE DU TRAIN À LA GARE DE BRUXELLES-NORD",
+          "page": 17,
+          "evidence": "longueur du train excède la longueur du quai : la cabine de conduite (  ) des 2 automotrices qui doivent repartir vers Schaerbeek se trouve derrière le signal qui doit autoriser ce départ (non visible pour le conducteur). Schématiquement, la situati"
+        },
+        {
+          "surface": "Schaerbeek",
+          "char_start": 15942,
+          "char_end": 15952,
+          "heading": "3.5.3.2. ALARME GSM-R",
+          "page": 18,
+          "evidence": "Image EBP : alors que les rames s'échappent, le signal K1F est au passage pour le train E17907 et le train évolue vers Schaerbeek (voie 255). Le train E17907, un train de la SNCB à vide, était à l'arrêt en gare de Bruxelles-Nord au pied d'un signal"
+        },
+        {
+          "surface": "faisceau de Schaerbeek",
+          "char_start": 18317,
+          "char_end": 18339,
+          "heading": "4.1. COMPTE RENDU FINAL DE LA CHAÎNE D'ÉVÉNEMENTS",
+          "page": 21,
+          "evidence": "à Bruxelles-Nord où elles seront désaccouplées du train remorqueur et ensuite amenées par leurs propres moyens jusqu'au faisceau de Schaerbeek. Le personnel de bord du train E2178 fait descendre les passagers sur le quai : une fois l'accouplement entre les 2 tra"
+        },
+        {
+          "surface": "Schaerbeek",
+          "char_start": 18329,
+          "char_end": 18339,
+          "heading": "4.1. COMPTE RENDU FINAL DE LA CHAÎNE D'ÉVÉNEMENTS",
+          "page": 21,
+          "evidence": "Nord où elles seront désaccouplées du train remorqueur et ensuite amenées par leurs propres moyens jusqu'au faisceau de Schaerbeek. Le personnel de bord du train E2178 fait descendre les passagers sur le quai : une fois l'accouplement entre les 2 tra"
+        },
+        {
+          "surface": "ateliers de Schaerbeek",
+          "char_start": 18774,
+          "char_end": 18796,
+          "heading": "4.1. COMPTE RENDU FINAL DE LA CHAÎNE D'ÉVÉNEMENTS",
+          "page": 21,
+          "evidence": "n conducteur est dépêché sur place pour désaccoupler les 2 automotrices avariées, qui seront ensuite conduites vers les ateliers de Schaerbeek. Selon les informations recueillies par l'OE, il n'a pas été mis au courant des circonstances du secours par le train E"
+        },
+        {
+          "surface": "Schaerbeek",
+          "char_start": 18786,
+          "char_end": 18796,
+          "heading": "4.1. COMPTE RENDU FINAL DE LA CHAÎNE D'ÉVÉNEMENTS",
+          "page": 21,
+          "evidence": "est dépêché sur place pour désaccoupler les 2 automotrices avariées, qui seront ensuite conduites vers les ateliers de Schaerbeek. Selon les informations recueillies par l'OE, il n'a pas été mis au courant des circonstances du secours par le train E"
+        },
+        {
+          "surface": "Schaerbeek",
+          "char_start": 19034,
+          "char_end": 19044,
+          "heading": "4.1. COMPTE RENDU FINAL DE LA CHAÎNE D'ÉVÉNEMENTS",
+          "page": 21,
+          "evidence": "E2057. Ce conducteur appuie sur le bouton de la porte de la première des 2 dernières rames (c-à-d les rames à amener à Schaerbeek). L'absence d'alimentation électrique sur ces rames ne permet pas l'ouverture des portes. Le conducteur se dirige alors"
+        },
+        {
+          "surface": "Schaerbeek",
+          "char_start": 22290,
+          "char_end": 22300,
+          "heading": "4.2.2.1. TRAIN EN DÉTRESSE",
+          "page": 22,
+          "evidence": "ù elles pourront être amenées par leurs propres moyens (la rame 08118 remorquant la rame 08564 en mode \"véhicule\") vers Schaerbeek. C'est le train E2057 qui est envoyé pour l'évacuation : il est composé de 3 rames automotrices du même type AM08 perme"
+        }
+      ]
+    },
+    {
+      "name": "Bruxelles-Midi",
+      "surfaces": [
+        "Bruxelles-Midi"
+      ],
+      "category": "station",
+      "relation": "route_point",
+      "relation_detail": "scheduled origin of train E2057",
+      "confidence": 0.9,
+      "mentions": [
+        {
+          "surface": "Bruxelles-Midi",
+          "char_start": 5944,
+          "char_end": 5958,
+          "heading": "2.2.2.2. TRAIN E2057",
+          "page": 7,
+          "evidence": "Le train E2057 est composé de 3 automotrices AM08 \"Desiro\" (08210 + 08051 + 08083), et il doit assurer la liaison entre Bruxelles-Midi et Aalst. Horaire prévu pour le train E2178 ## 2.2.2.3. AUTRES TRAINS IMPACTÉS Derrière le train E2178, deux trains ci"
+        },
+        {
+          "surface": "Bruxelles-Midi",
+          "char_start": 6170,
+          "char_end": 6184,
+          "heading": "2.2.2.3. AUTRES TRAINS IMPACTÉS",
+          "page": 7,
+          "evidence": "train E2178, deux trains circulent sur la ligne 50 entre Denderleeuw et Essene-Lombeek : - le train E7954 (Kortrijk - Bruxelles-Midi) ; - le train E7016 (Aalst - Bruxelles-Midi). Lorsque le train E2178 se déclare en détresse, ces deux trains se retrou"
+        },
+        {
+          "surface": "Bruxelles-Midi",
+          "char_start": 6215,
+          "char_end": 6229,
+          "heading": "2.2.2.3. AUTRES TRAINS IMPACTÉS",
+          "page": 7,
+          "evidence": "gne 50 entre Denderleeuw et Essene-Lombeek : - le train E7954 (Kortrijk - Bruxelles-Midi) ; - le train E7016 (Aalst - Bruxelles-Midi). Lorsque le train E2178 se déclare en détresse, ces deux trains se retrouvent bloqués : - à 8h50, le train E7016 est"
+        },
+        {
+          "surface": "Bruxelles-Midi",
+          "char_start": 17464,
+          "char_end": 17478,
+          "heading": "4.1. COMPTE RENDU FINAL DE LA CHAÎNE D'ÉVÉNEMENTS",
+          "page": 21,
+          "evidence": "r la même ligne 50, deux trains se trouvent bloqués entre Denderleeuw et Essene-Lombeek : - le train E7954 (Kortrijk - Bruxelles-Midi), qui se déclare en détresse un peu plus tard ; - le train E7016 (Aalst - Bruxelles-Midi). Le Traffic Control (Infrabe"
+        },
+        {
+          "surface": "Bruxelles-Midi",
+          "char_start": 17554,
+          "char_end": 17568,
+          "heading": "4.1. COMPTE RENDU FINAL DE LA CHAÎNE D'ÉVÉNEMENTS",
+          "page": 21,
+          "evidence": "- le train E7954 (Kortrijk - Bruxelles-Midi), qui se déclare en détresse un peu plus tard ; - le train E7016 (Aalst - Bruxelles-Midi). Le Traffic Control (Infrabel) et la CTC (SNCB) s'accordent sur les moyens à mettre en œuvre afin de dégager au plus v"
+        },
+        {
+          "surface": "Bruxelles-Midi",
+          "char_start": 21692,
+          "char_end": 21706,
+          "heading": "4.2.2.1. TRAIN EN DÉTRESSE",
+          "page": 22,
+          "evidence": "séquence, deux autres trains circulant sur la ligne 50 entre Denderleeuw et Essene-Lombeek - le train E7954 (Kortrijk - Bruxelles-Midi) et le train E7016 (Aalst - Bruxelles-Midi) - se retrouvent immobilisés. Seule la rame 08564 (en tête) est défectueuse"
+        },
+        {
+          "surface": "Bruxelles-Midi",
+          "char_start": 21735,
+          "char_end": 21749,
+          "heading": "4.2.2.1. TRAIN EN DÉTRESSE",
+          "page": 22,
+          "evidence": "la ligne 50 entre Denderleeuw et Essene-Lombeek - le train E7954 (Kortrijk - Bruxelles-Midi) et le train E7016 (Aalst - Bruxelles-Midi) - se retrouvent immobilisés. Seule la rame 08564 (en tête) est défectueuse mais il n'est pas possible de changer de fr"
+        }
+      ]
+    },
+    {
+      "name": "Alost",
+      "surfaces": [
+        "Alost",
+        "Aalst"
+      ],
+      "category": "station",
+      "relation": "route_point",
+      "relation_detail": "scheduled destination of train E2057",
+      "confidence": 0.9,
+      "mentions": [
+        {
+          "surface": "Alost",
+          "char_start": 1378,
+          "char_end": 1383,
+          "heading": "2.1.1. DESCRIPTION SUCCINCTE DE L'ÉVÉNEMENT",
+          "page": 4,
+          "evidence": "sur le quai de Bruxelles-Nord pour désaccoupler les 3 premières automotrices (08210 + 08051 + 08083) et les conduire à Alost. Les 2 automotrices avariées (08118 + 08564) doivent être conduites vers les ateliers de Schaerbeek par le conducteur d"
+        },
+        {
+          "surface": "Aalst",
+          "char_start": 5962,
+          "char_end": 5967,
+          "heading": "2.2.2.2. TRAIN E2057",
+          "page": 7,
+          "evidence": "composé de 3 automotrices AM08 \"Desiro\" (08210 + 08051 + 08083), et il doit assurer la liaison entre Bruxelles-Midi et Aalst. Horaire prévu pour le train E2178 ## 2.2.2.3. AUTRES TRAINS IMPACTÉS Derrière le train E2178, deux trains circulent s"
+        },
+        {
+          "surface": "Aalst",
+          "char_start": 6207,
+          "char_end": 6212,
+          "heading": "2.2.2.3. AUTRES TRAINS IMPACTÉS",
+          "page": 7,
+          "evidence": "ur la ligne 50 entre Denderleeuw et Essene-Lombeek : - le train E7954 (Kortrijk - Bruxelles-Midi) ; - le train E7016 (Aalst - Bruxelles-Midi). Lorsque le train E2178 se déclare en détresse, ces deux trains se retrouvent bloqués : - à 8h50, le"
+        },
+        {
+          "surface": "Aalst",
+          "char_start": 17546,
+          "char_end": 17551,
+          "heading": "4.1. COMPTE RENDU FINAL DE LA CHAÎNE D'ÉVÉNEMENTS",
+          "page": 21,
+          "evidence": "mbeek : - le train E7954 (Kortrijk - Bruxelles-Midi), qui se déclare en détresse un peu plus tard ; - le train E7016 (Aalst - Bruxelles-Midi). Le Traffic Control (Infrabel) et la CTC (SNCB) s'accordent sur les moyens à mettre en œuvre afin de"
+        },
+        {
+          "surface": "Aalst",
+          "char_start": 21727,
+          "char_end": 21732,
+          "heading": "4.2.2.1. TRAIN EN DÉTRESSE",
+          "page": 22,
+          "evidence": "ant sur la ligne 50 entre Denderleeuw et Essene-Lombeek - le train E7954 (Kortrijk - Bruxelles-Midi) et le train E7016 (Aalst - Bruxelles-Midi) - se retrouvent immobilisés. Seule la rame 08564 (en tête) est défectueuse mais il n'est pas possible"
+        }
+      ]
+    },
+    {
+      "name": "50",
+      "surfaces": [
+        "ligne 50",
+        "50"
+      ],
+      "category": "line",
+      "relation": "route_point",
+      "relation_detail": "line of initial breakdown",
+      "confidence": 0.92,
+      "mentions": [
+        {
+          "surface": "ligne 50",
+          "char_start": 6093,
+          "char_end": 6101,
+          "heading": "2.2.2.3. AUTRES TRAINS IMPACTÉS",
+          "page": 7,
+          "evidence": "ire prévu pour le train E2178 ## 2.2.2.3. AUTRES TRAINS IMPACTÉS Derrière le train E2178, deux trains circulent sur la ligne 50 entre Denderleeuw et Essene-Lombeek : - le train E7954 (Kortrijk - Bruxelles-Midi) ; - le train E7016 (Aalst - Bruxel"
+        },
+        {
+          "surface": "50",
+          "char_start": 6099,
+          "char_end": 6101,
+          "heading": "2.2.2.3. AUTRES TRAINS IMPACTÉS",
+          "page": 7,
+          "evidence": "évu pour le train E2178 ## 2.2.2.3. AUTRES TRAINS IMPACTÉS Derrière le train E2178, deux trains circulent sur la ligne 50 entre Denderleeuw et Essene-Lombeek : - le train E7954 (Kortrijk - Bruxelles-Midi) ; - le train E7016 (Aalst - Bruxel"
+        },
+        {
+          "surface": "ligne 50",
+          "char_start": 16752,
+          "char_end": 16760,
+          "heading": "4.1. COMPTE RENDU FINAL DE LA CHAÎNE D'ÉVÉNEMENTS",
+          "page": 21,
+          "evidence": "h du matin. Vers 8h01, alors que le train E2178 doit repartir du point d'arrêt non gardé (PANG) de EsseneLombeek sur la ligne 50 après un arrêt commercial, un problème technique survient au niveau du système de gestion des pantographes de l'AM08564"
+        },
+        {
+          "surface": "50",
+          "char_start": 16758,
+          "char_end": 16760,
+          "heading": "4.1. COMPTE RENDU FINAL DE LA CHAÎNE D'ÉVÉNEMENTS",
+          "page": 21,
+          "evidence": "atin. Vers 8h01, alors que le train E2178 doit repartir du point d'arrêt non gardé (PANG) de EsseneLombeek sur la ligne 50 après un arrêt commercial, un problème technique survient au niveau du système de gestion des pantographes de l'AM08564"
+        },
+        {
+          "surface": "ligne 50",
+          "char_start": 17354,
+          "char_end": 17362,
+          "heading": "4.1. COMPTE RENDU FINAL DE LA CHAÎNE D'ÉVÉNEMENTS",
+          "page": 21,
+          "evidence": "train en détresse : en absence d'alimentation électrique, le train est immobilisé. Derrière le train E2178, sur la même ligne 50, deux trains se trouvent bloqués entre Denderleeuw et Essene-Lombeek : - le train E7954 (Kortrijk - Bruxelles-Midi), q"
+        },
+        {
+          "surface": "50",
+          "char_start": 17360,
+          "char_end": 17362,
+          "heading": "4.1. COMPTE RENDU FINAL DE LA CHAÎNE D'ÉVÉNEMENTS",
+          "page": 21,
+          "evidence": "en détresse : en absence d'alimentation électrique, le train est immobilisé. Derrière le train E2178, sur la même ligne 50, deux trains se trouvent bloqués entre Denderleeuw et Essene-Lombeek : - le train E7954 (Kortrijk - Bruxelles-Midi), q"
+        },
+        {
+          "surface": "ligne 50",
+          "char_start": 21618,
+          "char_end": 21626,
+          "heading": "4.2.2.1. TRAIN EN DÉTRESSE",
+          "page": 22,
+          "evidence": "ontrol. Le train est à l'arrêt à hauteur du PANG de Essene-Lombeek. En conséquence, deux autres trains circulant sur la ligne 50 entre Denderleeuw et Essene-Lombeek - le train E7954 (Kortrijk - Bruxelles-Midi) et le train E7016 (Aalst - Bruxelles-M"
+        },
+        {
+          "surface": "50",
+          "char_start": 21624,
+          "char_end": 21626,
+          "heading": "4.2.2.1. TRAIN EN DÉTRESSE",
+          "page": 22,
+          "evidence": ". Le train est à l'arrêt à hauteur du PANG de Essene-Lombeek. En conséquence, deux autres trains circulant sur la ligne 50 entre Denderleeuw et Essene-Lombeek - le train E7954 (Kortrijk - Bruxelles-Midi) et le train E7016 (Aalst - Bruxelles-M"
+        },
+        {
+          "surface": "ligne 50",
+          "char_start": 22017,
+          "char_end": 22025,
+          "heading": "4.2.2.1. TRAIN EN DÉTRESSE",
+          "page": 22,
+          "evidence": "tête) ou de rebrousser vers Denderleeuw (avec la rame 08118 en tête) vu les 2 trains E7954 et E7016 immobilisés sur la ligne 50. Le Traffic Control, en accord avec la CTC décide alors d'envoyer un autre train pour évacuer les deux rames vers la ga"
+        },
+        {
+          "surface": "50",
+          "char_start": 22023,
+          "char_end": 22025,
+          "heading": "4.2.2.1. TRAIN EN DÉTRESSE",
+          "page": 22,
+          "evidence": "ou de rebrousser vers Denderleeuw (avec la rame 08118 en tête) vu les 2 trains E7954 et E7016 immobilisés sur la ligne 50. Le Traffic Control, en accord avec la CTC décide alors d'envoyer un autre train pour évacuer les deux rames vers la ga"
+        }
+      ]
+    }
+  ]
+}

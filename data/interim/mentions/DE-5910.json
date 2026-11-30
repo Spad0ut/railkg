@@ -1,0 +1,1378 @@
+{
+  "doc_id": "DE-5910",
+  "model_version": "gemini-3.7-flash",
+  "entities": [
+    {
+      "name": "Unkel",
+      "surfaces": [
+        "Unkel",
+        "Bahnhof Unkel",
+        "Bf Unkel",
+        "Bahnhof (Bf) Unkel"
+      ],
+      "category": "station",
+      "relation": "site",
+      "relation_detail": "station where vehicle fire occurred",
+      "confidence": 1.0,
+      "mentions": [
+        {
+          "surface": "Unkel",
+          "char_start": 141,
+          "char_end": 146,
+          "heading": "Gefährliches Ereignis im Eisenbahnbetrieb",
+          "page": 1,
+          "evidence": "nis im Eisenbahnbetrieb Datum:, Fahrzeugbrand = 06.02.2019. Zeit:, Fahrzeugbrand = 23:04 Uhr. Bahnhof:, Fahrzeugbrand = Unkel. Gleis:, Fahrzeugbrand = 2. Kilometer:, Fahrzeugbrand = 107,0 Untersuchungsbericht Fahrzeugbrand, 06.02.2019, Unkel Ver"
+        },
+        {
+          "surface": "Unkel",
+          "char_start": 257,
+          "char_end": 262,
+          "heading": "Gefährliches Ereignis im Eisenbahnbetrieb",
+          "page": 1,
+          "evidence": "d = Unkel. Gleis:, Fahrzeugbrand = 2. Kilometer:, Fahrzeugbrand = 107,0 Untersuchungsbericht Fahrzeugbrand, 06.02.2019, Unkel Veröffentlicht durch: Bundesstelle für Eisenbahnunfalluntersuchung Heinemannstraße 6 53175 Bonn ## IV. Abkürzungsverze"
+        },
+        {
+          "surface": "Unkel",
+          "char_start": 3302,
+          "char_end": 3307,
+          "heading": "Fahrzeugbrand, 06.02.2019, Unkel",
+          "page": 8,
+          "evidence": "e Abgabe von Sicherheitsempfehlungen. Die Vorschläge der Untersuchungsstelle zur Vermei- ## Fahrzeugbrand, 06.02.2019, Unkel dung von Unfällen und Verbesserung der Sicherheit im Eisenbahnverkehr werden der Sicherheitsbehörde und, soweit erforde"
+        },
+        {
+          "surface": "Bf Unkel",
+          "char_start": 3893,
+          "char_end": 3901,
+          "heading": "Fahrzeugbrand, 06.02.2019, Unkel",
+          "page": 16,
+          "evidence": "f Linz (Rhein) an die NFLS an einem Güterzug durch einen Zugbe- = DGS 59970 wird vor Esig des regelmäßigkeit informiert Bf Unkel gestellt, Tf wurde vom Fdl über die Un-. 23:02 Uhr, Meldung über eine Unregelmäßigkeit gleiter im Bf Linz (Rhein) an di"
+        },
+        {
+          "surface": "Unkel",
+          "char_start": 3896,
+          "char_end": 3901,
+          "heading": "Fahrzeugbrand, 06.02.2019, Unkel",
+          "page": 16,
+          "evidence": "inz (Rhein) an die NFLS an einem Güterzug durch einen Zugbe- = DGS 59970 wird vor Esig des regelmäßigkeit informiert Bf Unkel gestellt, Tf wurde vom Fdl über die Un-. 23:02 Uhr, Meldung über eine Unregelmäßigkeit gleiter im Bf Linz (Rhein) an di"
+        },
+        {
+          "surface": "Bf Unkel",
+          "char_start": 5428,
+          "char_end": 5436,
+          "heading": "Fahrzeugbrand, 06.02.2019, Unkel",
+          "page": 30,
+          "evidence": "Fdl über Ausbreitung des Feuers am Zug und den Nmg alarmierte. Im selben Zeitraum wurden durch den Fdl alle Gleise des Bf Unkel gesperrt und die Oberleitung abgeschaltet. Der Nmg traf um 23:56 Uhr am Ereignisort ein und begann mit der Erdung der O"
+        },
+        {
+          "surface": "Unkel",
+          "char_start": 5431,
+          "char_end": 5436,
+          "heading": "Fahrzeugbrand, 06.02.2019, Unkel",
+          "page": 30,
+          "evidence": "l über Ausbreitung des Feuers am Zug und den Nmg alarmierte. Im selben Zeitraum wurden durch den Fdl alle Gleise des Bf Unkel gesperrt und die Oberleitung abgeschaltet. Der Nmg traf um 23:56 Uhr am Ereignisort ein und begann mit der Erdung der O"
+        },
+        {
+          "surface": "Bf Unkel",
+          "char_start": 5599,
+          "char_end": 5607,
+          "heading": "Fahrzeugbrand, 06.02.2019, Unkel",
+          "page": 30,
+          "evidence": "Der Nmg traf um 23:56 Uhr am Ereignisort ein und begann mit der Erdung der Oberleitung. Nachdem alle Oberleitungen des Bf Unkel um 0:15 Uhr geerdet waren, konnte die Feuerwehr mit den Löscharbeiten beginnen. Ein Ausbreiten des Feuers auf weitere W"
+        },
+        {
+          "surface": "Unkel",
+          "char_start": 5602,
+          "char_end": 5607,
+          "heading": "Fahrzeugbrand, 06.02.2019, Unkel",
+          "page": 30,
+          "evidence": "r Nmg traf um 23:56 Uhr am Ereignisort ein und begann mit der Erdung der Oberleitung. Nachdem alle Oberleitungen des Bf Unkel um 0:15 Uhr geerdet waren, konnte die Feuerwehr mit den Löscharbeiten beginnen. Ein Ausbreiten des Feuers auf weitere W"
+        },
+        {
+          "surface": "Bahnhof (Bf) Unkel",
+          "char_start": 12433,
+          "char_end": 12451,
+          "heading": "2.1 Kurzbeschreibung des Ereignisses",
+          "page": 9,
+          "evidence": "s Am 06.02.2019 gegen 23:00 Uhr ereignete sich bei Güterzug DGS 59970 auf der Fahrt von Gunzenhausen nach Langenfeld im Bahnhof (Bf) Unkel ein Fahrzeugbrand. Der DGS 59970 wurde durch den Fahrdienstleiter (Fdl) Oberlahnstein am Einfahrsignal (Esig) des Bf Un"
+        },
+        {
+          "surface": "Unkel",
+          "char_start": 12446,
+          "char_end": 12451,
+          "heading": "2.1 Kurzbeschreibung des Ereignisses",
+          "page": 9,
+          "evidence": "19 gegen 23:00 Uhr ereignete sich bei Güterzug DGS 59970 auf der Fahrt von Gunzenhausen nach Langenfeld im Bahnhof (Bf) Unkel ein Fahrzeugbrand. Der DGS 59970 wurde durch den Fahrdienstleiter (Fdl) Oberlahnstein am Einfahrsignal (Esig) des Bf Un"
+        },
+        {
+          "surface": "Bf Unkel",
+          "char_start": 12566,
+          "char_end": 12574,
+          "heading": "2.1 Kurzbeschreibung des Ereignisses",
+          "page": 9,
+          "evidence": "Unkel ein Fahrzeugbrand. Der DGS 59970 wurde durch den Fahrdienstleiter (Fdl) Oberlahnstein am Einfahrsignal (Esig) des Bf Unkel gestellt und zur Überprüfung in das Gleis 2 des Bf Unkel eingelassen. Nach Halt des Zuges entstand in kürzester Zeit ei"
+        },
+        {
+          "surface": "Unkel",
+          "char_start": 12569,
+          "char_end": 12574,
+          "heading": "2.1 Kurzbeschreibung des Ereignisses",
+          "page": 9,
+          "evidence": "el ein Fahrzeugbrand. Der DGS 59970 wurde durch den Fahrdienstleiter (Fdl) Oberlahnstein am Einfahrsignal (Esig) des Bf Unkel gestellt und zur Überprüfung in das Gleis 2 des Bf Unkel eingelassen. Nach Halt des Zuges entstand in kürzester Zeit ei"
+        },
+        {
+          "surface": "Bf Unkel",
+          "char_start": 12623,
+          "char_end": 12631,
+          "heading": "2.1 Kurzbeschreibung des Ereignisses",
+          "page": 9,
+          "evidence": "hrdienstleiter (Fdl) Oberlahnstein am Einfahrsignal (Esig) des Bf Unkel gestellt und zur Überprüfung in das Gleis 2 des Bf Unkel eingelassen. Nach Halt des Zuges entstand in kürzester Zeit ein Brand an einem Güterwagen. ## 2.2 Folgen Bei dem Fahrz"
+        },
+        {
+          "surface": "Unkel",
+          "char_start": 12626,
+          "char_end": 12631,
+          "heading": "2.1 Kurzbeschreibung des Ereignisses",
+          "page": 9,
+          "evidence": "ienstleiter (Fdl) Oberlahnstein am Einfahrsignal (Esig) des Bf Unkel gestellt und zur Überprüfung in das Gleis 2 des Bf Unkel eingelassen. Nach Halt des Zuges entstand in kürzester Zeit ein Brand an einem Güterwagen. ## 2.2 Folgen Bei dem Fahrz"
+        },
+        {
+          "surface": "Bf Unkel",
+          "char_start": 13228,
+          "char_end": 13236,
+          "heading": "3.1 Lage und Beschreibung des Ereignisortes",
+          "page": 10,
+          "evidence": "und der bautechnischen Infrastruktur. ## 3.1 Lage und Beschreibung des Ereignisortes Die Ereignisstelle befand sich im Bf Unkel auf der Strecke Mülheim (Ruhr) Speldorf -Niederlahnstein. Die Strecke wurde im Verzeichnis der örtlich zulässigen Gesch"
+        },
+        {
+          "surface": "Unkel",
+          "char_start": 13231,
+          "char_end": 13236,
+          "heading": "3.1 Lage und Beschreibung des Ereignisortes",
+          "page": 10,
+          "evidence": "der bautechnischen Infrastruktur. ## 3.1 Lage und Beschreibung des Ereignisortes Die Ereignisstelle befand sich im Bf Unkel auf der Strecke Mülheim (Ruhr) Speldorf -Niederlahnstein. Die Strecke wurde im Verzeichnis der örtlich zulässigen Gesch"
+        },
+        {
+          "surface": "Bf Unkel",
+          "char_start": 13827,
+          "char_end": 13835,
+          "heading": "3.1 Lage und Beschreibung des Ereignisortes",
+          "page": 10,
+          "evidence": "gbeeinflussung (PZB) zur Anwendung. Die folgende Abbildung zeigt die Fahrtrichtung des DGS 59970 mit der Ereignisstelle Bf Unkel. Abbildung 1: Lageplan 1 1 Quelle: Geobasisdaten: © GeoBasis-DE / BKG [2019], bearbeitet durch BEU Die nachfolgende Abb"
+        },
+        {
+          "surface": "Unkel",
+          "char_start": 13830,
+          "char_end": 13835,
+          "heading": "3.1 Lage und Beschreibung des Ereignisortes",
+          "page": 10,
+          "evidence": "einflussung (PZB) zur Anwendung. Die folgende Abbildung zeigt die Fahrtrichtung des DGS 59970 mit der Ereignisstelle Bf Unkel. Abbildung 1: Lageplan 1 1 Quelle: Geobasisdaten: © GeoBasis-DE / BKG [2019], bearbeitet durch BEU Die nachfolgende Abb"
+        },
+        {
+          "surface": "Bf Unkel",
+          "char_start": 13990,
+          "char_end": 13998,
+          "heading": "3.1 Lage und Beschreibung des Ereignisortes",
+          "page": 10,
+          "evidence": "Geobasisdaten: © GeoBasis-DE / BKG [2019], bearbeitet durch BEU Die nachfolgende Abbildung zeigt eine Systemskizze des Bf Unkel. Abbildung 2: Systemskizze Bf Unkel 2 ## 4.1.1 Stellungnahme des Triebfahrzeugführers (Tf) Am 06.02.2019 habe er sich"
+        },
+        {
+          "surface": "Unkel",
+          "char_start": 13993,
+          "char_end": 13998,
+          "heading": "3.1 Lage und Beschreibung des Ereignisortes",
+          "page": 10,
+          "evidence": "obasisdaten: © GeoBasis-DE / BKG [2019], bearbeitet durch BEU Die nachfolgende Abbildung zeigt eine Systemskizze des Bf Unkel. Abbildung 2: Systemskizze Bf Unkel 2 ## 4.1.1 Stellungnahme des Triebfahrzeugführers (Tf) Am 06.02.2019 habe er sich"
+        },
+        {
+          "surface": "Bf Unkel",
+          "char_start": 14026,
+          "char_end": 14034,
+          "heading": "3.1 Lage und Beschreibung des Ereignisortes",
+          "page": 10,
+          "evidence": "[2019], bearbeitet durch BEU Die nachfolgende Abbildung zeigt eine Systemskizze des Bf Unkel. Abbildung 2: Systemskizze Bf Unkel 2 ## 4.1.1 Stellungnahme des Triebfahrzeugführers (Tf) Am 06.02.2019 habe er sich mit dem Zug 59970 zwischen Linz am R"
+        },
+        {
+          "surface": "Unkel",
+          "char_start": 14029,
+          "char_end": 14034,
+          "heading": "3.1 Lage und Beschreibung des Ereignisortes",
+          "page": 10,
+          "evidence": "19], bearbeitet durch BEU Die nachfolgende Abbildung zeigt eine Systemskizze des Bf Unkel. Abbildung 2: Systemskizze Bf Unkel 2 ## 4.1.1 Stellungnahme des Triebfahrzeugführers (Tf) Am 06.02.2019 habe er sich mit dem Zug 59970 zwischen Linz am R"
+        },
+        {
+          "surface": "Unkel",
+          "char_start": 14163,
+          "char_end": 14168,
+          "heading": "4.1.1 Stellungnahme des Triebfahrzeugführers (Tf)",
+          "page": 14,
+          "evidence": "1.1 Stellungnahme des Triebfahrzeugführers (Tf) Am 06.02.2019 habe er sich mit dem Zug 59970 zwischen Linz am Rhein und Unkel befunden. Etwa am Haltepunkt Erpel sei er durch den Fdl Oberlahnstein angefunkt worden. Dieser habe ihm mitgeteilt, das"
+        },
+        {
+          "surface": "Bf Unkel",
+          "char_start": 14356,
+          "char_end": 14364,
+          "heading": "4.1.1 Stellungnahme des Triebfahrzeugführers (Tf)",
+          "page": 14,
+          "evidence": "in angefunkt worden. Dieser habe ihm mitgeteilt, dass am letzten Wagen seines Zuges etwas nicht s Ɵ mmen würde. Vor dem Bf Unkel sei das Signal 'Halt erwarten' gezeigt worden, weswegen er mit einer Betriebsbremsung auf das Einfahrsignal zufuhr. Am"
+        },
+        {
+          "surface": "Unkel",
+          "char_start": 14359,
+          "char_end": 14364,
+          "heading": "4.1.1 Stellungnahme des Triebfahrzeugführers (Tf)",
+          "page": 14,
+          "evidence": "angefunkt worden. Dieser habe ihm mitgeteilt, dass am letzten Wagen seines Zuges etwas nicht s Ɵ mmen würde. Vor dem Bf Unkel sei das Signal 'Halt erwarten' gezeigt worden, weswegen er mit einer Betriebsbremsung auf das Einfahrsignal zufuhr. Am"
+        },
+        {
+          "surface": "Bf Unkel",
+          "char_start": 14721,
+          "char_end": 14729,
+          "heading": "4.1.1 Stellungnahme des Triebfahrzeugführers (Tf)",
+          "page": 14,
+          "evidence": "wohl eine feste Bremse geben würde. Nach Rücksprache mit dem Fdl habe man sich darauf verständigt den Zug zuerst in den Bf Unkel nach Gleis 2 einzufahren und anschließend die Untersuchung durchzuführen. Nachdem er den Zug bis ca. 40 m vor das Ausfa"
+        },
+        {
+          "surface": "Unkel",
+          "char_start": 14724,
+          "char_end": 14729,
+          "heading": "4.1.1 Stellungnahme des Triebfahrzeugführers (Tf)",
+          "page": 14,
+          "evidence": "l eine feste Bremse geben würde. Nach Rücksprache mit dem Fdl habe man sich darauf verständigt den Zug zuerst in den Bf Unkel nach Gleis 2 einzufahren und anschließend die Untersuchung durchzuführen. Nachdem er den Zug bis ca. 40 m vor das Ausfa"
+        },
+        {
+          "surface": "Bf Unkel",
+          "char_start": 15945,
+          "char_end": 15953,
+          "heading": "4.4 Untersuchung der Leit -und Sicherungstechnik",
+          "page": 17,
+          "evidence": "Infrastruktur ha Ʃ e keinen Einfluss auf das Unfallgeschehen. ## 4.4 Untersuchung der Leit -und Sicherungstechnik Der Bf Unkel wurde durch die Unterzentrale des elektronischen Stellwerks (ESTW-UZ) Oberlahnstein Süd/Nord der Bauform El L90 gesteue"
+        },
+        {
+          "surface": "Unkel",
+          "char_start": 15948,
+          "char_end": 15953,
+          "heading": "4.4 Untersuchung der Leit -und Sicherungstechnik",
+          "page": 17,
+          "evidence": "frastruktur ha Ʃ e keinen Einfluss auf das Unfallgeschehen. ## 4.4 Untersuchung der Leit -und Sicherungstechnik Der Bf Unkel wurde durch die Unterzentrale des elektronischen Stellwerks (ESTW-UZ) Oberlahnstein Süd/Nord der Bauform El L90 gesteue"
+        },
+        {
+          "surface": "Bf Unkel",
+          "char_start": 16223,
+          "char_end": 16231,
+          "heading": "4.4 Untersuchung der Leit -und Sicherungstechnik",
+          "page": 17,
+          "evidence": "ezirk 06 'Rechter Rhein' der Betriebszentrale (BZ) Frankfurt (Main), in der sich ebenfalls der Arbeitsplatz des für den Bf Unkel zuständigen Fdl Oberlahnstein 3 befand. Heißläuferund Festbremsortungsanlagen (HOA und FBOA) dienen der Erkennung einer"
+        },
+        {
+          "surface": "Unkel",
+          "char_start": 16226,
+          "char_end": 16231,
+          "heading": "4.4 Untersuchung der Leit -und Sicherungstechnik",
+          "page": 17,
+          "evidence": "rk 06 'Rechter Rhein' der Betriebszentrale (BZ) Frankfurt (Main), in der sich ebenfalls der Arbeitsplatz des für den Bf Unkel zuständigen Fdl Oberlahnstein 3 befand. Heißläuferund Festbremsortungsanlagen (HOA und FBOA) dienen der Erkennung einer"
+        },
+        {
+          "surface": "Bf Unkel",
+          "char_start": 17701,
+          "char_end": 17709,
+          "heading": "4.4 Untersuchung der Leit -und Sicherungstechnik",
+          "page": 17,
+          "evidence": "t befahrene HOA/FBOA Nr. 194 am Standort in Leutesdorf-Rheinbrohl in km 127,104 lag ca. 20 km von der Ereignisstelle im Bf Unkel en ƞ ernt. Die HOA/FBOA wurde letztmalig am 22.10.2018 regulär inspiziert. Bei der Vorbeifahrt des DGS 59970 wurden für"
+        },
+        {
+          "surface": "Unkel",
+          "char_start": 17704,
+          "char_end": 17709,
+          "heading": "4.4 Untersuchung der Leit -und Sicherungstechnik",
+          "page": 17,
+          "evidence": "efahrene HOA/FBOA Nr. 194 am Standort in Leutesdorf-Rheinbrohl in km 127,104 lag ca. 20 km von der Ereignisstelle im Bf Unkel en ƞ ernt. Die HOA/FBOA wurde letztmalig am 22.10.2018 regulär inspiziert. Bei der Vorbeifahrt des DGS 59970 wurden für"
+        },
+        {
+          "surface": "Bf Unkel",
+          "char_start": 22473,
+          "char_end": 22481,
+          "heading": "4.6.2 Auswertung der elektronischen Fahrtenregistrierung (EFR)",
+          "page": 22,
+          "evidence": ". 81 km/h bis zum S Ɵ llstand. Nach einer Standzeit von ca. 40 s setzte der Zug seine Fahrt fort. Der Halt vor dem Esig Bf Unkel wurde von ca. 23:00 Uhr bis 23:01 Uhr registriert. Der letzte Halt im Bf Unkel wurde um 23:04 Uhr aufgezeichnet. Abbild"
+        },
+        {
+          "surface": "Unkel",
+          "char_start": 22476,
+          "char_end": 22481,
+          "heading": "4.6.2 Auswertung der elektronischen Fahrtenregistrierung (EFR)",
+          "page": 22,
+          "evidence": "1 km/h bis zum S Ɵ llstand. Nach einer Standzeit von ca. 40 s setzte der Zug seine Fahrt fort. Der Halt vor dem Esig Bf Unkel wurde von ca. 23:00 Uhr bis 23:01 Uhr registriert. Der letzte Halt im Bf Unkel wurde um 23:04 Uhr aufgezeichnet. Abbild"
+        },
+        {
+          "surface": "Bf Unkel",
+          "char_start": 22552,
+          "char_end": 22560,
+          "heading": "4.6.2 Auswertung der elektronischen Fahrtenregistrierung (EFR)",
+          "page": 22,
+          "evidence": "seine Fahrt fort. Der Halt vor dem Esig Bf Unkel wurde von ca. 23:00 Uhr bis 23:01 Uhr registriert. Der letzte Halt im Bf Unkel wurde um 23:04 Uhr aufgezeichnet. Abbildung 7: Grafische Darstellung der EFR-Auswertung, Teil 2 ## Lfd. Nr. 6 Die wage"
+        },
+        {
+          "surface": "Unkel",
+          "char_start": 22555,
+          "char_end": 22560,
+          "heading": "4.6.2 Auswertung der elektronischen Fahrtenregistrierung (EFR)",
+          "page": 22,
+          "evidence": "ine Fahrt fort. Der Halt vor dem Esig Bf Unkel wurde von ca. 23:00 Uhr bis 23:01 Uhr registriert. Der letzte Halt im Bf Unkel wurde um 23:04 Uhr aufgezeichnet. Abbildung 7: Grafische Darstellung der EFR-Auswertung, Teil 2 ## Lfd. Nr. 6 Die wage"
+        },
+        {
+          "surface": "Unkel",
+          "char_start": 28879,
+          "char_end": 28884,
+          "heading": "5.1 Ereignisrekonstruktion",
+          "page": 29,
+          "evidence": "hrte. Die Zugfahrt erfolgte nach der Abfahrt vom Bf Gunzenhausen zunächst störungsfrei. Zwischen den Bahnhöfen Kaub und Unkel kam es, vermutlich zugfolgebedingt, zu mehreren Bremsund anschließenden Lösevorgängen. Der letzte Halt des DGS 59970 vo"
+        },
+        {
+          "surface": "Bf Unkel",
+          "char_start": 29927,
+          "char_end": 29935,
+          "heading": "5.1 Ereignisrekonstruktion",
+          "page": 29,
+          "evidence": "Oberlahnstein 3 bzw. die NFLS in der BZ Frankfurt (Main) über die Unregelmäßigkeit. Der Zug wurde zunächst am Esig des Bf Unkel gestellt und nach Rücksprache zwischen Fdl und Tf zur Untersuchung nach Gleis 2 des Bf Unkel eingelassen. Gegen 23:04 U"
+        },
+        {
+          "surface": "Unkel",
+          "char_start": 29930,
+          "char_end": 29935,
+          "heading": "5.1 Ereignisrekonstruktion",
+          "page": 29,
+          "evidence": "erlahnstein 3 bzw. die NFLS in der BZ Frankfurt (Main) über die Unregelmäßigkeit. Der Zug wurde zunächst am Esig des Bf Unkel gestellt und nach Rücksprache zwischen Fdl und Tf zur Untersuchung nach Gleis 2 des Bf Unkel eingelassen. Gegen 23:04 U"
+        },
+        {
+          "surface": "Bf Unkel",
+          "char_start": 30020,
+          "char_end": 30028,
+          "heading": "5.1 Ereignisrekonstruktion",
+          "page": 29,
+          "evidence": "wurde zunächst am Esig des Bf Unkel gestellt und nach Rücksprache zwischen Fdl und Tf zur Untersuchung nach Gleis 2 des Bf Unkel eingelassen. Gegen 23:04 Uhr kam der Zug hier zum Stehen und der Tf begann nach der Sicherung gegen unbeabsich Ɵ gtes B"
+        },
+        {
+          "surface": "Unkel",
+          "char_start": 30023,
+          "char_end": 30028,
+          "heading": "5.1 Ereignisrekonstruktion",
+          "page": 29,
+          "evidence": "de zunächst am Esig des Bf Unkel gestellt und nach Rücksprache zwischen Fdl und Tf zur Untersuchung nach Gleis 2 des Bf Unkel eingelassen. Gegen 23:04 Uhr kam der Zug hier zum Stehen und der Tf begann nach der Sicherung gegen unbeabsich Ɵ gtes B"
+        }
+      ]
+    },
+    {
+      "name": "Gleis 2",
+      "surfaces": [
+        "2",
+        "Gleis 2",
+        "Gleis 2 des Bf Unkel"
+      ],
+      "category": "track",
+      "relation": "site",
+      "relation_detail": "track where train was parked and caught fire",
+      "confidence": 1.0,
+      "mentions": [
+        {
+          "surface": "2",
+          "char_start": 172,
+          "char_end": 173,
+          "heading": "Gefährliches Ereignis im Eisenbahnbetrieb",
+          "page": 1,
+          "evidence": "Fahrzeugbrand = 06.02.2019. Zeit:, Fahrzeugbrand = 23:04 Uhr. Bahnhof:, Fahrzeugbrand = Unkel. Gleis:, Fahrzeugbrand = 2. Kilometer:, Fahrzeugbrand = 107,0 Untersuchungsbericht Fahrzeugbrand, 06.02.2019, Unkel Veröffentlicht durch: Bundesst"
+        },
+        {
+          "surface": "2",
+          "char_start": 2221,
+          "char_end": 2222,
+          "heading": "1.1 Organisatorischer Hinweis",
+          "page": 7,
+          "evidence": "ine Bundesoberbehörde im Geschäftsbereich des Bundesministeriums für Verkehr und digitale Infrastruktur. Gemäß § 6 Abs. 2 des Bundeseisenbahnverkehrsverwaltungsgesetzes (BEVVG) wurde der Sitz und Aufbau der BEU im 'Organisationserlass zur Er"
+        },
+        {
+          "surface": "2",
+          "char_start": 2584,
+          "char_end": 2585,
+          "heading": "1.2 Ziel der Eisenbahnunfalluntersuchung",
+          "page": 7,
+          "evidence": "estgelegt und die BEU zum 14.07.2017 errichtet. Näheres hierzu ist im Internet unter www.beu.bund.de eingestellt. ## 1.2 Ziel der Eisenbahnunfalluntersuchung Ziel und Zweck der Untersuchungen ist es, die Ursachen von gefährlichen Ereignisse"
+        },
+        {
+          "surface": "Gleis 2",
+          "char_start": 4105,
+          "char_end": 4112,
+          "heading": "Fahrzeugbrand, 06.02.2019, Unkel",
+          "page": 16,
+          "evidence": "eit gleiter im Bf Linz (Rhein) an die NFLS an einem Güterzug durch einen Zugbe- = Einfahrt des nach Halt DGS 59970 nach Gleis 2, Untersuchung des Zuges durch den Tf. 23:23 Uhr, Meldung über eine Unregelmäßigkeit gleiter im Bf Linz (Rhein) an die N"
+        },
+        {
+          "surface": "2",
+          "char_start": 4111,
+          "char_end": 4112,
+          "heading": "Fahrzeugbrand, 06.02.2019, Unkel",
+          "page": 16,
+          "evidence": "eiter im Bf Linz (Rhein) an die NFLS an einem Güterzug durch einen Zugbe- = Einfahrt des nach Halt DGS 59970 nach Gleis 2, Untersuchung des Zuges durch den Tf. 23:23 Uhr, Meldung über eine Unregelmäßigkeit gleiter im Bf Linz (Rhein) an die N"
+        },
+        {
+          "surface": "2",
+          "char_start": 6632,
+          "char_end": 6633,
+          "heading": "Fahrzeugbrand, 06.02.2019, Unkel",
+          "page": 31,
+          "evidence": "lung des Bremsgewichtes und der Erstellung des Bremsze Ʃ els hä Ʃ e gemäß den Regeln der Ril 915.0101Z01 Abschn. 3 Abs. 2 bei Fahrzeugen in der Bremsstellung G ein Abzug von 25% des vorhandenen Bremsgewichtes erfolgen müssen. Auf dem Bremsze"
+        },
+        {
+          "surface": "2",
+          "char_start": 12278,
+          "char_end": 12279,
+          "heading": "2.1 Kurzbeschreibung des Ereignisses",
+          "page": 9,
+          "evidence": "t mehr möglich. Eine mögliche weitere Wärmequelle durch ein beschädigtes Radsatzlager konnte ausgeschlossen werden. ## 2.1 Kurzbeschreibung des Ereignisses Am 06.02.2019 gegen 23:00 Uhr ereignete sich bei Güterzug DGS 59970 auf der Fahrt vo"
+        },
+        {
+          "surface": "Gleis 2",
+          "char_start": 12611,
+          "char_end": 12618,
+          "heading": "2.1 Kurzbeschreibung des Ereignisses",
+          "page": 9,
+          "evidence": "durch den Fahrdienstleiter (Fdl) Oberlahnstein am Einfahrsignal (Esig) des Bf Unkel gestellt und zur Überprüfung in das Gleis 2 des Bf Unkel eingelassen. Nach Halt des Zuges entstand in kürzester Zeit ein Brand an einem Güterwagen. ## 2.2 Folgen"
+        },
+        {
+          "surface": "Gleis 2 des Bf Unkel",
+          "char_start": 12611,
+          "char_end": 12631,
+          "heading": "2.1 Kurzbeschreibung des Ereignisses",
+          "page": 9,
+          "evidence": "durch den Fahrdienstleiter (Fdl) Oberlahnstein am Einfahrsignal (Esig) des Bf Unkel gestellt und zur Überprüfung in das Gleis 2 des Bf Unkel eingelassen. Nach Halt des Zuges entstand in kürzester Zeit ein Brand an einem Güterwagen. ## 2.2 Folgen Bei dem Fahrz"
+        },
+        {
+          "surface": "2",
+          "char_start": 12617,
+          "char_end": 12618,
+          "heading": "2.1 Kurzbeschreibung des Ereignisses",
+          "page": 9,
+          "evidence": "den Fahrdienstleiter (Fdl) Oberlahnstein am Einfahrsignal (Esig) des Bf Unkel gestellt und zur Überprüfung in das Gleis 2 des Bf Unkel eingelassen. Nach Halt des Zuges entstand in kürzester Zeit ein Brand an einem Güterwagen. ## 2.2 Folgen"
+        },
+        {
+          "surface": "2",
+          "char_start": 12727,
+          "char_end": 12728,
+          "heading": "2.2 Folgen",
+          "page": 9,
+          "evidence": "das Gleis 2 des Bf Unkel eingelassen. Nach Halt des Zuges entstand in kürzester Zeit ein Brand an einem Güterwagen. ## 2.2 Folgen Bei dem Fahrzeugbrand wurde eine Person leicht verletzt. Es entstand erheblicher Sachschaden an mehreren Schie"
+        },
+        {
+          "surface": "2",
+          "char_start": 12729,
+          "char_end": 12730,
+          "heading": "2.2 Folgen",
+          "page": 9,
+          "evidence": "s Gleis 2 des Bf Unkel eingelassen. Nach Halt des Zuges entstand in kürzester Zeit ein Brand an einem Güterwagen. ## 2.2 Folgen Bei dem Fahrzeugbrand wurde eine Person leicht verletzt. Es entstand erheblicher Sachschaden an mehreren Schiene"
+        },
+        {
+          "surface": "2",
+          "char_start": 14010,
+          "char_end": 14011,
+          "heading": "3.1 Lage und Beschreibung des Ereignisortes",
+          "page": 10,
+          "evidence": "oBasis-DE / BKG [2019], bearbeitet durch BEU Die nachfolgende Abbildung zeigt eine Systemskizze des Bf Unkel. Abbildung 2: Systemskizze Bf Unkel 2 ## 4.1.1 Stellungnahme des Triebfahrzeugführers (Tf) Am 06.02.2019 habe er sich mit dem Zug 5"
+        },
+        {
+          "surface": "2",
+          "char_start": 14035,
+          "char_end": 14036,
+          "heading": "3.1 Lage und Beschreibung des Ereignisortes",
+          "page": 10,
+          "evidence": "earbeitet durch BEU Die nachfolgende Abbildung zeigt eine Systemskizze des Bf Unkel. Abbildung 2: Systemskizze Bf Unkel 2 ## 4.1.1 Stellungnahme des Triebfahrzeugführers (Tf) Am 06.02.2019 habe er sich mit dem Zug 59970 zwischen Linz am Rhe"
+        },
+        {
+          "surface": "Gleis 2",
+          "char_start": 14735,
+          "char_end": 14742,
+          "heading": "4.1.1 Stellungnahme des Triebfahrzeugführers (Tf)",
+          "page": 14,
+          "evidence": "e Bremse geben würde. Nach Rücksprache mit dem Fdl habe man sich darauf verständigt den Zug zuerst in den Bf Unkel nach Gleis 2 einzufahren und anschließend die Untersuchung durchzuführen. Nachdem er den Zug bis ca. 40 m vor das Ausfahrsignal vorg"
+        },
+        {
+          "surface": "2",
+          "char_start": 14741,
+          "char_end": 14742,
+          "heading": "4.1.1 Stellungnahme des Triebfahrzeugführers (Tf)",
+          "page": 14,
+          "evidence": "se geben würde. Nach Rücksprache mit dem Fdl habe man sich darauf verständigt den Zug zuerst in den Bf Unkel nach Gleis 2 einzufahren und anschließend die Untersuchung durchzuführen. Nachdem er den Zug bis ca. 40 m vor das Ausfahrsignal vorg"
+        },
+        {
+          "surface": "2",
+          "char_start": 21316,
+          "char_end": 21317,
+          "heading": "4.6.2 Auswertung der elektronischen Fahrtenregistrierung (EFR)",
+          "page": 21,
+          "evidence": "ezeichnung für den Begriff 'in begrenzten Mengen verpackte gefährliche Güter' aus dem Gefahrgutrecht entsprach. ## 4.6.2 Auswertung der elektronischen Fahrtenregistrierung (EFR) Zur Untersuchung des Fahrtverlaufs wurden die registrierten Fa"
+        },
+        {
+          "surface": "2",
+          "char_start": 22655,
+          "char_end": 22656,
+          "heading": "4.6.2 Auswertung der elektronischen Fahrtenregistrierung (EFR)",
+          "page": 22,
+          "evidence": "r letzte Halt im Bf Unkel wurde um 23:04 Uhr aufgezeichnet. Abbildung 7: Grafische Darstellung der EFR-Auswertung, Teil 2 ## Lfd. Nr. 6 Die wagentechnische Untersuchung des Zuges am Abgangsbahnhof wurde regelkonform durchgeführt. Anzeichen,"
+        },
+        {
+          "surface": "2",
+          "char_start": 24442,
+          "char_end": 24443,
+          "heading": "4.7.2 Untersuchung des brandauslösenden Wagens",
+          "page": 26,
+          "evidence": "schäden konnten als Folgeschäden iden Ɵfi ziert werden. Am Wagenteil B waren keine Beschädigungen feststellbar. ## 4.7.2 Untersuchung des brandauslösenden Wagens Der Laais-Wagen mit der Wagennummer 24 74 4359 141-4 lief an der 13. Stelle de"
+        },
+        {
+          "surface": "2",
+          "char_start": 24852,
+          "char_end": 24853,
+          "heading": "4.7.2 Untersuchung des brandauslösenden Wagens",
+          "page": 26,
+          "evidence": "14.11.2018 durchgeführt. Die letzte Prüfung der Radsätze erfolgte am 27.06.2018, die letzte Instandhaltung der Stufe IS 2 am 26.10.2017. Der Wagenteil A war vom Brand augenscheinlich am stärksten betroffen, am Wagenteil B entstanden nur geri"
+        },
+        {
+          "surface": "Gleis 2",
+          "char_start": 30008,
+          "char_end": 30015,
+          "heading": "5.1 Ereignisrekonstruktion",
+          "page": 29,
+          "evidence": "it. Der Zug wurde zunächst am Esig des Bf Unkel gestellt und nach Rücksprache zwischen Fdl und Tf zur Untersuchung nach Gleis 2 des Bf Unkel eingelassen. Gegen 23:04 Uhr kam der Zug hier zum Stehen und der Tf begann nach der Sicherung gegen unbeab"
+        },
+        {
+          "surface": "Gleis 2 des Bf Unkel",
+          "char_start": 30008,
+          "char_end": 30028,
+          "heading": "5.1 Ereignisrekonstruktion",
+          "page": 29,
+          "evidence": "it. Der Zug wurde zunächst am Esig des Bf Unkel gestellt und nach Rücksprache zwischen Fdl und Tf zur Untersuchung nach Gleis 2 des Bf Unkel eingelassen. Gegen 23:04 Uhr kam der Zug hier zum Stehen und der Tf begann nach der Sicherung gegen unbeabsich Ɵ gtes B"
+        },
+        {
+          "surface": "2",
+          "char_start": 30014,
+          "char_end": 30015,
+          "heading": "5.1 Ereignisrekonstruktion",
+          "page": 29,
+          "evidence": "r Zug wurde zunächst am Esig des Bf Unkel gestellt und nach Rücksprache zwischen Fdl und Tf zur Untersuchung nach Gleis 2 des Bf Unkel eingelassen. Gegen 23:04 Uhr kam der Zug hier zum Stehen und der Tf begann nach der Sicherung gegen unbeab"
+        },
+        {
+          "surface": "2",
+          "char_start": 30375,
+          "char_end": 30376,
+          "heading": "5.2 Bewertung und Schlussfolgerung",
+          "page": 30,
+          "evidence": "ri Ʃ letzten Wagen. Dieser informierte darau Ĭ in die NFLS, welche anschließend um 23:24 Uhr die Re Ʃ ungskrä Ō e ## 5.2 Bewertung und Schlussfolgerung Einflüsse durch äußere Bedingungen, die das Ereignis verursacht oder begüns Ɵ gt haben k"
+        }
+      ]
+    },
+    {
+      "name": "107,0",
+      "surfaces": [
+        "107,0"
+      ],
+      "category": "kilometre post",
+      "relation": "site",
+      "relation_detail": "kilometre of vehicle fire",
+      "confidence": 1.0,
+      "mentions": [
+        {
+          "surface": "107,0",
+          "char_start": 203,
+          "char_end": 208,
+          "heading": "Gefährliches Ereignis im Eisenbahnbetrieb",
+          "page": 1,
+          "evidence": "it:, Fahrzeugbrand = 23:04 Uhr. Bahnhof:, Fahrzeugbrand = Unkel. Gleis:, Fahrzeugbrand = 2. Kilometer:, Fahrzeugbrand = 107,0 Untersuchungsbericht Fahrzeugbrand, 06.02.2019, Unkel Veröffentlicht durch: Bundesstelle für Eisenbahnunfalluntersuchun"
+        }
+      ]
+    },
+    {
+      "name": "2324",
+      "surfaces": [
+        "2324",
+        "Mülheim (Ruhr) Speldorf -Niederlahnstein"
+      ],
+      "category": "line",
+      "relation": "site",
+      "relation_detail": "line where incident occurred",
+      "confidence": 0.98,
+      "mentions": [
+        {
+          "surface": "Mülheim (Ruhr) Speldorf -Niederlahnstein",
+          "char_start": 13253,
+          "char_end": 13293,
+          "heading": "3.1 Lage und Beschreibung des Ereignisortes",
+          "page": 10,
+          "evidence": "frastruktur. ## 3.1 Lage und Beschreibung des Ereignisortes Die Ereignisstelle befand sich im Bf Unkel auf der Strecke Mülheim (Ruhr) Speldorf -Niederlahnstein. Die Strecke wurde im Verzeichnis der örtlich zulässigen Geschwindigkeiten unter der Streckennummer 2324 geführt. Es ha"
+        },
+        {
+          "surface": "2324",
+          "char_start": 13394,
+          "char_end": 13398,
+          "heading": "3.1 Lage und Beschreibung des Ereignisortes",
+          "page": 10,
+          "evidence": "rf -Niederlahnstein. Die Strecke wurde im Verzeichnis der örtlich zulässigen Geschwindigkeiten unter der Streckennummer 2324 geführt. Es handelte sich hierbei um eine zweigleisige elektrifizierte Hauptbahn, mit einer maximal zulässigen Höchstge"
+        }
+      ]
+    },
+    {
+      "name": "Wassertrüdingen",
+      "surfaces": [
+        "Bf Wassertrüdingen",
+        "Wassertrüdingen",
+        "Bahnhof Wassertrüdingen"
+      ],
+      "category": "station",
+      "relation": "route_point",
+      "relation_detail": "train formation station",
+      "confidence": 0.95,
+      "mentions": [
+        {
+          "surface": "Bf Wassertrüdingen",
+          "char_start": 18612,
+          "char_end": 18630,
+          "heading": "4.6 Untersuchung der betrieblichen Abläufe des EVU",
+          "page": 20,
+          "evidence": "höhten Temperaturwerte. ## 4.6 Untersuchung der betrieblichen Abläufe des EVU Die Zugbildung erfolgte am 06.02.2019 im Bf Wassertrüdingen. Dort wurde der Wagenzug durch einen Wagenmeister wagentechnisch untersucht und eine Wagenliste erstellt. Die Untersuch"
+        },
+        {
+          "surface": "Wassertrüdingen",
+          "char_start": 18615,
+          "char_end": 18630,
+          "heading": "4.6 Untersuchung der betrieblichen Abläufe des EVU",
+          "page": 20,
+          "evidence": "ten Temperaturwerte. ## 4.6 Untersuchung der betrieblichen Abläufe des EVU Die Zugbildung erfolgte am 06.02.2019 im Bf Wassertrüdingen. Dort wurde der Wagenzug durch einen Wagenmeister wagentechnisch untersucht und eine Wagenliste erstellt. Die Untersuch"
+        },
+        {
+          "surface": "Bf Wassertrüdingen",
+          "char_start": 19208,
+          "char_end": 19226,
+          "heading": "4.6 Untersuchung der betrieblichen Abläufe des EVU",
+          "page": 20,
+          "evidence": "flich Ɵ gen Tä Ɵ gkeit wurden durch den Wagenmeister keine Mängel festgestellt. Die nachfolgende Abbildung zeigt die im Bf Wassertrüdingen erstellte Wagenliste. Abbildung 5: Wagenliste DGS 59970 4 Anhand der Wagenliste ist ersichtlich, dass der Wagenzug aus"
+        },
+        {
+          "surface": "Wassertrüdingen",
+          "char_start": 19211,
+          "char_end": 19226,
+          "heading": "4.6 Untersuchung der betrieblichen Abläufe des EVU",
+          "page": 20,
+          "evidence": "ch Ɵ gen Tä Ɵ gkeit wurden durch den Wagenmeister keine Mängel festgestellt. Die nachfolgende Abbildung zeigt die im Bf Wassertrüdingen erstellte Wagenliste. Abbildung 5: Wagenliste DGS 59970 4 Anhand der Wagenliste ist ersichtlich, dass der Wagenzug aus"
+        },
+        {
+          "surface": "Wassertrüdingen",
+          "char_start": 19566,
+          "char_end": 19581,
+          "heading": "4.6 Untersuchung der betrieblichen Abläufe des EVU",
+          "page": 21,
+          "evidence": "betrug 1.015 t bei einem Bremsgewicht von 922 t in Bremsstellung P. 4 Quelle: Bayernbahn GmbH, bearbeitet durch BEU Von Wassertrüdingen bis Gunzenhausen verkehrte der Zug als DGS 59968. Im Bf Gunzenhausen wurde ein Triebfahrzeugwechsel ohne Richtungswechs"
+        },
+        {
+          "surface": "Bahnhof Wassertrüdingen",
+          "char_start": 28368,
+          "char_end": 28391,
+          "heading": "5.1 Ereignisrekonstruktion",
+          "page": 29,
+          "evidence": "nstruktion Am 06.02.2019 verkehrte die Zugfahrt DGS 59970 von Gunzenhausen nach Langenfeld. Der Zug wurde im Vorfeld im Bahnhof Wassertrüdingen gebildet, dort wagentechnisch untersucht sowie die volle Bremsprobe durchgeführt. Er verkehrte von Wassertrüdingen aus"
+        },
+        {
+          "surface": "Wassertrüdingen",
+          "char_start": 28376,
+          "char_end": 28391,
+          "heading": "5.1 Ereignisrekonstruktion",
+          "page": 29,
+          "evidence": "on Am 06.02.2019 verkehrte die Zugfahrt DGS 59970 von Gunzenhausen nach Langenfeld. Der Zug wurde im Vorfeld im Bahnhof Wassertrüdingen gebildet, dort wagentechnisch untersucht sowie die volle Bremsprobe durchgeführt. Er verkehrte von Wassertrüdingen aus"
+        },
+        {
+          "surface": "Wassertrüdingen",
+          "char_start": 28491,
+          "char_end": 28506,
+          "heading": "5.1 Ereignisrekonstruktion",
+          "page": 29,
+          "evidence": "nhof Wassertrüdingen gebildet, dort wagentechnisch untersucht sowie die volle Bremsprobe durchgeführt. Er verkehrte von Wassertrüdingen aus unter der Zugnummer DGS 59968 nach Gunzenhausen. In Gunzenhausen erfolgte ein Triebfahrzeugwechsel mit anschließend"
+        }
+      ]
+    },
+    {
+      "name": "Gunzenhausen",
+      "surfaces": [
+        "Gunzenhausen",
+        "Bf Gunzenhausen"
+      ],
+      "category": "station",
+      "relation": "route_point",
+      "relation_detail": "departure station of DGS 59970",
+      "confidence": 0.98,
+      "mentions": [
+        {
+          "surface": "Gunzenhausen",
+          "char_start": 6097,
+          "char_end": 6109,
+          "heading": "Fahrzeugbrand, 06.02.2019, Unkel",
+          "page": 31,
+          "evidence": "be, konnten keine Hinweise auf eine fehlerha Ō e Durchführung festgestellt werden. Der nach dem Triebfahrzeugwechsel in Gunzenhausen erstellte Bremsze Ʃ el wies einen Fehler bei der Anrechnung des Bremsgewichtes des arbeitenden Tfz auf. Der Zug verkehr"
+        },
+        {
+          "surface": "Gunzenhausen",
+          "char_start": 12401,
+          "char_end": 12413,
+          "heading": "2.1 Kurzbeschreibung des Ereignisses",
+          "page": 9,
+          "evidence": "Kurzbeschreibung des Ereignisses Am 06.02.2019 gegen 23:00 Uhr ereignete sich bei Güterzug DGS 59970 auf der Fahrt von Gunzenhausen nach Langenfeld im Bahnhof (Bf) Unkel ein Fahrzeugbrand. Der DGS 59970 wurde durch den Fahrdienstleiter (Fdl) Oberlahns"
+        },
+        {
+          "surface": "Gunzenhausen",
+          "char_start": 19586,
+          "char_end": 19598,
+          "heading": "4.6 Untersuchung der betrieblichen Abläufe des EVU",
+          "page": 21,
+          "evidence": "inem Bremsgewicht von 922 t in Bremsstellung P. 4 Quelle: Bayernbahn GmbH, bearbeitet durch BEU Von Wassertrüdingen bis Gunzenhausen verkehrte der Zug als DGS 59968. Im Bf Gunzenhausen wurde ein Triebfahrzeugwechsel ohne Richtungswechsel vollzogen. Nac"
+        },
+        {
+          "surface": "Bf Gunzenhausen",
+          "char_start": 19635,
+          "char_end": 19650,
+          "heading": "4.6 Untersuchung der betrieblichen Abläufe des EVU",
+          "page": 21,
+          "evidence": "Quelle: Bayernbahn GmbH, bearbeitet durch BEU Von Wassertrüdingen bis Gunzenhausen verkehrte der Zug als DGS 59968. Im Bf Gunzenhausen wurde ein Triebfahrzeugwechsel ohne Richtungswechsel vollzogen. Nach Angaben der an dem Triebfahrzeugwechsel beteiligte"
+        },
+        {
+          "surface": "Gunzenhausen",
+          "char_start": 19638,
+          "char_end": 19650,
+          "heading": "4.6 Untersuchung der betrieblichen Abläufe des EVU",
+          "page": 21,
+          "evidence": "elle: Bayernbahn GmbH, bearbeitet durch BEU Von Wassertrüdingen bis Gunzenhausen verkehrte der Zug als DGS 59968. Im Bf Gunzenhausen wurde ein Triebfahrzeugwechsel ohne Richtungswechsel vollzogen. Nach Angaben der an dem Triebfahrzeugwechsel beteiligte"
+        },
+        {
+          "surface": "Gunzenhausen",
+          "char_start": 28310,
+          "char_end": 28322,
+          "heading": "5.1 Ereignisrekonstruktion",
+          "page": 29,
+          "evidence": "ädigungen nicht mehr möglich gewesen. ## 5.1 Ereignisrekonstruktion Am 06.02.2019 verkehrte die Zugfahrt DGS 59970 von Gunzenhausen nach Langenfeld. Der Zug wurde im Vorfeld im Bahnhof Wassertrüdingen gebildet, dort wagentechnisch untersucht sowie die"
+        },
+        {
+          "surface": "Gunzenhausen",
+          "char_start": 28546,
+          "char_end": 28558,
+          "heading": "5.1 Ereignisrekonstruktion",
+          "page": 29,
+          "evidence": "rsucht sowie die volle Bremsprobe durchgeführt. Er verkehrte von Wassertrüdingen aus unter der Zugnummer DGS 59968 nach Gunzenhausen. In Gunzenhausen erfolgte ein Triebfahrzeugwechsel mit anschließender vereinfachter Bremsprobe, bevor der Zug von hier"
+        },
+        {
+          "surface": "Gunzenhausen",
+          "char_start": 28563,
+          "char_end": 28575,
+          "heading": "5.1 Ereignisrekonstruktion",
+          "page": 29,
+          "evidence": "volle Bremsprobe durchgeführt. Er verkehrte von Wassertrüdingen aus unter der Zugnummer DGS 59968 nach Gunzenhausen. In Gunzenhausen erfolgte ein Triebfahrzeugwechsel mit anschließender vereinfachter Bremsprobe, bevor der Zug von hier gegen 17:17 Uhr w"
+        },
+        {
+          "surface": "Bf Gunzenhausen",
+          "char_start": 28808,
+          "char_end": 28823,
+          "heading": "5.1 Ereignisrekonstruktion",
+          "page": 29,
+          "evidence": "7 Uhr weiter unter der Zugnummer DGS 59970 in Richtung Langenfeld verkehrte. Die Zugfahrt erfolgte nach der Abfahrt vom Bf Gunzenhausen zunächst störungsfrei. Zwischen den Bahnhöfen Kaub und Unkel kam es, vermutlich zugfolgebedingt, zu mehreren Bremsund a"
+        },
+        {
+          "surface": "Gunzenhausen",
+          "char_start": 28811,
+          "char_end": 28823,
+          "heading": "5.1 Ereignisrekonstruktion",
+          "page": 29,
+          "evidence": "hr weiter unter der Zugnummer DGS 59970 in Richtung Langenfeld verkehrte. Die Zugfahrt erfolgte nach der Abfahrt vom Bf Gunzenhausen zunächst störungsfrei. Zwischen den Bahnhöfen Kaub und Unkel kam es, vermutlich zugfolgebedingt, zu mehreren Bremsund a"
+        }
+      ]
+    },
+    {
+      "name": "Langenfeld",
+      "surfaces": [
+        "Langenfeld"
+      ],
+      "category": "station",
+      "relation": "route_point",
+      "relation_detail": "destination station of train",
+      "confidence": 0.95,
+      "mentions": [
+        {
+          "surface": "Langenfeld",
+          "char_start": 12419,
+          "char_end": 12429,
+          "heading": "2.1 Kurzbeschreibung des Ereignisses",
+          "page": 9,
+          "evidence": "des Ereignisses Am 06.02.2019 gegen 23:00 Uhr ereignete sich bei Güterzug DGS 59970 auf der Fahrt von Gunzenhausen nach Langenfeld im Bahnhof (Bf) Unkel ein Fahrzeugbrand. Der DGS 59970 wurde durch den Fahrdienstleiter (Fdl) Oberlahnstein am Einfahrs"
+        },
+        {
+          "surface": "Langenfeld",
+          "char_start": 19955,
+          "char_end": 19965,
+          "heading": "4.6 Untersuchung der betrieblichen Abläufe des EVU",
+          "page": 21,
+          "evidence": "rt. Weitere Behandlungen des Zuges seien nicht erfolgt. Im Anschluss erfolgte die Weiterfahrt als DGS 59970 in Richtung Langenfeld. Der Zug verkehrte nach Fahrplananordnung S 91710 02 in Verbindung mit B 1250-128 in der geforderten Bremsstellung R/P."
+        },
+        {
+          "surface": "Langenfeld",
+          "char_start": 28328,
+          "char_end": 28338,
+          "heading": "5.1 Ereignisrekonstruktion",
+          "page": 29,
+          "evidence": "hr möglich gewesen. ## 5.1 Ereignisrekonstruktion Am 06.02.2019 verkehrte die Zugfahrt DGS 59970 von Gunzenhausen nach Langenfeld. Der Zug wurde im Vorfeld im Bahnhof Wassertrüdingen gebildet, dort wagentechnisch untersucht sowie die volle Bremsprob"
+        },
+        {
+          "surface": "Langenfeld",
+          "char_start": 28743,
+          "char_end": 28753,
+          "heading": "5.1 Ereignisrekonstruktion",
+          "page": 29,
+          "evidence": "ender vereinfachter Bremsprobe, bevor der Zug von hier gegen 17:17 Uhr weiter unter der Zugnummer DGS 59970 in Richtung Langenfeld verkehrte. Die Zugfahrt erfolgte nach der Abfahrt vom Bf Gunzenhausen zunächst störungsfrei. Zwischen den Bahnhöfen Kau"
+        }
+      ]
+    },
+    {
+      "name": "Kaub",
+      "surfaces": [
+        "Kaub",
+        "Bf Kaub",
+        "Bahnhöfen Kaub"
+      ],
+      "category": "station",
+      "relation": "route_point",
+      "relation_detail": "intermediate stop of train",
+      "confidence": 0.95,
+      "mentions": [
+        {
+          "surface": "Kaub",
+          "char_start": 10103,
+          "char_end": 10107,
+          "heading": "Fahrzeugbrand, 06.02.2019, Unkel",
+          "page": 32,
+          "evidence": "es ist jedoch davon auszugehen, dass bei einer ordnungsgemäßen Bedienung der Bremse durch den Tf mindestens am Halt in Kaub sowie vor dem Esig des Bf Leutesdorf eine Anhebung des HL-Druckes durch Angleichen erfolgte. Die daraus resul Ɵ erende"
+        },
+        {
+          "surface": "Bf Kaub",
+          "char_start": 21811,
+          "char_end": 21818,
+          "heading": "4.6.2 Auswertung der elektronischen Fahrtenregistrierung (EFR)",
+          "page": 21,
+          "evidence": "Es waren mehrere Bremsund Anfahrvorgänge registriert worden. In der folgenden Abbildung ist zu sehen, dass DGS 59970 im Bf Kaub zum Halten kam. Dieser Halt dauerte von ca. 21:52 Uhr bis 21:53 Uhr. Abbildung 6: Grafische Darstellung der EFR-Auswert"
+        },
+        {
+          "surface": "Kaub",
+          "char_start": 21814,
+          "char_end": 21818,
+          "heading": "4.6.2 Auswertung der elektronischen Fahrtenregistrierung (EFR)",
+          "page": 21,
+          "evidence": "waren mehrere Bremsund Anfahrvorgänge registriert worden. In der folgenden Abbildung ist zu sehen, dass DGS 59970 im Bf Kaub zum Halten kam. Dieser Halt dauerte von ca. 21:52 Uhr bis 21:53 Uhr. Abbildung 6: Grafische Darstellung der EFR-Auswert"
+        },
+        {
+          "surface": "Bahnhöfen Kaub",
+          "char_start": 28860,
+          "char_end": 28874,
+          "heading": "5.1 Ereignisrekonstruktion",
+          "page": 29,
+          "evidence": "ng Langenfeld verkehrte. Die Zugfahrt erfolgte nach der Abfahrt vom Bf Gunzenhausen zunächst störungsfrei. Zwischen den Bahnhöfen Kaub und Unkel kam es, vermutlich zugfolgebedingt, zu mehreren Bremsund anschließenden Lösevorgängen. Der letzte Halt des DG"
+        },
+        {
+          "surface": "Kaub",
+          "char_start": 28870,
+          "char_end": 28874,
+          "heading": "5.1 Ereignisrekonstruktion",
+          "page": 29,
+          "evidence": "eld verkehrte. Die Zugfahrt erfolgte nach der Abfahrt vom Bf Gunzenhausen zunächst störungsfrei. Zwischen den Bahnhöfen Kaub und Unkel kam es, vermutlich zugfolgebedingt, zu mehreren Bremsund anschließenden Lösevorgängen. Der letzte Halt des DG"
+        }
+      ]
+    },
+    {
+      "name": "St. Goarshausen",
+      "surfaces": [
+        "Bf St. Goarshausen",
+        "St. Goarshausen"
+      ],
+      "category": "station",
+      "relation": "route_point",
+      "relation_detail": "station passed by train",
+      "confidence": 0.95,
+      "mentions": [
+        {
+          "surface": "Bf St. Goarshausen",
+          "char_start": 21999,
+          "char_end": 22017,
+          "heading": "4.6.2 Auswertung der elektronischen Fahrtenregistrierung (EFR)",
+          "page": 22,
+          "evidence": ":53 Uhr. Abbildung 6: Grafische Darstellung der EFR-Auswertung, Teil 1 Anschließend setzte der Zug seine Fahrt fort. Im Bf St. Goarshausen (um ca. 22:03 Uhr) und im Bf Niederlahnstein (um ca. 22:22 Uhr) kam es jeweils zu einer Geschwindigkeitsreduzierung, oh"
+        },
+        {
+          "surface": "St. Goarshausen",
+          "char_start": 22002,
+          "char_end": 22017,
+          "heading": "4.6.2 Auswertung der elektronischen Fahrtenregistrierung (EFR)",
+          "page": 22,
+          "evidence": "Uhr. Abbildung 6: Grafische Darstellung der EFR-Auswertung, Teil 1 Anschließend setzte der Zug seine Fahrt fort. Im Bf St. Goarshausen (um ca. 22:03 Uhr) und im Bf Niederlahnstein (um ca. 22:22 Uhr) kam es jeweils zu einer Geschwindigkeitsreduzierung, oh"
+        }
+      ]
+    },
+    {
+      "name": "Kamp-Bornhofen",
+      "surfaces": [
+        "Bf Kamp-Bornhofen",
+        "Kamp-Bornhofen"
+      ],
+      "category": "station",
+      "relation": "route_point",
+      "relation_detail": "station passed before detector",
+      "confidence": 0.95,
+      "mentions": [
+        {
+          "surface": "Bf Kamp-Bornhofen",
+          "char_start": 18409,
+          "char_end": 18426,
+          "heading": "4.4 Untersuchung der Leit -und Sicherungstechnik",
+          "page": 18,
+          "evidence": "Gesamtachsenzahl des Zuges. Abbildung 4: Gemessene Temperaturen der FBOA Nr. 194 Die zuvor gegen 22:19 Uhr zwischen den Bf Kamp-Bornhofen und Oberlahnstein befahrene HOA/FBOA Nr. 87 detek Ɵ erte keine erhöhten Temperaturwerte. ## 4.6 Untersuchung der betri"
+        },
+        {
+          "surface": "Kamp-Bornhofen",
+          "char_start": 18412,
+          "char_end": 18426,
+          "heading": "4.4 Untersuchung der Leit -und Sicherungstechnik",
+          "page": 18,
+          "evidence": "amtachsenzahl des Zuges. Abbildung 4: Gemessene Temperaturen der FBOA Nr. 194 Die zuvor gegen 22:19 Uhr zwischen den Bf Kamp-Bornhofen und Oberlahnstein befahrene HOA/FBOA Nr. 87 detek Ɵ erte keine erhöhten Temperaturwerte. ## 4.6 Untersuchung der betri"
+        }
+      ]
+    },
+    {
+      "name": "Oberlahnstein",
+      "surfaces": [
+        "Bf Oberlahnstein",
+        "Oberlahnstein"
+      ],
+      "category": "station",
+      "relation": "route_point",
+      "relation_detail": "station passed after detector",
+      "confidence": 0.95,
+      "mentions": [
+        {
+          "surface": "Oberlahnstein",
+          "char_start": 12524,
+          "char_end": 12537,
+          "heading": "2.1 Kurzbeschreibung des Ereignisses",
+          "page": 9,
+          "evidence": "zenhausen nach Langenfeld im Bahnhof (Bf) Unkel ein Fahrzeugbrand. Der DGS 59970 wurde durch den Fahrdienstleiter (Fdl) Oberlahnstein am Einfahrsignal (Esig) des Bf Unkel gestellt und zur Überprüfung in das Gleis 2 des Bf Unkel eingelassen. Nach Halt de"
+        },
+        {
+          "surface": "Oberlahnstein",
+          "char_start": 14225,
+          "char_end": 14238,
+          "heading": "4.1.1 Stellungnahme des Triebfahrzeugführers (Tf)",
+          "page": 14,
+          "evidence": "habe er sich mit dem Zug 59970 zwischen Linz am Rhein und Unkel befunden. Etwa am Haltepunkt Erpel sei er durch den Fdl Oberlahnstein angefunkt worden. Dieser habe ihm mitgeteilt, dass am letzten Wagen seines Zuges etwas nicht s Ɵ mmen würde. Vor dem Bf"
+        },
+        {
+          "surface": "Oberlahnstein",
+          "char_start": 14530,
+          "char_end": 14543,
+          "heading": "4.1.1 Stellungnahme des Triebfahrzeugführers (Tf)",
+          "page": 14,
+          "evidence": ", weswegen er mit einer Betriebsbremsung auf das Einfahrsignal zufuhr. Am haltzeigenden Einfahrsignal habe sich der Fdl Oberlahnstein über Zugfunk gemeldet und ihm mitgeteilt, dass es am Zug wohl eine feste Bremse geben würde. Nach Rücksprache mit dem F"
+        },
+        {
+          "surface": "Oberlahnstein",
+          "char_start": 16024,
+          "char_end": 16037,
+          "heading": "4.4 Untersuchung der Leit -und Sicherungstechnik",
+          "page": 17,
+          "evidence": "hung der Leit -und Sicherungstechnik Der Bf Unkel wurde durch die Unterzentrale des elektronischen Stellwerks (ESTW-UZ) Oberlahnstein Süd/Nord der Bauform El L90 gesteuert. Dieses gehörte zum Steuerbezirk 06 'Rechter Rhein' der Betriebszentrale (BZ) Fra"
+        },
+        {
+          "surface": "Oberlahnstein",
+          "char_start": 16248,
+          "char_end": 16261,
+          "heading": "4.4 Untersuchung der Leit -und Sicherungstechnik",
+          "page": 17,
+          "evidence": "der Betriebszentrale (BZ) Frankfurt (Main), in der sich ebenfalls der Arbeitsplatz des für den Bf Unkel zuständigen Fdl Oberlahnstein 3 befand. Heißläuferund Festbremsortungsanlagen (HOA und FBOA) dienen der Erkennung einer unzulässig hohen Erwärmung vo"
+        },
+        {
+          "surface": "Oberlahnstein",
+          "char_start": 18431,
+          "char_end": 18444,
+          "heading": "4.4 Untersuchung der Leit -und Sicherungstechnik",
+          "page": 18,
+          "evidence": "uges. Abbildung 4: Gemessene Temperaturen der FBOA Nr. 194 Die zuvor gegen 22:19 Uhr zwischen den Bf Kamp-Bornhofen und Oberlahnstein befahrene HOA/FBOA Nr. 87 detek Ɵ erte keine erhöhten Temperaturwerte. ## 4.6 Untersuchung der betrieblichen Abläufe d"
+        },
+        {
+          "surface": "Oberlahnstein",
+          "char_start": 29808,
+          "char_end": 29821,
+          "heading": "5.1 Ereignisrekonstruktion",
+          "page": 29,
+          "evidence": "nz (Rhein) Funkenflug an einem Wagen des DGS 59970 fest und informierten darau Ĭ in gegen 22:55 Uhr den zuständigen Fdl Oberlahnstein 3 bzw. die NFLS in der BZ Frankfurt (Main) über die Unregelmäßigkeit. Der Zug wurde zunächst am Esig des Bf Unkel geste"
+        },
+        {
+          "surface": "Oberlahnstein",
+          "char_start": 30223,
+          "char_end": 30236,
+          "heading": "5.1 Ereignisrekonstruktion",
+          "page": 29,
+          "evidence": "nach der Sicherung gegen unbeabsich Ɵ gtes Bewegen mit der Untersuchung des Zuges. Um 23:23 Uhr meldete der Tf dem Fdl Oberlahnstein 3 einen Brand am dri Ʃ letzten Wagen. Dieser informierte darau Ĭ in die NFLS, welche anschließend um 23:24 Uhr die Re Ʃ"
+        }
+      ]
+    },
+    {
+      "name": "Niederlahnstein",
+      "surfaces": [
+        "Bf Niederlahnstein",
+        "Niederlahnstein"
+      ],
+      "category": "station",
+      "relation": "route_point",
+      "relation_detail": "station passed by train",
+      "confidence": 0.95,
+      "mentions": [
+        {
+          "surface": "Niederlahnstein",
+          "char_start": 13278,
+          "char_end": 13293,
+          "heading": "3.1 Lage und Beschreibung des Ereignisortes",
+          "page": 10,
+          "evidence": "und Beschreibung des Ereignisortes Die Ereignisstelle befand sich im Bf Unkel auf der Strecke Mülheim (Ruhr) Speldorf -Niederlahnstein. Die Strecke wurde im Verzeichnis der örtlich zulässigen Geschwindigkeiten unter der Streckennummer 2324 geführt. Es ha"
+        },
+        {
+          "surface": "Bf Niederlahnstein",
+          "char_start": 22044,
+          "char_end": 22062,
+          "heading": "4.6.2 Auswertung der elektronischen Fahrtenregistrierung (EFR)",
+          "page": 22,
+          "evidence": "er EFR-Auswertung, Teil 1 Anschließend setzte der Zug seine Fahrt fort. Im Bf St. Goarshausen (um ca. 22:03 Uhr) und im Bf Niederlahnstein (um ca. 22:22 Uhr) kam es jeweils zu einer Geschwindigkeitsreduzierung, ohne dass der Zug zum Halten kam. In der nachfo"
+        },
+        {
+          "surface": "Niederlahnstein",
+          "char_start": 22047,
+          "char_end": 22062,
+          "heading": "4.6.2 Auswertung der elektronischen Fahrtenregistrierung (EFR)",
+          "page": 22,
+          "evidence": "EFR-Auswertung, Teil 1 Anschließend setzte der Zug seine Fahrt fort. Im Bf St. Goarshausen (um ca. 22:03 Uhr) und im Bf Niederlahnstein (um ca. 22:22 Uhr) kam es jeweils zu einer Geschwindigkeitsreduzierung, ohne dass der Zug zum Halten kam. In der nachfo"
+        }
+      ]
+    },
+    {
+      "name": "Leutesdorf",
+      "surfaces": [
+        "Leutesdorf",
+        "Bf Leutesdorf"
+      ],
+      "category": "station",
+      "relation": "route_point",
+      "relation_detail": "station where train stopped before entry signal",
+      "confidence": 0.95,
+      "mentions": [
+        {
+          "surface": "Bf Leutesdorf",
+          "char_start": 10131,
+          "char_end": 10144,
+          "heading": "Fahrzeugbrand, 06.02.2019, Unkel",
+          "page": 32,
+          "evidence": "hen, dass bei einer ordnungsgemäßen Bedienung der Bremse durch den Tf mindestens am Halt in Kaub sowie vor dem Esig des Bf Leutesdorf eine Anhebung des HL-Druckes durch Angleichen erfolgte. Die daraus resul Ɵ erende Überladung der Steuerkammer A hä Ʃ e"
+        },
+        {
+          "surface": "Leutesdorf",
+          "char_start": 10134,
+          "char_end": 10144,
+          "heading": "Fahrzeugbrand, 06.02.2019, Unkel",
+          "page": 32,
+          "evidence": ", dass bei einer ordnungsgemäßen Bedienung der Bremse durch den Tf mindestens am Halt in Kaub sowie vor dem Esig des Bf Leutesdorf eine Anhebung des HL-Druckes durch Angleichen erfolgte. Die daraus resul Ɵ erende Überladung der Steuerkammer A hä Ʃ e"
+        },
+        {
+          "surface": "Leutesdorf",
+          "char_start": 17625,
+          "char_end": 17635,
+          "heading": "4.4 Untersuchung der Leit -und Sicherungstechnik",
+          "page": 17,
+          "evidence": "r Fahrt passierte der DGS 59970 mehrere HOA/FBOA. Die gegen 22:48 Uhr zuletzt befahrene HOA/FBOA Nr. 194 am Standort in Leutesdorf-Rheinbrohl in km 127,104 lag ca. 20 km von der Ereignisstelle im Bf Unkel en ƞ ernt. Die HOA/FBOA wurde letztmalig am 2"
+        },
+        {
+          "surface": "Bf Leutesdorf",
+          "char_start": 22255,
+          "char_end": 22268,
+          "heading": "4.6.2 Auswertung der elektronischen Fahrtenregistrierung (EFR)",
+          "page": 22,
+          "evidence": "ohne dass der Zug zum Halten kam. In der nachfolgenden Abbildung ist erkennbar, dass DGS 59970 um ca. 22:41 Uhr vor dem Bf Leutesdorf hielt. Der Tf verringerte die Geschwindigkeit mi Ʃ els einer Betriebsbremsung von ca. 81 km/h bis zum S Ɵ llstand. Nach"
+        },
+        {
+          "surface": "Leutesdorf",
+          "char_start": 22258,
+          "char_end": 22268,
+          "heading": "4.6.2 Auswertung der elektronischen Fahrtenregistrierung (EFR)",
+          "page": 22,
+          "evidence": "e dass der Zug zum Halten kam. In der nachfolgenden Abbildung ist erkennbar, dass DGS 59970 um ca. 22:41 Uhr vor dem Bf Leutesdorf hielt. Der Tf verringerte die Geschwindigkeit mi Ʃ els einer Betriebsbremsung von ca. 81 km/h bis zum S Ɵ llstand. Nach"
+        },
+        {
+          "surface": "Bf Leutesdorf",
+          "char_start": 29059,
+          "char_end": 29072,
+          "heading": "5.1 Ereignisrekonstruktion",
+          "page": 29,
+          "evidence": "nd anschließenden Lösevorgängen. Der letzte Halt des DGS 59970 vor dem Erkennen der festen Bremse, war vor dem Esig des Bf Leutesdorf. Etwa 20 km vor der Ereignisstelle befuhr der Zug gegen 22:48 Uhr die HOA/FBOA Nr. 194 bei Leutesdorf-Rheinbrohl in km"
+        },
+        {
+          "surface": "Leutesdorf",
+          "char_start": 29062,
+          "char_end": 29072,
+          "heading": "5.1 Ereignisrekonstruktion",
+          "page": 29,
+          "evidence": "anschließenden Lösevorgängen. Der letzte Halt des DGS 59970 vor dem Erkennen der festen Bremse, war vor dem Esig des Bf Leutesdorf. Etwa 20 km vor der Ereignisstelle befuhr der Zug gegen 22:48 Uhr die HOA/FBOA Nr. 194 bei Leutesdorf-Rheinbrohl in km"
+        },
+        {
+          "surface": "Leutesdorf",
+          "char_start": 29164,
+          "char_end": 29174,
+          "heading": "5.1 Ereignisrekonstruktion",
+          "page": 29,
+          "evidence": "r dem Esig des Bf Leutesdorf. Etwa 20 km vor der Ereignisstelle befuhr der Zug gegen 22:48 Uhr die HOA/FBOA Nr. 194 bei Leutesdorf-Rheinbrohl in km 127,104. Bereits hier wurden durch die FBOA an den vier Achsen des vorletzten Wagens erhöhte Temperatu"
+        }
+      ]
+    },
+    {
+      "name": "127,104",
+      "surfaces": [
+        "km 127,104",
+        "127,104"
+      ],
+      "category": "kilometre post",
+      "relation": "route_point",
+      "relation_detail": "detector location where elevated temperatures were detected",
+      "confidence": 0.98,
+      "mentions": [
+        {
+          "surface": "km 127,104",
+          "char_start": 17650,
+          "char_end": 17660,
+          "heading": "4.4 Untersuchung der Leit -und Sicherungstechnik",
+          "page": 17,
+          "evidence": "59970 mehrere HOA/FBOA. Die gegen 22:48 Uhr zuletzt befahrene HOA/FBOA Nr. 194 am Standort in Leutesdorf-Rheinbrohl in km 127,104 lag ca. 20 km von der Ereignisstelle im Bf Unkel en ƞ ernt. Die HOA/FBOA wurde letztmalig am 22.10.2018 regulär inspizi"
+        },
+        {
+          "surface": "127,104",
+          "char_start": 17653,
+          "char_end": 17660,
+          "heading": "4.4 Untersuchung der Leit -und Sicherungstechnik",
+          "page": 17,
+          "evidence": "970 mehrere HOA/FBOA. Die gegen 22:48 Uhr zuletzt befahrene HOA/FBOA Nr. 194 am Standort in Leutesdorf-Rheinbrohl in km 127,104 lag ca. 20 km von der Ereignisstelle im Bf Unkel en ƞ ernt. Die HOA/FBOA wurde letztmalig am 22.10.2018 regulär inspizi"
+        },
+        {
+          "surface": "km 127,104",
+          "char_start": 29189,
+          "char_end": 29199,
+          "heading": "5.1 Ereignisrekonstruktion",
+          "page": 29,
+          "evidence": "orf. Etwa 20 km vor der Ereignisstelle befuhr der Zug gegen 22:48 Uhr die HOA/FBOA Nr. 194 bei Leutesdorf-Rheinbrohl in km 127,104. Bereits hier wurden durch die FBOA an den vier Achsen des vorletzten Wagens erhöhte Temperaturwerte zwischen 120°C und"
+        },
+        {
+          "surface": "127,104",
+          "char_start": 29192,
+          "char_end": 29199,
+          "heading": "5.1 Ereignisrekonstruktion",
+          "page": 29,
+          "evidence": ". Etwa 20 km vor der Ereignisstelle befuhr der Zug gegen 22:48 Uhr die HOA/FBOA Nr. 194 bei Leutesdorf-Rheinbrohl in km 127,104. Bereits hier wurden durch die FBOA an den vier Achsen des vorletzten Wagens erhöhte Temperaturwerte zwischen 120°C und"
+        }
+      ]
+    },
+    {
+      "name": "Linz (Rhein)",
+      "surfaces": [
+        "Bf Linz (Rhein)",
+        "Linz am Rhein",
+        "Linz (Rhein)"
+      ],
+      "category": "station",
+      "relation": "route_point",
+      "relation_detail": "station where sparks were observed",
+      "confidence": 0.98,
+      "mentions": [
+        {
+          "surface": "Bf Linz (Rhein)",
+          "char_start": 3772,
+          "char_end": 3787,
+          "heading": "Fahrzeugbrand, 06.02.2019, Unkel",
+          "page": 16,
+          "evidence": "abelle 4: Zeitliche Abfolge der Meldungen und Arbeitsschri Ʃ e 23:00 Uhr, Meldung über eine Unregelmäßigkeit gleiter im Bf Linz (Rhein) an die NFLS an einem Güterzug durch einen Zugbe- = DGS 59970 wird vor Esig des regelmäßigkeit informiert Bf Unkel geste"
+        },
+        {
+          "surface": "Linz (Rhein)",
+          "char_start": 3775,
+          "char_end": 3787,
+          "heading": "Fahrzeugbrand, 06.02.2019, Unkel",
+          "page": 16,
+          "evidence": "lle 4: Zeitliche Abfolge der Meldungen und Arbeitsschri Ʃ e 23:00 Uhr, Meldung über eine Unregelmäßigkeit gleiter im Bf Linz (Rhein) an die NFLS an einem Güterzug durch einen Zugbe- = DGS 59970 wird vor Esig des regelmäßigkeit informiert Bf Unkel geste"
+        },
+        {
+          "surface": "Bf Linz (Rhein)",
+          "char_start": 4000,
+          "char_end": 4015,
+          "heading": "Fahrzeugbrand, 06.02.2019, Unkel",
+          "page": 16,
+          "evidence": "t informiert Bf Unkel gestellt, Tf wurde vom Fdl über die Un-. 23:02 Uhr, Meldung über eine Unregelmäßigkeit gleiter im Bf Linz (Rhein) an die NFLS an einem Güterzug durch einen Zugbe- = Einfahrt des nach Halt DGS 59970 nach Gleis 2, Untersuchung des Zuge"
+        },
+        {
+          "surface": "Linz (Rhein)",
+          "char_start": 4003,
+          "char_end": 4015,
+          "heading": "Fahrzeugbrand, 06.02.2019, Unkel",
+          "page": 16,
+          "evidence": "nformiert Bf Unkel gestellt, Tf wurde vom Fdl über die Un-. 23:02 Uhr, Meldung über eine Unregelmäßigkeit gleiter im Bf Linz (Rhein) an die NFLS an einem Güterzug durch einen Zugbe- = Einfahrt des nach Halt DGS 59970 nach Gleis 2, Untersuchung des Zuge"
+        },
+        {
+          "surface": "Bf Linz (Rhein)",
+          "char_start": 4208,
+          "char_end": 4223,
+          "heading": "Fahrzeugbrand, 06.02.2019, Unkel",
+          "page": 16,
+          "evidence": "t DGS 59970 nach Gleis 2, Untersuchung des Zuges durch den Tf. 23:23 Uhr, Meldung über eine Unregelmäßigkeit gleiter im Bf Linz (Rhein) an die NFLS an einem Güterzug durch einen Zugbe- = Rückmeldung des Tf an NFLS und Sperrung der Fdl über Brand am dri"
+        },
+        {
+          "surface": "Linz (Rhein)",
+          "char_start": 4211,
+          "char_end": 4223,
+          "heading": "Fahrzeugbrand, 06.02.2019, Unkel",
+          "page": 16,
+          "evidence": "GS 59970 nach Gleis 2, Untersuchung des Zuges durch den Tf. 23:23 Uhr, Meldung über eine Unregelmäßigkeit gleiter im Bf Linz (Rhein) an die NFLS an einem Güterzug durch einen Zugbe- = Rückmeldung des Tf an NFLS und Sperrung der Fdl über Brand am dri"
+        },
+        {
+          "surface": "Bf Linz (Rhein)",
+          "char_start": 4462,
+          "char_end": 4477,
+          "heading": "Fahrzeugbrand, 06.02.2019, Unkel",
+          "page": 16,
+          "evidence": "Ʃ letzten Bahnhofsgleise durch den Fdl Wagen, Meldung an die. 23:23 Uhr, Meldung über eine Unregelmäßigkeit gleiter im Bf Linz (Rhein) an die NFLS an einem Güterzug durch einen Zugbe- = Alarmierung der durch den Fdl Re Ʃ ungskrä Ō e durch die NFLS, Aussc"
+        },
+        {
+          "surface": "Linz (Rhein)",
+          "char_start": 4465,
+          "char_end": 4477,
+          "heading": "Fahrzeugbrand, 06.02.2019, Unkel",
+          "page": 16,
+          "evidence": "letzten Bahnhofsgleise durch den Fdl Wagen, Meldung an die. 23:23 Uhr, Meldung über eine Unregelmäßigkeit gleiter im Bf Linz (Rhein) an die NFLS an einem Güterzug durch einen Zugbe- = Alarmierung der durch den Fdl Re Ʃ ungskrä Ō e durch die NFLS, Aussc"
+        },
+        {
+          "surface": "Bf Linz (Rhein)",
+          "char_start": 4679,
+          "char_end": 4694,
+          "heading": "Fahrzeugbrand, 06.02.2019, Unkel",
+          "page": 16,
+          "evidence": "Re Ʃ ungskrä Ō e durch die NFLS, Ausschaltung der Oberleitung. 23:24 Uhr, Meldung über eine Unregelmäßigkeit gleiter im Bf Linz (Rhein) an die NFLS an einem Güterzug durch einen Zugbe- = Alarmierung des Nmg durch die NFLS. 23:56 Uhr, Meldung über eine Unr"
+        },
+        {
+          "surface": "Linz (Rhein)",
+          "char_start": 4682,
+          "char_end": 4694,
+          "heading": "Fahrzeugbrand, 06.02.2019, Unkel",
+          "page": 16,
+          "evidence": "Ʃ ungskrä Ō e durch die NFLS, Ausschaltung der Oberleitung. 23:24 Uhr, Meldung über eine Unregelmäßigkeit gleiter im Bf Linz (Rhein) an die NFLS an einem Güterzug durch einen Zugbe- = Alarmierung des Nmg durch die NFLS. 23:56 Uhr, Meldung über eine Unr"
+        },
+        {
+          "surface": "Bf Linz (Rhein)",
+          "char_start": 4839,
+          "char_end": 4854,
+          "heading": "Fahrzeugbrand, 06.02.2019, Unkel",
+          "page": 16,
+          "evidence": "erzug durch einen Zugbe- = Alarmierung des Nmg durch die NFLS. 23:56 Uhr, Meldung über eine Unregelmäßigkeit gleiter im Bf Linz (Rhein) an die NFLS an einem Güterzug durch einen Zugbe- = Eintreffen des Nmg am Ereignisort. 00:15 Uhr, Meldung über eine Unr"
+        },
+        {
+          "surface": "Linz (Rhein)",
+          "char_start": 4842,
+          "char_end": 4854,
+          "heading": "Fahrzeugbrand, 06.02.2019, Unkel",
+          "page": 16,
+          "evidence": "ug durch einen Zugbe- = Alarmierung des Nmg durch die NFLS. 23:56 Uhr, Meldung über eine Unregelmäßigkeit gleiter im Bf Linz (Rhein) an die NFLS an einem Güterzug durch einen Zugbe- = Eintreffen des Nmg am Ereignisort. 00:15 Uhr, Meldung über eine Unr"
+        },
+        {
+          "surface": "Bf Linz (Rhein)",
+          "char_start": 4999,
+          "char_end": 5014,
+          "heading": "Fahrzeugbrand, 06.02.2019, Unkel",
+          "page": 16,
+          "evidence": "erzug durch einen Zugbe- = Eintreffen des Nmg am Ereignisort. 00:15 Uhr, Meldung über eine Unregelmäßigkeit gleiter im Bf Linz (Rhein) an die NFLS an einem Güterzug durch einen Zugbe- = Oberleitungen durch den Nmg ten durch die Feuerwehren geerdet, ansch"
+        },
+        {
+          "surface": "Linz (Rhein)",
+          "char_start": 5002,
+          "char_end": 5014,
+          "heading": "Fahrzeugbrand, 06.02.2019, Unkel",
+          "page": 16,
+          "evidence": "ug durch einen Zugbe- = Eintreffen des Nmg am Ereignisort. 00:15 Uhr, Meldung über eine Unregelmäßigkeit gleiter im Bf Linz (Rhein) an die NFLS an einem Güterzug durch einen Zugbe- = Oberleitungen durch den Nmg ten durch die Feuerwehren geerdet, ansch"
+        },
+        {
+          "surface": "Bf Linz (Rhein)",
+          "char_start": 5223,
+          "char_end": 5238,
+          "heading": "Fahrzeugbrand, 06.02.2019, Unkel",
+          "page": 16,
+          "evidence": "die Feuerwehren geerdet, anschließend Beginn der Löscharbei-. 00:55 Uhr, Meldung über eine Unregelmäßigkeit gleiter im Bf Linz (Rhein) an die NFLS an einem Güterzug durch einen Zugbe- = Meldung des Nmg an Fdl über Ausbreitung des Feuers am Zug und den Nm"
+        },
+        {
+          "surface": "Linz (Rhein)",
+          "char_start": 5226,
+          "char_end": 5238,
+          "heading": "Fahrzeugbrand, 06.02.2019, Unkel",
+          "page": 16,
+          "evidence": "e Feuerwehren geerdet, anschließend Beginn der Löscharbei-. 00:55 Uhr, Meldung über eine Unregelmäßigkeit gleiter im Bf Linz (Rhein) an die NFLS an einem Güterzug durch einen Zugbe- = Meldung des Nmg an Fdl über Ausbreitung des Feuers am Zug und den Nm"
+        },
+        {
+          "surface": "Linz am Rhein",
+          "char_start": 14145,
+          "char_end": 14158,
+          "heading": "4.1.1 Stellungnahme des Triebfahrzeugführers (Tf)",
+          "page": 14,
+          "evidence": "Bf Unkel 2 ## 4.1.1 Stellungnahme des Triebfahrzeugführers (Tf) Am 06.02.2019 habe er sich mit dem Zug 59970 zwischen Linz am Rhein und Unkel befunden. Etwa am Haltepunkt Erpel sei er durch den Fdl Oberlahnstein angefunkt worden. Dieser habe ihm mitge"
+        },
+        {
+          "surface": "Linz (Rhein)",
+          "char_start": 29638,
+          "char_end": 29650,
+          "heading": "5.1 Ereignisrekonstruktion",
+          "page": 29,
+          "evidence": "der erhöhten Temperaturwerte blieb daher unerkannt. Im weiteren Fahrtverlauf stellten ein Rangierer, der sich privat in Linz (Rhein) au Ĭ ielt, und ein Zugbegleiter in Linz (Rhein) Funkenflug an einem Wagen des DGS 59970 fest und informierten darau Ĭ i"
+        },
+        {
+          "surface": "Linz (Rhein)",
+          "char_start": 29686,
+          "char_end": 29698,
+          "heading": "5.1 Ereignisrekonstruktion",
+          "page": 29,
+          "evidence": "nt. Im weiteren Fahrtverlauf stellten ein Rangierer, der sich privat in Linz (Rhein) au Ĭ ielt, und ein Zugbegleiter in Linz (Rhein) Funkenflug an einem Wagen des DGS 59970 fest und informierten darau Ĭ in gegen 22:55 Uhr den zuständigen Fdl Oberlahnst"
+        }
+      ]
+    },
+    {
+      "name": "Erpel",
+      "surfaces": [
+        "Haltepunkt Erpel",
+        "Erpel"
+      ],
+      "category": "passenger stop",
+      "relation": "route_point",
+      "relation_detail": "passenger stop passed when driver was notified",
+      "confidence": 0.95,
+      "mentions": [
+        {
+          "surface": "Haltepunkt Erpel",
+          "char_start": 14187,
+          "char_end": 14203,
+          "heading": "4.1.1 Stellungnahme des Triebfahrzeugführers (Tf)",
+          "page": 14,
+          "evidence": "iebfahrzeugführers (Tf) Am 06.02.2019 habe er sich mit dem Zug 59970 zwischen Linz am Rhein und Unkel befunden. Etwa am Haltepunkt Erpel sei er durch den Fdl Oberlahnstein angefunkt worden. Dieser habe ihm mitgeteilt, dass am letzten Wagen seines Zuges etw"
+        },
+        {
+          "surface": "Erpel",
+          "char_start": 14198,
+          "char_end": 14203,
+          "heading": "4.1.1 Stellungnahme des Triebfahrzeugführers (Tf)",
+          "page": 14,
+          "evidence": "führers (Tf) Am 06.02.2019 habe er sich mit dem Zug 59970 zwischen Linz am Rhein und Unkel befunden. Etwa am Haltepunkt Erpel sei er durch den Fdl Oberlahnstein angefunkt worden. Dieser habe ihm mitgeteilt, dass am letzten Wagen seines Zuges etw"
+        }
+      ]
+    }
+  ]
+}

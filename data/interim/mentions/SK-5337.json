@@ -1,0 +1,3493 @@
+{
+  "doc_id": "SK-5337",
+  "model_version": "gemini-3.7-flash",
+  "entities": [
+    {
+      "name": "Trenčín",
+      "surfaces": [
+        "Trenčín",
+        "ŽST Trenčín",
+        "obvod Trenčín",
+        "obvode Trenčín",
+        "obvod Zlatovce",
+        "obvode Zlatovce",
+        "Zlatovce",
+        "Zlatoviec"
+      ],
+      "category": "station",
+      "relation": "site",
+      "relation_detail": "station of the incident",
+      "confidence": 1.0,
+      "mentions": [
+        {
+          "surface": "ŽST Trenčín",
+          "char_start": 242,
+          "char_end": 253,
+          "heading": "Súhrn",
+          "page": 2,
+          "evidence": "i:, 1 = prejdenie návesti zakazujúcej jazdu, návesti 1, Stoj sve- telného cestového návestidla. Miesto udalosti:, 1 = v ŽST Trenčín, obvod Zlatovce, na 101. staničnej koľaji v nžkm 121,753. Zúčastnení:, 1 = ŽSR (manažér infraštruktúry), dopravca Želez"
+        },
+        {
+          "surface": "Trenčín",
+          "char_start": 246,
+          "char_end": 253,
+          "heading": "Súhrn",
+          "page": 2,
+          "evidence": "1 = prejdenie návesti zakazujúcej jazdu, návesti 1, Stoj sve- telného cestového návestidla. Miesto udalosti:, 1 = v ŽST Trenčín, obvod Zlatovce, na 101. staničnej koľaji v nžkm 121,753. Zúčastnení:, 1 = ŽSR (manažér infraštruktúry), dopravca Želez"
+        },
+        {
+          "surface": "obvod Zlatovce",
+          "char_start": 255,
+          "char_end": 269,
+          "heading": "Súhrn",
+          "page": 2,
+          "evidence": "enie návesti zakazujúcej jazdu, návesti 1, Stoj sve- telného cestového návestidla. Miesto udalosti:, 1 = v ŽST Trenčín, obvod Zlatovce, na 101. staničnej koľaji v nžkm 121,753. Zúčastnení:, 1 = ŽSR (manažér infraštruktúry), dopravca Železničná spo- ločno"
+        },
+        {
+          "surface": "Zlatovce",
+          "char_start": 261,
+          "char_end": 269,
+          "heading": "Súhrn",
+          "page": 2,
+          "evidence": "ávesti zakazujúcej jazdu, návesti 1, Stoj sve- telného cestového návestidla. Miesto udalosti:, 1 = v ŽST Trenčín, obvod Zlatovce, na 101. staničnej koľaji v nžkm 121,753. Zúčastnení:, 1 = ŽSR (manažér infraštruktúry), dopravca Železničná spo- ločno"
+        },
+        {
+          "surface": "ŽST Trenčín",
+          "char_start": 1445,
+          "char_end": 1456,
+          "heading": "I. Súhrn",
+          "page": 3,
+          "evidence": "i: CH ## I. Súhrn O 15:44 h dňa 08.03.2017 prišlo počas chodu vlaku Rv 2. nsl. 47910 ZSSKC po 101. staničnej koľaji v ŽST Trenčín, obvod Zlatovce, v nžkm 121,753 k vzniku incidentu kategórie C 4 - prejdeniu návesti zakazujúcej jazdu, návesti 1, Stoj"
+        },
+        {
+          "surface": "Trenčín",
+          "char_start": 1449,
+          "char_end": 1456,
+          "heading": "I. Súhrn",
+          "page": 3,
+          "evidence": "H ## I. Súhrn O 15:44 h dňa 08.03.2017 prišlo počas chodu vlaku Rv 2. nsl. 47910 ZSSKC po 101. staničnej koľaji v ŽST Trenčín, obvod Zlatovce, v nžkm 121,753 k vzniku incidentu kategórie C 4 - prejdeniu návesti zakazujúcej jazdu, návesti 1, Stoj"
+        },
+        {
+          "surface": "obvod Zlatovce",
+          "char_start": 1458,
+          "char_end": 1472,
+          "heading": "I. Súhrn",
+          "page": 3,
+          "evidence": "Súhrn O 15:44 h dňa 08.03.2017 prišlo počas chodu vlaku Rv 2. nsl. 47910 ZSSKC po 101. staničnej koľaji v ŽST Trenčín, obvod Zlatovce, v nžkm 121,753 k vzniku incidentu kategórie C 4 - prejdeniu návesti zakazujúcej jazdu, návesti 1, Stoj cestového náves"
+        },
+        {
+          "surface": "Zlatovce",
+          "char_start": 1464,
+          "char_end": 1472,
+          "heading": "I. Súhrn",
+          "page": 3,
+          "evidence": "O 15:44 h dňa 08.03.2017 prišlo počas chodu vlaku Rv 2. nsl. 47910 ZSSKC po 101. staničnej koľaji v ŽST Trenčín, obvod Zlatovce, v nžkm 121,753 k vzniku incidentu kategórie C 4 - prejdeniu návesti zakazujúcej jazdu, návesti 1, Stoj cestového náves"
+        },
+        {
+          "surface": "Trenčín",
+          "char_start": 1780,
+          "char_end": 1787,
+          "heading": "I. Súhrn",
+          "page": 3,
+          "evidence": "bky č. 104 kolesami HKV 91 56 6 363 091 - 0 tohto vlaku; tým došlo k úplnému prerušeniu prevádzky v úseku medzi obvodmi Trenčín a Zlatovce (1c. spojovacia koľaj) od 15:44 h do 18:20 h (156 min) a následne bola uzamknutá poškodená výhybka č. 104 v"
+        },
+        {
+          "surface": "Zlatovce",
+          "char_start": 1790,
+          "char_end": 1798,
+          "heading": "I. Súhrn",
+          "page": 3,
+          "evidence": "kolesami HKV 91 56 6 363 091 - 0 tohto vlaku; tým došlo k úplnému prerušeniu prevádzky v úseku medzi obvodmi Trenčín a Zlatovce (1c. spojovacia koľaj) od 15:44 h do 18:20 h (156 min) a následne bola uzamknutá poškodená výhybka č. 104 v obvode Zlat"
+        },
+        {
+          "surface": "obvode Zlatovce",
+          "char_start": 1907,
+          "char_end": 1922,
+          "heading": "I. Súhrn",
+          "page": 3,
+          "evidence": "a Zlatovce (1c. spojovacia koľaj) od 15:44 h do 18:20 h (156 min) a následne bola uzamknutá poškodená výhybka č. 104 v obvode Zlatovce uzamykateľnými výmenovými prenosnými zámkami. Po obnovení prevádzky od 18:20 h sa jazdilo cez uvedenú výhybku len na a"
+        },
+        {
+          "surface": "Zlatovce",
+          "char_start": 1914,
+          "char_end": 1922,
+          "heading": "I. Súhrn",
+          "page": 3,
+          "evidence": "ovce (1c. spojovacia koľaj) od 15:44 h do 18:20 h (156 min) a následne bola uzamknutá poškodená výhybka č. 104 v obvode Zlatovce uzamykateľnými výmenovými prenosnými zámkami. Po obnovení prevádzky od 18:20 h sa jazdilo cez uvedenú výhybku len na a"
+        },
+        {
+          "surface": "Trenčín",
+          "char_start": 2508,
+          "char_end": 2515,
+          "heading": "I. Súhrn",
+          "page": 3,
+          "evidence": "Došlo k odrieknutiu dvoch vlakov dopravcu ZSSK a bola zavedená v úseku Nové Mesto nad Váhom - Trenčianske Bohuslavice - Trenčín zavedená dopravcom ZSSK NAD. Celková predbežná škoda pri incidente bola vyčíslená na 17 511,52 €. Vznik incidentu spôso"
+        },
+        {
+          "surface": "ŽST Trenčín",
+          "char_start": 2911,
+          "char_end": 2922,
+          "heading": "1. Incident",
+          "page": 3,
+          "evidence": "presný čas a miesto incidentu 2. O 15:44 h dňa 08.03.2017, železničná trať č. 125A Púchov - Bratislava hlavná stanica, ŽST Trenčín, obvod Zlatovce, 101. staničná koľaj, svetelné cestové návestidlo Sc101 v nžkm 121,753. - b) Popis incidentu a miesta v"
+        },
+        {
+          "surface": "Trenčín",
+          "char_start": 2915,
+          "char_end": 2922,
+          "heading": "1. Incident",
+          "page": 3,
+          "evidence": "ný čas a miesto incidentu 2. O 15:44 h dňa 08.03.2017, železničná trať č. 125A Púchov - Bratislava hlavná stanica, ŽST Trenčín, obvod Zlatovce, 101. staničná koľaj, svetelné cestové návestidlo Sc101 v nžkm 121,753. - b) Popis incidentu a miesta v"
+        },
+        {
+          "surface": "obvod Zlatovce",
+          "char_start": 2924,
+          "char_end": 2938,
+          "heading": "1. Incident",
+          "page": 3,
+          "evidence": "miesto incidentu 2. O 15:44 h dňa 08.03.2017, železničná trať č. 125A Púchov - Bratislava hlavná stanica, ŽST Trenčín, obvod Zlatovce, 101. staničná koľaj, svetelné cestové návestidlo Sc101 v nžkm 121,753. - b) Popis incidentu a miesta vrátane nasadenia"
+        },
+        {
+          "surface": "Zlatovce",
+          "char_start": 2930,
+          "char_end": 2938,
+          "heading": "1. Incident",
+          "page": 3,
+          "evidence": "incidentu 2. O 15:44 h dňa 08.03.2017, železničná trať č. 125A Púchov - Bratislava hlavná stanica, ŽST Trenčín, obvod Zlatovce, 101. staničná koľaj, svetelné cestové návestidlo Sc101 v nžkm 121,753. - b) Popis incidentu a miesta vrátane nasadenia"
+        },
+        {
+          "surface": "ŽST Trenčín",
+          "char_start": 3155,
+          "char_end": 3166,
+          "heading": "1. Incident",
+          "page": 3,
+          "evidence": "iesta vrátane nasadenia záchranných a havarijných služieb Daného dňa 08.03.2017 bola vykonávaná výluka 2c. koľaje medzi ŽST Trenčín, obvod Trenčín a obvod Zlatovce v rámci modernizácie a chod vlakov v medzistaničnom úseku obvod Trenčín a obvod Zlatovc"
+        },
+        {
+          "surface": "Trenčín",
+          "char_start": 3159,
+          "char_end": 3166,
+          "heading": "1. Incident",
+          "page": 3,
+          "evidence": "a vrátane nasadenia záchranných a havarijných služieb Daného dňa 08.03.2017 bola vykonávaná výluka 2c. koľaje medzi ŽST Trenčín, obvod Trenčín a obvod Zlatovce v rámci modernizácie a chod vlakov v medzistaničnom úseku obvod Trenčín a obvod Zlatovc"
+        },
+        {
+          "surface": "obvod Trenčín",
+          "char_start": 3168,
+          "char_end": 3181,
+          "heading": "1. Incident",
+          "page": 3,
+          "evidence": "nasadenia záchranných a havarijných služieb Daného dňa 08.03.2017 bola vykonávaná výluka 2c. koľaje medzi ŽST Trenčín, obvod Trenčín a obvod Zlatovce v rámci modernizácie a chod vlakov v medzistaničnom úseku obvod Trenčín a obvod Zlatovce sa realizoval"
+        },
+        {
+          "surface": "Trenčín",
+          "char_start": 3174,
+          "char_end": 3181,
+          "heading": "1. Incident",
+          "page": 3,
+          "evidence": "enia záchranných a havarijných služieb Daného dňa 08.03.2017 bola vykonávaná výluka 2c. koľaje medzi ŽST Trenčín, obvod Trenčín a obvod Zlatovce v rámci modernizácie a chod vlakov v medzistaničnom úseku obvod Trenčín a obvod Zlatovce sa realizoval"
+        },
+        {
+          "surface": "obvod Zlatovce",
+          "char_start": 3184,
+          "char_end": 3198,
+          "heading": "1. Incident",
+          "page": 3,
+          "evidence": "anných a havarijných služieb Daného dňa 08.03.2017 bola vykonávaná výluka 2c. koľaje medzi ŽST Trenčín, obvod Trenčín a obvod Zlatovce v rámci modernizácie a chod vlakov v medzistaničnom úseku obvod Trenčín a obvod Zlatovce sa realizoval po 1c. koľaji. V"
+        },
+        {
+          "surface": "Zlatovce",
+          "char_start": 3190,
+          "char_end": 3198,
+          "heading": "1. Incident",
+          "page": 3,
+          "evidence": "a havarijných služieb Daného dňa 08.03.2017 bola vykonávaná výluka 2c. koľaje medzi ŽST Trenčín, obvod Trenčín a obvod Zlatovce v rámci modernizácie a chod vlakov v medzistaničnom úseku obvod Trenčín a obvod Zlatovce sa realizoval po 1c. koľaji. V"
+        },
+        {
+          "surface": "obvod Trenčín",
+          "char_start": 3257,
+          "char_end": 3270,
+          "heading": "1. Incident",
+          "page": 3,
+          "evidence": "2c. koľaje medzi ŽST Trenčín, obvod Trenčín a obvod Zlatovce v rámci modernizácie a chod vlakov v medzistaničnom úseku obvod Trenčín a obvod Zlatovce sa realizoval po 1c. koľaji. Výpravca ŽST Trenčín postavil vlakovú cestu pre vlak Os 3320 ZSSK riadnou"
+        },
+        {
+          "surface": "Trenčín",
+          "char_start": 3263,
+          "char_end": 3270,
+          "heading": "1. Incident",
+          "page": 3,
+          "evidence": "oľaje medzi ŽST Trenčín, obvod Trenčín a obvod Zlatovce v rámci modernizácie a chod vlakov v medzistaničnom úseku obvod Trenčín a obvod Zlatovce sa realizoval po 1c. koľaji. Výpravca ŽST Trenčín postavil vlakovú cestu pre vlak Os 3320 ZSSK riadnou"
+        },
+        {
+          "surface": "obvod Zlatovce",
+          "char_start": 3273,
+          "char_end": 3287,
+          "heading": "1. Incident",
+          "page": 3,
+          "evidence": "i ŽST Trenčín, obvod Trenčín a obvod Zlatovce v rámci modernizácie a chod vlakov v medzistaničnom úseku obvod Trenčín a obvod Zlatovce sa realizoval po 1c. koľaji. Výpravca ŽST Trenčín postavil vlakovú cestu pre vlak Os 3320 ZSSK riadnou obsluhou zabezpe"
+        },
+        {
+          "surface": "Zlatovce",
+          "char_start": 3279,
+          "char_end": 3287,
+          "heading": "1. Incident",
+          "page": 3,
+          "evidence": "Trenčín, obvod Trenčín a obvod Zlatovce v rámci modernizácie a chod vlakov v medzistaničnom úseku obvod Trenčín a obvod Zlatovce sa realizoval po 1c. koľaji. Výpravca ŽST Trenčín postavil vlakovú cestu pre vlak Os 3320 ZSSK riadnou obsluhou zabezpe"
+        },
+        {
+          "surface": "ŽST Trenčín",
+          "char_start": 3326,
+          "char_end": 3337,
+          "heading": "1. Incident",
+          "page": 3,
+          "evidence": "modernizácie a chod vlakov v medzistaničnom úseku obvod Trenčín a obvod Zlatovce sa realizoval po 1c. koľaji. Výpravca ŽST Trenčín postavil vlakovú cestu pre vlak Os 3320 ZSSK riadnou obsluhou zabezpečovacieho zariadenia od svetelného odchodového"
+        },
+        {
+          "surface": "Trenčín",
+          "char_start": 3330,
+          "char_end": 3337,
+          "heading": "1. Incident",
+          "page": 3,
+          "evidence": "ernizácie a chod vlakov v medzistaničnom úseku obvod Trenčín a obvod Zlatovce sa realizoval po 1c. koľaji. Výpravca ŽST Trenčín postavil vlakovú cestu pre vlak Os 3320 ZSSK riadnou obsluhou zabezpečovacieho zariadenia od svetelného odchodového"
+        },
+        {
+          "surface": "ŽST Trenčín",
+          "char_start": 3476,
+          "char_end": 3488,
+          "heading": "1. Incident",
+          "page": 3,
+          "evidence": "estu pre vlak Os 3320 ZSSK riadnou obsluhou zabezpečovacieho zariadenia od svetelného odchodového návestidla Lc6 ŽST Trenčín, obvod Trenčín, po cestové návestidlo Lc1c ŽST Trenčín, obvod Zlatovce o 15:39:47 h, následne o 15:39:54 h od cestové"
+        },
+        {
+          "surface": "Trenčín",
+          "char_start": 3481,
+          "char_end": 3488,
+          "heading": "1. Incident",
+          "page": 3,
+          "evidence": "pre vlak Os 3320 ZSSK riadnou obsluhou zabezpečovacieho zariadenia od svetelného odchodového návestidla Lc6 ŽST Trenčín, obvod Trenčín, po cestové návestidlo Lc1c ŽST Trenčín, obvod Zlatovce o 15:39:47 h, následne o 15:39:54 h od cestové"
+        },
+        {
+          "surface": "obvod Trenčín",
+          "char_start": 3491,
+          "char_end": 3505,
+          "heading": "1. Incident",
+          "page": 3,
+          "evidence": "s 3320 ZSSK riadnou obsluhou zabezpečovacieho zariadenia od svetelného odchodového návestidla Lc6 ŽST Trenčín, obvod Trenčín, po cestové návestidlo Lc1c ŽST Trenčín, obvod Zlatovce o 15:39:47 h, následne o 15:39:54 h od cestového návestidla Lc1"
+        },
+        {
+          "surface": "Trenčín",
+          "char_start": 3498,
+          "char_end": 3505,
+          "heading": "1. Incident",
+          "page": 3,
+          "evidence": "ZSSK riadnou obsluhou zabezpečovacieho zariadenia od svetelného odchodového návestidla Lc6 ŽST Trenčín, obvod Trenčín, po cestové návestidlo Lc1c ŽST Trenčín, obvod Zlatovce o 15:39:47 h, následne o 15:39:54 h od cestového návestidla Lc1"
+        },
+        {
+          "surface": "ŽST Trenčín",
+          "char_start": 3534,
+          "char_end": 3545,
+          "heading": "1. Incident",
+          "page": 3,
+          "evidence": "ho zariadenia od svetelného odchodového návestidla Lc6 ŽST Trenčín, obvod Trenčín, po cestové návestidlo Lc1c ŽST Trenčín, obvod Zlatovce o 15:39:47 h, následne o 15:39:54 h od cestového návestidla Lc1c na 103. staničnú koľaj ŽST Trenčín, ob"
+        },
+        {
+          "surface": "Trenčín",
+          "char_start": 3538,
+          "char_end": 3545,
+          "heading": "1. Incident",
+          "page": 3,
+          "evidence": "zariadenia od svetelného odchodového návestidla Lc6 ŽST Trenčín, obvod Trenčín, po cestové návestidlo Lc1c ŽST Trenčín, obvod Zlatovce o 15:39:47 h, následne o 15:39:54 h od cestového návestidla Lc1c na 103. staničnú koľaj ŽST Trenčín, ob"
+        },
+        {
+          "surface": "obvod Zlatovce",
+          "char_start": 3547,
+          "char_end": 3561,
+          "heading": "1. Incident",
+          "page": 3,
+          "evidence": "a od svetelného odchodového návestidla Lc6 ŽST Trenčín, obvod Trenčín, po cestové návestidlo Lc1c ŽST Trenčín, obvod Zlatovce o 15:39:47 h, následne o 15:39:54 h od cestového návestidla Lc1c na 103. staničnú koľaj ŽST Trenčín, obvod Zlatovce. Vl"
+        },
+        {
+          "surface": "Zlatovce",
+          "char_start": 3553,
+          "char_end": 3561,
+          "heading": "1. Incident",
+          "page": 3,
+          "evidence": "svetelného odchodového návestidla Lc6 ŽST Trenčín, obvod Trenčín, po cestové návestidlo Lc1c ŽST Trenčín, obvod Zlatovce o 15:39:47 h, následne o 15:39:54 h od cestového návestidla Lc1c na 103. staničnú koľaj ŽST Trenčín, obvod Zlatovce. Vl"
+        },
+        {
+          "surface": "ŽST Trenčín",
+          "char_start": 3650,
+          "char_end": 3661,
+          "heading": "1. Incident",
+          "page": 3,
+          "evidence": "c1c ŽST Trenčín, obvod Zlatovce o 15:39:47 h, následne o 15:39:54 h od cestového návestidla Lc1c na 103. staničnú koľaj ŽST Trenčín, obvod Zlatovce. Vlak Os 3320 ZSSK bol vypravený zo ŽST Trenčín výpravcom zo 6. koľaje, pričom mu svetelné návestidlo L"
+        },
+        {
+          "surface": "Trenčín",
+          "char_start": 3654,
+          "char_end": 3661,
+          "heading": "1. Incident",
+          "page": 3,
+          "evidence": "ŽST Trenčín, obvod Zlatovce o 15:39:47 h, následne o 15:39:54 h od cestového návestidla Lc1c na 103. staničnú koľaj ŽST Trenčín, obvod Zlatovce. Vlak Os 3320 ZSSK bol vypravený zo ŽST Trenčín výpravcom zo 6. koľaje, pričom mu svetelné návestidlo L"
+        },
+        {
+          "surface": "obvod Zlatovce",
+          "char_start": 3663,
+          "char_end": 3677,
+          "heading": "1. Incident",
+          "page": 3,
+          "evidence": "ín, obvod Zlatovce o 15:39:47 h, následne o 15:39:54 h od cestového návestidla Lc1c na 103. staničnú koľaj ŽST Trenčín, obvod Zlatovce. Vlak Os 3320 ZSSK bol vypravený zo ŽST Trenčín výpravcom zo 6. koľaje, pričom mu svetelné návestidlo Lc6 návestilo náv"
+        },
+        {
+          "surface": "Zlatovce",
+          "char_start": 3669,
+          "char_end": 3677,
+          "heading": "1. Incident",
+          "page": 3,
+          "evidence": "vod Zlatovce o 15:39:47 h, následne o 15:39:54 h od cestového návestidla Lc1c na 103. staničnú koľaj ŽST Trenčín, obvod Zlatovce. Vlak Os 3320 ZSSK bol vypravený zo ŽST Trenčín výpravcom zo 6. koľaje, pričom mu svetelné návestidlo Lc6 návestilo náv"
+        },
+        {
+          "surface": "ŽST Trenčín",
+          "char_start": 3714,
+          "char_end": 3725,
+          "heading": "1. Incident",
+          "page": 3,
+          "evidence": "4 h od cestového návestidla Lc1c na 103. staničnú koľaj ŽST Trenčín, obvod Zlatovce. Vlak Os 3320 ZSSK bol vypravený zo ŽST Trenčín výpravcom zo 6. koľaje, pričom mu svetelné návestidlo Lc6 návestilo návesť 12, Rýchlosť 40 km.h -1 a výstraha, potom vý"
+        },
+        {
+          "surface": "Trenčín",
+          "char_start": 3718,
+          "char_end": 3725,
+          "heading": "1. Incident",
+          "page": 3,
+          "evidence": "od cestového návestidla Lc1c na 103. staničnú koľaj ŽST Trenčín, obvod Zlatovce. Vlak Os 3320 ZSSK bol vypravený zo ŽST Trenčín výpravcom zo 6. koľaje, pričom mu svetelné návestidlo Lc6 návestilo návesť 12, Rýchlosť 40 km.h -1 a výstraha, potom vý"
+        },
+        {
+          "surface": "ŽST Trenčín",
+          "char_start": 3852,
+          "char_end": 3863,
+          "heading": "1. Incident",
+          "page": 3,
+          "evidence": "com zo 6. koľaje, pričom mu svetelné návestidlo Lc6 návestilo návesť 12, Rýchlosť 40 km.h -1 a výstraha, potom výpravca ŽST Trenčín postavil uvedenému vlaku vlakovú cestu od cestového návestidla Lc1c na 103. koľaj v ŽST Trenčín, obvod Zlatovce, pričom"
+        },
+        {
+          "surface": "Trenčín",
+          "char_start": 3856,
+          "char_end": 3863,
+          "heading": "1. Incident",
+          "page": 3,
+          "evidence": "zo 6. koľaje, pričom mu svetelné návestidlo Lc6 návestilo návesť 12, Rýchlosť 40 km.h -1 a výstraha, potom výpravca ŽST Trenčín postavil uvedenému vlaku vlakovú cestu od cestového návestidla Lc1c na 103. koľaj v ŽST Trenčín, obvod Zlatovce, pričom"
+        },
+        {
+          "surface": "ŽST Trenčín",
+          "char_start": 3948,
+          "char_end": 3959,
+          "heading": "1. Incident",
+          "page": 3,
+          "evidence": "ýstraha, potom výpravca ŽST Trenčín postavil uvedenému vlaku vlakovú cestu od cestového návestidla Lc1c na 103. koľaj v ŽST Trenčín, obvod Zlatovce, pričom došlo k zmene návestného znaku na cestovom návestidle Lc1c z návesti zakazujúcej jazdu na náves"
+        },
+        {
+          "surface": "Trenčín",
+          "char_start": 3952,
+          "char_end": 3959,
+          "heading": "1. Incident",
+          "page": 3,
+          "evidence": "aha, potom výpravca ŽST Trenčín postavil uvedenému vlaku vlakovú cestu od cestového návestidla Lc1c na 103. koľaj v ŽST Trenčín, obvod Zlatovce, pričom došlo k zmene návestného znaku na cestovom návestidle Lc1c z návesti zakazujúcej jazdu na náves"
+        },
+        {
+          "surface": "obvod Zlatovce",
+          "char_start": 3961,
+          "char_end": 3975,
+          "heading": "1. Incident",
+          "page": 3,
+          "evidence": "m výpravca ŽST Trenčín postavil uvedenému vlaku vlakovú cestu od cestového návestidla Lc1c na 103. koľaj v ŽST Trenčín, obvod Zlatovce, pričom došlo k zmene návestného znaku na cestovom návestidle Lc1c z návesti zakazujúcej jazdu na návesť 12, Rýchlosť 4"
+        },
+        {
+          "surface": "Zlatovce",
+          "char_start": 3967,
+          "char_end": 3975,
+          "heading": "1. Incident",
+          "page": 3,
+          "evidence": "avca ŽST Trenčín postavil uvedenému vlaku vlakovú cestu od cestového návestidla Lc1c na 103. koľaj v ŽST Trenčín, obvod Zlatovce, pričom došlo k zmene návestného znaku na cestovom návestidle Lc1c z návesti zakazujúcej jazdu na návesť 12, Rýchlosť 4"
+        },
+        {
+          "surface": "ŽST Trenčín",
+          "char_start": 4149,
+          "char_end": 4160,
+          "heading": "1. Incident",
+          "page": 3,
+          "evidence": "vestidle Lc1c z návesti zakazujúcej jazdu na návesť 12, Rýchlosť 40 km.h -1 a výstraha . O 15:40:33 h postavil výpravca ŽST Trenčín riadnou obsluhou zabezpečovacieho zariadenia vlakovú cestu pre vlak Rv 2. nsl. 47910 ZSSKC od svetelného vchodového náv"
+        },
+        {
+          "surface": "Trenčín",
+          "char_start": 4153,
+          "char_end": 4160,
+          "heading": "1. Incident",
+          "page": 3,
+          "evidence": "idle Lc1c z návesti zakazujúcej jazdu na návesť 12, Rýchlosť 40 km.h -1 a výstraha . O 15:40:33 h postavil výpravca ŽST Trenčín riadnou obsluhou zabezpečovacieho zariadenia vlakovú cestu pre vlak Rv 2. nsl. 47910 ZSSKC od svetelného vchodového náv"
+        },
+        {
+          "surface": "ŽST Trenčín",
+          "char_start": 4291,
+          "char_end": 4302,
+          "heading": "1. Incident",
+          "page": 3,
+          "evidence": "sluhou zabezpečovacieho zariadenia vlakovú cestu pre vlak Rv 2. nsl. 47910 ZSSKC od svetelného vchodového návestidla 1S ŽST Trenčín, obvod Zlatovce na 101. staničnú koľaj po svetelné cestové návestidlo Sc101 ŽST Trenčín, obvod Zlatovce. Takto po vchod"
+        },
+        {
+          "surface": "Trenčín",
+          "char_start": 4295,
+          "char_end": 4302,
+          "heading": "1. Incident",
+          "page": 3,
+          "evidence": "ou zabezpečovacieho zariadenia vlakovú cestu pre vlak Rv 2. nsl. 47910 ZSSKC od svetelného vchodového návestidla 1S ŽST Trenčín, obvod Zlatovce na 101. staničnú koľaj po svetelné cestové návestidlo Sc101 ŽST Trenčín, obvod Zlatovce. Takto po vchod"
+        },
+        {
+          "surface": "obvod Zlatovce",
+          "char_start": 4304,
+          "char_end": 4318,
+          "heading": "1. Incident",
+          "page": 3,
+          "evidence": "ečovacieho zariadenia vlakovú cestu pre vlak Rv 2. nsl. 47910 ZSSKC od svetelného vchodového návestidla 1S ŽST Trenčín, obvod Zlatovce na 101. staničnú koľaj po svetelné cestové návestidlo Sc101 ŽST Trenčín, obvod Zlatovce. Takto po vchode vlaku Os 3320"
+        },
+        {
+          "surface": "Zlatovce",
+          "char_start": 4310,
+          "char_end": 4318,
+          "heading": "1. Incident",
+          "page": 3,
+          "evidence": "ieho zariadenia vlakovú cestu pre vlak Rv 2. nsl. 47910 ZSSKC od svetelného vchodového návestidla 1S ŽST Trenčín, obvod Zlatovce na 101. staničnú koľaj po svetelné cestové návestidlo Sc101 ŽST Trenčín, obvod Zlatovce. Takto po vchode vlaku Os 3320"
+        },
+        {
+          "surface": "ŽST Trenčín",
+          "char_start": 4379,
+          "char_end": 4390,
+          "heading": "1. Incident",
+          "page": 3,
+          "evidence": "elného vchodového návestidla 1S ŽST Trenčín, obvod Zlatovce na 101. staničnú koľaj po svetelné cestové návestidlo Sc101 ŽST Trenčín, obvod Zlatovce. Takto po vchode vlaku Os 3320 ZSSK na 103. koľaj mala byť postavená vlaková cesta pre vlak Rv 2. nsl."
+        },
+        {
+          "surface": "Trenčín",
+          "char_start": 4383,
+          "char_end": 4390,
+          "heading": "1. Incident",
+          "page": 3,
+          "evidence": "ho vchodového návestidla 1S ŽST Trenčín, obvod Zlatovce na 101. staničnú koľaj po svetelné cestové návestidlo Sc101 ŽST Trenčín, obvod Zlatovce. Takto po vchode vlaku Os 3320 ZSSK na 103. koľaj mala byť postavená vlaková cesta pre vlak Rv 2. nsl."
+        },
+        {
+          "surface": "obvod Zlatovce",
+          "char_start": 4392,
+          "char_end": 4406,
+          "heading": "1. Incident",
+          "page": 3,
+          "evidence": "vého návestidla 1S ŽST Trenčín, obvod Zlatovce na 101. staničnú koľaj po svetelné cestové návestidlo Sc101 ŽST Trenčín, obvod Zlatovce. Takto po vchode vlaku Os 3320 ZSSK na 103. koľaj mala byť postavená vlaková cesta pre vlak Rv 2. nsl. 47910 ZSSKC zo 1"
+        },
+        {
+          "surface": "Zlatovce",
+          "char_start": 4398,
+          "char_end": 4406,
+          "heading": "1. Incident",
+          "page": 3,
+          "evidence": "ávestidla 1S ŽST Trenčín, obvod Zlatovce na 101. staničnú koľaj po svetelné cestové návestidlo Sc101 ŽST Trenčín, obvod Zlatovce. Takto po vchode vlaku Os 3320 ZSSK na 103. koľaj mala byť postavená vlaková cesta pre vlak Rv 2. nsl. 47910 ZSSKC zo 1"
+        },
+        {
+          "surface": "ŽST Trenčín",
+          "char_start": 4575,
+          "char_end": 4586,
+          "heading": "1. Incident",
+          "page": 3,
+          "evidence": "j mala byť postavená vlaková cesta pre vlak Rv 2. nsl. 47910 ZSSKC zo 101. staničnej koľaje po 1c. spojovacej koľaji do ŽST Trenčín, obvod Trenčín, avšak rušňovodič vlaku Rv 2. nsl. 47910 ZSSKC nezaregistroval návesť 1, Stoj návestenú na svetelnom ces"
+        },
+        {
+          "surface": "Trenčín",
+          "char_start": 4579,
+          "char_end": 4586,
+          "heading": "1. Incident",
+          "page": 3,
+          "evidence": "la byť postavená vlaková cesta pre vlak Rv 2. nsl. 47910 ZSSKC zo 101. staničnej koľaje po 1c. spojovacej koľaji do ŽST Trenčín, obvod Trenčín, avšak rušňovodič vlaku Rv 2. nsl. 47910 ZSSKC nezaregistroval návesť 1, Stoj návestenú na svetelnom ces"
+        },
+        {
+          "surface": "obvod Trenčín",
+          "char_start": 4588,
+          "char_end": 4601,
+          "heading": "1. Incident",
+          "page": 3,
+          "evidence": "stavená vlaková cesta pre vlak Rv 2. nsl. 47910 ZSSKC zo 101. staničnej koľaje po 1c. spojovacej koľaji do ŽST Trenčín, obvod Trenčín, avšak rušňovodič vlaku Rv 2. nsl. 47910 ZSSKC nezaregistroval návesť 1, Stoj návestenú na svetelnom cestovom návestidl"
+        },
+        {
+          "surface": "Trenčín",
+          "char_start": 4594,
+          "char_end": 4601,
+          "heading": "1. Incident",
+          "page": 3,
+          "evidence": "á vlaková cesta pre vlak Rv 2. nsl. 47910 ZSSKC zo 101. staničnej koľaje po 1c. spojovacej koľaji do ŽST Trenčín, obvod Trenčín, avšak rušňovodič vlaku Rv 2. nsl. 47910 ZSSKC nezaregistroval návesť 1, Stoj návestenú na svetelnom cestovom návestidl"
+        },
+        {
+          "surface": "ŽST Trenčín",
+          "char_start": 4760,
+          "char_end": 4771,
+          "heading": "1. Incident",
+          "page": 3,
+          "evidence": "10 ZSSKC nezaregistroval návesť 1, Stoj návestenú na svetelnom cestovom návestidle Sc101 a pokračoval ďalej smerom do ŽST Trenčín, obvod Trenčín, pričom kolesami ŽKV násilne prestavil výhybku č. 104. V dôsledku chodu vlaku Rv 2. nsl. 47910 ZSS"
+        },
+        {
+          "surface": "Trenčín",
+          "char_start": 4764,
+          "char_end": 4771,
+          "heading": "1. Incident",
+          "page": 3,
+          "evidence": "SSKC nezaregistroval návesť 1, Stoj návestenú na svetelnom cestovom návestidle Sc101 a pokračoval ďalej smerom do ŽST Trenčín, obvod Trenčín, pričom kolesami ŽKV násilne prestavil výhybku č. 104. V dôsledku chodu vlaku Rv 2. nsl. 47910 ZSS"
+        },
+        {
+          "surface": "obvod Trenčín",
+          "char_start": 4773,
+          "char_end": 4786,
+          "heading": "1. Incident",
+          "page": 3,
+          "evidence": "registroval návesť 1, Stoj návestenú na svetelnom cestovom návestidle Sc101 a pokračoval ďalej smerom do ŽST Trenčín, obvod Trenčín, pričom kolesami ŽKV násilne prestavil výhybku č. 104. V dôsledku chodu vlaku Rv 2. nsl. 47910 ZSSKC okolo náve"
+        },
+        {
+          "surface": "Trenčín",
+          "char_start": 4779,
+          "char_end": 4786,
+          "heading": "1. Incident",
+          "page": 3,
+          "evidence": "roval návesť 1, Stoj návestenú na svetelnom cestovom návestidle Sc101 a pokračoval ďalej smerom do ŽST Trenčín, obvod Trenčín, pričom kolesami ŽKV násilne prestavil výhybku č. 104. V dôsledku chodu vlaku Rv 2. nsl. 47910 ZSSKC okolo náve"
+        },
+        {
+          "surface": "ŽST Trenčín",
+          "char_start": 5864,
+          "char_end": 5876,
+          "heading": "1. Incident",
+          "page": 4,
+          "evidence": "sť od seba bola 100 m a po zastavení rušňovodič vlaku Os 3320 ZSSK okamžite vznik incidentu oznámil výpravcovi ŽST Trenčín, ktorý to okrem iných oznámil kontrolnému dispečerovi ORD Žilina a polícii na telefónne číslo 158. Nato"
+        },
+        {
+          "surface": "Trenčín",
+          "char_start": 5869,
+          "char_end": 5876,
+          "heading": "1. Incident",
+          "page": 4,
+          "evidence": "seba bola 100 m a po zastavení rušňovodič vlaku Os 3320 ZSSK okamžite vznik incidentu oznámil výpravcovi ŽST Trenčín, ktorý to okrem iných oznámil kontrolnému dispečerovi ORD Žilina a polícii na telefónne číslo 158. Nato"
+        },
+        {
+          "surface": "Trenčín",
+          "char_start": 6085,
+          "char_end": 6092,
+          "heading": "1. Incident",
+          "page": 4,
+          "evidence": "telefónne číslo 158. Nato po zdokumentovaní miesta vzniku incidentu boli po vzájomnej dohode vyšetrovateľa ŽP PZ Trenčín a HIBŽD SBI Žilina dané súhlasy: o 17:30 h súhlas na núdzové prestavenie výhybky č. 104 do odbočného smeru na 103. koľa"
+        },
+        {
+          "surface": "ŽST Trenčín",
+          "char_start": 6286,
+          "char_end": 6297,
+          "heading": "1. Incident",
+          "page": 4,
+          "evidence": "výhybky č. 104 do odbočného smeru na 103. koľaj a na odchod vlakov Os 3320 ZSSK a Rv 2. nsl. 47910 ZSSKC späť smerom do ŽST Trenčín, obvod Trenčín, pričom vlak Os 3320 ZSSK bol prestavený na 6. koľaj s odchodom z miesta zastavenia po vzniku incidentu"
+        },
+        {
+          "surface": "Trenčín",
+          "char_start": 6290,
+          "char_end": 6297,
+          "heading": "1. Incident",
+          "page": 4,
+          "evidence": "bky č. 104 do odbočného smeru na 103. koľaj a na odchod vlakov Os 3320 ZSSK a Rv 2. nsl. 47910 ZSSKC späť smerom do ŽST Trenčín, obvod Trenčín, pričom vlak Os 3320 ZSSK bol prestavený na 6. koľaj s odchodom z miesta zastavenia po vzniku incidentu"
+        },
+        {
+          "surface": "obvod Trenčín",
+          "char_start": 6299,
+          "char_end": 6312,
+          "heading": "1. Incident",
+          "page": 4,
+          "evidence": "4 do odbočného smeru na 103. koľaj a na odchod vlakov Os 3320 ZSSK a Rv 2. nsl. 47910 ZSSKC späť smerom do ŽST Trenčín, obvod Trenčín, pričom vlak Os 3320 ZSSK bol prestavený na 6. koľaj s odchodom z miesta zastavenia po vzniku incidentu o 17:36 h a vla"
+        },
+        {
+          "surface": "Trenčín",
+          "char_start": 6305,
+          "char_end": 6312,
+          "heading": "1. Incident",
+          "page": 4,
+          "evidence": "dbočného smeru na 103. koľaj a na odchod vlakov Os 3320 ZSSK a Rv 2. nsl. 47910 ZSSKC späť smerom do ŽST Trenčín, obvod Trenčín, pričom vlak Os 3320 ZSSK bol prestavený na 6. koľaj s odchodom z miesta zastavenia po vzniku incidentu o 17:36 h a vla"
+        },
+        {
+          "surface": "ŽST Trenčín",
+          "char_start": 6867,
+          "char_end": 6878,
+          "heading": "2. Popis incidentu",
+          "page": 4,
+          "evidence": "zamestnanec ZSSKC; M.B., rušňovodič vlaku Os 3320 ZSSK, zamestnanec ZSSK; M. G., výpravca, zamestnanec ŽSR, OR Žilina, ŽST Trenčín. - b) Vlaky a ich zloženie, vrátane evidenčných čísel zúčastnených vozidiel Dotknutý vlak Rv 2. nsl. 47910 ZSSKC bol ve"
+        },
+        {
+          "surface": "Trenčín",
+          "char_start": 6871,
+          "char_end": 6878,
+          "heading": "2. Popis incidentu",
+          "page": 4,
+          "evidence": "estnanec ZSSKC; M.B., rušňovodič vlaku Os 3320 ZSSK, zamestnanec ZSSK; M. G., výpravca, zamestnanec ŽSR, OR Žilina, ŽST Trenčín. - b) Vlaky a ich zloženie, vrátane evidenčných čísel zúčastnených vozidiel Dotknutý vlak Rv 2. nsl. 47910 ZSSKC bol ve"
+        },
+        {
+          "surface": "Trenčín",
+          "char_start": 7201,
+          "char_end": 7208,
+          "heading": "2. Popis incidentu",
+          "page": 4,
+          "evidence": "resný vlak jazdiaci na trati Bratislava-Rača - Púchov, stanovenú rýchlosť v medzistaničnom úseku Nové Mesto nad Váhom - Trenčín mal 100 km.h -1 , potrebné brzdiace percentá boli 69. Vlak Rv 2. nsl. 47910 ZSSKC vezený vlakovým HKV 91 56 6 363 091 -"
+        },
+        {
+          "surface": "Trenčín",
+          "char_start": 7900,
+          "char_end": 7907,
+          "heading": "2. Popis incidentu",
+          "page": 4,
+          "evidence": "vlakom osobnej dopravy jazdiacim v pracovné dni na trati Púchov - Leopoldov, stanovenú rýchlosť v medzistaničnom úseku Trenčín - Nové Mesto nad Váhom mal 120 km.h -1 , potrebné brzdiace percentá boli 97. Vlak Os 3320 ZSSK bol vezený HKV 91 56 6 3"
+        },
+        {
+          "surface": "ŽST Trenčín",
+          "char_start": 8425,
+          "char_end": 8436,
+          "heading": "2. Popis incidentu",
+          "page": 4,
+          "evidence": "a systému signalizácie - typy koľají, výhybiek, zabezpečovacích a oznamovacích zariadení a spôsob ich obsluhy Dotknutá ŽST Trenčín leží v sžkm 124,036 na dvojkoľajnej železničnej trati 1. kategórie Púchov - Bratislava hlavná stanica a bola rozčlenená"
+        },
+        {
+          "surface": "Trenčín",
+          "char_start": 8429,
+          "char_end": 8436,
+          "heading": "2. Popis incidentu",
+          "page": 4,
+          "evidence": "ystému signalizácie - typy koľají, výhybiek, zabezpečovacích a oznamovacích zariadení a spôsob ich obsluhy Dotknutá ŽST Trenčín leží v sžkm 124,036 na dvojkoľajnej železničnej trati 1. kategórie Púchov - Bratislava hlavná stanica a bola rozčlenená"
+        },
+        {
+          "surface": "obvod Trenčín",
+          "char_start": 8583,
+          "char_end": 8596,
+          "heading": "2. Popis incidentu",
+          "page": 4,
+          "evidence": "jkoľajnej železničnej trati 1. kategórie Púchov - Bratislava hlavná stanica a bola rozčlenená na dva samostatné obvody, obvod Trenčín a obvod Zlatovce; kde hranicu medzi obvodmi tvorilo návestidlo Lc1c umiestnené v sžkm 122,182 a miesto vzniku incidentu"
+        },
+        {
+          "surface": "Trenčín",
+          "char_start": 8589,
+          "char_end": 8596,
+          "heading": "2. Popis incidentu",
+          "page": 4,
+          "evidence": "nej železničnej trati 1. kategórie Púchov - Bratislava hlavná stanica a bola rozčlenená na dva samostatné obvody, obvod Trenčín a obvod Zlatovce; kde hranicu medzi obvodmi tvorilo návestidlo Lc1c umiestnené v sžkm 122,182 a miesto vzniku incidentu"
+        },
+        {
+          "surface": "obvod Zlatovce",
+          "char_start": 8599,
+          "char_end": 8613,
+          "heading": "2. Popis incidentu",
+          "page": 4,
+          "evidence": "ičnej trati 1. kategórie Púchov - Bratislava hlavná stanica a bola rozčlenená na dva samostatné obvody, obvod Trenčín a obvod Zlatovce; kde hranicu medzi obvodmi tvorilo návestidlo Lc1c umiestnené v sžkm 122,182 a miesto vzniku incidentu sa nachádzalo v"
+        },
+        {
+          "surface": "Zlatovce",
+          "char_start": 8605,
+          "char_end": 8613,
+          "heading": "2. Popis incidentu",
+          "page": 4,
+          "evidence": "trati 1. kategórie Púchov - Bratislava hlavná stanica a bola rozčlenená na dva samostatné obvody, obvod Trenčín a obvod Zlatovce; kde hranicu medzi obvodmi tvorilo návestidlo Lc1c umiestnené v sžkm 122,182 a miesto vzniku incidentu sa nachádzalo v"
+        },
+        {
+          "surface": "ŽST Trenčín",
+          "char_start": 8733,
+          "char_end": 8744,
+          "heading": "2. Popis incidentu",
+          "page": 4,
+          "evidence": "; kde hranicu medzi obvodmi tvorilo návestidlo Lc1c umiestnené v sžkm 122,182 a miesto vzniku incidentu sa nachádzalo v ŽST Trenčín, obvod Zlatovce, v nžkm 121,753 na 101. staničnej koľaji. V ŽST Trenčín bolo vybudované SZZ 3. kategórie - elektronické"
+        },
+        {
+          "surface": "Trenčín",
+          "char_start": 8737,
+          "char_end": 8744,
+          "heading": "2. Popis incidentu",
+          "page": 4,
+          "evidence": "e hranicu medzi obvodmi tvorilo návestidlo Lc1c umiestnené v sžkm 122,182 a miesto vzniku incidentu sa nachádzalo v ŽST Trenčín, obvod Zlatovce, v nžkm 121,753 na 101. staničnej koľaji. V ŽST Trenčín bolo vybudované SZZ 3. kategórie - elektronické"
+        },
+        {
+          "surface": "obvod Zlatovce",
+          "char_start": 8746,
+          "char_end": 8760,
+          "heading": "2. Popis incidentu",
+          "page": 4,
+          "evidence": "medzi obvodmi tvorilo návestidlo Lc1c umiestnené v sžkm 122,182 a miesto vzniku incidentu sa nachádzalo v ŽST Trenčín, obvod Zlatovce, v nžkm 121,753 na 101. staničnej koľaji. V ŽST Trenčín bolo vybudované SZZ 3. kategórie - elektronické stavadlo. Elekt"
+        },
+        {
+          "surface": "Zlatovce",
+          "char_start": 8752,
+          "char_end": 8760,
+          "heading": "2. Popis incidentu",
+          "page": 4,
+          "evidence": "obvodmi tvorilo návestidlo Lc1c umiestnené v sžkm 122,182 a miesto vzniku incidentu sa nachádzalo v ŽST Trenčín, obvod Zlatovce, v nžkm 121,753 na 101. staničnej koľaji. V ŽST Trenčín bolo vybudované SZZ 3. kategórie - elektronické stavadlo. Elekt"
+        },
+        {
+          "surface": "ŽST Trenčín",
+          "char_start": 8805,
+          "char_end": 8816,
+          "heading": "2. Popis incidentu",
+          "page": 4,
+          "evidence": "2,182 a miesto vzniku incidentu sa nachádzalo v ŽST Trenčín, obvod Zlatovce, v nžkm 121,753 na 101. staničnej koľaji. V ŽST Trenčín bolo vybudované SZZ 3. kategórie - elektronické stavadlo. Elektronické stavadlo bolo tvorené počítačovou riadiacou úrov"
+        },
+        {
+          "surface": "Trenčín",
+          "char_start": 8809,
+          "char_end": 8816,
+          "heading": "2. Popis incidentu",
+          "page": 4,
+          "evidence": "2 a miesto vzniku incidentu sa nachádzalo v ŽST Trenčín, obvod Zlatovce, v nžkm 121,753 na 101. staničnej koľaji. V ŽST Trenčín bolo vybudované SZZ 3. kategórie - elektronické stavadlo. Elektronické stavadlo bolo tvorené počítačovou riadiacou úrov"
+        },
+        {
+          "surface": "ŽST Trenčín",
+          "char_start": 9127,
+          "char_end": 9138,
+          "heading": "2. Popis incidentu",
+          "page": 4,
+          "evidence": "nickými modulmi rozhraní k vonkajším zariadeniam. Riadenie pre obidva obvody bolo vykonávané z ovládacieho pracoviska v ŽST Trenčín, obvod Trenčín. Výhybky bolo možné prestavovať z ovládacieho pracoviska samostatne, alebo postavením vlakovej cesty; st"
+        },
+        {
+          "surface": "Trenčín",
+          "char_start": 9131,
+          "char_end": 9138,
+          "heading": "2. Popis incidentu",
+          "page": 4,
+          "evidence": "ými modulmi rozhraní k vonkajším zariadeniam. Riadenie pre obidva obvody bolo vykonávané z ovládacieho pracoviska v ŽST Trenčín, obvod Trenčín. Výhybky bolo možné prestavovať z ovládacieho pracoviska samostatne, alebo postavením vlakovej cesty; st"
+        },
+        {
+          "surface": "obvod Trenčín",
+          "char_start": 9140,
+          "char_end": 9153,
+          "heading": "2. Popis incidentu",
+          "page": 4,
+          "evidence": "mi rozhraní k vonkajším zariadeniam. Riadenie pre obidva obvody bolo vykonávané z ovládacieho pracoviska v ŽST Trenčín, obvod Trenčín. Výhybky bolo možné prestavovať z ovládacieho pracoviska samostatne, alebo postavením vlakovej cesty; stavanie vlakovýc"
+        },
+        {
+          "surface": "Trenčín",
+          "char_start": 9146,
+          "char_end": 9153,
+          "heading": "2. Popis incidentu",
+          "page": 4,
+          "evidence": "hraní k vonkajším zariadeniam. Riadenie pre obidva obvody bolo vykonávané z ovládacieho pracoviska v ŽST Trenčín, obvod Trenčín. Výhybky bolo možné prestavovať z ovládacieho pracoviska samostatne, alebo postavením vlakovej cesty; stavanie vlakovýc"
+        },
+        {
+          "surface": "ŽST Trenčín",
+          "char_start": 9299,
+          "char_end": 9310,
+          "heading": "2. Popis incidentu",
+          "page": 4,
+          "evidence": "avovať z ovládacieho pracoviska samostatne, alebo postavením vlakovej cesty; stavanie vlakových ciest pre obidva obvody ŽST Trenčín vykonával výpravca z riadiaceho pracoviska systému ILTIS umiestneného v dopravnej kancelárii ŽST Trenčín, ktoré bolo tv"
+        },
+        {
+          "surface": "Trenčín",
+          "char_start": 9303,
+          "char_end": 9310,
+          "heading": "2. Popis incidentu",
+          "page": 4,
+          "evidence": "ať z ovládacieho pracoviska samostatne, alebo postavením vlakovej cesty; stavanie vlakových ciest pre obidva obvody ŽST Trenčín vykonával výpravca z riadiaceho pracoviska systému ILTIS umiestneného v dopravnej kancelárii ŽST Trenčín, ktoré bolo tv"
+        },
+        {
+          "surface": "ŽST Trenčín",
+          "char_start": 9404,
+          "char_end": 9415,
+          "heading": "2. Popis incidentu",
+          "page": 4,
+          "evidence": "obidva obvody ŽST Trenčín vykonával výpravca z riadiaceho pracoviska systému ILTIS umiestneného v dopravnej kancelárii ŽST Trenčín, ktoré bolo tvorené zadávacím počítačom 2 monitormi, klávesnicou a myšou. Na monitoroch bol zobrazený prehľadový obraz"
+        },
+        {
+          "surface": "Trenčín",
+          "char_start": 9408,
+          "char_end": 9415,
+          "heading": "2. Popis incidentu",
+          "page": 4,
+          "evidence": "dva obvody ŽST Trenčín vykonával výpravca z riadiaceho pracoviska systému ILTIS umiestneného v dopravnej kancelárii ŽST Trenčín, ktoré bolo tvorené zadávacím počítačom 2 monitormi, klávesnicou a myšou. Na monitoroch bol zobrazený prehľadový obraz"
+        },
+        {
+          "surface": "ŽST Trenčín",
+          "char_start": 9552,
+          "char_end": 9563,
+          "heading": "2. Popis incidentu",
+          "page": 4,
+          "evidence": "ené zadávacím počítačom 2 monitormi, klávesnicou a myšou. Na monitoroch bol zobrazený prehľadový obraz obidvoch obvodov ŽST Trenčín, podrobný obraz ich koľajísk, údaje o dopravnej situácii, systémové a poruchové informácie, dátum a čas. Prehľadový a p"
+        },
+        {
+          "surface": "Trenčín",
+          "char_start": 9556,
+          "char_end": 9563,
+          "heading": "2. Popis incidentu",
+          "page": 4,
+          "evidence": "zadávacím počítačom 2 monitormi, klávesnicou a myšou. Na monitoroch bol zobrazený prehľadový obraz obidvoch obvodov ŽST Trenčín, podrobný obraz ich koľajísk, údaje o dopravnej situácii, systémové a poruchové informácie, dátum a čas. Prehľadový a p"
+        },
+        {
+          "surface": "Zlatovce",
+          "char_start": 10096,
+          "char_end": 10104,
+          "heading": "2. Popis incidentu",
+          "page": 4,
+          "evidence": "stnanca pri jeho obsluhe ako aj skutočný stav činnosti zabezpečovacieho zariadenia. Dotknutá 101. staničná koľaj obvodu Zlatovce bola hlavnou koľajou vchodovou, odchodovou koľajou pre všetky vlaky okrem vlakov zastavujúcich pre výstup a nástup cest"
+        },
+        {
+          "surface": "Zlatovce",
+          "char_start": 10682,
+          "char_end": 10690,
+          "heading": "2. Popis incidentu",
+          "page": 4,
+          "evidence": "ovým návestidlom Sc101 a svetelným odchodovým návestidlom L101, bez vybudovaného nástupišťa. 103. staničná koľaj obvodu Zlatovce bola vchodovou, odchodovou a prechodovou koľajou pre všetky vlaky, tvaru 60E2, na betónových podvaloch BP-3, rozdelenie"
+        },
+        {
+          "surface": "ŽST Trenčín",
+          "char_start": 11247,
+          "char_end": 11258,
+          "heading": "2. Popis incidentu",
+          "page": 5,
+          "evidence": "Sc101 bolo päťsvetelné typu AŽD 71 a nachádzalo sa v nžkm 121,753, obsluhované bolo výpravcom z dopravnej kancelárie v ŽST Trenčín. 1c. koľaj bola koľaj spojovacia, prechodová koľaj pre všetky vlaky, dĺžka koľaje bola 493 m a bola ohraničená sveteln"
+        },
+        {
+          "surface": "Trenčín",
+          "char_start": 11251,
+          "char_end": 11258,
+          "heading": "2. Popis incidentu",
+          "page": 5,
+          "evidence": "01 bolo päťsvetelné typu AŽD 71 a nachádzalo sa v nžkm 121,753, obsluhované bolo výpravcom z dopravnej kancelárie v ŽST Trenčín. 1c. koľaj bola koľaj spojovacia, prechodová koľaj pre všetky vlaky, dĺžka koľaje bola 493 m a bola ohraničená sveteln"
+        },
+        {
+          "surface": "ŽST Trenčín",
+          "char_start": 12542,
+          "char_end": 12553,
+          "heading": "2. Popis incidentu",
+          "page": 5,
+          "evidence": "č. 104 a to obidvoch jazykov (jazyk ľavý priamy a jazyk pravý ohnutý - došlo k horizontálnej a vertikálnej deformácii). ŽST Trenčín, obvod Zlatovce, v mieste vzniku incidentu bol elektrifikovaný striedavou trakčnou napäťovou sústavou 25 kV a nebola ná"
+        },
+        {
+          "surface": "Trenčín",
+          "char_start": 12546,
+          "char_end": 12553,
+          "heading": "2. Popis incidentu",
+          "page": 5,
+          "evidence": "04 a to obidvoch jazykov (jazyk ľavý priamy a jazyk pravý ohnutý - došlo k horizontálnej a vertikálnej deformácii). ŽST Trenčín, obvod Zlatovce, v mieste vzniku incidentu bol elektrifikovaný striedavou trakčnou napäťovou sústavou 25 kV a nebola ná"
+        },
+        {
+          "surface": "obvod Zlatovce",
+          "char_start": 12555,
+          "char_end": 12569,
+          "heading": "2. Popis incidentu",
+          "page": 5,
+          "evidence": "bidvoch jazykov (jazyk ľavý priamy a jazyk pravý ohnutý - došlo k horizontálnej a vertikálnej deformácii). ŽST Trenčín, obvod Zlatovce, v mieste vzniku incidentu bol elektrifikovaný striedavou trakčnou napäťovou sústavou 25 kV a nebola následkom incident"
+        },
+        {
+          "surface": "Zlatovce",
+          "char_start": 12561,
+          "char_end": 12569,
+          "heading": "2. Popis incidentu",
+          "page": 5,
+          "evidence": "h jazykov (jazyk ľavý priamy a jazyk pravý ohnutý - došlo k horizontálnej a vertikálnej deformácii). ŽST Trenčín, obvod Zlatovce, v mieste vzniku incidentu bol elektrifikovaný striedavou trakčnou napäťovou sústavou 25 kV a nebola následkom incident"
+        },
+        {
+          "surface": "ŽST Trenčín",
+          "char_start": 12907,
+          "char_end": 12918,
+          "heading": "f) Spustenie núdzového plánu železnice s nadväzným reťazcom udalostí",
+          "page": 5,
+          "evidence": "núdzového plánu železnice pre prípad vzniku incidentu podľa predpisu ŽSR Z 17, bolo vykonané z ohlasovacieho pracoviska ŽST Trenčín. Rušňovodič vlaku Os 3320 ZSSK okamžite po zastavení na 1c. spojovacej koľaji oznámil výpravcovi ŽST Trenčín M.G"
+        },
+        {
+          "surface": "Trenčín",
+          "char_start": 12911,
+          "char_end": 12918,
+          "heading": "f) Spustenie núdzového plánu železnice s nadväzným reťazcom udalostí",
+          "page": 5,
+          "evidence": "ového plánu železnice pre prípad vzniku incidentu podľa predpisu ŽSR Z 17, bolo vykonané z ohlasovacieho pracoviska ŽST Trenčín. Rušňovodič vlaku Os 3320 ZSSK okamžite po zastavení na 1c. spojovacej koľaji oznámil výpravcovi ŽST Trenčín M.G"
+        },
+        {
+          "surface": "ŽST Trenčín",
+          "char_start": 13021,
+          "char_end": 13033,
+          "heading": "f) Spustenie núdzového plánu železnice s nadväzným reťazcom udalostí",
+          "page": 5,
+          "evidence": "viska ŽST Trenčín. Rušňovodič vlaku Os 3320 ZSSK okamžite po zastavení na 1c. spojovacej koľaji oznámil výpravcovi ŽST Trenčín M.G prostredníctvom rádiostanice vznik incidentu, ten hneď vyrozumel o 15:48 h kontrolného dispečera ORD Žilina a ten"
+        },
+        {
+          "surface": "Trenčín",
+          "char_start": 13026,
+          "char_end": 13033,
+          "heading": "f) Spustenie núdzového plánu železnice s nadväzným reťazcom udalostí",
+          "page": 5,
+          "evidence": "ŽST Trenčín. Rušňovodič vlaku Os 3320 ZSSK okamžite po zastavení na 1c. spojovacej koľaji oznámil výpravcovi ŽST Trenčín M.G prostredníctvom rádiostanice vznik incidentu, ten hneď vyrozumel o 15:48 h kontrolného dispečera ORD Žilina a ten"
+        },
+        {
+          "surface": "ŽST Trenčín",
+          "char_start": 13280,
+          "char_end": 13291,
+          "heading": "f) Spustenie núdzového plánu železnice s nadväzným reťazcom udalostí",
+          "page": 5,
+          "evidence": "SBI Žilina Ing. R.Z., ktorý poveril vykonávaním prvotných úkonov zisťovania príčin vzniku incidentu vedúceho technológa ŽST Trenčín Ing. P.L., ktorý sa na miesto vzniku incidentu dostavil o 16:10 h, Súhlas na začatie odpratávacích a ob"
+        },
+        {
+          "surface": "Trenčín",
+          "char_start": 13284,
+          "char_end": 13291,
+          "heading": "f) Spustenie núdzového plánu železnice s nadväzným reťazcom udalostí",
+          "page": 5,
+          "evidence": "Žilina Ing. R.Z., ktorý poveril vykonávaním prvotných úkonov zisťovania príčin vzniku incidentu vedúceho technológa ŽST Trenčín Ing. P.L., ktorý sa na miesto vzniku incidentu dostavil o 16:10 h, Súhlas na začatie odpratávacích a ob"
+        },
+        {
+          "surface": "Trenčín",
+          "char_start": 13836,
+          "char_end": 13843,
+          "heading": "3. Mŕtvi, zranení a materiálne škody v členení podľa článkov 35 až 39 predpisu ŽSR Z 17",
+          "page": 5,
+          "evidence": "K poškodeniu ŽKV dopravcov resp. iných zariadení nedošlo. Incidentom došlo k úplnému prerušeniu prevádzky medzi obvodmi Trenčín a Zlatovce (1c. spojovacia koľaj) od 15:44 h do 18:20 h dňa 08.03.2017. Po incidente došlo k uzamknutiu poškodenej výhy"
+        },
+        {
+          "surface": "Zlatovce",
+          "char_start": 13846,
+          "char_end": 13854,
+          "heading": "3. Mŕtvi, zranení a materiálne škody v členení podľa článkov 35 až 39 predpisu ŽSR Z 17",
+          "page": 5,
+          "evidence": "iu ŽKV dopravcov resp. iných zariadení nedošlo. Incidentom došlo k úplnému prerušeniu prevádzky medzi obvodmi Trenčín a Zlatovce (1c. spojovacia koľaj) od 15:44 h do 18:20 h dňa 08.03.2017. Po incidente došlo k uzamknutiu poškodenej výhybky č. 104"
+        },
+        {
+          "surface": "obvode Zlatovce",
+          "char_start": 13976,
+          "char_end": 13991,
+          "heading": "3. Mŕtvi, zranení a materiálne škody v členení podľa článkov 35 až 39 predpisu ŽSR Z 17",
+          "page": 5,
+          "evidence": "1c. spojovacia koľaj) od 15:44 h do 18:20 h dňa 08.03.2017. Po incidente došlo k uzamknutiu poškodenej výhybky č. 104 v obvode Zlatovce uzamykateľnými výmenovými prenosnými zámkami v počte 3 ks, pričom po obnovení prevádzky od 18:20 h sa jazdilo cez uvede"
+        },
+        {
+          "surface": "Zlatovce",
+          "char_start": 13983,
+          "char_end": 13991,
+          "heading": "3. Mŕtvi, zranení a materiálne škody v členení podľa článkov 35 až 39 predpisu ŽSR Z 17",
+          "page": 5,
+          "evidence": "jovacia koľaj) od 15:44 h do 18:20 h dňa 08.03.2017. Po incidente došlo k uzamknutiu poškodenej výhybky č. 104 v obvode Zlatovce uzamykateľnými výmenovými prenosnými zámkami v počte 3 ks, pričom po obnovení prevádzky od 18:20 h sa jazdilo cez uvede"
+        },
+        {
+          "surface": "Trenčín",
+          "char_start": 14485,
+          "char_end": 14492,
+          "heading": "3. Mŕtvi, zranení a materiálne škody v členení podľa článkov 35 až 39 predpisu ŽSR Z 17",
+          "page": 5,
+          "evidence": "lu o 718 min a jedného vlaku nákladnej dopravy dopravcu ZSSKC o 134 min. Došlo k odrieknutiu vlaku Os 3345 ZSSK v úseku Trenčín - Žilina a vlaku Os 3320 ZSSK v úseku Trenčín - Leopoldov. V dôsledku úplného prerušenia prevádzky bola zavedená doprav"
+        },
+        {
+          "surface": "Trenčín",
+          "char_start": 14531,
+          "char_end": 14538,
+          "heading": "3. Mŕtvi, zranení a materiálne škody v členení podľa článkov 35 až 39 predpisu ŽSR Z 17",
+          "page": 5,
+          "evidence": "dopravcu ZSSKC o 134 min. Došlo k odrieknutiu vlaku Os 3345 ZSSK v úseku Trenčín - Žilina a vlaku Os 3320 ZSSK v úseku Trenčín - Leopoldov. V dôsledku úplného prerušenia prevádzky bola zavedená dopravcom ZSSK NAD LETTRANS, s. r. o. a SAD Trenčín,"
+        },
+        {
+          "surface": "Trenčín",
+          "char_start": 14650,
+          "char_end": 14657,
+          "heading": "3. Mŕtvi, zranení a materiálne škody v členení podľa článkov 35 až 39 predpisu ŽSR Z 17",
+          "page": 5,
+          "evidence": "Trenčín - Leopoldov. V dôsledku úplného prerušenia prevádzky bola zavedená dopravcom ZSSK NAD LETTRANS, s. r. o. a SAD Trenčín, a. s., pri vlaku Os 3322 ZSSK v úseku Trenčín - Nové Mesto nad Váhom a pri vlaku Os 3327 ZSSK v úseku Trenčín - Trenči"
+        },
+        {
+          "surface": "Trenčín",
+          "char_start": 14697,
+          "char_end": 14704,
+          "heading": "3. Mŕtvi, zranení a materiálne škody v členení podľa článkov 35 až 39 predpisu ŽSR Z 17",
+          "page": 5,
+          "evidence": "enia prevádzky bola zavedená dopravcom ZSSK NAD LETTRANS, s. r. o. a SAD Trenčín, a. s., pri vlaku Os 3322 ZSSK v úseku Trenčín - Nové Mesto nad Váhom a pri vlaku Os 3327 ZSSK v úseku Trenčín - Trenčianske Bohuslavice. Dopravca ZSSKC v zmysle člán"
+        },
+        {
+          "surface": "Trenčín",
+          "char_start": 14761,
+          "char_end": 14768,
+          "heading": "3. Mŕtvi, zranení a materiálne škody v členení podľa článkov 35 až 39 predpisu ŽSR Z 17",
+          "page": 5,
+          "evidence": "o. a SAD Trenčín, a. s., pri vlaku Os 3322 ZSSK v úseku Trenčín - Nové Mesto nad Váhom a pri vlaku Os 3327 ZSSK v úseku Trenčín - Trenčianske Bohuslavice. Dopravca ZSSKC v zmysle článku 37 až 41 predpisu ŽSR Z 17 škodu nevyčíslil. Dopravca ZSSK v"
+        },
+        {
+          "surface": "Zlatoviec",
+          "char_start": 15312,
+          "char_end": 15321,
+          "heading": "a) Železniční zamestnanci, vrátane dodávateľov",
+          "page": 6,
+          "evidence": "7910 ZSSKC , v zápise so zamestnancom uviedol, že s vlakom Rv 2. nsl. 47910 ZSSKC s HKV 91 56 6 363 091 - 0 vchádzal do Zlatoviec, pričom mu bola na predzvesti vchodového návestidla návestená návesť Očakávaj rýchlosť 40 km.h -1; ; vchodové návestidl"
+        },
+        {
+          "surface": "ŽST Trenčín",
+          "char_start": 15909,
+          "char_end": 15920,
+          "heading": "a) Železniční zamestnanci, vrátane dodávateľov",
+          "page": 6,
+          "evidence": "ovici mosta, zapol červené pozičné svetlo čo vykonal aj rušňovodič na vlaku oproti. Danú udalosť nahlásil výpravcovi do ŽST Trenčín cez RST a neskôr mobilným telefónom. Počas vyšetrovania predmetného incidentu bolo preukázané, že povoľujúci jazdný"
+        },
+        {
+          "surface": "Trenčín",
+          "char_start": 15913,
+          "char_end": 15920,
+          "heading": "a) Železniční zamestnanci, vrátane dodávateľov",
+          "page": 6,
+          "evidence": "i mosta, zapol červené pozičné svetlo čo vykonal aj rušňovodič na vlaku oproti. Danú udalosť nahlásil výpravcovi do ŽST Trenčín cez RST a neskôr mobilným telefónom. Počas vyšetrovania predmetného incidentu bolo preukázané, že povoľujúci jazdný"
+        },
+        {
+          "surface": "ŽST Trenčín",
+          "char_start": 16781,
+          "char_end": 16792,
+          "heading": "a) Železniční zamestnanci, vrátane dodávateľov",
+          "page": 6,
+          "evidence": "ou na svetelnom cestovom návestidle Sc101. M.B rušňovodič vlaku Os 3320 ZSSK , v zápise uviedol, že po odchode vlaku zo ŽST Trenčín pokračoval v smere do obvodu Zlatovce, pričom pred vjazdom na most spozoroval na koľaji iný (protiidúci) vlak, ihneď za"
+        },
+        {
+          "surface": "Trenčín",
+          "char_start": 16785,
+          "char_end": 16792,
+          "heading": "a) Železniční zamestnanci, vrátane dodávateľov",
+          "page": 6,
+          "evidence": "a svetelnom cestovom návestidle Sc101. M.B rušňovodič vlaku Os 3320 ZSSK , v zápise uviedol, že po odchode vlaku zo ŽST Trenčín pokračoval v smere do obvodu Zlatovce, pričom pred vjazdom na most spozoroval na koľaji iný (protiidúci) vlak, ihneď za"
+        },
+        {
+          "surface": "Zlatovce",
+          "char_start": 16822,
+          "char_end": 16830,
+          "heading": "a) Železniční zamestnanci, vrátane dodávateľov",
+          "page": 6,
+          "evidence": ". M.B rušňovodič vlaku Os 3320 ZSSK , v zápise uviedol, že po odchode vlaku zo ŽST Trenčín pokračoval v smere do obvodu Zlatovce, pričom pred vjazdom na most spozoroval na koľaji iný (protiidúci) vlak, ihneď zaviedol rýchločinné brzdenie a pre maxi"
+        },
+        {
+          "surface": "ŽST Trenčín",
+          "char_start": 17047,
+          "char_end": 17058,
+          "heading": "a) Železniční zamestnanci, vrátane dodávateľov",
+          "page": 6,
+          "evidence": "nné brzdenie a pre maximálne využitie brzdiaceho účinku zároveň použil aj pieskovanie a po zastavení oznámil výpravcovi ŽST Trenčín, že na 1c. koľaji sa nachádza iný vlak a že sa jedná o nehodu. M.G. výpravca ŽST Trenčín , v zápise uviedol, že v čase"
+        },
+        {
+          "surface": "Trenčín",
+          "char_start": 17051,
+          "char_end": 17058,
+          "heading": "a) Železniční zamestnanci, vrátane dodávateľov",
+          "page": 6,
+          "evidence": "brzdenie a pre maximálne využitie brzdiaceho účinku zároveň použil aj pieskovanie a po zastavení oznámil výpravcovi ŽST Trenčín, že na 1c. koľaji sa nachádza iný vlak a že sa jedná o nehodu. M.G. výpravca ŽST Trenčín , v zápise uviedol, že v čase"
+        },
+        {
+          "surface": "ŽST Trenčín",
+          "char_start": 17136,
+          "char_end": 17147,
+          "heading": "a) Železniční zamestnanci, vrátane dodávateľov",
+          "page": 6,
+          "evidence": "o zastavení oznámil výpravcovi ŽST Trenčín, že na 1c. koľaji sa nachádza iný vlak a že sa jedná o nehodu. M.G. výpravca ŽST Trenčín , v zápise uviedol, že v čase vzniku incidentu vykonával funkciu dispozičného výpravcu. Medzi obvodmi Trenčín a Zlatovc"
+        },
+        {
+          "surface": "Trenčín",
+          "char_start": 17140,
+          "char_end": 17147,
+          "heading": "a) Železniční zamestnanci, vrátane dodávateľov",
+          "page": 6,
+          "evidence": "stavení oznámil výpravcovi ŽST Trenčín, že na 1c. koľaji sa nachádza iný vlak a že sa jedná o nehodu. M.G. výpravca ŽST Trenčín , v zápise uviedol, že v čase vzniku incidentu vykonával funkciu dispozičného výpravcu. Medzi obvodmi Trenčín a Zlatovc"
+        },
+        {
+          "surface": "Trenčín",
+          "char_start": 17250,
+          "char_end": 17257,
+          "heading": "a) Železniční zamestnanci, vrátane dodávateľov",
+          "page": 6,
+          "evidence": "ravca ŽST Trenčín , v zápise uviedol, že v čase vzniku incidentu vykonával funkciu dispozičného výpravcu. Medzi obvodmi Trenčín a Zlatovce bola jazda vlakov zabezpečovaná iba po 1c. spojovacej koľaji. Nakoľko v obvode Zlatovce bolo možné využívať"
+        },
+        {
+          "surface": "Zlatovce",
+          "char_start": 17260,
+          "char_end": 17268,
+          "heading": "a) Železniční zamestnanci, vrátane dodávateľov",
+          "page": 6,
+          "evidence": "Trenčín , v zápise uviedol, že v čase vzniku incidentu vykonával funkciu dispozičného výpravcu. Medzi obvodmi Trenčín a Zlatovce bola jazda vlakov zabezpečovaná iba po 1c. spojovacej koľaji. Nakoľko v obvode Zlatovce bolo možné využívať pre vlaky s"
+        },
+        {
+          "surface": "obvode Zlatovce",
+          "char_start": 17341,
+          "char_end": 17356,
+          "heading": "a) Železniční zamestnanci, vrátane dodávateľov",
+          "page": 6,
+          "evidence": "ného výpravcu. Medzi obvodmi Trenčín a Zlatovce bola jazda vlakov zabezpečovaná iba po 1c. spojovacej koľaji. Nakoľko v obvode Zlatovce bolo možné využívať pre vlaky s prepravou cestujúcich iba 103. koľaj, plánoval vchod vlaku Os 3320 ZSSK na túto koľaj a"
+        },
+        {
+          "surface": "Zlatovce",
+          "char_start": 17348,
+          "char_end": 17356,
+          "heading": "a) Železniční zamestnanci, vrátane dodávateľov",
+          "page": 6,
+          "evidence": "pravcu. Medzi obvodmi Trenčín a Zlatovce bola jazda vlakov zabezpečovaná iba po 1c. spojovacej koľaji. Nakoľko v obvode Zlatovce bolo možné využívať pre vlaky s prepravou cestujúcich iba 103. koľaj, plánoval vchod vlaku Os 3320 ZSSK na túto koľaj a"
+        },
+        {
+          "surface": "Trenčín",
+          "char_start": 17715,
+          "char_end": 17722,
+          "heading": "a) Železniční zamestnanci, vrátane dodávateľov",
+          "page": 6,
+          "evidence": "plánoval postaviť vlakovú cestu pre Rv 2. nsl. 47910 ZSSKC zo 101. staničnej koľaje po 1c. spojovacej koľaji do obvodu Trenčín, nato po odchode vlaku Os 3320 ZSSK zo ŽST Trenčín na 1c. koľaj sa mu ozval rušňovodič tohto vlaku a pýtal sa ho, že čo"
+        },
+        {
+          "surface": "ŽST Trenčín",
+          "char_start": 17762,
+          "char_end": 17773,
+          "heading": "a) Železniční zamestnanci, vrátane dodávateľov",
+          "page": 6,
+          "evidence": "47910 ZSSKC zo 101. staničnej koľaje po 1c. spojovacej koľaji do obvodu Trenčín, nato po odchode vlaku Os 3320 ZSSK zo ŽST Trenčín na 1c. koľaj sa mu ozval rušňovodič tohto vlaku a pýtal sa ho, že čo ide pred ním. Odpovedal mu, že nič. V tom sa pozre"
+        },
+        {
+          "surface": "Trenčín",
+          "char_start": 17766,
+          "char_end": 17773,
+          "heading": "a) Železniční zamestnanci, vrátane dodávateľov",
+          "page": 6,
+          "evidence": "10 ZSSKC zo 101. staničnej koľaje po 1c. spojovacej koľaji do obvodu Trenčín, nato po odchode vlaku Os 3320 ZSSK zo ŽST Trenčín na 1c. koľaj sa mu ozval rušňovodič tohto vlaku a pýtal sa ho, že čo ide pred ním. Odpovedal mu, že nič. V tom sa pozre"
+        },
+        {
+          "surface": "Zlatovce",
+          "char_start": 17913,
+          "char_end": 17921,
+          "heading": "a) Železniční zamestnanci, vrátane dodávateľov",
+          "page": 6,
+          "evidence": "ozval rušňovodič tohto vlaku a pýtal sa ho, že čo ide pred ním. Odpovedal mu, že nič. V tom sa pozrel na monitor odvodu Zlatovce a zistil, že 101. staničná koľaj v obvode Zlatovce nie je obsadená vlakom Rv 2. nsl. 47910 ZSSKC ako mala byť, ale syst"
+        },
+        {
+          "surface": "obvode Zlatovce",
+          "char_start": 17957,
+          "char_end": 17972,
+          "heading": "a) Železniční zamestnanci, vrátane dodávateľov",
+          "page": 6,
+          "evidence": "že čo ide pred ním. Odpovedal mu, že nič. V tom sa pozrel na monitor odvodu Zlatovce a zistil, že 101. staničná koľaj v obvode Zlatovce nie je obsadená vlakom Rv 2. nsl. 47910 ZSSKC ako mala byť, ale systém ju vykazuje ako voľnú. Súčasne začala vizuálna a"
+        },
+        {
+          "surface": "Zlatovce",
+          "char_start": 17964,
+          "char_end": 17972,
+          "heading": "a) Železniční zamestnanci, vrátane dodávateľov",
+          "page": 6,
+          "evidence": "de pred ním. Odpovedal mu, že nič. V tom sa pozrel na monitor odvodu Zlatovce a zistil, že 101. staničná koľaj v obvode Zlatovce nie je obsadená vlakom Rv 2. nsl. 47910 ZSSKC ako mala byť, ale systém ju vykazuje ako voľnú. Súčasne začala vizuálna a"
+        },
+        {
+          "surface": "ŽST Trenčín",
+          "char_start": 19317,
+          "char_end": 19328,
+          "heading": "d) Rozhrania medzi rôznymi užívateľmi infraštruktúry",
+          "page": 7,
+          "evidence": "k Rv 2. nsl. 47910 ZSSKC bola postavená vlaková cesta z 1. traťovej koľaje od Výhybne Nivy na 101. staničnú koľaj v ŽST Trenčín, obvod Zlatovce len po svetelné cestové návestidlo Sc101. Vlaku Os 3320 ZSSK bola postavená vlaková cesta od svetelného"
+        },
+        {
+          "surface": "Trenčín",
+          "char_start": 19321,
+          "char_end": 19328,
+          "heading": "d) Rozhrania medzi rôznymi užívateľmi infraštruktúry",
+          "page": 7,
+          "evidence": "v 2. nsl. 47910 ZSSKC bola postavená vlaková cesta z 1. traťovej koľaje od Výhybne Nivy na 101. staničnú koľaj v ŽST Trenčín, obvod Zlatovce len po svetelné cestové návestidlo Sc101. Vlaku Os 3320 ZSSK bola postavená vlaková cesta od svetelného"
+        },
+        {
+          "surface": "obvod Zlatovce",
+          "char_start": 19330,
+          "char_end": 19344,
+          "heading": "d) Rozhrania medzi rôznymi užívateľmi infraštruktúry",
+          "page": 7,
+          "evidence": "l. 47910 ZSSKC bola postavená vlaková cesta z 1. traťovej koľaje od Výhybne Nivy na 101. staničnú koľaj v ŽST Trenčín, obvod Zlatovce len po svetelné cestové návestidlo Sc101. Vlaku Os 3320 ZSSK bola postavená vlaková cesta od svetelného cestového náves"
+        },
+        {
+          "surface": "Zlatovce",
+          "char_start": 19336,
+          "char_end": 19344,
+          "heading": "d) Rozhrania medzi rôznymi užívateľmi infraštruktúry",
+          "page": 7,
+          "evidence": "910 ZSSKC bola postavená vlaková cesta z 1. traťovej koľaje od Výhybne Nivy na 101. staničnú koľaj v ŽST Trenčín, obvod Zlatovce len po svetelné cestové návestidlo Sc101. Vlaku Os 3320 ZSSK bola postavená vlaková cesta od svetelného cestového náves"
+        },
+        {
+          "surface": "ŽST Trenčín",
+          "char_start": 19489,
+          "char_end": 19500,
+          "heading": "d) Rozhrania medzi rôznymi užívateľmi infraštruktúry",
+          "page": 7,
+          "evidence": "návestidlo Sc101. Vlaku Os 3320 ZSSK bola postavená vlaková cesta od svetelného cestového návestidla Lc1c na 103. koľaj ŽST Trenčín, obvod Zlatovce. ## Predpis ZSSKC V 2: -  čl. 22, kde je okrem iného uvedené, že rušňovodič je povinný písm. a) na HK"
+        },
+        {
+          "surface": "Trenčín",
+          "char_start": 19493,
+          "char_end": 19500,
+          "heading": "d) Rozhrania medzi rôznymi užívateľmi infraštruktúry",
+          "page": 7,
+          "evidence": "stidlo Sc101. Vlaku Os 3320 ZSSK bola postavená vlaková cesta od svetelného cestového návestidla Lc1c na 103. koľaj ŽST Trenčín, obvod Zlatovce. ## Predpis ZSSKC V 2: -  čl. 22, kde je okrem iného uvedené, že rušňovodič je povinný písm. a) na HK"
+        },
+        {
+          "surface": "obvod Zlatovce",
+          "char_start": 19502,
+          "char_end": 19516,
+          "heading": "d) Rozhrania medzi rôznymi užívateľmi infraštruktúry",
+          "page": 7,
+          "evidence": "101. Vlaku Os 3320 ZSSK bola postavená vlaková cesta od svetelného cestového návestidla Lc1c na 103. koľaj ŽST Trenčín, obvod Zlatovce. ## Predpis ZSSKC V 2: -  čl. 22, kde je okrem iného uvedené, že rušňovodič je povinný písm. a) na HKV za jazdy vlaku"
+        },
+        {
+          "surface": "Zlatovce",
+          "char_start": 19508,
+          "char_end": 19516,
+          "heading": "d) Rozhrania medzi rôznymi užívateľmi infraštruktúry",
+          "page": 7,
+          "evidence": "laku Os 3320 ZSSK bola postavená vlaková cesta od svetelného cestového návestidla Lc1c na 103. koľaj ŽST Trenčín, obvod Zlatovce. ## Predpis ZSSKC V 2: -  čl. 22, kde je okrem iného uvedené, že rušňovodič je povinný písm. a) na HKV za jazdy vlaku"
+        },
+        {
+          "surface": "ŽST Trenčín",
+          "char_start": 20462,
+          "char_end": 20473,
+          "heading": "4. Funkcie vozidiel a technických zariadení",
+          "page": 7,
+          "evidence": "súlade s predpisom ŽSR Z 1, kde došlo k porušeniu čl. 44 a čl. 58 rušňovodičom daného vlaku. Bolo zistené, že výpravca ŽST Trenčín M. G. riadnou obsluhou zabezpečovacieho zariadenia: -  o 15:39:47 h postavil vlakovú cestu pre vlak Os 3320 ZSSK od ce"
+        },
+        {
+          "surface": "Trenčín",
+          "char_start": 20466,
+          "char_end": 20473,
+          "heading": "4. Funkcie vozidiel a technických zariadení",
+          "page": 7,
+          "evidence": "ade s predpisom ŽSR Z 1, kde došlo k porušeniu čl. 44 a čl. 58 rušňovodičom daného vlaku. Bolo zistené, že výpravca ŽST Trenčín M. G. riadnou obsluhou zabezpečovacieho zariadenia: -  o 15:39:47 h postavil vlakovú cestu pre vlak Os 3320 ZSSK od ce"
+        },
+        {
+          "surface": "ŽST Trenčín",
+          "char_start": 20616,
+          "char_end": 20627,
+          "heading": "4. Funkcie vozidiel a technických zariadení",
+          "page": 7,
+          "evidence": "zabezpečovacieho zariadenia: -  o 15:39:47 h postavil vlakovú cestu pre vlak Os 3320 ZSSK od cestového návestidla Lc6 ŽST Trenčín, obvod Trenčín na 1c. spojovaciu koľaj. Na návestidle Lc6 sa rozsvietil povoľujúci znak; -  o 15:39:54 h postavil vlak"
+        },
+        {
+          "surface": "Trenčín",
+          "char_start": 20620,
+          "char_end": 20627,
+          "heading": "4. Funkcie vozidiel a technických zariadení",
+          "page": 7,
+          "evidence": "ezpečovacieho zariadenia: -  o 15:39:47 h postavil vlakovú cestu pre vlak Os 3320 ZSSK od cestového návestidla Lc6 ŽST Trenčín, obvod Trenčín na 1c. spojovaciu koľaj. Na návestidle Lc6 sa rozsvietil povoľujúci znak; -  o 15:39:54 h postavil vlak"
+        },
+        {
+          "surface": "obvod Trenčín",
+          "char_start": 20629,
+          "char_end": 20642,
+          "heading": "4. Funkcie vozidiel a technických zariadení",
+          "page": 7,
+          "evidence": "ieho zariadenia: -  o 15:39:47 h postavil vlakovú cestu pre vlak Os 3320 ZSSK od cestového návestidla Lc6 ŽST Trenčín, obvod Trenčín na 1c. spojovaciu koľaj. Na návestidle Lc6 sa rozsvietil povoľujúci znak; -  o 15:39:54 h postavil vlakovú cestu pre v"
+        },
+        {
+          "surface": "Trenčín",
+          "char_start": 20635,
+          "char_end": 20642,
+          "heading": "4. Funkcie vozidiel a technických zariadení",
+          "page": 7,
+          "evidence": "ariadenia: -  o 15:39:47 h postavil vlakovú cestu pre vlak Os 3320 ZSSK od cestového návestidla Lc6 ŽST Trenčín, obvod Trenčín na 1c. spojovaciu koľaj. Na návestidle Lc6 sa rozsvietil povoľujúci znak; -  o 15:39:54 h postavil vlakovú cestu pre v"
+        },
+        {
+          "surface": "ŽST Trenčín",
+          "char_start": 20808,
+          "char_end": 20819,
+          "heading": "4. Funkcie vozidiel a technických zariadení",
+          "page": 7,
+          "evidence": "rozsvietil povoľujúci znak; -  o 15:39:54 h postavil vlakovú cestu pre vlak Os 3320 ZSSK od cestového návestidla Lc1c ŽST Trenčín, obvod Trenčín, do obvodu Zlatovce, na 103. koľaj. Na návestidle Lc1c sa rozsvietil povoľujúci znak; -  o 15:40:33 h"
+        },
+        {
+          "surface": "Trenčín",
+          "char_start": 20812,
+          "char_end": 20819,
+          "heading": "4. Funkcie vozidiel a technických zariadení",
+          "page": 7,
+          "evidence": "svietil povoľujúci znak; -  o 15:39:54 h postavil vlakovú cestu pre vlak Os 3320 ZSSK od cestového návestidla Lc1c ŽST Trenčín, obvod Trenčín, do obvodu Zlatovce, na 103. koľaj. Na návestidle Lc1c sa rozsvietil povoľujúci znak; -  o 15:40:33 h"
+        },
+        {
+          "surface": "obvod Trenčín",
+          "char_start": 20821,
+          "char_end": 20834,
+          "heading": "4. Funkcie vozidiel a technických zariadení",
+          "page": 7,
+          "evidence": "ovoľujúci znak; -  o 15:39:54 h postavil vlakovú cestu pre vlak Os 3320 ZSSK od cestového návestidla Lc1c ŽST Trenčín, obvod Trenčín, do obvodu Zlatovce, na 103. koľaj. Na návestidle Lc1c sa rozsvietil povoľujúci znak; -  o 15:40:33 h postavil vla"
+        },
+        {
+          "surface": "Trenčín",
+          "char_start": 20827,
+          "char_end": 20834,
+          "heading": "4. Funkcie vozidiel a technických zariadení",
+          "page": 7,
+          "evidence": "úci znak; -  o 15:39:54 h postavil vlakovú cestu pre vlak Os 3320 ZSSK od cestového návestidla Lc1c ŽST Trenčín, obvod Trenčín, do obvodu Zlatovce, na 103. koľaj. Na návestidle Lc1c sa rozsvietil povoľujúci znak; -  o 15:40:33 h postavil vla"
+        },
+        {
+          "surface": "Zlatovce",
+          "char_start": 20846,
+          "char_end": 20854,
+          "heading": "4. Funkcie vozidiel a technických zariadení",
+          "page": 7,
+          "evidence": "39:54 h postavil vlakovú cestu pre vlak Os 3320 ZSSK od cestového návestidla Lc1c ŽST Trenčín, obvod Trenčín, do obvodu Zlatovce, na 103. koľaj. Na návestidle Lc1c sa rozsvietil povoľujúci znak; -  o 15:40:33 h postavil vlakovú cestu pre vl"
+        },
+        {
+          "surface": "ŽST Trenčín",
+          "char_start": 21088,
+          "char_end": 21099,
+          "heading": "4. Funkcie vozidiel a technických zariadení",
+          "page": 7,
+          "evidence": "re vlak Rv 2. nsl. 47910 ZSSKC z 1. traťovej koľaje od Výhybne Nivy na 101. staničnú koľaj v ŽST Trenčín, obvod Zlatovce. Pri stavaní vlakovej cesty sa mu zobrazil upozorňujúci text na uzavretie PZZ v km 121,165. Na vchodovo"
+        },
+        {
+          "surface": "Trenčín",
+          "char_start": 21092,
+          "char_end": 21099,
+          "heading": "4. Funkcie vozidiel a technických zariadení",
+          "page": 7,
+          "evidence": "vlak Rv 2. nsl. 47910 ZSSKC z 1. traťovej koľaje od Výhybne Nivy na 101. staničnú koľaj v ŽST Trenčín, obvod Zlatovce. Pri stavaní vlakovej cesty sa mu zobrazil upozorňujúci text na uzavretie PZZ v km 121,165. Na vchodovo"
+        },
+        {
+          "surface": "obvod Zlatovce",
+          "char_start": 21101,
+          "char_end": 21115,
+          "heading": "4. Funkcie vozidiel a technických zariadení",
+          "page": 7,
+          "evidence": "2. nsl. 47910 ZSSKC z 1. traťovej koľaje od Výhybne Nivy na 101. staničnú koľaj v ŽST Trenčín, obvod Zlatovce. Pri stavaní vlakovej cesty sa mu zobrazil upozorňujúci text na uzavretie PZZ v km 121,165. Na vchodovom návestidle 1S"
+        },
+        {
+          "surface": "Zlatovce",
+          "char_start": 21107,
+          "char_end": 21115,
+          "heading": "4. Funkcie vozidiel a technických zariadení",
+          "page": 7,
+          "evidence": "sl. 47910 ZSSKC z 1. traťovej koľaje od Výhybne Nivy na 101. staničnú koľaj v ŽST Trenčín, obvod Zlatovce. Pri stavaní vlakovej cesty sa mu zobrazil upozorňujúci text na uzavretie PZZ v km 121,165. Na vchodovom návestidle 1S"
+        },
+        {
+          "surface": "ŽST Trenčín",
+          "char_start": 21235,
+          "char_end": 21246,
+          "heading": "4. Funkcie vozidiel a technických zariadení",
+          "page": 7,
+          "evidence": ". Pri stavaní vlakovej cesty sa mu zobrazil upozorňujúci text na uzavretie PZZ v km 121,165. Na vchodovom návestidle 1S ŽST Trenčín, obvod Zlatovce sa rozsvietil povoľujúci znak; -  o 15:43:42 h obsadil vlak Rv 2. nsl. 47910 ZSSKC koľajový úsek"
+        },
+        {
+          "surface": "Trenčín",
+          "char_start": 21239,
+          "char_end": 21246,
+          "heading": "4. Funkcie vozidiel a technických zariadení",
+          "page": 7,
+          "evidence": "i stavaní vlakovej cesty sa mu zobrazil upozorňujúci text na uzavretie PZZ v km 121,165. Na vchodovom návestidle 1S ŽST Trenčín, obvod Zlatovce sa rozsvietil povoľujúci znak; -  o 15:43:42 h obsadil vlak Rv 2. nsl. 47910 ZSSKC koľajový úsek"
+        },
+        {
+          "surface": "obvod Zlatovce",
+          "char_start": 21248,
+          "char_end": 21262,
+          "heading": "4. Funkcie vozidiel a technických zariadení",
+          "page": 7,
+          "evidence": "vlakovej cesty sa mu zobrazil upozorňujúci text na uzavretie PZZ v km 121,165. Na vchodovom návestidle 1S ŽST Trenčín, obvod Zlatovce sa rozsvietil povoľujúci znak; -  o 15:43:42 h obsadil vlak Rv 2. nsl. 47910 ZSSKC koľajový úsek 101. sta"
+        },
+        {
+          "surface": "Zlatovce",
+          "char_start": 21254,
+          "char_end": 21262,
+          "heading": "4. Funkcie vozidiel a technických zariadení",
+          "page": 7,
+          "evidence": "vej cesty sa mu zobrazil upozorňujúci text na uzavretie PZZ v km 121,165. Na vchodovom návestidle 1S ŽST Trenčín, obvod Zlatovce sa rozsvietil povoľujúci znak; -  o 15:43:42 h obsadil vlak Rv 2. nsl. 47910 ZSSKC koľajový úsek 101. sta"
+        },
+        {
+          "surface": "ŽST Trenčín",
+          "char_start": 21398,
+          "char_end": 21409,
+          "heading": "4. Funkcie vozidiel a technických zariadení",
+          "page": 8,
+          "evidence": "ovoľujúci znak; -  o 15:43:42 h obsadil vlak Rv 2. nsl. 47910 ZSSKC koľajový úsek 101. staničnej koľaje v ŽST Trenčín, obvod Zlatovce. Presne v ten istý čas prešiel vlak Os 3320 ZSSK okolo návestidla Lc6 a obsadil koľajový úsek V21-24 za"
+        },
+        {
+          "surface": "Trenčín",
+          "char_start": 21402,
+          "char_end": 21409,
+          "heading": "4. Funkcie vozidiel a technických zariadení",
+          "page": 8,
+          "evidence": "ujúci znak; -  o 15:43:42 h obsadil vlak Rv 2. nsl. 47910 ZSSKC koľajový úsek 101. staničnej koľaje v ŽST Trenčín, obvod Zlatovce. Presne v ten istý čas prešiel vlak Os 3320 ZSSK okolo návestidla Lc6 a obsadil koľajový úsek V21-24 za"
+        },
+        {
+          "surface": "obvod Zlatovce",
+          "char_start": 21411,
+          "char_end": 21425,
+          "heading": "4. Funkcie vozidiel a technických zariadení",
+          "page": 8,
+          "evidence": "k; -  o 15:43:42 h obsadil vlak Rv 2. nsl. 47910 ZSSKC koľajový úsek 101. staničnej koľaje v ŽST Trenčín, obvod Zlatovce. Presne v ten istý čas prešiel vlak Os 3320 ZSSK okolo návestidla Lc6 a obsadil koľajový úsek V21-24 za návestidlom; -"
+        },
+        {
+          "surface": "Zlatovce",
+          "char_start": 21417,
+          "char_end": 21425,
+          "heading": "4. Funkcie vozidiel a technických zariadení",
+          "page": 8,
+          "evidence": "o 15:43:42 h obsadil vlak Rv 2. nsl. 47910 ZSSKC koľajový úsek 101. staničnej koľaje v ŽST Trenčín, obvod Zlatovce. Presne v ten istý čas prešiel vlak Os 3320 ZSSK okolo návestidla Lc6 a obsadil koľajový úsek V21-24 za návestidlom; -"
+        },
+        {
+          "surface": "ŽST Trenčín",
+          "char_start": 21613,
+          "char_end": 21625,
+          "heading": "4. Funkcie vozidiel a technických zariadení",
+          "page": 8,
+          "evidence": "c6 a obsadil koľajový úsek V21-24 za návestidlom; -  vlak Rv 2. nsl. 47910 ZSSKC na 101. staničnej koľaji v ŽST Trenčín, obvod Zlatovce nezastavil ale pokračoval v jazde a o 15:44:42 h prešiel okolo návestidla Sc101 návestiaceho návesť"
+        },
+        {
+          "surface": "Trenčín",
+          "char_start": 21618,
+          "char_end": 21625,
+          "heading": "4. Funkcie vozidiel a technických zariadení",
+          "page": 8,
+          "evidence": "obsadil koľajový úsek V21-24 za návestidlom; -  vlak Rv 2. nsl. 47910 ZSSKC na 101. staničnej koľaji v ŽST Trenčín, obvod Zlatovce nezastavil ale pokračoval v jazde a o 15:44:42 h prešiel okolo návestidla Sc101 návestiaceho návesť"
+        },
+        {
+          "surface": "obvod Zlatovce",
+          "char_start": 21628,
+          "char_end": 21643,
+          "heading": "4. Funkcie vozidiel a technických zariadení",
+          "page": 8,
+          "evidence": "ľajový úsek V21-24 za návestidlom; -  vlak Rv 2. nsl. 47910 ZSSKC na 101. staničnej koľaji v ŽST Trenčín, obvod Zlatovce nezastavil ale pokračoval v jazde a o 15:44:42 h prešiel okolo návestidla Sc101 návestiaceho návesť 1, Stoj , obsadi"
+        },
+        {
+          "surface": "Zlatovce",
+          "char_start": 21635,
+          "char_end": 21643,
+          "heading": "4. Funkcie vozidiel a technických zariadení",
+          "page": 8,
+          "evidence": "úsek V21-24 za návestidlom; -  vlak Rv 2. nsl. 47910 ZSSKC na 101. staničnej koľaji v ŽST Trenčín, obvod Zlatovce nezastavil ale pokračoval v jazde a o 15:44:42 h prešiel okolo návestidla Sc101 návestiaceho návesť 1, Stoj , obsadi"
+        },
+        {
+          "surface": "ŽST Trenčín",
+          "char_start": 22017,
+          "char_end": 22028,
+          "heading": "4. Funkcie vozidiel a technických zariadení",
+          "page": 8,
+          "evidence": "ďalej v jazde až na 1c. spojovaciu koľaj. Tu zastavil a ostal stáť oproti odchádzajúcemu osobnému vlaku Os 3320 ZSSK zo ŽST Trenčín, obvod Trenčín. Po vyhodnotení dekódovaných dát z diagnostiky zabezpečovacieho zariadenia SIMIS W bolo preukázané, že p"
+        },
+        {
+          "surface": "Trenčín",
+          "char_start": 22021,
+          "char_end": 22028,
+          "heading": "4. Funkcie vozidiel a technických zariadení",
+          "page": 8,
+          "evidence": "j v jazde až na 1c. spojovaciu koľaj. Tu zastavil a ostal stáť oproti odchádzajúcemu osobnému vlaku Os 3320 ZSSK zo ŽST Trenčín, obvod Trenčín. Po vyhodnotení dekódovaných dát z diagnostiky zabezpečovacieho zariadenia SIMIS W bolo preukázané, že p"
+        },
+        {
+          "surface": "obvod Trenčín",
+          "char_start": 22030,
+          "char_end": 22043,
+          "heading": "4. Funkcie vozidiel a technických zariadení",
+          "page": 8,
+          "evidence": "až na 1c. spojovaciu koľaj. Tu zastavil a ostal stáť oproti odchádzajúcemu osobnému vlaku Os 3320 ZSSK zo ŽST Trenčín, obvod Trenčín. Po vyhodnotení dekódovaných dát z diagnostiky zabezpečovacieho zariadenia SIMIS W bolo preukázané, že povoľujúci jazd"
+        },
+        {
+          "surface": "Trenčín",
+          "char_start": 22036,
+          "char_end": 22043,
+          "heading": "4. Funkcie vozidiel a technických zariadení",
+          "page": 8,
+          "evidence": "1c. spojovaciu koľaj. Tu zastavil a ostal stáť oproti odchádzajúcemu osobnému vlaku Os 3320 ZSSK zo ŽST Trenčín, obvod Trenčín. Po vyhodnotení dekódovaných dát z diagnostiky zabezpečovacieho zariadenia SIMIS W bolo preukázané, že povoľujúci jazd"
+        },
+        {
+          "surface": "ŽST Trenčín",
+          "char_start": 22911,
+          "char_end": 22922,
+          "heading": "4. Funkcie vozidiel a technických zariadení",
+          "page": 8,
+          "evidence": "ého vlaku vo Výh. Nivy o 15:37 h, bez meškania. Po vzniku incidentu bol zaznamenaný príchod uvedeného vlaku v nácestnej ŽST Trenčín, obvod Zlatovce o 15:44 h, bez meškania. Odchod vlaku zo ŽST Trenčín, obvod Zlatovce bol zaznamenaný o 18:05 h, bez meš"
+        },
+        {
+          "surface": "Trenčín",
+          "char_start": 22915,
+          "char_end": 22922,
+          "heading": "4. Funkcie vozidiel a technických zariadení",
+          "page": 8,
+          "evidence": "vlaku vo Výh. Nivy o 15:37 h, bez meškania. Po vzniku incidentu bol zaznamenaný príchod uvedeného vlaku v nácestnej ŽST Trenčín, obvod Zlatovce o 15:44 h, bez meškania. Odchod vlaku zo ŽST Trenčín, obvod Zlatovce bol zaznamenaný o 18:05 h, bez meš"
+        },
+        {
+          "surface": "obvod Zlatovce",
+          "char_start": 22924,
+          "char_end": 22938,
+          "heading": "4. Funkcie vozidiel a technických zariadení",
+          "page": 8,
+          "evidence": "Výh. Nivy o 15:37 h, bez meškania. Po vzniku incidentu bol zaznamenaný príchod uvedeného vlaku v nácestnej ŽST Trenčín, obvod Zlatovce o 15:44 h, bez meškania. Odchod vlaku zo ŽST Trenčín, obvod Zlatovce bol zaznamenaný o 18:05 h, bez meškania. Ukončenie"
+        },
+        {
+          "surface": "Zlatovce",
+          "char_start": 22930,
+          "char_end": 22938,
+          "heading": "4. Funkcie vozidiel a technických zariadení",
+          "page": 8,
+          "evidence": "ivy o 15:37 h, bez meškania. Po vzniku incidentu bol zaznamenaný príchod uvedeného vlaku v nácestnej ŽST Trenčín, obvod Zlatovce o 15:44 h, bez meškania. Odchod vlaku zo ŽST Trenčín, obvod Zlatovce bol zaznamenaný o 18:05 h, bez meškania. Ukončenie"
+        },
+        {
+          "surface": "ŽST Trenčín",
+          "char_start": 22980,
+          "char_end": 22991,
+          "heading": "4. Funkcie vozidiel a technických zariadení",
+          "page": 8,
+          "evidence": "ol zaznamenaný príchod uvedeného vlaku v nácestnej ŽST Trenčín, obvod Zlatovce o 15:44 h, bez meškania. Odchod vlaku zo ŽST Trenčín, obvod Zlatovce bol zaznamenaný o 18:05 h, bez meškania. Ukončenie jazdy vlaku bolo zaznamenané po jeho príchode do cie"
+        },
+        {
+          "surface": "Trenčín",
+          "char_start": 22984,
+          "char_end": 22991,
+          "heading": "4. Funkcie vozidiel a technických zariadení",
+          "page": 8,
+          "evidence": "aznamenaný príchod uvedeného vlaku v nácestnej ŽST Trenčín, obvod Zlatovce o 15:44 h, bez meškania. Odchod vlaku zo ŽST Trenčín, obvod Zlatovce bol zaznamenaný o 18:05 h, bez meškania. Ukončenie jazdy vlaku bolo zaznamenané po jeho príchode do cie"
+        },
+        {
+          "surface": "obvod Zlatovce",
+          "char_start": 22993,
+          "char_end": 23007,
+          "heading": "4. Funkcie vozidiel a technických zariadení",
+          "page": 8,
+          "evidence": "ý príchod uvedeného vlaku v nácestnej ŽST Trenčín, obvod Zlatovce o 15:44 h, bez meškania. Odchod vlaku zo ŽST Trenčín, obvod Zlatovce bol zaznamenaný o 18:05 h, bez meškania. Ukončenie jazdy vlaku bolo zaznamenané po jeho príchode do cieľovej ŽST Žilina"
+        },
+        {
+          "surface": "Zlatovce",
+          "char_start": 22999,
+          "char_end": 23007,
+          "heading": "4. Funkcie vozidiel a technických zariadení",
+          "page": 8,
+          "evidence": "hod uvedeného vlaku v nácestnej ŽST Trenčín, obvod Zlatovce o 15:44 h, bez meškania. Odchod vlaku zo ŽST Trenčín, obvod Zlatovce bol zaznamenaný o 18:05 h, bez meškania. Ukončenie jazdy vlaku bolo zaznamenané po jeho príchode do cieľovej ŽST Žilina"
+        },
+        {
+          "surface": "ŽST Trenčín",
+          "char_start": 23391,
+          "char_end": 23402,
+          "heading": "4. Funkcie vozidiel a technických zariadení",
+          "page": 8,
+          "evidence": "SSK odišiel z východiskovej ŽST Žilina o 13:43 h, bez meškania. Pred vznikom incidentu bol zaznamenaný príchod vlaku do ŽST Trenčín, obvod Trenčín o 15:26 h. Uvedený vlak po vzniku incidentu v chode nepokračoval a bol v ŽST Trenčín, obvod Trenčín ukon"
+        },
+        {
+          "surface": "Trenčín",
+          "char_start": 23395,
+          "char_end": 23402,
+          "heading": "4. Funkcie vozidiel a technických zariadení",
+          "page": 8,
+          "evidence": "odišiel z východiskovej ŽST Žilina o 13:43 h, bez meškania. Pred vznikom incidentu bol zaznamenaný príchod vlaku do ŽST Trenčín, obvod Trenčín o 15:26 h. Uvedený vlak po vzniku incidentu v chode nepokračoval a bol v ŽST Trenčín, obvod Trenčín ukon"
+        },
+        {
+          "surface": "obvod Trenčín",
+          "char_start": 23404,
+          "char_end": 23417,
+          "heading": "4. Funkcie vozidiel a technických zariadení",
+          "page": 8,
+          "evidence": "východiskovej ŽST Žilina o 13:43 h, bez meškania. Pred vznikom incidentu bol zaznamenaný príchod vlaku do ŽST Trenčín, obvod Trenčín o 15:26 h. Uvedený vlak po vzniku incidentu v chode nepokračoval a bol v ŽST Trenčín, obvod Trenčín ukončený o 18:57 h."
+        },
+        {
+          "surface": "Trenčín",
+          "char_start": 23410,
+          "char_end": 23417,
+          "heading": "4. Funkcie vozidiel a technických zariadení",
+          "page": 8,
+          "evidence": "diskovej ŽST Žilina o 13:43 h, bez meškania. Pred vznikom incidentu bol zaznamenaný príchod vlaku do ŽST Trenčín, obvod Trenčín o 15:26 h. Uvedený vlak po vzniku incidentu v chode nepokračoval a bol v ŽST Trenčín, obvod Trenčín ukončený o 18:57 h."
+        },
+        {
+          "surface": "ŽST Trenčín",
+          "char_start": 23491,
+          "char_end": 23502,
+          "heading": "4. Funkcie vozidiel a technických zariadení",
+          "page": 8,
+          "evidence": "ný príchod vlaku do ŽST Trenčín, obvod Trenčín o 15:26 h. Uvedený vlak po vzniku incidentu v chode nepokračoval a bol v ŽST Trenčín, obvod Trenčín ukončený o 18:57 h. ## d) Vozidlá vrátane registrácie z automatického zariadenia na záznam údajov Podro"
+        },
+        {
+          "surface": "Trenčín",
+          "char_start": 23495,
+          "char_end": 23502,
+          "heading": "4. Funkcie vozidiel a technických zariadení",
+          "page": 8,
+          "evidence": "ríchod vlaku do ŽST Trenčín, obvod Trenčín o 15:26 h. Uvedený vlak po vzniku incidentu v chode nepokračoval a bol v ŽST Trenčín, obvod Trenčín ukončený o 18:57 h. ## d) Vozidlá vrátane registrácie z automatického zariadenia na záznam údajov Podro"
+        },
+        {
+          "surface": "obvod Trenčín",
+          "char_start": 23504,
+          "char_end": 23517,
+          "heading": "4. Funkcie vozidiel a technických zariadení",
+          "page": 8,
+          "evidence": "aku do ŽST Trenčín, obvod Trenčín o 15:26 h. Uvedený vlak po vzniku incidentu v chode nepokračoval a bol v ŽST Trenčín, obvod Trenčín ukončený o 18:57 h. ## d) Vozidlá vrátane registrácie z automatického zariadenia na záznam údajov Podrobným rozborom z"
+        },
+        {
+          "surface": "Trenčín",
+          "char_start": 23510,
+          "char_end": 23517,
+          "heading": "4. Funkcie vozidiel a technických zariadení",
+          "page": 8,
+          "evidence": "ŽST Trenčín, obvod Trenčín o 15:26 h. Uvedený vlak po vzniku incidentu v chode nepokračoval a bol v ŽST Trenčín, obvod Trenčín ukončený o 18:57 h. ## d) Vozidlá vrátane registrácie z automatického zariadenia na záznam údajov Podrobným rozborom z"
+        },
+        {
+          "surface": "ŽST Trenčín",
+          "char_start": 24848,
+          "char_end": 24859,
+          "heading": "d) Vozidlá vrátane registrácie z automatického zariadenia na záznam údajov",
+          "page": 8,
+          "evidence": "HKV 91 56 6 361 123 - 3 bolo zistené, že počas chodu vlaku Os 3320 ZSSK nedošlo v kontrolovanom úseku (odchod vlaku zo ŽST Trenčín po prvé zastavenie vlaku po vzniku incidentu) k prekročeniu stanovenej rýchlosti. Všetky záznamy boli čitateľné v zmysl"
+        },
+        {
+          "surface": "Trenčín",
+          "char_start": 24852,
+          "char_end": 24859,
+          "heading": "d) Vozidlá vrátane registrácie z automatického zariadenia na záznam údajov",
+          "page": 8,
+          "evidence": "91 56 6 361 123 - 3 bolo zistené, že počas chodu vlaku Os 3320 ZSSK nedošlo v kontrolovanom úseku (odchod vlaku zo ŽST Trenčín po prvé zastavenie vlaku po vzniku incidentu) k prekročeniu stanovenej rýchlosti. Všetky záznamy boli čitateľné v zmysl"
+        },
+        {
+          "surface": "ŽST Trenčín",
+          "char_start": 25205,
+          "char_end": 25216,
+          "heading": "d) Vozidlá vrátane registrácie z automatického zariadenia na záznam údajov",
+          "page": 8,
+          "evidence": "irel VZ 1 bolo v činnosti a riadne obsluhované. Z vyhodnotenia rýchlomeru bolo zistené, že vlak Os 3320 ZSSK odišiel zo ŽST Trenčín o 15:43:11 h , po 281 m dosiahol vlak svoju najvyššiu rýchlosť 38 km.h -1 v danom úseku. O 15:44:03 h bol zaznamenaný p"
+        },
+        {
+          "surface": "Trenčín",
+          "char_start": 25209,
+          "char_end": 25216,
+          "heading": "d) Vozidlá vrátane registrácie z automatického zariadenia na záznam údajov",
+          "page": 8,
+          "evidence": "VZ 1 bolo v činnosti a riadne obsluhované. Z vyhodnotenia rýchlomeru bolo zistené, že vlak Os 3320 ZSSK odišiel zo ŽST Trenčín o 15:43:11 h , po 281 m dosiahol vlak svoju najvyššiu rýchlosť 38 km.h -1 v danom úseku. O 15:44:03 h bol zaznamenaný p"
+        },
+        {
+          "surface": "ŽST Trenčín",
+          "char_start": 25897,
+          "char_end": 25908,
+          "heading": "a) Opatrenia prijaté personálom pri riadení dopravy a signalizácii",
+          "page": 9,
+          "evidence": "6. ## a) Opatrenia prijaté personálom pri riadení dopravy a signalizácii Opatrenia pri riadení dopravy pred nehodou: v ŽST Trenčín, obvod Zlatovce bolo možné využívať pre vlaky s prepravou cestujúcich iba 103. Koľaj, preto výpravca postavil vlakovú c"
+        },
+        {
+          "surface": "Trenčín",
+          "char_start": 25901,
+          "char_end": 25908,
+          "heading": "a) Opatrenia prijaté personálom pri riadení dopravy a signalizácii",
+          "page": 9,
+          "evidence": "## a) Opatrenia prijaté personálom pri riadení dopravy a signalizácii Opatrenia pri riadení dopravy pred nehodou: v ŽST Trenčín, obvod Zlatovce bolo možné využívať pre vlaky s prepravou cestujúcich iba 103. Koľaj, preto výpravca postavil vlakovú c"
+        },
+        {
+          "surface": "obvod Zlatovce",
+          "char_start": 25910,
+          "char_end": 25924,
+          "heading": "a) Opatrenia prijaté personálom pri riadení dopravy a signalizácii",
+          "page": 9,
+          "evidence": "trenia prijaté personálom pri riadení dopravy a signalizácii Opatrenia pri riadení dopravy pred nehodou: v ŽST Trenčín, obvod Zlatovce bolo možné využívať pre vlaky s prepravou cestujúcich iba 103. Koľaj, preto výpravca postavil vlakovú cestu vlaku Os 33"
+        },
+        {
+          "surface": "Zlatovce",
+          "char_start": 25916,
+          "char_end": 25924,
+          "heading": "a) Opatrenia prijaté personálom pri riadení dopravy a signalizácii",
+          "page": 9,
+          "evidence": "prijaté personálom pri riadení dopravy a signalizácii Opatrenia pri riadení dopravy pred nehodou: v ŽST Trenčín, obvod Zlatovce bolo možné využívať pre vlaky s prepravou cestujúcich iba 103. Koľaj, preto výpravca postavil vlakovú cestu vlaku Os 33"
+        },
+        {
+          "surface": "ŽST Trenčín",
+          "char_start": 26317,
+          "char_end": 26328,
+          "heading": "a) Opatrenia prijaté personálom pri riadení dopravy a signalizácii",
+          "page": 9,
+          "evidence": ". koľaj mala byť postavená vlaková cesta pre Rv 2. nsl. 47910 ZSSKC z 101. staničnej koľaje po 1c. spojovacej koľaji do ŽST Trenčín, obvod Trenčín. ## 3. Závery Incident zapríčinilo nesledovanie návestných znakov na svetelnom cestovom návestidle Sc1"
+        },
+        {
+          "surface": "Trenčín",
+          "char_start": 26321,
+          "char_end": 26328,
+          "heading": "a) Opatrenia prijaté personálom pri riadení dopravy a signalizácii",
+          "page": 9,
+          "evidence": "ľaj mala byť postavená vlaková cesta pre Rv 2. nsl. 47910 ZSSKC z 101. staničnej koľaje po 1c. spojovacej koľaji do ŽST Trenčín, obvod Trenčín. ## 3. Závery Incident zapríčinilo nesledovanie návestných znakov na svetelnom cestovom návestidle Sc1"
+        },
+        {
+          "surface": "obvod Trenčín",
+          "char_start": 26330,
+          "char_end": 26343,
+          "heading": "a) Opatrenia prijaté personálom pri riadení dopravy a signalizácii",
+          "page": 9,
+          "evidence": "byť postavená vlaková cesta pre Rv 2. nsl. 47910 ZSSKC z 101. staničnej koľaje po 1c. spojovacej koľaji do ŽST Trenčín, obvod Trenčín. ## 3. Závery Incident zapríčinilo nesledovanie návestných znakov na svetelnom cestovom návestidle Sc101, pokračovani"
+        },
+        {
+          "surface": "Trenčín",
+          "char_start": 26336,
+          "char_end": 26343,
+          "heading": "a) Opatrenia prijaté personálom pri riadení dopravy a signalizácii",
+          "page": 9,
+          "evidence": "stavená vlaková cesta pre Rv 2. nsl. 47910 ZSSKC z 101. staničnej koľaje po 1c. spojovacej koľaji do ŽST Trenčín, obvod Trenčín. ## 3. Závery Incident zapríčinilo nesledovanie návestných znakov na svetelnom cestovom návestidle Sc101, pokračovani"
+        },
+        {
+          "surface": "ŽST Trenčín",
+          "char_start": 26485,
+          "char_end": 26496,
+          "heading": "3. Závery",
+          "page": 10,
+          "evidence": "nt zapríčinilo nesledovanie návestných znakov na svetelnom cestovom návestidle Sc101, pokračovanie v chode smerom do ŽST Trenčín, obvod Trenčín, s rozrezaním výhybky č. 104 a vojdením do postavenej vlakovej cesty pre vlak Os 3320 ZSSK, čím boli por"
+        },
+        {
+          "surface": "Trenčín",
+          "char_start": 26489,
+          "char_end": 26496,
+          "heading": "3. Závery",
+          "page": 10,
+          "evidence": "apríčinilo nesledovanie návestných znakov na svetelnom cestovom návestidle Sc101, pokračovanie v chode smerom do ŽST Trenčín, obvod Trenčín, s rozrezaním výhybky č. 104 a vojdením do postavenej vlakovej cesty pre vlak Os 3320 ZSSK, čím boli por"
+        },
+        {
+          "surface": "obvod Trenčín",
+          "char_start": 26498,
+          "char_end": 26511,
+          "heading": "3. Závery",
+          "page": 10,
+          "evidence": "o nesledovanie návestných znakov na svetelnom cestovom návestidle Sc101, pokračovanie v chode smerom do ŽST Trenčín, obvod Trenčín, s rozrezaním výhybky č. 104 a vojdením do postavenej vlakovej cesty pre vlak Os 3320 ZSSK, čím boli porušené predpisy"
+        },
+        {
+          "surface": "Trenčín",
+          "char_start": 26504,
+          "char_end": 26511,
+          "heading": "3. Závery",
+          "page": 10,
+          "evidence": "edovanie návestných znakov na svetelnom cestovom návestidle Sc101, pokračovanie v chode smerom do ŽST Trenčín, obvod Trenčín, s rozrezaním výhybky č. 104 a vojdením do postavenej vlakovej cesty pre vlak Os 3320 ZSSK, čím boli porušené predpisy"
+        }
+      ]
+    },
+    {
+      "name": "125A",
+      "surfaces": [
+        "125A",
+        "železničná trať č. 125A Púchov - Bratislava hlavná stanica",
+        "125",
+        "trať Púchov - Bratislava hlavná stanica",
+        "Púchov - Bratislava hlavná stanica"
+      ],
+      "category": "line",
+      "relation": "site",
+      "relation_detail": "line of the incident",
+      "confidence": 0.95,
+      "mentions": [
+        {
+          "surface": "železničná trať č. 125A Púchov - Bratislava hlavná stanica",
+          "char_start": 2851,
+          "char_end": 2909,
+          "heading": "1. Incident",
+          "page": 3,
+          "evidence": "m vlaku Rv 2. nsl. 47910 ZSSKC. ## 1. Incident - a) Dátum, presný čas a miesto incidentu 2. O 15:44 h dňa 08.03.2017, železničná trať č. 125A Púchov - Bratislava hlavná stanica, ŽST Trenčín, obvod Zlatovce, 101. staničná koľaj, svetelné cestové návestidlo Sc101 v nžkm 121,753. - b) Popis inciden"
+        },
+        {
+          "surface": "125A",
+          "char_start": 2870,
+          "char_end": 2874,
+          "heading": "1. Incident",
+          "page": 3,
+          "evidence": "47910 ZSSKC. ## 1. Incident - a) Dátum, presný čas a miesto incidentu 2. O 15:44 h dňa 08.03.2017, železničná trať č. 125A Púchov - Bratislava hlavná stanica, ŽST Trenčín, obvod Zlatovce, 101. staničná koľaj, svetelné cestové návestidlo Sc101"
+        },
+        {
+          "surface": "Púchov - Bratislava hlavná stanica",
+          "char_start": 2875,
+          "char_end": 2909,
+          "heading": "1. Incident",
+          "page": 3,
+          "evidence": "ZSSKC. ## 1. Incident - a) Dátum, presný čas a miesto incidentu 2. O 15:44 h dňa 08.03.2017, železničná trať č. 125A Púchov - Bratislava hlavná stanica, ŽST Trenčín, obvod Zlatovce, 101. staničná koľaj, svetelné cestové návestidlo Sc101 v nžkm 121,753. - b) Popis inciden"
+        },
+        {
+          "surface": "125A",
+          "char_start": 7019,
+          "char_end": 7023,
+          "heading": "2. Popis incidentu",
+          "page": 4,
+          "evidence": "oženie, vrátane evidenčných čísel zúčastnených vozidiel Dotknutý vlak Rv 2. nsl. 47910 ZSSKC bol vedený v zmysle ZCP č. 125A, v trase kmeňového vlaku Nex 47910 ZSSKC ako nákladný expresný vlak jazdiaci na trati Bratislava-Rača - Púchov, stanove"
+        },
+        {
+          "surface": "125A",
+          "char_start": 7762,
+          "char_end": 7766,
+          "heading": "2. Popis incidentu",
+          "page": 4,
+          "evidence": "e o brzdení v bode č. 63. Vlak bol riadne označený návesťami v zmysle predpisu ŽSR Z1. Os 3320 ZSSK bol v zmysle ZCP č. 125A, pravidelným vlakom osobnej dopravy jazdiacim v pracovné dni na trati Púchov - Leopoldov, stanovenú rýchlosť v medzist"
+        },
+        {
+          "surface": "Púchov - Bratislava hlavná stanica",
+          "char_start": 8504,
+          "char_end": 8538,
+          "heading": "2. Popis incidentu",
+          "page": 4,
+          "evidence": "zariadení a spôsob ich obsluhy Dotknutá ŽST Trenčín leží v sžkm 124,036 na dvojkoľajnej železničnej trati 1. kategórie Púchov - Bratislava hlavná stanica a bola rozčlenená na dva samostatné obvody, obvod Trenčín a obvod Zlatovce; kde hranicu medzi obvodmi tvorilo návestidl"
+        },
+        {
+          "surface": "125A",
+          "char_start": 18431,
+          "char_end": 18435,
+          "heading": "a) Organizačný rámec a spôsob, akým sa dávajú a vykonávajú príkazy",
+          "page": 7,
+          "evidence": "spôsob, akým sa dávajú a vykonávajú príkazy Chod vlakov v mieste incidentu sa riadila predpisom ŽSR Z 1 a platnými ZCP 125A a TTP 125 pre trať Púchov - Bratislava hlavná stanica. - b) Požiadavky na personál a uplatňovanie týchto požiadaviek Zú"
+        },
+        {
+          "surface": "125",
+          "char_start": 18442,
+          "char_end": 18445,
+          "heading": "a) Organizačný rámec a spôsob, akým sa dávajú a vykonávajú príkazy",
+          "page": 7,
+          "evidence": "ým sa dávajú a vykonávajú príkazy Chod vlakov v mieste incidentu sa riadila predpisom ŽSR Z 1 a platnými ZCP 125A a TTP 125 pre trať Púchov - Bratislava hlavná stanica. - b) Požiadavky na personál a uplatňovanie týchto požiadaviek Zúčastnené o"
+        },
+        {
+          "surface": "trať Púchov - Bratislava hlavná stanica",
+          "char_start": 18450,
+          "char_end": 18489,
+          "heading": "a) Organizačný rámec a spôsob, akým sa dávajú a vykonávajú príkazy",
+          "page": 7,
+          "evidence": "vajú a vykonávajú príkazy Chod vlakov v mieste incidentu sa riadila predpisom ŽSR Z 1 a platnými ZCP 125A a TTP 125 pre trať Púchov - Bratislava hlavná stanica. - b) Požiadavky na personál a uplatňovanie týchto požiadaviek Zúčastnené osoby- rušňovodiči a výpravca v čase vzniku i"
+        },
+        {
+          "surface": "Púchov - Bratislava hlavná stanica",
+          "char_start": 18455,
+          "char_end": 18489,
+          "heading": "a) Organizačný rámec a spôsob, akým sa dávajú a vykonávajú príkazy",
+          "page": 7,
+          "evidence": "a vykonávajú príkazy Chod vlakov v mieste incidentu sa riadila predpisom ŽSR Z 1 a platnými ZCP 125A a TTP 125 pre trať Púchov - Bratislava hlavná stanica. - b) Požiadavky na personál a uplatňovanie týchto požiadaviek Zúčastnené osoby- rušňovodiči a výpravca v čase vzniku i"
+        }
+      ]
+    },
+    {
+      "name": "101. staničná koľaj",
+      "surfaces": [
+        "101. staničnej koľaji",
+        "101. staničná koľaj",
+        "101. koľaj",
+        "101. staničnú koľaj"
+      ],
+      "category": "track",
+      "relation": "site",
+      "relation_detail": "track of SPAD",
+      "confidence": 1.0,
+      "mentions": [
+        {
+          "surface": "101. staničnej koľaji",
+          "char_start": 274,
+          "char_end": 295,
+          "heading": "Súhrn",
+          "page": 2,
+          "evidence": "júcej jazdu, návesti 1, Stoj sve- telného cestového návestidla. Miesto udalosti:, 1 = v ŽST Trenčín, obvod Zlatovce, na 101. staničnej koľaji v nžkm 121,753. Zúčastnení:, 1 = ŽSR (manažér infraštruktúry), dopravca Železničná spo- ločnosť Cargo, a. s. (ZSSKC). N"
+        },
+        {
+          "surface": "101. staničnej koľaji",
+          "char_start": 1421,
+          "char_end": 1442,
+          "heading": "I. Súhrn",
+          "page": 3,
+          "evidence": "Stupeň dôvernosti: CH ## I. Súhrn O 15:44 h dňa 08.03.2017 prišlo počas chodu vlaku Rv 2. nsl. 47910 ZSSKC po 101. staničnej koľaji v ŽST Trenčín, obvod Zlatovce, v nžkm 121,753 k vzniku incidentu kategórie C 4 - prejdeniu návesti zakazujúcej jazdu, n"
+        },
+        {
+          "surface": "101. staničná koľaj",
+          "char_start": 2940,
+          "char_end": 2959,
+          "heading": "1. Incident",
+          "page": 3,
+          "evidence": "2. O 15:44 h dňa 08.03.2017, železničná trať č. 125A Púchov - Bratislava hlavná stanica, ŽST Trenčín, obvod Zlatovce, 101. staničná koľaj, svetelné cestové návestidlo Sc101 v nžkm 121,753. - b) Popis incidentu a miesta vrátane nasadenia záchranných a havari"
+        },
+        {
+          "surface": "101. staničnú koľaj",
+          "char_start": 4322,
+          "char_end": 4341,
+          "heading": "1. Incident",
+          "page": 3,
+          "evidence": "nia vlakovú cestu pre vlak Rv 2. nsl. 47910 ZSSKC od svetelného vchodového návestidla 1S ŽST Trenčín, obvod Zlatovce na 101. staničnú koľaj po svetelné cestové návestidlo Sc101 ŽST Trenčín, obvod Zlatovce. Takto po vchode vlaku Os 3320 ZSSK na 103. koľaj mala"
+        },
+        {
+          "surface": "101. staničnej koľaji",
+          "char_start": 8780,
+          "char_end": 8801,
+          "heading": "2. Popis incidentu",
+          "page": 4,
+          "evidence": "Lc1c umiestnené v sžkm 122,182 a miesto vzniku incidentu sa nachádzalo v ŽST Trenčín, obvod Zlatovce, v nžkm 121,753 na 101. staničnej koľaji. V ŽST Trenčín bolo vybudované SZZ 3. kategórie - elektronické stavadlo. Elektronické stavadlo bolo tvorené počítačovou"
+        },
+        {
+          "surface": "101. staničná koľaj",
+          "char_start": 10069,
+          "char_end": 10088,
+          "heading": "2. Popis incidentu",
+          "page": 4,
+          "evidence": "alo činnosť dopravného zamestnanca pri jeho obsluhe ako aj skutočný stav činnosti zabezpečovacieho zariadenia. Dotknutá 101. staničná koľaj obvodu Zlatovce bola hlavnou koľajou vchodovou, odchodovou koľajou pre všetky vlaky okrem vlakov zastavujúcich pre výst"
+        },
+        {
+          "surface": "101. staničnej koľaji",
+          "char_start": 11951,
+          "char_end": 11972,
+          "heading": "2. Popis incidentu",
+          "page": 5,
+          "evidence": "aný v roku 1905, pričom jeho dĺžka bola 257,80 m, výška pod mostom 5,00 m. Výhybka č. 104 bola osadená v nžkm 121,887 v 101. staničnej koľaji, oblúková jednostranná, Oblj 60 1:12-333/1007 Ľľ, vložená v roku 2015, bola ústredne prestavovaná výpravcom s jedným ne"
+        },
+        {
+          "surface": "101. koľaj",
+          "char_start": 15518,
+          "char_end": 15528,
+          "heading": "a) Železniční zamestnanci, vrátane dodávateľov",
+          "page": 6,
+          "evidence": "j rýchlosť 40 km.h -1; ; vchodové návestidlo mu návestilo návesť 40 km.h 1 a Očakávaj rýchlosť 40 km.h -1 a vchádzal na 101. koľaj. Podľa jeho vyjadrenia mu cestové návestidlo Sc101 návestilo návesť 40 km.h -1 a Výstraha . Počas ďalšieho chodu po vyb"
+        },
+        {
+          "surface": "101. staničnú koľaj",
+          "char_start": 17515,
+          "char_end": 17534,
+          "heading": "a) Železniční zamestnanci, vrátane dodávateľov",
+          "page": 6,
+          "evidence": "vou cestujúcich iba 103. koľaj, plánoval vchod vlaku Os 3320 ZSSK na túto koľaj a vchod vlaku Rv 2. nsl. 47910 ZSSKC na 101. staničnú koľaj (bez nástupišťa). Po vchode vlaku Os 3320 ZSSK na 103. koľaj plánoval postaviť vlakovú cestu pre Rv 2. nsl. 47910 ZSSKC"
+        },
+        {
+          "surface": "101. staničná koľaj",
+          "char_start": 17935,
+          "char_end": 17954,
+          "heading": "a) Železniční zamestnanci, vrátane dodávateľov",
+          "page": 6,
+          "evidence": "vlaku a pýtal sa ho, že čo ide pred ním. Odpovedal mu, že nič. V tom sa pozrel na monitor odvodu Zlatovce a zistil, že 101. staničná koľaj v obvode Zlatovce nie je obsadená vlakom Rv 2. nsl. 47910 ZSSKC ako mala byť, ale systém ju vykazuje ako voľnú. Súčasne"
+        },
+        {
+          "surface": "101. staničnú koľaj",
+          "char_start": 19295,
+          "char_end": 19314,
+          "heading": "d) Rozhrania medzi rôznymi užívateľmi infraštruktúry",
+          "page": 7,
+          "evidence": "SSK, pričom pre vlak Rv 2. nsl. 47910 ZSSKC bola postavená vlaková cesta z 1. traťovej koľaje od Výhybne Nivy na 101. staničnú koľaj v ŽST Trenčín, obvod Zlatovce len po svetelné cestové návestidlo Sc101. Vlaku Os 3320 ZSSK bola postavená vlaková cesta"
+        },
+        {
+          "surface": "101. staničnú koľaj",
+          "char_start": 21066,
+          "char_end": 21085,
+          "heading": "4. Funkcie vozidiel a technických zariadení",
+          "page": 7,
+          "evidence": "vil vlakovú cestu pre vlak Rv 2. nsl. 47910 ZSSKC z 1. traťovej koľaje od Výhybne Nivy na 101. staničnú koľaj v ŽST Trenčín, obvod Zlatovce. Pri stavaní vlakovej cesty sa mu zobrazil upozorňujúci text na uzavretie PZZ v km 121,16"
+        },
+        {
+          "surface": "101. staničnej koľaji",
+          "char_start": 21585,
+          "char_end": 21608,
+          "heading": "4. Funkcie vozidiel a technických zariadení",
+          "page": 8,
+          "evidence": "3320 ZSSK okolo návestidla Lc6 a obsadil koľajový úsek V21-24 za návestidlom; -  vlak Rv 2. nsl. 47910 ZSSKC na 101. staničnej koľaji v ŽST Trenčín, obvod Zlatovce nezastavil ale pokračoval v jazde a o 15:44:42 h prešiel okolo návestidla Sc101 ná"
+        },
+        {
+          "surface": "101. staničnú koľaj",
+          "char_start": 26115,
+          "char_end": 26136,
+          "heading": "a) Opatrenia prijaté personálom pri riadení dopravy a signalizácii",
+          "page": 9,
+          "evidence": "preto výpravca postavil vlakovú cestu vlaku Os 3320 ZSSK na túto koľaj a vchod vlaku Rv 2. nsl. 47910 ZSSKC na 101. staničnú koľaj (bez nástupišťa). Po vchode vlaku Os 3320 ZSSK na 103. koľaj mala byť postavená vlaková cesta pre Rv 2. nsl. 479"
+        }
+      ]
+    },
+    {
+      "name": "Sc101",
+      "surfaces": [
+        "Sc101",
+        "svetelného cestového návestidla Sc101",
+        "cestového návestidla Sc101",
+        "svetelnom cestovom návestidle Sc101",
+        "svetelné cestové návestidlo Sc101",
+        "návestidle Sc101",
+        "návestidla Sc101"
+      ],
+      "category": "signal",
+      "relation": "site",
+      "relation_detail": "passed at danger",
+      "confidence": 1.0,
+      "mentions": [
+        {
+          "surface": "cestového návestidla Sc101",
+          "char_start": 1577,
+          "char_end": 1603,
+          "heading": "I. Súhrn",
+          "page": 3,
+          "evidence": "obvod Zlatovce, v nžkm 121,753 k vzniku incidentu kategórie C 4 - prejdeniu návesti zakazujúcej jazdu, návesti 1, Stoj cestového návestidla Sc101 a k násilnému prestaveniu (rozrezaniu) a poškodeniu výhybky č. 104 kolesami HKV 91 56 6 363 091 - 0 tohto vlaku; tým do"
+        },
+        {
+          "surface": "návestidla Sc101",
+          "char_start": 1587,
+          "char_end": 1603,
+          "heading": "I. Súhrn",
+          "page": 3,
+          "evidence": "tovce, v nžkm 121,753 k vzniku incidentu kategórie C 4 - prejdeniu návesti zakazujúcej jazdu, návesti 1, Stoj cestového návestidla Sc101 a k násilnému prestaveniu (rozrezaniu) a poškodeniu výhybky č. 104 kolesami HKV 91 56 6 363 091 - 0 tohto vlaku; tým do"
+        },
+        {
+          "surface": "Sc101",
+          "char_start": 1598,
+          "char_end": 1603,
+          "heading": "I. Súhrn",
+          "page": 3,
+          "evidence": "km 121,753 k vzniku incidentu kategórie C 4 - prejdeniu návesti zakazujúcej jazdu, návesti 1, Stoj cestového návestidla Sc101 a k násilnému prestaveniu (rozrezaniu) a poškodeniu výhybky č. 104 kolesami HKV 91 56 6 363 091 - 0 tohto vlaku; tým do"
+        },
+        {
+          "surface": "svetelnom cestovom návestidle Sc101",
+          "char_start": 2684,
+          "char_end": 2719,
+          "heading": "I. Súhrn",
+          "page": 3,
+          "evidence": "koda pri incidente bola vyčíslená na 17 511,52 €. Vznik incidentu spôsobilo nesledovanie návestných znakov (návestí) na svetelnom cestovom návestidle Sc101 rušňovodičom vlaku Rv 2. nsl. 47910 ZSSKC. ## 1. Incident - a) Dátum, presný čas a miesto incidentu 2. O 15:44 h dňa"
+        },
+        {
+          "surface": "návestidle Sc101",
+          "char_start": 2703,
+          "char_end": 2719,
+          "heading": "I. Súhrn",
+          "page": 3,
+          "evidence": "bola vyčíslená na 17 511,52 €. Vznik incidentu spôsobilo nesledovanie návestných znakov (návestí) na svetelnom cestovom návestidle Sc101 rušňovodičom vlaku Rv 2. nsl. 47910 ZSSKC. ## 1. Incident - a) Dátum, presný čas a miesto incidentu 2. O 15:44 h dňa"
+        },
+        {
+          "surface": "Sc101",
+          "char_start": 2714,
+          "char_end": 2719,
+          "heading": "I. Súhrn",
+          "page": 3,
+          "evidence": "ená na 17 511,52 €. Vznik incidentu spôsobilo nesledovanie návestných znakov (návestí) na svetelnom cestovom návestidle Sc101 rušňovodičom vlaku Rv 2. nsl. 47910 ZSSKC. ## 1. Incident - a) Dátum, presný čas a miesto incidentu 2. O 15:44 h dňa"
+        },
+        {
+          "surface": "svetelné cestové návestidlo Sc101",
+          "char_start": 2961,
+          "char_end": 2994,
+          "heading": "1. Incident",
+          "page": 3,
+          "evidence": ".03.2017, železničná trať č. 125A Púchov - Bratislava hlavná stanica, ŽST Trenčín, obvod Zlatovce, 101. staničná koľaj, svetelné cestové návestidlo Sc101 v nžkm 121,753. - b) Popis incidentu a miesta vrátane nasadenia záchranných a havarijných služieb Daného dňa 08.03.2017"
+        },
+        {
+          "surface": "Sc101",
+          "char_start": 2989,
+          "char_end": 2994,
+          "heading": "1. Incident",
+          "page": 3,
+          "evidence": "125A Púchov - Bratislava hlavná stanica, ŽST Trenčín, obvod Zlatovce, 101. staničná koľaj, svetelné cestové návestidlo Sc101 v nžkm 121,753. - b) Popis incidentu a miesta vrátane nasadenia záchranných a havarijných služieb Daného dňa 08.03.2017"
+        },
+        {
+          "surface": "svetelné cestové návestidlo Sc101",
+          "char_start": 4345,
+          "char_end": 4378,
+          "heading": "1. Incident",
+          "page": 3,
+          "evidence": "lak Rv 2. nsl. 47910 ZSSKC od svetelného vchodového návestidla 1S ŽST Trenčín, obvod Zlatovce na 101. staničnú koľaj po svetelné cestové návestidlo Sc101 ŽST Trenčín, obvod Zlatovce. Takto po vchode vlaku Os 3320 ZSSK na 103. koľaj mala byť postavená vlaková cesta pre vlak"
+        },
+        {
+          "surface": "Sc101",
+          "char_start": 4373,
+          "char_end": 4378,
+          "heading": "1. Incident",
+          "page": 3,
+          "evidence": "d svetelného vchodového návestidla 1S ŽST Trenčín, obvod Zlatovce na 101. staničnú koľaj po svetelné cestové návestidlo Sc101 ŽST Trenčín, obvod Zlatovce. Takto po vchode vlaku Os 3320 ZSSK na 103. koľaj mala byť postavená vlaková cesta pre vlak"
+        },
+        {
+          "surface": "svetelnom cestovom návestidle Sc101",
+          "char_start": 4693,
+          "char_end": 4728,
+          "heading": "1. Incident",
+          "page": 3,
+          "evidence": "o ŽST Trenčín, obvod Trenčín, avšak rušňovodič vlaku Rv 2. nsl. 47910 ZSSKC nezaregistroval návesť 1, Stoj návestenú na svetelnom cestovom návestidle Sc101 a pokračoval ďalej smerom do ŽST Trenčín, obvod Trenčín, pričom kolesami ŽKV násilne prestavil výhybku č. 104. V dôsl"
+        },
+        {
+          "surface": "návestidle Sc101",
+          "char_start": 4712,
+          "char_end": 4728,
+          "heading": "1. Incident",
+          "page": 3,
+          "evidence": "d Trenčín, avšak rušňovodič vlaku Rv 2. nsl. 47910 ZSSKC nezaregistroval návesť 1, Stoj návestenú na svetelnom cestovom návestidle Sc101 a pokračoval ďalej smerom do ŽST Trenčín, obvod Trenčín, pričom kolesami ŽKV násilne prestavil výhybku č. 104. V dôsl"
+        },
+        {
+          "surface": "Sc101",
+          "char_start": 4723,
+          "char_end": 4728,
+          "heading": "1. Incident",
+          "page": 3,
+          "evidence": "avšak rušňovodič vlaku Rv 2. nsl. 47910 ZSSKC nezaregistroval návesť 1, Stoj návestenú na svetelnom cestovom návestidle Sc101 a pokračoval ďalej smerom do ŽST Trenčín, obvod Trenčín, pričom kolesami ŽKV násilne prestavil výhybku č. 104. V dôsl"
+        },
+        {
+          "surface": "návestidla Sc101",
+          "char_start": 4902,
+          "char_end": 4919,
+          "heading": "1. Incident",
+          "page": 3,
+          "evidence": "nčín, pričom kolesami ŽKV násilne prestavil výhybku č. 104. V dôsledku chodu vlaku Rv 2. nsl. 47910 ZSSKC okolo návestidla Sc101, ktoré návestilo návesť zakazujúcu chod o 15:44:42 h, obsadením koľajového úseku V104 došlo automaticky k zmene ná"
+        },
+        {
+          "surface": "Sc101",
+          "char_start": 4914,
+          "char_end": 4919,
+          "heading": "1. Incident",
+          "page": 3,
+          "evidence": "kolesami ŽKV násilne prestavil výhybku č. 104. V dôsledku chodu vlaku Rv 2. nsl. 47910 ZSSKC okolo návestidla Sc101, ktoré návestilo návesť zakazujúcu chod o 15:44:42 h, obsadením koľajového úseku V104 došlo automaticky k zmene ná"
+        },
+        {
+          "surface": "Sc101",
+          "char_start": 5489,
+          "char_end": 5494,
+          "heading": "1. Incident",
+          "page": 3,
+          "evidence": "aku použitím rýchločinného brzdenia a s vlakom zastavil v sžkm 122,948, čo bolo 676 m za svetelným cestovým návestidlom Sc101; a aj rušňovodič protiidúceho vlaku Os 3320 ZSSK okamžite vykonával opatrenia na zastavenie vlaku použitím rýchločinnéh"
+        },
+        {
+          "surface": "Sc101",
+          "char_start": 10579,
+          "char_end": 10584,
+          "heading": "2. Popis incidentu",
+          "page": 4,
+          "evidence": "m, prevýšenie 50 mm a v stúpaní 10,695 promile. Užitočná dĺžka koľaje 810 m, ohraničenie svetelným cestovým návestidlom Sc101 a svetelným odchodovým návestidlom L101, bez vybudovaného nástupišťa. 103. staničná koľaj obvodu Zlatovce bola vchodovo"
+        },
+        {
+          "surface": "Sc101",
+          "char_start": 11128,
+          "char_end": 11133,
+          "heading": "2. Popis incidentu",
+          "page": 5,
+          "evidence": "stidlom L103. Pri nej bolo vybudované kryté nástupište s pevnou hranou typu s dĺžkou 250 m. Svetelné cestové návestidlo Sc101 bolo päťsvetelné typu AŽD 71 a nachádzalo sa v nžkm 121,753, obsluhované bolo výpravcom z dopravnej kancelárie v ŽST Tr"
+        },
+        {
+          "surface": "Sc101",
+          "char_start": 15574,
+          "char_end": 15579,
+          "heading": "a) Železniční zamestnanci, vrátane dodávateľov",
+          "page": 6,
+          "evidence": "o návesť 40 km.h 1 a Očakávaj rýchlosť 40 km.h -1 a vchádzal na 101. koľaj. Podľa jeho vyjadrenia mu cestové návestidlo Sc101 návestilo návesť 40 km.h -1 a Výstraha . Počas ďalšieho chodu po vybehnutí z oblúka zaregistroval oproti vlak na začiat"
+        },
+        {
+          "surface": "návestidle Sc101",
+          "char_start": 16055,
+          "char_end": 16072,
+          "heading": "a) Železniční zamestnanci, vrátane dodávateľov",
+          "page": 6,
+          "evidence": "ôr mobilným telefónom. Počas vyšetrovania predmetného incidentu bolo preukázané, že povoľujúci jazdný znak bol na návestidle Sc101 naposledy rozsvietený o 14:59:40 h. O 15:03:09 h sa na návestidle Sc101 rozsvietila návesť 1, Stoj a do vzniku in"
+        },
+        {
+          "surface": "Sc101",
+          "char_start": 16067,
+          "char_end": 16072,
+          "heading": "a) Železniční zamestnanci, vrátane dodávateľov",
+          "page": 6,
+          "evidence": "telefónom. Počas vyšetrovania predmetného incidentu bolo preukázané, že povoľujúci jazdný znak bol na návestidle Sc101 naposledy rozsvietený o 14:59:40 h. O 15:03:09 h sa na návestidle Sc101 rozsvietila návesť 1, Stoj a do vzniku in"
+        },
+        {
+          "surface": "návestidle Sc101",
+          "char_start": 16134,
+          "char_end": 16150,
+          "heading": "a) Železniční zamestnanci, vrátane dodávateľov",
+          "page": 6,
+          "evidence": ", že povoľujúci jazdný znak bol na návestidle Sc101 naposledy rozsvietený o 14:59:40 h. O 15:03:09 h sa na návestidle Sc101 rozsvietila návesť 1, Stoj a do vzniku incidentu tam nebolo zaznamenané žiadne rozsvietenie povoľujúceho znaku, čím bol"
+        },
+        {
+          "surface": "Sc101",
+          "char_start": 16145,
+          "char_end": 16150,
+          "heading": "a) Železniční zamestnanci, vrátane dodávateľov",
+          "page": 6,
+          "evidence": "ujúci jazdný znak bol na návestidle Sc101 naposledy rozsvietený o 14:59:40 h. O 15:03:09 h sa na návestidle Sc101 rozsvietila návesť 1, Stoj a do vzniku incidentu tam nebolo zaznamenané žiadne rozsvietenie povoľujúceho znaku, čím bol"
+        },
+        {
+          "surface": "svetelnom cestovom návestidle Sc101",
+          "char_start": 16667,
+          "char_end": 16702,
+          "heading": "a) Železniční zamestnanci, vrátane dodávateľov",
+          "page": 6,
+          "evidence": "mestnancom zisťujúcim príčiny vzniku predmetného incidentu, nepravdivé informácie v súvislosti s návesťou na svetelnom cestovom návestidle Sc101. M.B rušňovodič vlaku Os 3320 ZSSK , v zápise uviedol, že po odchode vlaku zo ŽST Trenčín pokračoval v smere do obvodu"
+        },
+        {
+          "surface": "návestidle Sc101",
+          "char_start": 16686,
+          "char_end": 16702,
+          "heading": "a) Železniční zamestnanci, vrátane dodávateľov",
+          "page": 6,
+          "evidence": "cim príčiny vzniku predmetného incidentu, nepravdivé informácie v súvislosti s návesťou na svetelnom cestovom návestidle Sc101. M.B rušňovodič vlaku Os 3320 ZSSK , v zápise uviedol, že po odchode vlaku zo ŽST Trenčín pokračoval v smere do obvodu"
+        },
+        {
+          "surface": "Sc101",
+          "char_start": 16697,
+          "char_end": 16702,
+          "heading": "a) Železniční zamestnanci, vrátane dodávateľov",
+          "page": 6,
+          "evidence": "y vzniku predmetného incidentu, nepravdivé informácie v súvislosti s návesťou na svetelnom cestovom návestidle Sc101. M.B rušňovodič vlaku Os 3320 ZSSK , v zápise uviedol, že po odchode vlaku zo ŽST Trenčín pokračoval v smere do obvodu"
+        },
+        {
+          "surface": "svetelné cestové návestidlo Sc101",
+          "char_start": 19352,
+          "char_end": 19385,
+          "heading": "d) Rozhrania medzi rôznymi užívateľmi infraštruktúry",
+          "page": 7,
+          "evidence": "ostavená vlaková cesta z 1. traťovej koľaje od Výhybne Nivy na 101. staničnú koľaj v ŽST Trenčín, obvod Zlatovce len po svetelné cestové návestidlo Sc101. Vlaku Os 3320 ZSSK bola postavená vlaková cesta od svetelného cestového návestidla Lc1c na 103. koľaj ŽST Trenčín, obv"
+        },
+        {
+          "surface": "Sc101",
+          "char_start": 19380,
+          "char_end": 19385,
+          "heading": "d) Rozhrania medzi rôznymi užívateľmi infraštruktúry",
+          "page": 7,
+          "evidence": "traťovej koľaje od Výhybne Nivy na 101. staničnú koľaj v ŽST Trenčín, obvod Zlatovce len po svetelné cestové návestidlo Sc101. Vlaku Os 3320 ZSSK bola postavená vlaková cesta od svetelného cestového návestidla Lc1c na 103. koľaj ŽST Trenčín, obv"
+        },
+        {
+          "surface": "návestidla Sc101",
+          "char_start": 21709,
+          "char_end": 21725,
+          "heading": "4. Funkcie vozidiel a technických zariadení",
+          "page": 8,
+          "evidence": "staničnej koľaji v ŽST Trenčín, obvod Zlatovce nezastavil ale pokračoval v jazde a o 15:44:42 h prešiel okolo návestidla Sc101 návestiaceho návesť 1, Stoj , obsadil koľajový úsek V104 a následne o 15:42:47 h rozrezal a násilne prestavil výhybku"
+        },
+        {
+          "surface": "Sc101",
+          "char_start": 21720,
+          "char_end": 21725,
+          "heading": "4. Funkcie vozidiel a technických zariadení",
+          "page": 8,
+          "evidence": "koľaji v ŽST Trenčín, obvod Zlatovce nezastavil ale pokračoval v jazde a o 15:44:42 h prešiel okolo návestidla Sc101 návestiaceho návesť 1, Stoj , obsadil koľajový úsek V104 a následne o 15:42:47 h rozrezal a násilne prestavil výhybku"
+        },
+        {
+          "surface": "návestidle Sc101",
+          "char_start": 22182,
+          "char_end": 22199,
+          "heading": "4. Funkcie vozidiel a technických zariadení",
+          "page": 8,
+          "evidence": "kódovaných dát z diagnostiky zabezpečovacieho zariadenia SIMIS W bolo preukázané, že povoľujúci jazdný znak bol na návestidle Sc101 naposledy pred incidentom rozsvietený o 14:59:40 h. O 15:03:09 h sa na návestidle Sc101 rozsvietila červená a d"
+        },
+        {
+          "surface": "Sc101",
+          "char_start": 22194,
+          "char_end": 22199,
+          "heading": "4. Funkcie vozidiel a technických zariadení",
+          "page": 8,
+          "evidence": "át z diagnostiky zabezpečovacieho zariadenia SIMIS W bolo preukázané, že povoľujúci jazdný znak bol na návestidle Sc101 naposledy pred incidentom rozsvietený o 14:59:40 h. O 15:03:09 h sa na návestidle Sc101 rozsvietila červená a d"
+        },
+        {
+          "surface": "návestidle Sc101",
+          "char_start": 22279,
+          "char_end": 22295,
+          "heading": "4. Funkcie vozidiel a technických zariadení",
+          "page": 8,
+          "evidence": "jazdný znak bol na návestidle Sc101 naposledy pred incidentom rozsvietený o 14:59:40 h. O 15:03:09 h sa na návestidle Sc101 rozsvietila červená a do vzniku incidentu tam nebolo zaznamenané žiadne rozsvietenie povoľujúceho znaku, čím bolo jedno"
+        },
+        {
+          "surface": "Sc101",
+          "char_start": 22290,
+          "char_end": 22295,
+          "heading": "4. Funkcie vozidiel a technických zariadení",
+          "page": 8,
+          "evidence": "k bol na návestidle Sc101 naposledy pred incidentom rozsvietený o 14:59:40 h. O 15:03:09 h sa na návestidle Sc101 rozsvietila červená a do vzniku incidentu tam nebolo zaznamenané žiadne rozsvietenie povoľujúceho znaku, čím bolo jedno"
+        },
+        {
+          "surface": "svetelnom cestovom návestidle Sc101",
+          "char_start": 26414,
+          "char_end": 26450,
+          "heading": "3. Závery",
+          "page": 10,
+          "evidence": ". spojovacej koľaji do ŽST Trenčín, obvod Trenčín. ## 3. Závery Incident zapríčinilo nesledovanie návestných znakov na svetelnom cestovom návestidle Sc101, pokračovanie v chode smerom do ŽST Trenčín, obvod Trenčín, s rozrezaním výhybky č. 104 a vojdením do postavenej vlak"
+        },
+        {
+          "surface": "návestidle Sc101",
+          "char_start": 26433,
+          "char_end": 26450,
+          "heading": "3. Závery",
+          "page": 10,
+          "evidence": "do ŽST Trenčín, obvod Trenčín. ## 3. Závery Incident zapríčinilo nesledovanie návestných znakov na svetelnom cestovom návestidle Sc101, pokračovanie v chode smerom do ŽST Trenčín, obvod Trenčín, s rozrezaním výhybky č. 104 a vojdením do postavenej vlak"
+        },
+        {
+          "surface": "Sc101",
+          "char_start": 26445,
+          "char_end": 26450,
+          "heading": "3. Závery",
+          "page": 10,
+          "evidence": "čín, obvod Trenčín. ## 3. Závery Incident zapríčinilo nesledovanie návestných znakov na svetelnom cestovom návestidle Sc101, pokračovanie v chode smerom do ŽST Trenčín, obvod Trenčín, s rozrezaním výhybky č. 104 a vojdením do postavenej vlak"
+        }
+      ]
+    },
+    {
+      "name": "výhybka č. 104",
+      "surfaces": [
+        "výhybky č. 104",
+        "výhybka č. 104",
+        "výhybku č. 104"
+      ],
+      "category": "switch",
+      "relation": "site",
+      "relation_detail": "trailed switch",
+      "confidence": 1.0,
+      "mentions": [
+        {
+          "surface": "výhybky č. 104",
+          "char_start": 1656,
+          "char_end": 1670,
+          "heading": "I. Súhrn",
+          "page": 3,
+          "evidence": "vesti zakazujúcej jazdu, návesti 1, Stoj cestového návestidla Sc101 a k násilnému prestaveniu (rozrezaniu) a poškodeniu výhybky č. 104 kolesami HKV 91 56 6 363 091 - 0 tohto vlaku; tým došlo k úplnému prerušeniu prevádzky v úseku medzi obvodmi Trenčín a"
+        },
+        {
+          "surface": "výhybka č. 104",
+          "char_start": 1890,
+          "char_end": 1904,
+          "heading": "I. Súhrn",
+          "page": 3,
+          "evidence": "i obvodmi Trenčín a Zlatovce (1c. spojovacia koľaj) od 15:44 h do 18:20 h (156 min) a následne bola uzamknutá poškodená výhybka č. 104 v obvode Zlatovce uzamykateľnými výmenovými prenosnými zámkami. Po obnovení prevádzky od 18:20 h sa jazdilo cez uvedenú"
+        },
+        {
+          "surface": "výhybku č. 104",
+          "char_start": 4826,
+          "char_end": 4840,
+          "heading": "1. Incident",
+          "page": 3,
+          "evidence": "tovom návestidle Sc101 a pokračoval ďalej smerom do ŽST Trenčín, obvod Trenčín, pričom kolesami ŽKV násilne prestavil výhybku č. 104. V dôsledku chodu vlaku Rv 2. nsl. 47910 ZSSKC okolo návestidla Sc101, ktoré návestilo návesť zakazujúcu"
+        },
+        {
+          "surface": "výhybky č. 104",
+          "char_start": 6166,
+          "char_end": 6180,
+          "heading": "1. Incident",
+          "page": 4,
+          "evidence": "o vzájomnej dohode vyšetrovateľa ŽP PZ Trenčín a HIBŽD SBI Žilina dané súhlasy: o 17:30 h súhlas na núdzové prestavenie výhybky č. 104 do odbočného smeru na 103. koľaj a na odchod vlakov Os 3320 ZSSK a Rv 2. nsl. 47910 ZSSKC späť smerom do ŽST Trenčín, o"
+        },
+        {
+          "surface": "výhybky č. 104",
+          "char_start": 12258,
+          "char_end": 12272,
+          "heading": "2. Popis incidentu",
+          "page": 5,
+          "evidence": "trolou polohy výhybky a vertikálnymi hákovými uzávermi VZ 200. Incident spôsobil poškodenie zabezpečovacieho zariadenia výhybky č. 104 takto: poškodený elektromotorický prestavník, kontrolné tyče elektromotorického prestavníka a vertikálny záver VZ 200;"
+        },
+        {
+          "surface": "výhybky č. 104",
+          "char_start": 12414,
+          "char_end": 12428,
+          "heading": "2. Popis incidentu",
+          "page": 5,
+          "evidence": "tromotorický prestavník, kontrolné tyče elektromotorického prestavníka a vertikálny záver VZ 200; došlo aj k poškodeniu výhybky č. 104 a to obidvoch jazykov (jazyk ľavý priamy a jazyk pravý ohnutý - došlo k horizontálnej a vertikálnej deformácii). ŽST Tr"
+        },
+        {
+          "surface": "výhybky č. 104",
+          "char_start": 13670,
+          "char_end": 13684,
+          "heading": "3. Mŕtvi, zranení a materiálne škody v členení podľa článkov 35 až 39 predpisu ŽSR Z 17",
+          "page": 5,
+          "evidence": "Z 17 Incidentom neprišlo k usmrteniu a ani k ťažkému zraneniu žiadnych osôb, došlo k násilnému prestaveniu (rozrezaniu) výhybky č. 104 kolesami ŽKV a jej poškodeniu. K poškodeniu ŽKV dopravcov resp. iných zariadení nedošlo. Incidentom došlo k úplnému pre"
+        },
+        {
+          "surface": "výhybky č. 104",
+          "char_start": 13959,
+          "char_end": 13973,
+          "heading": "3. Mŕtvi, zranení a materiálne škody v členení podľa článkov 35 až 39 predpisu ŽSR Z 17",
+          "page": 5,
+          "evidence": "nčín a Zlatovce (1c. spojovacia koľaj) od 15:44 h do 18:20 h dňa 08.03.2017. Po incidente došlo k uzamknutiu poškodenej výhybky č. 104 v obvode Zlatovce uzamykateľnými výmenovými prenosnými zámkami v počte 3 ks, pričom po obnovení prevádzky od 18:20 h sa"
+        },
+        {
+          "surface": "výhybky č. 104",
+          "char_start": 18124,
+          "char_end": 18138,
+          "heading": "a) Železniční zamestnanci, vrátane dodávateľov",
+          "page": 6,
+          "evidence": "l. 47910 ZSSKC ako mala byť, ale systém ju vykazuje ako voľnú. Súčasne začala vizuálna a akustická signalizácia rozrezu výhybky č. 104, ihneď vyzval rušňovodiča vlaku Os 3320 ZSSK vlak zastaviť. Nato zistil, že k zrážke nedošlo a nahlásil incident v zmys"
+        },
+        {
+          "surface": "výhybku č. 104",
+          "char_start": 21837,
+          "char_end": 21851,
+          "heading": "4. Funkcie vozidiel a technických zariadení",
+          "page": 8,
+          "evidence": "la Sc101 návestiaceho návesť 1, Stoj , obsadil koľajový úsek V104 a následne o 15:42:47 h rozrezal a násilne prestavil výhybku č. 104 ; -  vlak Rv 2. nsl. 47910 ZSSKC pokračoval ďalej v jazde až na 1c. spojovaciu koľaj. Tu zastavil a ostal stáť oproti"
+        },
+        {
+          "surface": "výhybky č. 104",
+          "char_start": 26526,
+          "char_end": 26540,
+          "heading": "3. Závery",
+          "page": 10,
+          "evidence": "akov na svetelnom cestovom návestidle Sc101, pokračovanie v chode smerom do ŽST Trenčín, obvod Trenčín, s rozrezaním výhybky č. 104 a vojdením do postavenej vlakovej cesty pre vlak Os 3320 ZSSK, čím boli porušené predpisy ŽSR Z 1, čl. 44, čl. 58 a pre"
+        }
+      ]
+    },
+    {
+      "name": "1c. spojovacia koľaj",
+      "surfaces": [
+        "1c. spojovacia koľaj",
+        "1c. koľaji",
+        "1c. koľaj",
+        "koľaji 1c",
+        "1c. spojovacej koľaji",
+        "1c.  spojovacej  koľaji"
+      ],
+      "category": "track",
+      "relation": "site",
+      "relation_detail": "track where trains stopped opposite each other",
+      "confidence": 1.0,
+      "mentions": [
+        {
+          "surface": "1c. spojovacia koľaj",
+          "char_start": 1800,
+          "char_end": 1820,
+          "heading": "I. Súhrn",
+          "page": 3,
+          "evidence": "HKV 91 56 6 363 091 - 0 tohto vlaku; tým došlo k úplnému prerušeniu prevádzky v úseku medzi obvodmi Trenčín a Zlatovce (1c. spojovacia koľaj) od 15:44 h do 18:20 h (156 min) a následne bola uzamknutá poškodená výhybka č. 104 v obvode Zlatovce uzamykateľnými vý"
+        },
+        {
+          "surface": "1c. koľaji",
+          "char_start": 3305,
+          "char_end": 3315,
+          "heading": "1. Incident",
+          "page": 3,
+          "evidence": "bvod Zlatovce v rámci modernizácie a chod vlakov v medzistaničnom úseku obvod Trenčín a obvod Zlatovce sa realizoval po 1c. koľaji. Výpravca ŽST Trenčín postavil vlakovú cestu pre vlak Os 3320 ZSSK riadnou obsluhou zabezpečovacieho zariadenia od s"
+        },
+        {
+          "surface": "1c. spojovacej koľaji",
+          "char_start": 4550,
+          "char_end": 4571,
+          "heading": "1. Incident",
+          "page": 3,
+          "evidence": "Os 3320 ZSSK na 103. koľaj mala byť postavená vlaková cesta pre vlak Rv 2. nsl. 47910 ZSSKC zo 101. staničnej koľaje po 1c. spojovacej koľaji do ŽST Trenčín, obvod Trenčín, avšak rušňovodič vlaku Rv 2. nsl. 47910 ZSSKC nezaregistroval návesť 1, Stoj návestenú n"
+        },
+        {
+          "surface": "1c.  spojovacej  koľaji",
+          "char_start": 4550,
+          "char_end": 4571,
+          "heading": "1. Incident",
+          "page": 3,
+          "evidence": "Os 3320 ZSSK na 103. koľaj mala byť postavená vlaková cesta pre vlak Rv 2. nsl. 47910 ZSSKC zo 101. staničnej koľaje po 1c. spojovacej koľaji do ŽST Trenčín, obvod Trenčín, avšak rušňovodič vlaku Rv 2. nsl. 47910 ZSSKC nezaregistroval návesť 1, Stoj návestenú n"
+        },
+        {
+          "surface": "koľaji 1c",
+          "char_start": 5645,
+          "char_end": 5654,
+          "heading": "1. Incident",
+          "page": 3,
+          "evidence": "vlaku Os 3320 ZSSK okamžite vykonával opatrenia na zastavenie vlaku použitím rýchločinného brzdenia, pričom zastavil na koľaji 1c v sžkm 123,048. Vlaky zastavili na starom železničnom moste, na 1c. koľaji, ich vzdialenosť od seba bola 100 m a po zas"
+        },
+        {
+          "surface": "1c. koľaji",
+          "char_start": 5719,
+          "char_end": 5729,
+          "heading": "1. Incident",
+          "page": 3,
+          "evidence": "ím rýchločinného brzdenia, pričom zastavil na koľaji 1c v sžkm 123,048. Vlaky zastavili na starom železničnom moste, na 1c. koľaji, ich vzdialenosť od seba bola 100 m a po zastavení rušňovodič vlaku Os 3320 ZSSK okamžite vznik incidentu oznámi"
+        },
+        {
+          "surface": "1c. koľaj",
+          "char_start": 11260,
+          "char_end": 11269,
+          "heading": "2. Popis incidentu",
+          "page": 5,
+          "evidence": "äťsvetelné typu AŽD 71 a nachádzalo sa v nžkm 121,753, obsluhované bolo výpravcom z dopravnej kancelárie v ŽST Trenčín. 1c. koľaj bola koľaj spojovacia, prechodová koľaj pre všetky vlaky, dĺžka koľaje bola 493 m a bola ohraničená svetelným cestový"
+        },
+        {
+          "surface": "1c. koľaj",
+          "char_start": 11589,
+          "char_end": 11598,
+          "heading": "2. Popis incidentu",
+          "page": 5,
+          "evidence": "ničného zvršku bola tvaru S49, upevnenie rebrové tuhé ŽS 4, podvaly drevené, rozdelenie podvalov d , rok vloženia 1999, 1c. koľaj v mieste zastavenia vlakov bola vodorovná a v priamej. Miesto zastavenia vlakov po vzniku incidentu bolo na 1c. koľaji"
+        },
+        {
+          "surface": "1c. koľaji",
+          "char_start": 11708,
+          "char_end": 11718,
+          "heading": "2. Popis incidentu",
+          "page": 5,
+          "evidence": "1c. koľaj v mieste zastavenia vlakov bola vodorovná a v priamej. Miesto zastavenia vlakov po vzniku incidentu bolo na 1c. koľaji v mieste, kde bola koľaj uložená na mostniciach Mostu, cez ktorý jazdili vlaky ponad rieku Váh. Most bol vybudovaný v r"
+        },
+        {
+          "surface": "1c. spojovacej koľaji",
+          "char_start": 12975,
+          "char_end": 12998,
+          "heading": "f) Spustenie núdzového plánu železnice s nadväzným reťazcom udalostí",
+          "page": 5,
+          "evidence": "ŽSR Z 17, bolo vykonané z ohlasovacieho pracoviska ŽST Trenčín. Rušňovodič vlaku Os 3320 ZSSK okamžite po zastavení na 1c. spojovacej koľaji oznámil výpravcovi ŽST Trenčín M.G prostredníctvom rádiostanice vznik incidentu, ten hneď vyrozumel o 15:48 h kon"
+        },
+        {
+          "surface": "1c.  spojovacej  koľaji",
+          "char_start": 12975,
+          "char_end": 12998,
+          "heading": "f) Spustenie núdzového plánu železnice s nadväzným reťazcom udalostí",
+          "page": 5,
+          "evidence": "ŽSR Z 17, bolo vykonané z ohlasovacieho pracoviska ŽST Trenčín. Rušňovodič vlaku Os 3320 ZSSK okamžite po zastavení na 1c. spojovacej koľaji oznámil výpravcovi ŽST Trenčín M.G prostredníctvom rádiostanice vznik incidentu, ten hneď vyrozumel o 15:48 h kon"
+        },
+        {
+          "surface": "1c. spojovacia koľaj",
+          "char_start": 13856,
+          "char_end": 13876,
+          "heading": "3. Mŕtvi, zranení a materiálne škody v členení podľa článkov 35 až 39 predpisu ŽSR Z 17",
+          "page": 5,
+          "evidence": "ravcov resp. iných zariadení nedošlo. Incidentom došlo k úplnému prerušeniu prevádzky medzi obvodmi Trenčín a Zlatovce (1c. spojovacia koľaj) od 15:44 h do 18:20 h dňa 08.03.2017. Po incidente došlo k uzamknutiu poškodenej výhybky č. 104 v obvode Zlatovce uzam"
+        },
+        {
+          "surface": "1c. koľaji",
+          "char_start": 17066,
+          "char_end": 17076,
+          "heading": "a) Železniční zamestnanci, vrátane dodávateľov",
+          "page": 6,
+          "evidence": "maximálne využitie brzdiaceho účinku zároveň použil aj pieskovanie a po zastavení oznámil výpravcovi ŽST Trenčín, že na 1c. koľaji sa nachádza iný vlak a že sa jedná o nehodu. M.G. výpravca ŽST Trenčín , v zápise uviedol, že v čase vzniku incidentu v"
+        },
+        {
+          "surface": "1c. spojovacej koľaji",
+          "char_start": 17308,
+          "char_end": 17329,
+          "heading": "a) Železniční zamestnanci, vrátane dodávateľov",
+          "page": 6,
+          "evidence": "identu vykonával funkciu dispozičného výpravcu. Medzi obvodmi Trenčín a Zlatovce bola jazda vlakov zabezpečovaná iba po 1c. spojovacej koľaji. Nakoľko v obvode Zlatovce bolo možné využívať pre vlaky s prepravou cestujúcich iba 103. koľaj, plánoval vchod vlaku O"
+        },
+        {
+          "surface": "1c.  spojovacej  koľaji",
+          "char_start": 17308,
+          "char_end": 17329,
+          "heading": "a) Železniční zamestnanci, vrátane dodávateľov",
+          "page": 6,
+          "evidence": "identu vykonával funkciu dispozičného výpravcu. Medzi obvodmi Trenčín a Zlatovce bola jazda vlakov zabezpečovaná iba po 1c. spojovacej koľaji. Nakoľko v obvode Zlatovce bolo možné využívať pre vlaky s prepravou cestujúcich iba 103. koľaj, plánoval vchod vlaku O"
+        },
+        {
+          "surface": "1c. spojovacej koľaji",
+          "char_start": 17683,
+          "char_end": 17704,
+          "heading": "a) Železniční zamestnanci, vrátane dodávateľov",
+          "page": 6,
+          "evidence": "vlaku Os 3320 ZSSK na 103. koľaj plánoval postaviť vlakovú cestu pre Rv 2. nsl. 47910 ZSSKC zo 101. staničnej koľaje po 1c. spojovacej koľaji do obvodu Trenčín, nato po odchode vlaku Os 3320 ZSSK zo ŽST Trenčín na 1c. koľaj sa mu ozval rušňovodič tohto vlaku a"
+        },
+        {
+          "surface": "1c.  spojovacej  koľaji",
+          "char_start": 17683,
+          "char_end": 17704,
+          "heading": "a) Železniční zamestnanci, vrátane dodávateľov",
+          "page": 6,
+          "evidence": "vlaku Os 3320 ZSSK na 103. koľaj plánoval postaviť vlakovú cestu pre Rv 2. nsl. 47910 ZSSKC zo 101. staničnej koľaje po 1c. spojovacej koľaji do obvodu Trenčín, nato po odchode vlaku Os 3320 ZSSK zo ŽST Trenčín na 1c. koľaj sa mu ozval rušňovodič tohto vlaku a"
+        },
+        {
+          "surface": "1c. koľaj",
+          "char_start": 17777,
+          "char_end": 17786,
+          "heading": "a) Železniční zamestnanci, vrátane dodávateľov",
+          "page": 6,
+          "evidence": "101. staničnej koľaje po 1c. spojovacej koľaji do obvodu Trenčín, nato po odchode vlaku Os 3320 ZSSK zo ŽST Trenčín na 1c. koľaj sa mu ozval rušňovodič tohto vlaku a pýtal sa ho, že čo ide pred ním. Odpovedal mu, že nič. V tom sa pozrel na monitor"
+        },
+        {
+          "surface": "1c. spojovacej koľaji",
+          "char_start": 26292,
+          "char_end": 26313,
+          "heading": "a) Opatrenia prijaté personálom pri riadení dopravy a signalizácii",
+          "page": 9,
+          "evidence": "aku Os 3320 ZSSK na 103. koľaj mala byť postavená vlaková cesta pre Rv 2. nsl. 47910 ZSSKC z 101. staničnej koľaje po 1c. spojovacej koľaji do ŽST Trenčín, obvod Trenčín. ## 3. Závery Incident zapríčinilo nesledovanie návestných znakov na svetelnom cestovom"
+        },
+        {
+          "surface": "1c.  spojovacej  koľaji",
+          "char_start": 26292,
+          "char_end": 26313,
+          "heading": "a) Opatrenia prijaté personálom pri riadení dopravy a signalizácii",
+          "page": 9,
+          "evidence": "aku Os 3320 ZSSK na 103. koľaj mala byť postavená vlaková cesta pre Rv 2. nsl. 47910 ZSSKC z 101. staničnej koľaje po 1c. spojovacej koľaji do ŽST Trenčín, obvod Trenčín. ## 3. Závery Incident zapríčinilo nesledovanie návestných znakov na svetelnom cestovom"
+        }
+      ]
+    },
+    {
+      "name": "121,753",
+      "surfaces": [
+        "121,753",
+        "nžkm 121,753"
+      ],
+      "category": "kilometre post",
+      "relation": "site",
+      "relation_detail": "SPAD location",
+      "confidence": 1.0,
+      "mentions": [
+        {
+          "surface": "nžkm 121,753",
+          "char_start": 298,
+          "char_end": 310,
+          "heading": "Súhrn",
+          "page": 2,
+          "evidence": "Stoj sve- telného cestového návestidla. Miesto udalosti:, 1 = v ŽST Trenčín, obvod Zlatovce, na 101. staničnej koľaji v nžkm 121,753. Zúčastnení:, 1 = ŽSR (manažér infraštruktúry), dopravca Železničná spo- ločnosť Cargo, a. s. (ZSSKC). Následky:, 1 = p"
+        },
+        {
+          "surface": "121,753",
+          "char_start": 303,
+          "char_end": 310,
+          "heading": "Súhrn",
+          "page": 2,
+          "evidence": "sve- telného cestového návestidla. Miesto udalosti:, 1 = v ŽST Trenčín, obvod Zlatovce, na 101. staničnej koľaji v nžkm 121,753. Zúčastnení:, 1 = ŽSR (manažér infraštruktúry), dopravca Železničná spo- ločnosť Cargo, a. s. (ZSSKC). Následky:, 1 = p"
+        },
+        {
+          "surface": "nžkm 121,753",
+          "char_start": 1476,
+          "char_end": 1488,
+          "heading": "I. Súhrn",
+          "page": 3,
+          "evidence": "a 08.03.2017 prišlo počas chodu vlaku Rv 2. nsl. 47910 ZSSKC po 101. staničnej koľaji v ŽST Trenčín, obvod Zlatovce, v nžkm 121,753 k vzniku incidentu kategórie C 4 - prejdeniu návesti zakazujúcej jazdu, návesti 1, Stoj cestového návestidla Sc101 a k"
+        },
+        {
+          "surface": "121,753",
+          "char_start": 1481,
+          "char_end": 1488,
+          "heading": "I. Súhrn",
+          "page": 3,
+          "evidence": "03.2017 prišlo počas chodu vlaku Rv 2. nsl. 47910 ZSSKC po 101. staničnej koľaji v ŽST Trenčín, obvod Zlatovce, v nžkm 121,753 k vzniku incidentu kategórie C 4 - prejdeniu návesti zakazujúcej jazdu, návesti 1, Stoj cestového návestidla Sc101 a k"
+        },
+        {
+          "surface": "nžkm 121,753",
+          "char_start": 2997,
+          "char_end": 3009,
+          "heading": "1. Incident",
+          "page": 3,
+          "evidence": "chov - Bratislava hlavná stanica, ŽST Trenčín, obvod Zlatovce, 101. staničná koľaj, svetelné cestové návestidlo Sc101 v nžkm 121,753. - b) Popis incidentu a miesta vrátane nasadenia záchranných a havarijných služieb Daného dňa 08.03.2017 bola vykonávan"
+        },
+        {
+          "surface": "121,753",
+          "char_start": 3002,
+          "char_end": 3009,
+          "heading": "1. Incident",
+          "page": 3,
+          "evidence": "- Bratislava hlavná stanica, ŽST Trenčín, obvod Zlatovce, 101. staničná koľaj, svetelné cestové návestidlo Sc101 v nžkm 121,753. - b) Popis incidentu a miesta vrátane nasadenia záchranných a havarijných služieb Daného dňa 08.03.2017 bola vykonávan"
+        },
+        {
+          "surface": "nžkm 121,753",
+          "char_start": 8764,
+          "char_end": 8776,
+          "heading": "2. Popis incidentu",
+          "page": 4,
+          "evidence": "rilo návestidlo Lc1c umiestnené v sžkm 122,182 a miesto vzniku incidentu sa nachádzalo v ŽST Trenčín, obvod Zlatovce, v nžkm 121,753 na 101. staničnej koľaji. V ŽST Trenčín bolo vybudované SZZ 3. kategórie - elektronické stavadlo. Elektronické stavadlo"
+        },
+        {
+          "surface": "121,753",
+          "char_start": 8769,
+          "char_end": 8776,
+          "heading": "2. Popis incidentu",
+          "page": 4,
+          "evidence": "návestidlo Lc1c umiestnené v sžkm 122,182 a miesto vzniku incidentu sa nachádzalo v ŽST Trenčín, obvod Zlatovce, v nžkm 121,753 na 101. staničnej koľaji. V ŽST Trenčín bolo vybudované SZZ 3. kategórie - elektronické stavadlo. Elektronické stavadlo"
+        },
+        {
+          "surface": "nžkm 121,753",
+          "char_start": 11181,
+          "char_end": 11193,
+          "heading": "2. Popis incidentu",
+          "page": 5,
+          "evidence": "e s pevnou hranou typu s dĺžkou 250 m. Svetelné cestové návestidlo Sc101 bolo päťsvetelné typu AŽD 71 a nachádzalo sa v nžkm 121,753, obsluhované bolo výpravcom z dopravnej kancelárie v ŽST Trenčín. 1c. koľaj bola koľaj spojovacia, prechodová koľaj pre"
+        },
+        {
+          "surface": "121,753",
+          "char_start": 11186,
+          "char_end": 11193,
+          "heading": "2. Popis incidentu",
+          "page": 5,
+          "evidence": "evnou hranou typu s dĺžkou 250 m. Svetelné cestové návestidlo Sc101 bolo päťsvetelné typu AŽD 71 a nachádzalo sa v nžkm 121,753, obsluhované bolo výpravcom z dopravnej kancelárie v ŽST Trenčín. 1c. koľaj bola koľaj spojovacia, prechodová koľaj pre"
+        }
+      ]
+    },
+    {
+      "name": "121,887",
+      "surfaces": [
+        "121,887",
+        "nžkm 121,887"
+      ],
+      "category": "kilometre post",
+      "relation": "site",
+      "relation_detail": "location of switch 104",
+      "confidence": 1.0,
+      "mentions": [
+        {
+          "surface": "nžkm 121,887",
+          "char_start": 11936,
+          "char_end": 11948,
+          "heading": "2. Popis incidentu",
+          "page": 5,
+          "evidence": "ost bol vybudovaný v roku 1905, pričom jeho dĺžka bola 257,80 m, výška pod mostom 5,00 m. Výhybka č. 104 bola osadená v nžkm 121,887 v 101. staničnej koľaji, oblúková jednostranná, Oblj 60 1:12-333/1007 Ľľ, vložená v roku 2015, bola ústredne prestavova"
+        },
+        {
+          "surface": "121,887",
+          "char_start": 11941,
+          "char_end": 11948,
+          "heading": "2. Popis incidentu",
+          "page": 5,
+          "evidence": "ol vybudovaný v roku 1905, pričom jeho dĺžka bola 257,80 m, výška pod mostom 5,00 m. Výhybka č. 104 bola osadená v nžkm 121,887 v 101. staničnej koľaji, oblúková jednostranná, Oblj 60 1:12-333/1007 Ľľ, vložená v roku 2015, bola ústredne prestavova"
+        }
+      ]
+    },
+    {
+      "name": "122,948",
+      "surfaces": [
+        "122,948",
+        "sžkm 122,948"
+      ],
+      "category": "kilometre post",
+      "relation": "site",
+      "relation_detail": "stop location of Rv 47910",
+      "confidence": 1.0,
+      "mentions": [
+        {
+          "surface": "sžkm 122,948",
+          "char_start": 5427,
+          "char_end": 5439,
+          "heading": "1. Incident",
+          "page": 3,
+          "evidence": "v dôsledku čoho okamžite vykonával opatrenia na zastavenie vlaku použitím rýchločinného brzdenia a s vlakom zastavil v sžkm 122,948, čo bolo 676 m za svetelným cestovým návestidlom Sc101; a aj rušňovodič protiidúceho vlaku Os 3320 ZSSK okamžite vykoná"
+        },
+        {
+          "surface": "122,948",
+          "char_start": 5432,
+          "char_end": 5439,
+          "heading": "1. Incident",
+          "page": 3,
+          "evidence": "sledku čoho okamžite vykonával opatrenia na zastavenie vlaku použitím rýchločinného brzdenia a s vlakom zastavil v sžkm 122,948, čo bolo 676 m za svetelným cestovým návestidlom Sc101; a aj rušňovodič protiidúceho vlaku Os 3320 ZSSK okamžite vykoná"
+        }
+      ]
+    },
+    {
+      "name": "123,048",
+      "surfaces": [
+        "123,048",
+        "sžkm 123,048"
+      ],
+      "category": "kilometre post",
+      "relation": "site",
+      "relation_detail": "stop location of Os 3320",
+      "confidence": 1.0,
+      "mentions": [
+        {
+          "surface": "sžkm 123,048",
+          "char_start": 5657,
+          "char_end": 5669,
+          "heading": "1. Incident",
+          "page": 3,
+          "evidence": "0 ZSSK okamžite vykonával opatrenia na zastavenie vlaku použitím rýchločinného brzdenia, pričom zastavil na koľaji 1c v sžkm 123,048. Vlaky zastavili na starom železničnom moste, na 1c. koľaji, ich vzdialenosť od seba bola 100 m a po zastavení rušňovod"
+        },
+        {
+          "surface": "123,048",
+          "char_start": 5662,
+          "char_end": 5669,
+          "heading": "1. Incident",
+          "page": 3,
+          "evidence": "K okamžite vykonával opatrenia na zastavenie vlaku použitím rýchločinného brzdenia, pričom zastavil na koľaji 1c v sžkm 123,048. Vlaky zastavili na starom železničnom moste, na 1c. koľaji, ich vzdialenosť od seba bola 100 m a po zastavení rušňovod"
+        }
+      ]
+    },
+    {
+      "name": "Lc1c",
+      "surfaces": [
+        "Lc1c",
+        "cestové návestidlo Lc1c",
+        "svetelného cestového návestidla Lc1c",
+        "návestidlo Lc1c",
+        "cestovom návestidle Lc1c"
+      ],
+      "category": "signal",
+      "relation": "site",
+      "relation_detail": "signal in train path",
+      "confidence": 0.95,
+      "mentions": [
+        {
+          "surface": "cestové návestidlo Lc1c",
+          "char_start": 3510,
+          "char_end": 3533,
+          "heading": "1. Incident",
+          "page": 3,
+          "evidence": "obsluhou zabezpečovacieho zariadenia od svetelného odchodového návestidla Lc6 ŽST Trenčín, obvod Trenčín, po cestové návestidlo Lc1c ŽST Trenčín, obvod Zlatovce o 15:39:47 h, následne o 15:39:54 h od cestového návestidla Lc1c na 103. staničnú koľaj ŽST"
+        },
+        {
+          "surface": "návestidlo Lc1c",
+          "char_start": 3518,
+          "char_end": 3533,
+          "heading": "1. Incident",
+          "page": 3,
+          "evidence": "u zabezpečovacieho zariadenia od svetelného odchodového návestidla Lc6 ŽST Trenčín, obvod Trenčín, po cestové návestidlo Lc1c ŽST Trenčín, obvod Zlatovce o 15:39:47 h, následne o 15:39:54 h od cestového návestidla Lc1c na 103. staničnú koľaj ŽST"
+        },
+        {
+          "surface": "Lc1c",
+          "char_start": 3529,
+          "char_end": 3533,
+          "heading": "1. Incident",
+          "page": 3,
+          "evidence": "vacieho zariadenia od svetelného odchodového návestidla Lc6 ŽST Trenčín, obvod Trenčín, po cestové návestidlo Lc1c ŽST Trenčín, obvod Zlatovce o 15:39:47 h, následne o 15:39:54 h od cestového návestidla Lc1c na 103. staničnú koľaj ŽST"
+        },
+        {
+          "surface": "Lc1c",
+          "char_start": 3622,
+          "char_end": 3626,
+          "heading": "1. Incident",
+          "page": 3,
+          "evidence": "čín, po cestové návestidlo Lc1c ŽST Trenčín, obvod Zlatovce o 15:39:47 h, následne o 15:39:54 h od cestového návestidla Lc1c na 103. staničnú koľaj ŽST Trenčín, obvod Zlatovce. Vlak Os 3320 ZSSK bol vypravený zo ŽST Trenčín výpravcom zo 6. koľa"
+        },
+        {
+          "surface": "Lc1c",
+          "char_start": 3927,
+          "char_end": 3931,
+          "heading": "1. Incident",
+          "page": 3,
+          "evidence": "chlosť 40 km.h -1 a výstraha, potom výpravca ŽST Trenčín postavil uvedenému vlaku vlakovú cestu od cestového návestidla Lc1c na 103. koľaj v ŽST Trenčín, obvod Zlatovce, pričom došlo k zmene návestného znaku na cestovom návestidle Lc1c z návest"
+        },
+        {
+          "surface": "cestovom návestidle Lc1c",
+          "char_start": 4018,
+          "char_end": 4042,
+          "heading": "1. Incident",
+          "page": 3,
+          "evidence": "estu od cestového návestidla Lc1c na 103. koľaj v ŽST Trenčín, obvod Zlatovce, pričom došlo k zmene návestného znaku na cestovom návestidle Lc1c z návesti zakazujúcej jazdu na návesť 12, Rýchlosť 40 km.h -1 a výstraha . O 15:40:33 h postavil výpravca ŽST Trenčín r"
+        },
+        {
+          "surface": "Lc1c",
+          "char_start": 4038,
+          "char_end": 4042,
+          "heading": "1. Incident",
+          "page": 3,
+          "evidence": "vestidla Lc1c na 103. koľaj v ŽST Trenčín, obvod Zlatovce, pričom došlo k zmene návestného znaku na cestovom návestidle Lc1c z návesti zakazujúcej jazdu na návesť 12, Rýchlosť 40 km.h -1 a výstraha . O 15:40:33 h postavil výpravca ŽST Trenčín r"
+        },
+        {
+          "surface": "svetelného cestového návestidla Lc1c",
+          "char_start": 5054,
+          "char_end": 5090,
+          "heading": "1. Incident",
+          "page": 3,
+          "evidence": "tilo návesť zakazujúcu chod o 15:44:42 h, obsadením koľajového úseku V104 došlo automaticky k zmene návestného znaku svetelného cestového návestidla Lc1c z návesti dovoľujúcej chod na návesť 1, Stoj pre vlak Os 3320 ZSSK. Po výjazde z pravotočivého oblúka rušňovodič vlaku"
+        },
+        {
+          "surface": "Lc1c",
+          "char_start": 5086,
+          "char_end": 5090,
+          "heading": "1. Incident",
+          "page": 3,
+          "evidence": "15:44:42 h, obsadením koľajového úseku V104 došlo automaticky k zmene návestného znaku svetelného cestového návestidla Lc1c z návesti dovoľujúcej chod na návesť 1, Stoj pre vlak Os 3320 ZSSK. Po výjazde z pravotočivého oblúka rušňovodič vlaku"
+        },
+        {
+          "surface": "návestidlo Lc1c",
+          "char_start": 8649,
+          "char_end": 8664,
+          "heading": "2. Popis incidentu",
+          "page": 4,
+          "evidence": "á stanica a bola rozčlenená na dva samostatné obvody, obvod Trenčín a obvod Zlatovce; kde hranicu medzi obvodmi tvorilo návestidlo Lc1c umiestnené v sžkm 122,182 a miesto vzniku incidentu sa nachádzalo v ŽST Trenčín, obvod Zlatovce, v nžkm 121,753 na 101."
+        },
+        {
+          "surface": "Lc1c",
+          "char_start": 8660,
+          "char_end": 8664,
+          "heading": "2. Popis incidentu",
+          "page": 4,
+          "evidence": "bola rozčlenená na dva samostatné obvody, obvod Trenčín a obvod Zlatovce; kde hranicu medzi obvodmi tvorilo návestidlo Lc1c umiestnené v sžkm 122,182 a miesto vzniku incidentu sa nachádzalo v ŽST Trenčín, obvod Zlatovce, v nžkm 121,753 na 101."
+        },
+        {
+          "surface": "Lc1c",
+          "char_start": 11448,
+          "char_end": 11452,
+          "heading": "2. Popis incidentu",
+          "page": 5,
+          "evidence": "dĺžka koľaje bola 493 m a bola ohraničená svetelným cestovým návestidlom Sc1c a svetelným cestovým návestidlom Lc1c. Sústava železničného zvršku bola tvaru S49, upevnenie rebrové tuhé ŽS 4, podvaly drevené, rozdelenie podvalov d , ro"
+        },
+        {
+          "surface": "svetelného cestového návestidla Lc1c",
+          "char_start": 19438,
+          "char_end": 19474,
+          "heading": "d) Rozhrania medzi rôznymi užívateľmi infraštruktúry",
+          "page": 7,
+          "evidence": "ST Trenčín, obvod Zlatovce len po svetelné cestové návestidlo Sc101. Vlaku Os 3320 ZSSK bola postavená vlaková cesta od svetelného cestového návestidla Lc1c na 103. koľaj ŽST Trenčín, obvod Zlatovce. ## Predpis ZSSKC V 2: -  čl. 22, kde je okrem iného uvedené, že rušňovodič"
+        },
+        {
+          "surface": "Lc1c",
+          "char_start": 19470,
+          "char_end": 19474,
+          "heading": "d) Rozhrania medzi rôznymi užívateľmi infraštruktúry",
+          "page": 7,
+          "evidence": "o svetelné cestové návestidlo Sc101. Vlaku Os 3320 ZSSK bola postavená vlaková cesta od svetelného cestového návestidla Lc1c na 103. koľaj ŽST Trenčín, obvod Zlatovce. ## Predpis ZSSKC V 2: -  čl. 22, kde je okrem iného uvedené, že rušňovodič"
+        },
+        {
+          "surface": "Lc1c",
+          "char_start": 20803,
+          "char_end": 20807,
+          "heading": "4. Funkcie vozidiel a technických zariadení",
+          "page": 7,
+          "evidence": "c6 sa rozsvietil povoľujúci znak; -  o 15:39:54 h postavil vlakovú cestu pre vlak Os 3320 ZSSK od cestového návestidla Lc1c ŽST Trenčín, obvod Trenčín, do obvodu Zlatovce, na 103. koľaj. Na návestidle Lc1c sa rozsvietil povoľujúci znak; -  o"
+        },
+        {
+          "surface": "Lc1c",
+          "char_start": 20885,
+          "char_end": 20889,
+          "heading": "4. Funkcie vozidiel a technických zariadení",
+          "page": 7,
+          "evidence": "Os 3320 ZSSK od cestového návestidla Lc1c ŽST Trenčín, obvod Trenčín, do obvodu Zlatovce, na 103. koľaj. Na návestidle Lc1c sa rozsvietil povoľujúci znak; -  o 15:40:33 h postavil vlakovú cestu pre vlak Rv 2. nsl. 47910 ZSSKC z"
+        }
+      ]
+    },
+    {
+      "name": "Lc6",
+      "surfaces": [
+        "Lc6",
+        "svetelného  odchodového  návestidla  Lc6",
+        "svetelné návestidlo Lc6",
+        "cestového návestidla Lc6",
+        "návestidla Lc6"
+      ],
+      "category": "signal",
+      "relation": "route_point",
+      "relation_detail": "departure signal of Os 3320",
+      "confidence": 0.95,
+      "mentions": [
+        {
+          "surface": "svetelného  odchodového  návestidla  Lc6",
+          "char_start": 3434,
+          "char_end": 3474,
+          "heading": "1. Incident",
+          "page": 3,
+          "evidence": "i. Výpravca ŽST Trenčín postavil vlakovú cestu pre vlak Os 3320 ZSSK riadnou obsluhou zabezpečovacieho zariadenia od svetelného odchodového návestidla Lc6 ŽST Trenčín, obvod Trenčín, po cestové návestidlo Lc1c ŽST Trenčín, obvod Zlatovce o 15:39:47 h, následne o 15:39:5"
+        },
+        {
+          "surface": "návestidla Lc6",
+          "char_start": 3459,
+          "char_end": 3474,
+          "heading": "1. Incident",
+          "page": 3,
+          "evidence": "ostavil vlakovú cestu pre vlak Os 3320 ZSSK riadnou obsluhou zabezpečovacieho zariadenia od svetelného odchodového návestidla Lc6 ŽST Trenčín, obvod Trenčín, po cestové návestidlo Lc1c ŽST Trenčín, obvod Zlatovce o 15:39:47 h, následne o 15:39:5"
+        },
+        {
+          "surface": "Lc6",
+          "char_start": 3471,
+          "char_end": 3474,
+          "heading": "1. Incident",
+          "page": 3,
+          "evidence": "ovú cestu pre vlak Os 3320 ZSSK riadnou obsluhou zabezpečovacieho zariadenia od svetelného odchodového návestidla Lc6 ŽST Trenčín, obvod Trenčín, po cestové návestidlo Lc1c ŽST Trenčín, obvod Zlatovce o 15:39:47 h, následne o 15:39:5"
+        },
+        {
+          "surface": "svetelné návestidlo Lc6",
+          "char_start": 3760,
+          "char_end": 3783,
+          "heading": "1. Incident",
+          "page": 3,
+          "evidence": "čnú koľaj ŽST Trenčín, obvod Zlatovce. Vlak Os 3320 ZSSK bol vypravený zo ŽST Trenčín výpravcom zo 6. koľaje, pričom mu svetelné návestidlo Lc6 návestilo návesť 12, Rýchlosť 40 km.h -1 a výstraha, potom výpravca ŽST Trenčín postavil uvedenému vlaku vlakovú cestu"
+        },
+        {
+          "surface": "Lc6",
+          "char_start": 3780,
+          "char_end": 3783,
+          "heading": "1. Incident",
+          "page": 3,
+          "evidence": "n, obvod Zlatovce. Vlak Os 3320 ZSSK bol vypravený zo ŽST Trenčín výpravcom zo 6. koľaje, pričom mu svetelné návestidlo Lc6 návestilo návesť 12, Rýchlosť 40 km.h -1 a výstraha, potom výpravca ŽST Trenčín postavil uvedenému vlaku vlakovú cestu"
+        },
+        {
+          "surface": "cestového návestidla Lc6",
+          "char_start": 20591,
+          "char_end": 20615,
+          "heading": "4. Funkcie vozidiel a technických zariadení",
+          "page": 7,
+          "evidence": "ín M. G. riadnou obsluhou zabezpečovacieho zariadenia: -  o 15:39:47 h postavil vlakovú cestu pre vlak Os 3320 ZSSK od cestového návestidla Lc6 ŽST Trenčín, obvod Trenčín na 1c. spojovaciu koľaj. Na návestidle Lc6 sa rozsvietil povoľujúci znak; -  o 15:39:54 h p"
+        },
+        {
+          "surface": "návestidla Lc6",
+          "char_start": 20601,
+          "char_end": 20615,
+          "heading": "4. Funkcie vozidiel a technických zariadení",
+          "page": 7,
+          "evidence": "iadnou obsluhou zabezpečovacieho zariadenia: -  o 15:39:47 h postavil vlakovú cestu pre vlak Os 3320 ZSSK od cestového návestidla Lc6 ŽST Trenčín, obvod Trenčín na 1c. spojovaciu koľaj. Na návestidle Lc6 sa rozsvietil povoľujúci znak; -  o 15:39:54 h p"
+        },
+        {
+          "surface": "Lc6",
+          "char_start": 20612,
+          "char_end": 20615,
+          "heading": "4. Funkcie vozidiel a technických zariadení",
+          "page": 7,
+          "evidence": "uhou zabezpečovacieho zariadenia: -  o 15:39:47 h postavil vlakovú cestu pre vlak Os 3320 ZSSK od cestového návestidla Lc6 ŽST Trenčín, obvod Trenčín na 1c. spojovaciu koľaj. Na návestidle Lc6 sa rozsvietil povoľujúci znak; -  o 15:39:54 h p"
+        },
+        {
+          "surface": "Lc6",
+          "char_start": 20682,
+          "char_end": 20685,
+          "heading": "4. Funkcie vozidiel a technických zariadení",
+          "page": 7,
+          "evidence": "stu pre vlak Os 3320 ZSSK od cestového návestidla Lc6 ŽST Trenčín, obvod Trenčín na 1c. spojovaciu koľaj. Na návestidle Lc6 sa rozsvietil povoľujúci znak; -  o 15:39:54 h postavil vlakovú cestu pre vlak Os 3320 ZSSK od cestového návestidla Lc"
+        },
+        {
+          "surface": "návestidla Lc6",
+          "char_start": 21481,
+          "char_end": 21495,
+          "heading": "4. Funkcie vozidiel a technických zariadení",
+          "page": 8,
+          "evidence": "101. staničnej koľaje v ŽST Trenčín, obvod Zlatovce. Presne v ten istý čas prešiel vlak Os 3320 ZSSK okolo návestidla Lc6 a obsadil koľajový úsek V21-24 za návestidlom; -  vlak Rv 2. nsl. 47910 ZSSKC na 101. staničnej koľaji v ŽS"
+        },
+        {
+          "surface": "Lc6",
+          "char_start": 21492,
+          "char_end": 21495,
+          "heading": "4. Funkcie vozidiel a technických zariadení",
+          "page": 8,
+          "evidence": "101. staničnej koľaje v ŽST Trenčín, obvod Zlatovce. Presne v ten istý čas prešiel vlak Os 3320 ZSSK okolo návestidla Lc6 a obsadil koľajový úsek V21-24 za návestidlom; -  vlak Rv 2. nsl. 47910 ZSSKC na 101. staničnej koľaji v ŽS"
+        }
+      ]
+    },
+    {
+      "name": "1S",
+      "surfaces": [
+        "1S",
+        "svetelného vchodového návestidla 1S",
+        "vchodovom návestidle 1S"
+      ],
+      "category": "signal",
+      "relation": "route_point",
+      "relation_detail": "entry signal of Rv 47910",
+      "confidence": 0.95,
+      "mentions": [
+        {
+          "surface": "svetelného vchodového návestidla 1S",
+          "char_start": 4255,
+          "char_end": 4290,
+          "heading": "1. Incident",
+          "page": 3,
+          "evidence": "avil výpravca ŽST Trenčín riadnou obsluhou zabezpečovacieho zariadenia vlakovú cestu pre vlak Rv 2. nsl. 47910 ZSSKC od svetelného vchodového návestidla 1S ŽST Trenčín, obvod Zlatovce na 101. staničnú koľaj po svetelné cestové návestidlo Sc101 ŽST Trenčín, obvod Zlatovce. Ta"
+        },
+        {
+          "surface": "1S",
+          "char_start": 4288,
+          "char_end": 4290,
+          "heading": "1. Incident",
+          "page": 3,
+          "evidence": "obsluhou zabezpečovacieho zariadenia vlakovú cestu pre vlak Rv 2. nsl. 47910 ZSSKC od svetelného vchodového návestidla 1S ŽST Trenčín, obvod Zlatovce na 101. staničnú koľaj po svetelné cestové návestidlo Sc101 ŽST Trenčín, obvod Zlatovce. Ta"
+        },
+        {
+          "surface": "vchodovom návestidle 1S",
+          "char_start": 21211,
+          "char_end": 21234,
+          "heading": "4. Funkcie vozidiel a technických zariadení",
+          "page": 7,
+          "evidence": "Trenčín, obvod Zlatovce. Pri stavaní vlakovej cesty sa mu zobrazil upozorňujúci text na uzavretie PZZ v km 121,165. Na vchodovom návestidle 1S ŽST Trenčín, obvod Zlatovce sa rozsvietil povoľujúci znak; -  o 15:43:42 h obsadil vlak Rv 2. nsl. 47910 ZSSKC koľajov"
+        },
+        {
+          "surface": "1S",
+          "char_start": 21232,
+          "char_end": 21234,
+          "heading": "4. Funkcie vozidiel a technických zariadení",
+          "page": 7,
+          "evidence": "vce. Pri stavaní vlakovej cesty sa mu zobrazil upozorňujúci text na uzavretie PZZ v km 121,165. Na vchodovom návestidle 1S ŽST Trenčín, obvod Zlatovce sa rozsvietil povoľujúci znak; -  o 15:43:42 h obsadil vlak Rv 2. nsl. 47910 ZSSKC koľajov"
+        }
+      ]
+    },
+    {
+      "name": "103. staničná koľaj",
+      "surfaces": [
+        "103. staničnú koľaj",
+        "103. staničná koľaj",
+        "103. koľaj",
+        "103. koľaje"
+      ],
+      "category": "track",
+      "relation": "route_point",
+      "relation_detail": "scheduled route track of Os 3320",
+      "confidence": 0.9,
+      "mentions": [
+        {
+          "surface": "103. koľaje",
+          "char_start": 2045,
+          "char_end": 2056,
+          "heading": "I. Súhrn",
+          "page": 3,
+          "evidence": "amykateľnými výmenovými prenosnými zámkami. Po obnovení prevádzky od 18:20 h sa jazdilo cez uvedenú výhybku len na a zo 103. koľaje a to obmedzenou rýchlosťou 10 km.h-1/30 km.h-1 a bola zjazdná bez obmedzenia od 12:00 h dňa 09.03.2017, kedy došlo k úp"
+        },
+        {
+          "surface": "103. staničnú koľaj",
+          "char_start": 3630,
+          "char_end": 3649,
+          "heading": "1. Incident",
+          "page": 3,
+          "evidence": "cestové návestidlo Lc1c ŽST Trenčín, obvod Zlatovce o 15:39:47 h, následne o 15:39:54 h od cestového návestidla Lc1c na 103. staničnú koľaj ŽST Trenčín, obvod Zlatovce. Vlak Os 3320 ZSSK bol vypravený zo ŽST Trenčín výpravcom zo 6. koľaje, pričom mu svetelné"
+        },
+        {
+          "surface": "103. koľaj",
+          "char_start": 3935,
+          "char_end": 3945,
+          "heading": "1. Incident",
+          "page": 3,
+          "evidence": "0 km.h -1 a výstraha, potom výpravca ŽST Trenčín postavil uvedenému vlaku vlakovú cestu od cestového návestidla Lc1c na 103. koľaj v ŽST Trenčín, obvod Zlatovce, pričom došlo k zmene návestného znaku na cestovom návestidle Lc1c z návesti zakazujúcej"
+        },
+        {
+          "surface": "103. koľaj",
+          "char_start": 4446,
+          "char_end": 4456,
+          "heading": "1. Incident",
+          "page": 3,
+          "evidence": "staničnú koľaj po svetelné cestové návestidlo Sc101 ŽST Trenčín, obvod Zlatovce. Takto po vchode vlaku Os 3320 ZSSK na 103. koľaj mala byť postavená vlaková cesta pre vlak Rv 2. nsl. 47910 ZSSKC zo 101. staničnej koľaje po 1c. spojovacej koľaji do Ž"
+        },
+        {
+          "surface": "103. koľaj",
+          "char_start": 6203,
+          "char_end": 6213,
+          "heading": "1. Incident",
+          "page": 4,
+          "evidence": "Z Trenčín a HIBŽD SBI Žilina dané súhlasy: o 17:30 h súhlas na núdzové prestavenie výhybky č. 104 do odbočného smeru na 103. koľaj a na odchod vlakov Os 3320 ZSSK a Rv 2. nsl. 47910 ZSSKC späť smerom do ŽST Trenčín, obvod Trenčín, pričom vlak Os 3320"
+        },
+        {
+          "surface": "103. staničná koľaj",
+          "char_start": 10655,
+          "char_end": 10674,
+          "heading": "2. Popis incidentu",
+          "page": 4,
+          "evidence": "ohraničenie svetelným cestovým návestidlom Sc101 a svetelným odchodovým návestidlom L101, bez vybudovaného nástupišťa. 103. staničná koľaj obvodu Zlatovce bola vchodovou, odchodovou a prechodovou koľajou pre všetky vlaky, tvaru 60E2, na betónových podvaloch"
+        },
+        {
+          "surface": "103. koľaje",
+          "char_start": 14134,
+          "char_end": 14145,
+          "heading": "3. Mŕtvi, zranení a materiálne škody v členení podľa článkov 35 až 39 predpisu ŽSR Z 17",
+          "page": 5,
+          "evidence": "ými prenosnými zámkami v počte 3 ks, pričom po obnovení prevádzky od 18:20 h sa jazdilo cez uvedenú výhybku len na a zo 103. koľaje a to obmedzenou rýchlosťou 10 km.h -1 /30 km.h -1 . Výhybka č. 104 bola zjazdná bez obmedzenia od 12:00 h dňa 09.03.201"
+        },
+        {
+          "surface": "103. koľaj",
+          "char_start": 17415,
+          "char_end": 17425,
+          "heading": "a) Železniční zamestnanci, vrátane dodávateľov",
+          "page": 6,
+          "evidence": "ovaná iba po 1c. spojovacej koľaji. Nakoľko v obvode Zlatovce bolo možné využívať pre vlaky s prepravou cestujúcich iba 103. koľaj, plánoval vchod vlaku Os 3320 ZSSK na túto koľaj a vchod vlaku Rv 2. nsl. 47910 ZSSKC na 101. staničnú koľaj (bez nástu"
+        },
+        {
+          "surface": "103. koľaj",
+          "char_start": 17585,
+          "char_end": 17595,
+          "heading": "a) Železniční zamestnanci, vrátane dodávateľov",
+          "page": 6,
+          "evidence": "úto koľaj a vchod vlaku Rv 2. nsl. 47910 ZSSKC na 101. staničnú koľaj (bez nástupišťa). Po vchode vlaku Os 3320 ZSSK na 103. koľaj plánoval postaviť vlakovú cestu pre Rv 2. nsl. 47910 ZSSKC zo 101. staničnej koľaje po 1c. spojovacej koľaji do obvodu"
+        },
+        {
+          "surface": "103. koľaj",
+          "char_start": 19478,
+          "char_end": 19488,
+          "heading": "d) Rozhrania medzi rôznymi užívateľmi infraštruktúry",
+          "page": 7,
+          "evidence": "né cestové návestidlo Sc101. Vlaku Os 3320 ZSSK bola postavená vlaková cesta od svetelného cestového návestidla Lc1c na 103. koľaj ŽST Trenčín, obvod Zlatovce. ## Predpis ZSSKC V 2: -  čl. 22, kde je okrem iného uvedené, že rušňovodič je povinný pí"
+        },
+        {
+          "surface": "103. koľaj",
+          "char_start": 20859,
+          "char_end": 20869,
+          "heading": "4. Funkcie vozidiel a technických zariadení",
+          "page": 7,
+          "evidence": "vil vlakovú cestu pre vlak Os 3320 ZSSK od cestového návestidla Lc1c ŽST Trenčín, obvod Trenčín, do obvodu Zlatovce, na 103. koľaj. Na návestidle Lc1c sa rozsvietil povoľujúci znak; -  o 15:40:33 h postavil vlakovú cestu pre vlak Rv 2. nsl"
+        },
+        {
+          "surface": "103. koľaj",
+          "char_start": 26194,
+          "char_end": 26204,
+          "heading": "a) Opatrenia prijaté personálom pri riadení dopravy a signalizácii",
+          "page": 9,
+          "evidence": "vlaku Rv 2. nsl. 47910 ZSSKC na 101. staničnú koľaj (bez nástupišťa). Po vchode vlaku Os 3320 ZSSK na 103. koľaj mala byť postavená vlaková cesta pre Rv 2. nsl. 47910 ZSSKC z 101. staničnej koľaje po 1c. spojovacej koľaji do ŽST Tre"
+        }
+      ]
+    },
+    {
+      "name": "6. koľaj",
+      "surfaces": [
+        "6. koľaje",
+        "6. koľaj"
+      ],
+      "category": "track",
+      "relation": "route_point",
+      "relation_detail": "departure track of Os 3320",
+      "confidence": 0.85,
+      "mentions": [
+        {
+          "surface": "6. koľaje",
+          "char_start": 3739,
+          "char_end": 3748,
+          "heading": "1. Incident",
+          "page": 3,
+          "evidence": "la Lc1c na 103. staničnú koľaj ŽST Trenčín, obvod Zlatovce. Vlak Os 3320 ZSSK bol vypravený zo ŽST Trenčín výpravcom zo 6. koľaje, pričom mu svetelné návestidlo Lc6 návestilo návesť 12, Rýchlosť 40 km.h -1 a výstraha, potom výpravca ŽST Trenčín post"
+        },
+        {
+          "surface": "6. koľaj",
+          "char_start": 6357,
+          "char_end": 6365,
+          "heading": "1. Incident",
+          "page": 4,
+          "evidence": "320 ZSSK a Rv 2. nsl. 47910 ZSSKC späť smerom do ŽST Trenčín, obvod Trenčín, pričom vlak Os 3320 ZSSK bol prestavený na 6. koľaj s odchodom z miesta zastavenia po vzniku incidentu o 17:36 h a vlak Rv 2. nsl. 47910 ZSSKC bol prestavený na 8. koľaj s"
+        }
+      ]
+    },
+    {
+      "name": "Bratislava-Petržalka",
+      "surfaces": [
+        "Bratislava-Petržalka",
+        "ŽST Bratislava-Petržalka"
+      ],
+      "category": "station",
+      "relation": "route_point",
+      "relation_detail": "origin of freight train Rv 47910",
+      "confidence": 1.0,
+      "mentions": [
+        {
+          "surface": "ŽST Bratislava-Petržalka",
+          "char_start": 22688,
+          "char_end": 22712,
+          "heading": "4. Funkcie vozidiel a technických zariadení",
+          "page": 8,
+          "evidence": "m záznamu z Prevádzkového informačného systému ŽSR bolo zistené, že vlak Rv 2. nsl. 47910 ZSSKC odišiel z východiskovej ŽST Bratislava-Petržalka o 12:44 h, bez meškania. Pred vznikom incidentu bol zaznamenaný prechod uvedeného vlaku vo Výh. Nivy o 15:37 h, bez meš"
+        },
+        {
+          "surface": "Bratislava-Petržalka",
+          "char_start": 22692,
+          "char_end": 22712,
+          "heading": "4. Funkcie vozidiel a technických zariadení",
+          "page": 8,
+          "evidence": "znamu z Prevádzkového informačného systému ŽSR bolo zistené, že vlak Rv 2. nsl. 47910 ZSSKC odišiel z východiskovej ŽST Bratislava-Petržalka o 12:44 h, bez meškania. Pred vznikom incidentu bol zaznamenaný prechod uvedeného vlaku vo Výh. Nivy o 15:37 h, bez meš"
+        }
+      ]
+    },
+    {
+      "name": "Nové Mesto nad Váhom",
+      "surfaces": [
+        "Nové Mesto nad Váhom",
+        "ŽST Nové Mesto nad Váhom"
+      ],
+      "category": "station",
+      "relation": "route_point",
+      "relation_detail": "passed station of train Rv 47910",
+      "confidence": 1.0,
+      "mentions": [
+        {
+          "surface": "Nové Mesto nad Váhom",
+          "char_start": 2459,
+          "char_end": 2479,
+          "heading": "I. Súhrn",
+          "page": 3,
+          "evidence": "laku nákladnej dopravy dopravcu ZSSKC o 134 min. Došlo k odrieknutiu dvoch vlakov dopravcu ZSSK a bola zavedená v úseku Nové Mesto nad Váhom - Trenčianske Bohuslavice - Trenčín zavedená dopravcom ZSSK NAD. Celková predbežná škoda pri incidente bola vyčíslená n"
+        },
+        {
+          "surface": "Nové Mesto nad Váhom",
+          "char_start": 7178,
+          "char_end": 7198,
+          "heading": "2. Popis incidentu",
+          "page": 4,
+          "evidence": "ZSSKC ako nákladný expresný vlak jazdiaci na trati Bratislava-Rača - Púchov, stanovenú rýchlosť v medzistaničnom úseku Nové Mesto nad Váhom - Trenčín mal 100 km.h -1 , potrebné brzdiace percentá boli 69. Vlak Rv 2. nsl. 47910 ZSSKC vezený vlakovým HKV 91 56 6"
+        },
+        {
+          "surface": "Nové Mesto nad Váhom",
+          "char_start": 7910,
+          "char_end": 7930,
+          "heading": "2. Popis incidentu",
+          "page": 4,
+          "evidence": "obnej dopravy jazdiacim v pracovné dni na trati Púchov - Leopoldov, stanovenú rýchlosť v medzistaničnom úseku Trenčín - Nové Mesto nad Váhom mal 120 km.h -1 , potrebné brzdiace percentá boli 97. Vlak Os 3320 ZSSK bol vezený HKV 91 56 6 361 123 3. Vlak mal spol"
+        },
+        {
+          "surface": "Nové Mesto nad Váhom",
+          "char_start": 14707,
+          "char_end": 14727,
+          "heading": "3. Mŕtvi, zranení a materiálne škody v členení podľa článkov 35 až 39 predpisu ŽSR Z 17",
+          "page": 5,
+          "evidence": "dzky bola zavedená dopravcom ZSSK NAD LETTRANS, s. r. o. a SAD Trenčín, a. s., pri vlaku Os 3322 ZSSK v úseku Trenčín - Nové Mesto nad Váhom a pri vlaku Os 3327 ZSSK v úseku Trenčín - Trenčianske Bohuslavice. Dopravca ZSSKC v zmysle článku 37 až 41 predpisu ŽS"
+        },
+        {
+          "surface": "ŽST Nové Mesto nad Váhom",
+          "char_start": 23771,
+          "char_end": 23795,
+          "heading": "d) Vozidlá vrátane registrácie z automatického zariadenia na záznam údajov",
+          "page": 8,
+          "evidence": "nického rýchlomera typu MIREL RM1 z HKV 91 56 6 363 091 - 0 bolo zistené, že po odchode vlaku Rv 2. nsl. 47910 ZSSKC zo ŽST Nové Mesto nad Váhom po jeho zastavenie po vzniku incidentu došlo k prekročeniu najvyššej dovolenej rýchlosti vlaku o 4 km.h -1 o 15:39:44 h"
+        },
+        {
+          "surface": "Nové Mesto nad Váhom",
+          "char_start": 23775,
+          "char_end": 23795,
+          "heading": "d) Vozidlá vrátane registrácie z automatického zariadenia na záznam údajov",
+          "page": 8,
+          "evidence": "ého rýchlomera typu MIREL RM1 z HKV 91 56 6 363 091 - 0 bolo zistené, že po odchode vlaku Rv 2. nsl. 47910 ZSSKC zo ŽST Nové Mesto nad Váhom po jeho zastavenie po vzniku incidentu došlo k prekročeniu najvyššej dovolenej rýchlosti vlaku o 4 km.h -1 o 15:39:44 h"
+        },
+        {
+          "surface": "ŽST Nové Mesto nad Váhom",
+          "char_start": 24121,
+          "char_end": 24145,
+          "heading": "d) Vozidlá vrátane registrácie z automatického zariadenia na záznam údajov",
+          "page": 8,
+          "evidence": "om incidentu. Vyhodnotením rýchlomerného záznamu bolo zistené, že rušňovodič odišiel s vlakom Rv 2. nsl. 47910 ZSSKC zo ŽST Nové Mesto nad Váhom o 15:25:51 h. Najvyššia rýchlosť 84 km.h -1 pred miestom incidentu bola dosiahnutá o 15:39:44 h. Rušňovodič následne z"
+        },
+        {
+          "surface": "Nové Mesto nad Váhom",
+          "char_start": 24125,
+          "char_end": 24145,
+          "heading": "d) Vozidlá vrátane registrácie z automatického zariadenia na záznam údajov",
+          "page": 8,
+          "evidence": "ncidentu. Vyhodnotením rýchlomerného záznamu bolo zistené, že rušňovodič odišiel s vlakom Rv 2. nsl. 47910 ZSSKC zo ŽST Nové Mesto nad Váhom o 15:25:51 h. Najvyššia rýchlosť 84 km.h -1 pred miestom incidentu bola dosiahnutá o 15:39:44 h. Rušňovodič následne z"
+        }
+      ]
+    },
+    {
+      "name": "Nivy",
+      "surfaces": [
+        "Nivy",
+        "Výhybne Nivy",
+        "Výh. Nivy"
+      ],
+      "category": "small station",
+      "relation": "route_point",
+      "relation_detail": "passed operational point of train Rv 47910",
+      "confidence": 0.95,
+      "mentions": [
+        {
+          "surface": "Výhybne Nivy",
+          "char_start": 19279,
+          "char_end": 19291,
+          "heading": "d) Rozhrania medzi rôznymi užívateľmi infraštruktúry",
+          "page": 7,
+          "evidence": "a dopravca ZSSK, pričom pre vlak Rv 2. nsl. 47910 ZSSKC bola postavená vlaková cesta z 1. traťovej koľaje od Výhybne Nivy na 101. staničnú koľaj v ŽST Trenčín, obvod Zlatovce len po svetelné cestové návestidlo Sc101. Vlaku Os 3320 ZSSK bola"
+        },
+        {
+          "surface": "Nivy",
+          "char_start": 19287,
+          "char_end": 19291,
+          "heading": "d) Rozhrania medzi rôznymi užívateľmi infraštruktúry",
+          "page": 7,
+          "evidence": "ravca ZSSK, pričom pre vlak Rv 2. nsl. 47910 ZSSKC bola postavená vlaková cesta z 1. traťovej koľaje od Výhybne Nivy na 101. staničnú koľaj v ŽST Trenčín, obvod Zlatovce len po svetelné cestové návestidlo Sc101. Vlaku Os 3320 ZSSK bola"
+        },
+        {
+          "surface": "Výhybne Nivy",
+          "char_start": 21050,
+          "char_end": 21062,
+          "heading": "4. Funkcie vozidiel a technických zariadení",
+          "page": 7,
+          "evidence": ":40:33 h postavil vlakovú cestu pre vlak Rv 2. nsl. 47910 ZSSKC z 1. traťovej koľaje od Výhybne Nivy na 101. staničnú koľaj v ŽST Trenčín, obvod Zlatovce. Pri stavaní vlakovej cesty sa mu zobrazil upozorňujúci text na uz"
+        },
+        {
+          "surface": "Nivy",
+          "char_start": 21058,
+          "char_end": 21062,
+          "heading": "4. Funkcie vozidiel a technických zariadení",
+          "page": 7,
+          "evidence": "h postavil vlakovú cestu pre vlak Rv 2. nsl. 47910 ZSSKC z 1. traťovej koľaje od Výhybne Nivy na 101. staničnú koľaj v ŽST Trenčín, obvod Zlatovce. Pri stavaní vlakovej cesty sa mu zobrazil upozorňujúci text na uz"
+        },
+        {
+          "surface": "Výh. Nivy",
+          "char_start": 22804,
+          "char_end": 22813,
+          "heading": "4. Funkcie vozidiel a technických zariadení",
+          "page": 8,
+          "evidence": "vej ŽST Bratislava-Petržalka o 12:44 h, bez meškania. Pred vznikom incidentu bol zaznamenaný prechod uvedeného vlaku vo Výh. Nivy o 15:37 h, bez meškania. Po vzniku incidentu bol zaznamenaný príchod uvedeného vlaku v nácestnej ŽST Trenčín, obvod Zla"
+        },
+        {
+          "surface": "Nivy",
+          "char_start": 22809,
+          "char_end": 22813,
+          "heading": "4. Funkcie vozidiel a technických zariadení",
+          "page": 8,
+          "evidence": "ST Bratislava-Petržalka o 12:44 h, bez meškania. Pred vznikom incidentu bol zaznamenaný prechod uvedeného vlaku vo Výh. Nivy o 15:37 h, bez meškania. Po vzniku incidentu bol zaznamenaný príchod uvedeného vlaku v nácestnej ŽST Trenčín, obvod Zla"
+        }
+      ]
+    },
+    {
+      "name": "Žilina-Teplička odch. sk.",
+      "surfaces": [
+        "Žilina-Teplička odch. sk.",
+        "ŽST Žilina-Teplička odch. sk."
+      ],
+      "category": "shunting yard",
+      "relation": "route_point",
+      "relation_detail": "destination of train Rv 47910",
+      "confidence": 0.95,
+      "mentions": [
+        {
+          "surface": "ŽST Žilina-Teplička odch. sk.",
+          "char_start": 23117,
+          "char_end": 23146,
+          "heading": "4. Funkcie vozidiel a technických zariadení",
+          "page": 8,
+          "evidence": "d Zlatovce bol zaznamenaný o 18:05 h, bez meškania. Ukončenie jazdy vlaku bolo zaznamenané po jeho príchode do cieľovej ŽST Žilina-Teplička odch. sk. o 21:46 h, bez meškania. Podrobným rozborom záznamu z Prevádzkového informačného systému ŽSR bolo zistené, že vlak Os 3"
+        },
+        {
+          "surface": "Žilina-Teplička odch. sk.",
+          "char_start": 23121,
+          "char_end": 23146,
+          "heading": "4. Funkcie vozidiel a technických zariadení",
+          "page": 8,
+          "evidence": "atovce bol zaznamenaný o 18:05 h, bez meškania. Ukončenie jazdy vlaku bolo zaznamenané po jeho príchode do cieľovej ŽST Žilina-Teplička odch. sk. o 21:46 h, bez meškania. Podrobným rozborom záznamu z Prevádzkového informačného systému ŽSR bolo zistené, že vlak Os 3"
+        }
+      ]
+    },
+    {
+      "name": "Žilina",
+      "surfaces": [
+        "Žilina",
+        "ŽST Žilina"
+      ],
+      "category": "station",
+      "relation": "route_point",
+      "relation_detail": "origin of passenger train Os 3320",
+      "confidence": 1.0,
+      "mentions": [
+        {
+          "surface": "Žilina",
+          "char_start": 5943,
+          "char_end": 5949,
+          "heading": "1. Incident",
+          "page": 4,
+          "evidence": "vznik incidentu oznámil výpravcovi ŽST Trenčín, ktorý to okrem iných oznámil kontrolnému dispečerovi ORD Žilina a polícii na telefónne číslo 158. Nato po zdokumentovaní miesta vzniku incidentu boli po vzájomnej dohode vyše"
+        },
+        {
+          "surface": "Žilina",
+          "char_start": 6105,
+          "char_end": 6111,
+          "heading": "1. Incident",
+          "page": 4,
+          "evidence": "158. Nato po zdokumentovaní miesta vzniku incidentu boli po vzájomnej dohode vyšetrovateľa ŽP PZ Trenčín a HIBŽD SBI Žilina dané súhlasy: o 17:30 h súhlas na núdzové prestavenie výhybky č. 104 do odbočného smeru na 103. koľaj a na odchod vlako"
+        },
+        {
+          "surface": "Žilina",
+          "char_start": 6859,
+          "char_end": 6865,
+          "heading": "2. Popis incidentu",
+          "page": 4,
+          "evidence": "0 ZSSKC, zamestnanec ZSSKC; M.B., rušňovodič vlaku Os 3320 ZSSK, zamestnanec ZSSK; M. G., výpravca, zamestnanec ŽSR, OR Žilina, ŽST Trenčín. - b) Vlaky a ich zloženie, vrátane evidenčných čísel zúčastnených vozidiel Dotknutý vlak Rv 2. nsl. 47910"
+        },
+        {
+          "surface": "Žilina",
+          "char_start": 13141,
+          "char_end": 13147,
+          "heading": "f) Spustenie núdzového plánu železnice s nadväzným reťazcom udalostí",
+          "page": 5,
+          "evidence": "ŽST Trenčín M.G prostredníctvom rádiostanice vznik incidentu, ten hneď vyrozumel o 15:48 h kontrolného dispečera ORD Žilina a ten HIBŽD SBI Žilina Ing. R.Z., ktorý poveril vykonávaním prvotných úkonov zisťovania príčin vzniku incidentu vedúceh"
+        },
+        {
+          "surface": "Žilina",
+          "char_start": 13164,
+          "char_end": 13170,
+          "heading": "f) Spustenie núdzového plánu železnice s nadväzným reťazcom udalostí",
+          "page": 5,
+          "evidence": "tredníctvom rádiostanice vznik incidentu, ten hneď vyrozumel o 15:48 h kontrolného dispečera ORD Žilina a ten HIBŽD SBI Žilina Ing. R.Z., ktorý poveril vykonávaním prvotných úkonov zisťovania príčin vzniku incidentu vedúceho technológa ŽST Trenčí"
+        },
+        {
+          "surface": "Žilina",
+          "char_start": 14495,
+          "char_end": 14501,
+          "heading": "3. Mŕtvi, zranení a materiálne škody v členení podľa článkov 35 až 39 predpisu ŽSR Z 17",
+          "page": 5,
+          "evidence": "in a jedného vlaku nákladnej dopravy dopravcu ZSSKC o 134 min. Došlo k odrieknutiu vlaku Os 3345 ZSSK v úseku Trenčín - Žilina a vlaku Os 3320 ZSSK v úseku Trenčín - Leopoldov. V dôsledku úplného prerušenia prevádzky bola zavedená dopravcom ZSSK"
+        },
+        {
+          "surface": "ŽST Žilina",
+          "char_start": 23117,
+          "char_end": 23127,
+          "heading": "4. Funkcie vozidiel a technických zariadení",
+          "page": 8,
+          "evidence": "d Zlatovce bol zaznamenaný o 18:05 h, bez meškania. Ukončenie jazdy vlaku bolo zaznamenané po jeho príchode do cieľovej ŽST Žilina-Teplička odch. sk. o 21:46 h, bez meškania. Podrobným rozborom záznamu z Prevádzkového informačného systému ŽSR bolo zi"
+        },
+        {
+          "surface": "Žilina",
+          "char_start": 23121,
+          "char_end": 23127,
+          "heading": "4. Funkcie vozidiel a technických zariadení",
+          "page": 8,
+          "evidence": "atovce bol zaznamenaný o 18:05 h, bez meškania. Ukončenie jazdy vlaku bolo zaznamenané po jeho príchode do cieľovej ŽST Žilina-Teplička odch. sk. o 21:46 h, bez meškania. Podrobným rozborom záznamu z Prevádzkového informačného systému ŽSR bolo zi"
+        },
+        {
+          "surface": "ŽST Žilina",
+          "char_start": 23299,
+          "char_end": 23309,
+          "heading": "4. Funkcie vozidiel a technických zariadení",
+          "page": 8,
+          "evidence": "ým rozborom záznamu z Prevádzkového informačného systému ŽSR bolo zistené, že vlak Os 3320 ZSSK odišiel z východiskovej ŽST Žilina o 13:43 h, bez meškania. Pred vznikom incidentu bol zaznamenaný príchod vlaku do ŽST Trenčín, obvod Trenčín o 15:26 h."
+        },
+        {
+          "surface": "Žilina",
+          "char_start": 23303,
+          "char_end": 23309,
+          "heading": "4. Funkcie vozidiel a technických zariadení",
+          "page": 8,
+          "evidence": "ozborom záznamu z Prevádzkového informačného systému ŽSR bolo zistené, že vlak Os 3320 ZSSK odišiel z východiskovej ŽST Žilina o 13:43 h, bez meškania. Pred vznikom incidentu bol zaznamenaný príchod vlaku do ŽST Trenčín, obvod Trenčín o 15:26 h."
+        },
+        {
+          "surface": "Žilina",
+          "char_start": 28350,
+          "char_end": 28356,
+          "heading": "Zoznam skratiek:",
+          "page": 11,
+          "evidence": "j správy a údržby sžkm - starý železničný kilometer TNŽ - technická norma železníc TTP - tabuľky traťových pomerov ZA - Žilina ZCP - zošitový cestovný poriadok ZSSK - Železničná spoločnosť Slovensko, a. s. ZSSKC - Železničná spoločnosť Cargo Slov"
+        }
+      ]
+    },
+    {
+      "name": "Leopoldov",
+      "surfaces": [
+        "Leopoldov"
+      ],
+      "category": "station",
+      "relation": "route_point",
+      "relation_detail": "destination of passenger train Os 3320",
+      "confidence": 0.95,
+      "mentions": [
+        {
+          "surface": "Leopoldov",
+          "char_start": 7847,
+          "char_end": 7856,
+          "heading": "2. Popis incidentu",
+          "page": 4,
+          "evidence": ". Os 3320 ZSSK bol v zmysle ZCP č. 125A, pravidelným vlakom osobnej dopravy jazdiacim v pracovné dni na trati Púchov - Leopoldov, stanovenú rýchlosť v medzistaničnom úseku Trenčín - Nové Mesto nad Váhom mal 120 km.h -1 , potrebné brzdiace percentá"
+        },
+        {
+          "surface": "Leopoldov",
+          "char_start": 14541,
+          "char_end": 14550,
+          "heading": "3. Mŕtvi, zranení a materiálne škody v členení podľa článkov 35 až 39 predpisu ŽSR Z 17",
+          "page": 5,
+          "evidence": "ZSSKC o 134 min. Došlo k odrieknutiu vlaku Os 3345 ZSSK v úseku Trenčín - Žilina a vlaku Os 3320 ZSSK v úseku Trenčín - Leopoldov. V dôsledku úplného prerušenia prevádzky bola zavedená dopravcom ZSSK NAD LETTRANS, s. r. o. a SAD Trenčín, a. s., pri"
+        }
+      ]
+    }
+  ]
+}

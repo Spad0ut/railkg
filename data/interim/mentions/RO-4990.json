@@ -1,0 +1,247 @@
+{
+  "doc_id": "RO-4990",
+  "model_version": "gemini-3.7-flash",
+  "entities": [
+    {
+      "name": "Luduș-Măgheruș Șieu",
+      "surfaces": [
+        "Luduș-Măgheruș Șieu"
+      ],
+      "category": "line",
+      "relation": "site",
+      "relation_detail": "accident line",
+      "confidence": 1.0,
+      "mentions": [
+        {
+          "surface": "Luduș-Măgheruș Șieu",
+          "char_start": 105,
+          "char_end": 130,
+          "heading": "Summary",
+          "page": 4,
+          "evidence": "## Summary On the 8th of February 2016, at 18:00 o'clock, in the railway county Bra ş ov, track section Ludu ș -M ă gheru ș Ș ieu, having as infrastructure manager SC RC - CF TRANS SRL Bra ş ov, km 15+350, in the running of the passenger train no.14"
+        }
+      ]
+    },
+    {
+      "name": "km 15+350",
+      "surfaces": [
+        "km 15+350",
+        "km.15+350"
+      ],
+      "category": "kilometre post",
+      "relation": "site",
+      "relation_detail": "derailment location",
+      "confidence": 1.0,
+      "mentions": [
+        {
+          "surface": "km 15+350",
+          "char_start": 196,
+          "char_end": 205,
+          "heading": "Summary",
+          "page": 4,
+          "evidence": "unty Bra ş ov, track section Ludu ș -M ă gheru ș Ș ieu, having as infrastructure manager SC RC - CF TRANS SRL Bra ş ov, km 15+350, in the running of the passenger train no.14020, got by the railway undertaking SC REGIOTRANS SRL Bra ș ov, the first a"
+        },
+        {
+          "surface": "km 15+350",
+          "char_start": 1124,
+          "char_end": 1133,
+          "heading": "Accident causes, contributing factors",
+          "page": 4,
+          "evidence": "ccident causes, contributing factors Direct cause of the accident is the loose of the guiding capacity of the track at km 15+350, that led to the fall of the right wheel of the leading axle from the multiple unit type AMX, that w"
+        },
+        {
+          "surface": "km.15+350",
+          "char_start": 2328,
+          "char_end": 2337,
+          "heading": "C.1. Descrierea accidentului",
+          "page": 5,
+          "evidence": "de aproximativ 150 de metri, într-o curb ă cu devia ț ie dreapta în sensul de mers al trenului ( Fig. nr.2 ), în zona km.15+350, s-a produs deraierea primei osii a primului boghiu în s ensul de mers al automotorului ce forma trenul. Fig. nr.2 Din"
+        },
+        {
+          "surface": "km.15+350",
+          "char_start": 2867,
+          "char_end": 2876,
+          "heading": "C.1. Descrierea accidentului",
+          "page": 6,
+          "evidence": "nr.1 . Acest punct a fost notat cu '0' ș i s-a constituit ca reper în m ă sur ă torile efectuate fiind pozi ț ionat la km.15+350. Roata din stânga a rulat pe ș in ă o distan ță de 4,3 metri pân ă în dreptul primei joante, unde s-a produs"
+        },
+        {
+          "surface": "km 15+350",
+          "char_start": 19562,
+          "char_end": 19571,
+          "heading": "Constat ă ri ş i m ă sur ă tori f ă cute la linie, dup ă producerea deraierii",
+          "page": 15,
+          "evidence": ". ## Constat ă ri ş i m ă sur ă tori f ă cute la linie, dup ă producerea deraierii În zona producerii accidentului, la km 15+350 (considerat punctul '0') a fost identificat ă prima urm ă de c ă dere între firele c ă ii a ro ț ii din partea dreapt ă"
+        },
+        {
+          "surface": "km 15+350",
+          "char_start": 25056,
+          "char_end": 25065,
+          "heading": "C.6.1. Concluzii privind starea tehnic ă a suprastructurii c ă ii ferate",
+          "page": 23,
+          "evidence": "ucr ă ri, ș i a Instruc ț iei nr. 305, fi ș a nr.4, art.9; - în locul unde a fost identificat ă prima urma de deraiere (km 15+350) starea tehnic ă a suprastructurii c ă ii era una necorespunz ă toare (traverse consecutive cu cr ă p ă turi longitudi"
+        },
+        {
+          "surface": "km 15+350",
+          "char_start": 27442,
+          "char_end": 27451,
+          "heading": "C.6.3. Analiz ă ş i concluzii privind modul de producere a accidentului",
+          "page": 24,
+          "evidence": "din cabina c ă ruia se conducea automotorul AMX) ce forma trenul de c ă l ă tori nr.14020 pe zona mai sus amintit ă (km 15+350), ecartamentul c ă ii a crescut mult peste limitele admise, fapt ce a f ă cut ca roata din partea dreapt ă a primei osi"
+        }
+      ]
+    },
+    {
+      "name": "Luduș",
+      "surfaces": [
+        "Luduș"
+      ],
+      "category": "station",
+      "relation": "section_endpoint",
+      "relation_detail": "departure station and section endpoint",
+      "confidence": 1.0,
+      "mentions": [
+        {
+          "surface": "Luduș",
+          "char_start": 105,
+          "char_end": 111,
+          "heading": "Summary",
+          "page": 4,
+          "evidence": "## Summary On the 8th of February 2016, at 18:00 o'clock, in the railway county Bra ş ov, track section Ludu ș -M ă gheru ș Ș ieu, having as infrastructure manager SC RC - CF TRANS SRL Bra ş ov, km 15+350, in the running of the pa"
+        },
+        {
+          "surface": "Luduș",
+          "char_start": 481,
+          "char_end": 487,
+          "heading": "Summary",
+          "page": 4,
+          "evidence": "iple unit type AMX derailed, in its running direction. Following this accident the traffic between the railway stations Ludu ș and S ă rm ăș el was closed from the 8th of February 2016, 18:00 o'clock up to the 9th of February 2016, 04:20 o'clock,"
+        },
+        {
+          "surface": "Luduș",
+          "char_start": 1814,
+          "char_end": 1820,
+          "heading": "C.1. Descrierea accidentului",
+          "page": 5,
+          "evidence": ". Descrierea accidentului La data de 08.02.2016, trenul de c ă l ă tori nr.14020 a plecat din sta ț ia CFR Ludu ș la ora 17:10, conform livretului cu mersul trenurilor REGIO pe Sucursala Regional ă de C ă i Ferate Bra ș ov, cu dest"
+        },
+        {
+          "surface": "Luduș",
+          "char_start": 5814,
+          "char_end": 5820,
+          "heading": "Descrierea traseului c ă ii",
+          "page": 10,
+          "evidence": "de transport feroviar SC REGIOTRANS SRL Bra ș ov. ## Descrierea traseului c ă ii Linia curent ă dintre sta ț ia CFR Ludu ș ș i halta de mi ș care S ă rm ăș el este linie simpl ă , neelectrificat ă , traseul în plan al c ă ii fiind constitui"
+        },
+        {
+          "surface": "Luduș",
+          "char_start": 16487,
+          "char_end": 16493,
+          "heading": "Referitor la procedura cod PP-63 'Mentenan ț a Infrastructura Feroviar ă '",
+          "page": 14,
+          "evidence": "cidentului feroviar, ultima verificare cu vagonul de m ă surat calea a liniei curente dintre sta ț ia CFR Ludu ș ș i halta de mi ș care S ă rm ăș el a fost efectuat ă la datat de 12.07.2013. Dup ă aceast ă dat ă , verificarea"
+        }
+      ]
+    },
+    {
+      "name": "Sărmășel",
+      "surfaces": [
+        "Sărmășel"
+      ],
+      "category": "small station",
+      "relation": "section_endpoint",
+      "relation_detail": "section endpoint",
+      "confidence": 1.0,
+      "mentions": [
+        {
+          "surface": "Sărmășel",
+          "char_start": 492,
+          "char_end": 504,
+          "heading": "Summary",
+          "page": 4,
+          "evidence": "ype AMX derailed, in its running direction. Following this accident the traffic between the railway stations Ludu ș and S ă rm ăș el was closed from the 8th of February 2016, 18:00 o'clock up to the 9th of February 2016, 04:20 o'clock, when the traffic"
+        },
+        {
+          "surface": "Sărmășel",
+          "char_start": 5846,
+          "char_end": 5858,
+          "heading": "Descrierea traseului c ă ii",
+          "page": 10,
+          "evidence": "RANS SRL Bra ș ov. ## Descrierea traseului c ă ii Linia curent ă dintre sta ț ia CFR Ludu ș ș i halta de mi ș care S ă rm ăș el este linie simpl ă , neelectrificat ă , traseul în plan al c ă ii fiind constituit dintr-o succesiune de aliniamente ş"
+        },
+        {
+          "surface": "Sărmășel",
+          "char_start": 16521,
+          "char_end": 16533,
+          "heading": "Referitor la procedura cod PP-63 'Mentenan ț a Infrastructura Feroviar ă '",
+          "page": 14,
+          "evidence": "ificare cu vagonul de m ă surat calea a liniei curente dintre sta ț ia CFR Ludu ș ș i halta de mi ș care S ă rm ăș el a fost efectuat ă la datat de 12.07.2013. Dup ă aceast ă dat ă , verificarea cu tiparul de m ă surat calea a acestei"
+        },
+        {
+          "surface": "Sărmășel",
+          "char_start": 22131,
+          "char_end": 22143,
+          "heading": "Constat ă ri efectuate la automotor la Punctul de lucru S ă rm ăș el",
+          "page": 23,
+          "evidence": "degradat ă (rupt ă ) -(foto nr.13) ; Foto nr. 13 Foto nr.14 ## Constat ă ri efectuate la automotor la Punctul de lucru S ă rm ăș el - au fost efectuate m ă sur ă tori la partea de rulare de la ro ț ile primului boghiu, valorile geometric"
+        }
+      ]
+    },
+    {
+      "name": "Tăureni",
+      "surfaces": [
+        "Tăureni"
+      ],
+      "category": "passenger stop",
+      "relation": "route_point",
+      "relation_detail": "previous scheduled stop",
+      "confidence": 1.0,
+      "mentions": [
+        {
+          "surface": "Tăureni",
+          "char_start": 2086,
+          "char_end": 2095,
+          "heading": "C.1. Descrierea accidentului",
+          "page": 5,
+          "evidence": "ia CFR Bistri ț a Nord. Trenul a circulat în condi ț ii normale de siguran ț a circula ț iei pân ă la punctul de oprire T ă ureni de unde a plecat la ora 17:38. Dup ă plecarea din punctul de oprire T ă ureni ș i parcurgerea unei distan ț e de apr"
+        },
+        {
+          "surface": "Tăureni",
+          "char_start": 2164,
+          "char_end": 2173,
+          "heading": "C.1. Descrierea accidentului",
+          "page": 5,
+          "evidence": "circula ț iei pân ă la punctul de oprire T ă ureni de unde a plecat la ora 17:38. Dup ă plecarea din punctul de oprire T ă ureni ș i parcurgerea unei distan ț e de aproximativ 150 de metri, într-o curb ă cu devia ț ie dreapta în sensul de mers a"
+        },
+        {
+          "surface": "Tăureni",
+          "char_start": 8290,
+          "char_end": 8299,
+          "heading": "Rezumatul m ă rturiilor personalului operatorului de transport feroviar",
+          "page": 12,
+          "evidence": "ondus ș i deservit automotorul care a format trenul, a reie ş it faptul c ă dup ă plecarea din punctul de oprire T ă ureni la circa 100-150 metri, în jurul orei 17:35, a constatat faptul c ă automotorul tip AMX a deraiat de prima o"
+        }
+      ]
+    },
+    {
+      "name": "Bistrița Nord",
+      "surfaces": [
+        "Bistrița Nord"
+      ],
+      "category": "station",
+      "relation": "route_point",
+      "relation_detail": "destination station",
+      "confidence": 1.0,
+      "mentions": [
+        {
+          "surface": "Bistrița Nord",
+          "char_start": 1973,
+          "char_end": 1988,
+          "heading": "C.1. Descrierea accidentului",
+          "page": 5,
+          "evidence": "ui cu mersul trenurilor REGIO pe Sucursala Regional ă de C ă i Ferate Bra ș ov, cu destina ț ia final ă în sta ț ia CFR Bistri ț a Nord. Trenul a circulat în condi ț ii normale de siguran ț a circula ț iei pân ă la punctul de oprire T ă ureni de unde a pl"
+        }
+      ]
+    }
+  ]
+}

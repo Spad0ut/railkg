@@ -1,0 +1,2468 @@
+{
+  "doc_id": "FR-6076",
+  "model_version": "gemini-3.7-flash",
+  "entities": [
+    {
+      "name": "001 000",
+      "surfaces": [
+        "001 000",
+        "Paris-Est à Mulhouse-Ville",
+        "Paris-Troyes"
+      ],
+      "category": "line",
+      "relation": "site",
+      "relation_detail": "line of occurrence",
+      "confidence": 1.0,
+      "mentions": [
+        {
+          "surface": "Paris-Est à Mulhouse-Ville",
+          "char_start": 4066,
+          "char_end": 4092,
+          "heading": "1.1 Les circonstances de l'accident",
+          "page": 13,
+          "evidence": "nsport, le train 60815 quitte la gare de Nogent-sur-Seine, situé au point kilométrique (PK) 110,349 de la ligne reliant Paris-Est à Mulhouse-Ville. Il prend la voie 1 en direction du triage de Troyes situé à Barberey-Saint-Sulpice au PK 160,775, 5"
+        },
+        {
+          "surface": "Paris-Est à Mulhouse-Ville",
+          "char_start": 6769,
+          "char_end": 6797,
+          "heading": "2.1 La ligne ferroviaire emprunté par le train accidenté",
+          "page": 17,
+          "evidence": "é par le train accidenté La ligne ferroviaire empruntée par le train 60815 est la ligne reliant Paris-Est à Mulhouse-Ville, numérotée 001 000. Cette ligne a été ouverte en 1858. Elle est à double voie et, hormis quelques tronçons électrifiés,"
+        },
+        {
+          "surface": "001 000",
+          "char_start": 6809,
+          "char_end": 6816,
+          "heading": "2.1 La ligne ferroviaire emprunté par le train accidenté",
+          "page": 17,
+          "evidence": "rroviaire empruntée par le train 60815 est la ligne reliant Paris-Est à Mulhouse-Ville, numérotée 001 000. Cette ligne a été ouverte en 1858. Elle est à double voie et, hormis quelques tronçons électrifiés, elle est dans l'en"
+        },
+        {
+          "surface": "Paris-Troyes",
+          "char_start": 32445,
+          "char_end": 32457,
+          "heading": "4 Analyse du déroulement de l'accident",
+          "page": 55,
+          "evidence": "train est alors acheminé par l'embranchement particulier de Saipol en gare de Nogent-sur-Seine (PK 110,350 de la ligne Paris-Troyes). À 16 h 01, le train est mis en mouvement vers les voies principales en direction de Troyes. L'essai de roulage par le"
+        }
+      ]
+    },
+    {
+      "name": "Saipol",
+      "surfaces": [
+        "établissements Saipol",
+        "Saipol",
+        "embranchement de l'entreprise Saipol",
+        "site de Saipol",
+        "embranchement particulier de Saipol"
+      ],
+      "category": "private siding",
+      "relation": "route_point",
+      "relation_detail": "train origin siding",
+      "confidence": 1.0,
+      "mentions": [
+        {
+          "surface": "établissements Saipol",
+          "char_start": 3817,
+          "char_end": 3838,
+          "heading": "1.1 Les circonstances de l'accident",
+          "page": 13,
+          "evidence": "juillet 2019, l'entreprise ferroviaire Europorte réalise un transport de diester à base d'huile végétale au départ des établissements Saipol embranchés à Nogent-sur-Seine, et à destination de Gand en Belgique. À 16 h 02, en première étape de ce transport, le t"
+        },
+        {
+          "surface": "Saipol",
+          "char_start": 3832,
+          "char_end": 3838,
+          "heading": "1.1 Les circonstances de l'accident",
+          "page": 13,
+          "evidence": "l'entreprise ferroviaire Europorte réalise un transport de diester à base d'huile végétale au départ des établissements Saipol embranchés à Nogent-sur-Seine, et à destination de Gand en Belgique. À 16 h 02, en première étape de ce transport, le t"
+        },
+        {
+          "surface": "Saipol",
+          "char_start": 7669,
+          "char_end": 7675,
+          "heading": "2.1 La ligne ferroviaire emprunté par le train accidenté",
+          "page": 17,
+          "evidence": "permettent de desservir plusieurs embranchés dont une centrale EDF, les établissements Soufflet et l'entreprise Saipol d'où provenait le chargement du train 60815 accidenté. L'installation terminale de l'embranché Saipol est située sur la"
+        },
+        {
+          "surface": "Saipol",
+          "char_start": 7771,
+          "char_end": 7777,
+          "heading": "2.1 La ligne ferroviaire emprunté par le train accidenté",
+          "page": 17,
+          "evidence": "t et l'entreprise Saipol d'où provenait le chargement du train 60815 accidenté. L'installation terminale de l'embranché Saipol est située sur la commune du Mériot. Une voie de deux kilomètres relie la gare de Nogent-sur-Seine au site de Saipol. F"
+        },
+        {
+          "surface": "site de Saipol",
+          "char_start": 7880,
+          "char_end": 7894,
+          "heading": "2.1 La ligne ferroviaire emprunté par le train accidenté",
+          "page": 17,
+          "evidence": "'embranché Saipol est située sur la commune du Mériot. Une voie de deux kilomètres relie la gare de Nogent-sur-Seine au site de Saipol. Figure 6 : schéma des installations ferroviaires en gare de Nogent-sur-Seine ## 2.2 Le train accidenté Le train fret"
+        },
+        {
+          "surface": "Saipol",
+          "char_start": 7888,
+          "char_end": 7894,
+          "heading": "2.1 La ligne ferroviaire emprunté par le train accidenté",
+          "page": 17,
+          "evidence": "hé Saipol est située sur la commune du Mériot. Une voie de deux kilomètres relie la gare de Nogent-sur-Seine au site de Saipol. Figure 6 : schéma des installations ferroviaires en gare de Nogent-sur-Seine ## 2.2 Le train accidenté Le train fret"
+        },
+        {
+          "surface": "embranchement de l'entreprise Saipol",
+          "char_start": 9202,
+          "char_end": 9238,
+          "heading": "3.1.1 Le conducteur du train 60815",
+          "page": 29,
+          "evidence": "n gare de Nogent-sur-Seine. Là, il a déplacé son engin moteur en queue du train puis il a refoulé les wagons vers l'embranchement de l'entreprise Saipol avec l'aide d'un agent au sol. Après livraison des wagons, il a décroché l'engin moteur et il l'a replacé en tête du co"
+        },
+        {
+          "surface": "Saipol",
+          "char_start": 9232,
+          "char_end": 9238,
+          "heading": "3.1.1 Le conducteur du train 60815",
+          "page": 29,
+          "evidence": ". Là, il a déplacé son engin moteur en queue du train puis il a refoulé les wagons vers l'embranchement de l'entreprise Saipol avec l'aide d'un agent au sol. Après livraison des wagons, il a décroché l'engin moteur et il l'a replacé en tête du co"
+        },
+        {
+          "surface": "Saipol",
+          "char_start": 9582,
+          "char_end": 9588,
+          "heading": "3.1.1 Le conducteur du train 60815",
+          "page": 29,
+          "evidence": "l'essai statique de frein avec l'agent au sol avant le départ. Il a été satisfaisant. À la sortie de l'embranchement de Saipol, le profil de la voie est en montée. La masse du train étant importante (1 905 tonnes), il a effectué une accélération"
+        },
+        {
+          "surface": "Saipol",
+          "char_start": 13520,
+          "char_end": 13526,
+          "heading": "3.1.3 L'agent au sol de Nogent-sur-Seine",
+          "page": 31,
+          "evidence": "endu, en véhicule de service, en gare de Nogent-sur-Seine pour la manœuvre de ce train jusqu'à l'embranchement de Saipol et le repositionnement de la locomotive sur le train 60815 de wagons-citernes pleins. Ces manœuvres acc"
+        },
+        {
+          "surface": "Saipol",
+          "char_start": 14475,
+          "char_end": 14481,
+          "heading": "3.1.3 L'agent au sol de Nogent-sur-Seine",
+          "page": 31,
+          "evidence": "ol a établi le « bulletin de freinage » sur support papier et l'a remis au conducteur. L'agent au sol a avisé le client Saipol que le train quittait le site et il est redescendu du train deux kilomètres plus loin à l'arrivée à Nog"
+        },
+        {
+          "surface": "établissements Saipol",
+          "char_start": 17743,
+          "char_end": 17764,
+          "heading": "3.2 L'analyse de l'enregistrement des paramètres de conduite",
+          "page": 33,
+          "evidence": "aphique, il y a plusieurs marches à 10 km/h et un arrêt. Ceci correspond aux opérations de transfert du train entre les établissements Saipol et la gare de Nogent-sur-Seine. - Après le départ de Nogent-sur-Seine, le conducteur effectue une montée en vitesse jus"
+        },
+        {
+          "surface": "Saipol",
+          "char_start": 17758,
+          "char_end": 17764,
+          "heading": "3.2 L'analyse de l'enregistrement des paramètres de conduite",
+          "page": 33,
+          "evidence": "plusieurs marches à 10 km/h et un arrêt. Ceci correspond aux opérations de transfert du train entre les établissements Saipol et la gare de Nogent-sur-Seine. - Après le départ de Nogent-sur-Seine, le conducteur effectue une montée en vitesse jus"
+        },
+        {
+          "surface": "établissements Saipol",
+          "char_start": 32042,
+          "char_end": 32063,
+          "heading": "4 Analyse du déroulement de l'accident",
+          "page": 55,
+          "evidence": "in fret 60815 de l'entreprise ferroviaire Europorte, constitué de 20 wagons-citernes chargés d'huile végétale relie les établissements Saipol au Mériot dans l'Aube à Gand en Belgique. Au départ, un agent visiteur effectue la reconnaissance d'aptitude au transpo"
+        },
+        {
+          "surface": "Saipol",
+          "char_start": 32057,
+          "char_end": 32063,
+          "heading": "4 Analyse du déroulement de l'accident",
+          "page": 55,
+          "evidence": "e l'entreprise ferroviaire Europorte, constitué de 20 wagons-citernes chargés d'huile végétale relie les établissements Saipol au Mériot dans l'Aube à Gand en Belgique. Au départ, un agent visiteur effectue la reconnaissance d'aptitude au transpo"
+        },
+        {
+          "surface": "embranchement particulier de Saipol",
+          "char_start": 32357,
+          "char_end": 32392,
+          "heading": "4 Analyse du déroulement de l'accident",
+          "page": 55,
+          "evidence": "eur et l'agent au sol effectuent l'essai de frein complet du train qui est concluant. Le train est alors acheminé par l'embranchement particulier de Saipol en gare de Nogent-sur-Seine (PK 110,350 de la ligne Paris-Troyes). À 16 h 01, le train est mis en mouvement vers les vo"
+        },
+        {
+          "surface": "Saipol",
+          "char_start": 32386,
+          "char_end": 32392,
+          "heading": "4 Analyse du déroulement de l'accident",
+          "page": 55,
+          "evidence": "ent l'essai de frein complet du train qui est concluant. Le train est alors acheminé par l'embranchement particulier de Saipol en gare de Nogent-sur-Seine (PK 110,350 de la ligne Paris-Troyes). À 16 h 01, le train est mis en mouvement vers les vo"
+        }
+      ]
+    },
+    {
+      "name": "Gand",
+      "surfaces": [
+        "Gand"
+      ],
+      "category": "station",
+      "relation": "route_point",
+      "relation_detail": "train destination",
+      "confidence": 1.0,
+      "mentions": [
+        {
+          "surface": "Gand",
+          "char_start": 3890,
+          "char_end": 3894,
+          "heading": "1.1 Les circonstances de l'accident",
+          "page": 13,
+          "evidence": "diester à base d'huile végétale au départ des établissements Saipol embranchés à Nogent-sur-Seine, et à destination de Gand en Belgique. À 16 h 02, en première étape de ce transport, le train 60815 quitte la gare de Nogent-sur-Seine, situé au"
+        },
+        {
+          "surface": "Gand",
+          "char_start": 8535,
+          "char_end": 8539,
+          "heading": "2.2 Le train accidenté",
+          "page": 18,
+          "evidence": "³. Le train avait pour origine Mériot dans l'Aube, près de Nogent-sur-Seine et pour destination Gand en Belgique. Figure 7 : modèle de locomotive VOSSLOH Euro 4000 Le wagon accidenté était le 4 e du convoi. Son immatricu"
+        },
+        {
+          "surface": "Gand",
+          "char_start": 32088,
+          "char_end": 32092,
+          "heading": "4 Analyse du déroulement de l'accident",
+          "page": 55,
+          "evidence": "porte, constitué de 20 wagons-citernes chargés d'huile végétale relie les établissements Saipol au Mériot dans l'Aube à Gand en Belgique. Au départ, un agent visiteur effectue la reconnaissance d'aptitude au transport et ne relève aucune anomal"
+        }
+      ]
+    },
+    {
+      "name": "Nogent-sur-Seine",
+      "surfaces": [
+        "Nogent-sur-Seine",
+        "gare de Nogent-sur-Seine"
+      ],
+      "category": "station",
+      "relation": "route_point",
+      "relation_detail": "departure station",
+      "confidence": 1.0,
+      "mentions": [
+        {
+          "surface": "Nogent-sur-Seine",
+          "char_start": 3852,
+          "char_end": 3868,
+          "heading": "1.1 Les circonstances de l'accident",
+          "page": 13,
+          "evidence": "aire Europorte réalise un transport de diester à base d'huile végétale au départ des établissements Saipol embranchés à Nogent-sur-Seine, et à destination de Gand en Belgique. À 16 h 02, en première étape de ce transport, le train 60815 quitte la gare de N"
+        },
+        {
+          "surface": "gare de Nogent-sur-Seine",
+          "char_start": 3979,
+          "char_end": 4003,
+          "heading": "1.1 Les circonstances de l'accident",
+          "page": 13,
+          "evidence": "sur-Seine, et à destination de Gand en Belgique. À 16 h 02, en première étape de ce transport, le train 60815 quitte la gare de Nogent-sur-Seine, situé au point kilométrique (PK) 110,349 de la ligne reliant Paris-Est à Mulhouse-Ville. Il prend la voie 1 en dire"
+        },
+        {
+          "surface": "Nogent-sur-Seine",
+          "char_start": 3987,
+          "char_end": 4003,
+          "heading": "1.1 Les circonstances de l'accident",
+          "page": 13,
+          "evidence": "e, et à destination de Gand en Belgique. À 16 h 02, en première étape de ce transport, le train 60815 quitte la gare de Nogent-sur-Seine, situé au point kilométrique (PK) 110,349 de la ligne reliant Paris-Est à Mulhouse-Ville. Il prend la voie 1 en dire"
+        },
+        {
+          "surface": "Nogent-sur-Seine",
+          "char_start": 7466,
+          "char_end": 7482,
+          "heading": "2.1 La ligne ferroviaire emprunté par le train accidenté",
+          "page": 17,
+          "evidence": "e Romilly-sur-Seine et Troyes par le celui de Lorraine-Champagne-Ardenne. Figure 5 : schéma simplifié de la ligne entre Nogent-sur-Seine et Troyes Les installations en gare de Nogent-sur-Seine permettent de desservir plusieurs embranchés"
+        },
+        {
+          "surface": "gare de Nogent-sur-Seine",
+          "char_start": 7520,
+          "char_end": 7548,
+          "heading": "2.1 La ligne ferroviaire emprunté par le train accidenté",
+          "page": 17,
+          "evidence": "-Champagne-Ardenne. Figure 5 : schéma simplifié de la ligne entre Nogent-sur-Seine et Troyes Les installations en gare de Nogent-sur-Seine permettent de desservir plusieurs embranchés dont une centrale EDF, les établissements Soufflet et l'entreprise"
+        },
+        {
+          "surface": "Nogent-sur-Seine",
+          "char_start": 7532,
+          "char_end": 7548,
+          "heading": "2.1 La ligne ferroviaire emprunté par le train accidenté",
+          "page": 17,
+          "evidence": "rdenne. Figure 5 : schéma simplifié de la ligne entre Nogent-sur-Seine et Troyes Les installations en gare de Nogent-sur-Seine permettent de desservir plusieurs embranchés dont une centrale EDF, les établissements Soufflet et l'entreprise"
+        },
+        {
+          "surface": "gare de Nogent-sur-Seine",
+          "char_start": 7852,
+          "char_end": 7876,
+          "heading": "2.1 La ligne ferroviaire emprunté par le train accidenté",
+          "page": 17,
+          "evidence": "'installation terminale de l'embranché Saipol est située sur la commune du Mériot. Une voie de deux kilomètres relie la gare de Nogent-sur-Seine au site de Saipol. Figure 6 : schéma des installations ferroviaires en gare de Nogent-sur-Seine ## 2.2 Le train accide"
+        },
+        {
+          "surface": "Nogent-sur-Seine",
+          "char_start": 7860,
+          "char_end": 7876,
+          "heading": "2.1 La ligne ferroviaire emprunté par le train accidenté",
+          "page": 17,
+          "evidence": "ation terminale de l'embranché Saipol est située sur la commune du Mériot. Une voie de deux kilomètres relie la gare de Nogent-sur-Seine au site de Saipol. Figure 6 : schéma des installations ferroviaires en gare de Nogent-sur-Seine ## 2.2 Le train accide"
+        },
+        {
+          "surface": "gare de Nogent-sur-Seine",
+          "char_start": 7948,
+          "char_end": 7972,
+          "heading": "2.1 La ligne ferroviaire emprunté par le train accidenté",
+          "page": 17,
+          "evidence": "eux kilomètres relie la gare de Nogent-sur-Seine au site de Saipol. Figure 6 : schéma des installations ferroviaires en gare de Nogent-sur-Seine ## 2.2 Le train accidenté Le train fret 60815 était tracté par une locomotive diesel-électrique G 4006, de modèle Euro"
+        },
+        {
+          "surface": "Nogent-sur-Seine",
+          "char_start": 7956,
+          "char_end": 7972,
+          "heading": "2.1 La ligne ferroviaire emprunté par le train accidenté",
+          "page": 17,
+          "evidence": "mètres relie la gare de Nogent-sur-Seine au site de Saipol. Figure 6 : schéma des installations ferroviaires en gare de Nogent-sur-Seine ## 2.2 Le train accidenté Le train fret 60815 était tracté par une locomotive diesel-électrique G 4006, de modèle Euro"
+        },
+        {
+          "surface": "Nogent-sur-Seine",
+          "char_start": 8494,
+          "char_end": 8510,
+          "heading": "2.2 Le train accidenté",
+          "page": 18,
+          "evidence": "ntant un volume d'huile d'environ 1 465 m³. Le train avait pour origine Mériot dans l'Aube, près de Nogent-sur-Seine et pour destination Gand en Belgique. Figure 7 : modèle de locomotive VOSSLOH Euro 4000 Le wagon accidenté était le"
+        },
+        {
+          "surface": "Nogent-sur-Seine",
+          "char_start": 9027,
+          "char_end": 9043,
+          "heading": "3.1.1 Le conducteur du train 60815",
+          "page": 29,
+          "evidence": "illet 2019, il a pris son service à 12 h à Troyes et a conduit un premier train de citernes vides de Troyes à Nogent-sur-Seine. Il est arrivé vers 14 h en gare de Nogent-sur-Seine. Là, il a déplacé son engin moteur en queue du tra"
+        },
+        {
+          "surface": "gare de Nogent-sur-Seine",
+          "char_start": 9086,
+          "char_end": 9112,
+          "heading": "3.1.1 Le conducteur du train 60815",
+          "page": 29,
+          "evidence": "uit un premier train de citernes vides de Troyes à Nogent-sur-Seine. Il est arrivé vers 14 h en gare de Nogent-sur-Seine. Là, il a déplacé son engin moteur en queue du train puis il a refoulé les wagons vers l'embranchement de l'entreprise"
+        },
+        {
+          "surface": "Nogent-sur-Seine",
+          "char_start": 9096,
+          "char_end": 9112,
+          "heading": "3.1.1 Le conducteur du train 60815",
+          "page": 29,
+          "evidence": "mier train de citernes vides de Troyes à Nogent-sur-Seine. Il est arrivé vers 14 h en gare de Nogent-sur-Seine. Là, il a déplacé son engin moteur en queue du train puis il a refoulé les wagons vers l'embranchement de l'entreprise"
+        },
+        {
+          "surface": "Nogent-sur-Seine",
+          "char_start": 9910,
+          "char_end": 9926,
+          "heading": "3.1.1 Le conducteur du train 60815",
+          "page": 29,
+          "evidence": "à savoir qu'il a coupé la traction et laissé rouler sans constater de diminution anormale de la vitesse. En arrivant à Nogent-sur-Seine, il a arrêté le train avant l'aiguille d'accès à la voie de service 3. Puis il a avancé le train sur cette voie. Le dém"
+        },
+        {
+          "surface": "Nogent-sur-Seine",
+          "char_start": 13079,
+          "char_end": 13095,
+          "heading": "3.1.3 L'agent au sol de Nogent-sur-Seine",
+          "page": 31,
+          "evidence": "endarmes qui ont procédé aux constatations et à un dépistage d'alcoolémie sur lui, négatif. ## 3.1.3 L'agent au sol de Nogent-sur-Seine L'agent au sol travaille à Europorte depuis 2010. Son lieu d'embauche est à Troyes. Il est également habilité agent de"
+        },
+        {
+          "surface": "Nogent-sur-Seine",
+          "char_start": 13366,
+          "char_end": 13382,
+          "heading": "3.1.3 L'agent au sol de Nogent-sur-Seine",
+          "page": 31,
+          "evidence": "Troyes, vers 13 h 20, il a délivré le « bon au départ » au conducteur du train 60466 de citernes vides à destination de Nogent-sur-Seine. Puis, il s'est rendu, en véhicule de service, en gare de Nogent-sur-Seine pour la manœuvre de ce train jusqu'à l'emb"
+        },
+        {
+          "surface": "gare de Nogent-sur-Seine",
+          "char_start": 13433,
+          "char_end": 13457,
+          "heading": "3.1.3 L'agent au sol de Nogent-sur-Seine",
+          "page": 31,
+          "evidence": "ur du train 60466 de citernes vides à destination de Nogent-sur-Seine. Puis, il s'est rendu, en véhicule de service, en gare de Nogent-sur-Seine pour la manœuvre de ce train jusqu'à l'embranchement de Saipol et le repositionnement de la locomotiv"
+        },
+        {
+          "surface": "Nogent-sur-Seine",
+          "char_start": 13441,
+          "char_end": 13457,
+          "heading": "3.1.3 L'agent au sol de Nogent-sur-Seine",
+          "page": 31,
+          "evidence": "ain 60466 de citernes vides à destination de Nogent-sur-Seine. Puis, il s'est rendu, en véhicule de service, en gare de Nogent-sur-Seine pour la manœuvre de ce train jusqu'à l'embranchement de Saipol et le repositionnement de la locomotiv"
+        },
+        {
+          "surface": "Nogent-sur-Seine",
+          "char_start": 14598,
+          "char_end": 14614,
+          "heading": "3.1.3 L'agent au sol de Nogent-sur-Seine",
+          "page": 31,
+          "evidence": "pol que le train quittait le site et il est redescendu du train deux kilomètres plus loin à l'arrivée à Nogent-sur-Seine afin d'effectuer les manœuvres en liaison avec l'agent-circulation de cette gare. Il a observé le train sur toute s"
+        },
+        {
+          "surface": "Nogent-sur-Seine",
+          "char_start": 15217,
+          "char_end": 15233,
+          "heading": "3.1.3 L'agent au sol de Nogent-sur-Seine",
+          "page": 31,
+          "evidence": "e avec cette donnée. Il a observé le train une troisième fois au défilé, du côté gauche, lorsque le train est parti de Nogent-sur-Seine en s'étant assuré que les lanternes de queue étaient bien en place. Il a contacté le conducteur par la radio pour lui s"
+        },
+        {
+          "surface": "gare de Nogent-sur-Seine",
+          "char_start": 17771,
+          "char_end": 17795,
+          "heading": "3.2 L'analyse de l'enregistrement des paramètres de conduite",
+          "page": 33,
+          "evidence": "rches à 10 km/h et un arrêt. Ceci correspond aux opérations de transfert du train entre les établissements Saipol et la gare de Nogent-sur-Seine. - Après le départ de Nogent-sur-Seine, le conducteur effectue une montée en vitesse jusqu'à 95 km/h. - 12,5 km après N"
+        },
+        {
+          "surface": "Nogent-sur-Seine",
+          "char_start": 17779,
+          "char_end": 17795,
+          "heading": "3.2 L'analyse de l'enregistrement des paramètres de conduite",
+          "page": 33,
+          "evidence": "10 km/h et un arrêt. Ceci correspond aux opérations de transfert du train entre les établissements Saipol et la gare de Nogent-sur-Seine. - Après le départ de Nogent-sur-Seine, le conducteur effectue une montée en vitesse jusqu'à 95 km/h. - 12,5 km après N"
+        },
+        {
+          "surface": "Nogent-sur-Seine",
+          "char_start": 17818,
+          "char_end": 17834,
+          "heading": "3.2 L'analyse de l'enregistrement des paramètres de conduite",
+          "page": 33,
+          "evidence": "x opérations de transfert du train entre les établissements Saipol et la gare de Nogent-sur-Seine. - Après le départ de Nogent-sur-Seine, le conducteur effectue une montée en vitesse jusqu'à 95 km/h. - 12,5 km après Nogent-sur-Seine (soit au PK 122,85 et 6"
+        },
+        {
+          "surface": "Nogent-sur-Seine",
+          "char_start": 17914,
+          "char_end": 17930,
+          "heading": "3.2 L'analyse de l'enregistrement des paramètres de conduite",
+          "page": 33,
+          "evidence": "e. - Après le départ de Nogent-sur-Seine, le conducteur effectue une montée en vitesse jusqu'à 95 km/h. - 12,5 km après Nogent-sur-Seine (soit au PK 122,85 et 6 km avant Romilly-sur-Seine), le conducteur met le manipulateur de traction à 0, puis commande u"
+        },
+        {
+          "surface": "Nogent-sur-Seine",
+          "char_start": 18669,
+          "char_end": 18685,
+          "heading": "3.2 L'analyse de l'enregistrement des paramètres de conduite",
+          "page": 33,
+          "evidence": "é la gare de Romilly-sur-Seine à 78 km/h en accélération, avant de ré-atteindre la vitesse de 100 km/h. - 46,3 km après Nogent-sur-Seine (soit au PK 156,65), le conducteur coupe la traction. La vitesse redescend puis, après avoir parcouru 700 mètres, à 16"
+        },
+        {
+          "surface": "Nogent-sur-Seine",
+          "char_start": 18937,
+          "char_end": 18953,
+          "heading": "3.2 L'analyse de l'enregistrement des paramètres de conduite",
+          "page": 33,
+          "evidence": "s, le conducteur commande un freinage et laisse la vitesse tomber. Il est en approche du signal C3. - 49,3 km après Nogent-sur-Seine, à 16 h 41 min 42 s, le conducteur effectue un nouveau freinage et arrête son train une centaine de mètres"
+        },
+        {
+          "surface": "gare de Nogent-sur-Seine",
+          "char_start": 19346,
+          "char_end": 19370,
+          "heading": "3.4 Les dommages à l'infrastructure",
+          "page": 35,
+          "evidence": "dommages à l'infrastructure Aucune dégradation n'a été constatée sur la première partie du parcours du train, entre la gare de Nogent-sur-Seine et le PK 136,150, 4,5 km avant l'ancienne halte de Châtres. Figure 21 : les dommages à l'infrastructure Plusieurs feux"
+        },
+        {
+          "surface": "Nogent-sur-Seine",
+          "char_start": 19354,
+          "char_end": 19370,
+          "heading": "3.4 Les dommages à l'infrastructure",
+          "page": 35,
+          "evidence": "s à l'infrastructure Aucune dégradation n'a été constatée sur la première partie du parcours du train, entre la gare de Nogent-sur-Seine et le PK 136,150, 4,5 km avant l'ancienne halte de Châtres. Figure 21 : les dommages à l'infrastructure Plusieurs feux"
+        },
+        {
+          "surface": "gare de Nogent-sur-Seine",
+          "char_start": 32396,
+          "char_end": 32420,
+          "heading": "4 Analyse du déroulement de l'accident",
+          "page": 55,
+          "evidence": "i de frein complet du train qui est concluant. Le train est alors acheminé par l'embranchement particulier de Saipol en gare de Nogent-sur-Seine (PK 110,350 de la ligne Paris-Troyes). À 16 h 01, le train est mis en mouvement vers les voies principales en direction"
+        },
+        {
+          "surface": "Nogent-sur-Seine",
+          "char_start": 32404,
+          "char_end": 32420,
+          "heading": "4 Analyse du déroulement de l'accident",
+          "page": 55,
+          "evidence": "in complet du train qui est concluant. Le train est alors acheminé par l'embranchement particulier de Saipol en gare de Nogent-sur-Seine (PK 110,350 de la ligne Paris-Troyes). À 16 h 01, le train est mis en mouvement vers les voies principales en direction"
+        }
+      ]
+    },
+    {
+      "name": "Romilly-sur-Seine",
+      "surfaces": [
+        "Romilly-sur-Seine",
+        "gare de Romilly-sur-Seine",
+        "poste de Romilly-sur-Seine"
+      ],
+      "category": "station",
+      "relation": "route_point",
+      "relation_detail": "passed station",
+      "confidence": 1.0,
+      "mentions": [
+        {
+          "surface": "Romilly-sur-Seine",
+          "char_start": 4741,
+          "char_end": 4758,
+          "heading": "1.1 Les circonstances de l'accident",
+          "page": 13,
+          "evidence": "ué avant le triage de Barberey-Saint-Sulpice. Il interrompt également toutes les autres circulations sur la ligne entre Romilly-sur-Seine et Troyes. Une fois à l'arrêt, le conducteur du train 60815 visite son train et constate que le bogie avant du 4 e wago"
+        },
+        {
+          "surface": "Romilly-sur-Seine",
+          "char_start": 7244,
+          "char_end": 7261,
+          "heading": "2.1 La ligne ferroviaire emprunté par le train accidenté",
+          "page": 17,
+          "evidence": "rain s'effectuent par GSM-R (global system for mobile communication - railway). La ligne est régulée entre Paris-Est et Romilly-sur-Seine par le centre opérationnel de gestion des circulations (COGC) de Paris-Est, et, entre Romilly-sur-Seine et Troyes par l"
+        },
+        {
+          "surface": "Romilly-sur-Seine",
+          "char_start": 7348,
+          "char_end": 7365,
+          "heading": "2.1 La ligne ferroviaire emprunté par le train accidenté",
+          "page": 17,
+          "evidence": "re Paris-Est et Romilly-sur-Seine par le centre opérationnel de gestion des circulations (COGC) de Paris-Est, et, entre Romilly-sur-Seine et Troyes par le celui de Lorraine-Champagne-Ardenne. Figure 5 : schéma simplifié de la ligne entre Nogent-sur-Seine et"
+        },
+        {
+          "surface": "poste de Romilly-sur-Seine",
+          "char_start": 15670,
+          "char_end": 15696,
+          "heading": "3.1.6 Commentaire sur l'opération de surveillance des trains en marche",
+          "page": 32,
+          "evidence": "rche La surveillance du train en marche a été effectuée par l'agent-circulation et un autre agent qui était avec lui au poste de Romilly-sur-Seine. Ces deux agents connaissaient la mission et avaient déjà une expérience dans ce domaine. Le BEA-TT"
+        },
+        {
+          "surface": "Romilly-sur-Seine",
+          "char_start": 15679,
+          "char_end": 15696,
+          "heading": "3.1.6 Commentaire sur l'opération de surveillance des trains en marche",
+          "page": 32,
+          "evidence": "urveillance du train en marche a été effectuée par l'agent-circulation et un autre agent qui était avec lui au poste de Romilly-sur-Seine. Ces deux agents connaissaient la mission et avaient déjà une expérience dans ce domaine. Le BEA-TT"
+        },
+        {
+          "surface": "Romilly-sur-Seine",
+          "char_start": 16261,
+          "char_end": 16278,
+          "heading": "3.1.6 Commentaire sur l'opération de surveillance des trains en marche",
+          "page": 32,
+          "evidence": "t suspect sur le train 60815 lors de son passage devant le poste. La position du soleil, le 26 juillet 2019 à 16 h 16 à Romilly-sur-Seine, heure de passage du train, était à 48,9° de l'horizontal. Son azimuth était à 238°, soit une"
+        },
+        {
+          "surface": "poste de Romilly-sur-Seine",
+          "char_start": 16647,
+          "char_end": 16673,
+          "heading": "3.1.6 Commentaire sur l'opération de surveillance des trains en marche",
+          "page": 32,
+          "evidence": "x agents comme le montre la représentation graphique de la figure ci-après. Figure 18 : orientation du soleil et vue du poste de Romilly-sur-Seine Le soleil était donc juste au-dessus du train, ce qui a pu gêner la visibilité des essieux, tout comme le reflet du sol"
+        },
+        {
+          "surface": "Romilly-sur-Seine",
+          "char_start": 16656,
+          "char_end": 16673,
+          "heading": "3.1.6 Commentaire sur l'opération de surveillance des trains en marche",
+          "page": 32,
+          "evidence": "comme le montre la représentation graphique de la figure ci-après. Figure 18 : orientation du soleil et vue du poste de Romilly-sur-Seine Le soleil était donc juste au-dessus du train, ce qui a pu gêner la visibilité des essieux, tout comme le reflet du sol"
+        },
+        {
+          "surface": "Romilly-sur-Seine",
+          "char_start": 17964,
+          "char_end": 17981,
+          "heading": "3.2 L'analyse de l'enregistrement des paramètres de conduite",
+          "page": 33,
+          "evidence": "cteur effectue une montée en vitesse jusqu'à 95 km/h. - 12,5 km après Nogent-sur-Seine (soit au PK 122,85 et 6 km avant Romilly-sur-Seine), le conducteur met le manipulateur de traction à 0, puis commande un freinage. L'action du frein est maintenue 10 seco"
+        },
+        {
+          "surface": "gare de Romilly-sur-Seine",
+          "char_start": 18554,
+          "char_end": 18579,
+          "heading": "3.2 L'analyse de l'enregistrement des paramètres de conduite",
+          "page": 33,
+          "evidence": "uivie sur 1,8 km, la vitesse du train descendant alors à 65 km/h. Puis le conducteur a remis la traction. Il a passé la gare de Romilly-sur-Seine à 78 km/h en accélération, avant de ré-atteindre la vitesse de 100 km/h. - 46,3 km après Nogent-sur-Seine (soit au PK 1"
+        },
+        {
+          "surface": "Romilly-sur-Seine",
+          "char_start": 18562,
+          "char_end": 18579,
+          "heading": "3.2 L'analyse de l'enregistrement des paramètres de conduite",
+          "page": 33,
+          "evidence": "r 1,8 km, la vitesse du train descendant alors à 65 km/h. Puis le conducteur a remis la traction. Il a passé la gare de Romilly-sur-Seine à 78 km/h en accélération, avant de ré-atteindre la vitesse de 100 km/h. - 46,3 km après Nogent-sur-Seine (soit au PK 1"
+        },
+        {
+          "surface": "gare de Romilly-sur-Seine",
+          "char_start": 33195,
+          "char_end": 33220,
+          "heading": "4 Analyse du déroulement de l'accident",
+          "page": 55,
+          "evidence": "l'état de frein desserré. Au PK 124,390, le conducteur reprend la traction. À 16 h 21 au PK 128,700, le train passe en gare de Romilly-sur-Seine. Deux agents circulation se lèvent de leur poste de travail et observent le train en marche,"
+        },
+        {
+          "surface": "Romilly-sur-Seine",
+          "char_start": 33203,
+          "char_end": 33220,
+          "heading": "4 Analyse du déroulement de l'accident",
+          "page": 55,
+          "evidence": "de frein desserré. Au PK 124,390, le conducteur reprend la traction. À 16 h 21 au PK 128,700, le train passe en gare de Romilly-sur-Seine. Deux agents circulation se lèvent de leur poste de travail et observent le train en marche,"
+        }
+      ]
+    },
+    {
+      "name": "Barberey-Saint-Sulpice",
+      "surfaces": [
+        "Barberey-Saint-Sulpice",
+        "triage de Troyes",
+        "Troyes-Barberey",
+        "triage de Barberey",
+        "faisceau de voies de Barberey-Saint-Sulpice",
+        "faisceau de Barberey-Saint-Sulpice"
+      ],
+      "category": "shunting yard",
+      "relation": "site",
+      "relation_detail": "train stopped before yard",
+      "confidence": 1.0,
+      "mentions": [
+        {
+          "surface": "triage de Troyes",
+          "char_start": 4136,
+          "char_end": 4156,
+          "heading": "1.1 Les circonstances de l'accident",
+          "page": 13,
+          "evidence": "int kilométrique (PK) 110,349 de la ligne reliant Paris-Est à Mulhouse-Ville. Il prend la voie 1 en direction du triage de Troyes situé à Barberey-Saint-Sulpice au PK 160,775, 50 kilomètres plus loin. Figure 1 : vue d'ensemble du parcours À"
+        },
+        {
+          "surface": "Barberey-Saint-Sulpice",
+          "char_start": 4171,
+          "char_end": 4193,
+          "heading": "1.1 Les circonstances de l'accident",
+          "page": 13,
+          "evidence": "ligne reliant Paris-Est à Mulhouse-Ville. Il prend la voie 1 en direction du triage de Troyes situé à Barberey-Saint-Sulpice au PK 160,775, 50 kilomètres plus loin. Figure 1 : vue d'ensemble du parcours À 16 h 35, le détecteur de « boite chau"
+        },
+        {
+          "surface": "triage de Barberey",
+          "char_start": 4633,
+          "char_end": 4651,
+          "heading": "1.1 Les circonstances de l'accident",
+          "page": 13,
+          "evidence": "Troyes, qui reçoit cette alarme, provoque l'arrêt du train par le conducteur en « fermant » le signal C3 situé avant le triage de Barberey-Saint-Sulpice. Il interrompt également toutes les autres circulations sur la ligne entre Romilly-sur-Seine et Troyes. U"
+        },
+        {
+          "surface": "Barberey-Saint-Sulpice",
+          "char_start": 4643,
+          "char_end": 4665,
+          "heading": "1.1 Les circonstances de l'accident",
+          "page": 13,
+          "evidence": "i reçoit cette alarme, provoque l'arrêt du train par le conducteur en « fermant » le signal C3 situé avant le triage de Barberey-Saint-Sulpice. Il interrompt également toutes les autres circulations sur la ligne entre Romilly-sur-Seine et Troyes. Une fois à l'ar"
+        },
+        {
+          "surface": "faisceau de voies de Barberey-Saint-Sulpice",
+          "char_start": 6213,
+          "char_end": 6256,
+          "heading": "1.2 Le bilan matériel",
+          "page": 14,
+          "evidence": "sté guidé par les rails et n'a pas déraillé. Figure 4 : incendies le long de la voie Le wagon a été évacué sur lorry au faisceau de voies de Barberey-Saint-Sulpice le lendemain, 27 juillet 2019. Les réparations des installations des passages à niveau, détériorées p"
+        },
+        {
+          "surface": "Barberey-Saint-Sulpice",
+          "char_start": 6234,
+          "char_end": 6256,
+          "heading": "1.2 Le bilan matériel",
+          "page": 14,
+          "evidence": "ls et n'a pas déraillé. Figure 4 : incendies le long de la voie Le wagon a été évacué sur lorry au faisceau de voies de Barberey-Saint-Sulpice le lendemain, 27 juillet 2019. Les réparations des installations des passages à niveau, détériorées p"
+        },
+        {
+          "surface": "Troyes-Barberey",
+          "char_start": 11232,
+          "char_end": 11247,
+          "heading": "3.1.1 Le conducteur du train 60815",
+          "page": 29,
+          "evidence": "la suite rien constaté de particulier lors de la conduite, en particulier sur le manomètre du frein. En arrivant à Troyes-Barberey, le signal lumineux présentait un « avertissement », signifiant que le signal suivant était fermé. Dès le f"
+        },
+        {
+          "surface": "triage de Barberey",
+          "char_start": 11593,
+          "char_end": 11615,
+          "heading": "3.1.1 Le conducteur du train 60815",
+          "page": 29,
+          "evidence": "it que son train avait été détecté « boite chaude ». Il devait dès lors s'arrêter tranquillement au signal d'entrée du triage de Barberey. Il a donc effectué un freinage de service qui s'est passé normalement. Arrêté au signal C3, dans l"
+        },
+        {
+          "surface": "Barberey-Saint-Sulpice",
+          "char_start": 36223,
+          "char_end": 36245,
+          "heading": "4 Analyse du déroulement de l'accident",
+          "page": 56,
+          "evidence": "al rencontré, c'est-à-dire le signal C3 implanté au PK 160,985 à l'entrée de l'accès au faisceau de voies de service de Barberey-Saint-Sulpice. L'agentcirculation prend aussi les mesures de rétention des circulations sur la zone. À 16 h 37 après avoir fra"
+        },
+        {
+          "surface": "faisceau de Barberey-Saint-Sulpice",
+          "char_start": 36812,
+          "char_end": 36850,
+          "heading": "4 Analyse du déroulement de l'accident",
+          "page": 56,
+          "evidence": "oint de devoir s'écarter. Le relevage du wagon intervient le 27 juillet à 19 h 30, avec un acheminement de celui-ci au faisceau de Barberey-Saint-Sulpice. La circulation des trains reprend, avec des limitations de vitesse pour la voie avariée, le 28 juillet à"
+        },
+        {
+          "surface": "Barberey-Saint-Sulpice",
+          "char_start": 36828,
+          "char_end": 36850,
+          "heading": "4 Analyse du déroulement de l'accident",
+          "page": 56,
+          "evidence": "'écarter. Le relevage du wagon intervient le 27 juillet à 19 h 30, avec un acheminement de celui-ci au faisceau de Barberey-Saint-Sulpice. La circulation des trains reprend, avec des limitations de vitesse pour la voie avariée, le 28 juillet à"
+        }
+      ]
+    },
+    {
+      "name": "Châtres",
+      "surfaces": [
+        "Châtres",
+        "ancienne halte de Châtres"
+      ],
+      "category": "passenger stop",
+      "relation": "site",
+      "relation_detail": "fire occurred near halt",
+      "confidence": 0.95,
+      "mentions": [
+        {
+          "surface": "Châtres",
+          "char_start": 5348,
+          "char_end": 5355,
+          "heading": "1.2 Le bilan matériel",
+          "page": 14,
+          "evidence": "nt matériels. Cinq départs de feu ont été activés lors du passage du train entre les PK 136 et 154, sur les communes de Châtres, Vallant-Saint-Georges, Saint-Mesmin, Savières et Payns. Une habitation située à Savières en bord de voie, inoccupée lo"
+        },
+        {
+          "surface": "ancienne halte de Châtres",
+          "char_start": 19404,
+          "char_end": 19429,
+          "heading": "3.4 Les dommages à l'infrastructure",
+          "page": 35,
+          "evidence": "nstatée sur la première partie du parcours du train, entre la gare de Nogent-sur-Seine et le PK 136,150, 4,5 km avant l'ancienne halte de Châtres. Figure 21 : les dommages à l'infrastructure Plusieurs feux de talus ont été constatés respectivement au PK 136,150 (en"
+        },
+        {
+          "surface": "Châtres",
+          "char_start": 19422,
+          "char_end": 19429,
+          "heading": "3.4 Les dommages à l'infrastructure",
+          "page": 35,
+          "evidence": "mière partie du parcours du train, entre la gare de Nogent-sur-Seine et le PK 136,150, 4,5 km avant l'ancienne halte de Châtres. Figure 21 : les dommages à l'infrastructure Plusieurs feux de talus ont été constatés respectivement au PK 136,150 (en"
+        },
+        {
+          "surface": "ancienne halte de Châtres",
+          "char_start": 19564,
+          "char_end": 19595,
+          "heading": "3.4 Les dommages à l'infrastructure",
+          "page": 35,
+          "evidence": "es dommages à l'infrastructure Plusieurs feux de talus ont été constatés respectivement au PK 136,150 (en approche de l'ancienne halte de Châtres), au PK 143,700 (juste après l'ancienne halte de Vallant-Saint-Georges), au PK 147,100 (près de l'ancienne"
+        },
+        {
+          "surface": "Châtres",
+          "char_start": 19588,
+          "char_end": 19595,
+          "heading": "3.4 Les dommages à l'infrastructure",
+          "page": 35,
+          "evidence": "ucture Plusieurs feux de talus ont été constatés respectivement au PK 136,150 (en approche de l'ancienne halte de Châtres), au PK 143,700 (juste après l'ancienne halte de Vallant-Saint-Georges), au PK 147,100 (près de l'ancienne"
+        },
+        {
+          "surface": "ancienne halte de Châtres",
+          "char_start": 34059,
+          "char_end": 34084,
+          "heading": "4 Analyse du déroulement de l'accident",
+          "page": 55,
+          "evidence": "incandescence est projetée sur la plateforme et aux abords alors que le temps est sec. Au PK 136,150, en approche de l'ancienne halte de Châtres, un premier incendie se déclare suivi de quatre autres jusqu'au PK 154,600 après l'ancienne halte de Payns. Sur l'un d'"
+        },
+        {
+          "surface": "Châtres",
+          "char_start": 34077,
+          "char_end": 34084,
+          "heading": "4 Analyse du déroulement de l'accident",
+          "page": 55,
+          "evidence": "projetée sur la plateforme et aux abords alors que le temps est sec. Au PK 136,150, en approche de l'ancienne halte de Châtres, un premier incendie se déclare suivi de quatre autres jusqu'au PK 154,600 après l'ancienne halte de Payns. Sur l'un d'"
+        }
+      ]
+    },
+    {
+      "name": "Vallant-Saint-Georges",
+      "surfaces": [
+        "Vallant-Saint-Georges",
+        "ancienne halte de Vallant-Saint-Georges"
+      ],
+      "category": "passenger stop",
+      "relation": "site",
+      "relation_detail": "fire occurred near halt",
+      "confidence": 0.95,
+      "mentions": [
+        {
+          "surface": "Vallant-Saint-Georges",
+          "char_start": 5357,
+          "char_end": 5378,
+          "heading": "1.2 Le bilan matériel",
+          "page": 14,
+          "evidence": "els. Cinq départs de feu ont été activés lors du passage du train entre les PK 136 et 154, sur les communes de Châtres, Vallant-Saint-Georges, Saint-Mesmin, Savières et Payns. Une habitation située à Savières en bord de voie, inoccupée lors du passage du train,"
+        },
+        {
+          "surface": "ancienne halte de Vallant-Saint-Georges",
+          "char_start": 19637,
+          "char_end": 19678,
+          "heading": "3.4 Les dommages à l'infrastructure",
+          "page": 35,
+          "evidence": "respectivement au PK 136,150 (en approche de l'ancienne halte de Châtres), au PK 143,700 (juste après l'ancienne halte de Vallant-Saint-Georges), au PK 147,100 (près de l'ancienne halte de Saint-Mesmin), au PK 151,200 (près de l'ancienne halte de Savières) où la"
+        },
+        {
+          "surface": "Vallant-Saint-Georges",
+          "char_start": 19657,
+          "char_end": 19678,
+          "heading": "3.4 Les dommages à l'infrastructure",
+          "page": 36,
+          "evidence": "136,150 (en approche de l'ancienne halte de Châtres), au PK 143,700 (juste après l'ancienne halte de Vallant-Saint-Georges), au PK 147,100 (près de l'ancienne halte de Saint-Mesmin), au PK 151,200 (près de l'ancienne halte de Savières) où la"
+        }
+      ]
+    },
+    {
+      "name": "Saint-Mesmin",
+      "surfaces": [
+        "Saint-Mesmin",
+        "ancienne halte de Saint-Mesmin"
+      ],
+      "category": "passenger stop",
+      "relation": "site",
+      "relation_detail": "fire occurred near halt",
+      "confidence": 0.95,
+      "mentions": [
+        {
+          "surface": "Saint-Mesmin",
+          "char_start": 5380,
+          "char_end": 5392,
+          "heading": "1.2 Le bilan matériel",
+          "page": 14,
+          "evidence": "u ont été activés lors du passage du train entre les PK 136 et 154, sur les communes de Châtres, Vallant-Saint-Georges, Saint-Mesmin, Savières et Payns. Une habitation située à Savières en bord de voie, inoccupée lors du passage du train, est partielle"
+        },
+        {
+          "surface": "ancienne halte de Saint-Mesmin",
+          "char_start": 19706,
+          "char_end": 19736,
+          "heading": "3.4 Les dommages à l'infrastructure",
+          "page": 36,
+          "evidence": "Châtres), au PK 143,700 (juste après l'ancienne halte de Vallant-Saint-Georges), au PK 147,100 (près de l'ancienne halte de Saint-Mesmin), au PK 151,200 (près de l'ancienne halte de Savières) où la maison d'un riverain a été incendiée, et au PK 154,600 (ap"
+        },
+        {
+          "surface": "Saint-Mesmin",
+          "char_start": 19724,
+          "char_end": 19736,
+          "heading": "3.4 Les dommages à l'infrastructure",
+          "page": 36,
+          "evidence": "PK 143,700 (juste après l'ancienne halte de Vallant-Saint-Georges), au PK 147,100 (près de l'ancienne halte de Saint-Mesmin), au PK 151,200 (près de l'ancienne halte de Savières) où la maison d'un riverain a été incendiée, et au PK 154,600 (ap"
+        }
+      ]
+    },
+    {
+      "name": "Savières",
+      "surfaces": [
+        "Savières",
+        "ancienne halte de Savières"
+      ],
+      "category": "passenger stop",
+      "relation": "site",
+      "relation_detail": "fire occurred near halt",
+      "confidence": 0.95,
+      "mentions": [
+        {
+          "surface": "Savières",
+          "char_start": 5394,
+          "char_end": 5402,
+          "heading": "1.2 Le bilan matériel",
+          "page": 14,
+          "evidence": "vés lors du passage du train entre les PK 136 et 154, sur les communes de Châtres, Vallant-Saint-Georges, Saint-Mesmin, Savières et Payns. Une habitation située à Savières en bord de voie, inoccupée lors du passage du train, est partiellement incen"
+        },
+        {
+          "surface": "Savières",
+          "char_start": 5437,
+          "char_end": 5445,
+          "heading": "1.2 Le bilan matériel",
+          "page": 14,
+          "evidence": "36 et 154, sur les communes de Châtres, Vallant-Saint-Georges, Saint-Mesmin, Savières et Payns. Une habitation située à Savières en bord de voie, inoccupée lors du passage du train, est partiellement incendiée. De nombreuses dégradations de l'infra"
+        },
+        {
+          "surface": "ancienne halte de Savières",
+          "char_start": 19764,
+          "char_end": 19790,
+          "heading": "3.4 Les dommages à l'infrastructure",
+          "page": 36,
+          "evidence": "e halte de Vallant-Saint-Georges), au PK 147,100 (près de l'ancienne halte de Saint-Mesmin), au PK 151,200 (près de l'ancienne halte de Savières) où la maison d'un riverain a été incendiée, et au PK 154,600 (après l'ancienne halte de Payns). Sur cette zone sont si"
+        },
+        {
+          "surface": "Savières",
+          "char_start": 19782,
+          "char_end": 19790,
+          "heading": "3.4 Les dommages à l'infrastructure",
+          "page": 36,
+          "evidence": "nt-Saint-Georges), au PK 147,100 (près de l'ancienne halte de Saint-Mesmin), au PK 151,200 (près de l'ancienne halte de Savières) où la maison d'un riverain a été incendiée, et au PK 154,600 (après l'ancienne halte de Payns). Sur cette zone sont si"
+        }
+      ]
+    },
+    {
+      "name": "Payns",
+      "surfaces": [
+        "Payns",
+        "ancienne halte de Payns"
+      ],
+      "category": "passenger stop",
+      "relation": "site",
+      "relation_detail": "hot box detection and fire near halt",
+      "confidence": 0.95,
+      "mentions": [
+        {
+          "surface": "Payns",
+          "char_start": 4375,
+          "char_end": 4380,
+          "heading": "1.1 Les circonstances de l'accident",
+          "page": 13,
+          "evidence": "semble du parcours À 16 h 35, le détecteur de « boite chaude » et de « frein serré » (DBC/DFS), situé sur la voie à Payns au PK 154,423, déclenche une alarme danger au passage du train. L'agent-circulation au poste d'a"
+        },
+        {
+          "surface": "Payns",
+          "char_start": 5406,
+          "char_end": 5411,
+          "heading": "1.2 Le bilan matériel",
+          "page": 14,
+          "evidence": "passage du train entre les PK 136 et 154, sur les communes de Châtres, Vallant-Saint-Georges, Saint-Mesmin, Savières et Payns. Une habitation située à Savières en bord de voie, inoccupée lors du passage du train, est partiellement incendiée. De"
+        },
+        {
+          "surface": "ancienne halte de Payns",
+          "char_start": 19862,
+          "char_end": 19885,
+          "heading": "3.4 Les dommages à l'infrastructure",
+          "page": 36,
+          "evidence": "PK 151,200 (près de l'ancienne halte de Savières) où la maison d'un riverain a été incendiée, et au PK 154,600 (après l'ancienne halte de Payns). Sur cette zone sont situés six passages à niveau. Ils ont tous vu leur dallage de béton dégradé ou de caoutchouc déch"
+        },
+        {
+          "surface": "Payns",
+          "char_start": 19880,
+          "char_end": 19885,
+          "heading": "3.4 Les dommages à l'infrastructure",
+          "page": 36,
+          "evidence": "e l'ancienne halte de Savières) où la maison d'un riverain a été incendiée, et au PK 154,600 (après l'ancienne halte de Payns). Sur cette zone sont situés six passages à niveau. Ils ont tous vu leur dallage de béton dégradé ou de caoutchouc déch"
+        },
+        {
+          "surface": "Payns",
+          "char_start": 20274,
+          "char_end": 20279,
+          "heading": "3.4 Les dommages à l'infrastructure",
+          "page": 36,
+          "evidence": "prolongée de ces passages à niveau. Des capteurs du système de détection de boite chaude et de frein serré (DBC/DFS) de Payns au PK 154,423 ont été détruits. Les rails entre les PK 148,800 et 150,450, de part et d'autre du PN 80, sont poinçonnés"
+        },
+        {
+          "surface": "Payns",
+          "char_start": 25207,
+          "char_end": 25212,
+          "heading": "3.8 Conclusion intermédiaire sur la cause de l'accident",
+          "page": 48,
+          "evidence": "lus efficace avec la dislocation de la timonerie. 8. Le train est alarmé « danger », pour boite chaude et frein serré à Payns au PK 154,4 . Il est arrêté au premier signal. 9. À l'arrêt, au PK 160,5 , le conducteur constate les dommages et la pe"
+        },
+        {
+          "surface": "ancienne halte de Payns",
+          "char_start": 34168,
+          "char_end": 34191,
+          "heading": "4 Analyse du déroulement de l'accident",
+          "page": 55,
+          "evidence": "roche de l'ancienne halte de Châtres, un premier incendie se déclare suivi de quatre autres jusqu'au PK 154,600 après l'ancienne halte de Payns. Sur l'un d'eux, le feu se propage à la maison d'un riverain. Le creusement de sillons profonds sur les roues 5 et 6 du"
+        },
+        {
+          "surface": "Payns",
+          "char_start": 34186,
+          "char_end": 34191,
+          "heading": "4 Analyse du déroulement de l'accident",
+          "page": 55,
+          "evidence": "e halte de Châtres, un premier incendie se déclare suivi de quatre autres jusqu'au PK 154,600 après l'ancienne halte de Payns. Sur l'un d'eux, le feu se propage à la maison d'un riverain. Le creusement de sillons profonds sur les roues 5 et 6 du"
+        },
+        {
+          "surface": "ancienne halte de Payns",
+          "char_start": 35696,
+          "char_end": 35719,
+          "heading": "4 Analyse du déroulement de l'accident",
+          "page": 56,
+          "evidence": "outefois que celle que produirait la coupure complète de la conduite générale qui aurait stoppé le train. À 16 h 35 à l'ancienne halte de Payns située au PK 154,406, le train passe sur un détecteur de boite chaude et de frein serré qui détecte des températures an"
+        },
+        {
+          "surface": "Payns",
+          "char_start": 35714,
+          "char_end": 35719,
+          "heading": "4 Analyse du déroulement de l'accident",
+          "page": 56,
+          "evidence": "que produirait la coupure complète de la conduite générale qui aurait stoppé le train. À 16 h 35 à l'ancienne halte de Payns située au PK 154,406, le train passe sur un détecteur de boite chaude et de frein serré qui détecte des températures an"
+        }
+      ]
+    },
+    {
+      "name": "PN 80",
+      "surfaces": [
+        "PN 80"
+      ],
+      "category": "level crossing",
+      "relation": "site",
+      "relation_detail": "track damage on both sides of level crossing",
+      "confidence": 0.95,
+      "mentions": [
+        {
+          "surface": "PN 80",
+          "char_start": 20377,
+          "char_end": 20382,
+          "heading": "3.4 Les dommages à l'infrastructure",
+          "page": 36,
+          "evidence": "rré (DBC/DFS) de Payns au PK 154,423 ont été détruits. Les rails entre les PK 148,800 et 150,450, de part et d'autre du PN 80, sont poinçonnés sur trois zones de longueurs respectives de 300 m, 350 m et 750 m. Le poinçonnement d'un pas de 2 500"
+        }
+      ]
+    },
+    {
+      "name": "signal C3",
+      "surfaces": [
+        "signal C3",
+        "C3"
+      ],
+      "category": "signal",
+      "relation": "site",
+      "relation_detail": "signal where train was stopped",
+      "confidence": 1.0,
+      "mentions": [
+        {
+          "surface": "signal C3",
+          "char_start": 4608,
+          "char_end": 4617,
+          "heading": "1.1 Les circonstances de l'accident",
+          "page": 13,
+          "evidence": "au poste d'aiguillage de Troyes, qui reçoit cette alarme, provoque l'arrêt du train par le conducteur en « fermant » le signal C3 situé avant le triage de Barberey-Saint-Sulpice. Il interrompt également toutes les autres circulations sur la ligne en"
+        },
+        {
+          "surface": "C3",
+          "char_start": 4615,
+          "char_end": 4617,
+          "heading": "1.1 Les circonstances de l'accident",
+          "page": 13,
+          "evidence": "e d'aiguillage de Troyes, qui reçoit cette alarme, provoque l'arrêt du train par le conducteur en « fermant » le signal C3 situé avant le triage de Barberey-Saint-Sulpice. Il interrompt également toutes les autres circulations sur la ligne en"
+        },
+        {
+          "surface": "signal C3",
+          "char_start": 11718,
+          "char_end": 11727,
+          "heading": "3.1.1 Le conducteur du train 60815",
+          "page": 29,
+          "evidence": "e de Barberey. Il a donc effectué un freinage de service qui s'est passé normalement. Arrêté au signal C3, dans l'attente de la réception d'une fiche ANOT (ANOmalie Train) par l'agent-circulation selon la procédure, il a déci"
+        },
+        {
+          "surface": "C3",
+          "char_start": 11725,
+          "char_end": 11727,
+          "heading": "3.1.1 Le conducteur du train 60815",
+          "page": 29,
+          "evidence": "Barberey. Il a donc effectué un freinage de service qui s'est passé normalement. Arrêté au signal C3, dans l'attente de la réception d'une fiche ANOT (ANOmalie Train) par l'agent-circulation selon la procédure, il a déci"
+        },
+        {
+          "surface": "signal C3",
+          "char_start": 18906,
+          "char_end": 18915,
+          "heading": "3.2 L'analyse de l'enregistrement des paramètres de conduite",
+          "page": 33,
+          "evidence": "u 700 mètres, à 16 h 37 min 28 s, le conducteur commande un freinage et laisse la vitesse tomber. Il est en approche du signal C3. - 49,3 km après Nogent-sur-Seine, à 16 h 41 min 42 s, le conducteur effectue un nouveau freinage et ar"
+        },
+        {
+          "surface": "C3",
+          "char_start": 18913,
+          "char_end": 18915,
+          "heading": "3.2 L'analyse de l'enregistrement des paramètres de conduite",
+          "page": 33,
+          "evidence": "ètres, à 16 h 37 min 28 s, le conducteur commande un freinage et laisse la vitesse tomber. Il est en approche du signal C3. - 49,3 km après Nogent-sur-Seine, à 16 h 41 min 42 s, le conducteur effectue un nouveau freinage et ar"
+        },
+        {
+          "surface": "signal C3",
+          "char_start": 36133,
+          "char_end": 36142,
+          "heading": "4 Analyse du déroulement de l'accident",
+          "page": 56,
+          "evidence": "alarme. Il contacte le conducteur du train et le prévient qu'il l'arrêtera au premier signal rencontré, c'est-à-dire le signal C3 implanté au PK 160,985 à l'entrée de l'accès au faisceau de voies de service de Barberey-Saint-Sulpice. L'agentcirculat"
+        },
+        {
+          "surface": "C3",
+          "char_start": 36140,
+          "char_end": 36142,
+          "heading": "4 Analyse du déroulement de l'accident",
+          "page": 56,
+          "evidence": "Il contacte le conducteur du train et le prévient qu'il l'arrêtera au premier signal rencontré, c'est-à-dire le signal C3 implanté au PK 160,985 à l'entrée de l'accès au faisceau de voies de service de Barberey-Saint-Sulpice. L'agentcirculat"
+        },
+        {
+          "surface": "C3",
+          "char_start": 36403,
+          "char_end": 36405,
+          "heading": "4 Analyse du déroulement de l'accident",
+          "page": 56,
+          "evidence": "esures de rétention des circulations sur la zone. À 16 h 37 après avoir franchi le signal d'annonce du C3, le conducteur du train commande un freinage et arrête le train devant le signal C3. Il part par la suite à la"
+        },
+        {
+          "surface": "signal C3",
+          "char_start": 36488,
+          "char_end": 36497,
+          "heading": "4 Analyse du déroulement de l'accident",
+          "page": 56,
+          "evidence": "i le signal d'annonce du C3, le conducteur du train commande un freinage et arrête le train devant le signal C3. Il part par la suite à la visite du train et découvre les dommages sur le 4 e wagon. Plus de 20 minutes se sont écoulé"
+        },
+        {
+          "surface": "C3",
+          "char_start": 36495,
+          "char_end": 36497,
+          "heading": "4 Analyse du déroulement de l'accident",
+          "page": 56,
+          "evidence": "signal d'annonce du C3, le conducteur du train commande un freinage et arrête le train devant le signal C3. Il part par la suite à la visite du train et découvre les dommages sur le 4 e wagon. Plus de 20 minutes se sont écoulé"
+        }
+      ]
+    },
+    {
+      "name": "voie 1",
+      "surfaces": [
+        "voie 1",
+        "voie principale 1"
+      ],
+      "category": "track",
+      "relation": "site",
+      "relation_detail": "track on which the train ran",
+      "confidence": 1.0,
+      "mentions": [
+        {
+          "surface": "voie 1",
+          "char_start": 4106,
+          "char_end": 4112,
+          "heading": "1.1 Les circonstances de l'accident",
+          "page": 13,
+          "evidence": "Nogent-sur-Seine, situé au point kilométrique (PK) 110,349 de la ligne reliant Paris-Est à Mulhouse-Ville. Il prend la voie 1 en direction du triage de Troyes situé à Barberey-Saint-Sulpice au PK 160,775, 50 kilomètres plus lo"
+        },
+        {
+          "surface": "voie 1",
+          "char_start": 5662,
+          "char_end": 5668,
+          "heading": "1.2 Le bilan matériel",
+          "page": 14,
+          "evidence": "dégradations de l'infrastructure ferroviaire sont constatées. Celles-ci portent sur le poinçonnement des rails de la voie 1 (vers Troyes), la détérioration de platelages de plusieurs passages à niveau, ainsi que la destruction d'installations"
+        },
+        {
+          "surface": "voie 1",
+          "char_start": 6457,
+          "char_end": 6463,
+          "heading": "1.2 Le bilan matériel",
+          "page": 14,
+          "evidence": "passages à niveau, détériorées par le passage du train, ont été faites cette même journée. La circulation sur la voie 1 empruntée par le train a repris à partir du 28 juillet avec une limitation de la vitesse sur cinq kilomètres jusqu'à ré"
+        },
+        {
+          "surface": "voie principale 1",
+          "char_start": 10148,
+          "char_end": 10165,
+          "heading": "3.1.1 Le conducteur du train 60815",
+          "page": 29,
+          "evidence": "cette voie. Le démarrage comme l'arrêt ont été normaux. L'agent au sol lui a ensuite donné le départ en direction de la voie principale 1, vers Troyes. Le conducteur a alors réalisé l'essai de roulage réglementaire, consistant en une coupure de traction d'a"
+        }
+      ]
+    },
+    {
+      "name": "voie de service 3",
+      "surfaces": [
+        "voie de service 3",
+        "voie 3"
+      ],
+      "category": "track",
+      "relation": "route_point",
+      "relation_detail": "departure formation track",
+      "confidence": 0.95,
+      "mentions": [
+        {
+          "surface": "voie de service 3",
+          "char_start": 9979,
+          "char_end": 9996,
+          "heading": "3.1.1 Le conducteur du train 60815",
+          "page": 29,
+          "evidence": "e diminution anormale de la vitesse. En arrivant à Nogent-sur-Seine, il a arrêté le train avant l'aiguille d'accès à la voie de service 3. Puis il a avancé le train sur cette voie. Le démarrage comme l'arrêt ont été normaux. L'agent au sol lui a ensuite don"
+        },
+        {
+          "surface": "voie 3",
+          "char_start": 14833,
+          "char_end": 14839,
+          "heading": "3.1.3 L'agent au sol de Nogent-sur-Seine",
+          "page": 31,
+          "evidence": "le train sur toute sa longueur à trois reprises. Il l'a observé une première fois au défilé à l'entrée du train sur la voie 3. Le train roulait à 6 km/h et l'agent au sol l'observait du côté gauche. Il l'a observé une seconde fois en remontant l"
+        }
+      ]
+    },
+    {
+      "name": "110,349",
+      "surfaces": [
+        "PK 110,349",
+        "PK 110,350",
+        "110,349",
+        "110,350"
+      ],
+      "category": "kilometre post",
+      "relation": "route_point",
+      "relation_detail": "departure kilometre post",
+      "confidence": 1.0,
+      "mentions": [
+        {
+          "surface": "110,349",
+          "char_start": 4038,
+          "char_end": 4045,
+          "heading": "1.1 Les circonstances de l'accident",
+          "page": 13,
+          "evidence": "en première étape de ce transport, le train 60815 quitte la gare de Nogent-sur-Seine, situé au point kilométrique (PK) 110,349 de la ligne reliant Paris-Est à Mulhouse-Ville. Il prend la voie 1 en direction du triage de Troyes situé"
+        },
+        {
+          "surface": "PK 110,350",
+          "char_start": 32422,
+          "char_end": 32432,
+          "heading": "4 Analyse du déroulement de l'accident",
+          "page": 55,
+          "evidence": "n qui est concluant. Le train est alors acheminé par l'embranchement particulier de Saipol en gare de Nogent-sur-Seine (PK 110,350 de la ligne Paris-Troyes). À 16 h 01, le train est mis en mouvement vers les voies principales en direction de Troyes."
+        },
+        {
+          "surface": "110,350",
+          "char_start": 32425,
+          "char_end": 32432,
+          "heading": "4 Analyse du déroulement de l'accident",
+          "page": 55,
+          "evidence": "ui est concluant. Le train est alors acheminé par l'embranchement particulier de Saipol en gare de Nogent-sur-Seine (PK 110,350 de la ligne Paris-Troyes). À 16 h 01, le train est mis en mouvement vers les voies principales en direction de Troyes."
+        }
+      ]
+    },
+    {
+      "name": "122,85",
+      "surfaces": [
+        "PK 122,85",
+        "122,85"
+      ],
+      "category": "kilometre post",
+      "relation": "site",
+      "relation_detail": "brake test manipulation",
+      "confidence": 0.95,
+      "mentions": [
+        {
+          "surface": "PK 122,85",
+          "char_start": 17940,
+          "char_end": 17949,
+          "heading": "3.2 L'analyse de l'enregistrement des paramètres de conduite",
+          "page": 33,
+          "evidence": "gent-sur-Seine, le conducteur effectue une montée en vitesse jusqu'à 95 km/h. - 12,5 km après Nogent-sur-Seine (soit au PK 122,85 et 6 km avant Romilly-sur-Seine), le conducteur met le manipulateur de traction à 0, puis commande un freinage. L'actio"
+        },
+        {
+          "surface": "122,85",
+          "char_start": 17943,
+          "char_end": 17949,
+          "heading": "3.2 L'analyse de l'enregistrement des paramètres de conduite",
+          "page": 33,
+          "evidence": "t-sur-Seine, le conducteur effectue une montée en vitesse jusqu'à 95 km/h. - 12,5 km après Nogent-sur-Seine (soit au PK 122,85 et 6 km avant Romilly-sur-Seine), le conducteur met le manipulateur de traction à 0, puis commande un freinage. L'actio"
+        }
+      ]
+    },
+    {
+      "name": "123,590",
+      "surfaces": [
+        "PK 123,590",
+        "PK 123",
+        "123,590",
+        "123"
+      ],
+      "category": "kilometre post",
+      "relation": "site",
+      "relation_detail": "dynamic brake test application",
+      "confidence": 0.95,
+      "mentions": [
+        {
+          "surface": "PK 123",
+          "char_start": 22621,
+          "char_end": 22627,
+          "heading": "3.8 Conclusion intermédiaire sur la cause de l'accident",
+          "page": 48,
+          "evidence": "nt à l'accident : 1. À la suite de l'essai dynamique de freinage en ligne qui a eu lieu aux environs du PK 123 , un incident de frein affecte le 4 e wagon du convoi. Le non-réarmement du distributeur de frein du wagon"
+        },
+        {
+          "surface": "123",
+          "char_start": 22624,
+          "char_end": 22627,
+          "heading": "3.8 Conclusion intermédiaire sur la cause de l'accident",
+          "page": 48,
+          "evidence": "à l'accident : 1. À la suite de l'essai dynamique de freinage en ligne qui a eu lieu aux environs du PK 123 , un incident de frein affecte le 4 e wagon du convoi. Le non-réarmement du distributeur de frein du wagon"
+        },
+        {
+          "surface": "PK 123,590",
+          "char_start": 32671,
+          "char_end": 32681,
+          "heading": "4 Analyse du déroulement de l'accident",
+          "page": 55,
+          "evidence": "L'essai de roulage par le conducteur et l'observation au défilé par l'agent au sol sont conformes. À 16 h 14, au PK 123,590, le conducteur effectue l'essai de frein dynamique et commande le serrage du freinage pneumatique. Au P"
+        },
+        {
+          "surface": "PK 123",
+          "char_start": 32671,
+          "char_end": 32677,
+          "heading": "4 Analyse du déroulement de l'accident",
+          "page": 55,
+          "evidence": "L'essai de roulage par le conducteur et l'observation au défilé par l'agent au sol sont conformes. À 16 h 14, au PK 123,590, le conducteur effectue l'essai de frein dynamique et commande le serrage du freinage pneumatique."
+        },
+        {
+          "surface": "123,590",
+          "char_start": 32674,
+          "char_end": 32681,
+          "heading": "4 Analyse du déroulement de l'accident",
+          "page": 55,
+          "evidence": "essai de roulage par le conducteur et l'observation au défilé par l'agent au sol sont conformes. À 16 h 14, au PK 123,590, le conducteur effectue l'essai de frein dynamique et commande le serrage du freinage pneumatique. Au P"
+        },
+        {
+          "surface": "123",
+          "char_start": 32674,
+          "char_end": 32677,
+          "heading": "4 Analyse du déroulement de l'accident",
+          "page": 55,
+          "evidence": "essai de roulage par le conducteur et l'observation au défilé par l'agent au sol sont conformes. À 16 h 14, au PK 123,590, le conducteur effectue l'essai de frein dynamique et commande le serrage du freinage pneumatique."
+        },
+        {
+          "surface": "PK 123",
+          "char_start": 32800,
+          "char_end": 32806,
+          "heading": "4 Analyse du déroulement de l'accident",
+          "page": 55,
+          "evidence": "0, le conducteur effectue l'essai de frein dynamique et commande le serrage du freinage pneumatique. Au PK 123,860, ayant constaté une baisse normale de vitesse, il commande le desserrage du frein pneumatique. L'enquête a établi q"
+        },
+        {
+          "surface": "123",
+          "char_start": 32803,
+          "char_end": 32806,
+          "heading": "4 Analyse du déroulement de l'accident",
+          "page": 55,
+          "evidence": "le conducteur effectue l'essai de frein dynamique et commande le serrage du freinage pneumatique. Au PK 123,860, ayant constaté une baisse normale de vitesse, il commande le desserrage du frein pneumatique. L'enquête a établi q"
+        }
+      ]
+    },
+    {
+      "name": "123,860",
+      "surfaces": [
+        "PK 123,860",
+        "123,860"
+      ],
+      "category": "kilometre post",
+      "relation": "site",
+      "relation_detail": "brake test release command",
+      "confidence": 0.95,
+      "mentions": [
+        {
+          "surface": "PK 123,860",
+          "char_start": 32800,
+          "char_end": 32810,
+          "heading": "4 Analyse du déroulement de l'accident",
+          "page": 55,
+          "evidence": "0, le conducteur effectue l'essai de frein dynamique et commande le serrage du freinage pneumatique. Au PK 123,860, ayant constaté une baisse normale de vitesse, il commande le desserrage du frein pneumatique. L'enquête a établi que l"
+        },
+        {
+          "surface": "123,860",
+          "char_start": 32803,
+          "char_end": 32810,
+          "heading": "4 Analyse du déroulement de l'accident",
+          "page": 55,
+          "evidence": "le conducteur effectue l'essai de frein dynamique et commande le serrage du freinage pneumatique. Au PK 123,860, ayant constaté une baisse normale de vitesse, il commande le desserrage du frein pneumatique. L'enquête a établi que l"
+        }
+      ]
+    },
+    {
+      "name": "124,390",
+      "surfaces": [
+        "PK 124,390",
+        "PK 124",
+        "124,390",
+        "124"
+      ],
+      "category": "kilometre post",
+      "relation": "site",
+      "relation_detail": "traction resumed with locked brakes",
+      "confidence": 0.95,
+      "mentions": [
+        {
+          "surface": "PK 124",
+          "char_start": 22163,
+          "char_end": 22169,
+          "heading": "3.8 Conclusion intermédiaire sur la cause de l'accident",
+          "page": 48,
+          "evidence": "nt du distributeur, très vraisemblablement lors du desserrage qui a suivi l'essai dynamique de frein, aux environs du PK 124. L'analyse de l'historique d'utilisation et de maintenance du wagon a confirmé que le wagon était équipé d'un distribut"
+        },
+        {
+          "surface": "124",
+          "char_start": 22166,
+          "char_end": 22169,
+          "heading": "3.8 Conclusion intermédiaire sur la cause de l'accident",
+          "page": 48,
+          "evidence": "du distributeur, très vraisemblablement lors du desserrage qui a suivi l'essai dynamique de frein, aux environs du PK 124. L'analyse de l'historique d'utilisation et de maintenance du wagon a confirmé que le wagon était équipé d'un distribut"
+        },
+        {
+          "surface": "PK 124,390",
+          "char_start": 33105,
+          "char_end": 33115,
+          "heading": "4 Analyse du déroulement de l'accident",
+          "page": 55,
+          "evidence": "rrés, très probablement parce que le distributeur de frein du wagon ne s'est pas replacé à l'état de frein desserré. Au PK 124,390, le conducteur reprend la traction. À 16 h 21 au PK 128,700, le train passe en gare de Romilly-sur-Seine. Deux agents c"
+        },
+        {
+          "surface": "PK 124",
+          "char_start": 33105,
+          "char_end": 33111,
+          "heading": "4 Analyse du déroulement de l'accident",
+          "page": 55,
+          "evidence": "rrés, très probablement parce que le distributeur de frein du wagon ne s'est pas replacé à l'état de frein desserré. Au PK 124,390, le conducteur reprend la traction. À 16 h 21 au PK 128,700, le train passe en gare de Romilly-sur-Seine. Deux agen"
+        },
+        {
+          "surface": "124,390",
+          "char_start": 33108,
+          "char_end": 33115,
+          "heading": "4 Analyse du déroulement de l'accident",
+          "page": 55,
+          "evidence": "s, très probablement parce que le distributeur de frein du wagon ne s'est pas replacé à l'état de frein desserré. Au PK 124,390, le conducteur reprend la traction. À 16 h 21 au PK 128,700, le train passe en gare de Romilly-sur-Seine. Deux agents c"
+        },
+        {
+          "surface": "124",
+          "char_start": 33108,
+          "char_end": 33111,
+          "heading": "4 Analyse du déroulement de l'accident",
+          "page": 55,
+          "evidence": "s, très probablement parce que le distributeur de frein du wagon ne s'est pas replacé à l'état de frein desserré. Au PK 124,390, le conducteur reprend la traction. À 16 h 21 au PK 128,700, le train passe en gare de Romilly-sur-Seine. Deux agen"
+        }
+      ]
+    },
+    {
+      "name": "128,700",
+      "surfaces": [
+        "PK 128,700",
+        "128,700"
+      ],
+      "category": "kilometre post",
+      "relation": "route_point",
+      "relation_detail": "Romilly-sur-Seine passing post",
+      "confidence": 0.95,
+      "mentions": [
+        {
+          "surface": "PK 128,700",
+          "char_start": 33165,
+          "char_end": 33175,
+          "heading": "4 Analyse du déroulement de l'accident",
+          "page": 55,
+          "evidence": "u wagon ne s'est pas replacé à l'état de frein desserré. Au PK 124,390, le conducteur reprend la traction. À 16 h 21 au PK 128,700, le train passe en gare de Romilly-sur-Seine. Deux agents circulation se lèvent de leur poste de travail"
+        },
+        {
+          "surface": "128,700",
+          "char_start": 33168,
+          "char_end": 33175,
+          "heading": "4 Analyse du déroulement de l'accident",
+          "page": 55,
+          "evidence": "agon ne s'est pas replacé à l'état de frein desserré. Au PK 124,390, le conducteur reprend la traction. À 16 h 21 au PK 128,700, le train passe en gare de Romilly-sur-Seine. Deux agents circulation se lèvent de leur poste de travail"
+        }
+      ]
+    },
+    {
+      "name": "136,150",
+      "surfaces": [
+        "PK 136,150",
+        "PK 136",
+        "136,150",
+        "136"
+      ],
+      "category": "kilometre post",
+      "relation": "site",
+      "relation_detail": "first fire site",
+      "confidence": 0.95,
+      "mentions": [
+        {
+          "surface": "PK 136",
+          "char_start": 5313,
+          "char_end": 5319,
+          "heading": "1.2 Le bilan matériel",
+          "page": 14,
+          "evidence": "égâts de cet accident sont uniquement matériels. Cinq départs de feu ont été activés lors du passage du train entre les PK 136 et 154, sur les communes de Châtres, Vallant-Saint-Georges, Saint-Mesmin, Savières et Payns. Une habitation située à Sa"
+        },
+        {
+          "surface": "136",
+          "char_start": 5316,
+          "char_end": 5319,
+          "heading": "1.2 Le bilan matériel",
+          "page": 14,
+          "evidence": "ts de cet accident sont uniquement matériels. Cinq départs de feu ont été activés lors du passage du train entre les PK 136 et 154, sur les communes de Châtres, Vallant-Saint-Georges, Saint-Mesmin, Savières et Payns. Une habitation située à Sa"
+        },
+        {
+          "surface": "PK 136,150",
+          "char_start": 19377,
+          "char_end": 19387,
+          "heading": "3.4 Les dommages à l'infrastructure",
+          "page": 35,
+          "evidence": "cune dégradation n'a été constatée sur la première partie du parcours du train, entre la gare de Nogent-sur-Seine et le PK 136,150, 4,5 km avant l'ancienne halte de Châtres. Figure 21 : les dommages à l'infrastructure Plusieurs feux de talus ont été"
+        },
+        {
+          "surface": "PK 136",
+          "char_start": 19377,
+          "char_end": 19383,
+          "heading": "3.4 Les dommages à l'infrastructure",
+          "page": 35,
+          "evidence": "cune dégradation n'a été constatée sur la première partie du parcours du train, entre la gare de Nogent-sur-Seine et le PK 136,150, 4,5 km avant l'ancienne halte de Châtres. Figure 21 : les dommages à l'infrastructure Plusieurs feux de talus ont"
+        },
+        {
+          "surface": "136,150",
+          "char_start": 19380,
+          "char_end": 19387,
+          "heading": "3.4 Les dommages à l'infrastructure",
+          "page": 35,
+          "evidence": "e dégradation n'a été constatée sur la première partie du parcours du train, entre la gare de Nogent-sur-Seine et le PK 136,150, 4,5 km avant l'ancienne halte de Châtres. Figure 21 : les dommages à l'infrastructure Plusieurs feux de talus ont été"
+        },
+        {
+          "surface": "136",
+          "char_start": 19380,
+          "char_end": 19383,
+          "heading": "3.4 Les dommages à l'infrastructure",
+          "page": 35,
+          "evidence": "e dégradation n'a été constatée sur la première partie du parcours du train, entre la gare de Nogent-sur-Seine et le PK 136,150, 4,5 km avant l'ancienne halte de Châtres. Figure 21 : les dommages à l'infrastructure Plusieurs feux de talus ont"
+        },
+        {
+          "surface": "PK 136,150",
+          "char_start": 19535,
+          "char_end": 19545,
+          "heading": "3.4 Les dommages à l'infrastructure",
+          "page": 35,
+          "evidence": "lte de Châtres. Figure 21 : les dommages à l'infrastructure Plusieurs feux de talus ont été constatés respectivement au PK 136,150 (en approche de l'ancienne halte de Châtres), au PK 143,700 (juste après l'ancienne halte de Vallant-"
+        },
+        {
+          "surface": "PK 136",
+          "char_start": 19535,
+          "char_end": 19541,
+          "heading": "3.4 Les dommages à l'infrastructure",
+          "page": 35,
+          "evidence": "lte de Châtres. Figure 21 : les dommages à l'infrastructure Plusieurs feux de talus ont été constatés respectivement au PK 136,150 (en approche de l'ancienne halte de Châtres), au PK 143,700 (juste après l'ancienne halte de Vall"
+        },
+        {
+          "surface": "136,150",
+          "char_start": 19538,
+          "char_end": 19545,
+          "heading": "3.4 Les dommages à l'infrastructure",
+          "page": 35,
+          "evidence": "de Châtres. Figure 21 : les dommages à l'infrastructure Plusieurs feux de talus ont été constatés respectivement au PK 136,150 (en approche de l'ancienne halte de Châtres), au PK 143,700 (juste après l'ancienne halte de Vallant-"
+        },
+        {
+          "surface": "136",
+          "char_start": 19538,
+          "char_end": 19541,
+          "heading": "3.4 Les dommages à l'infrastructure",
+          "page": 35,
+          "evidence": "de Châtres. Figure 21 : les dommages à l'infrastructure Plusieurs feux de talus ont été constatés respectivement au PK 136,150 (en approche de l'ancienne halte de Châtres), au PK 143,700 (juste après l'ancienne halte de Vall"
+        },
+        {
+          "surface": "PK 136",
+          "char_start": 23298,
+          "char_end": 23304,
+          "heading": "3.8 Conclusion intermédiaire sur la cause de l'accident",
+          "page": 48,
+          "evidence": "de en provenance des semelles et des roues provoquent des incendies le long du parcours, le premier survenant au PK 136 . 5. Sur le 2 e essieu du wagon, la perte de matière des jantes se conjugue avec une élévation de tempé"
+        },
+        {
+          "surface": "136",
+          "char_start": 23301,
+          "char_end": 23304,
+          "heading": "3.8 Conclusion intermédiaire sur la cause de l'accident",
+          "page": 48,
+          "evidence": "en provenance des semelles et des roues provoquent des incendies le long du parcours, le premier survenant au PK 136 . 5. Sur le 2 e essieu du wagon, la perte de matière des jantes se conjugue avec une élévation de tempé"
+        },
+        {
+          "surface": "PK 136,150",
+          "char_start": 34030,
+          "char_end": 34040,
+          "heading": "4 Analyse du déroulement de l'accident",
+          "page": 55,
+          "evidence": "de sillons. De la matière en incandescence est projetée sur la plateforme et aux abords alors que le temps est sec. Au PK 136,150, en approche de l'ancienne halte de Châtres, un premier incendie se déclare suivi de quatre autres jusqu'au PK 154,600"
+        },
+        {
+          "surface": "PK 136",
+          "char_start": 34030,
+          "char_end": 34036,
+          "heading": "4 Analyse du déroulement de l'accident",
+          "page": 55,
+          "evidence": "de sillons. De la matière en incandescence est projetée sur la plateforme et aux abords alors que le temps est sec. Au PK 136,150, en approche de l'ancienne halte de Châtres, un premier incendie se déclare suivi de quatre autres jusqu'au PK 154,"
+        },
+        {
+          "surface": "136,150",
+          "char_start": 34033,
+          "char_end": 34040,
+          "heading": "4 Analyse du déroulement de l'accident",
+          "page": 55,
+          "evidence": "sillons. De la matière en incandescence est projetée sur la plateforme et aux abords alors que le temps est sec. Au PK 136,150, en approche de l'ancienne halte de Châtres, un premier incendie se déclare suivi de quatre autres jusqu'au PK 154,600"
+        },
+        {
+          "surface": "136",
+          "char_start": 34033,
+          "char_end": 34036,
+          "heading": "4 Analyse du déroulement de l'accident",
+          "page": 55,
+          "evidence": "sillons. De la matière en incandescence est projetée sur la plateforme et aux abords alors que le temps est sec. Au PK 136,150, en approche de l'ancienne halte de Châtres, un premier incendie se déclare suivi de quatre autres jusqu'au PK 154,"
+        }
+      ]
+    },
+    {
+      "name": "143,700",
+      "surfaces": [
+        "PK 143,700",
+        "143,700"
+      ],
+      "category": "kilometre post",
+      "relation": "site",
+      "relation_detail": "fire site",
+      "confidence": 0.95,
+      "mentions": [
+        {
+          "surface": "PK 143,700",
+          "char_start": 19605,
+          "char_end": 19615,
+          "heading": "3.4 Les dommages à l'infrastructure",
+          "page": 35,
+          "evidence": "feux de talus ont été constatés respectivement au PK 136,150 (en approche de l'ancienne halte de Châtres), au PK 143,700 (juste après l'ancienne halte de Vallant-Saint-Georges), au PK 147,100 (près de l'ancienne halte de Saint-Mesmi"
+        },
+        {
+          "surface": "143,700",
+          "char_start": 19608,
+          "char_end": 19615,
+          "heading": "3.4 Les dommages à l'infrastructure",
+          "page": 35,
+          "evidence": "x de talus ont été constatés respectivement au PK 136,150 (en approche de l'ancienne halte de Châtres), au PK 143,700 (juste après l'ancienne halte de Vallant-Saint-Georges), au PK 147,100 (près de l'ancienne halte de Saint-Mesmi"
+        }
+      ]
+    },
+    {
+      "name": "146,950",
+      "surfaces": [
+        "PK 146,950",
+        "146,950"
+      ],
+      "category": "kilometre post",
+      "relation": "site",
+      "relation_detail": "level crossing platelage damage start",
+      "confidence": 0.95,
+      "mentions": [
+        {
+          "surface": "PK 146,950",
+          "char_start": 34430,
+          "char_end": 34440,
+          "heading": "4 Analyse du déroulement de l'accident",
+          "page": 55,
+          "evidence": "u même essieu produit une descente de l'essieu et des dommages d'arrachement des platelages de six passages à niveau du PK 146,950 et 157,500. Dix-huit détecteurs électromécaniques de commande sont dégradés, provoquant la fermeture prolongée de ces p"
+        },
+        {
+          "surface": "146,950",
+          "char_start": 34433,
+          "char_end": 34440,
+          "heading": "4 Analyse du déroulement de l'accident",
+          "page": 55,
+          "evidence": "ême essieu produit une descente de l'essieu et des dommages d'arrachement des platelages de six passages à niveau du PK 146,950 et 157,500. Dix-huit détecteurs électromécaniques de commande sont dégradés, provoquant la fermeture prolongée de ces p"
+        }
+      ]
+    },
+    {
+      "name": "147,100",
+      "surfaces": [
+        "PK 147,100",
+        "PK 147",
+        "147,100",
+        "147"
+      ],
+      "category": "kilometre post",
+      "relation": "site",
+      "relation_detail": "fire site and initial shocks",
+      "confidence": 0.95,
+      "mentions": [
+        {
+          "surface": "PK 147,100",
+          "char_start": 19684,
+          "char_end": 19694,
+          "heading": "3.4 Les dommages à l'infrastructure",
+          "page": 36,
+          "evidence": "ancienne halte de Châtres), au PK 143,700 (juste après l'ancienne halte de Vallant-Saint-Georges), au PK 147,100 (près de l'ancienne halte de Saint-Mesmin), au PK 151,200 (près de l'ancienne halte de Savières) où la maison d'un rive"
+        },
+        {
+          "surface": "PK 147",
+          "char_start": 19684,
+          "char_end": 19690,
+          "heading": "3.4 Les dommages à l'infrastructure",
+          "page": 36,
+          "evidence": "ancienne halte de Châtres), au PK 143,700 (juste après l'ancienne halte de Vallant-Saint-Georges), au PK 147,100 (près de l'ancienne halte de Saint-Mesmin), au PK 151,200 (près de l'ancienne halte de Savières) où la maison d'un"
+        },
+        {
+          "surface": "147,100",
+          "char_start": 19687,
+          "char_end": 19694,
+          "heading": "3.4 Les dommages à l'infrastructure",
+          "page": 36,
+          "evidence": "ienne halte de Châtres), au PK 143,700 (juste après l'ancienne halte de Vallant-Saint-Georges), au PK 147,100 (près de l'ancienne halte de Saint-Mesmin), au PK 151,200 (près de l'ancienne halte de Savières) où la maison d'un rive"
+        },
+        {
+          "surface": "147",
+          "char_start": 19687,
+          "char_end": 19690,
+          "heading": "3.4 Les dommages à l'infrastructure",
+          "page": 36,
+          "evidence": "ienne halte de Châtres), au PK 143,700 (juste après l'ancienne halte de Vallant-Saint-Georges), au PK 147,100 (près de l'ancienne halte de Saint-Mesmin), au PK 151,200 (près de l'ancienne halte de Savières) où la maison d'un"
+        },
+        {
+          "surface": "PK 147",
+          "char_start": 23705,
+          "char_end": 23711,
+          "heading": "3.8 Conclusion intermédiaire sur la cause de l'accident",
+          "page": 48,
+          "evidence": "de signalisation en voie ainsi que des platelages de passage à niveau. Les premiers heurts se produisent au PK 147 . La dégradation significative de la table de roulement des roues, et la déformation du plan de roulement en résult"
+        },
+        {
+          "surface": "147",
+          "char_start": 23708,
+          "char_end": 23711,
+          "heading": "3.8 Conclusion intermédiaire sur la cause de l'accident",
+          "page": 48,
+          "evidence": "signalisation en voie ainsi que des platelages de passage à niveau. Les premiers heurts se produisent au PK 147 . La dégradation significative de la table de roulement des roues, et la déformation du plan de roulement en résult"
+        }
+      ]
+    },
+    {
+      "name": "148,800",
+      "surfaces": [
+        "PK 148,800",
+        "PK 148,8",
+        "PK 148",
+        "148,800",
+        "148,8",
+        "148"
+      ],
+      "category": "kilometre post",
+      "relation": "site",
+      "relation_detail": "rail punch mark start and shoe loss",
+      "confidence": 0.95,
+      "mentions": [
+        {
+          "surface": "PK 148,800",
+          "char_start": 20332,
+          "char_end": 20342,
+          "heading": "3.4 Les dommages à l'infrastructure",
+          "page": 36,
+          "evidence": "e de détection de boite chaude et de frein serré (DBC/DFS) de Payns au PK 154,423 ont été détruits. Les rails entre les PK 148,800 et 150,450, de part et d'autre du PN 80, sont poinçonnés sur trois zones de longueurs respectives de 300 m, 350 m et 75"
+        },
+        {
+          "surface": "PK 148",
+          "char_start": 20332,
+          "char_end": 20338,
+          "heading": "3.4 Les dommages à l'infrastructure",
+          "page": 36,
+          "evidence": "e de détection de boite chaude et de frein serré (DBC/DFS) de Payns au PK 154,423 ont été détruits. Les rails entre les PK 148,800 et 150,450, de part et d'autre du PN 80, sont poinçonnés sur trois zones de longueurs respectives de 300 m, 350 m e"
+        },
+        {
+          "surface": "148,800",
+          "char_start": 20335,
+          "char_end": 20342,
+          "heading": "3.4 Les dommages à l'infrastructure",
+          "page": 36,
+          "evidence": "e détection de boite chaude et de frein serré (DBC/DFS) de Payns au PK 154,423 ont été détruits. Les rails entre les PK 148,800 et 150,450, de part et d'autre du PN 80, sont poinçonnés sur trois zones de longueurs respectives de 300 m, 350 m et 75"
+        },
+        {
+          "surface": "148",
+          "char_start": 20335,
+          "char_end": 20338,
+          "heading": "3.4 Les dommages à l'infrastructure",
+          "page": 36,
+          "evidence": "e détection de boite chaude et de frein serré (DBC/DFS) de Payns au PK 154,423 ont été détruits. Les rails entre les PK 148,800 et 150,450, de part et d'autre du PN 80, sont poinçonnés sur trois zones de longueurs respectives de 300 m, 350 m e"
+        },
+        {
+          "surface": "PK 148,8",
+          "char_start": 23905,
+          "char_end": 23913,
+          "heading": "3.8 Conclusion intermédiaire sur la cause de l'accident",
+          "page": 48,
+          "evidence": "déformation du plan de roulement en résultant, conduisent aussi à un martèlement répétitif du rail après le PK 148,8 , suivi u n peu plus tard d'un blocage de la roue avec enrayage. 6. Sur le bogie avant (n° 2), le maintien de l"
+        },
+        {
+          "surface": "PK 148",
+          "char_start": 23905,
+          "char_end": 23911,
+          "heading": "3.8 Conclusion intermédiaire sur la cause de l'accident",
+          "page": 48,
+          "evidence": "déformation du plan de roulement en résultant, conduisent aussi à un martèlement répétitif du rail après le PK 148,8 , suivi u n peu plus tard d'un blocage de la roue avec enrayage. 6. Sur le bogie avant (n° 2), le maintien de"
+        },
+        {
+          "surface": "148,8",
+          "char_start": 23908,
+          "char_end": 23913,
+          "heading": "3.8 Conclusion intermédiaire sur la cause de l'accident",
+          "page": 48,
+          "evidence": "ormation du plan de roulement en résultant, conduisent aussi à un martèlement répétitif du rail après le PK 148,8 , suivi u n peu plus tard d'un blocage de la roue avec enrayage. 6. Sur le bogie avant (n° 2), le maintien de l"
+        },
+        {
+          "surface": "148",
+          "char_start": 23908,
+          "char_end": 23911,
+          "heading": "3.8 Conclusion intermédiaire sur la cause de l'accident",
+          "page": 48,
+          "evidence": "ormation du plan de roulement en résultant, conduisent aussi à un martèlement répétitif du rail après le PK 148,8 , suivi u n peu plus tard d'un blocage de la roue avec enrayage. 6. Sur le bogie avant (n° 2), le maintien de"
+        },
+        {
+          "surface": "PK 148",
+          "char_start": 24727,
+          "char_end": 24733,
+          "heading": "3.8 Conclusion intermédiaire sur la cause de l'accident",
+          "page": 48,
+          "evidence": "observés (rupture des axes sur le support de timonerie, du cadre, des triangles). Des semelles sont perdues à partir du PK 148 . Plusieurs pièces massives (triangles de frein, axes) se dispersent à partir du PK 150 . L'effort de serrage ne s'exer"
+        },
+        {
+          "surface": "148",
+          "char_start": 24730,
+          "char_end": 24733,
+          "heading": "3.8 Conclusion intermédiaire sur la cause de l'accident",
+          "page": 48,
+          "evidence": "ervés (rupture des axes sur le support de timonerie, du cadre, des triangles). Des semelles sont perdues à partir du PK 148 . Plusieurs pièces massives (triangles de frein, axes) se dispersent à partir du PK 150 . L'effort de serrage ne s'exer"
+        },
+        {
+          "surface": "PK 148,800",
+          "char_start": 34588,
+          "char_end": 34598,
+          "heading": "4 Analyse du déroulement de l'accident",
+          "page": 55,
+          "evidence": "eurs électromécaniques de commande sont dégradés, provoquant la fermeture prolongée de ces passages à niveau. Entre les PK 148,800 et 150,450, les deux files de rail sont poinçonnées avec un pas régulier correspondant à la circonférence des roues 5"
+        },
+        {
+          "surface": "PK 148",
+          "char_start": 34588,
+          "char_end": 34594,
+          "heading": "4 Analyse du déroulement de l'accident",
+          "page": 55,
+          "evidence": "eurs électromécaniques de commande sont dégradés, provoquant la fermeture prolongée de ces passages à niveau. Entre les PK 148,800 et 150,450, les deux files de rail sont poinçonnées avec un pas régulier correspondant à la circonférence des rou"
+        },
+        {
+          "surface": "148,800",
+          "char_start": 34591,
+          "char_end": 34598,
+          "heading": "4 Analyse du déroulement de l'accident",
+          "page": 55,
+          "evidence": "s électromécaniques de commande sont dégradés, provoquant la fermeture prolongée de ces passages à niveau. Entre les PK 148,800 et 150,450, les deux files de rail sont poinçonnées avec un pas régulier correspondant à la circonférence des roues 5"
+        },
+        {
+          "surface": "148",
+          "char_start": 34591,
+          "char_end": 34594,
+          "heading": "4 Analyse du déroulement de l'accident",
+          "page": 55,
+          "evidence": "s électromécaniques de commande sont dégradés, provoquant la fermeture prolongée de ces passages à niveau. Entre les PK 148,800 et 150,450, les deux files de rail sont poinçonnées avec un pas régulier correspondant à la circonférence des rou"
+        }
+      ]
+    },
+    {
+      "name": "150,240",
+      "surfaces": [
+        "PK 150,240",
+        "PK 150",
+        "150,240",
+        "150"
+      ],
+      "category": "kilometre post",
+      "relation": "site",
+      "relation_detail": "brake rigging loss",
+      "confidence": 0.95,
+      "mentions": [
+        {
+          "surface": "150",
+          "char_start": 19384,
+          "char_end": 19387,
+          "heading": "3.4 Les dommages à l'infrastructure",
+          "page": 35,
+          "evidence": "gradation n'a été constatée sur la première partie du parcours du train, entre la gare de Nogent-sur-Seine et le PK 136,150, 4,5 km avant l'ancienne halte de Châtres. Figure 21 : les dommages à l'infrastructure Plusieurs feux de talus ont été"
+        },
+        {
+          "surface": "150",
+          "char_start": 19542,
+          "char_end": 19545,
+          "heading": "3.4 Les dommages à l'infrastructure",
+          "page": 35,
+          "evidence": "Châtres. Figure 21 : les dommages à l'infrastructure Plusieurs feux de talus ont été constatés respectivement au PK 136,150 (en approche de l'ancienne halte de Châtres), au PK 143,700 (juste après l'ancienne halte de Vallant-"
+        },
+        {
+          "surface": "PK 150",
+          "char_start": 20107,
+          "char_end": 20113,
+          "heading": "3.4 Les dommages à l'infrastructure",
+          "page": 36,
+          "evidence": "de caoutchouc déchiré. Pour les cinq derniers, 22 détecteurs électromécaniques de commande ont été endommagés entre les PK 150,821 et 160,724, provoquant la fermeture prolongée de ces passages à niveau. Des capteurs du système de détection de boi"
+        },
+        {
+          "surface": "150",
+          "char_start": 20110,
+          "char_end": 20113,
+          "heading": "3.4 Les dommages à l'infrastructure",
+          "page": 36,
+          "evidence": "caoutchouc déchiré. Pour les cinq derniers, 22 détecteurs électromécaniques de commande ont été endommagés entre les PK 150,821 et 160,724, provoquant la fermeture prolongée de ces passages à niveau. Des capteurs du système de détection de boi"
+        },
+        {
+          "surface": "150",
+          "char_start": 20346,
+          "char_end": 20349,
+          "heading": "3.4 Les dommages à l'infrastructure",
+          "page": 36,
+          "evidence": "de boite chaude et de frein serré (DBC/DFS) de Payns au PK 154,423 ont été détruits. Les rails entre les PK 148,800 et 150,450, de part et d'autre du PN 80, sont poinçonnés sur trois zones de longueurs respectives de 300 m, 350 m et 750 m. Le"
+        },
+        {
+          "surface": "PK 150",
+          "char_start": 24815,
+          "char_end": 24821,
+          "heading": "3.8 Conclusion intermédiaire sur la cause de l'accident",
+          "page": 48,
+          "evidence": "melles sont perdues à partir du PK 148 . Plusieurs pièces massives (triangles de frein, axes) se dispersent à partir du PK 150 . L'effort de serrage ne s'exerce alors plus. 7. Les pièces perdues heurtent et avarient en tombant les parties basses"
+        },
+        {
+          "surface": "150",
+          "char_start": 24818,
+          "char_end": 24821,
+          "heading": "3.8 Conclusion intermédiaire sur la cause de l'accident",
+          "page": 48,
+          "evidence": "les sont perdues à partir du PK 148 . Plusieurs pièces massives (triangles de frein, axes) se dispersent à partir du PK 150 . L'effort de serrage ne s'exerce alors plus. 7. Les pièces perdues heurtent et avarient en tombant les parties basses"
+        },
+        {
+          "surface": "150",
+          "char_start": 34037,
+          "char_end": 34040,
+          "heading": "4 Analyse du déroulement de l'accident",
+          "page": 55,
+          "evidence": "lons. De la matière en incandescence est projetée sur la plateforme et aux abords alors que le temps est sec. Au PK 136,150, en approche de l'ancienne halte de Châtres, un premier incendie se déclare suivi de quatre autres jusqu'au PK 154,600"
+        },
+        {
+          "surface": "150",
+          "char_start": 34602,
+          "char_end": 34605,
+          "heading": "4 Analyse du déroulement de l'accident",
+          "page": 55,
+          "evidence": "caniques de commande sont dégradés, provoquant la fermeture prolongée de ces passages à niveau. Entre les PK 148,800 et 150,450, les deux files de rail sont poinçonnées avec un pas régulier correspondant à la circonférence des roues 5 et 6 d"
+        },
+        {
+          "surface": "PK 150,240",
+          "char_start": 35099,
+          "char_end": 35109,
+          "heading": "4 Analyse du déroulement de l'accident",
+          "page": 55,
+          "evidence": "t mécaniques, aggravées pour le bogie avant par le martèlement des roues sur le rail. La timonerie cède sur ce bogie au PK 150,240 avec la perte d'un triangle de frein et d'axes de timonerie. La perte d'un autre triangle suit 2,5 km plus loin. L'effo"
+        },
+        {
+          "surface": "PK 150",
+          "char_start": 35099,
+          "char_end": 35105,
+          "heading": "4 Analyse du déroulement de l'accident",
+          "page": 55,
+          "evidence": "t mécaniques, aggravées pour le bogie avant par le martèlement des roues sur le rail. La timonerie cède sur ce bogie au PK 150,240 avec la perte d'un triangle de frein et d'axes de timonerie. La perte d'un autre triangle suit 2,5 km plus loin. L'"
+        },
+        {
+          "surface": "150,240",
+          "char_start": 35102,
+          "char_end": 35109,
+          "heading": "4 Analyse du déroulement de l'accident",
+          "page": 55,
+          "evidence": "écaniques, aggravées pour le bogie avant par le martèlement des roues sur le rail. La timonerie cède sur ce bogie au PK 150,240 avec la perte d'un triangle de frein et d'axes de timonerie. La perte d'un autre triangle suit 2,5 km plus loin. L'effo"
+        },
+        {
+          "surface": "150",
+          "char_start": 35102,
+          "char_end": 35105,
+          "heading": "4 Analyse du déroulement de l'accident",
+          "page": 55,
+          "evidence": "écaniques, aggravées pour le bogie avant par le martèlement des roues sur le rail. La timonerie cède sur ce bogie au PK 150,240 avec la perte d'un triangle de frein et d'axes de timonerie. La perte d'un autre triangle suit 2,5 km plus loin. L'"
+        }
+      ]
+    },
+    {
+      "name": "150,450",
+      "surfaces": [
+        "PK 150,450",
+        "150,450"
+      ],
+      "category": "kilometre post",
+      "relation": "site",
+      "relation_detail": "rail punch mark end",
+      "confidence": 0.95,
+      "mentions": [
+        {
+          "surface": "150,450",
+          "char_start": 20346,
+          "char_end": 20353,
+          "heading": "3.4 Les dommages à l'infrastructure",
+          "page": 36,
+          "evidence": "de boite chaude et de frein serré (DBC/DFS) de Payns au PK 154,423 ont été détruits. Les rails entre les PK 148,800 et 150,450, de part et d'autre du PN 80, sont poinçonnés sur trois zones de longueurs respectives de 300 m, 350 m et 750 m. Le poi"
+        },
+        {
+          "surface": "150,450",
+          "char_start": 34602,
+          "char_end": 34609,
+          "heading": "4 Analyse du déroulement de l'accident",
+          "page": 55,
+          "evidence": "caniques de commande sont dégradés, provoquant la fermeture prolongée de ces passages à niveau. Entre les PK 148,800 et 150,450, les deux files de rail sont poinçonnées avec un pas régulier correspondant à la circonférence des roues 5 et 6 désor"
+        }
+      ]
+    },
+    {
+      "name": "150,821",
+      "surfaces": [
+        "PK 150,821",
+        "150,821"
+      ],
+      "category": "kilometre post",
+      "relation": "site",
+      "relation_detail": "detector damage start",
+      "confidence": 0.95,
+      "mentions": [
+        {
+          "surface": "PK 150,821",
+          "char_start": 20107,
+          "char_end": 20117,
+          "heading": "3.4 Les dommages à l'infrastructure",
+          "page": 36,
+          "evidence": "de caoutchouc déchiré. Pour les cinq derniers, 22 détecteurs électromécaniques de commande ont été endommagés entre les PK 150,821 et 160,724, provoquant la fermeture prolongée de ces passages à niveau. Des capteurs du système de détection de boite c"
+        },
+        {
+          "surface": "150,821",
+          "char_start": 20110,
+          "char_end": 20117,
+          "heading": "3.4 Les dommages à l'infrastructure",
+          "page": 36,
+          "evidence": "caoutchouc déchiré. Pour les cinq derniers, 22 détecteurs électromécaniques de commande ont été endommagés entre les PK 150,821 et 160,724, provoquant la fermeture prolongée de ces passages à niveau. Des capteurs du système de détection de boite c"
+        }
+      ]
+    },
+    {
+      "name": "151,200",
+      "surfaces": [
+        "PK 151,200",
+        "151,200"
+      ],
+      "category": "kilometre post",
+      "relation": "site",
+      "relation_detail": "fire site at Savières",
+      "confidence": 0.95,
+      "mentions": [
+        {
+          "surface": "PK 151,200",
+          "char_start": 19742,
+          "char_end": 19752,
+          "heading": "3.4 Les dommages à l'infrastructure",
+          "page": 36,
+          "evidence": "te après l'ancienne halte de Vallant-Saint-Georges), au PK 147,100 (près de l'ancienne halte de Saint-Mesmin), au PK 151,200 (près de l'ancienne halte de Savières) où la maison d'un riverain a été incendiée, et au PK 154,600 (après l'ancienne h"
+        },
+        {
+          "surface": "151,200",
+          "char_start": 19745,
+          "char_end": 19752,
+          "heading": "3.4 Les dommages à l'infrastructure",
+          "page": 36,
+          "evidence": "après l'ancienne halte de Vallant-Saint-Georges), au PK 147,100 (près de l'ancienne halte de Saint-Mesmin), au PK 151,200 (près de l'ancienne halte de Savières) où la maison d'un riverain a été incendiée, et au PK 154,600 (après l'ancienne h"
+        }
+      ]
+    },
+    {
+      "name": "154,406",
+      "surfaces": [
+        "PK 154,406",
+        "154,406"
+      ],
+      "category": "kilometre post",
+      "relation": "site",
+      "relation_detail": "location of Payns halt",
+      "confidence": 0.95,
+      "mentions": [
+        {
+          "surface": "PK 154,406",
+          "char_start": 35730,
+          "char_end": 35740,
+          "heading": "4 Analyse du déroulement de l'accident",
+          "page": 56,
+          "evidence": "la coupure complète de la conduite générale qui aurait stoppé le train. À 16 h 35 à l'ancienne halte de Payns située au PK 154,406, le train passe sur un détecteur de boite chaude et de frein serré qui détecte des températures anormalement élevées su"
+        },
+        {
+          "surface": "154,406",
+          "char_start": 35733,
+          "char_end": 35740,
+          "heading": "4 Analyse du déroulement de l'accident",
+          "page": 56,
+          "evidence": "coupure complète de la conduite générale qui aurait stoppé le train. À 16 h 35 à l'ancienne halte de Payns située au PK 154,406, le train passe sur un détecteur de boite chaude et de frein serré qui détecte des températures anormalement élevées su"
+        }
+      ]
+    },
+    {
+      "name": "154,423",
+      "surfaces": [
+        "PK 154,423",
+        "PK 154,4",
+        "154,423",
+        "154,4"
+      ],
+      "category": "kilometre post",
+      "relation": "site",
+      "relation_detail": "hot box detector location",
+      "confidence": 0.95,
+      "mentions": [
+        {
+          "surface": "PK 154,423",
+          "char_start": 4388,
+          "char_end": 4400,
+          "heading": "1.1 Les circonstances de l'accident",
+          "page": 13,
+          "evidence": "cours À 16 h 35, le détecteur de « boite chaude » et de « frein serré » (DBC/DFS), situé sur la voie à Payns au PK 154,423, déclenche une alarme danger au passage du train. L'agent-circulation au poste d'aiguillage de Troyes,"
+        },
+        {
+          "surface": "154,423",
+          "char_start": 4393,
+          "char_end": 4400,
+          "heading": "1.1 Les circonstances de l'accident",
+          "page": 13,
+          "evidence": "À 16 h 35, le détecteur de « boite chaude » et de « frein serré » (DBC/DFS), situé sur la voie à Payns au PK 154,423, déclenche une alarme danger au passage du train. L'agent-circulation au poste d'aiguillage de Troyes,"
+        },
+        {
+          "surface": "PK 154,423",
+          "char_start": 20283,
+          "char_end": 20293,
+          "heading": "3.4 Les dommages à l'infrastructure",
+          "page": 36,
+          "evidence": "de ces passages à niveau. Des capteurs du système de détection de boite chaude et de frein serré (DBC/DFS) de Payns au PK 154,423 ont été détruits. Les rails entre les PK 148,800 et 150,450, de part et d'autre du PN 80, sont poinçonnés sur trois zon"
+        },
+        {
+          "surface": "154,423",
+          "char_start": 20286,
+          "char_end": 20293,
+          "heading": "3.4 Les dommages à l'infrastructure",
+          "page": 36,
+          "evidence": "ces passages à niveau. Des capteurs du système de détection de boite chaude et de frein serré (DBC/DFS) de Payns au PK 154,423 ont été détruits. Les rails entre les PK 148,800 et 150,450, de part et d'autre du PN 80, sont poinçonnés sur trois zon"
+        },
+        {
+          "surface": "PK 154,4",
+          "char_start": 25216,
+          "char_end": 25224,
+          "heading": "3.8 Conclusion intermédiaire sur la cause de l'accident",
+          "page": 48,
+          "evidence": "ace avec la dislocation de la timonerie. 8. Le train est alarmé « danger », pour boite chaude et frein serré à Payns au PK 154,4 . Il est arrêté au premier signal. 9. À l'arrêt, au PK 160,5 , le conducteur constate les dommages et la persistance d'"
+        },
+        {
+          "surface": "154,4",
+          "char_start": 25219,
+          "char_end": 25224,
+          "heading": "3.8 Conclusion intermédiaire sur la cause de l'accident",
+          "page": 48,
+          "evidence": "avec la dislocation de la timonerie. 8. Le train est alarmé « danger », pour boite chaude et frein serré à Payns au PK 154,4 . Il est arrêté au premier signal. 9. À l'arrêt, au PK 160,5 , le conducteur constate les dommages et la persistance d'"
+        }
+      ]
+    },
+    {
+      "name": "154,600",
+      "surfaces": [
+        "PK 154,600",
+        "PK 154",
+        "154,600",
+        "154"
+      ],
+      "category": "kilometre post",
+      "relation": "site",
+      "relation_detail": "last fire site",
+      "confidence": 0.95,
+      "mentions": [
+        {
+          "surface": "PK 154",
+          "char_start": 4388,
+          "char_end": 4396,
+          "heading": "1.1 Les circonstances de l'accident",
+          "page": 13,
+          "evidence": "cours À 16 h 35, le détecteur de « boite chaude » et de « frein serré » (DBC/DFS), situé sur la voie à Payns au PK 154,423, déclenche une alarme danger au passage du train. L'agent-circulation au poste d'aiguillage de Tro"
+        },
+        {
+          "surface": "154",
+          "char_start": 4393,
+          "char_end": 4396,
+          "heading": "1.1 Les circonstances de l'accident",
+          "page": 13,
+          "evidence": "À 16 h 35, le détecteur de « boite chaude » et de « frein serré » (DBC/DFS), situé sur la voie à Payns au PK 154,423, déclenche une alarme danger au passage du train. L'agent-circulation au poste d'aiguillage de Tro"
+        },
+        {
+          "surface": "154",
+          "char_start": 5323,
+          "char_end": 5326,
+          "heading": "1.2 Le bilan matériel",
+          "page": 14,
+          "evidence": "et accident sont uniquement matériels. Cinq départs de feu ont été activés lors du passage du train entre les PK 136 et 154, sur les communes de Châtres, Vallant-Saint-Georges, Saint-Mesmin, Savières et Payns. Une habitation située à Savières"
+        },
+        {
+          "surface": "PK 154,600",
+          "char_start": 19842,
+          "char_end": 19852,
+          "heading": "3.4 Les dommages à l'infrastructure",
+          "page": 36,
+          "evidence": "e Saint-Mesmin), au PK 151,200 (près de l'ancienne halte de Savières) où la maison d'un riverain a été incendiée, et au PK 154,600 (après l'ancienne halte de Payns). Sur cette zone sont situés six passages à niveau. Ils ont tous vu leur dallage de bé"
+        },
+        {
+          "surface": "PK 154",
+          "char_start": 19842,
+          "char_end": 19848,
+          "heading": "3.4 Les dommages à l'infrastructure",
+          "page": 36,
+          "evidence": "e Saint-Mesmin), au PK 151,200 (près de l'ancienne halte de Savières) où la maison d'un riverain a été incendiée, et au PK 154,600 (après l'ancienne halte de Payns). Sur cette zone sont situés six passages à niveau. Ils ont tous vu leur dallage d"
+        },
+        {
+          "surface": "154,600",
+          "char_start": 19845,
+          "char_end": 19852,
+          "heading": "3.4 Les dommages à l'infrastructure",
+          "page": 36,
+          "evidence": "aint-Mesmin), au PK 151,200 (près de l'ancienne halte de Savières) où la maison d'un riverain a été incendiée, et au PK 154,600 (après l'ancienne halte de Payns). Sur cette zone sont situés six passages à niveau. Ils ont tous vu leur dallage de bé"
+        },
+        {
+          "surface": "154",
+          "char_start": 19845,
+          "char_end": 19848,
+          "heading": "3.4 Les dommages à l'infrastructure",
+          "page": 36,
+          "evidence": "aint-Mesmin), au PK 151,200 (près de l'ancienne halte de Savières) où la maison d'un riverain a été incendiée, et au PK 154,600 (après l'ancienne halte de Payns). Sur cette zone sont situés six passages à niveau. Ils ont tous vu leur dallage d"
+        },
+        {
+          "surface": "PK 154",
+          "char_start": 20283,
+          "char_end": 20289,
+          "heading": "3.4 Les dommages à l'infrastructure",
+          "page": 36,
+          "evidence": "de ces passages à niveau. Des capteurs du système de détection de boite chaude et de frein serré (DBC/DFS) de Payns au PK 154,423 ont été détruits. Les rails entre les PK 148,800 et 150,450, de part et d'autre du PN 80, sont poinçonnés sur trois"
+        },
+        {
+          "surface": "154",
+          "char_start": 20286,
+          "char_end": 20289,
+          "heading": "3.4 Les dommages à l'infrastructure",
+          "page": 36,
+          "evidence": "ces passages à niveau. Des capteurs du système de détection de boite chaude et de frein serré (DBC/DFS) de Payns au PK 154,423 ont été détruits. Les rails entre les PK 148,800 et 150,450, de part et d'autre du PN 80, sont poinçonnés sur trois"
+        },
+        {
+          "surface": "PK 154",
+          "char_start": 25216,
+          "char_end": 25222,
+          "heading": "3.8 Conclusion intermédiaire sur la cause de l'accident",
+          "page": 48,
+          "evidence": "ace avec la dislocation de la timonerie. 8. Le train est alarmé « danger », pour boite chaude et frein serré à Payns au PK 154,4 . Il est arrêté au premier signal. 9. À l'arrêt, au PK 160,5 , le conducteur constate les dommages et la persistance"
+        },
+        {
+          "surface": "154",
+          "char_start": 25219,
+          "char_end": 25222,
+          "heading": "3.8 Conclusion intermédiaire sur la cause de l'accident",
+          "page": 48,
+          "evidence": "avec la dislocation de la timonerie. 8. Le train est alarmé « danger », pour boite chaude et frein serré à Payns au PK 154,4 . Il est arrêté au premier signal. 9. À l'arrêt, au PK 160,5 , le conducteur constate les dommages et la persistance"
+        },
+        {
+          "surface": "PK 154,600",
+          "char_start": 34149,
+          "char_end": 34159,
+          "heading": "4 Analyse du déroulement de l'accident",
+          "page": 55,
+          "evidence": "PK 136,150, en approche de l'ancienne halte de Châtres, un premier incendie se déclare suivi de quatre autres jusqu'au PK 154,600 après l'ancienne halte de Payns. Sur l'un d'eux, le feu se propage à la maison d'un riverain. Le creusement de sillons"
+        },
+        {
+          "surface": "PK 154",
+          "char_start": 34149,
+          "char_end": 34155,
+          "heading": "4 Analyse du déroulement de l'accident",
+          "page": 55,
+          "evidence": "PK 136,150, en approche de l'ancienne halte de Châtres, un premier incendie se déclare suivi de quatre autres jusqu'au PK 154,600 après l'ancienne halte de Payns. Sur l'un d'eux, le feu se propage à la maison d'un riverain. Le creusement de sill"
+        },
+        {
+          "surface": "154,600",
+          "char_start": 34152,
+          "char_end": 34159,
+          "heading": "4 Analyse du déroulement de l'accident",
+          "page": 55,
+          "evidence": "136,150, en approche de l'ancienne halte de Châtres, un premier incendie se déclare suivi de quatre autres jusqu'au PK 154,600 après l'ancienne halte de Payns. Sur l'un d'eux, le feu se propage à la maison d'un riverain. Le creusement de sillons"
+        },
+        {
+          "surface": "154",
+          "char_start": 34152,
+          "char_end": 34155,
+          "heading": "4 Analyse du déroulement de l'accident",
+          "page": 55,
+          "evidence": "136,150, en approche de l'ancienne halte de Châtres, un premier incendie se déclare suivi de quatre autres jusqu'au PK 154,600 après l'ancienne halte de Payns. Sur l'un d'eux, le feu se propage à la maison d'un riverain. Le creusement de sill"
+        },
+        {
+          "surface": "PK 154",
+          "char_start": 35730,
+          "char_end": 35736,
+          "heading": "4 Analyse du déroulement de l'accident",
+          "page": 56,
+          "evidence": "la coupure complète de la conduite générale qui aurait stoppé le train. À 16 h 35 à l'ancienne halte de Payns située au PK 154,406, le train passe sur un détecteur de boite chaude et de frein serré qui détecte des températures anormalement élevée"
+        },
+        {
+          "surface": "154",
+          "char_start": 35733,
+          "char_end": 35736,
+          "heading": "4 Analyse du déroulement de l'accident",
+          "page": 56,
+          "evidence": "coupure complète de la conduite générale qui aurait stoppé le train. À 16 h 35 à l'ancienne halte de Payns située au PK 154,406, le train passe sur un détecteur de boite chaude et de frein serré qui détecte des températures anormalement élevée"
+        }
+      ]
+    },
+    {
+      "name": "156,65",
+      "surfaces": [
+        "PK 156,65",
+        "156,65"
+      ],
+      "category": "kilometre post",
+      "relation": "site",
+      "relation_detail": "traction cut",
+      "confidence": 0.95,
+      "mentions": [
+        {
+          "surface": "PK 156,65",
+          "char_start": 18695,
+          "char_end": 18704,
+          "heading": "3.2 L'analyse de l'enregistrement des paramètres de conduite",
+          "page": 33,
+          "evidence": "eine à 78 km/h en accélération, avant de ré-atteindre la vitesse de 100 km/h. - 46,3 km après Nogent-sur-Seine (soit au PK 156,65), le conducteur coupe la traction. La vitesse redescend puis, après avoir parcouru 700 mètres, à 16 h 37 min 28 s, le c"
+        },
+        {
+          "surface": "156,65",
+          "char_start": 18698,
+          "char_end": 18704,
+          "heading": "3.2 L'analyse de l'enregistrement des paramètres de conduite",
+          "page": 33,
+          "evidence": "e à 78 km/h en accélération, avant de ré-atteindre la vitesse de 100 km/h. - 46,3 km après Nogent-sur-Seine (soit au PK 156,65), le conducteur coupe la traction. La vitesse redescend puis, après avoir parcouru 700 mètres, à 16 h 37 min 28 s, le c"
+        }
+      ]
+    },
+    {
+      "name": "157,500",
+      "surfaces": [
+        "PK 157,500",
+        "157,500"
+      ],
+      "category": "kilometre post",
+      "relation": "site",
+      "relation_detail": "level crossing platelage damage end",
+      "confidence": 0.95,
+      "mentions": [
+        {
+          "surface": "157,500",
+          "char_start": 34444,
+          "char_end": 34451,
+          "heading": "4 Analyse du déroulement de l'accident",
+          "page": 55,
+          "evidence": "produit une descente de l'essieu et des dommages d'arrachement des platelages de six passages à niveau du PK 146,950 et 157,500. Dix-huit détecteurs électromécaniques de commande sont dégradés, provoquant la fermeture prolongée de ces passages à n"
+        }
+      ]
+    },
+    {
+      "name": "160,5",
+      "surfaces": [
+        "PK 160,5",
+        "160,5"
+      ],
+      "category": "kilometre post",
+      "relation": "site",
+      "relation_detail": "train final stopping point",
+      "confidence": 0.95,
+      "mentions": [
+        {
+          "surface": "PK 160,5",
+          "char_start": 25277,
+          "char_end": 25285,
+          "heading": "3.8 Conclusion intermédiaire sur la cause de l'accident",
+          "page": 49,
+          "evidence": "mé « danger », pour boite chaude et frein serré à Payns au PK 154,4 . Il est arrêté au premier signal. 9. À l'arrêt, au PK 160,5 , le conducteur constate les dommages et la persistance d'une fuite sur le 4 e wagon. La fuite provient de la rupture d"
+        },
+        {
+          "surface": "160,5",
+          "char_start": 25280,
+          "char_end": 25285,
+          "heading": "3.8 Conclusion intermédiaire sur la cause de l'accident",
+          "page": 49,
+          "evidence": "« danger », pour boite chaude et frein serré à Payns au PK 154,4 . Il est arrêté au premier signal. 9. À l'arrêt, au PK 160,5 , le conducteur constate les dommages et la persistance d'une fuite sur le 4 e wagon. La fuite provient de la rupture d"
+        }
+      ]
+    },
+    {
+      "name": "160,724",
+      "surfaces": [
+        "PK 160,724",
+        "160,724"
+      ],
+      "category": "kilometre post",
+      "relation": "site",
+      "relation_detail": "detector damage end",
+      "confidence": 0.95,
+      "mentions": [
+        {
+          "surface": "160,724",
+          "char_start": 20121,
+          "char_end": 20128,
+          "heading": "3.4 Les dommages à l'infrastructure",
+          "page": 36,
+          "evidence": "déchiré. Pour les cinq derniers, 22 détecteurs électromécaniques de commande ont été endommagés entre les PK 150,821 et 160,724, provoquant la fermeture prolongée de ces passages à niveau. Des capteurs du système de détection de boite chaude et de"
+        }
+      ]
+    },
+    {
+      "name": "160,775",
+      "surfaces": [
+        "PK 160,775",
+        "160,775"
+      ],
+      "category": "kilometre post",
+      "relation": "site",
+      "relation_detail": "Barberey-Saint-Sulpice triage location",
+      "confidence": 0.95,
+      "mentions": [
+        {
+          "surface": "PK 160,775",
+          "char_start": 4199,
+          "char_end": 4209,
+          "heading": "1.1 Les circonstances de l'accident",
+          "page": 13,
+          "evidence": "ulhouse-Ville. Il prend la voie 1 en direction du triage de Troyes situé à Barberey-Saint-Sulpice au PK 160,775, 50 kilomètres plus loin. Figure 1 : vue d'ensemble du parcours À 16 h 35, le détecteur de « boite chaude » et de « fre"
+        },
+        {
+          "surface": "160,775",
+          "char_start": 4202,
+          "char_end": 4209,
+          "heading": "1.1 Les circonstances de l'accident",
+          "page": 13,
+          "evidence": "ouse-Ville. Il prend la voie 1 en direction du triage de Troyes situé à Barberey-Saint-Sulpice au PK 160,775, 50 kilomètres plus loin. Figure 1 : vue d'ensemble du parcours À 16 h 35, le détecteur de « boite chaude » et de « fre"
+        }
+      ]
+    },
+    {
+      "name": "160,985",
+      "surfaces": [
+        "PK 160,985",
+        "160,985"
+      ],
+      "category": "kilometre post",
+      "relation": "site",
+      "relation_detail": "signal C3 location",
+      "confidence": 0.95,
+      "mentions": [
+        {
+          "surface": "PK 160,985",
+          "char_start": 36155,
+          "char_end": 36165,
+          "heading": "4 Analyse du déroulement de l'accident",
+          "page": 56,
+          "evidence": "conducteur du train et le prévient qu'il l'arrêtera au premier signal rencontré, c'est-à-dire le signal C3 implanté au PK 160,985 à l'entrée de l'accès au faisceau de voies de service de Barberey-Saint-Sulpice. L'agentcirculation prend aussi les mes"
+        },
+        {
+          "surface": "160,985",
+          "char_start": 36158,
+          "char_end": 36165,
+          "heading": "4 Analyse du déroulement de l'accident",
+          "page": 56,
+          "evidence": "nducteur du train et le prévient qu'il l'arrêtera au premier signal rencontré, c'est-à-dire le signal C3 implanté au PK 160,985 à l'entrée de l'accès au faisceau de voies de service de Barberey-Saint-Sulpice. L'agentcirculation prend aussi les mes"
+        }
+      ]
+    }
+  ]
+}

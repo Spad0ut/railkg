@@ -1,0 +1,615 @@
+{
+  "doc_id": "AT-5499",
+  "model_version": "gemini-3.7-flash",
+  "entities": [
+    {
+      "name": "10501",
+      "surfaces": [
+        "10501",
+        "ÖBB-Strecke 10501",
+        "ÖBB-Strecke 10501 (Wien Hbf-Südosttangente nach Staatsgrenze nächst Spielfeld-Straß - (Sentilj)"
+      ],
+      "category": "line",
+      "relation": "site",
+      "relation_detail": "accident line",
+      "confidence": 1.0,
+      "mentions": [
+        {
+          "surface": "ÖBB-Strecke 10501",
+          "char_start": 3386,
+          "char_end": 3403,
+          "heading": "IM",
+          "page": 7,
+          "evidence": "tgleisung führte zu umfangreichen betrieblichen Einschränkungen (z.B. Sperre von Gleisen, Ausfall von Zügen). ## IM - -ÖBB-Strecke 10501 (Wien Hbf-Südosttangente nach Staatsgrenze nächst Spielfeld-Straß - (Sentilj) - -Bf Wiener Neustadt Hbf - -km 48,661 (v"
+        },
+        {
+          "surface": "ÖBB-Strecke 10501 (Wien Hbf-Südosttangente nach Staatsgrenze nächst Spielfeld-Straß - (Sentilj)",
+          "char_start": 3386,
+          "char_end": 3481,
+          "heading": "IM",
+          "page": 7,
+          "evidence": "tgleisung führte zu umfangreichen betrieblichen Einschränkungen (z.B. Sperre von Gleisen, Ausfall von Zügen). ## IM - -ÖBB-Strecke 10501 (Wien Hbf-Südosttangente nach Staatsgrenze nächst Spielfeld-Straß - (Sentilj) - -Bf Wiener Neustadt Hbf - -km 48,661 (verlorene Fahrzugteile), km 48,551 (erste Entgleisungsspuren) Abbildung 1: Skiz"
+        },
+        {
+          "surface": "10501",
+          "char_start": 3398,
+          "char_end": 3403,
+          "heading": "IM",
+          "page": 7,
+          "evidence": "hrte zu umfangreichen betrieblichen Einschränkungen (z.B. Sperre von Gleisen, Ausfall von Zügen). ## IM - -ÖBB-Strecke 10501 (Wien Hbf-Südosttangente nach Staatsgrenze nächst Spielfeld-Straß - (Sentilj) - -Bf Wiener Neustadt Hbf - -km 48,661 (v"
+        }
+      ]
+    },
+    {
+      "name": "Wiener Neustadt Hbf",
+      "surfaces": [
+        "Wiener Neustadt Hbf",
+        "Bf Wiener Neustadt Hbf",
+        "Bf. Wiener Neustadt Hbf"
+      ],
+      "category": "station",
+      "relation": "site",
+      "relation_detail": "station of accident",
+      "confidence": 1.0,
+      "mentions": [
+        {
+          "surface": "Bf Wiener Neustadt Hbf",
+          "char_start": 3485,
+          "char_end": 3507,
+          "heading": "IM",
+          "page": 7,
+          "evidence": "on Zügen). ## IM - -ÖBB-Strecke 10501 (Wien Hbf-Südosttangente nach Staatsgrenze nächst Spielfeld-Straß - (Sentilj) - -Bf Wiener Neustadt Hbf - -km 48,661 (verlorene Fahrzugteile), km 48,551 (erste Entgleisungsspuren) Abbildung 1: Skizze Eisenbahnlinien Österre"
+        },
+        {
+          "surface": "Wiener Neustadt Hbf",
+          "char_start": 3488,
+          "char_end": 3507,
+          "heading": "IM",
+          "page": 7,
+          "evidence": "Zügen). ## IM - -ÖBB-Strecke 10501 (Wien Hbf-Südosttangente nach Staatsgrenze nächst Spielfeld-Straß - (Sentilj) - -Bf Wiener Neustadt Hbf - -km 48,661 (verlorene Fahrzugteile), km 48,551 (erste Entgleisungsspuren) Abbildung 1: Skizze Eisenbahnlinien Österre"
+        },
+        {
+          "surface": "Bf Wiener Neustadt Hbf",
+          "char_start": 5028,
+          "char_end": 5053,
+          "heading": "2.1 Allgemeines",
+          "page": 10,
+          "evidence": "h tauglichen Fahrstraße und einer signalisierten Geschwindigkeit von 40 km/h erfolgten Fahrt des Z 29266 in den Bf Wiener Neustadt Hbf von Gleis 701 nach Gleis 512 (Bahnsteig 9) traten Unregelmäßigkeiten im Fahrverhalten des Triebzuges (Vib"
+        },
+        {
+          "surface": "Wiener Neustadt Hbf",
+          "char_start": 5032,
+          "char_end": 5053,
+          "heading": "2.1 Allgemeines",
+          "page": 10,
+          "evidence": "uglichen Fahrstraße und einer signalisierten Geschwindigkeit von 40 km/h erfolgten Fahrt des Z 29266 in den Bf Wiener Neustadt Hbf von Gleis 701 nach Gleis 512 (Bahnsteig 9) traten Unregelmäßigkeiten im Fahrverhalten des Triebzuges (Vib"
+        },
+        {
+          "surface": "Bf Wiener Neustadt Hbf",
+          "char_start": 6799,
+          "char_end": 6821,
+          "heading": "3.5 Betriebsbehinderungen",
+          "page": 12,
+          "evidence": "Teilausfällen im Schnellbahn- und Regionalverkehr sowie zu Verspätungen im Personen- und Güterverkehr. Zwischen Bf Wiener Neustadt Hbf und Bf Bad Fischau-Brunn wurde ein Schienenersatzverkehr eingerichtet. Zur Bergung des entgleisten Schienenfahr"
+        },
+        {
+          "surface": "Wiener Neustadt Hbf",
+          "char_start": 6802,
+          "char_end": 6821,
+          "heading": "3.5 Betriebsbehinderungen",
+          "page": 12,
+          "evidence": "eilausfällen im Schnellbahn- und Regionalverkehr sowie zu Verspätungen im Personen- und Güterverkehr. Zwischen Bf Wiener Neustadt Hbf und Bf Bad Fischau-Brunn wurde ein Schienenersatzverkehr eingerichtet. Zur Bergung des entgleisten Schienenfahr"
+        },
+        {
+          "surface": "Bf Wiener Neustadt Hbf",
+          "char_start": 8026,
+          "char_end": 8049,
+          "heading": "10 Schlussfolgerungen",
+          "page": 14,
+          "evidence": "10 Schlussfolgerungen Z 29299 sollte planmäßig als Regionalzug (Schnellbahn) von Bf Payerbach-Reichenau über Bf Wiener Neustadt Hbf nach Bf Floridsdorf verkehren und wies zum Zeitpunkt des Vorfalls eine Verspätung von 4 Minuten auf. Bei"
+        },
+        {
+          "surface": "Wiener Neustadt Hbf",
+          "char_start": 8030,
+          "char_end": 8049,
+          "heading": "10 Schlussfolgerungen",
+          "page": 14,
+          "evidence": "chlussfolgerungen Z 29299 sollte planmäßig als Regionalzug (Schnellbahn) von Bf Payerbach-Reichenau über Bf Wiener Neustadt Hbf nach Bf Floridsdorf verkehren und wies zum Zeitpunkt des Vorfalls eine Verspätung von 4 Minuten auf. Bei"
+        },
+        {
+          "surface": "Bf. Wiener Neustadt Hbf",
+          "char_start": 8191,
+          "char_end": 8217,
+          "heading": "10 Schlussfolgerungen",
+          "page": 14,
+          "evidence": "f verkehren und wies zum Zeitpunkt des Vorfalls eine Verspätung von 4 Minuten auf. Bei der Fahrt in den Bf. Wiener Neustadt Hbf von Gleis 701 nach Gleis 512 verlor Z 29266 eine am Fahrzeugboden (Unterflurbereich) befestigte technische E"
+        },
+        {
+          "surface": "Wiener Neustadt Hbf",
+          "char_start": 8196,
+          "char_end": 8217,
+          "heading": "10 Schlussfolgerungen",
+          "page": 14,
+          "evidence": "rkehren und wies zum Zeitpunkt des Vorfalls eine Verspätung von 4 Minuten auf. Bei der Fahrt in den Bf. Wiener Neustadt Hbf von Gleis 701 nach Gleis 512 verlor Z 29266 eine am Fahrzeugboden (Unterflurbereich) befestigte technische E"
+        },
+        {
+          "surface": "Bf Wiener Neustadt Hbf",
+          "char_start": 9343,
+          "char_end": 9365,
+          "heading": "10 Schlussfolgerungen",
+          "page": 14,
+          "evidence": "führt. Es wurden keine Mängel festgestellt. Am 29. März 2016 wurde eine Untersuchung des bei Z 29266 eingebauten und im Bf Wiener Neustadt Hbf verlorenen Kompressors der Type MSK-I3 durchgeführt. Bei dieser Untersuchung wurde festgestellt, dass auf der einen"
+        },
+        {
+          "surface": "Wiener Neustadt Hbf",
+          "char_start": 9346,
+          "char_end": 9365,
+          "heading": "10 Schlussfolgerungen",
+          "page": 14,
+          "evidence": "rt. Es wurden keine Mängel festgestellt. Am 29. März 2016 wurde eine Untersuchung des bei Z 29266 eingebauten und im Bf Wiener Neustadt Hbf verlorenen Kompressors der Type MSK-I3 durchgeführt. Bei dieser Untersuchung wurde festgestellt, dass auf der einen"
+        }
+      ]
+    },
+    {
+      "name": "km 48,661",
+      "surfaces": [
+        "km 48,661",
+        "48,661"
+      ],
+      "category": "kilometre post",
+      "relation": "site",
+      "relation_detail": "location of lost parts",
+      "confidence": 1.0,
+      "mentions": [
+        {
+          "surface": "km 48,661",
+          "char_start": 3511,
+          "char_end": 3520,
+          "heading": "IM",
+          "page": 7,
+          "evidence": "trecke 10501 (Wien Hbf-Südosttangente nach Staatsgrenze nächst Spielfeld-Straß - (Sentilj) - -Bf Wiener Neustadt Hbf - -km 48,661 (verlorene Fahrzugteile), km 48,551 (erste Entgleisungsspuren) Abbildung 1: Skizze Eisenbahnlinien Österreich (Quelle S"
+        },
+        {
+          "surface": "48,661",
+          "char_start": 3514,
+          "char_end": 3520,
+          "heading": "IM",
+          "page": 7,
+          "evidence": "cke 10501 (Wien Hbf-Südosttangente nach Staatsgrenze nächst Spielfeld-Straß - (Sentilj) - -Bf Wiener Neustadt Hbf - -km 48,661 (verlorene Fahrzugteile), km 48,551 (erste Entgleisungsspuren) Abbildung 1: Skizze Eisenbahnlinien Österreich (Quelle S"
+        },
+        {
+          "surface": "km 48,661",
+          "char_start": 5602,
+          "char_end": 5612,
+          "heading": "2.1 Allgemeines",
+          "page": 10,
+          "evidence": "wurde durch den Motorwagen des Triebzuges überrollt und führte zu einer Entgleisung aller 4 Achsen des Motorwagens. Im km 48,661 (Bereich des Weichenanfangs der Weiche 131) wurden die ersten Teile des verlorenen Kompressors im Gleisbere"
+        },
+        {
+          "surface": "48,661",
+          "char_start": 5606,
+          "char_end": 5612,
+          "heading": "2.1 Allgemeines",
+          "page": 10,
+          "evidence": "e durch den Motorwagen des Triebzuges überrollt und führte zu einer Entgleisung aller 4 Achsen des Motorwagens. Im km 48,661 (Bereich des Weichenanfangs der Weiche 131) wurden die ersten Teile des verlorenen Kompressors im Gleisbere"
+        }
+      ]
+    },
+    {
+      "name": "km 48,551",
+      "surfaces": [
+        "km 48,551",
+        "48,551"
+      ],
+      "category": "kilometre post",
+      "relation": "site",
+      "relation_detail": "first derailment marks",
+      "confidence": 1.0,
+      "mentions": [
+        {
+          "surface": "km 48,551",
+          "char_start": 3547,
+          "char_end": 3556,
+          "heading": "IM",
+          "page": 7,
+          "evidence": "e nach Staatsgrenze nächst Spielfeld-Straß - (Sentilj) - -Bf Wiener Neustadt Hbf - -km 48,661 (verlorene Fahrzugteile), km 48,551 (erste Entgleisungsspuren) Abbildung 1: Skizze Eisenbahnlinien Österreich (Quelle SUB) ## 1.7 Beteiligte Fahrten Zuga"
+        },
+        {
+          "surface": "48,551",
+          "char_start": 3550,
+          "char_end": 3556,
+          "heading": "IM",
+          "page": 7,
+          "evidence": "ach Staatsgrenze nächst Spielfeld-Straß - (Sentilj) - -Bf Wiener Neustadt Hbf - -km 48,661 (verlorene Fahrzugteile), km 48,551 (erste Entgleisungsspuren) Abbildung 1: Skizze Eisenbahnlinien Österreich (Quelle SUB) ## 1.7 Beteiligte Fahrten Zuga"
+        },
+        {
+          "surface": "km 48,551",
+          "char_start": 5952,
+          "char_end": 5961,
+          "heading": "2.1 Allgemeines",
+          "page": 10,
+          "evidence": "e eine geringfügige Verschmutzung durch ausgetretene Schmiermittel festgestellt. Die ersten Entgleisungsspuren waren im km 48,551 feststellbar. Z 29266 kam im km 48,470 mit der Zugspitze zum Stillstand. ## 2.3 Chronologie der Ereigniskette ca. 05:2"
+        },
+        {
+          "surface": "48,551",
+          "char_start": 5955,
+          "char_end": 5961,
+          "heading": "2.1 Allgemeines",
+          "page": 10,
+          "evidence": "ine geringfügige Verschmutzung durch ausgetretene Schmiermittel festgestellt. Die ersten Entgleisungsspuren waren im km 48,551 feststellbar. Z 29266 kam im km 48,470 mit der Zugspitze zum Stillstand. ## 2.3 Chronologie der Ereigniskette ca. 05:2"
+        }
+      ]
+    },
+    {
+      "name": "km 48,470",
+      "surfaces": [
+        "km 48,470"
+      ],
+      "category": "kilometre post",
+      "relation": "site",
+      "relation_detail": "train standstill position",
+      "confidence": 1.0,
+      "mentions": [
+        {
+          "surface": "km 48,470",
+          "char_start": 5991,
+          "char_end": 6000,
+          "heading": "2.1 Allgemeines",
+          "page": 10,
+          "evidence": "ausgetretene Schmiermittel festgestellt. Die ersten Entgleisungsspuren waren im km 48,551 feststellbar. Z 29266 kam im km 48,470 mit der Zugspitze zum Stillstand. ## 2.3 Chronologie der Ereigniskette ca. 05:27 Uhr, Beschreibung = Einstellung der F"
+        }
+      ]
+    },
+    {
+      "name": "Gleis 701",
+      "surfaces": [
+        "Gleis 701",
+        "701"
+      ],
+      "category": "track",
+      "relation": "site",
+      "relation_detail": "train route departure track",
+      "confidence": 1.0,
+      "mentions": [
+        {
+          "surface": "Gleis 701",
+          "char_start": 4774,
+          "char_end": 4783,
+          "heading": "1.8.3 Signalisierte Geschwindigkeit",
+          "page": 10,
+          "evidence": "tt eine Fahrplangeschwindigkeit von 100 km/h festgelegt. ## 1.8.3 Signalisierte Geschwindigkeit Für die Fahrt von Gleis 701 nach Gleis 512 wurde eine Geschwindigkeit von 40 km/h signalisiert. ## 2.1 Allgemeines Bei der mit einer sicherungstec"
+        },
+        {
+          "surface": "701",
+          "char_start": 4780,
+          "char_end": 4783,
+          "heading": "1.8.3 Signalisierte Geschwindigkeit",
+          "page": 10,
+          "evidence": "ne Fahrplangeschwindigkeit von 100 km/h festgelegt. ## 1.8.3 Signalisierte Geschwindigkeit Für die Fahrt von Gleis 701 nach Gleis 512 wurde eine Geschwindigkeit von 40 km/h signalisiert. ## 2.1 Allgemeines Bei der mit einer sicherungstec"
+        },
+        {
+          "surface": "Gleis 701",
+          "char_start": 5060,
+          "char_end": 5070,
+          "heading": "2.1 Allgemeines",
+          "page": 10,
+          "evidence": "r signalisierten Geschwindigkeit von 40 km/h erfolgten Fahrt des Z 29266 in den Bf Wiener Neustadt Hbf von Gleis 701 nach Gleis 512 (Bahnsteig 9) traten Unregelmäßigkeiten im Fahrverhalten des Triebzuges (Vibrationen) auf,"
+        },
+        {
+          "surface": "701",
+          "char_start": 5067,
+          "char_end": 5070,
+          "heading": "2.1 Allgemeines",
+          "page": 10,
+          "evidence": "lisierten Geschwindigkeit von 40 km/h erfolgten Fahrt des Z 29266 in den Bf Wiener Neustadt Hbf von Gleis 701 nach Gleis 512 (Bahnsteig 9) traten Unregelmäßigkeiten im Fahrverhalten des Triebzuges (Vibrationen) auf,"
+        },
+        {
+          "surface": "Gleis 701",
+          "char_start": 6146,
+          "char_end": 6155,
+          "heading": "2.3 Chronologie der Ereigniskette",
+          "page": 11,
+          "evidence": "llstand. ## 2.3 Chronologie der Ereigniskette ca. 05:27 Uhr, Beschreibung = Einstellung der Fahrstraße für Z 29266 von Gleis 701 nach Gleis 512. ca. 05:30 Uhr, Beschreibung = Z 29266 fährt von Gleis 701 in Richtung Gleis 512. ca. 05:31 Uhr, Beschre"
+        },
+        {
+          "surface": "701",
+          "char_start": 6152,
+          "char_end": 6155,
+          "heading": "2.3 Chronologie der Ereigniskette",
+          "page": 11,
+          "evidence": "d. ## 2.3 Chronologie der Ereigniskette ca. 05:27 Uhr, Beschreibung = Einstellung der Fahrstraße für Z 29266 von Gleis 701 nach Gleis 512. ca. 05:30 Uhr, Beschreibung = Z 29266 fährt von Gleis 701 in Richtung Gleis 512. ca. 05:31 Uhr, Beschre"
+        },
+        {
+          "surface": "Gleis 701",
+          "char_start": 6220,
+          "char_end": 6229,
+          "heading": "2.3 Chronologie der Ereigniskette",
+          "page": 11,
+          "evidence": "= Einstellung der Fahrstraße für Z 29266 von Gleis 701 nach Gleis 512. ca. 05:30 Uhr, Beschreibung = Z 29266 fährt von Gleis 701 in Richtung Gleis 512. ca. 05:31 Uhr, Beschreibung = Verlust der Fahrzeugteile und Meldung über das Auffahren von Weich"
+        },
+        {
+          "surface": "701",
+          "char_start": 6226,
+          "char_end": 6229,
+          "heading": "2.3 Chronologie der Ereigniskette",
+          "page": 11,
+          "evidence": "stellung der Fahrstraße für Z 29266 von Gleis 701 nach Gleis 512. ca. 05:30 Uhr, Beschreibung = Z 29266 fährt von Gleis 701 in Richtung Gleis 512. ca. 05:31 Uhr, Beschreibung = Verlust der Fahrzeugteile und Meldung über das Auffahren von Weich"
+        },
+        {
+          "surface": "Gleis 701",
+          "char_start": 7293,
+          "char_end": 7302,
+          "heading": "7.1.2 ARAMIS-Daten",
+          "page": 12,
+          "evidence": "wertung der sichergestellten ARAMIS-Daten sind nachstehende Feststellungen ableitbar: - -Die Fahrstraße für Z 29266 von Gleis 701 nach Gleis 512 wurde regelkonform und zeitgerecht eingestellt. - -Bei der Einstellung der Fahrstraße für Z 29266"
+        },
+        {
+          "surface": "701",
+          "char_start": 7299,
+          "char_end": 7302,
+          "heading": "7.1.2 ARAMIS-Daten",
+          "page": 12,
+          "evidence": "g der sichergestellten ARAMIS-Daten sind nachstehende Feststellungen ableitbar: - -Die Fahrstraße für Z 29266 von Gleis 701 nach Gleis 512 wurde regelkonform und zeitgerecht eingestellt. - -Bei der Einstellung der Fahrstraße für Z 29266"
+        },
+        {
+          "surface": "Gleis 701",
+          "char_start": 8224,
+          "char_end": 8234,
+          "heading": "10 Schlussfolgerungen",
+          "page": 14,
+          "evidence": "tpunkt des Vorfalls eine Verspätung von 4 Minuten auf. Bei der Fahrt in den Bf. Wiener Neustadt Hbf von Gleis 701 nach Gleis 512 verlor Z 29266 eine am Fahrzeugboden (Unterflurbereich) befestigte technische Einrichtung (Kompr"
+        },
+        {
+          "surface": "701",
+          "char_start": 8231,
+          "char_end": 8234,
+          "heading": "10 Schlussfolgerungen",
+          "page": 14,
+          "evidence": "des Vorfalls eine Verspätung von 4 Minuten auf. Bei der Fahrt in den Bf. Wiener Neustadt Hbf von Gleis 701 nach Gleis 512 verlor Z 29266 eine am Fahrzeugboden (Unterflurbereich) befestigte technische Einrichtung (Kompr"
+        },
+        {
+          "surface": "701",
+          "char_start": 8559,
+          "char_end": 8562,
+          "heading": "10 Schlussfolgerungen",
+          "page": 14,
+          "evidence": "Einrichtung entgleiste der Motorwagen des dreiteiligen Triebzuges mit allen vier Achsen. Die Fahrstraße für Z 29266 von 701 nach Gleis 512 wurde regelkonform und zeitgerecht eingestellt. Bei der Einstellung sind keine Unregelmäßigkeiten aufget"
+        },
+        {
+          "surface": "Gleis 701",
+          "char_start": 8820,
+          "char_end": 8830,
+          "heading": "10 Schlussfolgerungen",
+          "page": 14,
+          "evidence": "n keine diese Fahrstraße beeinflussenden Handlungen gesetzt. Die signalisierte Geschwindigkeit für die Fahrt von Gleis 701 nach Gleis 512 von 40 km/h wurde durch Z 29266 regelkonform eingehalten. Aus der Untersuchung des Oberbaus"
+        },
+        {
+          "surface": "701",
+          "char_start": 8827,
+          "char_end": 8830,
+          "heading": "10 Schlussfolgerungen",
+          "page": 14,
+          "evidence": "diese Fahrstraße beeinflussenden Handlungen gesetzt. Die signalisierte Geschwindigkeit für die Fahrt von Gleis 701 nach Gleis 512 von 40 km/h wurde durch Z 29266 regelkonform eingehalten. Aus der Untersuchung des Oberbaus"
+        }
+      ]
+    },
+    {
+      "name": "Gleis 512",
+      "surfaces": [
+        "Gleis 512"
+      ],
+      "category": "track",
+      "relation": "site",
+      "relation_detail": "train route destination track",
+      "confidence": 1.0,
+      "mentions": [
+        {
+          "surface": "Gleis 512",
+          "char_start": 4789,
+          "char_end": 4798,
+          "heading": "1.8.3 Signalisierte Geschwindigkeit",
+          "page": 10,
+          "evidence": "langeschwindigkeit von 100 km/h festgelegt. ## 1.8.3 Signalisierte Geschwindigkeit Für die Fahrt von Gleis 701 nach Gleis 512 wurde eine Geschwindigkeit von 40 km/h signalisiert. ## 2.1 Allgemeines Bei der mit einer sicherungstechnisch tauglich"
+        },
+        {
+          "surface": "Gleis 512",
+          "char_start": 5078,
+          "char_end": 5088,
+          "heading": "2.1 Allgemeines",
+          "page": 10,
+          "evidence": "eschwindigkeit von 40 km/h erfolgten Fahrt des Z 29266 in den Bf Wiener Neustadt Hbf von Gleis 701 nach Gleis 512 (Bahnsteig 9) traten Unregelmäßigkeiten im Fahrverhalten des Triebzuges (Vibrationen) auf, gefolgt von einem"
+        },
+        {
+          "surface": "Gleis 512",
+          "char_start": 6161,
+          "char_end": 6170,
+          "heading": "2.3 Chronologie der Ereigniskette",
+          "page": 11,
+          "evidence": "3 Chronologie der Ereigniskette ca. 05:27 Uhr, Beschreibung = Einstellung der Fahrstraße für Z 29266 von Gleis 701 nach Gleis 512. ca. 05:30 Uhr, Beschreibung = Z 29266 fährt von Gleis 701 in Richtung Gleis 512. ca. 05:31 Uhr, Beschreibung = Verlust"
+        },
+        {
+          "surface": "Gleis 512",
+          "char_start": 6242,
+          "char_end": 6251,
+          "heading": "2.3 Chronologie der Ereigniskette",
+          "page": 11,
+          "evidence": "rstraße für Z 29266 von Gleis 701 nach Gleis 512. ca. 05:30 Uhr, Beschreibung = Z 29266 fährt von Gleis 701 in Richtung Gleis 512. ca. 05:31 Uhr, Beschreibung = Verlust der Fahrzeugteile und Meldung über das Auffahren von Weichen an der Sicherungsan"
+        },
+        {
+          "surface": "Gleis 512",
+          "char_start": 7308,
+          "char_end": 7317,
+          "heading": "7.1.2 ARAMIS-Daten",
+          "page": 12,
+          "evidence": "hergestellten ARAMIS-Daten sind nachstehende Feststellungen ableitbar: - -Die Fahrstraße für Z 29266 von Gleis 701 nach Gleis 512 wurde regelkonform und zeitgerecht eingestellt. - -Bei der Einstellung der Fahrstraße für Z 29266 sind an den"
+        },
+        {
+          "surface": "Gleis 512",
+          "char_start": 8242,
+          "char_end": 8252,
+          "heading": "10 Schlussfolgerungen",
+          "page": 14,
+          "evidence": "lls eine Verspätung von 4 Minuten auf. Bei der Fahrt in den Bf. Wiener Neustadt Hbf von Gleis 701 nach Gleis 512 verlor Z 29266 eine am Fahrzeugboden (Unterflurbereich) befestigte technische Einrichtung (Kompressor). Durch das"
+        },
+        {
+          "surface": "Gleis 512",
+          "char_start": 8568,
+          "char_end": 8577,
+          "heading": "10 Schlussfolgerungen",
+          "page": 14,
+          "evidence": "ng entgleiste der Motorwagen des dreiteiligen Triebzuges mit allen vier Achsen. Die Fahrstraße für Z 29266 von 701 nach Gleis 512 wurde regelkonform und zeitgerecht eingestellt. Bei der Einstellung sind keine Unregelmäßigkeiten aufgetreten und es wu"
+        },
+        {
+          "surface": "Gleis 512",
+          "char_start": 8838,
+          "char_end": 8848,
+          "heading": "10 Schlussfolgerungen",
+          "page": 14,
+          "evidence": "straße beeinflussenden Handlungen gesetzt. Die signalisierte Geschwindigkeit für die Fahrt von Gleis 701 nach Gleis 512 von 40 km/h wurde durch Z 29266 regelkonform eingehalten. Aus der Untersuchung des Oberbaus ist abzuleiten,"
+        }
+      ]
+    },
+    {
+      "name": "Bahnsteig 9",
+      "surfaces": [
+        "Bahnsteig 9"
+      ],
+      "category": "other element",
+      "relation": "site",
+      "relation_detail": "platform at route destination track",
+      "confidence": 0.95,
+      "mentions": [
+        {
+          "surface": "Bahnsteig 9",
+          "char_start": 5090,
+          "char_end": 5102,
+          "heading": "2.1 Allgemeines",
+          "page": 10,
+          "evidence": "it von 40 km/h erfolgten Fahrt des Z 29266 in den Bf Wiener Neustadt Hbf von Gleis 701 nach Gleis 512 (Bahnsteig 9) traten Unregelmäßigkeiten im Fahrverhalten des Triebzuges (Vibrationen) auf, gefolgt von einem sofortigem Dr"
+        }
+      ]
+    },
+    {
+      "name": "Weiche 131",
+      "surfaces": [
+        "Weiche 131"
+      ],
+      "category": "switch",
+      "relation": "site",
+      "relation_detail": "switch at lost parts location",
+      "confidence": 1.0,
+      "mentions": [
+        {
+          "surface": "Weiche 131",
+          "char_start": 5650,
+          "char_end": 5661,
+          "heading": "2.1 Allgemeines",
+          "page": 10,
+          "evidence": "llt und führte zu einer Entgleisung aller 4 Achsen des Motorwagens. Im km 48,661 (Bereich des Weichenanfangs der Weiche 131) wurden die ersten Teile des verlorenen Kompressors im Gleisbereich liegend vorgefunden. Zwischen der Weiche 131"
+        },
+        {
+          "surface": "Weiche 131",
+          "char_start": 5770,
+          "char_end": 5780,
+          "heading": "2.1 Allgemeines",
+          "page": 10,
+          "evidence": "Weiche 131) wurden die ersten Teile des verlorenen Kompressors im Gleisbereich liegend vorgefunden. Zwischen der Weiche 131 und der Weiche 62/63 wurden Schäden am Oberbau sowie eine geringfügige Verschmutzung durch ausgetretene Schmiermittel f"
+        }
+      ]
+    },
+    {
+      "name": "Weiche 62/63",
+      "surfaces": [
+        "Weiche 62/63"
+      ],
+      "category": "switch",
+      "relation": "site",
+      "relation_detail": "end of superstructure damage section",
+      "confidence": 1.0,
+      "mentions": [
+        {
+          "surface": "Weiche 62/63",
+          "char_start": 5789,
+          "char_end": 5801,
+          "heading": "2.1 Allgemeines",
+          "page": 10,
+          "evidence": "n die ersten Teile des verlorenen Kompressors im Gleisbereich liegend vorgefunden. Zwischen der Weiche 131 und der Weiche 62/63 wurden Schäden am Oberbau sowie eine geringfügige Verschmutzung durch ausgetretene Schmiermittel festgestellt. Die erst"
+        }
+      ]
+    },
+    {
+      "name": "Payerbach-Reichenau",
+      "surfaces": [
+        "Payerbach-Reichenau",
+        "Bf Payerbach-Reichenau"
+      ],
+      "category": "station",
+      "relation": "route_point",
+      "relation_detail": "departure station of Z 29266",
+      "confidence": 1.0,
+      "mentions": [
+        {
+          "surface": "Payerbach-Reichenau",
+          "char_start": 3735,
+          "char_end": 3754,
+          "heading": "1.7 Beteiligte Fahrten",
+          "page": 8,
+          "evidence": "nien Österreich (Quelle SUB) ## 1.7 Beteiligte Fahrten Zugart, Z 29266 = Personenbefördernder Zug. Zuglauf, Z 29266 = Payerbach-Reichenau - Floridsdorf. Triebfahrzeug, Triebwagen, Triebzug, Z 29266 = 93 81 4020 299-6. Reisezugwagen, Z 29266 = Triebzug, 3-te"
+        },
+        {
+          "surface": "Bf Payerbach-Reichenau",
+          "char_start": 7995,
+          "char_end": 8018,
+          "heading": "10 Schlussfolgerungen",
+          "page": 14,
+          "evidence": "-Daten liegen der SUB vor. ## 10 Schlussfolgerungen Z 29299 sollte planmäßig als Regionalzug (Schnellbahn) von Bf Payerbach-Reichenau über Bf Wiener Neustadt Hbf nach Bf Floridsdorf verkehren und wies zum Zeitpunkt des Vorfalls eine Versp"
+        },
+        {
+          "surface": "Payerbach-Reichenau",
+          "char_start": 7999,
+          "char_end": 8018,
+          "heading": "10 Schlussfolgerungen",
+          "page": 14,
+          "evidence": "en liegen der SUB vor. ## 10 Schlussfolgerungen Z 29299 sollte planmäßig als Regionalzug (Schnellbahn) von Bf Payerbach-Reichenau über Bf Wiener Neustadt Hbf nach Bf Floridsdorf verkehren und wies zum Zeitpunkt des Vorfalls eine Versp"
+        }
+      ]
+    },
+    {
+      "name": "Floridsdorf",
+      "surfaces": [
+        "Floridsdorf",
+        "Bf Floridsdorf"
+      ],
+      "category": "station",
+      "relation": "route_point",
+      "relation_detail": "destination station of Z 29266",
+      "confidence": 1.0,
+      "mentions": [
+        {
+          "surface": "Floridsdorf",
+          "char_start": 3757,
+          "char_end": 3768,
+          "heading": "1.7 Beteiligte Fahrten",
+          "page": 8,
+          "evidence": "e SUB) ## 1.7 Beteiligte Fahrten Zugart, Z 29266 = Personenbefördernder Zug. Zuglauf, Z 29266 = Payerbach-Reichenau - Floridsdorf. Triebfahrzeug, Triebwagen, Triebzug, Z 29266 = 93 81 4020 299-6. Reisezugwagen, Z 29266 = Triebzug, 3-teilig (Motorwag"
+        },
+        {
+          "surface": "Bf Floridsdorf",
+          "char_start": 8057,
+          "char_end": 8072,
+          "heading": "10 Schlussfolgerungen",
+          "page": 14,
+          "evidence": "sollte planmäßig als Regionalzug (Schnellbahn) von Bf Payerbach-Reichenau über Bf Wiener Neustadt Hbf nach Bf Floridsdorf verkehren und wies zum Zeitpunkt des Vorfalls eine Verspätung von 4 Minuten auf. Bei der Fahrt in den B"
+        },
+        {
+          "surface": "Floridsdorf",
+          "char_start": 8061,
+          "char_end": 8072,
+          "heading": "10 Schlussfolgerungen",
+          "page": 14,
+          "evidence": "lte planmäßig als Regionalzug (Schnellbahn) von Bf Payerbach-Reichenau über Bf Wiener Neustadt Hbf nach Bf Floridsdorf verkehren und wies zum Zeitpunkt des Vorfalls eine Verspätung von 4 Minuten auf. Bei der Fahrt in den B"
+        }
+      ]
+    }
+  ]
+}

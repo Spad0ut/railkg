@@ -1,0 +1,234 @@
+{
+  "doc_id": "HU-4974",
+  "model_version": "gemini-3.7-flash",
+  "entities": [
+    {
+      "name": "Tatabánya",
+      "surfaces": [
+        "Tatabánya",
+        "Tatabánya állomáson",
+        "Tatabánya elágazó állomáson",
+        "Tatabányánál",
+        "Tatabányán",
+        "Tatabányáról"
+      ],
+      "category": "station",
+      "relation": "site",
+      "relation_detail": "accident site",
+      "confidence": 1.0,
+      "mentions": [
+        {
+          "surface": "Tatabánya",
+          "char_start": 2731,
+          "char_end": 2740,
+          "heading": "AZ ESET ÖSSZEFOGLALÁSA",
+          "page": 4,
+          "evidence": "eset jellege, 1 = Mozgó jármű okozta személyi sérülés. Az eset időpontja, 1 = 2016. január 6.10:56. Az eset helye, 1 = Tatabánya. Vasúti rendszer típusa, 1 = országos. Mozgás típusa, 1 = távolsági személyszállító vonat. Az eset kapcsán elhunytak /"
+        },
+        {
+          "surface": "Tatabánya",
+          "char_start": 3156,
+          "char_end": 3165,
+          "heading": "Az eset rövid áttekintése",
+          "page": 6,
+          "evidence": "m, 1 = Magyarország ## Az eset rövid áttekintése 2016. január 6-án egy távolsági személyszállító vonat első kocsijából Tatabánya állomáson le kívánt szállni egy utas, aki nem tudta a vonat ajtaját kinyitni. Mire a nyitás egy utastársa segítségév"
+        },
+        {
+          "surface": "Tatabánya állomáson",
+          "char_start": 3156,
+          "char_end": 3175,
+          "heading": "Az eset rövid áttekintése",
+          "page": 6,
+          "evidence": "m, 1 = Magyarország ## Az eset rövid áttekintése 2016. január 6-án egy távolsági személyszállító vonat első kocsijából Tatabánya állomáson le kívánt szállni egy utas, aki nem tudta a vonat ajtaját kinyitni. Mire a nyitás egy utastársa segítségével sikerü"
+        },
+        {
+          "surface": "Tatabánya",
+          "char_start": 4288,
+          "char_end": 4297,
+          "heading": "1.1 Az esemény lefolyása",
+          "page": 7,
+          "evidence": "2016. január 6-án a Budapest Keleti pályaudvarról Szombathelyre tartó 922 sz. InterCity vonat első kocsijából Tatabánya állomáson le kívánt szállni egy koszovói állampolgárságú férfi, aki nem tudta a vonat ajtaját kinyitni. Egy utas a segí"
+        },
+        {
+          "surface": "Tatabánya állomáson",
+          "char_start": 4288,
+          "char_end": 4307,
+          "heading": "1.1 Az esemény lefolyása",
+          "page": 7,
+          "evidence": "2016. január 6-án a Budapest Keleti pályaudvarról Szombathelyre tartó 922 sz. InterCity vonat első kocsijából Tatabánya állomáson le kívánt szállni egy koszovói állampolgárságú férfi, aki nem tudta a vonat ajtaját kinyitni. Egy utas a segítségére si"
+        },
+        {
+          "surface": "Tatabánya",
+          "char_start": 6026,
+          "char_end": 6035,
+          "heading": "1.9 Állomási adatok",
+          "page": 9,
+          "evidence": "Az infrastruktúra leírása A vágány jellemzői az eseménnyel nincsenek összefüggésben. ## 1.9 Állomási adatok Az esemény Tatabánya elágazó állomáson történt, amely a kiszolgált város mérete miatt is nagyobb utasforgalmat bonyolít. A vágányok között"
+        },
+        {
+          "surface": "Tatabánya elágazó állomáson",
+          "char_start": 6026,
+          "char_end": 6053,
+          "heading": "1.9 Állomási adatok",
+          "page": 9,
+          "evidence": "Az infrastruktúra leírása A vágány jellemzői az eseménnyel nincsenek összefüggésben. ## 1.9 Állomási adatok Az esemény Tatabánya elágazó állomáson történt, amely a kiszolgált város mérete miatt is nagyobb utasforgalmat bonyolít. A vágányok között felüljárón megk"
+        },
+        {
+          "surface": "Tatabányánál",
+          "char_start": 8603,
+          "char_end": 8615,
+          "heading": "1.17 Kiegészítő adatok",
+          "page": 12,
+          "evidence": "iesés helyétől 1 mozdonyhossz + 1,5 kocsihossz volt a megállás helye. A tanútól kapott tájékoztatás: Az utastárs mondta Tatabányánál, hogy ő itt leszáll. Látta a tanú, hogy utastársa nem tud ajtót nyitni és int neki, ezét kiment segíteni. Mut"
+        },
+        {
+          "surface": "Tatabányán",
+          "char_start": 9377,
+          "char_end": 9387,
+          "heading": "1.17 Kiegészítő adatok",
+          "page": 12,
+          "evidence": "enőrzés azért is fontos, mert a tolatásvezetők, vagy átmászó utasok gyakran vésznyitóval nyitva hagyják a kocsiajtókat. Tatabányán a szokásos módon történő indulás után a vonat megállt, ekkor észlelték, hogy egy utas a peronon fekszik sérülten. A koc"
+        },
+        {
+          "surface": "Tatabánya",
+          "char_start": 10261,
+          "char_end": 10270,
+          "heading": "1.18.1 2011. augusztus 8. Tata (2011-0384-5)",
+          "page": 13,
+          "evidence": "us 8-án a Budapest-Keleti pályaudvarról Szombathely és Sopron állomásokra tartó vonat utolsó kocsijából egy utas Tatabánya-Tata állomások között kiesett; kórházba szállítás után elhunyt. A Vb megállapította, hogy a kocsi sebességfüggő ajtóvez"
+        },
+        {
+          "surface": "Tatabányán",
+          "char_start": 12165,
+          "char_end": 12175,
+          "heading": "2.1.1 Az esemény lefolyása",
+          "page": 14,
+          "evidence": "n a mozdony adatrögzítőjéből származnak, a vörössel írtak a Vb becslései. -38 mp, 1 = 0 m. -38 mp, 2 = A vonat megállt Tatabányán.. 0 mp, 1 = 0 m. 0 mp, 2 = A vonat elindult. Az utastárs megmutatta, melyik az ajtónyitó gomb. A leszálló utas a nyitóg"
+        },
+        {
+          "surface": "Tatabányáról",
+          "char_start": 12870,
+          "char_end": 12882,
+          "heading": "2.2.1 A vonat mozgása",
+          "page": 14,
+          "evidence": "ebességet, egyben elkezdett lassulni.. 18 mp, 1 = 80 m. 18 mp, 2 = A vonat megállt. ## 2.2.1 A vonat mozgása A vonat a Tatabányáról való indulás után a legnagyobb sebességet (28 km/h) 40 m úton, 10 másodperc alatt érte el. Ezt követően további 40 m-en"
+        },
+        {
+          "surface": "Tatabányán",
+          "char_start": 13810,
+          "char_end": 13820,
+          "heading": "2.2.2 A vonat tartózkodása",
+          "page": 15,
+          "evidence": "ónak fél kocsihosszat előre kellett mennie a sérülthöz. 4. ábra: a vonat mozgása ## 2.2.2 A vonat tartózkodása A vonat Tatabányán 38 másodpercet állt. A kevéssé felkészült, helyismerettel és gyakorlattal nem rendelkező utasok számára ez rövid"
+        },
+        {
+          "surface": "Tatabányán",
+          "char_start": 14592,
+          "char_end": 14602,
+          "heading": "2.2.3 Az utas magatartása",
+          "page": 15,
+          "evidence": "), és a menet közben már nem nyitható ajtók biztosíthatják. ## 2.2.3 Az utas magatartása Az elmondások alapján az utas Tatabányán akart leszállni, és a vonat indulása után szándékosan nyitott ajtót majd ugrott ki a vonatból. A mozgó jármű elhagyása"
+        }
+      ]
+    },
+    {
+      "name": "Budapest Keleti",
+      "surfaces": [
+        "Budapest Keleti pályaudvarról",
+        "Budapest Keleti pu.",
+        "Keleti pályaudvarra"
+      ],
+      "category": "passenger terminal",
+      "relation": "route_point",
+      "relation_detail": "departure station of train 922",
+      "confidence": 1.0,
+      "mentions": [
+        {
+          "surface": "Budapest Keleti",
+          "char_start": 4192,
+          "char_end": 4208,
+          "heading": "1.1 Az esemény lefolyása",
+          "page": 7,
+          "evidence": "amatos használatban legyen, ezzel is óvva az utasok testi épségét. ## 1.1 Az esemény lefolyása 2016. január 6-án a Budapest Keleti pályaudvarról Szombathelyre tartó 922 sz. InterCity vonat első kocsijából Tatabánya állomáson le kívánt szállni eg"
+        },
+        {
+          "surface": "Budapest Keleti pályaudvarról",
+          "char_start": 4192,
+          "char_end": 4223,
+          "heading": "1.1 Az esemény lefolyása",
+          "page": 7,
+          "evidence": "amatos használatban legyen, ezzel is óvva az utasok testi épségét. ## 1.1 Az esemény lefolyása 2016. január 6-án a Budapest Keleti pályaudvarról Szombathelyre tartó 922 sz. InterCity vonat első kocsijából Tatabánya állomáson le kívánt szállni egy koszovói álla"
+        },
+        {
+          "surface": "Budapest Keleti",
+          "char_start": 4987,
+          "char_end": 5002,
+          "heading": "1.7 A vonat jellemzői",
+          "page": 8,
+          "evidence": "lemzői Vonatszám:, 1 = 922. Mozgástípus:, 1 = távolsági személyszállító vonat. Mozdony:, 1 = 55 0470 505. Útvonal:, 1 = Budapest Keleti pu. - Szombathely. Kocsik:, 1 = 3 db ## 1.7.2 A konkrét kocsi saját ajtóműködése 'A Bheer sorozatú kocsik műszaki leír"
+        },
+        {
+          "surface": "Budapest Keleti pu.",
+          "char_start": 4987,
+          "char_end": 5006,
+          "heading": "1.7 A vonat jellemzői",
+          "page": 8,
+          "evidence": "lemzői Vonatszám:, 1 = 922. Mozgástípus:, 1 = távolsági személyszállító vonat. Mozdony:, 1 = 55 0470 505. Útvonal:, 1 = Budapest Keleti pu. - Szombathely. Kocsik:, 1 = 3 db ## 1.7.2 A konkrét kocsi saját ajtóműködése 'A Bheer sorozatú kocsik műszaki leírása'"
+        },
+        {
+          "surface": "Keleti pályaudvarra",
+          "char_start": 9063,
+          "char_end": 9083,
+          "heading": "1.17 Kiegészítő adatok",
+          "page": 12,
+          "evidence": "de az utastárs kiugrott. A vonatkísérők tájékoztatása: Néhány kocsi híján ugyanazzal a szerelvénnyel utaztak a Keleti pályaudvarra, amellyel onnan 922 vonatszámban visszaindultak. A kocsik ajtajait indulás előtt álló helyzetben ellenőrizték, gombnyom"
+        }
+      ]
+    },
+    {
+      "name": "Szombathely",
+      "surfaces": [
+        "Szombathelyre",
+        "Szombathely"
+      ],
+      "category": "station",
+      "relation": "route_point",
+      "relation_detail": "destination of train 922",
+      "confidence": 1.0,
+      "mentions": [
+        {
+          "surface": "Szombathelyre",
+          "char_start": 4225,
+          "char_end": 4238,
+          "heading": "1.1 Az esemény lefolyása",
+          "page": 7,
+          "evidence": "is óvva az utasok testi épségét. ## 1.1 Az esemény lefolyása 2016. január 6-án a Budapest Keleti pályaudvarról Szombathelyre tartó 922 sz. InterCity vonat első kocsijából Tatabánya állomáson le kívánt szállni egy koszovói állampolgárságú fér"
+        },
+        {
+          "surface": "Szombathely",
+          "char_start": 5009,
+          "char_end": 5020,
+          "heading": "1.7 A vonat jellemzői",
+          "page": 8,
+          "evidence": "922. Mozgástípus:, 1 = távolsági személyszállító vonat. Mozdony:, 1 = 55 0470 505. Útvonal:, 1 = Budapest Keleti pu. - Szombathely. Kocsik:, 1 = 3 db ## 1.7.2 A konkrét kocsi saját ajtóműködése 'A Bheer sorozatú kocsik műszaki leírása' című, szlovák"
+        },
+        {
+          "surface": "Szombathely",
+          "char_start": 10186,
+          "char_end": 10197,
+          "heading": "1.18.1 2011. augusztus 8. Tata (2011-0384-5)",
+          "page": 13,
+          "evidence": "l tolattak. ## 1.18.1 2011. augusztus 8. Tata (2011-0384-5) 2011. augusztus 8-án a Budapest-Keleti pályaudvarról Szombathely és Sopron állomásokra tartó vonat utolsó kocsijából egy utas Tatabánya-Tata állomások között kiesett; kórházba szállí"
+        },
+        {
+          "surface": "Szombathelyre",
+          "char_start": 10943,
+          "char_end": 10956,
+          "heading": "1.18.2 2012. szeptember 19. Budapest-Kelenföld (2012-0637-5)",
+          "page": 13,
+          "evidence": "2012. szeptember 19. Budapest-Kelenföld (2012-0637-5) 2012. augusztus 19-én a Budapest-Keleti pályaudvarról Sopronba és Szombathelyre tartó vonatra Kelenföldön felszálló egyik idős utast hozzátartozója felsegítette a vonatra. Ülőhely-keresés, elhelyezke"
+        }
+      ]
+    }
+  ]
+}

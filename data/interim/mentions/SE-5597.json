@@ -1,0 +1,985 @@
+{
+  "doc_id": "SE-5597",
+  "model_version": "gemini-3.7-flash",
+  "entities": [
+    {
+      "name": "Hökmora",
+      "surfaces": [
+        "Driftplatsen Hökmora",
+        "Hökmora",
+        "Hökmora driftplats"
+      ],
+      "category": "small station",
+      "relation": "site",
+      "relation_detail": "accident site",
+      "confidence": 1.0,
+      "mentions": [
+        {
+          "surface": "Driftplatsen Hökmora",
+          "char_start": 288,
+          "char_end": 309,
+          "heading": "Infrastrukturförvaltare :",
+          "page": 7,
+          "evidence": "et: 110 km/tim ## Infrastrukturförvaltare : Trafikverket Tidpunkt för händelsen: 2018-02-01 kl. 07.55, gryning. Plats: Driftplatsen Hökmora, Västmanlands län, 171+549 km-punkt i längdmätningen i en plankorsning mellan länsväg 755 och 759. Enkelspår Linjetyp"
+        },
+        {
+          "surface": "Hökmora",
+          "char_start": 302,
+          "char_end": 309,
+          "heading": "Infrastrukturförvaltare :",
+          "page": 7,
+          "evidence": "## Infrastrukturförvaltare : Trafikverket Tidpunkt för händelsen: 2018-02-01 kl. 07.55, gryning. Plats: Driftplatsen Hökmora, Västmanlands län, 171+549 km-punkt i längdmätningen i en plankorsning mellan länsväg 755 och 759. Enkelspår Linjetyp"
+        },
+        {
+          "surface": "Hökmora",
+          "char_start": 4096,
+          "char_end": 4103,
+          "heading": "1.1 Händelseförloppet",
+          "page": 12,
+          "evidence": "ukost. Från Avesta körde de länsväg 759 söderut som skulle ta dem förbi en trevägskorsning mellan länsväg 755 och 759 i Hökmora. Det innebar att de behövde passera en plankorsning mellan vägen och ett järnvägsspår. Plankorsningen är utrustad med h"
+        },
+        {
+          "surface": "Hökmora",
+          "char_start": 4560,
+          "char_end": 4567,
+          "heading": "1.1 Händelseförloppet",
+          "page": 12,
+          "evidence": "ilsekipagets planerade färdväg mellan Avesta och sågen i Karbenning. Plankorsningen är markerad med en nål vid adressen Hökmora 8. © Lantmäteriet Dnr R61749_180001. Både föraren och handledaren hade under färden på länsväg 759 uppmärksammat att de"
+        },
+        {
+          "surface": "Hökmora",
+          "char_start": 7504,
+          "char_end": 7511,
+          "heading": "1.1 Händelseförloppet",
+          "page": 14,
+          "evidence": "lastbilen och spåret. Kort därefter kom ett godståg som i hög hastighet var på väg mot plankorsningen. Tåget hade före Hökmora driftplats hållit en hastighet av 110 km/tim, men lokets ATC-registrering visar att huvudledningstrycket i bro"
+        },
+        {
+          "surface": "Hökmora driftplats",
+          "char_start": 7504,
+          "char_end": 7522,
+          "heading": "1.1 Händelseförloppet",
+          "page": 14,
+          "evidence": "lastbilen och spåret. Kort därefter kom ett godståg som i hög hastighet var på väg mot plankorsningen. Tåget hade före Hökmora driftplats hållit en hastighet av 110 km/tim, men lokets ATC-registrering visar att huvudledningstrycket i bromssystemet"
+        },
+        {
+          "surface": "Hökmora",
+          "char_start": 10536,
+          "char_end": 10543,
+          "heading": "1.4.4 Infrastruktur och signalsystem",
+          "page": 20,
+          "evidence": "Som framgått är det Trafikverket som är infrastrukturförvaltare för järnvägen och väghållare för de nämnda länsvägarna. Hökmora driftplats ligger på den enkelspåriga banan mellan Avesta och Snyten. Trafikledning sker från Trafikverkets trafik"
+        },
+        {
+          "surface": "Hökmora driftplats",
+          "char_start": 10536,
+          "char_end": 10554,
+          "heading": "1.4.4 Infrastruktur och signalsystem",
+          "page": 20,
+          "evidence": "Som framgått är det Trafikverket som är infrastrukturförvaltare för järnvägen och väghållare för de nämnda länsvägarna. Hökmora driftplats ligger på den enkelspåriga banan mellan Avesta och Snyten. Trafikledning sker från Trafikverkets trafikcentral i"
+        },
+        {
+          "surface": "Hökmora",
+          "char_start": 11008,
+          "char_end": 11015,
+          "heading": "1.4.4 Infrastruktur och signalsystem",
+          "page": 20,
+          "evidence": "latser är bevakade med fjärrtågklarerare eller lokaltågklarerare, utom då de är stängda. Signalställverket i Hökmora är av en äldre typ, modell 59. Sträckan och loket var utrustade med tågskyddssystemet ATC, som innefatta"
+        },
+        {
+          "surface": "Hökmora",
+          "char_start": 11684,
+          "char_end": 11691,
+          "heading": "1.4.5 Vägen och plankorsningen",
+          "page": 20,
+          "evidence": "km. Från Avesta körde de söder ut på länsväg 759 som går i sydlig riktning och möter länsväg 755 i ett trevägskors vid Hökmora. Länsväg 759 går sedan vidare i sydlig riktning. Hastighetsgränsen på den planerade färdvägen från Avesta till"
+        },
+        {
+          "surface": "Hökmora",
+          "char_start": 15855,
+          "char_end": 15862,
+          "heading": "2.4.1 Signal- och trafikledningssystem",
+          "page": 28,
+          "evidence": "r genom en kurva påverkar en stabil och god kurvtagning. ## 2.4.1 Signal- och trafikledningssystem Signalställverket i Hökmora är av äldre reläbaserad typ (modell 59) och fjärrmanövreras normalt från Trafikverkets trafikcentral i Gävle. Plankorsn"
+        },
+        {
+          "surface": "Hökmora",
+          "char_start": 15990,
+          "char_end": 15997,
+          "heading": "2.4.1 Signal- och trafikledningssystem",
+          "page": 28,
+          "evidence": "ldre reläbaserad typ (modell 59) och fjärrmanövreras normalt från Trafikverkets trafikcentral i Gävle. Plankorsningen i Hökmora har bommar som spärrar trafiken in över järnvägen på höger sida i respektive riktning, en s.k. halvbomsanläggning. Tank"
+        },
+        {
+          "surface": "Hökmora",
+          "char_start": 16325,
+          "char_end": 16332,
+          "heading": "2.4.1 Signal- och trafikledningssystem",
+          "page": 28,
+          "evidence": "s av en fälld bom om det skulle bli nödvändigt. Aktivering av vägskyddsanläggningen sker genom att ställverket i Hökmora förbereder passage av tåg i vald riktning. När tåget passerar en punkt på banan startar ljus- och ljudsignalering följt"
+        },
+        {
+          "surface": "Hökmora",
+          "char_start": 18378,
+          "char_end": 18385,
+          "heading": "2.4.2 Tåget",
+          "page": 29,
+          "evidence": "gsgraden hos den information som har loggats i systemet. Ur loggen kan dock följande utläsas: -  Tågets hastighet före Hökmora driftplats var 110 km/tim. -  Trycket i huvudledningen började sänkas redan 700 meter före plankorsningen (sannolikt a"
+        },
+        {
+          "surface": "Hökmora driftplats",
+          "char_start": 18378,
+          "char_end": 18396,
+          "heading": "2.4.2 Tåget",
+          "page": 29,
+          "evidence": "gsgraden hos den information som har loggats i systemet. Ur loggen kan dock följande utläsas: -  Tågets hastighet före Hökmora driftplats var 110 km/tim. -  Trycket i huvudledningen började sänkas redan 700 meter före plankorsningen (sannolikt av föraren f"
+        },
+        {
+          "surface": "Hökmora",
+          "char_start": 19321,
+          "char_end": 19328,
+          "heading": "2.5.1 Trafikstyrning och signalering",
+          "page": 30,
+          "evidence": "en börjar dock sjunka redan innan full bromsverkan har uppnåtts. ## 2.5.1 Trafikstyrning och signalering Ställverket i Hökmora ställde före tågets ankomst tågväg genom driftplatsen (se figur 13) och vidare mot nästa driftplats som var Karbennin"
+        },
+        {
+          "surface": "Hökmora",
+          "char_start": 19469,
+          "char_end": 19476,
+          "heading": "2.5.1 Trafikstyrning och signalering",
+          "page": 30,
+          "evidence": "ankomst tågväg genom driftplatsen (se figur 13) och vidare mot nästa driftplats som var Karbenning. Infartssignalen Hökmora 1/1 visade 'kör, vänta kör' (signalbilden 'grönt' i kombination med ett vitt blinkande sken). Det betyder att föra"
+        },
+        {
+          "surface": "Hökmora",
+          "char_start": 19655,
+          "char_end": 19662,
+          "heading": "2.5.1 Trafikstyrning och signalering",
+          "page": 30,
+          "evidence": "ombination med ett vitt blinkande sken). Det betyder att föraren kunde förvänta sig signalen 'kör' även i nästa signal, Hökmora 1/5, mot plankorsningen i Hökmora. Figur 13. Bild från manöversystemet med tågväg för tåg 42057 genom Hökmora. En sena"
+        },
+        {
+          "surface": "Hökmora",
+          "char_start": 19689,
+          "char_end": 19696,
+          "heading": "2.5.1 Trafikstyrning och signalering",
+          "page": 30,
+          "evidence": "sken). Det betyder att föraren kunde förvänta sig signalen 'kör' även i nästa signal, Hökmora 1/5, mot plankorsningen i Hökmora. Figur 13. Bild från manöversystemet med tågväg för tåg 42057 genom Hökmora. En senare bild från manöversystemet v"
+        },
+        {
+          "surface": "Hökmora",
+          "char_start": 19765,
+          "char_end": 19772,
+          "heading": "2.5.1 Trafikstyrning och signalering",
+          "page": 30,
+          "evidence": "a signal, Hökmora 1/5, mot plankorsningen i Hökmora. Figur 13. Bild från manöversystemet med tågväg för tåg 42057 genom Hökmora. En senare bild från manöversystemet visar när tåget hade passerat signal 1/5, men ännu inte kommit fram till"
+        },
+        {
+          "surface": "Hökmora",
+          "char_start": 20123,
+          "char_end": 20130,
+          "heading": "2.5.1 Trafikstyrning och signalering",
+          "page": 30,
+          "evidence": "get hade passerat signal 1/5. Vid detta tillfälle fanns inget fellarm för vägövergången, vilket bekräftas av att texten Hökmora som är inringad av SHK i bilden står med svarta bokstäver. I samband med olyckan skadades signalkuren för vägsky"
+        },
+        {
+          "surface": "Hökmora",
+          "char_start": 20409,
+          "char_end": 20416,
+          "heading": "2.5.1 Trafikstyrning och signalering",
+          "page": 30,
+          "evidence": "elfunktion (se figur 15). Klockan uppges nu vara 07.54.59. Figur 15. Bild från manöversystemet från kollisionen. Texten Hökmora har växlat till röd färg vilket innebär en felfunktion i vägskyddsanläggningen. ## Plankorsningar Trafikverket har tag"
+        },
+        {
+          "surface": "Hökmora",
+          "char_start": 27473,
+          "char_end": 27480,
+          "heading": "3.1.1 Inledningen av resan",
+          "page": 42,
+          "evidence": "föreslog en rutt som efter Avesta gick på länsväg 759 och sedan vidare på länsväg 755 via ett trevägskors i Hökmora med en plankorsning över ett järnvägsspår. I beställningen för transportuppdraget fanns ett krönt vägval formulerat, dv"
+        },
+        {
+          "surface": "Hökmora",
+          "char_start": 27826,
+          "char_end": 27833,
+          "heading": "3.1.1 Inledningen av resan",
+          "page": 42,
+          "evidence": "för beräkningen av ersättningen för transportuppdraget. Föraren och handledaren valde emellertid i stället vägen förbi Hökmora. Det krönta vägvalet, som från Avesta innebar vidare färd på riksväg 68, via Norberg, och länsväg 256, skulle sannolikt"
+        },
+        {
+          "surface": "Hökmora",
+          "char_start": 28387,
+          "char_end": 28394,
+          "heading": "3.1.1 Inledningen av resan",
+          "page": 42,
+          "evidence": "en i det här fallet valde den aktuella vägen, vilken var det kortaste alternativet. De hade dessutom tidigare kört över Hökmora och var väl förtrogna med den vägen. ## 3.1.3 Kollisionen Som framgått gick föraren och handledaren därefter ut ur las"
+        },
+        {
+          "surface": "Hökmora",
+          "char_start": 30208,
+          "char_end": 30215,
+          "heading": "3.1.3 Kollisionen",
+          "page": 44,
+          "evidence": "d larma SOS Alarm via 112. Lokföraren i det ankommande tåget hade fått signalen 'kör, vänta kör' i infartssignalen vid Hökmora driftplats, vilket innebar att han också förväntade sig att nästa signal, dvs. mellansignalen, visade 'kör'. Lokföraren"
+        },
+        {
+          "surface": "Hökmora driftplats",
+          "char_start": 30208,
+          "char_end": 30226,
+          "heading": "3.1.3 Kollisionen",
+          "page": 44,
+          "evidence": "d larma SOS Alarm via 112. Lokföraren i det ankommande tåget hade fått signalen 'kör, vänta kör' i infartssignalen vid Hökmora driftplats, vilket innebar att han också förväntade sig att nästa signal, dvs. mellansignalen, visade 'kör'. Lokföraren bibehöll d"
+        },
+        {
+          "surface": "Hökmora",
+          "char_start": 40135,
+          "char_end": 40142,
+          "heading": "3.3 Plankorsningar och skyddsval",
+          "page": 48,
+          "evidence": "t fullt genomslag hos det aktuella företaget eller hos förarna där. Ändringen har visserligen inget med trevägskorset i Hökmora att göra. Den bör dock i förlängningen leda till att allt färre virkestransporter transporteras på länsväg 755 och 759"
+        },
+        {
+          "surface": "Hökmora",
+          "char_start": 40283,
+          "char_end": 40290,
+          "heading": "3.3 Plankorsningar och skyddsval",
+          "page": 48,
+          "evidence": "ck i förlängningen leda till att allt färre virkestransporter transporteras på länsväg 755 och 759 via plankorsningen i Hökmora. Det är ändå i haverikommissionens mening rimligt att Trafikverket överväger om den regelbundna tunga virkestrafiken på"
+        },
+        {
+          "surface": "Hökmora",
+          "char_start": 40435,
+          "char_end": 40442,
+          "heading": "3.3 Plankorsningar och skyddsval",
+          "page": 48,
+          "evidence": "missionens mening rimligt att Trafikverket överväger om den regelbundna tunga virkestrafiken på länsväg 755 och 759 via Hökmora medför att trafikförhållandet 'vägfordon som innebär särskilda risker' är uppfyllt, vilket skulle kunna leda till ett"
+        },
+        {
+          "surface": "Hökmora",
+          "char_start": 42099,
+          "char_end": 42106,
+          "heading": "3.3 Plankorsningar och skyddsval",
+          "page": 48,
+          "evidence": "ller dock ytterligare krav på signalsystemet och en sådan anläggning skulle endast kunna etableras vid plankorsningen i Hökmora efter en omfattande ombyggnation av driftplatsens signalsäkerhetsanläggning. I en utredning av dåvarande Banverket id"
+        }
+      ]
+    },
+    {
+      "name": "Hökmora",
+      "surfaces": [
+        "Hökmora",
+        "plankorsningen i Hökmora",
+        "plankorsning i Hökmora"
+      ],
+      "category": "level crossing",
+      "relation": "site",
+      "relation_detail": "struck level crossing",
+      "confidence": 0.95,
+      "mentions": [
+        {
+          "surface": "Hökmora",
+          "char_start": 302,
+          "char_end": 309,
+          "heading": "Infrastrukturförvaltare :",
+          "page": 7,
+          "evidence": "## Infrastrukturförvaltare : Trafikverket Tidpunkt för händelsen: 2018-02-01 kl. 07.55, gryning. Plats: Driftplatsen Hökmora, Västmanlands län, 171+549 km-punkt i längdmätningen i en plankorsning mellan länsväg 755 och 759. Enkelspår Linjetyp"
+        },
+        {
+          "surface": "Hökmora",
+          "char_start": 4096,
+          "char_end": 4103,
+          "heading": "1.1 Händelseförloppet",
+          "page": 12,
+          "evidence": "ukost. Från Avesta körde de länsväg 759 söderut som skulle ta dem förbi en trevägskorsning mellan länsväg 755 och 759 i Hökmora. Det innebar att de behövde passera en plankorsning mellan vägen och ett järnvägsspår. Plankorsningen är utrustad med h"
+        },
+        {
+          "surface": "Hökmora",
+          "char_start": 4560,
+          "char_end": 4567,
+          "heading": "1.1 Händelseförloppet",
+          "page": 12,
+          "evidence": "ilsekipagets planerade färdväg mellan Avesta och sågen i Karbenning. Plankorsningen är markerad med en nål vid adressen Hökmora 8. © Lantmäteriet Dnr R61749_180001. Både föraren och handledaren hade under färden på länsväg 759 uppmärksammat att de"
+        },
+        {
+          "surface": "Hökmora",
+          "char_start": 7504,
+          "char_end": 7511,
+          "heading": "1.1 Händelseförloppet",
+          "page": 14,
+          "evidence": "lastbilen och spåret. Kort därefter kom ett godståg som i hög hastighet var på väg mot plankorsningen. Tåget hade före Hökmora driftplats hållit en hastighet av 110 km/tim, men lokets ATC-registrering visar att huvudledningstrycket i bro"
+        },
+        {
+          "surface": "Hökmora",
+          "char_start": 10536,
+          "char_end": 10543,
+          "heading": "1.4.4 Infrastruktur och signalsystem",
+          "page": 20,
+          "evidence": "Som framgått är det Trafikverket som är infrastrukturförvaltare för järnvägen och väghållare för de nämnda länsvägarna. Hökmora driftplats ligger på den enkelspåriga banan mellan Avesta och Snyten. Trafikledning sker från Trafikverkets trafik"
+        },
+        {
+          "surface": "Hökmora",
+          "char_start": 11008,
+          "char_end": 11015,
+          "heading": "1.4.4 Infrastruktur och signalsystem",
+          "page": 20,
+          "evidence": "latser är bevakade med fjärrtågklarerare eller lokaltågklarerare, utom då de är stängda. Signalställverket i Hökmora är av en äldre typ, modell 59. Sträckan och loket var utrustade med tågskyddssystemet ATC, som innefatta"
+        },
+        {
+          "surface": "Hökmora",
+          "char_start": 11684,
+          "char_end": 11691,
+          "heading": "1.4.5 Vägen och plankorsningen",
+          "page": 20,
+          "evidence": "km. Från Avesta körde de söder ut på länsväg 759 som går i sydlig riktning och möter länsväg 755 i ett trevägskors vid Hökmora. Länsväg 759 går sedan vidare i sydlig riktning. Hastighetsgränsen på den planerade färdvägen från Avesta till"
+        },
+        {
+          "surface": "Hökmora",
+          "char_start": 15855,
+          "char_end": 15862,
+          "heading": "2.4.1 Signal- och trafikledningssystem",
+          "page": 28,
+          "evidence": "r genom en kurva påverkar en stabil och god kurvtagning. ## 2.4.1 Signal- och trafikledningssystem Signalställverket i Hökmora är av äldre reläbaserad typ (modell 59) och fjärrmanövreras normalt från Trafikverkets trafikcentral i Gävle. Plankorsn"
+        },
+        {
+          "surface": "Hökmora",
+          "char_start": 15990,
+          "char_end": 15997,
+          "heading": "2.4.1 Signal- och trafikledningssystem",
+          "page": 28,
+          "evidence": "ldre reläbaserad typ (modell 59) och fjärrmanövreras normalt från Trafikverkets trafikcentral i Gävle. Plankorsningen i Hökmora har bommar som spärrar trafiken in över järnvägen på höger sida i respektive riktning, en s.k. halvbomsanläggning. Tank"
+        },
+        {
+          "surface": "Hökmora",
+          "char_start": 16325,
+          "char_end": 16332,
+          "heading": "2.4.1 Signal- och trafikledningssystem",
+          "page": 28,
+          "evidence": "s av en fälld bom om det skulle bli nödvändigt. Aktivering av vägskyddsanläggningen sker genom att ställverket i Hökmora förbereder passage av tåg i vald riktning. När tåget passerar en punkt på banan startar ljus- och ljudsignalering följt"
+        },
+        {
+          "surface": "Hökmora",
+          "char_start": 18378,
+          "char_end": 18385,
+          "heading": "2.4.2 Tåget",
+          "page": 29,
+          "evidence": "gsgraden hos den information som har loggats i systemet. Ur loggen kan dock följande utläsas: -  Tågets hastighet före Hökmora driftplats var 110 km/tim. -  Trycket i huvudledningen började sänkas redan 700 meter före plankorsningen (sannolikt a"
+        },
+        {
+          "surface": "Hökmora",
+          "char_start": 19321,
+          "char_end": 19328,
+          "heading": "2.5.1 Trafikstyrning och signalering",
+          "page": 30,
+          "evidence": "en börjar dock sjunka redan innan full bromsverkan har uppnåtts. ## 2.5.1 Trafikstyrning och signalering Ställverket i Hökmora ställde före tågets ankomst tågväg genom driftplatsen (se figur 13) och vidare mot nästa driftplats som var Karbennin"
+        },
+        {
+          "surface": "Hökmora",
+          "char_start": 19469,
+          "char_end": 19476,
+          "heading": "2.5.1 Trafikstyrning och signalering",
+          "page": 30,
+          "evidence": "ankomst tågväg genom driftplatsen (se figur 13) och vidare mot nästa driftplats som var Karbenning. Infartssignalen Hökmora 1/1 visade 'kör, vänta kör' (signalbilden 'grönt' i kombination med ett vitt blinkande sken). Det betyder att föra"
+        },
+        {
+          "surface": "Hökmora",
+          "char_start": 19655,
+          "char_end": 19662,
+          "heading": "2.5.1 Trafikstyrning och signalering",
+          "page": 30,
+          "evidence": "ombination med ett vitt blinkande sken). Det betyder att föraren kunde förvänta sig signalen 'kör' även i nästa signal, Hökmora 1/5, mot plankorsningen i Hökmora. Figur 13. Bild från manöversystemet med tågväg för tåg 42057 genom Hökmora. En sena"
+        },
+        {
+          "surface": "plankorsningen i Hökmora",
+          "char_start": 19672,
+          "char_end": 19696,
+          "heading": "2.5.1 Trafikstyrning och signalering",
+          "page": 30,
+          "evidence": "t vitt blinkande sken). Det betyder att föraren kunde förvänta sig signalen 'kör' även i nästa signal, Hökmora 1/5, mot plankorsningen i Hökmora. Figur 13. Bild från manöversystemet med tågväg för tåg 42057 genom Hökmora. En senare bild från manöversystemet v"
+        },
+        {
+          "surface": "Hökmora",
+          "char_start": 19689,
+          "char_end": 19696,
+          "heading": "2.5.1 Trafikstyrning och signalering",
+          "page": 30,
+          "evidence": "sken). Det betyder att föraren kunde förvänta sig signalen 'kör' även i nästa signal, Hökmora 1/5, mot plankorsningen i Hökmora. Figur 13. Bild från manöversystemet med tågväg för tåg 42057 genom Hökmora. En senare bild från manöversystemet v"
+        },
+        {
+          "surface": "Hökmora",
+          "char_start": 19765,
+          "char_end": 19772,
+          "heading": "2.5.1 Trafikstyrning och signalering",
+          "page": 30,
+          "evidence": "a signal, Hökmora 1/5, mot plankorsningen i Hökmora. Figur 13. Bild från manöversystemet med tågväg för tåg 42057 genom Hökmora. En senare bild från manöversystemet visar när tåget hade passerat signal 1/5, men ännu inte kommit fram till"
+        },
+        {
+          "surface": "Hökmora",
+          "char_start": 20123,
+          "char_end": 20130,
+          "heading": "2.5.1 Trafikstyrning och signalering",
+          "page": 30,
+          "evidence": "get hade passerat signal 1/5. Vid detta tillfälle fanns inget fellarm för vägövergången, vilket bekräftas av att texten Hökmora som är inringad av SHK i bilden står med svarta bokstäver. I samband med olyckan skadades signalkuren för vägsky"
+        },
+        {
+          "surface": "Hökmora",
+          "char_start": 20409,
+          "char_end": 20416,
+          "heading": "2.5.1 Trafikstyrning och signalering",
+          "page": 30,
+          "evidence": "elfunktion (se figur 15). Klockan uppges nu vara 07.54.59. Figur 15. Bild från manöversystemet från kollisionen. Texten Hökmora har växlat till röd färg vilket innebär en felfunktion i vägskyddsanläggningen. ## Plankorsningar Trafikverket har tag"
+        },
+        {
+          "surface": "Hökmora",
+          "char_start": 27473,
+          "char_end": 27480,
+          "heading": "3.1.1 Inledningen av resan",
+          "page": 42,
+          "evidence": "föreslog en rutt som efter Avesta gick på länsväg 759 och sedan vidare på länsväg 755 via ett trevägskors i Hökmora med en plankorsning över ett järnvägsspår. I beställningen för transportuppdraget fanns ett krönt vägval formulerat, dv"
+        },
+        {
+          "surface": "Hökmora",
+          "char_start": 27826,
+          "char_end": 27833,
+          "heading": "3.1.1 Inledningen av resan",
+          "page": 42,
+          "evidence": "för beräkningen av ersättningen för transportuppdraget. Föraren och handledaren valde emellertid i stället vägen förbi Hökmora. Det krönta vägvalet, som från Avesta innebar vidare färd på riksväg 68, via Norberg, och länsväg 256, skulle sannolikt"
+        },
+        {
+          "surface": "Hökmora",
+          "char_start": 28387,
+          "char_end": 28394,
+          "heading": "3.1.1 Inledningen av resan",
+          "page": 42,
+          "evidence": "en i det här fallet valde den aktuella vägen, vilken var det kortaste alternativet. De hade dessutom tidigare kört över Hökmora och var väl förtrogna med den vägen. ## 3.1.3 Kollisionen Som framgått gick föraren och handledaren därefter ut ur las"
+        },
+        {
+          "surface": "Hökmora",
+          "char_start": 30208,
+          "char_end": 30215,
+          "heading": "3.1.3 Kollisionen",
+          "page": 44,
+          "evidence": "d larma SOS Alarm via 112. Lokföraren i det ankommande tåget hade fått signalen 'kör, vänta kör' i infartssignalen vid Hökmora driftplats, vilket innebar att han också förväntade sig att nästa signal, dvs. mellansignalen, visade 'kör'. Lokföraren"
+        },
+        {
+          "surface": "Hökmora",
+          "char_start": 40135,
+          "char_end": 40142,
+          "heading": "3.3 Plankorsningar och skyddsval",
+          "page": 48,
+          "evidence": "t fullt genomslag hos det aktuella företaget eller hos förarna där. Ändringen har visserligen inget med trevägskorset i Hökmora att göra. Den bör dock i förlängningen leda till att allt färre virkestransporter transporteras på länsväg 755 och 759"
+        },
+        {
+          "surface": "plankorsningen i Hökmora",
+          "char_start": 40266,
+          "char_end": 40290,
+          "heading": "3.3 Plankorsningar och skyddsval",
+          "page": 48,
+          "evidence": "göra. Den bör dock i förlängningen leda till att allt färre virkestransporter transporteras på länsväg 755 och 759 via plankorsningen i Hökmora. Det är ändå i haverikommissionens mening rimligt att Trafikverket överväger om den regelbundna tunga virkestrafiken på"
+        },
+        {
+          "surface": "Hökmora",
+          "char_start": 40283,
+          "char_end": 40290,
+          "heading": "3.3 Plankorsningar och skyddsval",
+          "page": 48,
+          "evidence": "ck i förlängningen leda till att allt färre virkestransporter transporteras på länsväg 755 och 759 via plankorsningen i Hökmora. Det är ändå i haverikommissionens mening rimligt att Trafikverket överväger om den regelbundna tunga virkestrafiken på"
+        },
+        {
+          "surface": "Hökmora",
+          "char_start": 40435,
+          "char_end": 40442,
+          "heading": "3.3 Plankorsningar och skyddsval",
+          "page": 48,
+          "evidence": "missionens mening rimligt att Trafikverket överväger om den regelbundna tunga virkestrafiken på länsväg 755 och 759 via Hökmora medför att trafikförhållandet 'vägfordon som innebär särskilda risker' är uppfyllt, vilket skulle kunna leda till ett"
+        },
+        {
+          "surface": "plankorsningen i Hökmora",
+          "char_start": 42082,
+          "char_end": 42106,
+          "heading": "3.3 Plankorsningar och skyddsval",
+          "page": 48,
+          "evidence": "omsanläggning ställer dock ytterligare krav på signalsystemet och en sådan anläggning skulle endast kunna etableras vid plankorsningen i Hökmora efter en omfattande ombyggnation av driftplatsens signalsäkerhetsanläggning. I en utredning av dåvarande Banverket id"
+        },
+        {
+          "surface": "Hökmora",
+          "char_start": 42099,
+          "char_end": 42106,
+          "heading": "3.3 Plankorsningar och skyddsval",
+          "page": 48,
+          "evidence": "ller dock ytterligare krav på signalsystemet och en sådan anläggning skulle endast kunna etableras vid plankorsningen i Hökmora efter en omfattande ombyggnation av driftplatsens signalsäkerhetsanläggning. I en utredning av dåvarande Banverket id"
+        }
+      ]
+    },
+    {
+      "name": "171+549",
+      "surfaces": [
+        "171+549 km-punkt",
+        "171+549"
+      ],
+      "category": "kilometre post",
+      "relation": "site",
+      "relation_detail": "accident location",
+      "confidence": 1.0,
+      "mentions": [
+        {
+          "surface": "171+549",
+          "char_start": 331,
+          "char_end": 338,
+          "heading": "Infrastrukturförvaltare :",
+          "page": 7,
+          "evidence": ": Trafikverket Tidpunkt för händelsen: 2018-02-01 kl. 07.55, gryning. Plats: Driftplatsen Hökmora, Västmanlands län, 171+549 km-punkt i längdmätningen i en plankorsning mellan länsväg 755 och 759. Enkelspår Linjetyp: Väder: En till två minus"
+        },
+        {
+          "surface": "171+549 km-punkt",
+          "char_start": 331,
+          "char_end": 347,
+          "heading": "Infrastrukturförvaltare :",
+          "page": 7,
+          "evidence": ": Trafikverket Tidpunkt för händelsen: 2018-02-01 kl. 07.55, gryning. Plats: Driftplatsen Hökmora, Västmanlands län, 171+549 km-punkt i längdmätningen i en plankorsning mellan länsväg 755 och 759. Enkelspår Linjetyp: Väder: En till två minusgrader o"
+        }
+      ]
+    },
+    {
+      "name": "Avesta - Snyten",
+      "surfaces": [
+        "banan mellan Avesta och Snyten",
+        "Avesta och Snyten"
+      ],
+      "category": "line",
+      "relation": "site",
+      "relation_detail": "line of occurrence",
+      "confidence": 0.9,
+      "mentions": [
+        {
+          "surface": "banan mellan Avesta och Snyten",
+          "char_start": 10582,
+          "char_end": 10612,
+          "heading": "1.4.4 Infrastruktur och signalsystem",
+          "page": 20,
+          "evidence": "trukturförvaltare för järnvägen och väghållare för de nämnda länsvägarna. Hökmora driftplats ligger på den enkelspåriga banan mellan Avesta och Snyten. Trafikledning sker från Trafikverkets trafikcentral i Gävle enligt system H. System H är ett trafikeringssystem"
+        },
+        {
+          "surface": "Avesta och Snyten",
+          "char_start": 10595,
+          "char_end": 10612,
+          "heading": "1.4.4 Infrastruktur och signalsystem",
+          "page": 20,
+          "evidence": "tare för järnvägen och väghållare för de nämnda länsvägarna. Hökmora driftplats ligger på den enkelspåriga banan mellan Avesta och Snyten. Trafikledning sker från Trafikverkets trafikcentral i Gävle enligt system H. System H är ett trafikeringssystem"
+        }
+      ]
+    },
+    {
+      "name": "Karbenning",
+      "surfaces": [
+        "Karbenning",
+        "driftplats som var Karbenning"
+      ],
+      "category": "small station",
+      "relation": "route_point",
+      "relation_detail": "next operational point of train",
+      "confidence": 0.95,
+      "mentions": [
+        {
+          "surface": "Karbenning",
+          "char_start": 1038,
+          "char_end": 1048,
+          "heading": "SAMMANFATTNING",
+          "page": 8,
+          "evidence": "2018 skulle en lastbil med släp transportera timmer mellan en avverkningsplats i Strömsberg norr om Tierp, och en såg i Karbenning sydöst om Norberg. Föraren av timmerlastbilen var en elev under upplärning. Med sig hade han en handledare som satt på"
+        },
+        {
+          "surface": "Karbenning",
+          "char_start": 3085,
+          "char_end": 3095,
+          "heading": "1.1 Händelseförloppet",
+          "page": 12,
+          "evidence": "transportera timmer mellan en avverkningsplats i Strömsberg, ungefär 2 km norr om Tierp, Uppsala län, och ett sågverk i Karbenning, ungefär 11 km sydöst om Norberg, Västmanlands län. Figur 1. Bild på ett liknande lastbilsekipage. På bilden har lastbi"
+        },
+        {
+          "surface": "Karbenning",
+          "char_start": 3907,
+          "char_end": 3917,
+          "heading": "1.1 Händelseförloppet",
+          "page": 12,
+          "evidence": ". 03.00 på natten den 1 februari och kört mot avverkningsplatsen. Efter avslutad lastning gav de sig av mot sågen i Karbenning. På vägen dit stannade de en stund i Avesta för att äta frukost. Från Avesta körde de länsväg 759 söderut som skulle ta"
+        },
+        {
+          "surface": "Karbenning",
+          "char_start": 4497,
+          "char_end": 4507,
+          "heading": "1.1 Händelseförloppet",
+          "page": 12,
+          "evidence": "ker halva körbanan på respektive sida av spåret. Figur 2. Lastbilsekipagets planerade färdväg mellan Avesta och sågen i Karbenning. Plankorsningen är markerad med en nål vid adressen Hökmora 8. © Lantmäteriet Dnr R61749_180001. Både föraren och handl"
+        },
+        {
+          "surface": "Karbenning",
+          "char_start": 11492,
+          "char_end": 11502,
+          "heading": "1.4.5 Vägen och plankorsningen",
+          "page": 20,
+          "evidence": "orsningen Föraren och handledaren hade som framgått startat den aktuella resan i Strömsberg för att ta sig till sågen i Karbenning strax väster om olycksplatsen. Det var en resa på ungefär 130 km. Från Avesta körde de söder ut på länsväg 759 som går"
+        },
+        {
+          "surface": "Karbenning",
+          "char_start": 11811,
+          "char_end": 11821,
+          "heading": "1.4.5 Vägen och plankorsningen",
+          "page": 20,
+          "evidence": ". Länsväg 759 går sedan vidare i sydlig riktning. Hastighetsgränsen på den planerade färdvägen från Avesta till Karbenning är överlag 70 km/tim. Årsdygnsmedeltrafiken på länsväg 755 västerut uppmättes år 2012 till 290 fordon per dygn, varav 4"
+        },
+        {
+          "surface": "Karbenning",
+          "char_start": 14268,
+          "char_end": 14278,
+          "heading": "2.2 Vägmätning",
+          "page": 23,
+          "evidence": "passagen finns däremot inte plats för mötande fordon. Figur 8. Planritning med inritade lutningar i kurvan mot Karbenning (lila markeringar). Ekipaget kom från vägen till höger i bild och skulle svänga höger (röd pil). Mot bakgrund av info"
+        },
+        {
+          "surface": "driftplats som var Karbenning",
+          "char_start": 19419,
+          "char_end": 19449,
+          "heading": "2.5.1 Trafikstyrning och signalering",
+          "page": 30,
+          "evidence": "alering Ställverket i Hökmora ställde före tågets ankomst tågväg genom driftplatsen (se figur 13) och vidare mot nästa driftplats som var Karbenning. Infartssignalen Hökmora 1/1 visade 'kör, vänta kör' (signalbilden 'grönt' i kombination med ett vitt blinkande"
+        },
+        {
+          "surface": "Karbenning",
+          "char_start": 19439,
+          "char_end": 19449,
+          "heading": "2.5.1 Trafikstyrning och signalering",
+          "page": 30,
+          "evidence": "i Hökmora ställde före tågets ankomst tågväg genom driftplatsen (se figur 13) och vidare mot nästa driftplats som var Karbenning. Infartssignalen Hökmora 1/1 visade 'kör, vänta kör' (signalbilden 'grönt' i kombination med ett vitt blinkande"
+        },
+        {
+          "surface": "Karbenning",
+          "char_start": 27187,
+          "char_end": 27197,
+          "heading": "3.1.1 Inledningen av resan",
+          "page": 42,
+          "evidence": "018 tillsammans med sin handledare uppdraget att transportera virkesmassa mellan Strömsberg, strax norr om Tierp, och Karbenning, strax söder om Avesta, en resa på ungefär 130 km. Vägvalet gjordes genom att måldestinationen knappades in i f"
+        },
+        {
+          "surface": "Karbenning",
+          "char_start": 33731,
+          "char_end": 33741,
+          "heading": "3.2 Vägens utformning och vinterväghållning",
+          "page": 46,
+          "evidence": "rat vägobjekt. Trafiken i plankorsningen är mycket begränsad och även om det förekommer en del tung trafik till sågen i Karbenning, så är det i fordon räknat ett litet antal fordon som passerar korsningen per dygn. Trafikverket är å andra sidan ensam"
+        },
+        {
+          "surface": "Karbenning",
+          "char_start": 39415,
+          "char_end": 39425,
+          "heading": "3.3 Plankorsningar och skyddsval",
+          "page": 47,
+          "evidence": "llet har Trafikverket ansett att trafikförhållandena på platsen, dvs. 16 % tung trafik, får anses vara normala. Sågen i Karbenning är visserligen en målpunkt för tunga fordon, men detta faktum ansågs inte vara tillräckligt för att uppfylla villkoret."
+        }
+      ]
+    },
+    {
+      "name": "Hökmora 1/1",
+      "surfaces": [
+        "Infartssignalen Hökmora 1/1",
+        "Hökmora 1/1",
+        "infartssignalen vid Hökmora driftplats",
+        "infartssignalen"
+      ],
+      "category": "signal",
+      "relation": "route_point",
+      "relation_detail": "entry signal passed by train",
+      "confidence": 0.95,
+      "mentions": [
+        {
+          "surface": "Infartssignalen Hökmora 1/1",
+          "char_start": 19452,
+          "char_end": 19481,
+          "heading": "2.5.1 Trafikstyrning och signalering",
+          "page": 30,
+          "evidence": "llde före tågets ankomst tågväg genom driftplatsen (se figur 13) och vidare mot nästa driftplats som var Karbenning. Infartssignalen Hökmora 1/1 visade 'kör, vänta kör' (signalbilden 'grönt' i kombination med ett vitt blinkande sken). Det betyder att föraren k"
+        },
+        {
+          "surface": "Hökmora 1/1",
+          "char_start": 19469,
+          "char_end": 19481,
+          "heading": "2.5.1 Trafikstyrning och signalering",
+          "page": 30,
+          "evidence": "ankomst tågväg genom driftplatsen (se figur 13) och vidare mot nästa driftplats som var Karbenning. Infartssignalen Hökmora 1/1 visade 'kör, vänta kör' (signalbilden 'grönt' i kombination med ett vitt blinkande sken). Det betyder att föraren k"
+        },
+        {
+          "surface": "infartssignalen vid Hökmora driftplats",
+          "char_start": 30188,
+          "char_end": 30226,
+          "heading": "3.1.3 Kollisionen",
+          "page": 44,
+          "evidence": "alltid i första hand larma SOS Alarm via 112. Lokföraren i det ankommande tåget hade fått signalen 'kör, vänta kör' i infartssignalen vid Hökmora driftplats, vilket innebar att han också förväntade sig att nästa signal, dvs. mellansignalen, visade 'kör'. Lokföraren bibehöll d"
+        },
+        {
+          "surface": "infartssignalen",
+          "char_start": 30188,
+          "char_end": 30203,
+          "heading": "3.1.3 Kollisionen",
+          "page": 44,
+          "evidence": "alltid i första hand larma SOS Alarm via 112. Lokföraren i det ankommande tåget hade fått signalen 'kör, vänta kör' i infartssignalen vid Hökmora driftplats, vilket innebar att han också förväntade sig att nästa signal, dvs. mellansignalen, visade 'kör'"
+        }
+      ]
+    },
+    {
+      "name": "Hökmora 1/5",
+      "surfaces": [
+        "Hökmora 1/5",
+        "signal 1/5",
+        "mellansignalen",
+        "huvudsignal"
+      ],
+      "category": "signal",
+      "relation": "route_point",
+      "relation_detail": "signal passed before level crossing",
+      "confidence": 0.95,
+      "mentions": [
+        {
+          "surface": "huvudsignal",
+          "char_start": 16743,
+          "char_end": 16754,
+          "heading": "2.4.1 Signal- och trafikledningssystem",
+          "page": 28,
+          "evidence": "n som är riktad till lokföraren, från rött ('stopp före plankorsningen') till vitt sken ('passera'). Närmast föregående huvudsignal till tåget, som står ca 90 meter före vägen, kan visa grönt innan vägskyddsanläggningen aktiveras. Så länge vägskyddsan"
+        },
+        {
+          "surface": "Hökmora 1/5",
+          "char_start": 19655,
+          "char_end": 19666,
+          "heading": "2.5.1 Trafikstyrning och signalering",
+          "page": 30,
+          "evidence": "ombination med ett vitt blinkande sken). Det betyder att föraren kunde förvänta sig signalen 'kör' även i nästa signal, Hökmora 1/5, mot plankorsningen i Hökmora. Figur 13. Bild från manöversystemet med tågväg för tåg 42057 genom Hökmora. En senare"
+        },
+        {
+          "surface": "signal 1/5",
+          "char_start": 19849,
+          "char_end": 19859,
+          "heading": "2.5.1 Trafikstyrning och signalering",
+          "page": 30,
+          "evidence": "emet med tågväg för tåg 42057 genom Hökmora. En senare bild från manöversystemet visar när tåget hade passerat signal 1/5, men ännu inte kommit fram till plankorsningen (se figur 14). Klockan uppges nu vara 07.54.57. Figur 14. Bild från manö"
+        },
+        {
+          "surface": "signal 1/5",
+          "char_start": 20021,
+          "char_end": 20031,
+          "heading": "2.5.1 Trafikstyrning och signalering",
+          "page": 30,
+          "evidence": "ingen (se figur 14). Klockan uppges nu vara 07.54.57. Figur 14. Bild från manöversystemet efter att tåget hade passerat signal 1/5. Vid detta tillfälle fanns inget fellarm för vägövergången, vilket bekräftas av att texten Hökmora som är inringad av S"
+        },
+        {
+          "surface": "mellansignalen",
+          "char_start": 30295,
+          "char_end": 30309,
+          "heading": "3.1.3 Kollisionen",
+          "page": 44,
+          "evidence": "änta kör' i infartssignalen vid Hökmora driftplats, vilket innebar att han också förväntade sig att nästa signal, dvs. mellansignalen, visade 'kör'. Lokföraren bibehöll därför en hastighet på ungefär 110 km/tim. Vid plankorsningen fanns en vägskyddssign"
+        }
+      ]
+    },
+    {
+      "name": "länsväg 755",
+      "surfaces": [
+        "länsväg 755",
+        "länsvägarna 755"
+      ],
+      "category": "road",
+      "relation": "site",
+      "relation_detail": "road at level crossing",
+      "confidence": 0.95,
+      "mentions": [
+        {
+          "surface": "länsväg 755",
+          "char_start": 390,
+          "char_end": 401,
+          "heading": "Infrastrukturförvaltare :",
+          "page": 7,
+          "evidence": ", gryning. Plats: Driftplatsen Hökmora, Västmanlands län, 171+549 km-punkt i längdmätningen i en plankorsning mellan länsväg 755 och 759. Enkelspår Linjetyp: Väder: En till två minusgrader och mestadels uppehållsväder. Personskador: Föraren av"
+        },
+        {
+          "surface": "länsväg 755",
+          "char_start": 4074,
+          "char_end": 4085,
+          "heading": "1.1 Händelseförloppet",
+          "page": 12,
+          "evidence": "Avesta för att äta frukost. Från Avesta körde de länsväg 759 söderut som skulle ta dem förbi en trevägskorsning mellan länsväg 755 och 759 i Hökmora. Det innebar att de behövde passera en plankorsning mellan vägen och ett järnvägsspår. Plankorsningen"
+        },
+        {
+          "surface": "länsväg 755",
+          "char_start": 6657,
+          "char_end": 6668,
+          "heading": "1.1 Händelseförloppet",
+          "page": 14,
+          "evidence": "t (se figur 3). Figur 3. Ekipaget färdades söder ut på länsväg 759, i pilens riktning, och skulle fortsätta västerut på länsväg 755. © Lantmäteriet Dnr R61749_180001. Bilden har redigerats för att visa lastbilens färdväg och ungefärliga slutposition."
+        },
+        {
+          "surface": "länsväg 755",
+          "char_start": 10312,
+          "char_end": 10323,
+          "heading": "1.4.4 Infrastruktur och signalsystem",
+          "page": 20,
+          "evidence": "t gods. ## 1.4.4 Infrastruktur och signalsystem Kollisionen mellan godståget och lastbilen skedde i en plankorsning på länsväg 755. Plankorsningen ligger i anslutning till en trevägskorsning mellan länsvägarna 755 och 759. Som framgått är det Trafikv"
+        },
+        {
+          "surface": "länsvägarna 755",
+          "char_start": 10391,
+          "char_end": 10406,
+          "heading": "1.4.4 Infrastruktur och signalsystem",
+          "page": 20,
+          "evidence": "ch lastbilen skedde i en plankorsning på länsväg 755. Plankorsningen ligger i anslutning till en trevägskorsning mellan länsvägarna 755 och 759. Som framgått är det Trafikverket som är infrastrukturförvaltare för järnvägen och väghållare för de nämnda län"
+        },
+        {
+          "surface": "länsväg 755",
+          "char_start": 11650,
+          "char_end": 11661,
+          "heading": "1.4.5 Vägen och plankorsningen",
+          "page": 20,
+          "evidence": "en. Det var en resa på ungefär 130 km. Från Avesta körde de söder ut på länsväg 759 som går i sydlig riktning och möter länsväg 755 i ett trevägskors vid Hökmora. Länsväg 759 går sedan vidare i sydlig riktning. Hastighetsgränsen på den planerade"
+        },
+        {
+          "surface": "länsväg 755",
+          "char_start": 11869,
+          "char_end": 11880,
+          "heading": "1.4.5 Vägen och plankorsningen",
+          "page": 21,
+          "evidence": "etsgränsen på den planerade färdvägen från Avesta till Karbenning är överlag 70 km/tim. Årsdygnsmedeltrafiken på länsväg 755 västerut uppmättes år 2012 till 290 fordon per dygn, varav 45 lastbilar. För länsväg 759 söder om plankorsningen uppmä"
+        },
+        {
+          "surface": "länsväg 755",
+          "char_start": 12341,
+          "char_end": 12353,
+          "heading": "1.4.5 Vägen och plankorsningen",
+          "page": 21,
+          "evidence": "saknar målad mittlinje, vilket i och för sig inte är något ovanligt för denna typ av väg. I trevägskorsningen mellan länsväg 755 och 759 är vägen breddad, vilket ger ett större manöverutrymme i korsningen åt tunga fordon (se figur 7)."
+        },
+        {
+          "surface": "länsväg 755",
+          "char_start": 12652,
+          "char_end": 12663,
+          "heading": "1.4.5 Vägen och plankorsningen",
+          "page": 21,
+          "evidence": "kom från höger i bild och skulle svänga höger, över plankorsningen. Länsväg 759 går från höger till vänster i bild och länsväg 755 går i fotografiets riktning. Bilden är tagen ungefär två månader efter olyckan. Vid plankorsningen fanns så kallad plat"
+        },
+        {
+          "surface": "länsväg 755",
+          "char_start": 27434,
+          "char_end": 27446,
+          "heading": "3.1.1 Inledningen av resan",
+          "page": 42,
+          "evidence": "i fordonets navigationssystem. Systemet föreslog en rutt som efter Avesta gick på länsväg 759 och sedan vidare på länsväg 755 via ett trevägskors i Hökmora med en plankorsning över ett järnvägsspår. I beställningen för transportuppdraget fan"
+        },
+        {
+          "surface": "länsväg 755",
+          "char_start": 40242,
+          "char_end": 40253,
+          "heading": "3.3 Plankorsningar och skyddsval",
+          "page": 48,
+          "evidence": "vägskorset i Hökmora att göra. Den bör dock i förlängningen leda till att allt färre virkestransporter transporteras på länsväg 755 och 759 via plankorsningen i Hökmora. Det är ändå i haverikommissionens mening rimligt att Trafikverket överväger om de"
+        },
+        {
+          "surface": "länsväg 755",
+          "char_start": 40411,
+          "char_end": 40422,
+          "heading": "3.3 Plankorsningar och skyddsval",
+          "page": 48,
+          "evidence": "Det är ändå i haverikommissionens mening rimligt att Trafikverket överväger om den regelbundna tunga virkestrafiken på länsväg 755 och 759 via Hökmora medför att trafikförhållandet 'vägfordon som innebär särskilda risker' är uppfyllt, vilket skulle"
+        }
+      ]
+    },
+    {
+      "name": "länsväg 759",
+      "surfaces": [
+        "länsväg 759",
+        "länsvägarna 759"
+      ],
+      "category": "road",
+      "relation": "site",
+      "relation_detail": "road at level crossing junction",
+      "confidence": 0.9,
+      "mentions": [
+        {
+          "surface": "länsväg 759",
+          "char_start": 4004,
+          "char_end": 4015,
+          "heading": "1.1 Händelseförloppet",
+          "page": 12,
+          "evidence": "de sig av mot sågen i Karbenning. På vägen dit stannade de en stund i Avesta för att äta frukost. Från Avesta körde de länsväg 759 söderut som skulle ta dem förbi en trevägskorsning mellan länsväg 755 och 759 i Hökmora. Det innebar att de behövde pas"
+        },
+        {
+          "surface": "länsväg 759",
+          "char_start": 4655,
+          "char_end": 4666,
+          "heading": "1.1 Händelseförloppet",
+          "page": 13,
+          "evidence": "med en nål vid adressen Hökmora 8. © Lantmäteriet Dnr R61749_180001. Både föraren och handledaren hade under färden på länsväg 759 uppmärksammat att det rådde halt väglag. Inför trevägskorset saktade föraren in och förberedde sig för att svänga höger"
+        },
+        {
+          "surface": "länsväg 759",
+          "char_start": 6592,
+          "char_end": 6603,
+          "heading": "1.1 Händelseförloppet",
+          "page": 14,
+          "evidence": "en. Ekipaget stod nu helt fast och lastbilen stod mitt över spåret (se figur 3). Figur 3. Ekipaget färdades söder ut på länsväg 759, i pilens riktning, och skulle fortsätta västerut på länsväg 755. © Lantmäteriet Dnr R61749_180001. Bilden har redigera"
+        },
+        {
+          "surface": "länsväg 759",
+          "char_start": 11602,
+          "char_end": 11613,
+          "heading": "1.4.5 Vägen och plankorsningen",
+          "page": 20,
+          "evidence": "l sågen i Karbenning strax väster om olycksplatsen. Det var en resa på ungefär 130 km. Från Avesta körde de söder ut på länsväg 759 som går i sydlig riktning och möter länsväg 755 i ett trevägskors vid Hökmora. Länsväg 759 går sedan vidare i sydlig ri"
+        },
+        {
+          "surface": "länsväg 759",
+          "char_start": 11958,
+          "char_end": 11969,
+          "heading": "1.4.5 Vägen och plankorsningen",
+          "page": 21,
+          "evidence": "/tim. Årsdygnsmedeltrafiken på länsväg 755 västerut uppmättes år 2012 till 290 fordon per dygn, varav 45 lastbilar. För länsväg 759 söder om plankorsningen uppmättes fordonsmängden till 110 fordon per dygn. Fordonsmängden för länsväg 759 norr o"
+        },
+        {
+          "surface": "länsväg 759",
+          "char_start": 12071,
+          "char_end": 12082,
+          "heading": "1.4.5 Vägen och plankorsningen",
+          "page": 21,
+          "evidence": "r. För länsväg 759 söder om plankorsningen uppmättes fordonsmängden till 110 fordon per dygn. Fordonsmängden för länsväg 759 norr om plankorsningen uppmättes 2011 till 320 fordon per dygn. Länsväg 759 norr om trevägskorset är ungefär 6,5"
+        },
+        {
+          "surface": "länsväg 759",
+          "char_start": 13771,
+          "char_end": 13782,
+          "heading": "2.2 Vägmätning",
+          "page": 23,
+          "evidence": "2 % (se figur 8) ut från kurvan, vilket är ogynnsamt för en stabil kurvtagning. Vidare konstaterades att plogvallen på länsväg 759 norr om plankorsningen, dvs. den väg det aktuella fordonet färdades på, låg 0,9 meter in på vägbanan, vilket"
+        },
+        {
+          "surface": "länsväg 759",
+          "char_start": 15473,
+          "char_end": 15484,
+          "heading": "2.2 Vägmätning",
+          "page": 24,
+          "evidence": "plankorsningen bör minskas. På kort sikt föreslås en lokal hastighetssänkning. På lång sikt föreslås en omdragning av länsväg 759 på en sträcka av ungefär två kilometer fram till plankorsningen. Vidare konstaterar WSP att en plankorsning som är plac"
+        },
+        {
+          "surface": "länsväg 759",
+          "char_start": 27396,
+          "char_end": 27408,
+          "heading": "3.1.1 Inledningen av resan",
+          "page": 42,
+          "evidence": "nom att måldestinationen knappades in i fordonets navigationssystem. Systemet föreslog en rutt som efter Avesta gick på länsväg 759 och sedan vidare på länsväg 755 via ett trevägskors i Hökmora med en plankorsning över ett järnvägsspår. I be"
+        },
+        {
+          "surface": "länsväg 759",
+          "char_start": 39810,
+          "char_end": 39821,
+          "heading": "3.3 Plankorsningar och skyddsval",
+          "page": 48,
+          "evidence": "OK 2016:164. Ungefär ett halvår före olyckan ändrade SDC det krönta vägvalet så att trafiken inte längre skulle gå över länsväg 759, vilken ansågs som så bristfällig att tunga transporter inte skulle färdas där. Det krönta vägvalet var således ändrat"
+        }
+      ]
+    }
+  ]
+}

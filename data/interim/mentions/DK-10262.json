@@ -1,0 +1,978 @@
+{
+  "doc_id": "DK-10262",
+  "model_version": "gemini-3.7-flash",
+  "entities": [
+    {
+      "name": "Københavns Lufthavn Kastrup",
+      "surfaces": [
+        "Kastrup",
+        "Københavns Lufthavn Kastrup station",
+        "Københavns Lufthavn Kastrup",
+        "Lufthavnen"
+      ],
+      "category": "station",
+      "relation": "site",
+      "relation_detail": "station of the accident",
+      "confidence": 1.0,
+      "mentions": [
+        {
+          "surface": "Kastrup",
+          "char_start": 80,
+          "char_end": 87,
+          "heading": "GENERELT",
+          "page": 4,
+          "evidence": "## GENERELT Sagsnummer: 2021-247 Dato: D. 18-07-2021 Tidspunkt: Kl. 17:45 Sted: Kastrup Uheldstype: Alvorlig ulykke Uheldskategori: Kollision Kørselskategori: Rangering Infrastrukturforvalter Banedanmark Jer"
+        },
+        {
+          "surface": "Københavns Lufthavn Kastrup",
+          "char_start": 410,
+          "char_end": 437,
+          "heading": "Underretning",
+          "page": 4,
+          "evidence": "8-07-2021 kl. 18:52 fra Politiet om, at et rangerende togsæt var kollideret med et holdende togsæt på rangerområdet ved Københavns Lufthavn Kastrup station. Der var skader på materiel og infrastruktur. Togenes personale blev kørt til skadestuen for kontrol. ## 1 RES"
+        },
+        {
+          "surface": "Københavns Lufthavn Kastrup station",
+          "char_start": 410,
+          "char_end": 445,
+          "heading": "Underretning",
+          "page": 4,
+          "evidence": "8-07-2021 kl. 18:52 fra Politiet om, at et rangerende togsæt var kollideret med et holdende togsæt på rangerområdet ved Københavns Lufthavn Kastrup station. Der var skader på materiel og infrastruktur. Togenes personale blev kørt til skadestuen for kontrol. ## 1 RESUMÉ Et t"
+        },
+        {
+          "surface": "Kastrup",
+          "char_start": 430,
+          "char_end": 437,
+          "heading": "Underretning",
+          "page": 4,
+          "evidence": "fra Politiet om, at et rangerende togsæt var kollideret med et holdende togsæt på rangerområdet ved Københavns Lufthavn Kastrup station. Der var skader på materiel og infrastruktur. Togenes personale blev kørt til skadestuen for kontrol. ## 1 RES"
+        },
+        {
+          "surface": "Københavns Lufthavn Kastrup",
+          "char_start": 665,
+          "char_end": 692,
+          "heading": "1 RESUMÉ",
+          "page": 5,
+          "evidence": "l. ## 1 RESUMÉ Et togsæt Litra ET (tog B), var under rangering fra parkeringsområdet ved klargøringscenteret (KAC) til Københavns Lufthavn Kastrup station spor 2, da det kolliderede med materiel (tog A) bestående af tre togsæt, som holdt og ventede på køretilladelse"
+        },
+        {
+          "surface": "Københavns Lufthavn Kastrup station",
+          "char_start": 665,
+          "char_end": 700,
+          "heading": "1 RESUMÉ",
+          "page": 5,
+          "evidence": "l. ## 1 RESUMÉ Et togsæt Litra ET (tog B), var under rangering fra parkeringsområdet ved klargøringscenteret (KAC) til Københavns Lufthavn Kastrup station spor 2, da det kolliderede med materiel (tog A) bestående af tre togsæt, som holdt og ventede på køretilladelse. Kort f"
+        },
+        {
+          "surface": "Kastrup",
+          "char_start": 685,
+          "char_end": 692,
+          "heading": "1 RESUMÉ",
+          "page": 5,
+          "evidence": "ogsæt Litra ET (tog B), var under rangering fra parkeringsområdet ved klargøringscenteret (KAC) til Københavns Lufthavn Kastrup station spor 2, da det kolliderede med materiel (tog A) bestående af tre togsæt, som holdt og ventede på køretilladelse"
+        },
+        {
+          "surface": "Københavns Lufthavn Kastrup",
+          "char_start": 2091,
+          "char_end": 2118,
+          "heading": "2.1 Beskrivelse af uheldet",
+          "page": 6,
+          "evidence": "## 2.1 Beskrivelse af uheldet Søndag d. 18-07-2021 kolliderede et rangerende togsæt med et holdende togsæt på spor 42 i Københavns Lufthavn Kastrup station. Begge togsæt var undervejs fra parkeringsområdet ved Klargøringscenteret ved Kastrup KAC til perron i spor 2,"
+        },
+        {
+          "surface": "Københavns Lufthavn Kastrup station",
+          "char_start": 2091,
+          "char_end": 2126,
+          "heading": "2.1 Beskrivelse af uheldet",
+          "page": 6,
+          "evidence": "## 2.1 Beskrivelse af uheldet Søndag d. 18-07-2021 kolliderede et rangerende togsæt med et holdende togsæt på spor 42 i Københavns Lufthavn Kastrup station. Begge togsæt var undervejs fra parkeringsområdet ved Klargøringscenteret ved Kastrup KAC til perron i spor 2, for at p"
+        },
+        {
+          "surface": "Kastrup",
+          "char_start": 2111,
+          "char_end": 2118,
+          "heading": "2.1 Beskrivelse af uheldet",
+          "page": 6,
+          "evidence": "f uheldet Søndag d. 18-07-2021 kolliderede et rangerende togsæt med et holdende togsæt på spor 42 i Københavns Lufthavn Kastrup station. Begge togsæt var undervejs fra parkeringsområdet ved Klargøringscenteret ved Kastrup KAC til perron i spor 2,"
+        },
+        {
+          "surface": "Kastrup",
+          "char_start": 2205,
+          "char_end": 2212,
+          "heading": "2.1 Beskrivelse af uheldet",
+          "page": 6,
+          "evidence": "42 i Københavns Lufthavn Kastrup station. Begge togsæt var undervejs fra parkeringsområdet ved Klargøringscenteret ved Kastrup KAC til perron i spor 2, for at påbegynde togkørsel. Ved kollisionen afsporede det holdende togsæt med én bogie. ## 2."
+        },
+        {
+          "surface": "Københavns Lufthavn Kastrup",
+          "char_start": 2502,
+          "char_end": 2529,
+          "heading": "2.2 Omstændigheder",
+          "page": 6,
+          "evidence": "intercitytog IC 68169 (Tog A) bestående af tre togsæt (MF 5095, MF 5027 og ER 2003), var kørt fra spor 32 ved KAC imod Københavns Lufthavn Kastrup station spor 2. Perron udkørselssignal (PU) P422 viste 'forbikørsel forbudt', fordi perronsporet var besat af forsinket"
+        },
+        {
+          "surface": "Københavns Lufthavn Kastrup station",
+          "char_start": 2502,
+          "char_end": 2537,
+          "heading": "2.2 Omstændigheder",
+          "page": 6,
+          "evidence": "intercitytog IC 68169 (Tog A) bestående af tre togsæt (MF 5095, MF 5027 og ER 2003), var kørt fra spor 32 ved KAC imod Københavns Lufthavn Kastrup station spor 2. Perron udkørselssignal (PU) P422 viste 'forbikørsel forbudt', fordi perronsporet var besat af forsinket lyntog"
+        },
+        {
+          "surface": "Kastrup",
+          "char_start": 2522,
+          "char_end": 2529,
+          "heading": "2.2 Omstændigheder",
+          "page": 6,
+          "evidence": "69 (Tog A) bestående af tre togsæt (MF 5095, MF 5027 og ER 2003), var kørt fra spor 32 ved KAC imod Københavns Lufthavn Kastrup station spor 2. Perron udkørselssignal (PU) P422 viste 'forbikørsel forbudt', fordi perronsporet var besat af forsinket"
+        },
+        {
+          "surface": "Københavns Lufthavn Kastrup",
+          "char_start": 3463,
+          "char_end": 3490,
+          "heading": "2.2 Omstændigheder",
+          "page": 6,
+          "evidence": "tandsning. Tog B kolliderede med tog A ved en hastighed på ca. 29 km/t Figur 1. Udsnit af sporplan over østlige ende af Københavns Lufthavn Kastrup station med parkeringsområdet ved KAC. Tog A's rute markeret med grønt. Tog B's rute markeret med blåt. Kollisionspunkt"
+        },
+        {
+          "surface": "Københavns Lufthavn Kastrup station",
+          "char_start": 3463,
+          "char_end": 3498,
+          "heading": "2.2 Omstændigheder",
+          "page": 6,
+          "evidence": "tandsning. Tog B kolliderede med tog A ved en hastighed på ca. 29 km/t Figur 1. Udsnit af sporplan over østlige ende af Københavns Lufthavn Kastrup station med parkeringsområdet ved KAC. Tog A's rute markeret med grønt. Tog B's rute markeret med blåt. Kollisionspunktet marke"
+        },
+        {
+          "surface": "Kastrup",
+          "char_start": 3483,
+          "char_end": 3490,
+          "heading": "2.2 Omstændigheder",
+          "page": 6,
+          "evidence": "liderede med tog A ved en hastighed på ca. 29 km/t Figur 1. Udsnit af sporplan over østlige ende af Københavns Lufthavn Kastrup station med parkeringsområdet ved KAC. Tog A's rute markeret med grønt. Tog B's rute markeret med blåt. Kollisionspunkt"
+        },
+        {
+          "surface": "Københavns Lufthavn Kastrup",
+          "char_start": 9996,
+          "char_end": 10023,
+          "heading": "3.5.1 Beskrivelse af infrastrukturen og signalsystemet (signaler og sikringsanlæg mv.)",
+          "page": 10,
+          "evidence": "meter før kollisionspunktet. ## 3.5.1 Beskrivelse af infrastrukturen og signalsystemet (signaler og sikringsanlæg mv.) Københavns Lufthavn Kastrup station er beliggende på Banedanmarks strækning 11: København H / Hvidovre Fjern - Peberholm. Kollisionen skete i spor"
+        },
+        {
+          "surface": "Københavns Lufthavn Kastrup station",
+          "char_start": 9996,
+          "char_end": 10031,
+          "heading": "3.5.1 Beskrivelse af infrastrukturen og signalsystemet (signaler og sikringsanlæg mv.)",
+          "page": 10,
+          "evidence": "meter før kollisionspunktet. ## 3.5.1 Beskrivelse af infrastrukturen og signalsystemet (signaler og sikringsanlæg mv.) Københavns Lufthavn Kastrup station er beliggende på Banedanmarks strækning 11: København H / Hvidovre Fjern - Peberholm. Kollisionen skete i spor 42, som"
+        },
+        {
+          "surface": "Kastrup",
+          "char_start": 10016,
+          "char_end": 10023,
+          "heading": "3.5.1 Beskrivelse af infrastrukturen og signalsystemet (signaler og sikringsanlæg mv.)",
+          "page": 10,
+          "evidence": "punktet. ## 3.5.1 Beskrivelse af infrastrukturen og signalsystemet (signaler og sikringsanlæg mv.) Københavns Lufthavn Kastrup station er beliggende på Banedanmarks strækning 11: København H / Hvidovre Fjern - Peberholm. Kollisionen skete i spor"
+        },
+        {
+          "surface": "Kastrup",
+          "char_start": 10717,
+          "char_end": 10724,
+          "heading": "3.5.1 Beskrivelse af infrastrukturen og signalsystemet (signaler og sikringsanlæg mv.)",
+          "page": 10,
+          "evidence": "nstyres (betjenes fra en dataterminal med skærm og tastatur) fra Banedanmarks Fjernstyringscentral (FC) i København, FC Kastrup. Kørslerne til/fra KAC og perronsporene foregår normalt på rangertogveje via signalgivning på henholdsvis DV- og PU-sig"
+        },
+        {
+          "surface": "Københavns Lufthavn Kastrup",
+          "char_start": 12545,
+          "char_end": 12572,
+          "heading": "3.5.2 Radiosamtale",
+          "page": 11,
+          "evidence": "te op fra parkeringsområdet ved KAC til stbst, 6 minutter før det var planlagt, at tog B skulle afgå inde fra spor 2 på Københavns Lufthavn Kastrup station. Stbst: 'Kastrup, det er [navn]' Lkf: 'Ja, der et 24-3-85 her ude i 36, ude i Kac' Stbst: 'Ja goddag' Lkf: 'Sku"
+        },
+        {
+          "surface": "Københavns Lufthavn Kastrup station",
+          "char_start": 12545,
+          "char_end": 12580,
+          "heading": "3.5.2 Radiosamtale",
+          "page": 11,
+          "evidence": "te op fra parkeringsområdet ved KAC til stbst, 6 minutter før det var planlagt, at tog B skulle afgå inde fra spor 2 på Københavns Lufthavn Kastrup station. Stbst: 'Kastrup, det er [navn]' Lkf: 'Ja, der et 24-3-85 her ude i 36, ude i Kac' Stbst: 'Ja goddag' Lkf: 'Sku' vi ik'"
+        },
+        {
+          "surface": "Kastrup",
+          "char_start": 12565,
+          "char_end": 12572,
+          "heading": "3.5.2 Radiosamtale",
+          "page": 11,
+          "evidence": "området ved KAC til stbst, 6 minutter før det var planlagt, at tog B skulle afgå inde fra spor 2 på Københavns Lufthavn Kastrup station. Stbst: 'Kastrup, det er [navn]' Lkf: 'Ja, der et 24-3-85 her ude i 36, ude i Kac' Stbst: 'Ja goddag' Lkf: 'Sku"
+        },
+        {
+          "surface": "Kastrup",
+          "char_start": 12590,
+          "char_end": 12597,
+          "heading": "3.5.2 Radiosamtale",
+          "page": 11,
+          "evidence": ", 6 minutter før det var planlagt, at tog B skulle afgå inde fra spor 2 på Københavns Lufthavn Kastrup station. Stbst: 'Kastrup, det er [navn]' Lkf: 'Ja, der et 24-3-85 her ude i 36, ude i Kac' Stbst: 'Ja goddag' Lkf: 'Sku' vi ik' snart ha' et sig"
+        },
+        {
+          "surface": "Lufthavnen",
+          "char_start": 12790,
+          "char_end": 12800,
+          "heading": "3.5.2 Radiosamtale",
+          "page": 11,
+          "evidence": "'Ja goddag' Lkf: 'Sku' vi ik' snart ha' et signal hvis vi…' Stbst [afbryder]: 'Jo' Lkf: '… skal køre til tiden inde på Lufthavnen der' Stbst: 'Jae, til tiden bliver det desværre nok ikke, Lynet er…' Lkf [afbryder]: 'Nå' Stbst: '… ti minutter forsink"
+        }
+      ]
+    },
+    {
+      "name": "11",
+      "surfaces": [
+        "strækning 11: København H / Hvidovre Fjern - Peberholm",
+        "strækning 11"
+      ],
+      "category": "line",
+      "relation": "site",
+      "relation_detail": "line where accident occurred",
+      "confidence": 1.0,
+      "mentions": [
+        {
+          "surface": "strækning 11: København H / Hvidovre Fjern - Peberholm",
+          "char_start": 10062,
+          "char_end": 10116,
+          "heading": "3.5.1 Beskrivelse af infrastrukturen og signalsystemet (signaler og sikringsanlæg mv.)",
+          "page": 10,
+          "evidence": "ren og signalsystemet (signaler og sikringsanlæg mv.) Københavns Lufthavn Kastrup station er beliggende på Banedanmarks strækning 11: København H / Hvidovre Fjern - Peberholm. Kollisionen skete i spor 42, som er et sidespor, der anvendes til kørsel mellem DSB's KAC og passagerperronerne. Spor"
+        },
+        {
+          "surface": "strækning 11",
+          "char_start": 10062,
+          "char_end": 10074,
+          "heading": "3.5.1 Beskrivelse af infrastrukturen og signalsystemet (signaler og sikringsanlæg mv.)",
+          "page": 10,
+          "evidence": "ren og signalsystemet (signaler og sikringsanlæg mv.) Københavns Lufthavn Kastrup station er beliggende på Banedanmarks strækning 11: København H / Hvidovre Fjern - Peberholm. Kollisionen skete i spor 42, som er et sidespor, der anvendes til kørsel mel"
+        },
+        {
+          "surface": "11",
+          "char_start": 10072,
+          "char_end": 10074,
+          "heading": "3.5.1 Beskrivelse af infrastrukturen og signalsystemet (signaler og sikringsanlæg mv.)",
+          "page": 10,
+          "evidence": "nalsystemet (signaler og sikringsanlæg mv.) Københavns Lufthavn Kastrup station er beliggende på Banedanmarks strækning 11: København H / Hvidovre Fjern - Peberholm. Kollisionen skete i spor 42, som er et sidespor, der anvendes til kørsel mel"
+        }
+      ]
+    },
+    {
+      "name": "spor 42",
+      "surfaces": [
+        "spor 42"
+      ],
+      "category": "track",
+      "relation": "site",
+      "relation_detail": "collision track",
+      "confidence": 1.0,
+      "mentions": [
+        {
+          "surface": "spor 42",
+          "char_start": 2081,
+          "char_end": 2088,
+          "heading": "2.1 Beskrivelse af uheldet",
+          "page": 6,
+          "evidence": "arakter. ## 2.1 Beskrivelse af uheldet Søndag d. 18-07-2021 kolliderede et rangerende togsæt med et holdende togsæt på spor 42 i Københavns Lufthavn Kastrup station. Begge togsæt var undervejs fra parkeringsområdet ved Klargøringscenteret ved Kas"
+        },
+        {
+          "surface": "spor 42",
+          "char_start": 10138,
+          "char_end": 10145,
+          "heading": "3.5.1 Beskrivelse af infrastrukturen og signalsystemet (signaler og sikringsanlæg mv.)",
+          "page": 10,
+          "evidence": "strup station er beliggende på Banedanmarks strækning 11: København H / Hvidovre Fjern - Peberholm. Kollisionen skete i spor 42, som er et sidespor, der anvendes til kørsel mellem DSB's KAC og passagerperronerne. Spor 42 er omfattet af stationssik"
+        }
+      ]
+    },
+    {
+      "name": "P422",
+      "surfaces": [
+        "Perron udkørselssignal (PU) P422",
+        "P422",
+        "signal P422",
+        "signalet P422",
+        "signalet"
+      ],
+      "category": "signal",
+      "relation": "site",
+      "relation_detail": "signal train A stopped before",
+      "confidence": 1.0,
+      "mentions": [
+        {
+          "surface": "Perron udkørselssignal (PU) P422",
+          "char_start": 2546,
+          "char_end": 2578,
+          "heading": "2.2 Omstændigheder",
+          "page": 6,
+          "evidence": "tre togsæt (MF 5095, MF 5027 og ER 2003), var kørt fra spor 32 ved KAC imod Københavns Lufthavn Kastrup station spor 2. Perron udkørselssignal (PU) P422 viste 'forbikørsel forbudt', fordi perronsporet var besat af forsinket lyntog L 50067. Tog A standse derfor foran P422."
+        },
+        {
+          "surface": "P422",
+          "char_start": 2574,
+          "char_end": 2578,
+          "heading": "2.2 Omstændigheder",
+          "page": 6,
+          "evidence": "og ER 2003), var kørt fra spor 32 ved KAC imod Københavns Lufthavn Kastrup station spor 2. Perron udkørselssignal (PU) P422 viste 'forbikørsel forbudt', fordi perronsporet var besat af forsinket lyntog L 50067. Tog A standse derfor foran P422."
+        },
+        {
+          "surface": "P422",
+          "char_start": 2693,
+          "char_end": 2697,
+          "heading": "2.2 Omstændigheder",
+          "page": 6,
+          "evidence": "P422 viste 'forbikørsel forbudt', fordi perronsporet var besat af forsinket lyntog L 50067. Tog A standse derfor foran P422. Efterfølgende var materiellet til regionaltog ØK 24385 (Tog B) bestående af et togsæt (ET 4403), undervejs fra spor 36"
+        },
+        {
+          "surface": "P422",
+          "char_start": 3657,
+          "char_end": 3661,
+          "heading": "2.2 Omstændigheder",
+          "page": 6,
+          "evidence": "rute markeret med grønt. Tog B's rute markeret med blåt. Kollisionspunktet markeret med rød cirkel. Signalerne D424 og P422 er markeret med gult. ## 2.4 Ydre forhold Solen skinnede fra vestlig retning (264°) og stod 30° over horisonten. Spore"
+        },
+        {
+          "surface": "signalet",
+          "char_start": 5002,
+          "char_end": 5010,
+          "heading": "3.1 Interview af involverede",
+          "page": 8,
+          "evidence": "kom til at køre tidsmæssigt tæt efter hinanden. Efter tre til fire minutter fik tog B tilladelse til at rangere ved at, signalet i spor 36, hvor tog B holdt blev sat på 'Forbikørsel tilladt'. Lkf igangsatte tog B med 'Automatisk startsekvens' (Se a"
+        },
+        {
+          "surface": "signal P422",
+          "char_start": 5870,
+          "char_end": 5881,
+          "heading": "3.1 Interview af involverede",
+          "page": 8,
+          "evidence": "ignal D424 viste 'Forsigtig forbikørsel tilladt'. Næsten hver gang havde toget foran været væk inden han nåede frem til signal P422. Lkf mener, at det er sket et par gange, at sporet faktisk var besat, når han nåede frem mod P422. Og i disse tilfælde"
+        },
+        {
+          "surface": "P422",
+          "char_start": 5877,
+          "char_end": 5881,
+          "heading": "3.1 Interview af involverede",
+          "page": 8,
+          "evidence": "424 viste 'Forsigtig forbikørsel tilladt'. Næsten hver gang havde toget foran været væk inden han nåede frem til signal P422. Lkf mener, at det er sket et par gange, at sporet faktisk var besat, når han nåede frem mod P422. Og i disse tilfælde"
+        },
+        {
+          "surface": "P422",
+          "char_start": 5975,
+          "char_end": 5979,
+          "heading": "3.1 Interview af involverede",
+          "page": 8,
+          "evidence": "nåede frem til signal P422. Lkf mener, at det er sket et par gange, at sporet faktisk var besat, når han nåede frem mod P422. Og i disse tilfælde har der været tale om et kort tog, som ikke nåede så langt tilbage fra signalet, som det var tilfæ"
+        },
+        {
+          "surface": "signalet",
+          "char_start": 6072,
+          "char_end": 6080,
+          "heading": "3.1 Interview af involverede",
+          "page": 8,
+          "evidence": "når han nåede frem mod P422. Og i disse tilfælde har der været tale om et kort tog, som ikke nåede så langt tilbage fra signalet, som det var tilfælde ved kollisionen d. 18-07-2021. Da sporet begyndte at gå ned ad bakke, reducerede lkf referencehas"
+        },
+        {
+          "surface": "signalet",
+          "char_start": 7377,
+          "char_end": 7385,
+          "heading": "3.2 Sikkerhedsbestemmelser",
+          "page": 9,
+          "evidence": "gives og efterkommes som foreskrevet. Om signal 'Forsigtig forbikørsel tilladt' fremgår bl.a. - -rangertræk må passere signalet med forsigtighed, når rangeringen er aftalt jf. § 36 - -der er ikke garanti for at togvejen er fri - -før stationsbesty"
+        },
+        {
+          "surface": "signalet",
+          "char_start": 11222,
+          "char_end": 11230,
+          "heading": "3.5.1 Beskrivelse af infrastrukturen og signalsystemet (signaler og sikringsanlæg mv.)",
+          "page": 10,
+          "evidence": "ydsninger og signaler i togvejen fastlægges - -dækningssporskifter og dækningssignaler fastlægges i dækningsstilling - -signalet ved togvejens begyndelsespunkt og eventuelle medgående signaler skifter til 'Forbikørsel tilladt' hhv. 'Forsigtig forbi"
+        },
+        {
+          "surface": "signalet",
+          "char_start": 13386,
+          "char_end": 13394,
+          "heading": "3.6 Menneskelige faktorer",
+          "page": 11,
+          "evidence": "AC, men kun yderst sjældent havde oplevet, at sporstykket herefter var besat af et andet tog. Lkf kendte betydningen af signalet. Dermed vidste han, at sporet kunne være besat, og var klar over, at han skulle afpasse hastigheden efter forholdene. U"
+        },
+        {
+          "surface": "signal P422",
+          "char_start": 14837,
+          "char_end": 14848,
+          "heading": "4 ANALYSE",
+          "page": 13,
+          "evidence": "kelsen, hvorfor han kørte så stærkt som tilladt og muligt. I forbindelse med indstilling af rangerruten fra spor 36 til signal P422, blev signal 'Forsigtig forbikørsel tilladt' på D424 automatisk sat af anlægget, da sporstykket imellem D424 og P422 va"
+        },
+        {
+          "surface": "P422",
+          "char_start": 14844,
+          "char_end": 14848,
+          "heading": "4 ANALYSE",
+          "page": 13,
+          "evidence": "hvorfor han kørte så stærkt som tilladt og muligt. I forbindelse med indstilling af rangerruten fra spor 36 til signal P422, blev signal 'Forsigtig forbikørsel tilladt' på D424 automatisk sat af anlægget, da sporstykket imellem D424 og P422 va"
+        },
+        {
+          "surface": "P422",
+          "char_start": 14961,
+          "char_end": 14965,
+          "heading": "4 ANALYSE",
+          "page": 13,
+          "evidence": "al P422, blev signal 'Forsigtig forbikørsel tilladt' på D424 automatisk sat af anlægget, da sporstykket imellem D424 og P422 var besat af tog A. SR § 44 og SODB beskriver, at stbst inden indstilling af rangerrute til et besat spor skal sikre si"
+        },
+        {
+          "surface": "signalet",
+          "char_start": 15278,
+          "char_end": 15286,
+          "heading": "4 ANALYSE",
+          "page": 13,
+          "evidence": "eskriver dog, hvordan stbst skal sikre dette. Signal 'Forsigtig forbikørsel tilladt' betyder for lkf, at han må passere signalet med forsigtighed, idet sporstykket efter signalet kan være besat. Hastigheden skal altid afpasses efter forholdene, sål"
+        },
+        {
+          "surface": "signalet",
+          "char_start": 15328,
+          "char_end": 15336,
+          "heading": "4 ANALYSE",
+          "page": 13,
+          "evidence": "al 'Forsigtig forbikørsel tilladt' betyder for lkf, at han må passere signalet med forsigtighed, idet sporstykket efter signalet kan være besat. Hastigheden skal altid afpasses efter forholdene, således det er muligt at standse foran enhver hindrin"
+        },
+        {
+          "surface": "signalet",
+          "char_start": 15816,
+          "char_end": 15824,
+          "heading": "4 ANALYSE",
+          "page": 13,
+          "evidence": "tede, at signal D424 viste 'Forsigtig forbikørsel tilladt' og har efterfølgende også gengivet den korrekte betydning af signalet. Han var bevidst om, at han skulle tilpasse hastigheden efter forholdene. Ved passage af D424 var der et godt udsyn og"
+        },
+        {
+          "surface": "P422",
+          "char_start": 16201,
+          "char_end": 16205,
+          "heading": "4 ANALYSE",
+          "page": 13,
+          "evidence": "tilling 'Forsigtig forbikørsel tilladt', og havde i den forbindelse kun et par gange oplevet, at sporet helt fremme ved P422, var besat. Lkf havde aldrig oplevet-, og havde ingen forventning om, at sporet kunne være besat allerede før tunnelmun"
+        }
+      ]
+    },
+    {
+      "name": "Klargøringscenteret ved Kastrup",
+      "surfaces": [
+        "klargøringscenteret",
+        "KAC",
+        "Klargøringscenteret ved Kastrup KAC",
+        "Kac"
+      ],
+      "category": "train technical services",
+      "relation": "route_point",
+      "relation_detail": "departure area of both trains",
+      "confidence": 1.0,
+      "mentions": [
+        {
+          "surface": "klargøringscenteret",
+          "char_start": 635,
+          "char_end": 654,
+          "heading": "1 RESUMÉ",
+          "page": 5,
+          "evidence": "kørt til skadestuen for kontrol. ## 1 RESUMÉ Et togsæt Litra ET (tog B), var under rangering fra parkeringsområdet ved klargøringscenteret (KAC) til Københavns Lufthavn Kastrup station spor 2, da det kolliderede med materiel (tog A) bestående af tre togsæt,"
+        },
+        {
+          "surface": "KAC",
+          "char_start": 656,
+          "char_end": 659,
+          "heading": "1 RESUMÉ",
+          "page": 5,
+          "evidence": "or kontrol. ## 1 RESUMÉ Et togsæt Litra ET (tog B), var under rangering fra parkeringsområdet ved klargøringscenteret (KAC) til Københavns Lufthavn Kastrup station spor 2, da det kolliderede med materiel (tog A) bestående af tre togsæt, som h"
+        },
+        {
+          "surface": "Klargøringscenteret ved Kastrup",
+          "char_start": 2181,
+          "char_end": 2212,
+          "heading": "2.1 Beskrivelse af uheldet",
+          "page": 6,
+          "evidence": "holdende togsæt på spor 42 i Københavns Lufthavn Kastrup station. Begge togsæt var undervejs fra parkeringsområdet ved Klargøringscenteret ved Kastrup KAC til perron i spor 2, for at påbegynde togkørsel. Ved kollisionen afsporede det holdende togsæt med én bogie. ## 2."
+        },
+        {
+          "surface": "Klargøringscenteret ved Kastrup KAC",
+          "char_start": 2181,
+          "char_end": 2216,
+          "heading": "2.1 Beskrivelse af uheldet",
+          "page": 6,
+          "evidence": "holdende togsæt på spor 42 i Københavns Lufthavn Kastrup station. Begge togsæt var undervejs fra parkeringsområdet ved Klargøringscenteret ved Kastrup KAC til perron i spor 2, for at påbegynde togkørsel. Ved kollisionen afsporede det holdende togsæt med én bogie. ## 2.2 Om"
+        },
+        {
+          "surface": "KAC",
+          "char_start": 2213,
+          "char_end": 2216,
+          "heading": "2.1 Beskrivelse af uheldet",
+          "page": 6,
+          "evidence": "benhavns Lufthavn Kastrup station. Begge togsæt var undervejs fra parkeringsområdet ved Klargøringscenteret ved Kastrup KAC til perron i spor 2, for at påbegynde togkørsel. Ved kollisionen afsporede det holdende togsæt med én bogie. ## 2.2 Om"
+        },
+        {
+          "surface": "KAC",
+          "char_start": 2493,
+          "char_end": 2496,
+          "heading": "2.2 Omstændigheder",
+          "page": 6,
+          "evidence": "ruges til intercitytog IC 68169 (Tog A) bestående af tre togsæt (MF 5095, MF 5027 og ER 2003), var kørt fra spor 32 ved KAC imod Københavns Lufthavn Kastrup station spor 2. Perron udkørselssignal (PU) P422 viste 'forbikørsel forbudt', fordi pe"
+        },
+        {
+          "surface": "KAC",
+          "char_start": 2822,
+          "char_end": 2825,
+          "heading": "2.2 Omstændigheder",
+          "page": 6,
+          "evidence": "erfølgende var materiellet til regionaltog ØK 24385 (Tog B) bestående af et togsæt (ET 4403), undervejs fra spor 36 ved KAC. Tog B skulle også til perron i spor 2, men skulle efter køreplanen først ekspederes efter tog A. Forsinkelsen af lynto"
+        },
+        {
+          "surface": "KAC",
+          "char_start": 3525,
+          "char_end": 3528,
+          "heading": "2.2 Omstændigheder",
+          "page": 6,
+          "evidence": "29 km/t Figur 1. Udsnit af sporplan over østlige ende af Københavns Lufthavn Kastrup station med parkeringsområdet ved KAC. Tog A's rute markeret med grønt. Tog B's rute markeret med blåt. Kollisionspunktet markeret med rød cirkel. Signalerne"
+        },
+        {
+          "surface": "KAC",
+          "char_start": 4282,
+          "char_end": 4285,
+          "heading": "3.1 Interview af involverede",
+          "page": 8,
+          "evidence": "tog A (ER 2103) efter kollisionen. Foto: DSB. ## 3.1 Interview af involverede Lkf på tog B fortæller, at han holdt ved KAC spor 36. Da det blev tid til, at rangeringen til perron skulle begynde, kaldte han stationsbestyreren (stbst). Her fik"
+        },
+        {
+          "surface": "KAC",
+          "char_start": 8343,
+          "char_end": 8346,
+          "heading": "Havarilog tog B",
+          "page": 9,
+          "evidence": "arilog tog B Ved gennemgang af havarilog for tog B (ET 4403) ses det, at togsættet igangsatte fra parkeringsområdet ved KAC med funktionen 'automatisk startsekvens'. Denne funktion indstillede togsættets hastighedsautomatik (referencehastighed"
+        },
+        {
+          "surface": "KAC",
+          "char_start": 10204,
+          "char_end": 10207,
+          "heading": "3.5.1 Beskrivelse af infrastrukturen og signalsystemet (signaler og sikringsanlæg mv.)",
+          "page": 10,
+          "evidence": "n H / Hvidovre Fjern - Peberholm. Kollisionen skete i spor 42, som er et sidespor, der anvendes til kørsel mellem DSB's KAC og passagerperronerne. Spor 42 er omfattet af stationssikringsanlægget, hvor stbst ved betjening af sikringsanlægget ha"
+        },
+        {
+          "surface": "KAC",
+          "char_start": 10744,
+          "char_end": 10747,
+          "heading": "3.5.1 Beskrivelse af infrastrukturen og signalsystemet (signaler og sikringsanlæg mv.)",
+          "page": 10,
+          "evidence": "taterminal med skærm og tastatur) fra Banedanmarks Fjernstyringscentral (FC) i København, FC Kastrup. Kørslerne til/fra KAC og perronsporene foregår normalt på rangertogveje via signalgivning på henholdsvis DV- og PU-signaler. Når stbst indtas"
+        },
+        {
+          "surface": "KAC",
+          "char_start": 12457,
+          "char_end": 12460,
+          "heading": "3.5.2 Radiosamtale",
+          "page": 11,
+          "evidence": "g, at rangerbevægelsen kan foregå uden risiko.' ## 3.5.2 Radiosamtale Lkf på tog B kaldte op fra parkeringsområdet ved KAC til stbst, 6 minutter før det var planlagt, at tog B skulle afgå inde fra spor 2 på Københavns Lufthavn Kastrup station"
+        },
+        {
+          "surface": "Kac",
+          "char_start": 12659,
+          "char_end": 12662,
+          "heading": "3.5.2 Radiosamtale",
+          "page": 11,
+          "evidence": "2 på Københavns Lufthavn Kastrup station. Stbst: 'Kastrup, det er [navn]' Lkf: 'Ja, der et 24-3-85 her ude i 36, ude i Kac' Stbst: 'Ja goddag' Lkf: 'Sku' vi ik' snart ha' et signal hvis vi…' Stbst [afbryder]: 'Jo' Lkf: '… skal køre til tiden"
+        },
+        {
+          "surface": "KAC",
+          "char_start": 13265,
+          "char_end": 13268,
+          "heading": "3.6 Menneskelige faktorer",
+          "page": 11,
+          "evidence": "rer Lkf har oplyst, at han ofte oplevede signal 'Forsigtig forbikørsel tilladt' ved rangering fra parkeringsområdet ved KAC, men kun yderst sjældent havde oplevet, at sporstykket herefter var besat af et andet tog. Lkf kendte betydningen af si"
+        },
+        {
+          "surface": "KAC",
+          "char_start": 13599,
+          "char_end": 13602,
+          "heading": "3.6 Menneskelige faktorer",
+          "page": 11,
+          "evidence": "sse hastigheden efter forholdene. Ud fra lkf's forklaring vedrørende erfaringer med rangering fra parkeringsområdet ved KAC til spor 2 er det muligt, at lkf ikke var forberedt på, at sporet kunne være besat før tunnelmundingen. Tog B var ca. 6"
+        },
+        {
+          "surface": "KAC",
+          "char_start": 16419,
+          "char_end": 16422,
+          "heading": "4 ANALYSE",
+          "page": 13,
+          "evidence": "sat allerede før tunnelmundingen. Ud fra lkf's forklaring vedrørende erfaringer med rangering fra parkeringsområdet ved KAC til spor 2 er det muligt, at lkf ikke var forberedt på, at sporet kunne være besat før tunnelmundingen. Lkf's opmærksom"
+        }
+      ]
+    },
+    {
+      "name": "spor 32",
+      "surfaces": [
+        "spor 32"
+      ],
+      "category": "track",
+      "relation": "route_point",
+      "relation_detail": "departure track of train A",
+      "confidence": 1.0,
+      "mentions": [
+        {
+          "surface": "spor 32",
+          "char_start": 2481,
+          "char_end": 2488,
+          "heading": "2.2 Omstændigheder",
+          "page": 6,
+          "evidence": "som skulle bruges til intercitytog IC 68169 (Tog A) bestående af tre togsæt (MF 5095, MF 5027 og ER 2003), var kørt fra spor 32 ved KAC imod Københavns Lufthavn Kastrup station spor 2. Perron udkørselssignal (PU) P422 viste 'forbikørsel forbudt',"
+        }
+      ]
+    },
+    {
+      "name": "spor 36",
+      "surfaces": [
+        "spor 36",
+        "36"
+      ],
+      "category": "track",
+      "relation": "route_point",
+      "relation_detail": "departure track of train B",
+      "confidence": 1.0,
+      "mentions": [
+        {
+          "surface": "spor 36",
+          "char_start": 2810,
+          "char_end": 2817,
+          "heading": "2.2 Omstændigheder",
+          "page": 6,
+          "evidence": "an P422. Efterfølgende var materiellet til regionaltog ØK 24385 (Tog B) bestående af et togsæt (ET 4403), undervejs fra spor 36 ved KAC. Tog B skulle også til perron i spor 2, men skulle efter køreplanen først ekspederes efter tog A. Forsinkelsen"
+        },
+        {
+          "surface": "36",
+          "char_start": 2815,
+          "char_end": 2817,
+          "heading": "2.2 Omstændigheder",
+          "page": 6,
+          "evidence": "22. Efterfølgende var materiellet til regionaltog ØK 24385 (Tog B) bestående af et togsæt (ET 4403), undervejs fra spor 36 ved KAC. Tog B skulle også til perron i spor 2, men skulle efter køreplanen først ekspederes efter tog A. Forsinkelsen"
+        },
+        {
+          "surface": "spor 36",
+          "char_start": 4286,
+          "char_end": 4293,
+          "heading": "3.1 Interview af involverede",
+          "page": 8,
+          "evidence": "A (ER 2103) efter kollisionen. Foto: DSB. ## 3.1 Interview af involverede Lkf på tog B fortæller, at han holdt ved KAC spor 36. Da det blev tid til, at rangeringen til perron skulle begynde, kaldte han stationsbestyreren (stbst). Her fik han at v"
+        },
+        {
+          "surface": "36",
+          "char_start": 4291,
+          "char_end": 4293,
+          "heading": "3.1 Interview af involverede",
+          "page": 8,
+          "evidence": "2103) efter kollisionen. Foto: DSB. ## 3.1 Interview af involverede Lkf på tog B fortæller, at han holdt ved KAC spor 36. Da det blev tid til, at rangeringen til perron skulle begynde, kaldte han stationsbestyreren (stbst). Her fik han at v"
+        },
+        {
+          "surface": "spor 36",
+          "char_start": 5013,
+          "char_end": 5020,
+          "heading": "3.1 Interview af involverede",
+          "page": 8,
+          "evidence": "køre tidsmæssigt tæt efter hinanden. Efter tre til fire minutter fik tog B tilladelse til at rangere ved at, signalet i spor 36, hvor tog B holdt blev sat på 'Forbikørsel tilladt'. Lkf igangsatte tog B med 'Automatisk startsekvens' (Se afsnit 3.3)"
+        },
+        {
+          "surface": "36",
+          "char_start": 5018,
+          "char_end": 5020,
+          "heading": "3.1 Interview af involverede",
+          "page": 8,
+          "evidence": "tidsmæssigt tæt efter hinanden. Efter tre til fire minutter fik tog B tilladelse til at rangere ved at, signalet i spor 36, hvor tog B holdt blev sat på 'Forbikørsel tilladt'. Lkf igangsatte tog B med 'Automatisk startsekvens' (Se afsnit 3.3)"
+        },
+        {
+          "surface": "36",
+          "char_start": 7027,
+          "char_end": 7029,
+          "heading": "3.2 Sikkerhedsbestemmelser",
+          "page": 8,
+          "evidence": "estemmelser Kollisionen skete på et område, hvor Banedanmarks Sikkerhedsreglement af 1975 (SR) er gældende. Af §§ 2, 8, 36 og 44 fremgår bl.a. regler og forholdsregler for signaler og rangering. Om signalernes formål fremgår bl.a. - -Signaler"
+        },
+        {
+          "surface": "36",
+          "char_start": 7436,
+          "char_end": 7438,
+          "heading": "3.2 Sikkerhedsbestemmelser",
+          "page": 9,
+          "evidence": "forbikørsel tilladt' fremgår bl.a. - -rangertræk må passere signalet med forsigtighed, når rangeringen er aftalt jf. § 36 - -der er ikke garanti for at togvejen er fri - -før stationsbestyreren foretager signalgivning 'Forsigtig forbikørsel"
+        },
+        {
+          "surface": "36",
+          "char_start": 8622,
+          "char_end": 8624,
+          "heading": "Havarilog tog B",
+          "page": 9,
+          "evidence": "st mulige acceleration fra 0 til den indstillede hastighed. Havariloggen registrerede, at togsættet accelererede op til 36,9 km/t. Hastigheden blev fortsat styret af hastighedsautomatikken med referencehastighed, som ca. 470 meter før kollisi"
+        },
+        {
+          "surface": "36",
+          "char_start": 12649,
+          "char_end": 12651,
+          "heading": "3.5.2 Radiosamtale",
+          "page": 11,
+          "evidence": "e fra spor 2 på Københavns Lufthavn Kastrup station. Stbst: 'Kastrup, det er [navn]' Lkf: 'Ja, der et 24-3-85 her ude i 36, ude i Kac' Stbst: 'Ja goddag' Lkf: 'Sku' vi ik' snart ha' et signal hvis vi…' Stbst [afbryder]: 'Jo' Lkf: '… skal køre"
+        },
+        {
+          "surface": "spor 36",
+          "char_start": 14825,
+          "char_end": 14832,
+          "heading": "4 ANALYSE",
+          "page": 13,
+          "evidence": "hente forsinkelsen, hvorfor han kørte så stærkt som tilladt og muligt. I forbindelse med indstilling af rangerruten fra spor 36 til signal P422, blev signal 'Forsigtig forbikørsel tilladt' på D424 automatisk sat af anlægget, da sporstykket imellem"
+        },
+        {
+          "surface": "36",
+          "char_start": 14830,
+          "char_end": 14832,
+          "heading": "4 ANALYSE",
+          "page": 13,
+          "evidence": "forsinkelsen, hvorfor han kørte så stærkt som tilladt og muligt. I forbindelse med indstilling af rangerruten fra spor 36 til signal P422, blev signal 'Forsigtig forbikørsel tilladt' på D424 automatisk sat af anlægget, da sporstykket imellem"
+        }
+      ]
+    },
+    {
+      "name": "spor 2",
+      "surfaces": [
+        "spor 2"
+      ],
+      "category": "track",
+      "relation": "route_point",
+      "relation_detail": "destination track of both trains",
+      "confidence": 1.0,
+      "mentions": [
+        {
+          "surface": "spor 2",
+          "char_start": 701,
+          "char_end": 707,
+          "heading": "1 RESUMÉ",
+          "page": 5,
+          "evidence": "tog B), var under rangering fra parkeringsområdet ved klargøringscenteret (KAC) til Københavns Lufthavn Kastrup station spor 2, da det kolliderede med materiel (tog A) bestående af tre togsæt, som holdt og ventede på køretilladelse. Kort før koll"
+        },
+        {
+          "surface": "spor 2",
+          "char_start": 2230,
+          "char_end": 2236,
+          "heading": "2.1 Beskrivelse af uheldet",
+          "page": 6,
+          "evidence": "Kastrup station. Begge togsæt var undervejs fra parkeringsområdet ved Klargøringscenteret ved Kastrup KAC til perron i spor 2, for at påbegynde togkørsel. Ved kollisionen afsporede det holdende togsæt med én bogie. ## 2.2 Omstændigheder Materie"
+        },
+        {
+          "surface": "spor 2",
+          "char_start": 2538,
+          "char_end": 2544,
+          "heading": "2.2 Omstændigheder",
+          "page": 6,
+          "evidence": "ende af tre togsæt (MF 5095, MF 5027 og ER 2003), var kørt fra spor 32 ved KAC imod Københavns Lufthavn Kastrup station spor 2. Perron udkørselssignal (PU) P422 viste 'forbikørsel forbudt', fordi perronsporet var besat af forsinket lyntog L 50067"
+        },
+        {
+          "surface": "spor 2",
+          "char_start": 2858,
+          "char_end": 2864,
+          "heading": "2.2 Omstændigheder",
+          "page": 6,
+          "evidence": "naltog ØK 24385 (Tog B) bestående af et togsæt (ET 4403), undervejs fra spor 36 ved KAC. Tog B skulle også til perron i spor 2, men skulle efter køreplanen først ekspederes efter tog A. Forsinkelsen af lyntog 50067, og derefter tog A betød, at to"
+        },
+        {
+          "surface": "spor 2",
+          "char_start": 3036,
+          "char_end": 3042,
+          "heading": "2.2 Omstændigheder",
+          "page": 6,
+          "evidence": "tog A. Forsinkelsen af lyntog 50067, og derefter tog A betød, at tog B var forsinket ca. 6 minutter da rangeringen mod spor 2 begyndte. Dværgsignal D424 viste signal 'Forsigtig forbikørsel tilladt' fordi sporstykket herefter var besat af tog A."
+        },
+        {
+          "surface": "spor 2",
+          "char_start": 12535,
+          "char_end": 12541,
+          "heading": "3.5.2 Radiosamtale",
+          "page": 11,
+          "evidence": "tog B kaldte op fra parkeringsområdet ved KAC til stbst, 6 minutter før det var planlagt, at tog B skulle afgå inde fra spor 2 på Københavns Lufthavn Kastrup station. Stbst: 'Kastrup, det er [navn]' Lkf: 'Ja, der et 24-3-85 her ude i 36, ude i Ka"
+        },
+        {
+          "surface": "spor 2",
+          "char_start": 13607,
+          "char_end": 13613,
+          "heading": "3.6 Menneskelige faktorer",
+          "page": 11,
+          "evidence": "igheden efter forholdene. Ud fra lkf's forklaring vedrørende erfaringer med rangering fra parkeringsområdet ved KAC til spor 2 er det muligt, at lkf ikke var forberedt på, at sporet kunne være besat før tunnelmundingen. Tog B var ca. 6 minutter f"
+        },
+        {
+          "surface": "spor 2",
+          "char_start": 16427,
+          "char_end": 16433,
+          "heading": "4 ANALYSE",
+          "page": 13,
+          "evidence": "rede før tunnelmundingen. Ud fra lkf's forklaring vedrørende erfaringer med rangering fra parkeringsområdet ved KAC til spor 2 er det muligt, at lkf ikke var forberedt på, at sporet kunne være besat før tunnelmundingen. Lkf's opmærksomhed blev af"
+        }
+      ]
+    },
+    {
+      "name": "D424",
+      "surfaces": [
+        "Dværgsignal D424",
+        "D424",
+        "Signalerne D424",
+        "Signal D424",
+        "signal D424"
+      ],
+      "category": "signal",
+      "relation": "route_point",
+      "relation_detail": "signal passed before collision",
+      "confidence": 1.0,
+      "mentions": [
+        {
+          "surface": "Dværgsignal D424",
+          "char_start": 3053,
+          "char_end": 3069,
+          "heading": "2.2 Omstændigheder",
+          "page": 6,
+          "evidence": "sen af lyntog 50067, og derefter tog A betød, at tog B var forsinket ca. 6 minutter da rangeringen mod spor 2 begyndte. Dværgsignal D424 viste signal 'Forsigtig forbikørsel tilladt' fordi sporstykket herefter var besat af tog A. Efter passage af D424 blev"
+        },
+        {
+          "surface": "D424",
+          "char_start": 3065,
+          "char_end": 3069,
+          "heading": "2.2 Omstændigheder",
+          "page": 6,
+          "evidence": "g 50067, og derefter tog A betød, at tog B var forsinket ca. 6 minutter da rangeringen mod spor 2 begyndte. Dværgsignal D424 viste signal 'Forsigtig forbikørsel tilladt' fordi sporstykket herefter var besat af tog A. Efter passage af D424 blev"
+        },
+        {
+          "surface": "D424",
+          "char_start": 3179,
+          "char_end": 3183,
+          "heading": "2.2 Omstændigheder",
+          "page": 6,
+          "evidence": "ignal D424 viste signal 'Forsigtig forbikørsel tilladt' fordi sporstykket herefter var besat af tog A. Efter passage af D424 blev lkf's opmærksomhed kortvarigt afledt, og han bemærkede derfor for sent bagenden af det holdende tog A til, at tog"
+        },
+        {
+          "surface": "Signalerne D424",
+          "char_start": 3638,
+          "char_end": 3653,
+          "heading": "2.2 Omstændigheder",
+          "page": 6,
+          "evidence": "et ved KAC. Tog A's rute markeret med grønt. Tog B's rute markeret med blåt. Kollisionspunktet markeret med rød cirkel. Signalerne D424 og P422 er markeret med gult. ## 2.4 Ydre forhold Solen skinnede fra vestlig retning (264°) og stod 30° over horisonte"
+        },
+        {
+          "surface": "D424",
+          "char_start": 3649,
+          "char_end": 3653,
+          "heading": "2.2 Omstændigheder",
+          "page": 6,
+          "evidence": "Tog A's rute markeret med grønt. Tog B's rute markeret med blåt. Kollisionspunktet markeret med rød cirkel. Signalerne D424 og P422 er markeret med gult. ## 2.4 Ydre forhold Solen skinnede fra vestlig retning (264°) og stod 30° over horisonte"
+        },
+        {
+          "surface": "Signal D424",
+          "char_start": 4089,
+          "char_end": 4100,
+          "heading": "2.4 Ydre forhold",
+          "page": 7,
+          "evidence": "nen kørte tog B direkte mod solen (264°). Figur 2. Kortudsnit fra Google Maps med tog B's rangerrute markeret med blåt, Signal D424 med gult, og kollisionspunktet med rødt. Foto 2. Bagenden af tog A (ER 2103) efter kollisionen. Foto: DSB. ## 3.1 Inte"
+        },
+        {
+          "surface": "D424",
+          "char_start": 4096,
+          "char_end": 4100,
+          "heading": "2.4 Ydre forhold",
+          "page": 7,
+          "evidence": "te tog B direkte mod solen (264°). Figur 2. Kortudsnit fra Google Maps med tog B's rangerrute markeret med blåt, Signal D424 med gult, og kollisionspunktet med rødt. Foto 2. Bagenden af tog A (ER 2103) efter kollisionen. Foto: DSB. ## 3.1 Inte"
+        },
+        {
+          "surface": "signal D424",
+          "char_start": 5502,
+          "char_end": 5513,
+          "heading": "3.1 Interview af involverede",
+          "page": 8,
+          "evidence": "indhente forsinkelsen. Lkf havde justerede rullegardinet, så han ikke ville blive generet af solen. Da tog B passerede signal D424 i 'forsigtig forbikørsel tilladt' var den tilladte hastighed 40 km/t. Der var fint udsyn, og således intet, som fik lkf"
+        },
+        {
+          "surface": "D424",
+          "char_start": 5509,
+          "char_end": 5513,
+          "heading": "3.1 Interview af involverede",
+          "page": 8,
+          "evidence": "te forsinkelsen. Lkf havde justerede rullegardinet, så han ikke ville blive generet af solen. Da tog B passerede signal D424 i 'forsigtig forbikørsel tilladt' var den tilladte hastighed 40 km/t. Der var fint udsyn, og således intet, som fik lkf"
+        },
+        {
+          "surface": "signal D424",
+          "char_start": 5749,
+          "char_end": 5760,
+          "heading": "3.1 Interview af involverede",
+          "page": 8,
+          "evidence": "lkf til at overveje at nedsætte hastigheden på dette tidspunkt. Lkf, der havde 12 års erfaring, havde ofte oplevet, at signal D424 viste 'Forsigtig forbikørsel tilladt'. Næsten hver gang havde toget foran været væk inden han nåede frem til signal P42"
+        },
+        {
+          "surface": "D424",
+          "char_start": 5756,
+          "char_end": 5760,
+          "heading": "3.1 Interview af involverede",
+          "page": 8,
+          "evidence": "l at overveje at nedsætte hastigheden på dette tidspunkt. Lkf, der havde 12 års erfaring, havde ofte oplevet, at signal D424 viste 'Forsigtig forbikørsel tilladt'. Næsten hver gang havde toget foran været væk inden han nåede frem til signal P42"
+        },
+        {
+          "surface": "D424",
+          "char_start": 14897,
+          "char_end": 14901,
+          "heading": "4 ANALYSE",
+          "page": 13,
+          "evidence": "forbindelse med indstilling af rangerruten fra spor 36 til signal P422, blev signal 'Forsigtig forbikørsel tilladt' på D424 automatisk sat af anlægget, da sporstykket imellem D424 og P422 var besat af tog A. SR § 44 og SODB beskriver, at stbst"
+        },
+        {
+          "surface": "D424",
+          "char_start": 14953,
+          "char_end": 14957,
+          "heading": "4 ANALYSE",
+          "page": 13,
+          "evidence": "til signal P422, blev signal 'Forsigtig forbikørsel tilladt' på D424 automatisk sat af anlægget, da sporstykket imellem D424 og P422 var besat af tog A. SR § 44 og SODB beskriver, at stbst inden indstilling af rangerrute til et besat spor skal"
+        },
+        {
+          "surface": "signal D424",
+          "char_start": 15705,
+          "char_end": 15716,
+          "heading": "4 ANALYSE",
+          "page": 13,
+          "evidence": "med sikkerhed kan standses inden for den afstand, som er synlig for lkf. Lkf på tog B har fortalt, at han opfattede, at signal D424 viste 'Forsigtig forbikørsel tilladt' og har efterfølgende også gengivet den korrekte betydning af signalet. Han var be"
+        },
+        {
+          "surface": "D424",
+          "char_start": 15712,
+          "char_end": 15716,
+          "heading": "4 ANALYSE",
+          "page": 13,
+          "evidence": "kerhed kan standses inden for den afstand, som er synlig for lkf. Lkf på tog B har fortalt, at han opfattede, at signal D424 viste 'Forsigtig forbikørsel tilladt' og har efterfølgende også gengivet den korrekte betydning af signalet. Han var be"
+        },
+        {
+          "surface": "D424",
+          "char_start": 15914,
+          "char_end": 15918,
+          "heading": "4 ANALYSE",
+          "page": 13,
+          "evidence": "korrekte betydning af signalet. Han var bevidst om, at han skulle tilpasse hastigheden efter forholdene. Ved passage af D424 var der et godt udsyn og efter lkf's opfattelse intet til hinder for at køre med maksimalt tilladt hastighed; 40 km/t."
+        },
+        {
+          "surface": "signal D424",
+          "char_start": 16066,
+          "char_end": 16077,
+          "heading": "4 ANALYSE",
+          "page": 13,
+          "evidence": "ter lkf's opfattelse intet til hinder for at køre med maksimalt tilladt hastighed; 40 km/t. Lkf havde ofte før passeret signal D424 i stilling 'Forsigtig forbikørsel tilladt', og havde i den forbindelse kun et par gange oplevet, at sporet helt fremme"
+        },
+        {
+          "surface": "D424",
+          "char_start": 16073,
+          "char_end": 16077,
+          "heading": "4 ANALYSE",
+          "page": 13,
+          "evidence": "'s opfattelse intet til hinder for at køre med maksimalt tilladt hastighed; 40 km/t. Lkf havde ofte før passeret signal D424 i stilling 'Forsigtig forbikørsel tilladt', og havde i den forbindelse kun et par gange oplevet, at sporet helt fremme"
+        }
+      ]
+    }
+  ]
+}

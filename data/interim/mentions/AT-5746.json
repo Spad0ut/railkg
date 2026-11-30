@@ -1,0 +1,836 @@
+{
+  "doc_id": "AT-5746",
+  "model_version": "gemini-3.7-flash",
+  "entities": [
+    {
+      "name": "Mariazellerbahn",
+      "surfaces": [
+        "Mariazellerbahn",
+        "Strecke St. Pölten - Mariazell",
+        "Strecke St.Pölten Mariazell",
+        "Strecke der Mariazellerbahn"
+      ],
+      "category": "line",
+      "relation": "site",
+      "relation_detail": "accident line",
+      "confidence": 1.0,
+      "mentions": [
+        {
+          "surface": "Mariazellerbahn",
+          "char_start": 48,
+          "char_end": 63,
+          "heading": "Hergang",
+          "page": 8,
+          "evidence": "## Hergang Am 26. Juni 2018, entgleiste auf der Mariazellerbahn Z 6856 im km 9,200 zwischen Völlerndorf und Ober-Grafendorf in einem Linksbogen kurz nach der Pielachbrücke. Der Zug wu"
+        },
+        {
+          "surface": "Mariazellerbahn",
+          "char_start": 4293,
+          "char_end": 4308,
+          "heading": "4.1 Notfallverfahren Eisenbahn",
+          "page": 22,
+          "evidence": "2018, Beschreibung = 26. Juni 2018. 07:09, Beschreibung = Tfzf / FahrgastbetreuerIn Meldung an die BFZ - Zugunfall der Mariazellerbahn bei Völlerndorf 🡪 Auslösung des Notfallverfahrens Eisenbahn. 07:11, Beschreibung = BFZ - Rettungsnotruf 144 Meldung - Z"
+        },
+        {
+          "surface": "Mariazellerbahn",
+          "char_start": 4604,
+          "char_end": 4619,
+          "heading": "4.1 Notfallverfahren Eisenbahn",
+          "page": 22,
+          "evidence": "13, Beschreibung = Abschalten der Oberleitung. 07:15, Beschreibung = BFZ an BL Mitteilung - Erstinformation 'Kollision' Mariazellerbahn bei Völlerndorf. 07:18, Beschreibung = Fdl veranlasst 'keine Fahrten'. -, Beschreibung = BFZ leitet interne Benachricht"
+        },
+        {
+          "surface": "Mariazellerbahn",
+          "char_start": 12250,
+          "char_end": 12265,
+          "heading": "6.8.2 Befragung FahrgastbetreuerIn",
+          "page": 36,
+          "evidence": "euerIn Die Befragung des / der FahrgastbetreuerIn wurde durch den BL der NÖVOG am 29. Juni 2018 in der Dienststelle der Mariazellerbahn durchgeführt. Der / Die FahrgastbetreuerIn befand sich zum Zeitpunkt der Zugtrennung im ET 6 und führte die Fahrgastkon"
+        },
+        {
+          "surface": "Strecke St. Pölten - Mariazell",
+          "char_start": 13428,
+          "char_end": 13458,
+          "heading": "6.9 Dokumente und Nachweise",
+          "page": 37,
+          "evidence": "H5/2014) vor, ausgestellt vom BMVIT am 21. Mai 2014. In diesem Bescheid wird der NÖVOG die Genehmigung erteilt 'auf der Strecke St. Pölten - Mariazell die Höchstgeschwindigkeit mit einer Vmax bis zu 80 km/h und der Betrieb mit Fahrzeugen mit einer Achslastgruppe von max"
+        },
+        {
+          "surface": "Strecke St.Pölten Mariazell",
+          "char_start": 14089,
+          "char_end": 14116,
+          "heading": "6.9 Dokumente und Nachweise",
+          "page": 37,
+          "evidence": "Bauphase 3 die eisenbahnrechtliche Betriebsbewilligung für das rechnergestützte Zugleitsystem RTMS v04.00 auf der NÖVOG Strecke St.Pölten Mariazell, km 0 bis km 84,230. - Der SUB liegt ein Bescheid (GZ: Abt16-VT-OV.06-61/2015-24) vor, ausgestellt vom 'Landeshauptmann"
+        },
+        {
+          "surface": "Strecke St.Pölten Mariazell",
+          "char_start": 14437,
+          "char_end": 14464,
+          "heading": "6.9 Dokumente und Nachweise",
+          "page": 37,
+          "evidence": "Bauphase 3 die eisenbahnrechtliche Betriebsbewilligung für das rechnergestützte Zugleitsystem RTMS v04.00 auf der NÖVOG Strecke St.Pölten Mariazell, km 0 bis km 84,230. ## 7 Faktor 'Mensch' Der / Die Tfzf hat am 03. Februar 2014 die Tfzf - Ausbildung abgeschlossen."
+        },
+        {
+          "surface": "Strecke der Mariazellerbahn",
+          "char_start": 14916,
+          "char_end": 14943,
+          "heading": "7 Faktor 'Mensch'",
+          "page": 38,
+          "evidence": "ersuchung wurde mit 18. Juni 2019 festgelegt. Seit dem Abschluss der Tfzf - Ausbildung, verkehrt der / die Tfzf auf der Strecke der Mariazellerbahn. Zum Zeitpunkt des Vorfalls hatte der / die Tfzf eine gültige Fahrerlaubnis. Am Vorfalltag (26. Juni 2017) hat der / di"
+        },
+        {
+          "surface": "Mariazellerbahn",
+          "char_start": 14928,
+          "char_end": 14943,
+          "heading": "7 Faktor 'Mensch'",
+          "page": 38,
+          "evidence": "rde mit 18. Juni 2019 festgelegt. Seit dem Abschluss der Tfzf - Ausbildung, verkehrt der / die Tfzf auf der Strecke der Mariazellerbahn. Zum Zeitpunkt des Vorfalls hatte der / die Tfzf eine gültige Fahrerlaubnis. Am Vorfalltag (26. Juni 2017) hat der / di"
+        }
+      ]
+    },
+    {
+      "name": "km 9,200",
+      "surfaces": [
+        "km 9,200",
+        "ca. im km 9,200"
+      ],
+      "category": "kilometre post",
+      "relation": "site",
+      "relation_detail": "derailment site",
+      "confidence": 1.0,
+      "mentions": [
+        {
+          "surface": "km 9,200",
+          "char_start": 74,
+          "char_end": 82,
+          "heading": "Hergang",
+          "page": 8,
+          "evidence": "## Hergang Am 26. Juni 2018, entgleiste auf der Mariazellerbahn Z 6856 im km 9,200 zwischen Völlerndorf und Ober-Grafendorf in einem Linksbogen kurz nach der Pielachbrücke. Der Zug wurde als Doppeltrakt"
+        },
+        {
+          "surface": "ca. im km 9,200",
+          "char_start": 998,
+          "char_end": 1013,
+          "heading": "2.1 Ereignisbeschreibung",
+          "page": 14,
+          "evidence": "Laubenbachmühle um ca. 06:12 Uhr in Richtung St. Pölten. Um 07:07 Uhr, entgleiste der Zug 6856 nach der Pielachbrücke, ca. im km 9,200, in einem Linksbogen. Die führende Garnitur (ET 5) engleiste und kippte anschließend auf die rechte Seite neben das Gle"
+        },
+        {
+          "surface": "km 9,200",
+          "char_start": 1005,
+          "char_end": 1013,
+          "heading": "2.1 Ereignisbeschreibung",
+          "page": 14,
+          "evidence": "bachmühle um ca. 06:12 Uhr in Richtung St. Pölten. Um 07:07 Uhr, entgleiste der Zug 6856 nach der Pielachbrücke, ca. im km 9,200, in einem Linksbogen. Die führende Garnitur (ET 5) engleiste und kippte anschließend auf die rechte Seite neben das Gle"
+        }
+      ]
+    },
+    {
+      "name": "Pielachbrücke",
+      "surfaces": [
+        "Pielachbrücke"
+      ],
+      "category": "bridge",
+      "relation": "site",
+      "relation_detail": "accident site",
+      "confidence": 1.0,
+      "mentions": [
+        {
+          "surface": "Pielachbrücke",
+          "char_start": 158,
+          "char_end": 171,
+          "heading": "Hergang",
+          "page": 8,
+          "evidence": "e auf der Mariazellerbahn Z 6856 im km 9,200 zwischen Völlerndorf und Ober-Grafendorf in einem Linksbogen kurz nach der Pielachbrücke. Der Zug wurde als Doppeltraktion geführt, dabei war ET 5 führend und ET 6 nachlaufend. ET 5 entgleiste und kippte auf"
+        },
+        {
+          "surface": "Pielachbrücke",
+          "char_start": 983,
+          "char_end": 996,
+          "heading": "2.1 Ereignisbeschreibung",
+          "page": 14,
+          "evidence": "ahrt aus dem Bf Laubenbachmühle um ca. 06:12 Uhr in Richtung St. Pölten. Um 07:07 Uhr, entgleiste der Zug 6856 nach der Pielachbrücke, ca. im km 9,200, in einem Linksbogen. Die führende Garnitur (ET 5) engleiste und kippte anschließend auf die rechte Se"
+        }
+      ]
+    },
+    {
+      "name": "Völlerndorf",
+      "surfaces": [
+        "Völlerndorf",
+        "Haltestelle Völlerndorf (VÖL)",
+        "Haltestelle Völlerndorf"
+      ],
+      "category": "passenger stop",
+      "relation": "section_endpoint",
+      "relation_detail": "section endpoint",
+      "confidence": 1.0,
+      "mentions": [
+        {
+          "surface": "Völlerndorf",
+          "char_start": 92,
+          "char_end": 103,
+          "heading": "Hergang",
+          "page": 8,
+          "evidence": "## Hergang Am 26. Juni 2018, entgleiste auf der Mariazellerbahn Z 6856 im km 9,200 zwischen Völlerndorf und Ober-Grafendorf in einem Linksbogen kurz nach der Pielachbrücke. Der Zug wurde als Doppeltraktion geführt, dabei wa"
+        },
+        {
+          "surface": "Völlerndorf",
+          "char_start": 4313,
+          "char_end": 4324,
+          "heading": "4.1 Notfallverfahren Eisenbahn",
+          "page": 22,
+          "evidence": "= 26. Juni 2018. 07:09, Beschreibung = Tfzf / FahrgastbetreuerIn Meldung an die BFZ - Zugunfall der Mariazellerbahn bei Völlerndorf 🡪 Auslösung des Notfallverfahrens Eisenbahn. 07:11, Beschreibung = BFZ - Rettungsnotruf 144 Meldung - Zugunfall und Ver"
+        },
+        {
+          "surface": "Völlerndorf",
+          "char_start": 4624,
+          "char_end": 4635,
+          "heading": "4.1 Notfallverfahren Eisenbahn",
+          "page": 22,
+          "evidence": "bschalten der Oberleitung. 07:15, Beschreibung = BFZ an BL Mitteilung - Erstinformation 'Kollision' Mariazellerbahn bei Völlerndorf. 07:18, Beschreibung = Fdl veranlasst 'keine Fahrten'. -, Beschreibung = BFZ leitet interne Benachrichtigungen und SEV"
+        },
+        {
+          "surface": "Haltestelle Völlerndorf (VÖL)",
+          "char_start": 7215,
+          "char_end": 7244,
+          "heading": "6.1 Datenerfassung",
+          "page": 25,
+          "evidence": "t nach links unten. Gekennzeichnet durch den orangenen Kreis, links unten in der Abbildung 9, endete die Fahrt nahe der Haltestelle Völlerndorf (VÖL). Des Weiteren ist in dem orangenen Kreis ersichtlich, dass neben der Zugnummer 6856 ein kleiner roter Kreis eingezeichn"
+        },
+        {
+          "surface": "Haltestelle Völlerndorf",
+          "char_start": 7215,
+          "char_end": 7238,
+          "heading": "6.1 Datenerfassung",
+          "page": 25,
+          "evidence": "t nach links unten. Gekennzeichnet durch den orangenen Kreis, links unten in der Abbildung 9, endete die Fahrt nahe der Haltestelle Völlerndorf (VÖL). Des Weiteren ist in dem orangenen Kreis ersichtlich, dass neben der Zugnummer 6856 ein kleiner roter Kreis einge"
+        },
+        {
+          "surface": "Völlerndorf",
+          "char_start": 7227,
+          "char_end": 7238,
+          "heading": "6.1 Datenerfassung",
+          "page": 25,
+          "evidence": "unten. Gekennzeichnet durch den orangenen Kreis, links unten in der Abbildung 9, endete die Fahrt nahe der Haltestelle Völlerndorf (VÖL). Des Weiteren ist in dem orangenen Kreis ersichtlich, dass neben der Zugnummer 6856 ein kleiner roter Kreis einge"
+        }
+      ]
+    },
+    {
+      "name": "Ober-Grafendorf",
+      "surfaces": [
+        "Ober-Grafendorf"
+      ],
+      "category": "station",
+      "relation": "section_endpoint",
+      "relation_detail": "section endpoint",
+      "confidence": 1.0,
+      "mentions": [
+        {
+          "surface": "Ober-Grafendorf",
+          "char_start": 108,
+          "char_end": 123,
+          "heading": "Hergang",
+          "page": 8,
+          "evidence": "## Hergang Am 26. Juni 2018, entgleiste auf der Mariazellerbahn Z 6856 im km 9,200 zwischen Völlerndorf und Ober-Grafendorf in einem Linksbogen kurz nach der Pielachbrücke. Der Zug wurde als Doppeltraktion geführt, dabei war ET 5 führend und E"
+        }
+      ]
+    },
+    {
+      "name": "Laubenbachmühle",
+      "surfaces": [
+        "Bf Laubenbachmühle",
+        "Bf Laubenbachmühle (LAE)",
+        "Laubenbachmühle"
+      ],
+      "category": "station",
+      "relation": "route_point",
+      "relation_detail": "departure station",
+      "confidence": 1.0,
+      "mentions": [
+        {
+          "surface": "Bf Laubenbachmühle",
+          "char_start": 876,
+          "char_end": 894,
+          "heading": "2.1 Ereignisbeschreibung",
+          "page": 14,
+          "evidence": "i 2018 als Doppelgarnitur (ET 5 und ET 6) geführt. Dabei war der ET 5 führend und der ET 6 nachlaufend. Abfahrt aus dem Bf Laubenbachmühle um ca. 06:12 Uhr in Richtung St. Pölten. Um 07:07 Uhr, entgleiste der Zug 6856 nach der Pielachbrücke, ca. im km 9,200,"
+        },
+        {
+          "surface": "Laubenbachmühle",
+          "char_start": 879,
+          "char_end": 894,
+          "heading": "2.1 Ereignisbeschreibung",
+          "page": 14,
+          "evidence": "018 als Doppelgarnitur (ET 5 und ET 6) geführt. Dabei war der ET 5 führend und der ET 6 nachlaufend. Abfahrt aus dem Bf Laubenbachmühle um ca. 06:12 Uhr in Richtung St. Pölten. Um 07:07 Uhr, entgleiste der Zug 6856 nach der Pielachbrücke, ca. im km 9,200,"
+        },
+        {
+          "surface": "Laubenbachmühle",
+          "char_start": 5355,
+          "char_end": 5370,
+          "heading": "4.1 Notfallverfahren Eisenbahn",
+          "page": 22,
+          "evidence": ", Beschreibung = BL Anruf bei dem Bahnmeister - ist bereits unterwegs. 08:29, Beschreibung = Anruf BL an die Werkstätte Laubenbachmühle, Mitteilung bereits unterwegs. 08:50, Beschreibung = BL Lagebesprechung 1 mit den Einsatzkräften - Stand des Einsatzes"
+        },
+        {
+          "surface": "Bf Laubenbachmühle",
+          "char_start": 7042,
+          "char_end": 7060,
+          "heading": "6.1 Datenerfassung",
+          "page": 25,
+          "evidence": "f der vertikalen Achse die Zeit. Die Fahrt, gekennzeichnet durch die gelbe Ellipse, vom Zug 6856 beginnt rechts oben im Bf Laubenbachmühle (LAE) um ca. 06:12 Uhr und verläuft nach links unten. Gekennzeichnet durch den orangenen Kreis, links unten in der Abbi"
+        },
+        {
+          "surface": "Bf Laubenbachmühle (LAE)",
+          "char_start": 7042,
+          "char_end": 7066,
+          "heading": "6.1 Datenerfassung",
+          "page": 25,
+          "evidence": "f der vertikalen Achse die Zeit. Die Fahrt, gekennzeichnet durch die gelbe Ellipse, vom Zug 6856 beginnt rechts oben im Bf Laubenbachmühle (LAE) um ca. 06:12 Uhr und verläuft nach links unten. Gekennzeichnet durch den orangenen Kreis, links unten in der Abbildung"
+        },
+        {
+          "surface": "Laubenbachmühle",
+          "char_start": 7045,
+          "char_end": 7060,
+          "heading": "6.1 Datenerfassung",
+          "page": 25,
+          "evidence": "er vertikalen Achse die Zeit. Die Fahrt, gekennzeichnet durch die gelbe Ellipse, vom Zug 6856 beginnt rechts oben im Bf Laubenbachmühle (LAE) um ca. 06:12 Uhr und verläuft nach links unten. Gekennzeichnet durch den orangenen Kreis, links unten in der Abbi"
+        },
+        {
+          "surface": "Laubenbachmühle",
+          "char_start": 15433,
+          "char_end": 15448,
+          "heading": "7 Faktor 'Mensch'",
+          "page": 38,
+          "evidence": "Pause wäre in St. Pölten nicht vorgesehen gewesen, da der / die Tfzf den Zug gewendet hätte und von St. Pölten Richtung Laubenbachmühle gefahren wäre. Eine Führerstandsmitfahrt ist seitens der SUB am 03. Juli 2018 während des regulären Betriebes erfolgt."
+        }
+      ]
+    },
+    {
+      "name": "St. Pölten",
+      "surfaces": [
+        "St. Pölten"
+      ],
+      "category": "station",
+      "relation": "route_point",
+      "relation_detail": "destination station",
+      "confidence": 1.0,
+      "mentions": [
+        {
+          "surface": "St. Pölten",
+          "char_start": 924,
+          "char_end": 934,
+          "heading": "2.1 Ereignisbeschreibung",
+          "page": 14,
+          "evidence": "t. Dabei war der ET 5 führend und der ET 6 nachlaufend. Abfahrt aus dem Bf Laubenbachmühle um ca. 06:12 Uhr in Richtung St. Pölten. Um 07:07 Uhr, entgleiste der Zug 6856 nach der Pielachbrücke, ca. im km 9,200, in einem Linksbogen. Die führende Garni"
+        },
+        {
+          "surface": "St. Pölten",
+          "char_start": 6380,
+          "char_end": 6390,
+          "heading": "4.2 Notfallverfahren öffentliche Dienste",
+          "page": 23,
+          "evidence": "anisationen waren am Ort des Vorfalls anwesend: - PI Obergrafendorf mit 18 Fahrzeugen und 36 Einsatzkräften - Feuerwehr St. Pölten Stadt / Gerersdorf mit zehn Fahrzeugen und 50 Einsatzkräften - Rotes Kreuz Niederösterreich mit 29 Fahrzeugen, drei Hub"
+        },
+        {
+          "surface": "St. Pölten",
+          "char_start": 13436,
+          "char_end": 13446,
+          "heading": "6.9 Dokumente und Nachweise",
+          "page": 37,
+          "evidence": "vor, ausgestellt vom BMVIT am 21. Mai 2014. In diesem Bescheid wird der NÖVOG die Genehmigung erteilt 'auf der Strecke St. Pölten - Mariazell die Höchstgeschwindigkeit mit einer Vmax bis zu 80 km/h und der Betrieb mit Fahrzeugen mit einer Achslastgr"
+        },
+        {
+          "surface": "St. Pölten",
+          "char_start": 15327,
+          "char_end": 15337,
+          "heading": "7 Faktor 'Mensch'",
+          "page": 38,
+          "evidence": "ngene Dienst endete am 23. Juni 2018 um 23:19 Uhr. (vierte Dienststunde nach 52,5 Stunden Ruhezeit). Eine Pause wäre in St. Pölten nicht vorgesehen gewesen, da der / die Tfzf den Zug gewendet hätte und von St. Pölten Richtung Laubenbachmühle gefahren"
+        },
+        {
+          "surface": "St. Pölten",
+          "char_start": 15413,
+          "char_end": 15423,
+          "heading": "7 Faktor 'Mensch'",
+          "page": 38,
+          "evidence": "den Ruhezeit). Eine Pause wäre in St. Pölten nicht vorgesehen gewesen, da der / die Tfzf den Zug gewendet hätte und von St. Pölten Richtung Laubenbachmühle gefahren wäre. Eine Führerstandsmitfahrt ist seitens der SUB am 03. Juli 2018 während des regu"
+        }
+      ]
+    },
+    {
+      "name": "Geschwindigkeitstafel km 9,882",
+      "surfaces": [
+        "Geschwindigkeitstafel, km 9,882",
+        "Geschwindigkeitstafel"
+      ],
+      "category": "signal",
+      "relation": "route_point",
+      "relation_detail": "passed speed board",
+      "confidence": 0.95,
+      "mentions": [
+        {
+          "surface": "Geschwindigkeitstafel",
+          "char_start": 654,
+          "char_end": 675,
+          "heading": "Abbildung 4: Ankündigungstafel im km 9,750",
+          "page": 12,
+          "evidence": "cher Sachschaden an Fahrzeugen und Infrastruktur. ## Abbildung 4: Ankündigungstafel im km 9,750 Quelle EU Abbildung 5: Geschwindigkeitstafel im km 9,389 Quelle EU ## 2.1 Ereignisbeschreibung Der Zug 6856 wurde am 26. Juni 2018 als Doppelgarnitur (ET 5 und ET"
+        },
+        {
+          "surface": "Geschwindigkeitstafel",
+          "char_start": 3417,
+          "char_end": 3438,
+          "heading": "'I.19. 'ANKÜNDIGUNGSTAFEL'",
+          "page": 20,
+          "evidence": "erwartende zulässige Geschwindigkeit in km/h mit 1/10 ihres Wertes angezeigt. Wird die Geschwindigkeit bei der nächsten Geschwindigkeitstafel um 20 km/h oder mehr verringert, so wird diese mindestens 100 m vor der dazugehörigen. Geschwindigkeitstafel durch das"
+        },
+        {
+          "surface": "Geschwindigkeitstafel",
+          "char_start": 3526,
+          "char_end": 3547,
+          "heading": "'I.19. 'ANKÜNDIGUNGSTAFEL'",
+          "page": 20,
+          "evidence": "r nächsten Geschwindigkeitstafel um 20 km/h oder mehr verringert, so wird diese mindestens 100 m vor der dazugehörigen. Geschwindigkeitstafel durch das Signal 'Ankündigungstafel' angekündigt.' ## 3.2 Schäden an der Infrastruktur Die Schadenssumme für die Infra"
+        },
+        {
+          "surface": "Geschwindigkeitstafel",
+          "char_start": 7754,
+          "char_end": 7775,
+          "heading": "Auszug aus dem Punkt 'Systemkonzept':",
+          "page": 29,
+          "evidence": "leit- und Sicherungssystem gerecht zu werden.' […] 'Der Bordrechner hat einen digitalen Streckenatlas gemeinsam mit der Geschwindigkeitstafel hinterlegt. Er überwacht kontinuierlich den Bremsweg bis zu den nächsten Gefahrenpunkten bzw. bis zum Haltepunkt und gr"
+        },
+        {
+          "surface": "Geschwindigkeitstafel, km 9,882",
+          "char_start": 16693,
+          "char_end": 16724,
+          "heading": "9.1 Vorfall",
+          "page": 40,
+          "evidence": "nd anschließend auf 70 km/h gestellt. Während diesem Vorgang war der Fahr-/Bremshebel in der Stellung 'Neutral' und die Geschwindigkeitstafel, km 9,882, wurde passiert. Anschließend wurde die Leistung aufgeschaltet, indem der Fahr-/Bremshebel in die Stellung 'Fahren' geb"
+        },
+        {
+          "surface": "Geschwindigkeitstafel",
+          "char_start": 16693,
+          "char_end": 16714,
+          "heading": "9.1 Vorfall",
+          "page": 40,
+          "evidence": "nd anschließend auf 70 km/h gestellt. Während diesem Vorgang war der Fahr-/Bremshebel in der Stellung 'Neutral' und die Geschwindigkeitstafel, km 9,882, wurde passiert. Anschließend wurde die Leistung aufgeschaltet, indem der Fahr-/Bremshebel in die Stellung 'F"
+        },
+        {
+          "surface": "Geschwindigkeitstafel",
+          "char_start": 17503,
+          "char_end": 17524,
+          "heading": "9.1 Vorfall",
+          "page": 40,
+          "evidence": "G) am Bogenanfang im km 9,322. Zum Zeitpunkt des Ertönens des Sifa Horns befand sich die Zugspitze unmittelbar nach der Geschwindigkeitstafel '3.5' km 9,389 welche mit einer Geschwindigkeit von 69,359 km/h (19,26 m/s) passiert wurde. Eine Bremsung, eingeleitet"
+        },
+        {
+          "surface": "Geschwindigkeitstafel",
+          "char_start": 17806,
+          "char_end": 17827,
+          "heading": "9.1 Vorfall",
+          "page": 40,
+          "evidence": "bzw. ca. 17 m nach der Bedienung des Sifa Pedals registriert. Demnach wurde die Betätigung der Bremse ca. 63 m nach der Geschwindigkeitstafel ausgelöst. Die Art der Bremsung war keine Schnellbremsung, weil ausschließlich elektrisch gebremst wurde. Bis zu einem"
+        }
+      ]
+    },
+    {
+      "name": "km 9,882",
+      "surfaces": [
+        "km 9,882"
+      ],
+      "category": "kilometre post",
+      "relation": "route_point",
+      "relation_detail": "speed board location",
+      "confidence": 1.0,
+      "mentions": [
+        {
+          "surface": "km 9,882",
+          "char_start": 16716,
+          "char_end": 16724,
+          "heading": "9.1 Vorfall",
+          "page": 40,
+          "evidence": "km/h gestellt. Während diesem Vorgang war der Fahr-/Bremshebel in der Stellung 'Neutral' und die Geschwindigkeitstafel, km 9,882, wurde passiert. Anschließend wurde die Leistung aufgeschaltet, indem der Fahr-/Bremshebel in die Stellung 'Fahren' geb"
+        }
+      ]
+    },
+    {
+      "name": "km 9,775",
+      "surfaces": [
+        "km 9,775",
+        "ca. km 9,775"
+      ],
+      "category": "kilometre post",
+      "relation": "route_point",
+      "relation_detail": "power application point",
+      "confidence": 0.95,
+      "mentions": [
+        {
+          "surface": "ca. km 9,775",
+          "char_start": 16887,
+          "char_end": 16899,
+          "heading": "9.1 Vorfall",
+          "page": 40,
+          "evidence": "istung aufgeschaltet, indem der Fahr-/Bremshebel in die Stellung 'Fahren' gebracht wurde. Das Aufschalten der Leistung, ca. km 9,775, zählt als Sifa Handlung. Das Fahrzeug beschleunigte, passierte die Ankündigungstafel km 9,750 und die EK km 9,632 ohne"
+        },
+        {
+          "surface": "km 9,775",
+          "char_start": 16891,
+          "char_end": 16899,
+          "heading": "9.1 Vorfall",
+          "page": 40,
+          "evidence": "ng aufgeschaltet, indem der Fahr-/Bremshebel in die Stellung 'Fahren' gebracht wurde. Das Aufschalten der Leistung, ca. km 9,775, zählt als Sifa Handlung. Das Fahrzeug beschleunigte, passierte die Ankündigungstafel km 9,750 und die EK km 9,632 ohne"
+        }
+      ]
+    },
+    {
+      "name": "Ankündigungstafel km 9,750",
+      "surfaces": [
+        "Ankündigungstafel im km 9,750",
+        "Ankündigungstafel km 9,750",
+        "Ankündigungstafel"
+      ],
+      "category": "signal",
+      "relation": "route_point",
+      "relation_detail": "passed advance speed board",
+      "confidence": 0.95,
+      "mentions": [
+        {
+          "surface": "Ankündigungstafel im km 9,750",
+          "char_start": 601,
+          "char_end": 630,
+          "heading": "Abbildung 4: Ankündigungstafel im km 9,750",
+          "page": 12,
+          "evidence": "ng zum Stillstand kam. ## Folgen Es entstand erheblicher Sachschaden an Fahrzeugen und Infrastruktur. ## Abbildung 4: Ankündigungstafel im km 9,750 Quelle EU Abbildung 5: Geschwindigkeitstafel im km 9,389 Quelle EU ## 2.1 Ereignisbeschreibung Der Zug 6856 wurde am 2"
+        },
+        {
+          "surface": "Ankündigungstafel",
+          "char_start": 601,
+          "char_end": 618,
+          "heading": "Abbildung 4: Ankündigungstafel im km 9,750",
+          "page": 12,
+          "evidence": "ng zum Stillstand kam. ## Folgen Es entstand erheblicher Sachschaden an Fahrzeugen und Infrastruktur. ## Abbildung 4: Ankündigungstafel im km 9,750 Quelle EU Abbildung 5: Geschwindigkeitstafel im km 9,389 Quelle EU ## 2.1 Ereignisbeschreibung Der Zug 685"
+        },
+        {
+          "surface": "Ankündigungstafel",
+          "char_start": 3566,
+          "char_end": 3583,
+          "heading": "'I.19. 'ANKÜNDIGUNGSTAFEL'",
+          "page": 20,
+          "evidence": "m/h oder mehr verringert, so wird diese mindestens 100 m vor der dazugehörigen. Geschwindigkeitstafel durch das Signal 'Ankündigungstafel' angekündigt.' ## 3.2 Schäden an der Infrastruktur Die Schadenssumme für die Infrastruktur wurde vom EU mit € 170.000,"
+        },
+        {
+          "surface": "Ankündigungstafel km 9,750",
+          "char_start": 16968,
+          "char_end": 16994,
+          "heading": "9.1 Vorfall",
+          "page": 40,
+          "evidence": "t wurde. Das Aufschalten der Leistung, ca. km 9,775, zählt als Sifa Handlung. Das Fahrzeug beschleunigte, passierte die Ankündigungstafel km 9,750 und die EK km 9,632 ohne das der / die Tfzf eine Bedienhandlung gesetzt hat. Nach 420 gefahrenen Metern, ca. km 9,355,"
+        },
+        {
+          "surface": "Ankündigungstafel",
+          "char_start": 16968,
+          "char_end": 16985,
+          "heading": "9.1 Vorfall",
+          "page": 40,
+          "evidence": "t wurde. Das Aufschalten der Leistung, ca. km 9,775, zählt als Sifa Handlung. Das Fahrzeug beschleunigte, passierte die Ankündigungstafel km 9,750 und die EK km 9,632 ohne das der / die Tfzf eine Bedienhandlung gesetzt hat. Nach 420 gefahrenen Metern, ca. k"
+        }
+      ]
+    },
+    {
+      "name": "km 9,750",
+      "surfaces": [
+        "km 9,750"
+      ],
+      "category": "kilometre post",
+      "relation": "route_point",
+      "relation_detail": "advance speed board location",
+      "confidence": 1.0,
+      "mentions": [
+        {
+          "surface": "km 9,750",
+          "char_start": 622,
+          "char_end": 630,
+          "heading": "Abbildung 4: Ankündigungstafel im km 9,750",
+          "page": 12,
+          "evidence": ". ## Folgen Es entstand erheblicher Sachschaden an Fahrzeugen und Infrastruktur. ## Abbildung 4: Ankündigungstafel im km 9,750 Quelle EU Abbildung 5: Geschwindigkeitstafel im km 9,389 Quelle EU ## 2.1 Ereignisbeschreibung Der Zug 6856 wurde am 2"
+        },
+        {
+          "surface": "km 9,750",
+          "char_start": 16986,
+          "char_end": 16994,
+          "heading": "9.1 Vorfall",
+          "page": 40,
+          "evidence": "halten der Leistung, ca. km 9,775, zählt als Sifa Handlung. Das Fahrzeug beschleunigte, passierte die Ankündigungstafel km 9,750 und die EK km 9,632 ohne das der / die Tfzf eine Bedienhandlung gesetzt hat. Nach 420 gefahrenen Metern, ca. km 9,355,"
+        }
+      ]
+    },
+    {
+      "name": "EKSA km 9,632",
+      "surfaces": [
+        "EKSA km 9,632",
+        "EK km 9,632",
+        "EKSA in km 9,632"
+      ],
+      "category": "level crossing",
+      "relation": "route_point",
+      "relation_detail": "passed level crossing",
+      "confidence": 0.95,
+      "mentions": [
+        {
+          "surface": "EKSA km 9,632",
+          "char_start": 5729,
+          "char_end": 5742,
+          "heading": "4.1 Notfallverfahren Eisenbahn",
+          "page": 23,
+          "evidence": "lossen / Außensicherung Polizei bleibt aufrecht. 11:01, 1 = Anruf Oberleitungsbereitschaft - Oberleitung im Bereich der EKSA km 9,632 nachgespannt und EKSA wieder uneingeschränkt für den Straßenverkehr befahrbar. 11:03, 1 = Betriebsleiter an Polizei Mit"
+        },
+        {
+          "surface": "EKSA in km 9,632",
+          "char_start": 5876,
+          "char_end": 5892,
+          "heading": "4.1 Notfallverfahren Eisenbahn",
+          "page": 23,
+          "evidence": "und EKSA wieder uneingeschränkt für den Straßenverkehr befahrbar. 11:03, 1 = Betriebsleiter an Polizei Mitteilung, dass EKSA in km 9,632 wieder uneingeschränkt befahrbar ist, da Oberleitung nachgespannt. 11:45, 1 = Beginn der Aufräumarbeiten nach Freigabe"
+        },
+        {
+          "surface": "EK km 9,632",
+          "char_start": 17003,
+          "char_end": 17014,
+          "heading": "9.1 Vorfall",
+          "page": 40,
+          "evidence": "ng, ca. km 9,775, zählt als Sifa Handlung. Das Fahrzeug beschleunigte, passierte die Ankündigungstafel km 9,750 und die EK km 9,632 ohne das der / die Tfzf eine Bedienhandlung gesetzt hat. Nach 420 gefahrenen Metern, ca. km 9,355, ertönte im Führersta"
+        }
+      ]
+    },
+    {
+      "name": "km 9,632",
+      "surfaces": [
+        "km 9,632"
+      ],
+      "category": "kilometre post",
+      "relation": "route_point",
+      "relation_detail": "level crossing location",
+      "confidence": 1.0,
+      "mentions": [
+        {
+          "surface": "km 9,632",
+          "char_start": 5734,
+          "char_end": 5742,
+          "heading": "4.1 Notfallverfahren Eisenbahn",
+          "page": 23,
+          "evidence": "n / Außensicherung Polizei bleibt aufrecht. 11:01, 1 = Anruf Oberleitungsbereitschaft - Oberleitung im Bereich der EKSA km 9,632 nachgespannt und EKSA wieder uneingeschränkt für den Straßenverkehr befahrbar. 11:03, 1 = Betriebsleiter an Polizei Mit"
+        },
+        {
+          "surface": "km 9,632",
+          "char_start": 5884,
+          "char_end": 5892,
+          "heading": "4.1 Notfallverfahren Eisenbahn",
+          "page": 23,
+          "evidence": "wieder uneingeschränkt für den Straßenverkehr befahrbar. 11:03, 1 = Betriebsleiter an Polizei Mitteilung, dass EKSA in km 9,632 wieder uneingeschränkt befahrbar ist, da Oberleitung nachgespannt. 11:45, 1 = Beginn der Aufräumarbeiten nach Freigabe"
+        },
+        {
+          "surface": "km 9,632",
+          "char_start": 17006,
+          "char_end": 17014,
+          "heading": "9.1 Vorfall",
+          "page": 40,
+          "evidence": "ca. km 9,775, zählt als Sifa Handlung. Das Fahrzeug beschleunigte, passierte die Ankündigungstafel km 9,750 und die EK km 9,632 ohne das der / die Tfzf eine Bedienhandlung gesetzt hat. Nach 420 gefahrenen Metern, ca. km 9,355, ertönte im Führersta"
+        }
+      ]
+    },
+    {
+      "name": "Geschwindigkeitstafel '3.5' km 9,389",
+      "surfaces": [
+        "Geschwindigkeitstafel im km 9,389",
+        "Geschwindigkeitstafel '3.5' km 9,389",
+        "Geschwindigkeitstafel"
+      ],
+      "category": "signal",
+      "relation": "route_point",
+      "relation_detail": "passed speed board",
+      "confidence": 0.95,
+      "mentions": [
+        {
+          "surface": "Geschwindigkeitstafel im km 9,389",
+          "char_start": 654,
+          "char_end": 687,
+          "heading": "Abbildung 4: Ankündigungstafel im km 9,750",
+          "page": 12,
+          "evidence": "cher Sachschaden an Fahrzeugen und Infrastruktur. ## Abbildung 4: Ankündigungstafel im km 9,750 Quelle EU Abbildung 5: Geschwindigkeitstafel im km 9,389 Quelle EU ## 2.1 Ereignisbeschreibung Der Zug 6856 wurde am 26. Juni 2018 als Doppelgarnitur (ET 5 und ET 6) geführt."
+        },
+        {
+          "surface": "Geschwindigkeitstafel",
+          "char_start": 654,
+          "char_end": 675,
+          "heading": "Abbildung 4: Ankündigungstafel im km 9,750",
+          "page": 12,
+          "evidence": "cher Sachschaden an Fahrzeugen und Infrastruktur. ## Abbildung 4: Ankündigungstafel im km 9,750 Quelle EU Abbildung 5: Geschwindigkeitstafel im km 9,389 Quelle EU ## 2.1 Ereignisbeschreibung Der Zug 6856 wurde am 26. Juni 2018 als Doppelgarnitur (ET 5 und ET"
+        },
+        {
+          "surface": "Geschwindigkeitstafel",
+          "char_start": 3417,
+          "char_end": 3438,
+          "heading": "'I.19. 'ANKÜNDIGUNGSTAFEL'",
+          "page": 20,
+          "evidence": "erwartende zulässige Geschwindigkeit in km/h mit 1/10 ihres Wertes angezeigt. Wird die Geschwindigkeit bei der nächsten Geschwindigkeitstafel um 20 km/h oder mehr verringert, so wird diese mindestens 100 m vor der dazugehörigen. Geschwindigkeitstafel durch das"
+        },
+        {
+          "surface": "Geschwindigkeitstafel",
+          "char_start": 3526,
+          "char_end": 3547,
+          "heading": "'I.19. 'ANKÜNDIGUNGSTAFEL'",
+          "page": 20,
+          "evidence": "r nächsten Geschwindigkeitstafel um 20 km/h oder mehr verringert, so wird diese mindestens 100 m vor der dazugehörigen. Geschwindigkeitstafel durch das Signal 'Ankündigungstafel' angekündigt.' ## 3.2 Schäden an der Infrastruktur Die Schadenssumme für die Infra"
+        },
+        {
+          "surface": "Geschwindigkeitstafel",
+          "char_start": 7754,
+          "char_end": 7775,
+          "heading": "Auszug aus dem Punkt 'Systemkonzept':",
+          "page": 29,
+          "evidence": "leit- und Sicherungssystem gerecht zu werden.' […] 'Der Bordrechner hat einen digitalen Streckenatlas gemeinsam mit der Geschwindigkeitstafel hinterlegt. Er überwacht kontinuierlich den Bremsweg bis zu den nächsten Gefahrenpunkten bzw. bis zum Haltepunkt und gr"
+        },
+        {
+          "surface": "Geschwindigkeitstafel",
+          "char_start": 16693,
+          "char_end": 16714,
+          "heading": "9.1 Vorfall",
+          "page": 40,
+          "evidence": "nd anschließend auf 70 km/h gestellt. Während diesem Vorgang war der Fahr-/Bremshebel in der Stellung 'Neutral' und die Geschwindigkeitstafel, km 9,882, wurde passiert. Anschließend wurde die Leistung aufgeschaltet, indem der Fahr-/Bremshebel in die Stellung 'F"
+        },
+        {
+          "surface": "Geschwindigkeitstafel '3.5' km 9,389",
+          "char_start": 17503,
+          "char_end": 17539,
+          "heading": "9.1 Vorfall",
+          "page": 40,
+          "evidence": "G) am Bogenanfang im km 9,322. Zum Zeitpunkt des Ertönens des Sifa Horns befand sich die Zugspitze unmittelbar nach der Geschwindigkeitstafel '3.5' km 9,389 welche mit einer Geschwindigkeit von 69,359 km/h (19,26 m/s) passiert wurde. Eine Bremsung, eingeleitet durch den / die"
+        },
+        {
+          "surface": "Geschwindigkeitstafel",
+          "char_start": 17503,
+          "char_end": 17524,
+          "heading": "9.1 Vorfall",
+          "page": 40,
+          "evidence": "G) am Bogenanfang im km 9,322. Zum Zeitpunkt des Ertönens des Sifa Horns befand sich die Zugspitze unmittelbar nach der Geschwindigkeitstafel '3.5' km 9,389 welche mit einer Geschwindigkeit von 69,359 km/h (19,26 m/s) passiert wurde. Eine Bremsung, eingeleitet"
+        },
+        {
+          "surface": "Geschwindigkeitstafel",
+          "char_start": 17806,
+          "char_end": 17827,
+          "heading": "9.1 Vorfall",
+          "page": 40,
+          "evidence": "bzw. ca. 17 m nach der Bedienung des Sifa Pedals registriert. Demnach wurde die Betätigung der Bremse ca. 63 m nach der Geschwindigkeitstafel ausgelöst. Die Art der Bremsung war keine Schnellbremsung, weil ausschließlich elektrisch gebremst wurde. Bis zu einem"
+        }
+      ]
+    },
+    {
+      "name": "km 9,389",
+      "surfaces": [
+        "km 9,389"
+      ],
+      "category": "kilometre post",
+      "relation": "route_point",
+      "relation_detail": "speed board location",
+      "confidence": 1.0,
+      "mentions": [
+        {
+          "surface": "km 9,389",
+          "char_start": 679,
+          "char_end": 687,
+          "heading": "Abbildung 4: Ankündigungstafel im km 9,750",
+          "page": 12,
+          "evidence": "eugen und Infrastruktur. ## Abbildung 4: Ankündigungstafel im km 9,750 Quelle EU Abbildung 5: Geschwindigkeitstafel im km 9,389 Quelle EU ## 2.1 Ereignisbeschreibung Der Zug 6856 wurde am 26. Juni 2018 als Doppelgarnitur (ET 5 und ET 6) geführt."
+        },
+        {
+          "surface": "km 9,389",
+          "char_start": 17531,
+          "char_end": 17539,
+          "heading": "9.1 Vorfall",
+          "page": 40,
+          "evidence": "2. Zum Zeitpunkt des Ertönens des Sifa Horns befand sich die Zugspitze unmittelbar nach der Geschwindigkeitstafel '3.5' km 9,389 welche mit einer Geschwindigkeit von 69,359 km/h (19,26 m/s) passiert wurde. Eine Bremsung, eingeleitet durch den / die"
+        }
+      ]
+    },
+    {
+      "name": "km 9,355",
+      "surfaces": [
+        "km 9,355",
+        "ca. km 9,355"
+      ],
+      "category": "kilometre post",
+      "relation": "route_point",
+      "relation_detail": "sifa warning sounded",
+      "confidence": 0.95,
+      "mentions": [
+        {
+          "surface": "ca. km 9,355",
+          "char_start": 17100,
+          "char_end": 17112,
+          "heading": "9.1 Vorfall",
+          "page": 40,
+          "evidence": "tafel km 9,750 und die EK km 9,632 ohne das der / die Tfzf eine Bedienhandlung gesetzt hat. Nach 420 gefahrenen Metern, ca. km 9,355, ertönte im Führerstand das Sifa Horn. Auf diese Warnung reagierte der / die Tfzf innerhalb von 0,62 Sekunden durch Bet"
+        },
+        {
+          "surface": "km 9,355",
+          "char_start": 17104,
+          "char_end": 17112,
+          "heading": "9.1 Vorfall",
+          "page": 40,
+          "evidence": "l km 9,750 und die EK km 9,632 ohne das der / die Tfzf eine Bedienhandlung gesetzt hat. Nach 420 gefahrenen Metern, ca. km 9,355, ertönte im Führerstand das Sifa Horn. Auf diese Warnung reagierte der / die Tfzf innerhalb von 0,62 Sekunden durch Bet"
+        }
+      ]
+    },
+    {
+      "name": "km 9,343",
+      "surfaces": [
+        "km 9,343",
+        "ca. im km 9,343"
+      ],
+      "category": "kilometre post",
+      "relation": "route_point",
+      "relation_detail": "sifa pedal pressed",
+      "confidence": 0.95,
+      "mentions": [
+        {
+          "surface": "ca. im km 9,343",
+          "char_start": 17279,
+          "char_end": 17294,
+          "heading": "9.1 Vorfall",
+          "page": 40,
+          "evidence": "se Warnung reagierte der / die Tfzf innerhalb von 0,62 Sekunden durch Betätigen des Sifa Pedals. Nachdem das Sifa Pedal ca. im km 9,343 bedient wurde, verblieben 1,09 Sekunden bzw. 21 m bis zum Geschwindigkeitsbruch (laut VzG) am Bogenanfang im km 9,322."
+        },
+        {
+          "surface": "km 9,343",
+          "char_start": 17286,
+          "char_end": 17294,
+          "heading": "9.1 Vorfall",
+          "page": 40,
+          "evidence": "ung reagierte der / die Tfzf innerhalb von 0,62 Sekunden durch Betätigen des Sifa Pedals. Nachdem das Sifa Pedal ca. im km 9,343 bedient wurde, verblieben 1,09 Sekunden bzw. 21 m bis zum Geschwindigkeitsbruch (laut VzG) am Bogenanfang im km 9,322."
+        }
+      ]
+    },
+    {
+      "name": "km 9,322",
+      "surfaces": [
+        "km 9,322"
+      ],
+      "category": "kilometre post",
+      "relation": "route_point",
+      "relation_detail": "curve start position",
+      "confidence": 0.95,
+      "mentions": [
+        {
+          "surface": "km 9,322",
+          "char_start": 17404,
+          "char_end": 17412,
+          "heading": "9.1 Vorfall",
+          "page": 40,
+          "evidence": "m km 9,343 bedient wurde, verblieben 1,09 Sekunden bzw. 21 m bis zum Geschwindigkeitsbruch (laut VzG) am Bogenanfang im km 9,322. Zum Zeitpunkt des Ertönens des Sifa Horns befand sich die Zugspitze unmittelbar nach der Geschwindigkeitstafel '3.5' k"
+        }
+      ]
+    }
+  ]
+}

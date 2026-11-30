@@ -1,0 +1,635 @@
+{
+  "doc_id": "DE-5077",
+  "model_version": "gemini-3.7-flash",
+  "entities": [
+    {
+      "name": "1220",
+      "surfaces": [
+        "1220",
+        "Pinneberg - Hamburg-Eidelstedt",
+        "Hamburg-Altona Kiel Hbf"
+      ],
+      "category": "line",
+      "relation": "site",
+      "relation_detail": "line of occurrence",
+      "confidence": 1.0,
+      "mentions": [
+        {
+          "surface": "Pinneberg - Hamburg-Eidelstedt",
+          "char_start": 174,
+          "char_end": 204,
+          "heading": "Gefährliches Ereignis im Eisenbahnbetrieb",
+          "page": 1,
+          "evidence": "rt:, 1 = Unzulässige Einfahrt in einen besetz. Gleisabsch.. Datum:, 1 = 23.02.2016. Zeit:, 1 = 15:47 Uhr. Bahnhof:, 1 = Pinneberg - Hamburg-Eidelstedt. Streckennummer:, 1 = 1220. Kilometer:, 1 = 14,500 Unzulässige Einfahrt in einen besetz. Gleisabsch., 23.02.2016, Pin"
+        },
+        {
+          "surface": "1220",
+          "char_start": 227,
+          "char_end": 231,
+          "heading": "Gefährliches Ereignis im Eisenbahnbetrieb",
+          "page": 1,
+          "evidence": "bsch.. Datum:, 1 = 23.02.2016. Zeit:, 1 = 15:47 Uhr. Bahnhof:, 1 = Pinneberg - Hamburg-Eidelstedt. Streckennummer:, 1 = 1220. Kilometer:, 1 = 14,500 Unzulässige Einfahrt in einen besetz. Gleisabsch., 23.02.2016, Pinneberg - Hamburg-Eidelstedt"
+        },
+        {
+          "surface": "Pinneberg - Hamburg-Eidelstedt",
+          "char_start": 321,
+          "char_end": 351,
+          "heading": "Gefährliches Ereignis im Eisenbahnbetrieb",
+          "page": 1,
+          "evidence": "edt. Streckennummer:, 1 = 1220. Kilometer:, 1 = 14,500 Unzulässige Einfahrt in einen besetz. Gleisabsch., 23.02.2016, Pinneberg - Hamburg-Eidelstedt ## Abkürzungsverzeichnis AEG, 1 = Allgemeines Eisenbahngesetz. BEU, 1 = Bundesstelle für Eisenbahnunfalluntersuchung."
+        },
+        {
+          "surface": "Pinneberg - Hamburg-Eidelstedt",
+          "char_start": 1543,
+          "char_end": 1573,
+          "heading": "1.1 Kurzbeschreibung des Ereignisses",
+          "page": 6,
+          "evidence": "ng des Ereignisses Am 23.02.2016 gegen 15:44 Uhr wurde dem Zug RE 21073 in der Betriebsstelle Pinneberg auf der Strecke Pinneberg - Hamburg-Eidelstedt (DB-Streckennr.: 1220) die Zustimmung zur Ausfahrt durch Ersatzsignalbedienung (Zs1) in den besetzten Blockabsch"
+        },
+        {
+          "surface": "1220",
+          "char_start": 1591,
+          "char_end": 1595,
+          "heading": "1.1 Kurzbeschreibung des Ereignisses",
+          "page": 6,
+          "evidence": "wurde dem Zug RE 21073 in der Betriebsstelle Pinneberg auf der Strecke Pinneberg - Hamburg-Eidelstedt (DB-Streckennr.: 1220) die Zustimmung zur Ausfahrt durch Ersatzsignalbedienung (Zs1) in den besetzten Blockabschnitt in Richtung Ham"
+        },
+        {
+          "surface": "Hamburg-Altona Kiel Hbf",
+          "char_start": 7952,
+          "char_end": 7975,
+          "heading": "4.3 Untersuchung der Infrastruktur",
+          "page": 10,
+          "evidence": "ebracht. ## 4.3 Untersuchung der Infrastruktur Die Betriebsstelle Pinneberg befindet sich in km 15,770 der Bahnstrecke Hamburg-Altona Kiel Hbf von km 15,181 bis km 16,894 (DB-Streckennr.: 1220). Es handelt sich um ein Relais-Stellwerk der Bauart SpDrS60. Die Bet"
+        },
+        {
+          "surface": "1220",
+          "char_start": 8021,
+          "char_end": 8025,
+          "heading": "4.3 Untersuchung der Infrastruktur",
+          "page": 10,
+          "evidence": "nneberg befindet sich in km 15,770 der Bahnstrecke Hamburg-Altona Kiel Hbf von km 15,181 bis km 16,894 (DB-Streckennr.: 1220). Es handelt sich um ein Relais-Stellwerk der Bauart SpDrS60. Die Betriebsstelle ist mit einem Fahrdienstleiter besetzt"
+        }
+      ]
+    },
+    {
+      "name": "Pinneberg",
+      "surfaces": [
+        "Pinneberg",
+        "Bf Pinneberg",
+        "Betriebsstelle Pinneberg",
+        "Bahnhof Pinneberg"
+      ],
+      "category": "station",
+      "relation": "section_endpoint",
+      "relation_detail": "section endpoint",
+      "confidence": 1.0,
+      "mentions": [
+        {
+          "surface": "Pinneberg",
+          "char_start": 174,
+          "char_end": 183,
+          "heading": "Gefährliches Ereignis im Eisenbahnbetrieb",
+          "page": 1,
+          "evidence": "rt:, 1 = Unzulässige Einfahrt in einen besetz. Gleisabsch.. Datum:, 1 = 23.02.2016. Zeit:, 1 = 15:47 Uhr. Bahnhof:, 1 = Pinneberg - Hamburg-Eidelstedt. Streckennummer:, 1 = 1220. Kilometer:, 1 = 14,500 Unzulässige Einfahrt in einen besetz. Gleisabsc"
+        },
+        {
+          "surface": "Pinneberg",
+          "char_start": 321,
+          "char_end": 330,
+          "heading": "Gefährliches Ereignis im Eisenbahnbetrieb",
+          "page": 1,
+          "evidence": "edt. Streckennummer:, 1 = 1220. Kilometer:, 1 = 14,500 Unzulässige Einfahrt in einen besetz. Gleisabsch., 23.02.2016, Pinneberg - Hamburg-Eidelstedt ## Abkürzungsverzeichnis AEG, 1 = Allgemeines Eisenbahngesetz. BEU, 1 = Bundesstelle für Eisenba"
+        },
+        {
+          "surface": "Betriebsstelle Pinneberg",
+          "char_start": 1502,
+          "char_end": 1526,
+          "heading": "1.1 Kurzbeschreibung des Ereignisses",
+          "page": 6,
+          "evidence": "tsmanagementsystem ## 1.1 Kurzbeschreibung des Ereignisses Am 23.02.2016 gegen 15:44 Uhr wurde dem Zug RE 21073 in der Betriebsstelle Pinneberg auf der Strecke Pinneberg - Hamburg-Eidelstedt (DB-Streckennr.: 1220) die Zustimmung zur Ausfahrt durch Ersatzsignalb"
+        },
+        {
+          "surface": "Pinneberg",
+          "char_start": 1517,
+          "char_end": 1526,
+          "heading": "1.1 Kurzbeschreibung des Ereignisses",
+          "page": 6,
+          "evidence": "tem ## 1.1 Kurzbeschreibung des Ereignisses Am 23.02.2016 gegen 15:44 Uhr wurde dem Zug RE 21073 in der Betriebsstelle Pinneberg auf der Strecke Pinneberg - Hamburg-Eidelstedt (DB-Streckennr.: 1220) die Zustimmung zur Ausfahrt durch Ersatzsignalb"
+        },
+        {
+          "surface": "Pinneberg",
+          "char_start": 1543,
+          "char_end": 1552,
+          "heading": "1.1 Kurzbeschreibung des Ereignisses",
+          "page": 6,
+          "evidence": "ng des Ereignisses Am 23.02.2016 gegen 15:44 Uhr wurde dem Zug RE 21073 in der Betriebsstelle Pinneberg auf der Strecke Pinneberg - Hamburg-Eidelstedt (DB-Streckennr.: 1220) die Zustimmung zur Ausfahrt durch Ersatzsignalbedienung (Zs1) in den"
+        },
+        {
+          "surface": "Pinneberg",
+          "char_start": 2114,
+          "char_end": 2123,
+          "heading": "1.3 Ursache",
+          "page": 6,
+          "evidence": "e des Dienstes durch einen anderen Fahrdienstleiters, zugelassen. ## 1.3 Ursache Auf Grund einer Blockstörung zwischen Pinneberg und Hamburg-Eidelstedt wurde dem Zug RE 21073 im Bf Pinneberg, ohne sich zu versichern ob der Zugfolgeabschnitt noch du"
+        },
+        {
+          "surface": "Bf Pinneberg",
+          "char_start": 2173,
+          "char_end": 2185,
+          "heading": "1.3 Ursache",
+          "page": 6,
+          "evidence": "assen. ## 1.3 Ursache Auf Grund einer Blockstörung zwischen Pinneberg und Hamburg-Eidelstedt wurde dem Zug RE 21073 im Bf Pinneberg, ohne sich zu versichern ob der Zugfolgeabschnitt noch durch einen anderen Zug belegt ist, die Zustimmung zur Ausfahrt"
+        },
+        {
+          "surface": "Pinneberg",
+          "char_start": 2176,
+          "char_end": 2185,
+          "heading": "1.3 Ursache",
+          "page": 6,
+          "evidence": "en. ## 1.3 Ursache Auf Grund einer Blockstörung zwischen Pinneberg und Hamburg-Eidelstedt wurde dem Zug RE 21073 im Bf Pinneberg, ohne sich zu versichern ob der Zugfolgeabschnitt noch durch einen anderen Zug belegt ist, die Zustimmung zur Ausfahrt"
+        },
+        {
+          "surface": "Bahnhof Pinneberg",
+          "char_start": 6189,
+          "char_end": 6206,
+          "heading": "3.1 Hergang",
+          "page": 8,
+          "evidence": "n Form von Sicherheitsempfehlungen mitgeteilt. ## 3.1 Hergang Gegen 14:40 Uhr durchfuhr eine Messfahrt (NbZ 91965) den Bahnhof Pinneberg aus Richtung Tornesch kommend, in Richtung Hamburg-Eidelstedt und hinterließ sowohl einfahr- als auch ausfahrseitig Gle"
+        },
+        {
+          "surface": "Pinneberg",
+          "char_start": 6197,
+          "char_end": 6206,
+          "heading": "3.1 Hergang",
+          "page": 8,
+          "evidence": "on Sicherheitsempfehlungen mitgeteilt. ## 3.1 Hergang Gegen 14:40 Uhr durchfuhr eine Messfahrt (NbZ 91965) den Bahnhof Pinneberg aus Richtung Tornesch kommend, in Richtung Hamburg-Eidelstedt und hinterließ sowohl einfahr- als auch ausfahrseitig Gle"
+        },
+        {
+          "surface": "Pinneberg",
+          "char_start": 6802,
+          "char_end": 6811,
+          "heading": "3.1 Hergang",
+          "page": 8,
+          "evidence": "-Bedienung statt. Gegen 15:47 Uhr meldete sich der Triebfahrzeugführer der RE 21073 über Zugfunk beim Fahrdienstleiter Pinneberg und teilte ihm mit, dass vor ihm ein anderer Zug (DPN 83825) stünde. Die Zugspitze befände sich ca. bei km"
+        },
+        {
+          "surface": "Bahnhof Pinneberg",
+          "char_start": 7522,
+          "char_end": 7539,
+          "heading": "4.1.1 Triebfahrzeugführer der RE 21073",
+          "page": 9,
+          "evidence": "die Lichtverhältnisse klar und ohne Einschränkungen. ## 4.1.1 Triebfahrzeugführer der RE 21073 Am Ausfahrsignal P5 im Bahnhof Pinneberg sei Zs 1 signalisiert worden. Der Tf sei am Ausfahrsignal vorbei gefahren. Als dieser erkannte, dass der Gleisabschnitt"
+        },
+        {
+          "surface": "Pinneberg",
+          "char_start": 7530,
+          "char_end": 7539,
+          "heading": "4.1.1 Triebfahrzeugführer der RE 21073",
+          "page": 9,
+          "evidence": "htverhältnisse klar und ohne Einschränkungen. ## 4.1.1 Triebfahrzeugführer der RE 21073 Am Ausfahrsignal P5 im Bahnhof Pinneberg sei Zs 1 signalisiert worden. Der Tf sei am Ausfahrsignal vorbei gefahren. Als dieser erkannte, dass der Gleisabschnitt"
+        },
+        {
+          "surface": "Betriebsstelle Pinneberg",
+          "char_start": 7884,
+          "char_end": 7908,
+          "heading": "4.3 Untersuchung der Infrastruktur",
+          "page": 10,
+          "evidence": "tet und den Zug (RE 21073) ca. 150 Meter vor dem Vorzug zum Stehen gebracht. ## 4.3 Untersuchung der Infrastruktur Die Betriebsstelle Pinneberg befindet sich in km 15,770 der Bahnstrecke Hamburg-Altona Kiel Hbf von km 15,181 bis km 16,894 (DB-Streckennr.: 1220)."
+        },
+        {
+          "surface": "Pinneberg",
+          "char_start": 7899,
+          "char_end": 7908,
+          "heading": "4.3 Untersuchung der Infrastruktur",
+          "page": 10,
+          "evidence": "(RE 21073) ca. 150 Meter vor dem Vorzug zum Stehen gebracht. ## 4.3 Untersuchung der Infrastruktur Die Betriebsstelle Pinneberg befindet sich in km 15,770 der Bahnstrecke Hamburg-Altona Kiel Hbf von km 15,181 bis km 16,894 (DB-Streckennr.: 1220)."
+        },
+        {
+          "surface": "Pinneberg",
+          "char_start": 8195,
+          "char_end": 8204,
+          "heading": "4.3 Untersuchung der Infrastruktur",
+          "page": 10,
+          "evidence": "art SpDrS60. Die Betriebsstelle ist mit einem Fahrdienstleiter besetzt. Abbildung 4: Auszug des Streckenbandes zwischen Pinneberg und Eidelstedt Quelle: DB Netz AG, bearbeitet durch EUB ## 4.4 Untersuchung von Fahrzeugen Weder am vorausgefahrenen Z"
+        },
+        {
+          "surface": "Bf Pinneberg",
+          "char_start": 8623,
+          "char_end": 8635,
+          "heading": "4.4.1 Fahrtverlauf (RE 21073)",
+          "page": 12,
+          "evidence": "zichtet. ## 4.4.1 Fahrtverlauf (RE 21073) Durch die Auswertung der EFR-Daten kann belegt werden, dass das Fahrzeug den Bf Pinneberg mit einer Geschwindigkeit von ca. 23 km/h unter Nutzung der Befehlstaste verließ. Die Beeinflussung des 2000 Hz-Magnete"
+        },
+        {
+          "surface": "Pinneberg",
+          "char_start": 8626,
+          "char_end": 8635,
+          "heading": "4.4.1 Fahrtverlauf (RE 21073)",
+          "page": 12,
+          "evidence": "htet. ## 4.4.1 Fahrtverlauf (RE 21073) Durch die Auswertung der EFR-Daten kann belegt werden, dass das Fahrzeug den Bf Pinneberg mit einer Geschwindigkeit von ca. 23 km/h unter Nutzung der Befehlstaste verließ. Die Beeinflussung des 2000 Hz-Magnete"
+        },
+        {
+          "surface": "Pinneberg",
+          "char_start": 14953,
+          "char_end": 14962,
+          "heading": "Soll/Ist-Vergleich:",
+          "page": 17,
+          "evidence": "ustand = Situation: 2. Grundstellungsversuch analog 5) war wiederholt erfolglos. Kap. 5 (1a) 11), Sollzustand = Der Fdl Pinneberg kontaktiert den Fdl der Gegenstelle und führt die Räu- mungsprüfung auf Zeit (RPZ) ein.. Kap. 5 (1a) 11), Istzustand ="
+        }
+      ]
+    },
+    {
+      "name": "Hamburg-Eidelstedt",
+      "surfaces": [
+        "Hamburg-Eidelstedt",
+        "Eidelstedt"
+      ],
+      "category": "station",
+      "relation": "section_endpoint",
+      "relation_detail": "section endpoint",
+      "confidence": 1.0,
+      "mentions": [
+        {
+          "surface": "Hamburg-Eidelstedt",
+          "char_start": 186,
+          "char_end": 204,
+          "heading": "Gefährliches Ereignis im Eisenbahnbetrieb",
+          "page": 1,
+          "evidence": "ulässige Einfahrt in einen besetz. Gleisabsch.. Datum:, 1 = 23.02.2016. Zeit:, 1 = 15:47 Uhr. Bahnhof:, 1 = Pinneberg - Hamburg-Eidelstedt. Streckennummer:, 1 = 1220. Kilometer:, 1 = 14,500 Unzulässige Einfahrt in einen besetz. Gleisabsch., 23.02.2016, Pin"
+        },
+        {
+          "surface": "Eidelstedt",
+          "char_start": 194,
+          "char_end": 204,
+          "heading": "Gefährliches Ereignis im Eisenbahnbetrieb",
+          "page": 1,
+          "evidence": "Einfahrt in einen besetz. Gleisabsch.. Datum:, 1 = 23.02.2016. Zeit:, 1 = 15:47 Uhr. Bahnhof:, 1 = Pinneberg - Hamburg-Eidelstedt. Streckennummer:, 1 = 1220. Kilometer:, 1 = 14,500 Unzulässige Einfahrt in einen besetz. Gleisabsch., 23.02.2016, Pin"
+        },
+        {
+          "surface": "Hamburg-Eidelstedt",
+          "char_start": 333,
+          "char_end": 351,
+          "heading": "Gefährliches Ereignis im Eisenbahnbetrieb",
+          "page": 1,
+          "evidence": "nnummer:, 1 = 1220. Kilometer:, 1 = 14,500 Unzulässige Einfahrt in einen besetz. Gleisabsch., 23.02.2016, Pinneberg - Hamburg-Eidelstedt ## Abkürzungsverzeichnis AEG, 1 = Allgemeines Eisenbahngesetz. BEU, 1 = Bundesstelle für Eisenbahnunfalluntersuchung."
+        },
+        {
+          "surface": "Eidelstedt",
+          "char_start": 341,
+          "char_end": 351,
+          "heading": "Gefährliches Ereignis im Eisenbahnbetrieb",
+          "page": 1,
+          "evidence": ", 1 = 1220. Kilometer:, 1 = 14,500 Unzulässige Einfahrt in einen besetz. Gleisabsch., 23.02.2016, Pinneberg - Hamburg-Eidelstedt ## Abkürzungsverzeichnis AEG, 1 = Allgemeines Eisenbahngesetz. BEU, 1 = Bundesstelle für Eisenbahnunfalluntersuchung."
+        },
+        {
+          "surface": "Hamburg-Eidelstedt",
+          "char_start": 1555,
+          "char_end": 1573,
+          "heading": "1.1 Kurzbeschreibung des Ereignisses",
+          "page": 6,
+          "evidence": "nisses Am 23.02.2016 gegen 15:44 Uhr wurde dem Zug RE 21073 in der Betriebsstelle Pinneberg auf der Strecke Pinneberg - Hamburg-Eidelstedt (DB-Streckennr.: 1220) die Zustimmung zur Ausfahrt durch Ersatzsignalbedienung (Zs1) in den besetzten Blockabsch"
+        },
+        {
+          "surface": "Eidelstedt",
+          "char_start": 1563,
+          "char_end": 1573,
+          "heading": "1.1 Kurzbeschreibung des Ereignisses",
+          "page": 6,
+          "evidence": "m 23.02.2016 gegen 15:44 Uhr wurde dem Zug RE 21073 in der Betriebsstelle Pinneberg auf der Strecke Pinneberg - Hamburg-Eidelstedt (DB-Streckennr.: 1220) die Zustimmung zur Ausfahrt durch Ersatzsignalbedienung (Zs1) in den besetzten Blockabsch"
+        },
+        {
+          "surface": "Hamburg-Eidelstedt",
+          "char_start": 2128,
+          "char_end": 2146,
+          "heading": "1.3 Ursache",
+          "page": 6,
+          "evidence": "durch einen anderen Fahrdienstleiters, zugelassen. ## 1.3 Ursache Auf Grund einer Blockstörung zwischen Pinneberg und Hamburg-Eidelstedt wurde dem Zug RE 21073 im Bf Pinneberg, ohne sich zu versichern ob der Zugfolgeabschnitt noch durch einen anderen Zug b"
+        },
+        {
+          "surface": "Eidelstedt",
+          "char_start": 2136,
+          "char_end": 2146,
+          "heading": "1.3 Ursache",
+          "page": 6,
+          "evidence": "inen anderen Fahrdienstleiters, zugelassen. ## 1.3 Ursache Auf Grund einer Blockstörung zwischen Pinneberg und Hamburg-Eidelstedt wurde dem Zug RE 21073 im Bf Pinneberg, ohne sich zu versichern ob der Zugfolgeabschnitt noch durch einen anderen Zug b"
+        },
+        {
+          "surface": "Hamburg-Eidelstedt",
+          "char_start": 6250,
+          "char_end": 6268,
+          "heading": "3.1 Hergang",
+          "page": 8,
+          "evidence": "g Gegen 14:40 Uhr durchfuhr eine Messfahrt (NbZ 91965) den Bahnhof Pinneberg aus Richtung Tornesch kommend, in Richtung Hamburg-Eidelstedt und hinterließ sowohl einfahr- als auch ausfahrseitig Gleisfreimeldestörungen in den achszählergesteuerten Abschnitten,"
+        },
+        {
+          "surface": "Eidelstedt",
+          "char_start": 6258,
+          "char_end": 6268,
+          "heading": "3.1 Hergang",
+          "page": 8,
+          "evidence": "14:40 Uhr durchfuhr eine Messfahrt (NbZ 91965) den Bahnhof Pinneberg aus Richtung Tornesch kommend, in Richtung Hamburg-Eidelstedt und hinterließ sowohl einfahr- als auch ausfahrseitig Gleisfreimeldestörungen in den achszählergesteuerten Abschnitten,"
+        },
+        {
+          "surface": "Hamburg-Eidelstedt",
+          "char_start": 6495,
+          "char_end": 6513,
+          "heading": "3.1 Hergang",
+          "page": 8,
+          "evidence": "Abschnitten, welche sich in Form einer dauerhaften Besetztmeldung äußerten. Die nachfolgenden 4 Zugfahrten in Richtung Hamburg-Eidelstedt wurden auf Ersatzsignal durchgeführt. Die Bedienung des gestörten (haltzeigenden) Ausfahrsignals P5, als auch die der B"
+        },
+        {
+          "surface": "Eidelstedt",
+          "char_start": 6503,
+          "char_end": 6513,
+          "heading": "3.1 Hergang",
+          "page": 8,
+          "evidence": "tten, welche sich in Form einer dauerhaften Besetztmeldung äußerten. Die nachfolgenden 4 Zugfahrten in Richtung Hamburg-Eidelstedt wurden auf Ersatzsignal durchgeführt. Die Bedienung des gestörten (haltzeigenden) Ausfahrsignals P5, als auch die der B"
+        },
+        {
+          "surface": "Eidelstedt",
+          "char_start": 8209,
+          "char_end": 8219,
+          "heading": "4.3 Untersuchung der Infrastruktur",
+          "page": 10,
+          "evidence": "ie Betriebsstelle ist mit einem Fahrdienstleiter besetzt. Abbildung 4: Auszug des Streckenbandes zwischen Pinneberg und Eidelstedt Quelle: DB Netz AG, bearbeitet durch EUB ## 4.4 Untersuchung von Fahrzeugen Weder am vorausgefahrenen Zug DPN 83825 no"
+        },
+        {
+          "surface": "Hamburg-Eidelstedt",
+          "char_start": 10747,
+          "char_end": 10765,
+          "heading": "4.6.2 Betriebliche Handlungen",
+          "page": 14,
+          "evidence": "Räumungsprüfung der Streckenabschnitte durchzuführen. Im Einzelnen handelt es sich hierbei um 4 Zugfahrten in Richtung Hamburg-Eidelstedt, welche auf Ersatzsignal durchgeführt wurden. Diese waren gegen 14:57 der DPN 75531, gegen 15:06 der EK 53362,"
+        },
+        {
+          "surface": "Eidelstedt",
+          "char_start": 10755,
+          "char_end": 10765,
+          "heading": "4.6.2 Betriebliche Handlungen",
+          "page": 14,
+          "evidence": "sprüfung der Streckenabschnitte durchzuführen. Im Einzelnen handelt es sich hierbei um 4 Zugfahrten in Richtung Hamburg-Eidelstedt, welche auf Ersatzsignal durchgeführt wurden. Diese waren gegen 14:57 der DPN 75531, gegen 15:06 der EK 53362,"
+        },
+        {
+          "surface": "Hamburg-Eidelstedt",
+          "char_start": 11390,
+          "char_end": 11408,
+          "heading": "Soll/Ist-Vergleich:",
+          "page": 15,
+          "evidence": "oll/Ist-Vergleich: , Sollzustand = Situation: Zug NbZ 91965 hinterlässt Besetztanzeigen im Ausfahrblockab- schnitt Ri. Hamburg-Eidelstedt, sowie in den Blockabschnitten 34 und 32 der nachfolgende Zug DPN 75531 steht mit der Zugspitze vor dem Halt zeigenden"
+        },
+        {
+          "surface": "Eidelstedt",
+          "char_start": 11398,
+          "char_end": 11408,
+          "heading": "Soll/Ist-Vergleich:",
+          "page": 15,
+          "evidence": "Vergleich: , Sollzustand = Situation: Zug NbZ 91965 hinterlässt Besetztanzeigen im Ausfahrblockab- schnitt Ri. Hamburg-Eidelstedt, sowie in den Blockabschnitten 34 und 32 der nachfolgende Zug DPN 75531 steht mit der Zugspitze vor dem Halt zeigenden"
+        },
+        {
+          "surface": "Hamburg-Eidelstedt",
+          "char_start": 11645,
+          "char_end": 11663,
+          "heading": "Soll/Ist-Vergleich:",
+          "page": 15,
+          "evidence": "en Ausfahrsignal P5. , Istzustand = Situation: Zug NbZ 91965 hinterlässt Besetztanzeigen im Ausfahrblockab- schnitt Ri. Hamburg-Eidelstedt, sowie in den Blockabschnitten 34 und 32 der nachfolgende Zug DPN 75531 steht mit der Zugspitze vor dem Halt zeigenden"
+        },
+        {
+          "surface": "Eidelstedt",
+          "char_start": 11653,
+          "char_end": 11663,
+          "heading": "Soll/Ist-Vergleich:",
+          "page": 15,
+          "evidence": "hrsignal P5. , Istzustand = Situation: Zug NbZ 91965 hinterlässt Besetztanzeigen im Ausfahrblockab- schnitt Ri. Hamburg-Eidelstedt, sowie in den Blockabschnitten 34 und 32 der nachfolgende Zug DPN 75531 steht mit der Zugspitze vor dem Halt zeigenden"
+        },
+        {
+          "surface": "Hamburg-Eidelstedt",
+          "char_start": 16773,
+          "char_end": 16791,
+          "heading": "Soll/Ist-Vergleich:",
+          "page": 18,
+          "evidence": "- und Störungsbuch ist jeweils um 15:00 Uhr und 15:12 Uhr eine Rotausleuchtung des Abschnitts P (Ausfahrten in Richtung Hamburg-Eidelstedt) dokumentiert. Die zentrale Entstörungsstelle (EVZS) wurde um 15:12 Uhr und 15:13 Uhr verständigt. Bis zum Eintreffen d"
+        },
+        {
+          "surface": "Eidelstedt",
+          "char_start": 16781,
+          "char_end": 16791,
+          "heading": "Soll/Ist-Vergleich:",
+          "page": 18,
+          "evidence": "örungsbuch ist jeweils um 15:00 Uhr und 15:12 Uhr eine Rotausleuchtung des Abschnitts P (Ausfahrten in Richtung Hamburg-Eidelstedt) dokumentiert. Die zentrale Entstörungsstelle (EVZS) wurde um 15:12 Uhr und 15:13 Uhr verständigt. Bis zum Eintreffen d"
+        }
+      ]
+    },
+    {
+      "name": "14,500",
+      "surfaces": [
+        "14,500",
+        "km 14,500"
+      ],
+      "category": "kilometre post",
+      "relation": "site",
+      "relation_detail": "stopping point of RE 21073",
+      "confidence": 1.0,
+      "mentions": [
+        {
+          "surface": "14,500",
+          "char_start": 249,
+          "char_end": 255,
+          "heading": "Gefährliches Ereignis im Eisenbahnbetrieb",
+          "page": 1,
+          "evidence": "02.2016. Zeit:, 1 = 15:47 Uhr. Bahnhof:, 1 = Pinneberg - Hamburg-Eidelstedt. Streckennummer:, 1 = 1220. Kilometer:, 1 = 14,500 Unzulässige Einfahrt in einen besetz. Gleisabsch., 23.02.2016, Pinneberg - Hamburg-Eidelstedt ## Abkürzungsverzeichn"
+        },
+        {
+          "surface": "km 14,500",
+          "char_start": 6928,
+          "char_end": 6937,
+          "heading": "3.1 Hergang",
+          "page": 8,
+          "evidence": "erg und teilte ihm mit, dass vor ihm ein anderer Zug (DPN 83825) stünde. Die Zugspitze befände sich ca. bei km 14,500 und die Entfernung zum Ende des vor ihm stehenden Zuges betrüge ca. 150 m. Abbildung 2: Skizze Bahnhofskopf Ri. Hamburg"
+        },
+        {
+          "surface": "14,500",
+          "char_start": 6931,
+          "char_end": 6937,
+          "heading": "3.1 Hergang",
+          "page": 8,
+          "evidence": "und teilte ihm mit, dass vor ihm ein anderer Zug (DPN 83825) stünde. Die Zugspitze befände sich ca. bei km 14,500 und die Entfernung zum Ende des vor ihm stehenden Zuges betrüge ca. 150 m. Abbildung 2: Skizze Bahnhofskopf Ri. Hamburg"
+        }
+      ]
+    },
+    {
+      "name": "Ausfahrsignal P5",
+      "surfaces": [
+        "Ausfahrsignal P5",
+        "Ausfahrsignals P5",
+        "P5",
+        "Ausfahrsignal (P5)"
+      ],
+      "category": "signal",
+      "relation": "site",
+      "relation_detail": "passed on substitute signal",
+      "confidence": 1.0,
+      "mentions": [
+        {
+          "surface": "Ausfahrsignals P5",
+          "char_start": 6596,
+          "char_end": 6613,
+          "heading": "3.1 Hergang",
+          "page": 8,
+          "evidence": "ahrten in Richtung Hamburg-Eidelstedt wurden auf Ersatzsignal durchgeführt. Die Bedienung des gestörten (haltzeigenden) Ausfahrsignals P5, als auch die der Blocksignale (Sbk 34 und Sbk 32) fand mittels Zs 1-Bedienung statt. Gegen 15:47 Uhr meldete sich der"
+        },
+        {
+          "surface": "P5",
+          "char_start": 6611,
+          "char_end": 6613,
+          "heading": "3.1 Hergang",
+          "page": 8,
+          "evidence": "ung Hamburg-Eidelstedt wurden auf Ersatzsignal durchgeführt. Die Bedienung des gestörten (haltzeigenden) Ausfahrsignals P5, als auch die der Blocksignale (Sbk 34 und Sbk 32) fand mittels Zs 1-Bedienung statt. Gegen 15:47 Uhr meldete sich der"
+        },
+        {
+          "surface": "Ausfahrsignal P5",
+          "char_start": 7502,
+          "char_end": 7518,
+          "heading": "4.1.1 Triebfahrzeugführer der RE 21073",
+          "page": 9,
+          "evidence": "nd der Uhrzeit waren die Lichtverhältnisse klar und ohne Einschränkungen. ## 4.1.1 Triebfahrzeugführer der RE 21073 Am Ausfahrsignal P5 im Bahnhof Pinneberg sei Zs 1 signalisiert worden. Der Tf sei am Ausfahrsignal vorbei gefahren. Als dieser erkannte, da"
+        },
+        {
+          "surface": "P5",
+          "char_start": 7516,
+          "char_end": 7518,
+          "heading": "4.1.1 Triebfahrzeugführer der RE 21073",
+          "page": 9,
+          "evidence": "waren die Lichtverhältnisse klar und ohne Einschränkungen. ## 4.1.1 Triebfahrzeugführer der RE 21073 Am Ausfahrsignal P5 im Bahnhof Pinneberg sei Zs 1 signalisiert worden. Der Tf sei am Ausfahrsignal vorbei gefahren. Als dieser erkannte, da"
+        },
+        {
+          "surface": "Ausfahrsignal (P5)",
+          "char_start": 8760,
+          "char_end": 8778,
+          "heading": "4.4.1 Fahrtverlauf (RE 21073)",
+          "page": 12,
+          "evidence": "einer Geschwindigkeit von ca. 23 km/h unter Nutzung der Befehlstaste verließ. Die Beeinflussung des 2000 Hz-Magneten am Ausfahrsignal (P5) ist registriert. Nach Verlassen des Weichenbereiches erhöhte das Fahrzeug seine Geschwindigkeit bis auf ca. 32 km/h. Be"
+        },
+        {
+          "surface": "P5",
+          "char_start": 8775,
+          "char_end": 8777,
+          "heading": "4.4.1 Fahrtverlauf (RE 21073)",
+          "page": 12,
+          "evidence": "igkeit von ca. 23 km/h unter Nutzung der Befehlstaste verließ. Die Beeinflussung des 2000 Hz-Magneten am Ausfahrsignal (P5) ist registriert. Nach Verlassen des Weichenbereiches erhöhte das Fahrzeug seine Geschwindigkeit bis auf ca. 32 km/h. B"
+        },
+        {
+          "surface": "Ausfahrsignal P5",
+          "char_start": 11528,
+          "char_end": 11544,
+          "heading": "Soll/Ist-Vergleich:",
+          "page": 15,
+          "evidence": ", sowie in den Blockabschnitten 34 und 32 der nachfolgende Zug DPN 75531 steht mit der Zugspitze vor dem Halt zeigenden Ausfahrsignal P5. , Istzustand = Situation: Zug NbZ 91965 hinterlässt Besetztanzeigen im Ausfahrblockab- schnitt Ri. Hamburg-Eidelstedt,"
+        },
+        {
+          "surface": "P5",
+          "char_start": 11542,
+          "char_end": 11544,
+          "heading": "Soll/Ist-Vergleich:",
+          "page": 15,
+          "evidence": "Blockabschnitten 34 und 32 der nachfolgende Zug DPN 75531 steht mit der Zugspitze vor dem Halt zeigenden Ausfahrsignal P5. , Istzustand = Situation: Zug NbZ 91965 hinterlässt Besetztanzeigen im Ausfahrblockab- schnitt Ri. Hamburg-Eidelstedt,"
+        },
+        {
+          "surface": "Ausfahrsignal P5",
+          "char_start": 11783,
+          "char_end": 11799,
+          "heading": "Soll/Ist-Vergleich:",
+          "page": 15,
+          "evidence": ", sowie in den Blockabschnitten 34 und 32 der nachfolgende Zug DPN 75531 steht mit der Zugspitze vor dem Halt zeigenden Ausfahrsignal P5. laut Ril 408.0622 (1), Sollzustand = 1) Der Fahrdienstleiter (Fdl) selbsttätigen Blocksignale Sbk 32 sperren und Merkh"
+        },
+        {
+          "surface": "P5",
+          "char_start": 11797,
+          "char_end": 11799,
+          "heading": "Soll/Ist-Vergleich:",
+          "page": 15,
+          "evidence": "Blockabschnitten 34 und 32 der nachfolgende Zug DPN 75531 steht mit der Zugspitze vor dem Halt zeigenden Ausfahrsignal P5. laut Ril 408.0622 (1), Sollzustand = 1) Der Fahrdienstleiter (Fdl) selbsttätigen Blocksignale Sbk 32 sperren und Merkh"
+        },
+        {
+          "surface": "P5",
+          "char_start": 14309,
+          "char_end": 14311,
+          "heading": "Soll/Ist-Vergleich:",
+          "page": 16,
+          "evidence": "= 7). , Sollzustand = Der Fdl bedient die Ersatzsignale für das Ausfahr- und die Blocksignale. , Istzustand = Zs 1 für P5, Sbk 34 und Sbk 32 erteilt. , = 8). , Sollzustand = Der Fdl führt die Einzelräumungsprü- fung (ERP) für Zug DPN 75531"
+        }
+      ]
+    },
+    {
+      "name": "Sbk 34",
+      "surfaces": [
+        "Sbk 34",
+        "Blocksignal (Sbk 34)",
+        "Blocksignals Sbk 34",
+        "Blocksignale (Sbk 34 und Sbk 32)"
+      ],
+      "category": "signal",
+      "relation": "site",
+      "relation_detail": "signal where preceding train was stopped",
+      "confidence": 0.95,
+      "mentions": [
+        {
+          "surface": "Blocksignale (Sbk 34 und Sbk 32)",
+          "char_start": 6632,
+          "char_end": 6664,
+          "heading": "3.1 Hergang",
+          "page": 8,
+          "evidence": "t wurden auf Ersatzsignal durchgeführt. Die Bedienung des gestörten (haltzeigenden) Ausfahrsignals P5, als auch die der Blocksignale (Sbk 34 und Sbk 32) fand mittels Zs 1-Bedienung statt. Gegen 15:47 Uhr meldete sich der Triebfahrzeugführer der RE 21073 über Zugfunk beim"
+        },
+        {
+          "surface": "Sbk 34",
+          "char_start": 6646,
+          "char_end": 6652,
+          "heading": "3.1 Hergang",
+          "page": 8,
+          "evidence": "rsatzsignal durchgeführt. Die Bedienung des gestörten (haltzeigenden) Ausfahrsignals P5, als auch die der Blocksignale (Sbk 34 und Sbk 32) fand mittels Zs 1-Bedienung statt. Gegen 15:47 Uhr meldete sich der Triebfahrzeugführer der RE 21073 über Z"
+        },
+        {
+          "surface": "Blocksignal (Sbk 34)",
+          "char_start": 8940,
+          "char_end": 8960,
+          "heading": "4.4.1 Fahrtverlauf (RE 21073)",
+          "page": 12,
+          "evidence": "enbereiches erhöhte das Fahrzeug seine Geschwindigkeit bis auf ca. 32 km/h. Bei einer Entfernung von ca. 1100 m vor dem Blocksignal (Sbk 34) verlangsamte der Zug, sodass die Geschwindigkeit in Höhe des Blockvorsignals ca. 29 km/h betrug. Durch ein weiteres"
+        },
+        {
+          "surface": "Sbk 34",
+          "char_start": 8953,
+          "char_end": 8959,
+          "heading": "4.4.1 Fahrtverlauf (RE 21073)",
+          "page": 12,
+          "evidence": "rhöhte das Fahrzeug seine Geschwindigkeit bis auf ca. 32 km/h. Bei einer Entfernung von ca. 1100 m vor dem Blocksignal (Sbk 34) verlangsamte der Zug, sodass die Geschwindigkeit in Höhe des Blockvorsignals ca. 29 km/h betrug. Durch ein weiteres"
+        },
+        {
+          "surface": "Sbk 34",
+          "char_start": 11975,
+          "char_end": 11981,
+          "heading": "Soll/Ist-Vergleich:",
+          "page": 15,
+          "evidence": "leiter (Fdl) selbsttätigen Blocksignale Sbk 32 sperren und Merkhinweise. laut Ril 408.0622 (1), Istzustand = muss die Sbk 34 und keine Sperrung der Blocksignale kein Anbringen der Merkhinweise. laut Ril 408.0622 (1), Sollzustand = 2) Der Fdl mu"
+        },
+        {
+          "surface": "Sbk 34",
+          "char_start": 14313,
+          "char_end": 14319,
+          "heading": "Soll/Ist-Vergleich:",
+          "page": 16,
+          "evidence": "). , Sollzustand = Der Fdl bedient die Ersatzsignale für das Ausfahr- und die Blocksignale. , Istzustand = Zs 1 für P5, Sbk 34 und Sbk 32 erteilt. , = 8). , Sollzustand = Der Fdl führt die Einzelräumungsprü- fung (ERP) für Zug DPN 75531 durch. ,"
+        },
+        {
+          "surface": "Sbk 34",
+          "char_start": 18419,
+          "char_end": 18425,
+          "heading": "Soll/Ist-Vergleich:",
+          "page": 18,
+          "evidence": "über die Standorte der jeweiligen Züge und den Besetztzustand der gestörten Blockabschnitte, vergaß den vor Sbk 34 stehenden Zug DPN 83825 und ließ Zug RE 21073 in den Abschnitt ein. Es war ein starker Mangel in der Handlungssicherhei"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,1672 @@
+{
+  "doc_id": "HU-10161",
+  "model_version": "gemini-3.7-flash",
+  "entities": [
+    {
+      "name": "100a",
+      "surfaces": [
+        "100a",
+        "100a sz. Budapest (Nyugati) - Cegléd - Szolnok vasútvonal",
+        "100a sz. vasútvonal"
+      ],
+      "category": "line",
+      "relation": "site",
+      "relation_detail": "line of accident location",
+      "confidence": 1.0,
+      "mentions": [
+        {
+          "surface": "100a",
+          "char_start": 7613,
+          "char_end": 7617,
+          "heading": "3.1.3 Az esemény helyszíne",
+          "page": 8,
+          "evidence": "n a földkúpnak történő ütközés okainak a feltárása volt. ## 3.1.3 Az esemény helyszíne Szolnok A és B elágazás a 100a sz. Budapest (Nyugati) - Cegléd - Szolnok vasútvonalon fekvő nyíltvonali szolgálati hely (pályaelágazás),"
+        },
+        {
+          "surface": "100a",
+          "char_start": 7833,
+          "char_end": 7837,
+          "heading": "3.1.3 Az esemény helyszíne",
+          "page": 8,
+          "evidence": "hely (pályaelágazás), Szolnok-Rendező állomás ezeken keresztül érhető el kezdőpont felől közvetlenül a fővonalról. A 100a sz. vasútvonal jobbjáratú, kétvágányú, villamosított vasútvonal, melyről Szolnok A elágazásnál és a Szolnok"
+        },
+        {
+          "surface": "100a sz. vasútvonal",
+          "char_start": 7833,
+          "char_end": 7854,
+          "heading": "3.1.3 Az esemény helyszíne",
+          "page": 8,
+          "evidence": "hely (pályaelágazás), Szolnok-Rendező állomás ezeken keresztül érhető el kezdőpont felől közvetlenül a fővonalról. A 100a sz. vasútvonal jobbjáratú, kétvágányú, villamosított vasútvonal, melyről Szolnok A elágazásnál és a Szolnok B elágazásnál"
+        }
+      ]
+    },
+    {
+      "name": "Szolnok B elágazás",
+      "surfaces": [
+        "Szolnok B elágazás",
+        "Szolnok B elágazásban",
+        "Szolnok B elágazásból",
+        "Szolnok B",
+        "B elágazás",
+        "B elágazásból",
+        "B elágazáson",
+        "A-B elágazás"
+      ],
+      "category": "junction",
+      "relation": "site",
+      "relation_detail": "accident site",
+      "confidence": 1.0,
+      "mentions": [
+        {
+          "surface": "Szolnok B elágazásban",
+          "char_start": 2132,
+          "char_end": 2155,
+          "heading": "1. ÖSSZEFOGLALÁS",
+          "page": 5,
+          "evidence": ". december 7-én, 23 óra 30 perckor a korábban Szolnok-Rendezőből a 'kijáró vágányon' kihaladó 45999 sz. tehervonat Szolnok B elágazásban a \"Megállj!\" jelzést adó 'K' jelű főjelző mellett mobiltelefonon kapott engedéllyel elhaladt, majd a B/4 sz. védőállá"
+        },
+        {
+          "surface": "Szolnok B",
+          "char_start": 2132,
+          "char_end": 2142,
+          "heading": "1. ÖSSZEFOGLALÁS",
+          "page": 5,
+          "evidence": ". december 7-én, 23 óra 30 perckor a korábban Szolnok-Rendezőből a 'kijáró vágányon' kihaladó 45999 sz. tehervonat Szolnok B elágazásban a \"Megállj!\" jelzést adó 'K' jelű főjelző mellett mobiltelefonon kapott engedéllyel elhaladt, majd a B/4"
+        },
+        {
+          "surface": "Szolnok B elágazás",
+          "char_start": 3438,
+          "char_end": 3456,
+          "heading": "1. ÖSSZEFOGLALÁS",
+          "page": 5,
+          "evidence": "más melyik jelzőjénél állt, majd a 45999 sz. vonat mozdonyvezetője a kapott engedély alapján elindult és elhaladt Szolnok B elágazás 'K' jelű bejárati jelzője mellett, annak ellenére, hogy a telefonban nem a 'K' jelű bejárati jelző, hanem a jelző jelöl"
+        },
+        {
+          "surface": "Szolnok B",
+          "char_start": 3438,
+          "char_end": 3447,
+          "heading": "1. ÖSSZEFOGLALÁS",
+          "page": 5,
+          "evidence": "más melyik jelzőjénél állt, majd a 45999 sz. vonat mozdonyvezetője a kapott engedély alapján elindult és elhaladt Szolnok B elágazás 'K' jelű bejárati jelzője mellett, annak ellenére, hogy a telefonban nem a 'K' jelű bejárati jelző, hanem a je"
+        },
+        {
+          "surface": "B elágazás",
+          "char_start": 3446,
+          "char_end": 3456,
+          "heading": "1. ÖSSZEFOGLALÁS",
+          "page": 5,
+          "evidence": "yik jelzőjénél állt, majd a 45999 sz. vonat mozdonyvezetője a kapott engedély alapján elindult és elhaladt Szolnok B elágazás 'K' jelű bejárati jelzője mellett, annak ellenére, hogy a telefonban nem a 'K' jelű bejárati jelző, hanem a jelző jelöl"
+        },
+        {
+          "surface": "Szolnok B elágazásban",
+          "char_start": 6875,
+          "char_end": 6898,
+          "heading": "3.1 Az esemény leírása",
+          "page": 8,
+          "evidence": ". december 7-én, 23 óra 30 perckor a korábban Szolnok-Rendezőből a 'kijáró vágányon' kihaladó 45999 sz. tehervonat Szolnok B elágazásban a \"Megállj!\" jelzést adó 'K' jelű főjelző mellett mobiltelefonon kapott engedéllyel elhaladt, majd a B/4 sz. védőállá"
+        },
+        {
+          "surface": "Szolnok B",
+          "char_start": 6875,
+          "char_end": 6885,
+          "heading": "3.1 Az esemény leírása",
+          "page": 8,
+          "evidence": ". december 7-én, 23 óra 30 perckor a korábban Szolnok-Rendezőből a 'kijáró vágányon' kihaladó 45999 sz. tehervonat Szolnok B elágazásban a \"Megállj!\" jelzést adó 'K' jelű főjelző mellett mobiltelefonon kapott engedéllyel elhaladt, majd a B/4"
+        },
+        {
+          "surface": "B elágazás",
+          "char_start": 7597,
+          "char_end": 7608,
+          "heading": "3.1.3 Az esemény helyszíne",
+          "page": 8,
+          "evidence": "ennek megfelelően a földkúpnak történő ütközés okainak a feltárása volt. ## 3.1.3 Az esemény helyszíne Szolnok A és B elágazás a 100a sz. Budapest (Nyugati) - Cegléd - Szolnok vasútvonalon fekvő nyíltvonali szolgálati hely (pályaelá"
+        },
+        {
+          "surface": "Szolnok B",
+          "char_start": 7949,
+          "char_end": 7959,
+          "heading": "3.1.3 Az esemény helyszíne",
+          "page": 8,
+          "evidence": "A 100a sz. vasútvonal jobbjáratú, kétvágányú, villamosított vasútvonal, melyről Szolnok A elágazásnál és a Szolnok B elágazásnál egy-egy egyvágányú, villamosított vágány ágazik ki Szolnok-Rendező állomás felé: -  A Szolnok A elág"
+        },
+        {
+          "surface": "Szolnok B",
+          "char_start": 8358,
+          "char_end": 8368,
+          "heading": "3.1.3 Az esemény helyszíne",
+          "page": 9,
+          "evidence": "zon a térköz határán irányonként egy-egy fehér árbocú önműködő biztosított térközjelző ('M1' és 'M2') található. -  A Szolnok B elágazást Szolnok-Rendezővel összekötő vágányszakasz helyi megnevezése ceglédi vagy abonyi ' kijáró vágány '. A vág"
+        },
+        {
+          "surface": "Szolnok B elágazásban",
+          "char_start": 8617,
+          "char_end": 8640,
+          "heading": "3.1.3 Az esemény helyszíne",
+          "page": 9,
+          "evidence": "z nincs térközökre bontva, így térközjelző nem található ezen a vágányszakaszon. A baleset bekövetkezésének helyén, Szolnok B elágazásban egy egyszerű vágánykapcsolat és egy védőváltón keresztül kiágazó csonakvágány található, mely földkúpban végző"
+        },
+        {
+          "surface": "Szolnok B",
+          "char_start": 8617,
+          "char_end": 8627,
+          "heading": "3.1.3 Az esemény helyszíne",
+          "page": 9,
+          "evidence": "z nincs térközökre bontva, így térközjelző nem található ezen a vágányszakaszon. A baleset bekövetkezésének helyén, Szolnok B elágazásban egy egyszerű vágánykapcsolat és egy védőváltón keresztül kiágazó csonakvágány található, mely föl"
+        },
+        {
+          "surface": "B elágazás",
+          "char_start": 8815,
+          "char_end": 8825,
+          "heading": "3.1.3 Az esemény helyszíne",
+          "page": 9,
+          "evidence": "eresztül kiágazó csonakvágány található, mely földkúpban végződik. 2. ábra: az esemény közelebbi helye (Szolnok A és B elágazás) ## 3.1.5 Egyéb következmények A kisiklott vonat elzárta Szolnok-Rendező felől a 'ceglédi kijáró' vágányt. 2"
+        },
+        {
+          "surface": "Szolnok B elágazásból",
+          "char_start": 8982,
+          "char_end": 9003,
+          "heading": "3.1.5 Egyéb következmények",
+          "page": 10,
+          "evidence": "isiklott vonat elzárta Szolnok-Rendező felől a 'ceglédi kijáró' vágányt. 2021. december 8-án, 5 óra 30 perckor Szolnok B elágazásból a vonat szerelvényét - a mozdony és az első kocsi kivételével - az I. sz. tartalék visszahúzta, így ekkor a 'ceglédi ki"
+        },
+        {
+          "surface": "Szolnok B",
+          "char_start": 8982,
+          "char_end": 8991,
+          "heading": "3.1.5 Egyéb következmények",
+          "page": 10,
+          "evidence": "isiklott vonat elzárta Szolnok-Rendező felől a 'ceglédi kijáró' vágányt. 2021. december 8-án, 5 óra 30 perckor Szolnok B elágazásból a vonat szerelvényét - a mozdony és az első kocsi kivételével - az I. sz. tartalék visszahúzta, így ekkor a"
+        },
+        {
+          "surface": "B elágazásból",
+          "char_start": 8990,
+          "char_end": 9003,
+          "heading": "3.1.5 Egyéb következmények",
+          "page": 10,
+          "evidence": "vonat elzárta Szolnok-Rendező felől a 'ceglédi kijáró' vágányt. 2021. december 8-án, 5 óra 30 perckor Szolnok B elágazásból a vonat szerelvényét - a mozdony és az első kocsi kivételével - az I. sz. tartalék visszahúzta, így ekkor a 'ceglédi ki"
+        },
+        {
+          "surface": "Szolnok B elágazás",
+          "char_start": 11584,
+          "char_end": 11602,
+          "heading": "3.2.1 Az esemény előtti történések",
+          "page": 11,
+          "evidence": "yon' közlekedve a 45999 sz. vonat vezetőállás-jelzőjén '0' (nulla) jelzés jelent meg. - 23:20 A 45999 sz. vonat megállt Szolnok B elágazás vörös fénnyel 'Megállj!' jelzést adó 'K' jelű bejárati jelzője előtt, a vezetőállás jelzőn ennek megfelelően '0' jelzés"
+        },
+        {
+          "surface": "Szolnok B",
+          "char_start": 11584,
+          "char_end": 11593,
+          "heading": "3.2.1 Az esemény előtti történések",
+          "page": 11,
+          "evidence": "yon' közlekedve a 45999 sz. vonat vezetőállás-jelzőjén '0' (nulla) jelzés jelent meg. - 23:20 A 45999 sz. vonat megállt Szolnok B elágazás vörös fénnyel 'Megállj!' jelzést adó 'K' jelű bejárati jelzője előtt, a vezetőállás jelzőn ennek megfelelően '"
+        },
+        {
+          "surface": "B elágazás",
+          "char_start": 11592,
+          "char_end": 11602,
+          "heading": "3.2.1 Az esemény előtti történések",
+          "page": 11,
+          "evidence": "lekedve a 45999 sz. vonat vezetőállás-jelzőjén '0' (nulla) jelzés jelent meg. - 23:20 A 45999 sz. vonat megállt Szolnok B elágazás vörös fénnyel 'Megállj!' jelzést adó 'K' jelű bejárati jelzője előtt, a vezetőállás jelzőn ennek megfelelően '0' jelzés"
+        },
+        {
+          "surface": "Szolnok B elágazás",
+          "char_start": 13489,
+          "char_end": 13507,
+          "heading": "3.2.2 Az esemény lefolyása",
+          "page": 11,
+          "evidence": "telefont. - 23:25 A 45999 sz. vonat mozdonyvezetője megindult a vonatával, majd 11 km/h sebességgel elhaladt Szolnok B elágazás egy vörös fénnyel 'Megállj!' jelzést adó 'K' jelű bejárati jelzője mellett, ezért a vezetőállás jelzőn megjele"
+        },
+        {
+          "surface": "Szolnok B",
+          "char_start": 13489,
+          "char_end": 13498,
+          "heading": "3.2.2 Az esemény lefolyása",
+          "page": 11,
+          "evidence": "telefont. - 23:25 A 45999 sz. vonat mozdonyvezetője megindult a vonatával, majd 11 km/h sebességgel elhaladt Szolnok B elágazás egy vörös fénnyel 'Megállj!' jelzést adó 'K' jelű bejárati jelzője mellett, ezért a vezetőállás jelzőn"
+        },
+        {
+          "surface": "B elágazás",
+          "char_start": 13497,
+          "char_end": 13507,
+          "heading": "3.2.2 Az esemény lefolyása",
+          "page": 11,
+          "evidence": "t. - 23:25 A 45999 sz. vonat mozdonyvezetője megindult a vonatával, majd 11 km/h sebességgel elhaladt Szolnok B elágazás egy vörös fénnyel 'Megállj!' jelzést adó 'K' jelű bejárati jelzője mellett, ezért a vezetőállás jelzőn megjele"
+        },
+        {
+          "surface": "B elágazásból",
+          "char_start": 14286,
+          "char_end": 14299,
+          "heading": "3.2.2 Az esemény lefolyása",
+          "page": 12,
+          "evidence": "yvezető a kérésének megfelelően felhívja őt, ez azonban már csak a baleset bekövetkezése után történt meg. - 23:26 A-B elágazásból azzal hívták fel a főrendelkezőt, hogy a 45999 sz. vonat a 'kijáró vágányról' behaladt a csonkavágányra. A beszélgetésb"
+        },
+        {
+          "surface": "B elágazáson",
+          "char_start": 14954,
+          "char_end": 14966,
+          "heading": "3.2.2 Az esemény lefolyása",
+          "page": 12,
+          "evidence": "vonat a földkúpba ütközve kisiklott és megállt. - 23:28 A fővonal bal vágányán közlekedő 26247 sz. tehervonat áthaladt B elágazáson. ## 2021.12.08. - 01:45 A Vb megkezdte a helyszíni szemléjét. - 02:30 A Vb engedélyt adott a baleseti helyszín bontásá"
+        },
+        {
+          "surface": "B elágazásból",
+          "char_start": 15207,
+          "char_end": 15220,
+          "heading": "2021.12.08.",
+          "page": 12,
+          "evidence": "a, a helyreállítás megkezdésére. - 05:30 A 45999 sz. tehervonat szerelvényét - a mozdony és az első kocsi kivételével - B elágazásból visszahúzták, így a ceglédi 'kijáró vágány' ismét járhatóvá vált. ## 4.2.1 A biztosítóberendezés Az eset idején az"
+        },
+        {
+          "surface": "B elágazás",
+          "char_start": 21761,
+          "char_end": 21772,
+          "heading": "4.3.2.1 A főrendelkező tevékenysége",
+          "page": 16,
+          "evidence": "vezetőnél arra, hogy ugye nem B elágazásban van. Sajnos azonban rendkívül szakszerűtlen módon a kérdésében B elágazás bejárati jelzőjére a 'kijáró vágány' kijárati jelzőjeként hivatkozott. Ez egyrészt a vágány helyi elnevezéséne"
+        },
+        {
+          "surface": "Szolnok B elágazás",
+          "char_start": 23265,
+          "char_end": 23283,
+          "heading": "4.3.2.1 A főrendelkező tevékenysége",
+          "page": 16,
+          "evidence": "vel a mozdonyvezető vonatával nem Szolnok-Rendező 'magasfogadó' vágánycsoportjának 'KI' jelű kijárati jelzőjénél, hanem Szolnok B elágazás 'K' jelű bejárati jelzőjénél állt, a mozdonyvezetőnek valójában A-B elágazás forgalmi szolgálattevőjével kellet"
+        },
+        {
+          "surface": "Szolnok B",
+          "char_start": 23265,
+          "char_end": 23274,
+          "heading": "4.3.2.1 A főrendelkező tevékenysége",
+          "page": 16,
+          "evidence": "vel a mozdonyvezető vonatával nem Szolnok-Rendező 'magasfogadó' vágánycsoportjának 'KI' jelű kijárati jelzőjénél, hanem Szolnok B elágazás 'K' jelű bejárati jelzőjénél állt, a mozdonyvezetőnek valójában A-B elágazás forgalmi szolgálattevőjév"
+        },
+        {
+          "surface": "B elágazás",
+          "char_start": 23273,
+          "char_end": 23283,
+          "heading": "4.3.2.1 A főrendelkező tevékenysége",
+          "page": 16,
+          "evidence": "zdonyvezető vonatával nem Szolnok-Rendező 'magasfogadó' vágánycsoportjának 'KI' jelű kijárati jelzőjénél, hanem Szolnok B elágazás 'K' jelű bejárati jelzőjénél állt, a mozdonyvezetőnek valójában A-B elágazás forgalmi szolgálattevőjével kellet"
+        },
+        {
+          "surface": "A-B elágazás",
+          "char_start": 23354,
+          "char_end": 23367,
+          "heading": "4.3.2.1 A főrendelkező tevékenysége",
+          "page": 16,
+          "evidence": "elű kijárati jelzőjénél, hanem Szolnok B elágazás 'K' jelű bejárati jelzőjénél állt, a mozdonyvezetőnek valójában A-B elágazás forgalmi szolgálattevőjével kellett volna felvennie a kapcsolatot, hiszen ténylegesen ő kezeli a 'K' jelű jelzőt. ##"
+        },
+        {
+          "surface": "B elágazás",
+          "char_start": 23356,
+          "char_end": 23367,
+          "heading": "4.3.2.1 A főrendelkező tevékenysége",
+          "page": 16,
+          "evidence": "ű kijárati jelzőjénél, hanem Szolnok B elágazás 'K' jelű bejárati jelzőjénél állt, a mozdonyvezetőnek valójában A-B elágazás forgalmi szolgálattevőjével kellett volna felvennie a kapcsolatot, hiszen ténylegesen ő kezeli a 'K' jelű jelzőt. ##"
+        },
+        {
+          "surface": "Szolnok B elágazás",
+          "char_start": 24310,
+          "char_end": 24328,
+          "heading": "4.3.2.3 A mozdonyvezető tevékenysége",
+          "page": 17,
+          "evidence": ", hogy rendelkezett a vonalszakaszra vonalismerettel, valós tudása és tapasztalata nem volt, a Szolnok-Rendező -Szolnok B elágazás közti vonalszakasz számára teljesen ismeretlen volt. Ilyen előzmények után, mikor indulás után nem sokkal megál"
+        },
+        {
+          "surface": "Szolnok B",
+          "char_start": 24310,
+          "char_end": 24319,
+          "heading": "4.3.2.3 A mozdonyvezető tevékenysége",
+          "page": 17,
+          "evidence": ", hogy rendelkezett a vonalszakaszra vonalismerettel, valós tudása és tapasztalata nem volt, a Szolnok-Rendező -Szolnok B elágazás közti vonalszakasz számára teljesen ismeretlen volt. Ilyen előzmények után, mikor indulás után nem sokk"
+        },
+        {
+          "surface": "B elágazás",
+          "char_start": 24318,
+          "char_end": 24328,
+          "heading": "4.3.2.3 A mozdonyvezető tevékenysége",
+          "page": 17,
+          "evidence": "rendelkezett a vonalszakaszra vonalismerettel, valós tudása és tapasztalata nem volt, a Szolnok-Rendező -Szolnok B elágazás közti vonalszakasz számára teljesen ismeretlen volt. Ilyen előzmények után, mikor indulás után nem sokkal megál"
+        },
+        {
+          "surface": "Szolnok B elágazás",
+          "char_start": 27505,
+          "char_end": 27523,
+          "heading": "4.3.2.3 A mozdonyvezető tevékenysége",
+          "page": 18,
+          "evidence": "és és a jelentős anyagi kár kialakulása is megakadályozható lett volna (lásd: 4.2.2 fejezet). Amikor a mozdonyvezető Szolnok B elágazás B/4 sz. csúccsal szemben érintett és kitérő állásban lévő váltója felé közelített, a fővonal mindkét vágánya láthatóvá"
+        },
+        {
+          "surface": "Szolnok B",
+          "char_start": 27505,
+          "char_end": 27514,
+          "heading": "4.3.2.3 A mozdonyvezető tevékenysége",
+          "page": 18,
+          "evidence": "és és a jelentős anyagi kár kialakulása is megakadályozható lett volna (lásd: 4.2.2 fejezet). Amikor a mozdonyvezető Szolnok B elágazás B/4 sz. csúccsal szemben érintett és kitérő állásban lévő váltója felé közelített, a fővonal mindkét vágánya l"
+        },
+        {
+          "surface": "B elágazás",
+          "char_start": 27513,
+          "char_end": 27523,
+          "heading": "4.3.2.3 A mozdonyvezető tevékenysége",
+          "page": 18,
+          "evidence": "a jelentős anyagi kár kialakulása is megakadályozható lett volna (lásd: 4.2.2 fejezet). Amikor a mozdonyvezető Szolnok B elágazás B/4 sz. csúccsal szemben érintett és kitérő állásban lévő váltója felé közelített, a fővonal mindkét vágánya láthatóvá"
+        },
+        {
+          "surface": "Szolnok B",
+          "char_start": 28407,
+          "char_end": 28417,
+          "heading": "4.3.4 Környezeti tényezők",
+          "page": 20,
+          "evidence": "alesetveszélyes helyzet kialakulásának a folyamatában való felismerésére és elhárítására. ## 4.3.4 Környezeti tényezők Szolnok B elágazásnak a Szolnok-Rendező felé eső 'K' jelű bejárati jelzője a ceglédi 'kijáró vágányon' a 3+20 sz."
+        },
+        {
+          "surface": "Szolnok B",
+          "char_start": 30145,
+          "char_end": 30155,
+          "heading": "4.3.4 Környezeti tényezők",
+          "page": 21,
+          "evidence": "tatlan következő pályaszakasz. A látható környezetből tehát semmi nem utalt számára arra, hogy a felüljáró után Szolnok B elágazásba érkezne, valamint hogy az előtte lévő jelző annak a bejárati jelzője. 4. ábra: rálátás a vasúti pályára (na"
+        },
+        {
+          "surface": "B elágazás",
+          "char_start": 30309,
+          "char_end": 30319,
+          "heading": "4.3.4 Környezeti tényezők",
+          "page": 21,
+          "evidence": "y az előtte lévő jelző annak a bejárati jelzője. 4. ábra: rálátás a vasúti pályára (nappal) a ceglédi 'kijáró vágányon' B elágazás felé haladva a megállás körülbelüli helyéről, azaz a 4 sz. szelvényben (balra) és a bejárati jelzőtől, azaz a 3+20 sz."
+        }
+      ]
+    },
+    {
+      "name": "K jelű bejárati jelző",
+      "surfaces": [
+        "K jelű főjelző",
+        "'K' jelű főjelző",
+        "K jelű bejárati jelzője",
+        "'K' jelű bejárati jelző",
+        "K jelű bejárati jelző",
+        "'K' jelző",
+        "K jelző",
+        "K",
+        "'K'"
+      ],
+      "category": "signal",
+      "relation": "site",
+      "relation_detail": "passed at danger",
+      "confidence": 1.0,
+      "mentions": [
+        {
+          "surface": "'K' jelű főjelző",
+          "char_start": 2183,
+          "char_end": 2199,
+          "heading": "1. ÖSSZEFOGLALÁS",
+          "page": 5,
+          "evidence": "ok-Rendezőből a 'kijáró vágányon' kihaladó 45999 sz. tehervonat Szolnok B elágazásban a \"Megállj!\" jelzést adó 'K' jelű főjelző mellett mobiltelefonon kapott engedéllyel elhaladt, majd a B/4 sz. védőállásban álló kitérőn keresztül csonkavágányra t"
+        },
+        {
+          "surface": "'K'",
+          "char_start": 2183,
+          "char_end": 2186,
+          "heading": "1. ÖSSZEFOGLALÁS",
+          "page": 5,
+          "evidence": "ok-Rendezőből a 'kijáró vágányon' kihaladó 45999 sz. tehervonat Szolnok B elágazásban a \"Megállj!\" jelzést adó 'K' jelű főjelző mellett mobiltelefonon kapott engedéllyel elhaladt, majd a B/4 sz. védőállásban álló kitérőn keresztül cso"
+        },
+        {
+          "surface": "K",
+          "char_start": 2184,
+          "char_end": 2185,
+          "heading": "1. ÖSSZEFOGLALÁS",
+          "page": 5,
+          "evidence": "k-Rendezőből a 'kijáró vágányon' kihaladó 45999 sz. tehervonat Szolnok B elágazásban a \"Megállj!\" jelzést adó 'K' jelű főjelző mellett mobiltelefonon kapott engedéllyel elhaladt, majd a B/4 sz. védőállásban álló kitérőn keresztül cs"
+        },
+        {
+          "surface": "'K'",
+          "char_start": 3457,
+          "char_end": 3460,
+          "heading": "1. ÖSSZEFOGLALÁS",
+          "page": 5,
+          "evidence": "énél állt, majd a 45999 sz. vonat mozdonyvezetője a kapott engedély alapján elindult és elhaladt Szolnok B elágazás 'K' jelű bejárati jelzője mellett, annak ellenére, hogy a telefonban nem a 'K' jelű bejárati jelző, hanem a jelző jelölésén"
+        },
+        {
+          "surface": "K",
+          "char_start": 3458,
+          "char_end": 3459,
+          "heading": "1. ÖSSZEFOGLALÁS",
+          "page": 5,
+          "evidence": "nél állt, majd a 45999 sz. vonat mozdonyvezetője a kapott engedély alapján elindult és elhaladt Szolnok B elágazás 'K' jelű bejárati jelzője mellett, annak ellenére, hogy a telefonban nem a 'K' jelű bejárati jelző, hanem a jelző jelölésé"
+        },
+        {
+          "surface": "'K' jelű bejárati jelző",
+          "char_start": 3532,
+          "char_end": 3555,
+          "heading": "1. ÖSSZEFOGLALÁS",
+          "page": 5,
+          "evidence": "pján elindult és elhaladt Szolnok B elágazás 'K' jelű bejárati jelzője mellett, annak ellenére, hogy a telefonban nem a 'K' jelű bejárati jelző, hanem a jelző jelölésének említése nélkül egy vörös-fehér árbocú térközjelző mellett történő elhaladásra kapott engedé"
+        },
+        {
+          "surface": "'K'",
+          "char_start": 3532,
+          "char_end": 3535,
+          "heading": "1. ÖSSZEFOGLALÁS",
+          "page": 5,
+          "evidence": "pján elindult és elhaladt Szolnok B elágazás 'K' jelű bejárati jelzője mellett, annak ellenére, hogy a telefonban nem a 'K' jelű bejárati jelző, hanem a jelző jelölésének említése nélkül egy vörös-fehér árbocú térközjelző mellett történő elhal"
+        },
+        {
+          "surface": "K",
+          "char_start": 3533,
+          "char_end": 3534,
+          "heading": "1. ÖSSZEFOGLALÁS",
+          "page": 5,
+          "evidence": "ján elindult és elhaladt Szolnok B elágazás 'K' jelű bejárati jelzője mellett, annak ellenére, hogy a telefonban nem a 'K' jelű bejárati jelző, hanem a jelző jelölésének említése nélkül egy vörös-fehér árbocú térközjelző mellett történő elha"
+        },
+        {
+          "surface": "'K' jelű főjelző",
+          "char_start": 6926,
+          "char_end": 6942,
+          "heading": "3.1 Az esemény leírása",
+          "page": 8,
+          "evidence": "ok-Rendezőből a 'kijáró vágányon' kihaladó 45999 sz. tehervonat Szolnok B elágazásban a \"Megállj!\" jelzést adó 'K' jelű főjelző mellett mobiltelefonon kapott engedéllyel elhaladt, majd a B/4 sz. védőállásban álló váltón keresztül csonkavágányra te"
+        },
+        {
+          "surface": "'K'",
+          "char_start": 6926,
+          "char_end": 6929,
+          "heading": "3.1 Az esemény leírása",
+          "page": 8,
+          "evidence": "ok-Rendezőből a 'kijáró vágányon' kihaladó 45999 sz. tehervonat Szolnok B elágazásban a \"Megállj!\" jelzést adó 'K' jelű főjelző mellett mobiltelefonon kapott engedéllyel elhaladt, majd a B/4 sz. védőállásban álló váltón keresztül cson"
+        },
+        {
+          "surface": "K",
+          "char_start": 6927,
+          "char_end": 6928,
+          "heading": "3.1 Az esemény leírása",
+          "page": 8,
+          "evidence": "k-Rendezőből a 'kijáró vágányon' kihaladó 45999 sz. tehervonat Szolnok B elágazásban a \"Megállj!\" jelzést adó 'K' jelű főjelző mellett mobiltelefonon kapott engedéllyel elhaladt, majd a B/4 sz. védőállásban álló váltón keresztül cso"
+        },
+        {
+          "surface": "'K'",
+          "char_start": 11640,
+          "char_end": 11643,
+          "heading": "3.2.1 Az esemény előtti történések",
+          "page": 11,
+          "evidence": "0' (nulla) jelzés jelent meg. - 23:20 A 45999 sz. vonat megállt Szolnok B elágazás vörös fénnyel 'Megállj!' jelzést adó 'K' jelű bejárati jelzője előtt, a vezetőállás jelzőn ennek megfelelően '0' jelzés volt. ## 3.2.2 Az esemény lefolyása - 2"
+        },
+        {
+          "surface": "K",
+          "char_start": 11641,
+          "char_end": 11642,
+          "heading": "3.2.1 Az esemény előtti történések",
+          "page": 11,
+          "evidence": "' (nulla) jelzés jelent meg. - 23:20 A 45999 sz. vonat megállt Szolnok B elágazás vörös fénnyel 'Megállj!' jelzést adó 'K' jelű bejárati jelzője előtt, a vezetőállás jelzőn ennek megfelelően '0' jelzés volt. ## 3.2.2 Az esemény lefolyása -"
+        },
+        {
+          "surface": "'K'",
+          "char_start": 13549,
+          "char_end": 13552,
+          "heading": "3.2.2 Az esemény lefolyása",
+          "page": 11,
+          "evidence": "gindult a vonatával, majd 11 km/h sebességgel elhaladt Szolnok B elágazás egy vörös fénnyel 'Megállj!' jelzést adó 'K' jelű bejárati jelzője mellett, ezért a vezetőállás jelzőn megjelent a '  ' (tömör nulla) jelzés. Ezt kö"
+        },
+        {
+          "surface": "K",
+          "char_start": 13550,
+          "char_end": 13551,
+          "heading": "3.2.2 Az esemény lefolyása",
+          "page": 11,
+          "evidence": "indult a vonatával, majd 11 km/h sebességgel elhaladt Szolnok B elágazás egy vörös fénnyel 'Megállj!' jelzést adó 'K' jelű bejárati jelzője mellett, ezért a vezetőállás jelzőn megjelent a '  ' (tömör nulla) jelzés. Ezt k"
+        },
+        {
+          "surface": "'K'",
+          "char_start": 23284,
+          "char_end": 23287,
+          "heading": "4.3.2.1 A főrendelkező tevékenysége",
+          "page": 16,
+          "evidence": "vonatával nem Szolnok-Rendező 'magasfogadó' vágánycsoportjának 'KI' jelű kijárati jelzőjénél, hanem Szolnok B elágazás 'K' jelű bejárati jelzőjénél állt, a mozdonyvezetőnek valójában A-B elágazás forgalmi szolgálattevőjével kellett vo"
+        },
+        {
+          "surface": "K",
+          "char_start": 23285,
+          "char_end": 23286,
+          "heading": "4.3.2.1 A főrendelkező tevékenysége",
+          "page": 16,
+          "evidence": "vonatával nem Szolnok-Rendező 'magasfogadó' vágánycsoportjának 'KI' jelű kijárati jelzőjénél, hanem Szolnok B elágazás 'K' jelű bejárati jelzőjénél állt, a mozdonyvezetőnek valójában A-B elágazás forgalmi szolgálattevőjével kellett v"
+        },
+        {
+          "surface": "'K'",
+          "char_start": 23466,
+          "char_end": 23469,
+          "heading": "4.3.2.1 A főrendelkező tevékenysége",
+          "page": 16,
+          "evidence": "ójában A-B elágazás forgalmi szolgálattevőjével kellett volna felvennie a kapcsolatot, hiszen ténylegesen ő kezeli a 'K' jelű jelzőt. ## 4.3.2.3 A mozdonyvezető tevékenysége A 45999 sz. vonat mozdonyvezetője bár néhány év vasútszak"
+        },
+        {
+          "surface": "K",
+          "char_start": 23467,
+          "char_end": 23468,
+          "heading": "4.3.2.1 A főrendelkező tevékenysége",
+          "page": 16,
+          "evidence": "jában A-B elágazás forgalmi szolgálattevőjével kellett volna felvennie a kapcsolatot, hiszen ténylegesen ő kezeli a 'K' jelű jelzőt. ## 4.3.2.3 A mozdonyvezető tevékenysége A 45999 sz. vonat mozdonyvezetője bár néhány év vasútsza"
+        },
+        {
+          "surface": "'K' jelző",
+          "char_start": 24485,
+          "char_end": 24495,
+          "heading": "4.3.2.3 A mozdonyvezető tevékenysége",
+          "page": 18,
+          "evidence": "ismeretlen volt. Ilyen előzmények után, mikor indulás után nem sokkal megállt vonatával a 'Megállj!' állású 'K' jelző előtt, nem tudta, mitévő legyen. Tapasztalatlanságából fakadhatott benne az a kezdeti konfliktus, hogy nek"
+        },
+        {
+          "surface": "'K'",
+          "char_start": 24485,
+          "char_end": 24488,
+          "heading": "4.3.2.3 A mozdonyvezető tevékenysége",
+          "page": 18,
+          "evidence": "ismeretlen volt. Ilyen előzmények után, mikor indulás után nem sokkal megállt vonatával a 'Megállj!' állású 'K' jelző előtt, nem tudta, mitévő legyen. Tapasztalatlanságából fakadhatott benne az a kezdeti konfliktus, ho"
+        },
+        {
+          "surface": "K",
+          "char_start": 24486,
+          "char_end": 24487,
+          "heading": "4.3.2.3 A mozdonyvezető tevékenysége",
+          "page": 18,
+          "evidence": "smeretlen volt. Ilyen előzmények után, mikor indulás után nem sokkal megállt vonatával a 'Megállj!' állású 'K' jelző előtt, nem tudta, mitévő legyen. Tapasztalatlanságából fakadhatott benne az a kezdeti konfliktus, h"
+        },
+        {
+          "surface": "'K'",
+          "char_start": 28463,
+          "char_end": 28466,
+          "heading": "4.3.4 Környezeti tényezők",
+          "page": 20,
+          "evidence": "ló felismerésére és elhárítására. ## 4.3.4 Környezeti tényezők Szolnok B elágazásnak a Szolnok-Rendező felé eső 'K' jelű bejárati jelzője a ceglédi 'kijáró vágányon' a 3+20 sz. szelvényben, jobbos ívben fekszik. A mozdony"
+        },
+        {
+          "surface": "K",
+          "char_start": 28464,
+          "char_end": 28465,
+          "heading": "4.3.4 Környezeti tényezők",
+          "page": 20,
+          "evidence": "ó felismerésére és elhárítására. ## 4.3.4 Környezeti tényezők Szolnok B elágazásnak a Szolnok-Rendező felé eső 'K' jelű bejárati jelzője a ceglédi 'kijáró vágányon' a 3+20 sz. szelvényben, jobbos ívben fekszik. A mozdon"
+        },
+        {
+          "surface": "'K'",
+          "char_start": 28659,
+          "char_end": 28662,
+          "heading": "4.3.4 Környezeti tényezők",
+          "page": 20,
+          "evidence": "zelvényben, jobbos ívben fekszik. A mozdonyvezető vonatával a 4 sz. szelvénykő előtt állt meg, olyan helyen, hogy a 'K' jelű jelző jelzésképe látható volt, azonban a ceglédi 'feljáró vágány' felüljárója által képzett terepakadály miatt"
+        },
+        {
+          "surface": "K",
+          "char_start": 28660,
+          "char_end": 28661,
+          "heading": "4.3.4 Környezeti tényezők",
+          "page": 20,
+          "evidence": "elvényben, jobbos ívben fekszik. A mozdonyvezető vonatával a 4 sz. szelvénykő előtt állt meg, olyan helyen, hogy a 'K' jelű jelző jelzésképe látható volt, azonban a ceglédi 'feljáró vágány' felüljárója által képzett terepakadály miatt"
+        }
+      ]
+    },
+    {
+      "name": "B/4",
+      "surfaces": [
+        "B/4 sz. védőállásban álló kitérőn",
+        "B/4 sz. védőállásban álló váltón",
+        "B/4 sz. csúccsal szemben érintett és kitérő állásban lévő váltója",
+        "B/4 sz.",
+        "B/4"
+      ],
+      "category": "switch",
+      "relation": "site",
+      "relation_detail": "traversed in diverging position",
+      "confidence": 1.0,
+      "mentions": [
+        {
+          "surface": "B/4",
+          "char_start": 2259,
+          "char_end": 2262,
+          "heading": "1. ÖSSZEFOGLALÁS",
+          "page": 5,
+          "evidence": "B elágazásban a \"Megállj!\" jelzést adó 'K' jelű főjelző mellett mobiltelefonon kapott engedéllyel elhaladt, majd a B/4 sz. védőállásban álló kitérőn keresztül csonkavágányra terelődve a vágány végén lévő földkúpba ütközött. Az ütközés köv"
+        },
+        {
+          "surface": "B/4 sz. védőállásban álló kitérőn",
+          "char_start": 2259,
+          "char_end": 2292,
+          "heading": "1. ÖSSZEFOGLALÁS",
+          "page": 5,
+          "evidence": "B elágazásban a \"Megállj!\" jelzést adó 'K' jelű főjelző mellett mobiltelefonon kapott engedéllyel elhaladt, majd a B/4 sz. védőállásban álló kitérőn keresztül csonkavágányra terelődve a vágány végén lévő földkúpba ütközött. Az ütközés következtében a mozdony mind a né"
+        },
+        {
+          "surface": "B/4 sz.",
+          "char_start": 2259,
+          "char_end": 2266,
+          "heading": "1. ÖSSZEFOGLALÁS",
+          "page": 5,
+          "evidence": "B elágazásban a \"Megállj!\" jelzést adó 'K' jelű főjelző mellett mobiltelefonon kapott engedéllyel elhaladt, majd a B/4 sz. védőállásban álló kitérőn keresztül csonkavágányra terelődve a vágány végén lévő földkúpba ütközött. Az ütközés követke"
+        },
+        {
+          "surface": "B/4",
+          "char_start": 7002,
+          "char_end": 7005,
+          "heading": "3.1 Az esemény leírása",
+          "page": 8,
+          "evidence": "B elágazásban a \"Megállj!\" jelzést adó 'K' jelű főjelző mellett mobiltelefonon kapott engedéllyel elhaladt, majd a B/4 sz. védőállásban álló váltón keresztül csonkavágányra terelődve a vágány végén lévő földkúpba ütközött. Az ütközés köve"
+        },
+        {
+          "surface": "B/4 sz. védőállásban álló váltón",
+          "char_start": 7002,
+          "char_end": 7034,
+          "heading": "3.1 Az esemény leírása",
+          "page": 8,
+          "evidence": "B elágazásban a \"Megállj!\" jelzést adó 'K' jelű főjelző mellett mobiltelefonon kapott engedéllyel elhaladt, majd a B/4 sz. védőállásban álló váltón keresztül csonkavágányra terelődve a vágány végén lévő földkúpba ütközött. Az ütközés következtében a mozdony mind a né"
+        },
+        {
+          "surface": "B/4 sz.",
+          "char_start": 7002,
+          "char_end": 7009,
+          "heading": "3.1 Az esemény leírása",
+          "page": 8,
+          "evidence": "B elágazásban a \"Megállj!\" jelzést adó 'K' jelű főjelző mellett mobiltelefonon kapott engedéllyel elhaladt, majd a B/4 sz. védőállásban álló váltón keresztül csonkavágányra terelődve a vágány végén lévő földkúpba ütközött. Az ütközés következ"
+        },
+        {
+          "surface": "B/4",
+          "char_start": 27524,
+          "char_end": 27527,
+          "heading": "4.3.2.3 A mozdonyvezető tevékenysége",
+          "page": 18,
+          "evidence": "anyagi kár kialakulása is megakadályozható lett volna (lásd: 4.2.2 fejezet). Amikor a mozdonyvezető Szolnok B elágazás B/4 sz. csúccsal szemben érintett és kitérő állásban lévő váltója felé közelített, a fővonal mindkét vágánya láthatóvá vált"
+        },
+        {
+          "surface": "B/4 sz. csúccsal szemben érintett és kitérő állásban lévő váltója",
+          "char_start": 27524,
+          "char_end": 27589,
+          "heading": "4.3.2.3 A mozdonyvezető tevékenysége",
+          "page": 18,
+          "evidence": "anyagi kár kialakulása is megakadályozható lett volna (lásd: 4.2.2 fejezet). Amikor a mozdonyvezető Szolnok B elágazás B/4 sz. csúccsal szemben érintett és kitérő állásban lévő váltója felé közelített, a fővonal mindkét vágánya láthatóvá vált számára, de a mozdonyvezető mindezeket figyelmen kívül hagyva"
+        },
+        {
+          "surface": "B/4 sz.",
+          "char_start": 27524,
+          "char_end": 27531,
+          "heading": "4.3.2.3 A mozdonyvezető tevékenysége",
+          "page": 18,
+          "evidence": "anyagi kár kialakulása is megakadályozható lett volna (lásd: 4.2.2 fejezet). Amikor a mozdonyvezető Szolnok B elágazás B/4 sz. csúccsal szemben érintett és kitérő állásban lévő váltója felé közelített, a fővonal mindkét vágánya láthatóvá vált szá"
+        }
+      ]
+    },
+    {
+      "name": "ceglédi kijáró vágány",
+      "surfaces": [
+        "kijáró vágányon",
+        "kijáró vágány",
+        "kijáró vágányra",
+        "kijáró vágányról",
+        "ceglédi vagy abonyi ' kijáró vágány '",
+        "ceglédi kijáró",
+        "'ceglédi kijáró' vágány",
+        "ceglédi 'kijáró vágányon'"
+      ],
+      "category": "track",
+      "relation": "site",
+      "relation_detail": "track traversed towards junction",
+      "confidence": 1.0,
+      "mentions": [
+        {
+          "surface": "kijáró vágányon",
+          "char_start": 2080,
+          "char_end": 2095,
+          "heading": "1. ÖSSZEFOGLALÁS",
+          "page": 5,
+          "evidence": "yszerfékezés következik be ## 1. ÖSSZEFOGLALÁS 2021. december 7-én, 23 óra 30 perckor a korábban Szolnok-Rendezőből a 'kijáró vágányon' kihaladó 45999 sz. tehervonat Szolnok B elágazásban a \"Megállj!\" jelzést adó 'K' jelű főjelző mellett mobilte"
+        },
+        {
+          "surface": "kijáró vágányon",
+          "char_start": 6823,
+          "char_end": 6838,
+          "heading": "3.1 Az esemény leírása",
+          "page": 8,
+          "evidence": "történő elemzésére. ## 3.1 Az esemény leírása 2021. december 7-én, 23 óra 30 perckor a korábban Szolnok-Rendezőből a 'kijáró vágányon' kihaladó 45999 sz. tehervonat Szolnok B elágazásban a \"Megállj!\" jelzést adó 'K' jelű főjelző mellett mobilte"
+        },
+        {
+          "surface": "ceglédi vagy abonyi ' kijáró vágány '",
+          "char_start": 8444,
+          "char_end": 8481,
+          "heading": "3.1.3 Az esemény helyszíne",
+          "page": 9,
+          "evidence": "('M1' és 'M2') található. -  A Szolnok B elágazást Szolnok-Rendezővel összekötő vágányszakasz helyi megnevezése ceglédi vagy abonyi ' kijáró vágány '. A vágányszakasz nincs térközökre bontva, így térközjelző nem található ezen a vágányszakaszon. A baleset bekövetkezé"
+        },
+        {
+          "surface": "kijáró vágány",
+          "char_start": 8466,
+          "char_end": 8479,
+          "heading": "3.1.3 Az esemény helyszíne",
+          "page": 9,
+          "evidence": "ató. -  A Szolnok B elágazást Szolnok-Rendezővel összekötő vágányszakasz helyi megnevezése ceglédi vagy abonyi ' kijáró vágány '. A vágányszakasz nincs térközökre bontva, így térközjelző nem található ezen a vágányszakaszon. A baleset bekövetke"
+        },
+        {
+          "surface": "ceglédi kijáró",
+          "char_start": 8916,
+          "char_end": 8931,
+          "heading": "3.1.5 Egyéb következmények",
+          "page": 10,
+          "evidence": "elye (Szolnok A és B elágazás) ## 3.1.5 Egyéb következmények A kisiklott vonat elzárta Szolnok-Rendező felől a 'ceglédi kijáró' vágányt. 2021. december 8-án, 5 óra 30 perckor Szolnok B elágazásból a vonat szerelvényét - a mozdony és az első koc"
+        },
+        {
+          "surface": "'ceglédi kijáró' vágány",
+          "char_start": 9112,
+          "char_end": 9135,
+          "heading": "3.1.5 Egyéb következmények",
+          "page": 10,
+          "evidence": "elágazásból a vonat szerelvényét - a mozdony és az első kocsi kivételével - az I. sz. tartalék visszahúzta, így ekkor a 'ceglédi kijáró' vágány a felsővezeték esetleges rongálódásának későbbi felmérése okán dízelvontatással járhatóvá vált. ## 3.1.7 A vonatok Az"
+        },
+        {
+          "surface": "ceglédi kijáró",
+          "char_start": 9113,
+          "char_end": 9127,
+          "heading": "3.1.5 Egyéb következmények",
+          "page": 10,
+          "evidence": "lágazásból a vonat szerelvényét - a mozdony és az első kocsi kivételével - az I. sz. tartalék visszahúzta, így ekkor a 'ceglédi kijáró' vágány a felsővezeték esetleges rongálódásának későbbi felmérése okán dízelvontatással járhatóvá vált. ## 3.1.7 A von"
+        },
+        {
+          "surface": "kijáró vágányra",
+          "char_start": 11006,
+          "char_end": 11021,
+          "heading": "3.2.1 Az esemény előtti történések",
+          "page": 11,
+          "evidence": "lző mellett. A vonat a 'nyugati indító' vágánycsoportról a 'magasfogadó' vágánycsoporton keresztül haladt ki a ceglédi 'kijáró vágányra'. A 'magasfogadó' vágánycsoport kezdőponti végén a 'KI' jelű kijárati jelző egy sárga fénnyel adott jelzést a mozdonyve"
+        },
+        {
+          "surface": "kijáró vágányról",
+          "char_start": 11325,
+          "char_end": 11341,
+          "heading": "3.2.1 Az esemény előtti történések",
+          "page": 11,
+          "evidence": "személypályaudvar felől Abony felé a bal vágányra a 26247 sz. vonatnak, egyúttal a 26247 sz. vonat közlekedése után a 'kijáró vágányról' Abony felé a bal vágányra a 45999 sz. vonatnak. - 23:17 A 'magasfogadó' vágánycsoportot elhagyva, a ceglédi 'kijáró vá"
+        },
+        {
+          "surface": "ceglédi 'kijáró vágányon'",
+          "char_start": 11443,
+          "char_end": 11468,
+          "heading": "3.2.1 Az esemény előtti történések",
+          "page": 11,
+          "evidence": "'kijáró vágányról' Abony felé a bal vágányra a 45999 sz. vonatnak. - 23:17 A 'magasfogadó' vágánycsoportot elhagyva, a ceglédi 'kijáró vágányon' közlekedve a 45999 sz. vonat vezetőállás-jelzőjén '0' (nulla) jelzés jelent meg. - 23:20 A 45999 sz. vonat megállt Szol"
+        },
+        {
+          "surface": "kijáró vágányon",
+          "char_start": 11452,
+          "char_end": 11467,
+          "heading": "3.2.1 Az esemény előtti történések",
+          "page": 11,
+          "evidence": "vágányról' Abony felé a bal vágányra a 45999 sz. vonatnak. - 23:17 A 'magasfogadó' vágánycsoportot elhagyva, a ceglédi 'kijáró vágányon' közlekedve a 45999 sz. vonat vezetőállás-jelzőjén '0' (nulla) jelzés jelent meg. - 23:20 A 45999 sz. vonat megállt Szo"
+        },
+        {
+          "surface": "kijáró vágányról",
+          "char_start": 12731,
+          "char_end": 12747,
+          "heading": "3.2.2 Az esemény lefolyása",
+          "page": 11,
+          "evidence": "énykő előtt áll, ahogy menne kifelé Abony irányába. A főrendelkező visszakérdezett, hogy akkor az még ugye nem a 'kijáró vágányról' a kijárati jelző lesz. A mozdonyvezető azt felelte, hogy szerinte nem. A főrendelkező erre azt javasolta,"
+        },
+        {
+          "surface": "kijáró vágányról",
+          "char_start": 14360,
+          "char_end": 14376,
+          "heading": "3.2.2 Az esemény lefolyása",
+          "page": 12,
+          "evidence": "set bekövetkezése után történt meg. - 23:26 A-B elágazásból azzal hívták fel a főrendelkezőt, hogy a 45999 sz. vonat a 'kijáró vágányról' behaladt a csonkavágányra. A beszélgetésben elhangzott még, hogy a jelző nem a 45999 sz. vonatnak állt, hanem"
+        },
+        {
+          "surface": "kijáró vágány",
+          "char_start": 15250,
+          "char_end": 15263,
+          "heading": "2021.12.08.",
+          "page": 12,
+          "evidence": "45999 sz. tehervonat szerelvényét - a mozdony és az első kocsi kivételével - B elágazásból visszahúzták, így a ceglédi 'kijáró vágány' ismét járhatóvá vált. ## 4.2.1 A biztosítóberendezés Az eset idején az állomás 45999 sz. vonat által érintet"
+        },
+        {
+          "surface": "kijáró vágány",
+          "char_start": 21796,
+          "char_end": 21810,
+          "heading": "4.3.2.1 A főrendelkező tevékenysége",
+          "page": 16,
+          "evidence": "elágazásban van. Sajnos azonban rendkívül szakszerűtlen módon a kérdésében B elágazás bejárati jelzőjére a 'kijáró vágány' kijárati jelzőjeként hivatkozott. Ez egyrészt a vágány helyi elnevezésének használata miatt aggályos, mert az"
+        },
+        {
+          "surface": "ceglédi 'kijáró vágányon'",
+          "char_start": 28495,
+          "char_end": 28522,
+          "heading": "4.3.4 Környezeti tényezők",
+          "page": 20,
+          "evidence": ". ## 4.3.4 Környezeti tényezők Szolnok B elágazásnak a Szolnok-Rendező felé eső 'K' jelű bejárati jelzője a ceglédi 'kijáró vágányon' a 3+20 sz. szelvényben, jobbos ívben fekszik. A mozdonyvezető vonatával a 4 sz. szelvénykő előtt állt meg, olya"
+        },
+        {
+          "surface": "kijáró vágányon",
+          "char_start": 28505,
+          "char_end": 28521,
+          "heading": "4.3.4 Környezeti tényezők",
+          "page": 20,
+          "evidence": "4 Környezeti tényezők Szolnok B elágazásnak a Szolnok-Rendező felé eső 'K' jelű bejárati jelzője a ceglédi 'kijáró vágányon' a 3+20 sz. szelvényben, jobbos ívben fekszik. A mozdonyvezető vonatával a 4 sz. szelvénykő előtt állt meg, oly"
+        },
+        {
+          "surface": "ceglédi 'kijáró vágányon'",
+          "char_start": 30283,
+          "char_end": 30308,
+          "heading": "4.3.4 Környezeti tényezők",
+          "page": 21,
+          "evidence": "ásba érkezne, valamint hogy az előtte lévő jelző annak a bejárati jelzője. 4. ábra: rálátás a vasúti pályára (nappal) a ceglédi 'kijáró vágányon' B elágazás felé haladva a megállás körülbelüli helyéről, azaz a 4 sz. szelvényben (balra) és a bejárati jelzőtől, azaz"
+        },
+        {
+          "surface": "kijáró vágányon",
+          "char_start": 30292,
+          "char_end": 30307,
+          "heading": "4.3.4 Környezeti tényezők",
+          "page": 21,
+          "evidence": "zne, valamint hogy az előtte lévő jelző annak a bejárati jelzője. 4. ábra: rálátás a vasúti pályára (nappal) a ceglédi 'kijáró vágányon' B elágazás felé haladva a megállás körülbelüli helyéről, azaz a 4 sz. szelvényben (balra) és a bejárati jelzőtől, azaz"
+        }
+      ]
+    },
+    {
+      "name": "3+20",
+      "surfaces": [
+        "3+20",
+        "3+20 sz. szelvény",
+        "3+20 sz. szelvényben"
+      ],
+      "category": "kilometre post",
+      "relation": "site",
+      "relation_detail": "position of signal K",
+      "confidence": 1.0,
+      "mentions": [
+        {
+          "surface": "3+20",
+          "char_start": 28527,
+          "char_end": 28531,
+          "heading": "4.3.4 Környezeti tényezők",
+          "page": 20,
+          "evidence": "Szolnok B elágazásnak a Szolnok-Rendező felé eső 'K' jelű bejárati jelzője a ceglédi 'kijáró vágányon' a 3+20 sz. szelvényben, jobbos ívben fekszik. A mozdonyvezető vonatával a 4 sz. szelvénykő előtt állt meg, olyan helyen,"
+        },
+        {
+          "surface": "3+20 sz. szelvényben",
+          "char_start": 28527,
+          "char_end": 28549,
+          "heading": "4.3.4 Környezeti tényezők",
+          "page": 20,
+          "evidence": "Szolnok B elágazásnak a Szolnok-Rendező felé eső 'K' jelű bejárati jelzője a ceglédi 'kijáró vágányon' a 3+20 sz. szelvényben, jobbos ívben fekszik. A mozdonyvezető vonatával a 4 sz. szelvénykő előtt állt meg, olyan helyen, hogy a 'K' jelű j"
+        },
+        {
+          "surface": "3+20",
+          "char_start": 30430,
+          "char_end": 30434,
+          "heading": "4.3.4 Környezeti tényezők",
+          "page": 21,
+          "evidence": "elágazás felé haladva a megállás körülbelüli helyéről, azaz a 4 sz. szelvényben (balra) és a bejárati jelzőtől, azaz a 3+20 sz. szelvényben (jobbra) - illusztráció: az eset a valóságban éjszakai látási viszonyok között történt! [forrás: https:"
+        },
+        {
+          "surface": "3+20 sz. szelvényben",
+          "char_start": 30430,
+          "char_end": 30450,
+          "heading": "4.3.4 Környezeti tényezők",
+          "page": 21,
+          "evidence": "elágazás felé haladva a megállás körülbelüli helyéről, azaz a 4 sz. szelvényben (balra) és a bejárati jelzőtől, azaz a 3+20 sz. szelvényben (jobbra) - illusztráció: az eset a valóságban éjszakai látási viszonyok között történt! [forrás: https://youtu.be/E9h_7"
+        }
+      ]
+    },
+    {
+      "name": "4",
+      "surfaces": [
+        "4 sz. szelvénykő",
+        "4 sz. szelvénykő előtt",
+        "4 sz. szelvénykőnél",
+        "4-es",
+        "4 sz. szelvény",
+        "4 sz. szelvényben",
+        "4"
+      ],
+      "category": "kilometre post",
+      "relation": "site",
+      "relation_detail": "stopping location before signal",
+      "confidence": 1.0,
+      "mentions": [
+        {
+          "surface": "4",
+          "char_start": 2261,
+          "char_end": 2262,
+          "heading": "1. ÖSSZEFOGLALÁS",
+          "page": 5,
+          "evidence": "B elágazásban a \"Megállj!\" jelzést adó 'K' jelű főjelző mellett mobiltelefonon kapott engedéllyel elhaladt, majd a B/4 sz. védőállásban álló kitérőn keresztül csonkavágányra terelődve a vágány végén lévő földkúpba ütközött. Az ütközés köv"
+        },
+        {
+          "surface": "4",
+          "char_start": 7004,
+          "char_end": 7005,
+          "heading": "3.1 Az esemény leírása",
+          "page": 8,
+          "evidence": "B elágazásban a \"Megállj!\" jelzést adó 'K' jelű főjelző mellett mobiltelefonon kapott engedéllyel elhaladt, majd a B/4 sz. védőállásban álló váltón keresztül csonkavágányra terelődve a vágány végén lévő földkúpba ütközött. Az ütközés köve"
+        },
+        {
+          "surface": "4",
+          "char_start": 11863,
+          "char_end": 11864,
+          "heading": "3.2.2 Az esemény lefolyása",
+          "page": 11,
+          "evidence": "semény lefolyása - 23:21 A 45999 sz. vonat mozdonyvezetője felhívta az V. őrhelyet. A mozdonyvezető közölte, hogy a 4 sz. szelvénykő előtt áll és egy vörös-fehér árbocú jelző 'Megállj!' jelzést ad számára. Megkérdezte, hogy"
+        },
+        {
+          "surface": "4 sz. szelvénykő",
+          "char_start": 11863,
+          "char_end": 11881,
+          "heading": "3.2.2 Az esemény lefolyása",
+          "page": 11,
+          "evidence": "semény lefolyása - 23:21 A 45999 sz. vonat mozdonyvezetője felhívta az V. őrhelyet. A mozdonyvezető közölte, hogy a 4 sz. szelvénykő előtt áll és egy vörös-fehér árbocú jelző 'Megállj!' jelzést ad számára. Megkérdezte, hogy az V. őrhelye"
+        },
+        {
+          "surface": "4 sz. szelvénykő előtt",
+          "char_start": 11863,
+          "char_end": 11888,
+          "heading": "3.2.2 Az esemény lefolyása",
+          "page": 11,
+          "evidence": "semény lefolyása - 23:21 A 45999 sz. vonat mozdonyvezetője felhívta az V. őrhelyet. A mozdonyvezető közölte, hogy a 4 sz. szelvénykő előtt áll és egy vörös-fehér árbocú jelző 'Megállj!' jelzést ad számára. Megkérdezte, hogy az V. őrhelyen keze"
+        },
+        {
+          "surface": "4",
+          "char_start": 12308,
+          "char_end": 12309,
+          "heading": "3.2.2 Az esemény lefolyása",
+          "page": 11,
+          "evidence": "nyvezető bemutatkozás után közölte, hogy a 45999 sz. tehervonattal nemrég kihaladt a 'nyugati rendezőből', most pedig a 4 sz. szelvénykő előtt, egy 'Megállj!' állású kijárati jelző előtt áll. Megkérdezte, hogy az-e a továbbhaladást tiltó jel"
+        },
+        {
+          "surface": "4 sz. szelvénykő",
+          "char_start": 12308,
+          "char_end": 12324,
+          "heading": "3.2.2 Az esemény lefolyása",
+          "page": 11,
+          "evidence": "nyvezető bemutatkozás után közölte, hogy a 45999 sz. tehervonattal nemrég kihaladt a 'nyugati rendezőből', most pedig a 4 sz. szelvénykő előtt, egy 'Megállj!' állású kijárati jelző előtt áll. Megkérdezte, hogy az-e a továbbhaladást tiltó jelzés oka, hogy n"
+        },
+        {
+          "surface": "4 sz. szelvénykő előtt",
+          "char_start": 12308,
+          "char_end": 12330,
+          "heading": "3.2.2 Az esemény lefolyása",
+          "page": 11,
+          "evidence": "nyvezető bemutatkozás után közölte, hogy a 45999 sz. tehervonattal nemrég kihaladt a 'nyugati rendezőből', most pedig a 4 sz. szelvénykő előtt, egy 'Megállj!' állású kijárati jelző előtt áll. Megkérdezte, hogy az-e a továbbhaladást tiltó jelzés oka, hogy nem tud"
+        },
+        {
+          "surface": "4",
+          "char_start": 12598,
+          "char_end": 12599,
+          "heading": "3.2.2 Az esemény lefolyása",
+          "page": 11,
+          "evidence": "rendelkező megkérte a mozdonyvezetőt, hogy ismételje meg a helyzetét. A mozdonyvezető megismételte, hogy a 4 sz. szelvénykő előtt áll, ahogy menne kifelé Abony irányába. A főrendelkező visszakérdezett, hogy akkor az még"
+        },
+        {
+          "surface": "4 sz. szelvénykő",
+          "char_start": 12598,
+          "char_end": 12616,
+          "heading": "3.2.2 Az esemény lefolyása",
+          "page": 11,
+          "evidence": "rendelkező megkérte a mozdonyvezetőt, hogy ismételje meg a helyzetét. A mozdonyvezető megismételte, hogy a 4 sz. szelvénykő előtt áll, ahogy menne kifelé Abony irányába. A főrendelkező visszakérdezett, hogy akkor az még ugye nem a 'kijár"
+        },
+        {
+          "surface": "4 sz. szelvénykő előtt",
+          "char_start": 12598,
+          "char_end": 12623,
+          "heading": "3.2.2 Az esemény lefolyása",
+          "page": 11,
+          "evidence": "rendelkező megkérte a mozdonyvezetőt, hogy ismételje meg a helyzetét. A mozdonyvezető megismételte, hogy a 4 sz. szelvénykő előtt áll, ahogy menne kifelé Abony irányába. A főrendelkező visszakérdezett, hogy akkor az még ugye nem a 'kijáró vágán"
+        },
+        {
+          "surface": "4",
+          "char_start": 13049,
+          "char_end": 13050,
+          "heading": "3.2.2 Az esemény lefolyása",
+          "page": 11,
+          "evidence": "jelzőt ott kezelik. - 23:24 A 45999 sz. vonat mozdonyvezetője felhívta a VI. őrhelyet. A mozdonyvezető közölte, hogy a 4 sz. szelvénykőnél egy vörös-fehér árbocú 'Megállj!' jelzést adó jelző előtt áll. Megkérdezte, hogy tudják-e keze"
+        },
+        {
+          "surface": "4 sz. szelvénykőnél",
+          "char_start": 13049,
+          "char_end": 13068,
+          "heading": "3.2.2 Az esemény lefolyása",
+          "page": 11,
+          "evidence": "jelzőt ott kezelik. - 23:24 A 45999 sz. vonat mozdonyvezetője felhívta a VI. őrhelyet. A mozdonyvezető közölte, hogy a 4 sz. szelvénykőnél egy vörös-fehér árbocú 'Megállj!' jelzést adó jelző előtt áll. Megkérdezte, hogy tudják-e kezelni. A VI. őrhe"
+        },
+        {
+          "surface": "4",
+          "char_start": 15291,
+          "char_end": 15292,
+          "heading": "4.2.1 A biztosítóberendezés",
+          "page": 13,
+          "evidence": "dony és az első kocsi kivételével - B elágazásból visszahúzták, így a ceglédi 'kijáró vágány' ismét járhatóvá vált. ## 4.2.1 A biztosítóberendezés Az eset idején az állomás 45999 sz. vonat által érintett szolgálati helyein a biz"
+        },
+        {
+          "surface": "4",
+          "char_start": 16188,
+          "char_end": 16189,
+          "heading": "4.2.1 A biztosítóberendezés",
+          "page": 13,
+          "evidence": "z azzal, hogy megnehezítette a balesetveszélyes helyzet felismerését, és így a baleset elkerülését (lásd részletesen: a 4.3.2.1 fejezetben). Az eset idején, több éve a ceglédi 'feljáró vágány' Szolnok-Rendező felé eső térközszakas"
+        },
+        {
+          "surface": "4",
+          "char_start": 17469,
+          "char_end": 17470,
+          "heading": "4.2.1 A biztosítóberendezés",
+          "page": 13,
+          "evidence": "lis forgalmi helyzetről alkotott képének a felületes kialakítása során - összezavarhatta (lásd részletesen: a 4.3.2.2 fejezetben). ## 7.2.4.9. Közlekedés kijárati, fedező és nyíltvonali bejárati jelző 'Megállj!' jelzése esetén: 'A"
+        },
+        {
+          "surface": "4",
+          "char_start": 17498,
+          "char_end": 17499,
+          "heading": "7.2.4.9. Közlekedés kijárati, fedező és nyíltvonali bejárati jelző 'Megállj!' jelzése esetén:",
+          "page": 14,
+          "evidence": "otott képének a felületes kialakítása során - összezavarhatta (lásd részletesen: a 4.3.2.2 fejezetben). ## 7.2.4.9. Közlekedés kijárati, fedező és nyíltvonali bejárati jelző 'Megállj!' jelzése esetén: 'A jelzőket az F.2. sz. Fo"
+        },
+        {
+          "surface": "4",
+          "char_start": 17781,
+          "char_end": 17782,
+          "heading": "7.2.4.9. Közlekedés kijárati, fedező és nyíltvonali bejárati jelző 'Megállj!' jelzése esetén:",
+          "page": 14,
+          "evidence": "en és módon szabad meghaladni, amely után: Ha a jelző utáni pálya vonatbefolyásolásra kiépített, akkor a 7.2.4.7. pontban leírtak szerint (a vezetőállás-jelző jelzéseinek megfelelően) kell a sebességet szabályozni, illetve a"
+        },
+        {
+          "surface": "4",
+          "char_start": 18200,
+          "char_end": 18201,
+          "heading": "7.2.5. Tolatás üzemmód:",
+          "page": 14,
+          "evidence": "ell kapcsolni (F.1. 3.2.7. pont).' A fentiek szerint a mozdonyvezetőnek az E.1. sz. utasításnak az esetre vonatkozó 7.2.4.9. pontja szerint, az utasítás 7.2.4.7. pontjában leírtak alapján kellett volna a sebességet szabályozni és 'MENET'"
+        },
+        {
+          "surface": "4",
+          "char_start": 18237,
+          "char_end": 18238,
+          "heading": "7.2.5. Tolatás üzemmód:",
+          "page": 14,
+          "evidence": "fentiek szerint a mozdonyvezetőnek az E.1. sz. utasításnak az esetre vonatkozó 7.2.4.9. pontja szerint, az utasítás 7.2.4.7. pontjában leírtak alapján kellett volna a sebességet szabályozni és 'MENET' üzemmódban, a vezetőállás-jelző '"
+        },
+        {
+          "surface": "4",
+          "char_start": 19400,
+          "char_end": 19401,
+          "heading": "4.3.2.1 A főrendelkező tevékenysége",
+          "page": 15,
+          "evidence": "olságra kezdte meg a gyorsfékezést, ez azt jelenti, hogy a földkúpnak történő ütközés ekkor elkerülhető lett volna. ## 4.3.2.1 A főrendelkező tevékenysége A főrendelkező tevékenysége a baleset bekövetkezése szempontjából a mozdonyvezetővel"
+        },
+        {
+          "surface": "4",
+          "char_start": 20090,
+          "char_end": 20091,
+          "heading": "4.3.2.1 A főrendelkező tevékenysége",
+          "page": 15,
+          "evidence": ", azonban utána több hibát vétett a kommunikáció során. Ugyan a vágányfoglaltság-visszajelentés hiánya miatt (lásd: 4.2.1 fejezet) vizuálisan nem tudott meggyőződni a vonat tényleges tartózkodási helyéről, azonban mivel az áll"
+        },
+        {
+          "surface": "4",
+          "char_start": 23487,
+          "char_end": 23488,
+          "heading": "4.3.2.3 A mozdonyvezető tevékenysége",
+          "page": 17,
+          "evidence": "forgalmi szolgálattevőjével kellett volna felvennie a kapcsolatot, hiszen ténylegesen ő kezeli a 'K' jelű jelzőt. ## 4.3.2.3 A mozdonyvezető tevékenysége A 45999 sz. vonat mozdonyvezetője bár néhány év vasútszakmai tapasztalattal"
+        },
+        {
+          "surface": "4",
+          "char_start": 23785,
+          "char_end": 23786,
+          "heading": "4.3.2.3 A mozdonyvezető tevékenysége",
+          "page": 17,
+          "evidence": "t - mozdonyvezetőként tapasztalatlan volt, az eset idején kevesebb, mint 1 hónapja dolgozott önállóan (lásd: 4.3.1 fejezet). A Vb a vizsgálat során megállapította továbbá, hogy a mozdonyvezető korábban soha nem közlekede"
+        },
+        {
+          "surface": "4",
+          "char_start": 24091,
+          "char_end": 24092,
+          "heading": "4.3.2.3 A mozdonyvezető tevékenysége",
+          "page": 17,
+          "evidence": "n a vonalismereti utazásai alatt (bár tanúsítványa érvényes volt - ezt a problémakört lásd részletesen kifejtve: a 4.3.3.1 fejezetben), sem a vizsgáit követően az önálló szolgálataiban. Tehát annak ellenére, hogy rendelkezett"
+        },
+        {
+          "surface": "4",
+          "char_start": 25380,
+          "char_end": 25381,
+          "heading": "4.3.2.3 A mozdonyvezető tevékenysége",
+          "page": 18,
+          "evidence": "özben a problémája nem oldódott meg. Minden egyes telefonbeszélgetésében ugyanazt közölte a hívott féllel, miszerint a '4 sz. szelvénykő előtt áll egy 'Megállj!' állású vörös-fehér árbocú jelző előtt' és ugyanazt szerette volna megt"
+        },
+        {
+          "surface": "4 sz. szelvénykő",
+          "char_start": 25380,
+          "char_end": 25398,
+          "heading": "4.3.2.3 A mozdonyvezető tevékenysége",
+          "page": 18,
+          "evidence": "özben a problémája nem oldódott meg. Minden egyes telefonbeszélgetésében ugyanazt közölte a hívott féllel, miszerint a '4 sz. szelvénykő előtt áll egy 'Megállj!' állású vörös-fehér árbocú jelző előtt' és ugyanazt szerette volna megtudni, miszerint '"
+        },
+        {
+          "surface": "4 sz. szelvénykő előtt",
+          "char_start": 25380,
+          "char_end": 25404,
+          "heading": "4.3.2.3 A mozdonyvezető tevékenysége",
+          "page": 18,
+          "evidence": "özben a problémája nem oldódott meg. Minden egyes telefonbeszélgetésében ugyanazt közölte a hívott féllel, miszerint a '4 sz. szelvénykő előtt áll egy 'Megállj!' állású vörös-fehér árbocú jelző előtt' és ugyanazt szerette volna megtudni, miszerint 'miért"
+        },
+        {
+          "surface": "4",
+          "char_start": 25786,
+          "char_end": 25787,
+          "heading": "4.3.2.3 A mozdonyvezető tevékenysége",
+          "page": 18,
+          "evidence": "at, hogy a pozíciójának pontos meghatározásában a fent ismertetett vonalismereti hiányosságok mellett a későbbiekben, a 4.3.4 fejezetben ismertetett környezeti tényezők is akadályozhatták, azaz az általa már elmondottakon túl más támpontja n"
+        },
+        {
+          "surface": "4",
+          "char_start": 25790,
+          "char_end": 25791,
+          "heading": "4.3.2.3 A mozdonyvezető tevékenysége",
+          "page": 18,
+          "evidence": "hogy a pozíciójának pontos meghatározásában a fent ismertetett vonalismereti hiányosságok mellett a későbbiekben, a 4.3.4 fejezetben ismertetett környezeti tényezők is akadályozhatták, azaz az általa már elmondottakon túl más támpontja nem v"
+        },
+        {
+          "surface": "4",
+          "char_start": 27466,
+          "char_end": 27467,
+          "heading": "4.3.2.3 A mozdonyvezető tevékenysége",
+          "page": 18,
+          "evidence": "ezzel a földkúpnak való nekiütközés és a jelentős anyagi kár kialakulása is megakadályozható lett volna (lásd: 4.2.2 fejezet). Amikor a mozdonyvezető Szolnok B elágazás B/4 sz. csúccsal szemben érintett és kitérő állásban lévő váltó"
+        },
+        {
+          "surface": "4",
+          "char_start": 27526,
+          "char_end": 27527,
+          "heading": "4.3.2.3 A mozdonyvezető tevékenysége",
+          "page": 18,
+          "evidence": "nyagi kár kialakulása is megakadályozható lett volna (lásd: 4.2.2 fejezet). Amikor a mozdonyvezető Szolnok B elágazás B/4 sz. csúccsal szemben érintett és kitérő állásban lévő váltója felé közelített, a fővonal mindkét vágánya láthatóvá vált"
+        },
+        {
+          "surface": "4",
+          "char_start": 28381,
+          "char_end": 28382,
+          "heading": "4.3.4 Környezeti tényezők",
+          "page": 20,
+          "evidence": "olt, és nem volt képes a balesetveszélyes helyzet kialakulásának a folyamatában való felismerésére és elhárítására. ## 4.3.4 Környezeti tényezők Szolnok B elágazásnak a Szolnok-Rendező felé eső 'K' jelű bejárati jelzője a ceglédi"
+        },
+        {
+          "surface": "4",
+          "char_start": 28385,
+          "char_end": 28386,
+          "heading": "4.3.4 Környezeti tényezők",
+          "page": 20,
+          "evidence": "és nem volt képes a balesetveszélyes helyzet kialakulásának a folyamatában való felismerésére és elhárítására. ## 4.3.4 Környezeti tényezők Szolnok B elágazásnak a Szolnok-Rendező felé eső 'K' jelű bejárati jelzője a ceglédi 'k"
+        },
+        {
+          "surface": "4",
+          "char_start": 28605,
+          "char_end": 28606,
+          "heading": "4.3.4 Környezeti tényezők",
+          "page": 20,
+          "evidence": "elzője a ceglédi 'kijáró vágányon' a 3+20 sz. szelvényben, jobbos ívben fekszik. A mozdonyvezető vonatával a 4 sz. szelvénykő előtt állt meg, olyan helyen, hogy a 'K' jelű jelző jelzésképe látható volt, azonban a ceglédi 'feljáró"
+        },
+        {
+          "surface": "4 sz. szelvénykő",
+          "char_start": 28605,
+          "char_end": 28621,
+          "heading": "4.3.4 Környezeti tényezők",
+          "page": 20,
+          "evidence": "elzője a ceglédi 'kijáró vágányon' a 3+20 sz. szelvényben, jobbos ívben fekszik. A mozdonyvezető vonatával a 4 sz. szelvénykő előtt állt meg, olyan helyen, hogy a 'K' jelű jelző jelzésképe látható volt, azonban a ceglédi 'feljáró vágány' felüljá"
+        },
+        {
+          "surface": "4 sz. szelvénykő előtt",
+          "char_start": 28605,
+          "char_end": 28627,
+          "heading": "4.3.4 Környezeti tényezők",
+          "page": 20,
+          "evidence": "elzője a ceglédi 'kijáró vágányon' a 3+20 sz. szelvényben, jobbos ívben fekszik. A mozdonyvezető vonatával a 4 sz. szelvénykő előtt állt meg, olyan helyen, hogy a 'K' jelű jelző jelzésképe látható volt, azonban a ceglédi 'feljáró vágány' felüljárója á"
+        },
+        {
+          "surface": "4",
+          "char_start": 29358,
+          "char_end": 29359,
+          "heading": "4.3.4 Környezeti tényezők",
+          "page": 20,
+          "evidence": "valamennyi telefonos beszélgetésében kizárólag a jelzőárboc színezésére (vörös-fehér) és a szelvénykő számára (4-es) utalt, ezért feltételezhetően ezen ok hátráltatta őt a jelző egyedi azonosítójának a megismerésében és annak a besz"
+        },
+        {
+          "surface": "4-es",
+          "char_start": 29358,
+          "char_end": 29362,
+          "heading": "4.3.4 Környezeti tényezők",
+          "page": 20,
+          "evidence": "valamennyi telefonos beszélgetésében kizárólag a jelzőárboc színezésére (vörös-fehér) és a szelvénykő számára (4-es) utalt, ezért feltételezhetően ezen ok hátráltatta őt a jelző egyedi azonosítójának a megismerésében és annak a beszélg"
+        },
+        {
+          "surface": "4",
+          "char_start": 30238,
+          "char_end": 30239,
+          "heading": "4.3.4 Környezeti tényezők",
+          "page": 21,
+          "evidence": "hogy a felüljáró után Szolnok B elágazásba érkezne, valamint hogy az előtte lévő jelző annak a bejárati jelzője. 4. ábra: rálátás a vasúti pályára (nappal) a ceglédi 'kijáró vágányon' B elágazás felé haladva a megállás körülbelüli hel"
+        },
+        {
+          "surface": "4",
+          "char_start": 30373,
+          "char_end": 30374,
+          "heading": "4.3.4 Környezeti tényezők",
+          "page": 21,
+          "evidence": "s a vasúti pályára (nappal) a ceglédi 'kijáró vágányon' B elágazás felé haladva a megállás körülbelüli helyéről, azaz a 4 sz. szelvényben (balra) és a bejárati jelzőtől, azaz a 3+20 sz. szelvényben (jobbra) - illusztráció: az eset a valóságb"
+        },
+        {
+          "surface": "4 sz. szelvényben",
+          "char_start": 30373,
+          "char_end": 30390,
+          "heading": "4.3.4 Környezeti tényezők",
+          "page": 21,
+          "evidence": "s a vasúti pályára (nappal) a ceglédi 'kijáró vágányon' B elágazás felé haladva a megállás körülbelüli helyéről, azaz a 4 sz. szelvényben (balra) és a bejárati jelzőtől, azaz a 3+20 sz. szelvényben (jobbra) - illusztráció: az eset a valóságban éjszakai látá"
+        },
+        {
+          "surface": "4",
+          "char_start": 30582,
+          "char_end": 30583,
+          "heading": "4.5.1 2021. július 11. Ferencváros (2021-0682-5)",
+          "page": 22,
+          "evidence": "illusztráció: az eset a valóságban éjszakai látási viszonyok között történt! [forrás: https://youtu.be/E9h_7GjftgY] ## 4.5.1 2021. július 11. Ferencváros (2021-0682-5) 2021. július 11-én, 14 óra 24 perckor Ferencváros állomás terüle"
+        },
+        {
+          "surface": "4",
+          "char_start": 31470,
+          "char_end": 31471,
+          "heading": "4.5.2 2020. február 3. Pusztaszabolcs (2020-0124-5)",
+          "page": 22,
+          "evidence": "a 68822 sz. vonatot. A beszélgetésben a vonat számát (a téves 68822-t) ugyan egyeztették, de a vonat helyzetét nem. ## 4.5.2 2020. február 3. Pusztaszabolcs (2020-0124-5) Az átépítés alatt álló Pusztaszabolcs állomáson 2020. február"
+        },
+        {
+          "surface": "4",
+          "char_start": 32821,
+          "char_end": 32822,
+          "heading": "5.1.2 Hozzájáruló tényezők",
+          "page": 23,
+          "evidence": "emben véve rendelkezett vonalismerettel az érintet vonalszakaszra, azonban valós tudása és tapasztalata nem volt (4.3.2.3); - b) a környezeti körülmények és tényezők nehezítették a mozdonyvezetőt a tájékozódásban és pozíciójának meghat"
+        },
+        {
+          "surface": "4",
+          "char_start": 32954,
+          "char_end": 32955,
+          "heading": "5.1.2 Hozzájáruló tényezők",
+          "page": 23,
+          "evidence": ") a környezeti körülmények és tényezők nehezítették a mozdonyvezetőt a tájékozódásban és pozíciójának meghatározásában (4.3.4); - c) a 'Megállj!' állású főjelző mellett történő elhaladást követően a mozdonyvezető eltörölte a vonat"
+        },
+        {
+          "surface": "4",
+          "char_start": 32958,
+          "char_end": 32959,
+          "heading": "5.1.2 Hozzájáruló tényezők",
+          "page": 23,
+          "evidence": "környezeti körülmények és tényezők nehezítették a mozdonyvezetőt a tájékozódásban és pozíciójának meghatározásában (4.3.4); - c) a 'Megállj!' állású főjelző mellett történő elhaladást követően a mozdonyvezető eltörölte a vonatbefo"
+        },
+        {
+          "surface": "4",
+          "char_start": 33140,
+          "char_end": 33141,
+          "heading": "5.1.2 Hozzájáruló tényezők",
+          "page": 23,
+          "evidence": "aladást követően a mozdonyvezető eltörölte a vonatbefolyásoló 'vörös' jelzését és 'TOLATÁS' üzemmódba kapcsolt (4.2.2); - d) az eset idején az elágazási biztosítóberendezés távvisszajelentése nem működött (3.1.8), ezért a főrendelkez"
+        },
+        {
+          "surface": "4",
+          "char_start": 33411,
+          "char_end": 33412,
+          "heading": "5.1.2 Hozzájáruló tényezők",
+          "page": 23,
+          "evidence": "99 sz. vonat valós helyzetéről és félretájékoztatta a mozdonyvezetőt arról, hogy ki az érintett jelző kezelője (4.3.2.1); - e) az eseményben érintett személyek szakmai tudása hiányos volt, ezért az általuk tanúsított szakm"
+        },
+        {
+          "surface": "4",
+          "char_start": 33584,
+          "char_end": 33585,
+          "heading": "5.1.2 Hozzájáruló tényezők",
+          "page": 23,
+          "evidence": "zakmai tudása hiányos volt, ezért az általuk tanúsított szakmai magatartás és tevékenység is felületes volt (4.3.2): 6.  a főrendelkező keverte a bejárati és a kijárati jelzők fogalmát, 7.  a VI. őrhely forgalmi szolgálattevője"
+        }
+      ]
+    },
+    {
+      "name": "Szolnok-Rendező",
+      "surfaces": [
+        "Szolnok-Rendezőből",
+        "Szolnok-Rendező",
+        "Szolnok-Rendező állomás",
+        "Szolnok-Rendezővel",
+        "nyugati rendezőből"
+      ],
+      "category": "shunting yard",
+      "relation": "route_point",
+      "relation_detail": "departure station of freight train",
+      "confidence": 1.0,
+      "mentions": [
+        {
+          "surface": "Szolnok-Rendezőből",
+          "char_start": 2058,
+          "char_end": 2076,
+          "heading": "1. ÖSSZEFOGLALÁS",
+          "page": 5,
+          "evidence": "erő megszűnik, és kényszerfékezés következik be ## 1. ÖSSZEFOGLALÁS 2021. december 7-én, 23 óra 30 perckor a korábban Szolnok-Rendezőből a 'kijáró vágányon' kihaladó 45999 sz. tehervonat Szolnok B elágazásban a \"Megállj!\" jelzést adó 'K' jelű fője"
+        },
+        {
+          "surface": "Szolnok-Rendező",
+          "char_start": 3000,
+          "char_end": 3015,
+          "heading": "1. ÖSSZEFOGLALÁS",
+          "page": 5,
+          "evidence": "almi szolgálattevőjében még annak tekintetében is, hogy a vonat a 'feljáró' vagy a 'kijáró' vágányon hagyta el Szolnok-Rendező állomás területét. Az esemény bekövetkezésének közvetlen oka az volt, hogy a VI. őrhely forgalmi szolgálattevője úgy"
+        },
+        {
+          "surface": "Szolnok-Rendező állomás",
+          "char_start": 3000,
+          "char_end": 3024,
+          "heading": "1. ÖSSZEFOGLALÁS",
+          "page": 5,
+          "evidence": "almi szolgálattevőjében még annak tekintetében is, hogy a vonat a 'feljáró' vagy a 'kijáró' vágányon hagyta el Szolnok-Rendező állomás területét. Az esemény bekövetkezésének közvetlen oka az volt, hogy a VI. őrhely forgalmi szolgálattevője úgy adott e"
+        },
+        {
+          "surface": "Szolnok-Rendezőből",
+          "char_start": 6801,
+          "char_end": 6819,
+          "heading": "3.1 Az esemény leírása",
+          "page": 8,
+          "evidence": "ágkritikus szempontból történő elemzésére. ## 3.1 Az esemény leírása 2021. december 7-én, 23 óra 30 perckor a korábban Szolnok-Rendezőből a 'kijáró vágányon' kihaladó 45999 sz. tehervonat Szolnok B elágazásban a \"Megállj!\" jelzést adó 'K' jelű fője"
+        },
+        {
+          "surface": "Szolnok-Rendező",
+          "char_start": 7737,
+          "char_end": 7752,
+          "heading": "3.1.3 Az esemény helyszíne",
+          "page": 8,
+          "evidence": "sz. Budapest (Nyugati) - Cegléd - Szolnok vasútvonalon fekvő nyíltvonali szolgálati hely (pályaelágazás), Szolnok-Rendező állomás ezeken keresztül érhető el kezdőpont felől közvetlenül a fővonalról. A 100a sz. vasútvonal jobbjáratú, két"
+        },
+        {
+          "surface": "Szolnok-Rendező állomás",
+          "char_start": 7737,
+          "char_end": 7760,
+          "heading": "3.1.3 Az esemény helyszíne",
+          "page": 8,
+          "evidence": "sz. Budapest (Nyugati) - Cegléd - Szolnok vasútvonalon fekvő nyíltvonali szolgálati hely (pályaelágazás), Szolnok-Rendező állomás ezeken keresztül érhető el kezdőpont felől közvetlenül a fővonalról. A 100a sz. vasútvonal jobbjáratú, kétvágányú,"
+        },
+        {
+          "surface": "Szolnok-Rendező",
+          "char_start": 8026,
+          "char_end": 8041,
+          "heading": "3.1.3 Az esemény helyszíne",
+          "page": 8,
+          "evidence": "l, melyről Szolnok A elágazásnál és a Szolnok B elágazásnál egy-egy egyvágányú, villamosított vágány ágazik ki Szolnok-Rendező állomás felé: -  A Szolnok A elágazást Szolnok-Rendezővel összekötő vágányszakasz helyi megnevezése ceglédi vagy"
+        },
+        {
+          "surface": "Szolnok-Rendező állomás",
+          "char_start": 8026,
+          "char_end": 8049,
+          "heading": "3.1.3 Az esemény helyszíne",
+          "page": 8,
+          "evidence": "l, melyről Szolnok A elágazásnál és a Szolnok B elágazásnál egy-egy egyvágányú, villamosított vágány ágazik ki Szolnok-Rendező állomás felé: -  A Szolnok A elágazást Szolnok-Rendezővel összekötő vágányszakasz helyi megnevezése ceglédi vagy abonyi"
+        },
+        {
+          "surface": "Szolnok-Rendezővel",
+          "char_start": 8086,
+          "char_end": 8104,
+          "heading": "3.1.3 Az esemény helyszíne",
+          "page": 9,
+          "evidence": "zásnál egy-egy egyvágányú, villamosított vágány ágazik ki Szolnok-Rendező állomás felé: -  A Szolnok A elágazást Szolnok-Rendezővel összekötő vágányszakasz helyi megnevezése ceglédi vagy abonyi ' feljáró vágány '. A vágányszakasz két térközből áll,"
+        },
+        {
+          "surface": "Szolnok-Rendezővel",
+          "char_start": 8381,
+          "char_end": 8399,
+          "heading": "3.1.3 Az esemény helyszíne",
+          "page": 9,
+          "evidence": "ányonként egy-egy fehér árbocú önműködő biztosított térközjelző ('M1' és 'M2') található. -  A Szolnok B elágazást Szolnok-Rendezővel összekötő vágányszakasz helyi megnevezése ceglédi vagy abonyi ' kijáró vágány '. A vágányszakasz nincs térközökre bon"
+        },
+        {
+          "surface": "Szolnok-Rendező",
+          "char_start": 8888,
+          "char_end": 8903,
+          "heading": "3.1.5 Egyéb következmények",
+          "page": 10,
+          "evidence": "ábra: az esemény közelebbi helye (Szolnok A és B elágazás) ## 3.1.5 Egyéb következmények A kisiklott vonat elzárta Szolnok-Rendező felől a 'ceglédi kijáró' vágányt. 2021. december 8-án, 5 óra 30 perckor Szolnok B elágazásból a vonat szerelvényé"
+        },
+        {
+          "surface": "Szolnok-Rendező",
+          "char_start": 9286,
+          "char_end": 9301,
+          "heading": "3.1.7 A vonatok",
+          "page": 10,
+          "evidence": "lódásának későbbi felmérése okán dízelvontatással járhatóvá vált. ## 3.1.7 A vonatok Az eseményben érintett volt a Szolnok-Rendező - Gyékényes között közlekedő 91 54 7242 256-6 psz. villamosmozdonnyal továbbított 45999 sz. tehervonat: kocsiszám:"
+        },
+        {
+          "surface": "Szolnok-Rendező",
+          "char_start": 10412,
+          "char_end": 10427,
+          "heading": "3.2.1 Az esemény előtti történések",
+          "page": 11,
+          "evidence": "lattevő kezelte. ## 3.2.1 Az esemény előtti történések - 21:10 A mozdonyvezető gépmenetben megérkezett Debrecenből Szolnok-Rendező állomásra, ahol az V. őrhelyen felvette a menetokmányokat, a mozdonnyal rájárt a II. vágányon álló szerelvényére, é"
+        },
+        {
+          "surface": "Szolnok-Rendező",
+          "char_start": 10740,
+          "char_end": 10755,
+          "heading": "3.2.1 Az esemény előtti történések",
+          "page": 11,
+          "evidence": "eljes fékpróbáját. - 23:00 Az MVÁ diszpécsere készre jelentette a 45999 sz. vonatot. - 23:02 A 45999 sz. vonat elindult Szolnok-Rendező 'nyugati indító' vágánycsoportjának II. vágányáról, és elhaladt a két sárga fénnyel jelzést adó 'K2' jelű k"
+        },
+        {
+          "surface": "nyugati rendezőből",
+          "char_start": 12274,
+          "char_end": 12292,
+          "heading": "3.2.2 Az esemény lefolyása",
+          "page": 11,
+          "evidence": "felhívta a főrendelkezőt. A mozdonyvezető bemutatkozás után közölte, hogy a 45999 sz. tehervonattal nemrég kihaladt a 'nyugati rendezőből', most pedig a 4 sz. szelvénykő előtt, egy 'Megállj!' állású kijárati jelző előtt áll. Megkérdezte, hogy az-e a továbbh"
+        },
+        {
+          "surface": "Szolnok-Rendező",
+          "char_start": 16270,
+          "char_end": 16285,
+          "heading": "4.2.1 A biztosítóberendezés",
+          "page": 13,
+          "evidence": "eset elkerülését (lásd részletesen: a 4.3.2.1 fejezetben). Az eset idején, több éve a ceglédi 'feljáró vágány' Szolnok-Rendező felé eső térközszakaszán biztosítóberendezési meghibásodás miatt látszólagos foglaltság volt úgy, hogy a menetirány"
+        },
+        {
+          "surface": "Szolnok-Rendező",
+          "char_start": 16430,
+          "char_end": 16445,
+          "heading": "4.2.1 A biztosítóberendezés",
+          "page": 13,
+          "evidence": "án biztosítóberendezési meghibásodás miatt látszólagos foglaltság volt úgy, hogy a menetirány Szolnok A elágazás felől Szolnok-Rendező felé van 'beragadva'. Ennek következtében a Szolnok-Rendezőből az A elágazás felé induló vonatok a beállított me"
+        },
+        {
+          "surface": "Szolnok-Rendezőből",
+          "char_start": 16494,
+          "char_end": 16512,
+          "heading": "4.2.1 A biztosítóberendezés",
+          "page": 13,
+          "evidence": "g volt úgy, hogy a menetirány Szolnok A elágazás felől Szolnok-Rendező felé van 'beragadva'. Ennek következtében a Szolnok-Rendezőből az A elágazás felé induló vonatok a beállított menetiránnyal szemben közlekednek, részükre az 'M2' jelű önműködő biz"
+        },
+        {
+          "surface": "Szolnok-Rendező",
+          "char_start": 23179,
+          "char_end": 23194,
+          "heading": "4.3.2.1 A főrendelkező tevékenysége",
+          "page": 16,
+          "evidence": "amely rendelkezés a téves azonosítás miatt szintén alapjaiban hibás volt. Mivel a mozdonyvezető vonatával nem Szolnok-Rendező 'magasfogadó' vágánycsoportjának 'KI' jelű kijárati jelzőjénél, hanem Szolnok B elágazás 'K' jelű bejárati jelzőjénél"
+        },
+        {
+          "surface": "Szolnok-Rendező",
+          "char_start": 24293,
+          "char_end": 24308,
+          "heading": "4.3.2.3 A mozdonyvezető tevékenysége",
+          "page": 17,
+          "evidence": "t annak ellenére, hogy rendelkezett a vonalszakaszra vonalismerettel, valós tudása és tapasztalata nem volt, a Szolnok-Rendező -Szolnok B elágazás közti vonalszakasz számára teljesen ismeretlen volt. Ilyen előzmények után, mikor indulás után"
+        },
+        {
+          "surface": "Szolnok-Rendező",
+          "char_start": 28435,
+          "char_end": 28450,
+          "heading": "4.3.4 Környezeti tényezők",
+          "page": 20,
+          "evidence": "akulásának a folyamatában való felismerésére és elhárítására. ## 4.3.4 Környezeti tényezők Szolnok B elágazásnak a Szolnok-Rendező felé eső 'K' jelű bejárati jelzője a ceglédi 'kijáró vágányon' a 3+20 sz. szelvényben, jobbos ívben fek"
+        },
+        {
+          "surface": "Szolnok-Rendező",
+          "char_start": 29930,
+          "char_end": 29945,
+          "heading": "4.3.4 Környezeti tényezők",
+          "page": 21,
+          "evidence": "merettel, mert sem a vizsga előtti vonalismereti utazásai alatt, sem a vizsga megszerzése után nem közlekedett korábban Szolnok-Rendező és Abony állomások között, számára teljesen ismeretlen volt az általa beláthatatlan következő pályaszakasz. A látható"
+        }
+      ]
+    },
+    {
+      "name": "Gyékényes",
+      "surfaces": [
+        "Gyékényes"
+      ],
+      "category": "station",
+      "relation": "route_point",
+      "relation_detail": "destination station of freight train",
+      "confidence": 1.0,
+      "mentions": [
+        {
+          "surface": "Gyékényes",
+          "char_start": 9306,
+          "char_end": 9315,
+          "heading": "3.1.7 A vonatok",
+          "page": 10,
+          "evidence": "lmérése okán dízelvontatással járhatóvá vált. ## 3.1.7 A vonatok Az eseményben érintett volt a Szolnok-Rendező - Gyékényes között közlekedő 91 54 7242 256-6 psz. villamosmozdonnyal továbbított 45999 sz. tehervonat: kocsiszám: 31 db hossz: 4"
+        }
+      ]
+    },
+    {
+      "name": "Debrecen",
+      "surfaces": [
+        "Debrecenből",
+        "Debrecen"
+      ],
+      "category": "station",
+      "relation": "route_point",
+      "relation_detail": "origin of locomotive",
+      "confidence": 0.95,
+      "mentions": [
+        {
+          "surface": "Debrecenből",
+          "char_start": 10399,
+          "char_end": 10410,
+          "heading": "3.2.1 Az esemény előtti történések",
+          "page": 11,
+          "evidence": "rgalmi szolgálattevő kezelte. ## 3.2.1 Az esemény előtti történések - 21:10 A mozdonyvezető gépmenetben megérkezett Debrecenből Szolnok-Rendező állomásra, ahol az V. őrhelyen felvette a menetokmányokat, a mozdonnyal rájárt a II. vágányon álló"
+        }
+      ]
+    },
+    {
+      "name": "nyugati indító vágánycsoport II. vágánya",
+      "surfaces": [
+        "II. vágányon",
+        "nyugati indító' vágánycsoportjának II. vágányáról",
+        "II. vágány"
+      ],
+      "category": "track",
+      "relation": "route_point",
+      "relation_detail": "train preparation track",
+      "confidence": 0.95,
+      "mentions": [
+        {
+          "surface": "II. vágányon",
+          "char_start": 10509,
+          "char_end": 10522,
+          "heading": "3.2.1 Az esemény előtti történések",
+          "page": 11,
+          "evidence": "gérkezett Debrecenből Szolnok-Rendező állomásra, ahol az V. őrhelyen felvette a menetokmányokat, a mozdonnyal rájárt a II. vágányon álló szerelvényére, és egy kocsivizsgálóval közösen megkezdték a leendő 45999 sz. vonat teljes fékpróbáját. - 2"
+        },
+        {
+          "surface": "nyugati indító' vágánycsoportjának II. vágányáról",
+          "char_start": 10757,
+          "char_end": 10807,
+          "heading": "3.2.1 Az esemény előtti történések",
+          "page": 11,
+          "evidence": ". - 23:00 Az MVÁ diszpécsere készre jelentette a 45999 sz. vonatot. - 23:02 A 45999 sz. vonat elindult Szolnok-Rendező 'nyugati indító' vágánycsoportjának II. vágányáról, és elhaladt a két sárga fénnyel jelzést adó 'K2' jelű kijárati jelző mellett. A vonat a 'nyugati indító' v"
+        }
+      ]
+    },
+    {
+      "name": "K2 jelű kijárati jelző",
+      "surfaces": [
+        "'K2' jelű kijárati jelző",
+        "K2"
+      ],
+      "category": "signal",
+      "relation": "route_point",
+      "relation_detail": "passed on departure",
+      "confidence": 0.95,
+      "mentions": [
+        {
+          "surface": "'K2' jelű kijárati jelző",
+          "char_start": 10862,
+          "char_end": 10889,
+          "heading": "3.2.1 Az esemény előtti történések",
+          "page": 11,
+          "evidence": "olnok-Rendező 'nyugati indító' vágánycsoportjának II. vágányáról, és elhaladt a két sárga fénnyel jelzést adó 'K2' jelű kijárati jelző mellett. A vonat a 'nyugati indító' vágánycsoportról a 'magasfogadó' vágánycsoporton keresztül haladt ki a ceglédi 'kij"
+        },
+        {
+          "surface": "K2",
+          "char_start": 10863,
+          "char_end": 10865,
+          "heading": "3.2.1 Az esemény előtti történések",
+          "page": 11,
+          "evidence": "lnok-Rendező 'nyugati indító' vágánycsoportjának II. vágányáról, és elhaladt a két sárga fénnyel jelzést adó 'K2' jelű kijárati jelző mellett. A vonat a 'nyugati indító' vágánycsoportról a 'magasfogadó' vágánycsoporton keresztül"
+        }
+      ]
+    },
+    {
+      "name": "KI jelű kijárati jelző",
+      "surfaces": [
+        "'KI' jelű kijárati jelző",
+        "'KI' jelző",
+        "KI"
+      ],
+      "category": "signal",
+      "relation": "route_point",
+      "relation_detail": "passed on departure",
+      "confidence": 0.95,
+      "mentions": [
+        {
+          "surface": "'KI' jelű kijárati jelző",
+          "char_start": 11073,
+          "char_end": 11097,
+          "heading": "3.2.1 Az esemény előtti történések",
+          "page": 11,
+          "evidence": "gadó' vágánycsoporton keresztül haladt ki a ceglédi 'kijáró vágányra'. A 'magasfogadó' vágánycsoport kezdőponti végén a 'KI' jelű kijárati jelző egy sárga fénnyel adott jelzést a mozdonyvezetőnek. - 23:13 A főrendelkező engedélyt kért és kapott Szolnok személypály"
+        },
+        {
+          "surface": "KI",
+          "char_start": 11074,
+          "char_end": 11076,
+          "heading": "3.2.1 Az esemény előtti történések",
+          "page": 11,
+          "evidence": "adó' vágánycsoporton keresztül haladt ki a ceglédi 'kijáró vágányra'. A 'magasfogadó' vágánycsoport kezdőponti végén a 'KI' jelű kijárati jelző egy sárga fénnyel adott jelzést a mozdonyvezetőnek. - 23:13 A főrendelkező engedélyt kért és kapot"
+        },
+        {
+          "surface": "KI",
+          "char_start": 16716,
+          "char_end": 16718,
+          "heading": "4.2.1 A biztosítóberendezés",
+          "page": 13,
+          "evidence": ", részükre az 'M2' jelű önműködő biztosított térközjelző folyamatosan sötét, jelzést nem ad. SzolnokRendezőből ekkor a 'KI' jelzőnél hívójelzés mellett haladnak ki a vonatok, ami így az 'M2' jelű térközjelzőre vonatkozóan megállásra utaló elő"
+        },
+        {
+          "surface": "KI",
+          "char_start": 23229,
+          "char_end": 23231,
+          "heading": "4.3.2.1 A főrendelkező tevékenysége",
+          "page": 16,
+          "evidence": "zintén alapjaiban hibás volt. Mivel a mozdonyvezető vonatával nem Szolnok-Rendező 'magasfogadó' vágánycsoportjának 'KI' jelű kijárati jelzőjénél, hanem Szolnok B elágazás 'K' jelű bejárati jelzőjénél állt, a mozdonyvezetőnek valójába"
+        }
+      ]
+    }
+  ]
+}

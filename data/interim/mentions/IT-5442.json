@@ -1,0 +1,2886 @@
+{
+  "doc_id": "IT-5442",
+  "model_version": "gemini-3.7-flash",
+  "entities": [
+    {
+      "name": "133",
+      "surfaces": [
+        "linea Bari - Lecce",
+        "linea ferroviaria Bari-Lecce",
+        "linea Bari C.le - Lecce",
+        "Bari C.le - Lecce",
+        "Bari C.le-Lecce",
+        "133",
+        "FL n. 133",
+        "FASCICOLO LINEA 133",
+        "Fascicolo Linea 133",
+        "linea Lecce-Bari C.le",
+        "Lecce-Bari C.le"
+      ],
+      "category": "line",
+      "relation": "site",
+      "relation_detail": "line of the occurrence",
+      "confidence": 1.0,
+      "mentions": [
+        {
+          "surface": "linea Bari - Lecce",
+          "char_start": 85,
+          "char_end": 103,
+          "heading": "1.1. Breve descrizione dell'evento",
+          "page": 6,
+          "evidence": "## 1.1. Breve descrizione dell'evento In data 05.06.2017 alle ore 15.40 circa, sulla linea Bari - Lecce di RFI S.p.A., nella tratta compresa tra le stazioni di Brindisi e Squinzano, a seguito della segnalazione"
+        },
+        {
+          "surface": "linea ferroviaria Bari-Lecce",
+          "char_start": 2743,
+          "char_end": 2771,
+          "heading": "2.1.1. Descrizione degli eventi e del sito dell'incidente",
+          "page": 7,
+          "evidence": "dell'incidente L'evento si è verificato in data 05.06.2017, alle ore 17.25 circa, sulla tratta BrindisiSquinzano della linea ferroviaria Bari-Lecce. Sono stati coinvolti il treno IC 603 di Trenitalia, proveniente da Bologna e diretto a Lecce con 50 viaggiatori a bord"
+        },
+        {
+          "surface": "linea Bari C.le - Lecce",
+          "char_start": 3953,
+          "char_end": 3976,
+          "heading": "2.2.3. Infrastruttura e sistema di segnalamento",
+          "page": 12,
+          "evidence": "o regionale 12582 ## 2.2.3. Infrastruttura e sistema di segnalamento L'evento è avvenuto in prossimità del km 51 della linea Bari C.le - Lecce, nella tratta tra le stazioni di Brindisi e Squinzano. La linea Bari C.le-Lecce, alla data dell'evento, era ese"
+        },
+        {
+          "surface": "Bari C.le - Lecce",
+          "char_start": 3959,
+          "char_end": 3976,
+          "heading": "2.2.3. Infrastruttura e sistema di segnalamento",
+          "page": 12,
+          "evidence": "onale 12582 ## 2.2.3. Infrastruttura e sistema di segnalamento L'evento è avvenuto in prossimità del km 51 della linea Bari C.le - Lecce, nella tratta tra le stazioni di Brindisi e Squinzano. La linea Bari C.le-Lecce, alla data dell'evento, era ese"
+        },
+        {
+          "surface": "Bari C.le-Lecce",
+          "char_start": 4043,
+          "char_end": 4059,
+          "heading": "2.2.3. Infrastruttura e sistema di segnalamento",
+          "page": 12,
+          "evidence": "in prossimità del km 51 della linea Bari C.le - Lecce, nella tratta tra le stazioni di Brindisi e Squinzano. La linea Bari C.le-Lecce, alla data dell'evento, era esercita con Dirigente Centrale Operativo in SCC nel tratto da Bari C.le a Brindisi"
+        },
+        {
+          "surface": "linea Bari C.le - Lecce",
+          "char_start": 4334,
+          "char_end": 4357,
+          "heading": "2.2.3. Infrastruttura e sistema di segnalamento",
+          "page": 12,
+          "evidence": "gente Centrale nel tratto da Brindisi a Lecce (Sede Bari Lamasinata). Nel seguito si riportano le caratteristiche della linea Bari C.le - Lecce e le fiancate di linea, per il senso di marcia dei treni dispari - binario di sx ( Figura 5 ) e binario"
+        },
+        {
+          "surface": "Bari C.le - Lecce",
+          "char_start": 4340,
+          "char_end": 4357,
+          "heading": "2.2.3. Infrastruttura e sistema di segnalamento",
+          "page": 12,
+          "evidence": "Centrale nel tratto da Brindisi a Lecce (Sede Bari Lamasinata). Nel seguito si riportano le caratteristiche della linea Bari C.le - Lecce e le fiancate di linea, per il senso di marcia dei treni dispari - binario di sx ( Figura 5 ) e binario"
+        },
+        {
+          "surface": "FASCICOLO LINEA 133",
+          "char_start": 4755,
+          "char_end": 4774,
+          "heading": "FASCICOLO LINEA 133",
+          "page": 13,
+          "evidence": "e del blocco elettrico conta-assi banalizzato. Il controllo della marcia dei treni si realizza con il sistema SCMT. ## FASCICOLO LINEA 133 Figura 5 - Fiancata di Linea (tratta Bari C.le-Lecce) senso dispari, binario di sx Figura 6 - Fiancata di Linea (tratta"
+        },
+        {
+          "surface": "133",
+          "char_start": 4771,
+          "char_end": 4774,
+          "heading": "FASCICOLO LINEA 133",
+          "page": 13,
+          "evidence": "ttrico conta-assi banalizzato. Il controllo della marcia dei treni si realizza con il sistema SCMT. ## FASCICOLO LINEA 133 Figura 5 - Fiancata di Linea (tratta Bari C.le-Lecce) senso dispari, binario di sx Figura 6 - Fiancata di Linea (tratta"
+        },
+        {
+          "surface": "Bari C.le-Lecce",
+          "char_start": 4812,
+          "char_end": 4827,
+          "heading": "FASCICOLO LINEA 133",
+          "page": 13,
+          "evidence": "lo della marcia dei treni si realizza con il sistema SCMT. ## FASCICOLO LINEA 133 Figura 5 - Fiancata di Linea (tratta Bari C.le-Lecce) senso dispari, binario di sx Figura 6 - Fiancata di Linea (tratta Bari C.le - Lecce) senso dispari, binario di dx Figu"
+        },
+        {
+          "surface": "Bari C.le - Lecce",
+          "char_start": 4895,
+          "char_end": 4912,
+          "heading": "FASCICOLO LINEA 133",
+          "page": 13,
+          "evidence": "Figura 5 - Fiancata di Linea (tratta Bari C.le-Lecce) senso dispari, binario di sx Figura 6 - Fiancata di Linea (tratta Bari C.le - Lecce) senso dispari, binario di dx Figura 7 - Fiancata di Linea (tratta Lecce-Bari C.le) senso pari Come riportato al par"
+        },
+        {
+          "surface": "Lecce-Bari C.le",
+          "char_start": 4980,
+          "char_end": 4995,
+          "heading": "FASCICOLO LINEA 133",
+          "page": 13,
+          "evidence": "gura 6 - Fiancata di Linea (tratta Bari C.le - Lecce) senso dispari, binario di dx Figura 7 - Fiancata di Linea (tratta Lecce-Bari C.le) senso pari Come riportato al paragrafo II.1 ' Apparati di sicurezza e di segnalamento ' del ' Registro dis"
+        },
+        {
+          "surface": "linea Lecce-Bari C.le",
+          "char_start": 23601,
+          "char_end": 23622,
+          "heading": "3.4.1. Sistema di segnalamento e comando-controllo, registrazione da parte di apparecchi automatici di registrazione",
+          "page": 29,
+          "evidence": "ione da parte di apparecchi automatici di registrazione Nella parte di linea in cui è avvenuto l'evento appartiene alla linea Lecce-Bari C.le (FL n. 133 Figura 14 ), attrezzata con Blocco conta assi banalizzato e SCMT. La circolazione, al momento"
+        },
+        {
+          "surface": "Lecce-Bari C.le",
+          "char_start": 23607,
+          "char_end": 23622,
+          "heading": "3.4.1. Sistema di segnalamento e comando-controllo, registrazione da parte di apparecchi automatici di registrazione",
+          "page": 29,
+          "evidence": "a parte di apparecchi automatici di registrazione Nella parte di linea in cui è avvenuto l'evento appartiene alla linea Lecce-Bari C.le (FL n. 133 Figura 14 ), attrezzata con Blocco conta assi banalizzato e SCMT. La circolazione, al momento"
+        },
+        {
+          "surface": "FL n. 133",
+          "char_start": 23624,
+          "char_end": 23635,
+          "heading": "3.4.1. Sistema di segnalamento e comando-controllo, registrazione da parte di apparecchi automatici di registrazione",
+          "page": 29,
+          "evidence": "cchi automatici di registrazione Nella parte di linea in cui è avvenuto l'evento appartiene alla linea Lecce-Bari C.le (FL n. 133 Figura 14 ), attrezzata con Blocco conta assi banalizzato e SCMT. La circolazione, al momento dell'evento,"
+        },
+        {
+          "surface": "133",
+          "char_start": 23632,
+          "char_end": 23635,
+          "heading": "3.4.1. Sistema di segnalamento e comando-controllo, registrazione da parte di apparecchi automatici di registrazione",
+          "page": 29,
+          "evidence": "omatici di registrazione Nella parte di linea in cui è avvenuto l'evento appartiene alla linea Lecce-Bari C.le (FL n. 133 Figura 14 ), attrezzata con Blocco conta assi banalizzato e SCMT. La circolazione, al momento dell'evento,"
+        },
+        {
+          "surface": "Fascicolo Linea 133",
+          "char_start": 23991,
+          "char_end": 24010,
+          "heading": "3.4.1. Sistema di segnalamento e comando-controllo, registrazione da parte di apparecchi automatici di registrazione",
+          "page": 29,
+          "evidence": ": il DC svolgeva le mansioni di DCO nella tratta Bari C.le-Brindisi (SCC - Sistema di Comando e Controllo). Figura 14 - Fascicolo Linea 133 Tra le due stazioni di Brindisi (prog. km 759+359) e di Squinzano (km 783+303), presenziate da DM, vi sono"
+        },
+        {
+          "surface": "133",
+          "char_start": 24007,
+          "char_end": 24010,
+          "heading": "3.4.1. Sistema di segnalamento e comando-controllo, registrazione da parte di apparecchi automatici di registrazione",
+          "page": 29,
+          "evidence": "le mansioni di DCO nella tratta Bari C.le-Brindisi (SCC - Sistema di Comando e Controllo). Figura 14 - Fascicolo Linea 133 Tra le due stazioni di Brindisi (prog. km 759+359) e di Squinzano (km 783+303), presenziate da DM, vi sono"
+        }
+      ]
+    },
+    {
+      "name": "51",
+      "surfaces": [
+        "km 51"
+      ],
+      "category": "kilometre post",
+      "relation": "site",
+      "relation_detail": "approximate site of the occurrence",
+      "confidence": 1.0,
+      "mentions": [
+        {
+          "surface": "km 51",
+          "char_start": 3941,
+          "char_end": 3946,
+          "heading": "2.2.3. Infrastruttura e sistema di segnalamento",
+          "page": 12,
+          "evidence": "Scheda treno regionale 12582 ## 2.2.3. Infrastruttura e sistema di segnalamento L'evento è avvenuto in prossimità del km 51 della linea Bari C.le - Lecce, nella tratta tra le stazioni di Brindisi e Squinzano. La linea Bari C.le-Lecce, alla"
+        },
+        {
+          "surface": "51",
+          "char_start": 3944,
+          "char_end": 3946,
+          "heading": "2.2.3. Infrastruttura e sistema di segnalamento",
+          "page": 12,
+          "evidence": "heda treno regionale 12582 ## 2.2.3. Infrastruttura e sistema di segnalamento L'evento è avvenuto in prossimità del km 51 della linea Bari C.le - Lecce, nella tratta tra le stazioni di Brindisi e Squinzano. La linea Bari C.le-Lecce, alla"
+        },
+        {
+          "surface": "51",
+          "char_start": 28706,
+          "char_end": 28708,
+          "heading": "Lettura ZTE del Locomotore E444-084 in testa al treno IC603:",
+          "page": 32,
+          "evidence": "una sosta di 1h11'59', inizia la retrocessione con l'apparecchiatura SCMT in modalità operativa 'Manovra'; - -18:51:03 Il treno si arresta nella stazione di Brindisi dopo aver percorso uno spazio di 1912 metri in retrocessione; - -19:2"
+        },
+        {
+          "surface": "51",
+          "char_start": 38521,
+          "char_end": 38523,
+          "heading": "Ricostruzione cronologica della catena di eventi",
+          "page": 41,
+          "evidence": "convoglio. Il treno IC603 inizia la retrocessione con l'apparecchiatura SCMT in modalità operativa 'Manovra'; ore 18:51 - Il treno IC603 si arresta nella stazione di Brindisi dopo aver percorso uno spazio di 1912 metri in r"
+        }
+      ]
+    },
+    {
+      "name": "Brindisi",
+      "surfaces": [
+        "Brindisi",
+        "stazioni di Brindisi",
+        "Stazione di Brindisi"
+      ],
+      "category": "station",
+      "relation": "site",
+      "relation_detail": "departure station at danger",
+      "confidence": 1.0,
+      "mentions": [
+        {
+          "surface": "stazioni di Brindisi",
+          "char_start": 152,
+          "char_end": 174,
+          "heading": "1.1. Breve descrizione dell'evento",
+          "page": 6,
+          "evidence": "vento In data 05.06.2017 alle ore 15.40 circa, sulla linea Bari - Lecce di RFI S.p.A., nella tratta compresa tra le stazioni di Brindisi e Squinzano, a seguito della segnalazione da parte del personale del treno regionale 12576 della presenza di un"
+        },
+        {
+          "surface": "Brindisi",
+          "char_start": 166,
+          "char_end": 174,
+          "heading": "1.1. Breve descrizione dell'evento",
+          "page": 6,
+          "evidence": "05.06.2017 alle ore 15.40 circa, sulla linea Bari - Lecce di RFI S.p.A., nella tratta compresa tra le stazioni di Brindisi e Squinzano, a seguito della segnalazione da parte del personale del treno regionale 12576 della presenza di un"
+        },
+        {
+          "surface": "Brindisi",
+          "char_start": 560,
+          "char_end": 568,
+          "heading": "1.1. Breve descrizione dell'evento",
+          "page": 6,
+          "evidence": "ari. Il Dirigente Centrale (DC) disponeva la circolazione a destra dei treni regionali 12592 e 12582 da Squinzano verso Brindisi e, successivamente all'arrivo del treno 12582 nella stazione di Brindisi, la partenza del treno IC 603 in dir"
+        },
+        {
+          "surface": "Brindisi",
+          "char_start": 635,
+          "char_end": 643,
+          "heading": "1.1. Breve descrizione dell'evento",
+          "page": 6,
+          "evidence": "i regionali 12592 e 12582 da Squinzano verso Brindisi e, successivamente all'arrivo del treno 12582 nella stazione di Brindisi, la partenza del treno IC 603 in direzione Squinzano. Il Dirigente Movimento (DM) di Brindisi, senza avere a"
+        },
+        {
+          "surface": "Brindisi",
+          "char_start": 740,
+          "char_end": 748,
+          "heading": "1.1. Breve descrizione dell'evento",
+          "page": 6,
+          "evidence": "stazione di Brindisi, la partenza del treno IC 603 in direzione Squinzano. Il Dirigente Movimento (DM) di Brindisi, senza avere ancora ricevuto in stazione il treno 12582 (fermo al segnale di partenza nella stazione impresenziata di T"
+        },
+        {
+          "surface": "Brindisi",
+          "char_start": 1083,
+          "char_end": 1091,
+          "heading": "1.1. Breve descrizione dell'evento",
+          "page": 6,
+          "evidence": ".) sul binario dispari al fine di inoltrare il treno IC 603. L'inversione del B.ca. non aveva esito positivo e il DM di Brindisi, dopo aver chiesto al DM di Squinzano il giunto dell'ultimo treno inviato da Brindisi sul binario dei disp"
+        },
+        {
+          "surface": "Brindisi",
+          "char_start": 1181,
+          "char_end": 1189,
+          "heading": "1.1. Breve descrizione dell'evento",
+          "page": 6,
+          "evidence": "o positivo e il DM di Brindisi, dopo aver chiesto al DM di Squinzano il giunto dell'ultimo treno inviato da Brindisi sul binario dei dispari (treno FB8803), autorizzava con prescrizioni il treno IC 603 a partire a via impedita in direz"
+        },
+        {
+          "surface": "Brindisi",
+          "char_start": 1398,
+          "char_end": 1406,
+          "heading": "1.1. Breve descrizione dell'evento",
+          "page": 6,
+          "evidence": "partire a via impedita in direzione Squinzano. Immediatamente dopo la partenza del treno IC 603 il DC chiamava il DM di Brindisi e, verificata la partenza del suddetto treno nonostante la presenza del treno 12582 fermo alla stazione di Tuturano, or"
+        },
+        {
+          "surface": "Brindisi",
+          "char_start": 1675,
+          "char_end": 1683,
+          "heading": "1.1. Breve descrizione dell'evento",
+          "page": 6,
+          "evidence": "to la chiamata di emergenza ed al DOTE di disalimentare la linea aerea di contatto del binario dispari tra Brindisi e Tuturano. Il treno IC 603 si arrestava tra il segnale di protezione e il segnale di avviso di Brindisi per le proven"
+        },
+        {
+          "surface": "Brindisi",
+          "char_start": 1781,
+          "char_end": 1789,
+          "heading": "1.1. Breve descrizione dell'evento",
+          "page": 6,
+          "evidence": "dispari tra Brindisi e Tuturano. Il treno IC 603 si arrestava tra il segnale di protezione e il segnale di avviso di Brindisi per le provenienze da Tuturano. Il DM di Brindisi ha infine provveduto a liberare la linea, facendo retrocedere il tren"
+        },
+        {
+          "surface": "Brindisi",
+          "char_start": 1831,
+          "char_end": 1839,
+          "heading": "1.1. Breve descrizione dell'evento",
+          "page": 6,
+          "evidence": "3 si arrestava tra il segnale di protezione e il segnale di avviso di Brindisi per le provenienze da Tuturano. Il DM di Brindisi ha infine provveduto a liberare la linea, facendo retrocedere il treno IC 603 nella stazione di Brindisi, causa la manc"
+        },
+        {
+          "surface": "Brindisi",
+          "char_start": 1936,
+          "char_end": 1944,
+          "heading": "1.1. Breve descrizione dell'evento",
+          "page": 6,
+          "evidence": "rano. Il DM di Brindisi ha infine provveduto a liberare la linea, facendo retrocedere il treno IC 603 nella stazione di Brindisi, causa la mancanza di deviatoi nella stazione di Tuturano. La causa diretta dell'evento è sinteticamente riconduc"
+        },
+        {
+          "surface": "Brindisi",
+          "char_start": 2409,
+          "char_end": 2417,
+          "heading": "1.1. Breve descrizione dell'evento",
+          "page": 6,
+          "evidence": "al Blocco conta assi. Le cause indirette dell'evento sono riconducibili ad una errata compilazione, da parte del DM di Brindisi, del Modello M. 40 D.L. (B.m./B.ca.) ed alla non corretta gestione, da parte degli operatori, delle comunicazioni rigua"
+        },
+        {
+          "surface": "stazioni di Brindisi",
+          "char_start": 3998,
+          "char_end": 4018,
+          "heading": "2.2.3. Infrastruttura e sistema di segnalamento",
+          "page": 12,
+          "evidence": "sistema di segnalamento L'evento è avvenuto in prossimità del km 51 della linea Bari C.le - Lecce, nella tratta tra le stazioni di Brindisi e Squinzano. La linea Bari C.le-Lecce, alla data dell'evento, era esercita con Dirigente Centrale Operativo"
+        },
+        {
+          "surface": "Brindisi",
+          "char_start": 4010,
+          "char_end": 4018,
+          "heading": "2.2.3. Infrastruttura e sistema di segnalamento",
+          "page": 12,
+          "evidence": "segnalamento L'evento è avvenuto in prossimità del km 51 della linea Bari C.le - Lecce, nella tratta tra le stazioni di Brindisi e Squinzano. La linea Bari C.le-Lecce, alla data dell'evento, era esercita con Dirigente Centrale Operativo"
+        },
+        {
+          "surface": "Brindisi",
+          "char_start": 4171,
+          "char_end": 4179,
+          "heading": "2.2.3. Infrastruttura e sistema di segnalamento",
+          "page": 12,
+          "evidence": "le-Lecce, alla data dell'evento, era esercita con Dirigente Centrale Operativo in SCC nel tratto da Bari C.le a Brindisi (Sede Bari Lamasinata), e con Dirigente Centrale nel tratto da Brindisi a Lecce (Sede Bari Lamasinata). Nel seguito si"
+        },
+        {
+          "surface": "Brindisi",
+          "char_start": 4243,
+          "char_end": 4251,
+          "heading": "2.2.3. Infrastruttura e sistema di segnalamento",
+          "page": 12,
+          "evidence": "rale Operativo in SCC nel tratto da Bari C.le a Brindisi (Sede Bari Lamasinata), e con Dirigente Centrale nel tratto da Brindisi a Lecce (Sede Bari Lamasinata). Nel seguito si riportano le caratteristiche della linea Bari C.le - Lecce e le fiancate"
+        },
+        {
+          "surface": "Brindisi",
+          "char_start": 4571,
+          "char_end": 4579,
+          "heading": "2.2.3. Infrastruttura e sistema di segnalamento",
+          "page": 12,
+          "evidence": "( Figura 5 ) e binario di dx ( Figura 6 ) e per il senso di marcia dei treni pari ( Figura 7). Sul tratto di linea Brindisi-Tuturano la circolazione dei treni è regolata col regime del blocco elettrico conta-assi banalizzato. Il controllo dell"
+        },
+        {
+          "surface": "Stazione di Brindisi",
+          "char_start": 5150,
+          "char_end": 5172,
+          "heading": "FASCICOLO LINEA 133",
+          "page": 15,
+          "evidence": "aragrafo II.1 ' Apparati di sicurezza e di segnalamento ' del ' Registro disposizioni di servizio ' per la Stazione di Brindisi , alla data dell'evento l'impianto era dotato di apparato centrale Elettrico ad itinerari ACEI che agiva su tutto il"
+        },
+        {
+          "surface": "Brindisi",
+          "char_start": 5164,
+          "char_end": 5172,
+          "heading": "FASCICOLO LINEA 133",
+          "page": 15,
+          "evidence": "' Apparati di sicurezza e di segnalamento ' del ' Registro disposizioni di servizio ' per la Stazione di Brindisi , alla data dell'evento l'impianto era dotato di apparato centrale Elettrico ad itinerari ACEI che agiva su tutto il"
+        },
+        {
+          "surface": "Stazione di Brindisi",
+          "char_start": 6059,
+          "char_end": 6081,
+          "heading": "FASCICOLO LINEA 133",
+          "page": 15,
+          "evidence": "ti di manovra nella zona di piazzale centralizzata. Il paragrafo 2.02 ' Il Quadro Luminoso ' del documento ' Stazione di Brindisi Apparato Centrale Elettrico ad Itinerari con comando a pulsanti - Istruzione di dettaglio ad uso del personale addetto"
+        },
+        {
+          "surface": "Brindisi",
+          "char_start": 6073,
+          "char_end": 6081,
+          "heading": "FASCICOLO LINEA 133",
+          "page": 15,
+          "evidence": "a nella zona di piazzale centralizzata. Il paragrafo 2.02 ' Il Quadro Luminoso ' del documento ' Stazione di Brindisi Apparato Centrale Elettrico ad Itinerari con comando a pulsanti - Istruzione di dettaglio ad uso del personale addetto"
+        },
+        {
+          "surface": "Brindisi",
+          "char_start": 7051,
+          "char_end": 7059,
+          "heading": "FASCICOLO LINEA 133",
+          "page": 15,
+          "evidence": "ai due binari di linea e alla rappresentazione dello stato di occupazione della sezione di blocco tra Brindisi e Tuturano. Infine nel caso di impresenziamento della stazione di Tuturano (come nel caso in esame), eran"
+        },
+        {
+          "surface": "Stazione di Brindisi",
+          "char_start": 7354,
+          "char_end": 7374,
+          "heading": "FASCICOLO LINEA 133",
+          "page": 16,
+          "evidence": "e dei circuiti di binario di stazionamento di Tuturano ( Figura 9 ). Figura 8 - Banco ACEI e Quadro Luminoso della Stazione di Brindisi Figura 9 - Ripetizione dell'orientamento del Blocco Conta Assi, dello stato di occupazione della sezione di blocco dell"
+        },
+        {
+          "surface": "Brindisi",
+          "char_start": 7366,
+          "char_end": 7374,
+          "heading": "FASCICOLO LINEA 133",
+          "page": 16,
+          "evidence": "uiti di binario di stazionamento di Tuturano ( Figura 9 ). Figura 8 - Banco ACEI e Quadro Luminoso della Stazione di Brindisi Figura 9 - Ripetizione dell'orientamento del Blocco Conta Assi, dello stato di occupazione della sezione di blocco dell"
+        },
+        {
+          "surface": "Brindisi",
+          "char_start": 7503,
+          "char_end": 7511,
+          "heading": "FASCICOLO LINEA 133",
+          "page": 16,
+          "evidence": "- Ripetizione dell'orientamento del Blocco Conta Assi, dello stato di occupazione della sezione di blocco della tratta Brindisi-Tuturano e dello stato di occupazione del circuito di binario di stazionamento della Stazione di Tuturano Come riporta"
+        },
+        {
+          "surface": "Brindisi",
+          "char_start": 8197,
+          "char_end": 8205,
+          "heading": "FASCICOLO LINEA 133",
+          "page": 17,
+          "evidence": "igente Movimento. Nel paragrafo II.2) ' Regime di Circolazione' sono inoltre riportate le corrispondenze di blocco Lato Brindisi con la stazione di Tuturano: due sezioni di blocco (PBI 32 e PB 30 senso pari e PB 31 e PBI 33 senso dispari). Inoltre"
+        },
+        {
+          "surface": "Brindisi",
+          "char_start": 9292,
+          "char_end": 9300,
+          "heading": "FASCICOLO LINEA 133",
+          "page": 17,
+          "evidence": "erazione artificiale del B.ca facendo uso del tasto TLBca, solo ed esclusivamente quando l'intera tratta da Squinzano a Brindisi sia libera da treni, relativamente al binario interessato dall'anormalità.' Figura 10 - Banco ACEI e Quadro Luminoso de"
+        },
+        {
+          "surface": "Brindisi",
+          "char_start": 10005,
+          "char_end": 10013,
+          "heading": "2.2.5. Attivazione del piano di emergenza ferroviaria e dei servizi pubblici di soccorso, della polizia, dei servizi sanitari e relativa catena di eventi",
+          "page": 19,
+          "evidence": "olizia, dei servizi sanitari e relativa catena di eventi Alle ore 17.27 il DC di Bari, avuto notizia da parte del DM di Brindisi dell'inoltro del treno IC 603 verso Squinzano, ordinava immediatamente al DM stesso l'attivazione della chiamata di eme"
+        },
+        {
+          "surface": "Brindisi",
+          "char_start": 10242,
+          "char_end": 10250,
+          "heading": "2.2.5. Attivazione del piano di emergenza ferroviaria e dei servizi pubblici di soccorso, della polizia, dei servizi sanitari e relativa catena di eventi",
+          "page": 19,
+          "evidence": "mata di emergenza. Il DC di Bari chiedeva inoltre al DOTE di disalimentare la linea di contatto del binario dispari tra Brindisi e Tuturano. Alle ore 17.31 il treno IC 603 si arrestava nel tratto di binario dispari compreso tra il segnale di protez"
+        },
+        {
+          "surface": "Brindisi",
+          "char_start": 10401,
+          "char_end": 10409,
+          "heading": "2.2.5. Attivazione del piano di emergenza ferroviaria e dei servizi pubblici di soccorso, della polizia, dei servizi sanitari e relativa catena di eventi",
+          "page": 19,
+          "evidence": "treno IC 603 si arrestava nel tratto di binario dispari compreso tra il segnale di protezione e il segnale di avviso di Brindisi per le provenienze da Tuturano. Alle ore 17.40 cessava la chiamata di emergenza. Alle ore 18.00 il DM di Brindisi veniv"
+        },
+        {
+          "surface": "Brindisi",
+          "char_start": 10515,
+          "char_end": 10523,
+          "heading": "2.2.5. Attivazione del piano di emergenza ferroviaria e dei servizi pubblici di soccorso, della polizia, dei servizi sanitari e relativa catena di eventi",
+          "page": 19,
+          "evidence": "so di Brindisi per le provenienze da Tuturano. Alle ore 17.40 cessava la chiamata di emergenza. Alle ore 18.00 il DM di Brindisi veniva sostituito da altro DM. Alle ore 19.30 il DM di Squinzano veniva sostituito da altro DM. ## 3.2.1. Quadro organ"
+        },
+        {
+          "surface": "Brindisi",
+          "char_start": 23863,
+          "char_end": 23871,
+          "heading": "3.4.1. Sistema di segnalamento e comando-controllo, registrazione da parte di apparecchi automatici di registrazione",
+          "page": 29,
+          "evidence": "ell'evento, era esercita mediante Dirigenza Locale con Dirigente Centrale (DC, con sede a Bari Lamanisata) da Lecce a Brindisi: il DC svolgeva le mansioni di DCO nella tratta Bari C.le-Brindisi (SCC - Sistema di Comando e Controllo). Figura 14 -"
+        },
+        {
+          "surface": "Brindisi",
+          "char_start": 23930,
+          "char_end": 23938,
+          "heading": "3.4.1. Sistema di segnalamento e comando-controllo, registrazione da parte di apparecchi automatici di registrazione",
+          "page": 29,
+          "evidence": "Centrale (DC, con sede a Bari Lamanisata) da Lecce a Brindisi: il DC svolgeva le mansioni di DCO nella tratta Bari C.le-Brindisi (SCC - Sistema di Comando e Controllo). Figura 14 - Fascicolo Linea 133 Tra le due stazioni di Brindisi (prog. k"
+        },
+        {
+          "surface": "stazioni di Brindisi",
+          "char_start": 24025,
+          "char_end": 24047,
+          "heading": "3.4.1. Sistema di segnalamento e comando-controllo, registrazione da parte di apparecchi automatici di registrazione",
+          "page": 30,
+          "evidence": "O nella tratta Bari C.le-Brindisi (SCC - Sistema di Comando e Controllo). Figura 14 - Fascicolo Linea 133 Tra le due stazioni di Brindisi (prog. km 759+359) e di Squinzano (km 783+303), presenziate da DM, vi sono interposti la stazione disabilitata"
+        },
+        {
+          "surface": "Brindisi",
+          "char_start": 24039,
+          "char_end": 24047,
+          "heading": "3.4.1. Sistema di segnalamento e comando-controllo, registrazione da parte di apparecchi automatici di registrazione",
+          "page": 30,
+          "evidence": "Bari C.le-Brindisi (SCC - Sistema di Comando e Controllo). Figura 14 - Fascicolo Linea 133 Tra le due stazioni di Brindisi (prog. km 759+359) e di Squinzano (km 783+303), presenziate da DM, vi sono interposti la stazione disabilitata"
+        },
+        {
+          "surface": "Brindisi",
+          "char_start": 24636,
+          "char_end": 24644,
+          "heading": "3.4.1. Sistema di segnalamento e comando-controllo, registrazione da parte di apparecchi automatici di registrazione",
+          "page": 31,
+          "evidence": "to si riportano i dati ricavati dall'analisi dei registratori cronologici di eventi ( RCE) della stazione di Brindisi : - 16:19:08 Segnale di partenza D a VL per treno FB8803 - 16:24:10 Occupazione del segnale - treno FB8803 partito -"
+        },
+        {
+          "surface": "Brindisi",
+          "char_start": 24793,
+          "char_end": 24801,
+          "heading": "3.4.1. Sistema di segnalamento e comando-controllo, registrazione da parte di apparecchi automatici di registrazione",
+          "page": 31,
+          "evidence": "tenza D a VL per treno FB8803 - 16:24:10 Occupazione del segnale - treno FB8803 partito - 16:25:13 Occupazione B.ca.. Brindisi-Tuturano per treno FB8803 - 16:25:14 Condizioni di blocco inefficienti per treno in linea - 16:29:50 Arrivo treno FB8"
+        },
+        {
+          "surface": "Brindisi",
+          "char_start": 25105,
+          "char_end": 25113,
+          "heading": "3.4.1. Sistema di segnalamento e comando-controllo, registrazione da parte di apparecchi automatici di registrazione",
+          "page": 31,
+          "evidence": "efficienti dopo liberazione cdb a Tuturano per treno FB 8803 - 16:36:25 Consenso inversione di blocco del DM di Brindisi a seguito richiesta da Squinzano - 16:36:28 Inversione di blocco ultimata con successo - blocco invertito - 16:54:"
+        },
+        {
+          "surface": "Brindisi",
+          "char_start": 25255,
+          "char_end": 25263,
+          "heading": "3.4.1. Sistema di segnalamento e comando-controllo, registrazione da parte di apparecchi automatici di registrazione",
+          "page": 31,
+          "evidence": "a da Squinzano - 16:36:28 Inversione di blocco ultimata con successo - blocco invertito - 16:54:05 Blocco Tuturano - Brindisi occupato per treno 12592 partito da Tuturano con segnale S03s a VI - 16:54:05 Annuncio treni punto 2 in atto a Brindis"
+        },
+        {
+          "surface": "Brindisi",
+          "char_start": 25376,
+          "char_end": 25384,
+          "heading": "3.4.1. Sistema di segnalamento e comando-controllo, registrazione da parte di apparecchi automatici di registrazione",
+          "page": 31,
+          "evidence": "rindisi occupato per treno 12592 partito da Tuturano con segnale S03s a VI - 16:54:05 Annuncio treni punto 2 in atto a Brindisi - 17:05:04 Azionamento TZ del DM di Brindisi per mancanza registrazione itinerari di arrivo dal punto 2 - 17"
+        },
+        {
+          "surface": "Brindisi",
+          "char_start": 25427,
+          "char_end": 25435,
+          "heading": "3.4.1. Sistema di segnalamento e comando-controllo, registrazione da parte di apparecchi automatici di registrazione",
+          "page": 31,
+          "evidence": "o con segnale S03s a VI - 16:54:05 Annuncio treni punto 2 in atto a Brindisi - 17:05:04 Azionamento TZ del DM di Brindisi per mancanza registrazione itinerari di arrivo dal punto 2 - 17:11:38 Treno 12592 libera la sezione B.ca. Tuturan"
+        },
+        {
+          "surface": "Brindisi",
+          "char_start": 25559,
+          "char_end": 25567,
+          "heading": "3.4.1. Sistema di segnalamento e comando-controllo, registrazione da parte di apparecchi automatici di registrazione",
+          "page": 31,
+          "evidence": "r mancanza registrazione itinerari di arrivo dal punto 2 - 17:11:38 Treno 12592 libera la sezione B.ca. Tuturano - Brindisi - 17:14:13 TZ ritorna a riposo a cura del DM - 17:15:01 Richiesta inversione di blocco del DM di Brindisi d"
+        },
+        {
+          "surface": "Brindisi",
+          "char_start": 25676,
+          "char_end": 25684,
+          "heading": "3.4.1. Sistema di segnalamento e comando-controllo, registrazione da parte di apparecchi automatici di registrazione",
+          "page": 31,
+          "evidence": "- Brindisi - 17:14:13 TZ ritorna a riposo a cura del DM - 17:15:01 Richiesta inversione di blocco del DM di Brindisi dopo arrivo treno 12592 (non va a buon fine) - 17:29:00 Treno 603 occupa sez B.ca. Brindisi - Tuturano dopo partenz"
+        },
+        {
+          "surface": "Brindisi",
+          "char_start": 25772,
+          "char_end": 25780,
+          "heading": "3.4.1. Sistema di segnalamento e comando-controllo, registrazione da parte di apparecchi automatici di registrazione",
+          "page": 31,
+          "evidence": "i blocco del DM di Brindisi dopo arrivo treno 12592 (non va a buon fine) - 17:29:00 Treno 603 occupa sez B.ca. Brindisi - Tuturano dopo partenza a VI - 18:48:01 Treno 603 retrocesso a Brindisi con liberazione sez B.ca. Brindisi - Tuturano"
+        },
+        {
+          "surface": "Brindisi",
+          "char_start": 25846,
+          "char_end": 25854,
+          "heading": "3.4.1. Sistema di segnalamento e comando-controllo, registrazione da parte di apparecchi automatici di registrazione",
+          "page": 31,
+          "evidence": "n fine) - 17:29:00 Treno 603 occupa sez B.ca. Brindisi - Tuturano dopo partenza a VI - 18:48:01 Treno 603 retrocesso a Brindisi con liberazione sez B.ca. Brindisi - Tuturano - 19:07:02 Treno 12582 occupa sez B.ca. Tuturano - Brindisi dopo partenza"
+        },
+        {
+          "surface": "Brindisi",
+          "char_start": 25881,
+          "char_end": 25889,
+          "heading": "3.4.1. Sistema di segnalamento e comando-controllo, registrazione da parte di apparecchi automatici di registrazione",
+          "page": 31,
+          "evidence": "sez B.ca. Brindisi - Tuturano dopo partenza a VI - 18:48:01 Treno 603 retrocesso a Brindisi con liberazione sez B.ca. Brindisi - Tuturano - 19:07:02 Treno 12582 occupa sez B.ca. Tuturano - Brindisi dopo partenza con NO da Brindisi - 19:19:28 Arr"
+        },
+        {
+          "surface": "Brindisi",
+          "char_start": 25952,
+          "char_end": 25960,
+          "heading": "3.4.1. Sistema di segnalamento e comando-controllo, registrazione da parte di apparecchi automatici di registrazione",
+          "page": 31,
+          "evidence": "retrocesso a Brindisi con liberazione sez B.ca. Brindisi - Tuturano - 19:07:02 Treno 12582 occupa sez B.ca. Tuturano - Brindisi dopo partenza con NO da Brindisi - 19:19:28 Arrivo treno 12582 a Brindisi con segnale di protezione a VL - 19:26:07 R"
+        },
+        {
+          "surface": "Brindisi",
+          "char_start": 25985,
+          "char_end": 25993,
+          "heading": "3.4.1. Sistema di segnalamento e comando-controllo, registrazione da parte di apparecchi automatici di registrazione",
+          "page": 31,
+          "evidence": "zione sez B.ca. Brindisi - Tuturano - 19:07:02 Treno 12582 occupa sez B.ca. Tuturano - Brindisi dopo partenza con NO da Brindisi - 19:19:28 Arrivo treno 12582 a Brindisi con segnale di protezione a VL - 19:26:07 Richiesta di inversione a buon fin"
+        },
+        {
+          "surface": "Brindisi",
+          "char_start": 26027,
+          "char_end": 26035,
+          "heading": "3.4.1. Sistema di segnalamento e comando-controllo, registrazione da parte di apparecchi automatici di registrazione",
+          "page": 31,
+          "evidence": "7:02 Treno 12582 occupa sez B.ca. Tuturano - Brindisi dopo partenza con NO da Brindisi - 19:19:28 Arrivo treno 12582 a Brindisi con segnale di protezione a VL - 19:26:07 Richiesta di inversione a buon fine - 19:26:09 Blocco invertito regolarment"
+        },
+        {
+          "surface": "Brindisi",
+          "char_start": 26176,
+          "char_end": 26184,
+          "heading": "3.4.1. Sistema di segnalamento e comando-controllo, registrazione da parte di apparecchi automatici di registrazione",
+          "page": 31,
+          "evidence": "zione a VL - 19:26:07 Richiesta di inversione a buon fine - 19:26:09 Blocco invertito regolarmente per le partenze da Brindisi - 19:27:32 Segnale di partenza D a VL per treno 603 - Di seguito si riportano i dati ricavati dall'analisi dei"
+        },
+        {
+          "surface": "stazioni di Brindisi",
+          "char_start": 27304,
+          "char_end": 27324,
+          "heading": "3.4.2. Infrastruttura",
+          "page": 32,
+          "evidence": "i di blocco regolari ## 3.4.2. Infrastruttura La parte di linea sulla quale è accaduto l'evento è compresa tra le due stazioni di Brindisi e Squinzano, è a doppio binario con elettrificazione a 3 kV cc., ed è attrezzata con B.ca banalizzato e SCMT. ## Lettu"
+        },
+        {
+          "surface": "Brindisi",
+          "char_start": 27316,
+          "char_end": 27324,
+          "heading": "3.4.2. Infrastruttura",
+          "page": 32,
+          "evidence": "regolari ## 3.4.2. Infrastruttura La parte di linea sulla quale è accaduto l'evento è compresa tra le due stazioni di Brindisi e Squinzano, è a doppio binario con elettrificazione a 3 kV cc., ed è attrezzata con B.ca banalizzato e SCMT. ## Lettu"
+        },
+        {
+          "surface": "Brindisi",
+          "char_start": 27547,
+          "char_end": 27555,
+          "heading": "Lettura ZTE del Locomotore E444-084 in testa al treno IC603:",
+          "page": 32,
+          "evidence": "e SCMT. ## Lettura ZTE del Locomotore E444-084 in testa al treno IC603: - -16:40:25 Il treno arriva nella stazione di Brindisi e si arresta a circa 234 metri dal segnale di partenza, con l'apparecchiatura SCMT funzionante e in modalità operativa"
+        },
+        {
+          "surface": "Brindisi",
+          "char_start": 27920,
+          "char_end": 27928,
+          "heading": "Lettura ZTE del Locomotore E444-084 in testa al treno IC603:",
+          "page": 32,
+          "evidence": "la marcia con la segnalazione 'Porte Chiuse' in cabina di guida; - -17:27:16 Il treno supera il segnale di partenza di Brindisi (P.I. 773) disposto a Via Impedita alla velocità di 25 km/h, dopo che il macchinista aveva azionato il pulsante Supero"
+        },
+        {
+          "surface": "Brindisi",
+          "char_start": 28452,
+          "char_end": 28460,
+          "heading": "Lettura ZTE del Locomotore E444-084 in testa al treno IC603:",
+          "page": 32,
+          "evidence": "i, si arresta a 1830 metri dopo il segnale di partenza (1426+404m). Il treno, dalla partenza dalla stazione di Brindisi all'arresto ha percorso uno spazio di 2064 m in 5'4'; - -17:40:01 cessa la chiamata d'emergenza; - -18:43:37 Il treno,"
+        },
+        {
+          "surface": "Brindisi",
+          "char_start": 28750,
+          "char_end": 28758,
+          "heading": "Lettura ZTE del Locomotore E444-084 in testa al treno IC603:",
+          "page": 32,
+          "evidence": "cessione con l'apparecchiatura SCMT in modalità operativa 'Manovra'; - -18:51:03 Il treno si arresta nella stazione di Brindisi dopo aver percorso uno spazio di 1912 metri in retrocessione; - -19:28:56 Il treno, dopo una sosta di 37'52', riprende"
+        },
+        {
+          "surface": "Brindisi",
+          "char_start": 29018,
+          "char_end": 29026,
+          "heading": "Lettura ZTE del Locomotore E444-084 in testa al treno IC603:",
+          "page": 32,
+          "evidence": "ecchiatura SCMT in modalità operativa 'Pred. CMT'; - -19:29:14 Il treno supera il segnale di partenza della stazione di Brindisi disposto a Via Libera e prosegue fino alla stazione di termine corsa. ## Lettura ZTE del Locomotore E464-655-084 in te"
+        },
+        {
+          "surface": "Brindisi",
+          "char_start": 29765,
+          "char_end": 29773,
+          "heading": "Lettura ZTE del Locomotore E464-655-084 in testa al treno R12582:",
+          "page": 33,
+          "evidence": "egistrata l'assenza della tensione di linea fino alle ore 18:44:42; - -19:05:40 il treno riparte da Tuturano e arriva a Brindisi alle ore 19:21:32. ## 4.1. Resoconto finale della catena di eventi La ricostruzione cronologica della catena di eventi"
+        },
+        {
+          "surface": "stazioni di Brindisi",
+          "char_start": 30155,
+          "char_end": 30175,
+          "heading": "4.1. Resoconto finale della catena di eventi",
+          "page": 38,
+          "evidence": "a RFI S.p.A. e da Trenitalia S.p.A., con particolare riferimento a: - a) Registratore Cronologico di Eventi (RCE) delle stazioni di Brindisi e Squinzano; - b) Zone Tachigrafiche Elettroniche (ZTE) estratte dal registratore di eventi del Sotto Sistema di Bordo"
+        },
+        {
+          "surface": "Brindisi",
+          "char_start": 30167,
+          "char_end": 30175,
+          "heading": "4.1. Resoconto finale della catena di eventi",
+          "page": 38,
+          "evidence": "e da Trenitalia S.p.A., con particolare riferimento a: - a) Registratore Cronologico di Eventi (RCE) delle stazioni di Brindisi e Squinzano; - b) Zone Tachigrafiche Elettroniche (ZTE) estratte dal registratore di eventi del Sotto Sistema di Bordo"
+        },
+        {
+          "surface": "stazioni di Brindisi",
+          "char_start": 30498,
+          "char_end": 30518,
+          "heading": "4.1. Resoconto finale della catena di eventi",
+          "page": 38,
+          "evidence": "erbali Registrate (CVR) del Posto Centrale di Bari Lamasinata, avvenute durante l'evento tra il DC e i DM delle stazioni di Brindisi e di Squinzano; - d) Rapporti di servizio del DC, dei DM, dei macchinisti e capotreni coinvolti nell'evento; -"
+        },
+        {
+          "surface": "Brindisi",
+          "char_start": 30510,
+          "char_end": 30518,
+          "heading": "4.1. Resoconto finale della catena di eventi",
+          "page": 38,
+          "evidence": "strate (CVR) del Posto Centrale di Bari Lamasinata, avvenute durante l'evento tra il DC e i DM delle stazioni di Brindisi e di Squinzano; - d) Rapporti di servizio del DC, dei DM, dei macchinisti e capotreni coinvolti nell'evento; -"
+        },
+        {
+          "surface": "Brindisi",
+          "char_start": 31596,
+          "char_end": 31604,
+          "heading": "Ricostruzione cronologica della catena di eventi",
+          "page": 38,
+          "evidence": "e il DM di Squinzano della presenza di un telone pendente sulla linea di contatto sul binario dei pari tra Squinzano e Brindisi, in prossimità della fermata di S. Pietro Vernotico (PBI n. 32); ore 16:00 - E' interrotta la circolazione sul binario"
+        },
+        {
+          "surface": "Brindisi",
+          "char_start": 31750,
+          "char_end": 31758,
+          "heading": "Ricostruzione cronologica della catena di eventi",
+          "page": 38,
+          "evidence": "ata di S. Pietro Vernotico (PBI n. 32); ore 16:00 - E' interrotta la circolazione sul binario dei pari tra Squinzano e Brindisi e viene attivata la circolazione a binario unico sul binario dei dispari; ore 16.21 - Il DM di Brindisi aggiorna il DC"
+        },
+        {
+          "surface": "Brindisi",
+          "char_start": 31854,
+          "char_end": 31862,
+          "heading": "Ricostruzione cronologica della catena di eventi",
+          "page": 38,
+          "evidence": "tra Squinzano e Brindisi e viene attivata la circolazione a binario unico sul binario dei dispari; ore 16.21 - Il DM di Brindisi aggiorna il DC di Bari circa la presenza del telo sulla linea aerea e la conseguente interruzione del binario pari. Il"
+        },
+        {
+          "surface": "Brindisi",
+          "char_start": 32025,
+          "char_end": 32033,
+          "heading": "Ricostruzione cronologica della catena di eventi",
+          "page": 38,
+          "evidence": "el telo sulla linea aerea e la conseguente interruzione del binario pari. Il DC comunica al DM che, dopo la partenza da Brindisi direzione Lecce del treno FB8803, vorrebbe far arrivare a Brindisi almeno due treni 'pari'; ore 16:24:10 - Il treno FB"
+        },
+        {
+          "surface": "Brindisi",
+          "char_start": 32093,
+          "char_end": 32101,
+          "heading": "Ricostruzione cronologica della catena di eventi",
+          "page": 38,
+          "evidence": "pari. Il DC comunica al DM che, dopo la partenza da Brindisi direzione Lecce del treno FB8803, vorrebbe far arrivare a Brindisi almeno due treni 'pari'; ore 16:24:10 - Il treno FB8803 parte da Brindisi direzione Lecce; ore 16:29:50 - Il treno FB88"
+        },
+        {
+          "surface": "Brindisi",
+          "char_start": 32167,
+          "char_end": 32175,
+          "heading": "Ricostruzione cronologica della catena di eventi",
+          "page": 38,
+          "evidence": "ce del treno FB8803, vorrebbe far arrivare a Brindisi almeno due treni 'pari'; ore 16:24:10 - Il treno FB8803 parte da Brindisi direzione Lecce; ore 16:29:50 - Il treno FB8803 arriva a Tuturano; ore 16:30:45 - Il treno R12582 parte da Lecce in dir"
+        },
+        {
+          "surface": "Brindisi",
+          "char_start": 32679,
+          "char_end": 32687,
+          "heading": "Ricostruzione cronologica della catena di eventi",
+          "page": 38,
+          "evidence": "sione di blocco per l'invio dei treni R12592 e 12582, come concordato con il DC di Bari; ore 16:36:35 - Il DM di Brindisi dà il consenso all'inversione di blocco. Blocco invertito con successo; ore 16:38 - Il treno R12592 parte da Squinzano"
+        },
+        {
+          "surface": "Brindisi",
+          "char_start": 32818,
+          "char_end": 32826,
+          "heading": "Ricostruzione cronologica della catena di eventi",
+          "page": 38,
+          "evidence": "enso all'inversione di blocco. Blocco invertito con successo; ore 16:38 - Il treno R12592 parte da Squinzano direzione Brindisi, con arrivo a S. Pietro Vernotico alle ore 16:42; ore 16:40:25 - Il treno IC603 arriva nella stazione di Brindisi e si"
+        },
+        {
+          "surface": "Brindisi",
+          "char_start": 32932,
+          "char_end": 32940,
+          "heading": "Ricostruzione cronologica della catena di eventi",
+          "page": 38,
+          "evidence": "zione Brindisi, con arrivo a S. Pietro Vernotico alle ore 16:42; ore 16:40:25 - Il treno IC603 arriva nella stazione di Brindisi e si arresta a circa 234 metri dal segnale di partenza; ore 16.42 - Il DC ordina al DM di Brindisi di trattenere, una v"
+        },
+        {
+          "surface": "Brindisi",
+          "char_start": 33031,
+          "char_end": 33039,
+          "heading": "Ricostruzione cronologica della catena di eventi",
+          "page": 39,
+          "evidence": "va nella stazione di Brindisi e si arresta a circa 234 metri dal segnale di partenza; ore 16.42 - Il DC ordina al DM di Brindisi di trattenere, una volta giunto in stazione e fino a contrario avviso, il treno IC 603, in modo da far arrivare a Brind"
+        },
+        {
+          "surface": "Brindisi",
+          "char_start": 33154,
+          "char_end": 33162,
+          "heading": "Ricostruzione cronologica della catena di eventi",
+          "page": 39,
+          "evidence": "ndisi di trattenere, una volta giunto in stazione e fino a contrario avviso, il treno IC 603, in modo da far arrivare a Brindisi i treni pari R12592 e R12582; ore 16:42 - Il treno R12582 si arresta nella stazione di Squinzano (fermata non prevista"
+        },
+        {
+          "surface": "Brindisi",
+          "char_start": 33356,
+          "char_end": 33364,
+          "heading": "Ricostruzione cronologica della catena di eventi",
+          "page": 39,
+          "evidence": "a stazione di Squinzano (fermata non prevista dall'orario); ore 16:45:14 - Il treno R12582 parte da Squinzano direzione Brindisi; ore 16:45:32 - Il treno R12592 arriva a Tuturano; ore 16:50:20 il treno R12582 si arresta a S. Pietro Vernot"
+        },
+        {
+          "surface": "Brindisi",
+          "char_start": 33584,
+          "char_end": 33592,
+          "heading": "Ricostruzione cronologica della catena di eventi",
+          "page": 39,
+          "evidence": "S. Pietro Vernotico (fermata non prevista dall'orario); ore 16:54 - Il treno R12592 parte da Tuturano direzione Brindisi con segnale disposto a via impedita e lettera A accesa a luce fissa, con le prescrizioni di supero rosso da parte del D"
+        },
+        {
+          "surface": "Brindisi",
+          "char_start": 33717,
+          "char_end": 33725,
+          "heading": "Ricostruzione cronologica della catena di eventi",
+          "page": 39,
+          "evidence": "segnale disposto a via impedita e lettera A accesa a luce fissa, con le prescrizioni di supero rosso da parte del DM di Brindisi; ore 16:55 - Il treno R12582 parte da S. Pietro Vernotico direzione Brindisi; ore 17:00:50 il treno R12582 si ferma a T"
+        },
+        {
+          "surface": "Brindisi",
+          "char_start": 33794,
+          "char_end": 33802,
+          "heading": "Ricostruzione cronologica della catena di eventi",
+          "page": 39,
+          "evidence": "rizioni di supero rosso da parte del DM di Brindisi; ore 16:55 - Il treno R12582 parte da S. Pietro Vernotico direzione Brindisi; ore 17:00:50 il treno R12582 si ferma a Tuturano dove rimane fermo fino alle ore 19:05:40; ore 17.06 - Il DM di"
+        },
+        {
+          "surface": "Brindisi",
+          "char_start": 34145,
+          "char_end": 34153,
+          "heading": "Ricostruzione cronologica della catena di eventi",
+          "page": 39,
+          "evidence": "Il DC ordina quindi di inviare il treno ES8326 e poi il treno R12598; ore 17.11 - Il treno R12592 arriva a Brindisi previo azionamento del tasto di soccorso TZ2 alle ore 17:05 da parte del DM di Brindisi in quanto non avven"
+        },
+        {
+          "surface": "Brindisi",
+          "char_start": 34241,
+          "char_end": 34249,
+          "heading": "Ricostruzione cronologica della catena di eventi",
+          "page": 39,
+          "evidence": "l treno R12592 arriva a Brindisi previo azionamento del tasto di soccorso TZ2 alle ore 17:05 da parte del DM di Brindisi in quanto non avveniva la registrazione dell'itinerario di ingresso sul 3° binario per un falso contatto"
+        },
+        {
+          "surface": "Brindisi",
+          "char_start": 34474,
+          "char_end": 34482,
+          "heading": "Ricostruzione cronologica della catena di eventi",
+          "page": 39,
+          "evidence": "falso contatto sul circuito di registrazione itinerari; ore 17.14 - Il Deviatore in servizio presso la stazione di Brindisi chiede al DC di Bari se possono far partire il treno IC603, tenuto conto che c'è un treno regionale pari fe"
+        },
+        {
+          "surface": "Brindisi",
+          "char_start": 35065,
+          "char_end": 35073,
+          "heading": "Ricostruzione cronologica della catena di eventi",
+          "page": 40,
+          "evidence": "l'arrivo del treno R12582 fermo a Tuturano; ore 17:15 - Richiesta inversione di blocco da parte del DM di Brindisi dopo arrivo in stazione del treno R12592. Il DM di Squinzano dà il consenso all'inversione di blocco. Il ciclo dell'"
+        },
+        {
+          "surface": "Brindisi",
+          "char_start": 35416,
+          "char_end": 35424,
+          "heading": "Ricostruzione cronologica della catena di eventi",
+          "page": 40,
+          "evidence": "efficienti a causa della presenza del treno R12582 fermo nella stazione di Tuturano; ore 17:20 circa - Il DM di Brindisi chiede al DM di Squinzano il giunto dell'ultimo treno dispari; ore 17:21 - Il DM di Squinzano comunica, con di"
+        },
+        {
+          "surface": "Brindisi",
+          "char_start": 35787,
+          "char_end": 35795,
+          "heading": "Ricostruzione cronologica della catena di eventi",
+          "page": 40,
+          "evidence": "Il DM di Squinzano informa il DC che è stata tentata l'inversione di blocco del binario dispari su richiesta del DM di Brindisi e che tale operazione non è andata a buon fine: informa inoltre che gli operai si stanno recando a Tuturano"
+        },
+        {
+          "surface": "Brindisi",
+          "char_start": 35971,
+          "char_end": 35979,
+          "heading": "Ricostruzione cronologica della catena di eventi",
+          "page": 40,
+          "evidence": "a inoltre che gli operai si stanno recando a Tuturano per intervenire. Il DC, appreso inoltre che il DM di Brindisi sta praticando le prescrizioni al treno IC603 per la partenza da Brindisi, comunica al DM di Squinzano che c'è ancora i"
+        },
+        {
+          "surface": "Brindisi",
+          "char_start": 36045,
+          "char_end": 36053,
+          "heading": "Ricostruzione cronologica della catena di eventi",
+          "page": 40,
+          "evidence": "venire. Il DC, appreso inoltre che il DM di Brindisi sta praticando le prescrizioni al treno IC603 per la partenza da Brindisi, comunica al DM di Squinzano che c'è ancora il treno R12582 in linea fermo a Tuturano; ore 17:26:32 - Il treno IC6"
+        },
+        {
+          "surface": "Brindisi",
+          "char_start": 36205,
+          "char_end": 36213,
+          "heading": "Ricostruzione cronologica della catena di eventi",
+          "page": 40,
+          "evidence": "e c'è ancora il treno R12582 in linea fermo a Tuturano; ore 17:26:32 - Il treno IC603 parte dalla stazione di Brindisi direzione Squinzano, con segnale disposto a via impedita e relative prescrizioni impartite con Mod. M. 40"
+        },
+        {
+          "surface": "Brindisi",
+          "char_start": 36502,
+          "char_end": 36510,
+          "heading": "Ricostruzione cronologica della catena di eventi",
+          "page": 40,
+          "evidence": "che ' Esiste via libera telefonica di Squinzano (dispaccio n. 7/24) ' e che il ' Blocco elettrico non funziona da Brindisi a Tuturano '; ore 17.27 - Il DC chiede al DM di Brindisi dove sia il treno R12582 che era fermo a Tut"
+        },
+        {
+          "surface": "Brindisi",
+          "char_start": 36568,
+          "char_end": 36576,
+          "heading": "Ricostruzione cronologica della catena di eventi",
+          "page": 40,
+          "evidence": ". 7/24) ' e che il ' Blocco elettrico non funziona da Brindisi a Tuturano '; ore 17.27 - Il DC chiede al DM di Brindisi dove sia il treno R12582 che era fermo a Tuturano. Il DM, avuto conferma che il DC si sta riferendo al binario"
+        },
+        {
+          "surface": "Brindisi",
+          "char_start": 36811,
+          "char_end": 36819,
+          "heading": "Ricostruzione cronologica della catena di eventi",
+          "page": 40,
+          "evidence": "nario dispari, lo informa di aver appena inoltrato su quel binario il treno IC603. Il DC ordina immediatamente al DM di Brindisi di effettuare la chiamata di emergenza; ore 17:28 - il treno R12582 riceve la chiamata d'emergenza; ore 17:28:13 - Il"
+        },
+        {
+          "surface": "Brindisi",
+          "char_start": 37320,
+          "char_end": 37328,
+          "heading": "Ricostruzione cronologica della catena di eventi",
+          "page": 40,
+          "evidence": "tri, si arresta 1830 metri dopo il segnale di partenza (1426+404m). Il treno, dalla partenza dalla stazione di Brindisi all'arresto ha percorso uno spazio di 2064 m in 5'4'; ore 17:33:48 è registrata l'assenza della tensione di linea fino"
+        },
+        {
+          "surface": "Brindisi",
+          "char_start": 37546,
+          "char_end": 37554,
+          "heading": "Ricostruzione cronologica della catena di eventi",
+          "page": 40,
+          "evidence": "ensione di linea fino alle ore 18:44:42; ore 17:40:01 cessa la chiamata d'emergenza; ore 17.41 - Il DC informa il DM di Brindisi che i binari dei dispari nella stazione di Brindisi sono disalimentati, che tutto è in sicurezza e che bisogna adesso f"
+        },
+        {
+          "surface": "Brindisi",
+          "char_start": 37598,
+          "char_end": 37606,
+          "heading": "Ricostruzione cronologica della catena di eventi",
+          "page": 40,
+          "evidence": "1 cessa la chiamata d'emergenza; ore 17.41 - Il DC informa il DM di Brindisi che i binari dei dispari nella stazione di Brindisi sono disalimentati, che tutto è in sicurezza e che bisogna adesso far retrocede il treno IC 603; ore 18:00 - Sostitu"
+        },
+        {
+          "surface": "Brindisi",
+          "char_start": 37746,
+          "char_end": 37754,
+          "heading": "Ricostruzione cronologica della catena di eventi",
+          "page": 40,
+          "evidence": "che tutto è in sicurezza e che bisogna adesso far retrocede il treno IC 603; ore 18:00 - Sostituzione del DM di Brindisi con Reperibile RTM (Reparto Territoriale Movimento); ore 18:20 - Nei Mod. 100b e Mod. 40 (piccolo) è riportato: '"
+        },
+        {
+          "surface": "Brindisi",
+          "char_start": 37877,
+          "char_end": 37885,
+          "heading": "Ricostruzione cronologica della catena di eventi",
+          "page": 40,
+          "evidence": "on Reperibile RTM (Reparto Territoriale Movimento); ore 18:20 - Nei Mod. 100b e Mod. 40 (piccolo) è riportato: ' CS Brindisi Tr. 12582 fermo al segnale di partenza della Stazione di Tuturano sul binario di destra vincolato al vostr"
+        },
+        {
+          "surface": "Brindisi",
+          "char_start": 38059,
+          "char_end": 38067,
+          "heading": "Ricostruzione cronologica della catena di eventi",
+          "page": 40,
+          "evidence": "ione di Tuturano sul binario di destra vincolato al vostro benestare' Si evidenzia che il nominativo del DM di Brindisi riportato sul modulo risulta diverso da quello del DM Reperibile RTM entrato in servizio alle ore 18.00 ; ore 18:43:37"
+        },
+        {
+          "surface": "Brindisi",
+          "char_start": 38196,
+          "char_end": 38204,
+          "heading": "Ricostruzione cronologica della catena di eventi",
+          "page": 41,
+          "evidence": "o sul modulo risulta diverso da quello del DM Reperibile RTM entrato in servizio alle ore 18.00 ; ore 18:43:37 Il DM di Brindisi (Reperibile RTM), con Mod. 40, autorizza la retrocessione del treno IC 603, nel rispetto degli ordini che sara"
+        },
+        {
+          "surface": "Brindisi",
+          "char_start": 38582,
+          "char_end": 38590,
+          "heading": "Ricostruzione cronologica della catena di eventi",
+          "page": 41,
+          "evidence": "arecchiatura SCMT in modalità operativa 'Manovra'; ore 18:51 - Il treno IC603 si arresta nella stazione di Brindisi dopo aver percorso uno spazio di 1912 metri in retrocessione; ore 19:05 - Il treno R12582 riparte da Tuturano; ore"
+        },
+        {
+          "surface": "Brindisi",
+          "char_start": 38744,
+          "char_end": 38752,
+          "heading": "Ricostruzione cronologica della catena di eventi",
+          "page": 41,
+          "evidence": "di 1912 metri in retrocessione; ore 19:05 - Il treno R12582 riparte da Tuturano; ore 19:19 - Il treno R12582 arriva a Brindisi; ore 19:26:09 - Blocco invertito regolarmente per le partenze da Brindisi ore 19:28:56 - Il treno IC603 parte dalla s"
+        },
+        {
+          "surface": "Brindisi",
+          "char_start": 38820,
+          "char_end": 38828,
+          "heading": "Ricostruzione cronologica della catena di eventi",
+          "page": 41,
+          "evidence": "rano; ore 19:19 - Il treno R12582 arriva a Brindisi; ore 19:26:09 - Blocco invertito regolarmente per le partenze da Brindisi ore 19:28:56 - Il treno IC603 parte dalla stazione di Brindisi e prosegue fino alla stazione di termine corsa. ore 19:3"
+        },
+        {
+          "surface": "Brindisi",
+          "char_start": 38883,
+          "char_end": 38891,
+          "heading": "Ricostruzione cronologica della catena di eventi",
+          "page": 41,
+          "evidence": ":09 - Blocco invertito regolarmente per le partenze da Brindisi ore 19:28:56 - Il treno IC603 parte dalla stazione di Brindisi e prosegue fino alla stazione di termine corsa. ore 19:30 - Sostituzione del DM di Squinzano con altro DM. ## IESBE -"
+        },
+        {
+          "surface": "Brindisi",
+          "char_start": 41415,
+          "char_end": 41423,
+          "heading": "IESBE - Parte V - Sezione II",
+          "page": 42,
+          "evidence": "he se impresenziate o disabilitate) interessate ai lavori. […] Dalla documentazione acquisita non risulta che il DM di Brindisi abbia comunicato al DC di Bari il 'presunto' guasto del B.ca. a Tuturano (inversione di blocco richiesta alle 17.15). I"
+        },
+        {
+          "surface": "Brindisi",
+          "char_start": 41707,
+          "char_end": 41715,
+          "heading": "IESBE - Parte V - Sezione II",
+          "page": 43,
+          "evidence": "forma il DC del tentativo di inversione del blocco non andato a buon fine (registrazione CVR n. 52). Il DM di Brindisi non ha inoltre istituito il blocco telefonico secondo le modalità suindicate e previste nei casi di mancata i"
+        },
+        {
+          "surface": "Brindisi",
+          "char_start": 42234,
+          "char_end": 42242,
+          "heading": "IESBE - Parte V - Sezione II",
+          "page": 43,
+          "evidence": "ndo verificato la mancata inversione del B.ca., non rilevava l'incongruenza della richiesta effettuata dal DM di Brindisi relativa al ' giunto dell'ultimo treno in stazione ' (Squinzano), in quanto il B.ca. era orientato per l"
+        },
+        {
+          "surface": "Brindisi",
+          "char_start": 42394,
+          "char_end": 42402,
+          "heading": "IESBE - Parte V - Sezione II",
+          "page": 43,
+          "evidence": "ltimo treno in stazione ' (Squinzano), in quanto il B.ca. era orientato per la circolazione da Squinzano a Brindisi per i treni pari, e la richiesta di giunto da parte del DM di Brindisi è stata effettuata invece per un treno dispari."
+        },
+        {
+          "surface": "Brindisi",
+          "char_start": 42465,
+          "char_end": 42473,
+          "heading": "IESBE - Parte V - Sezione II",
+          "page": 43,
+          "evidence": "orientato per la circolazione da Squinzano a Brindisi per i treni pari, e la richiesta di giunto da parte del DM di Brindisi è stata effettuata invece per un treno dispari. Inoltre, a causa del presunto guasto del B.ca., il DM di Squinzano avre"
+        }
+      ]
+    },
+    {
+      "name": "759+359",
+      "surfaces": [
+        "prog. km 759+359"
+      ],
+      "category": "kilometre post",
+      "relation": "site",
+      "relation_detail": "kilometre post of Brindisi",
+      "confidence": 1.0,
+      "mentions": [
+        {
+          "surface": "prog. km 759+359",
+          "char_start": 24050,
+          "char_end": 24068,
+          "heading": "3.4.1. Sistema di segnalamento e comando-controllo, registrazione da parte di apparecchi automatici di registrazione",
+          "page": 30,
+          "evidence": "Brindisi (SCC - Sistema di Comando e Controllo). Figura 14 - Fascicolo Linea 133 Tra le due stazioni di Brindisi (prog. km 759+359) e di Squinzano (km 783+303), presenziate da DM, vi sono interposti la stazione disabilitata e impresenziata di Tu"
+        },
+        {
+          "surface": "759+359",
+          "char_start": 24061,
+          "char_end": 24068,
+          "heading": "3.4.1. Sistema di segnalamento e comando-controllo, registrazione da parte di apparecchi automatici di registrazione",
+          "page": 30,
+          "evidence": "CC - Sistema di Comando e Controllo). Figura 14 - Fascicolo Linea 133 Tra le due stazioni di Brindisi (prog. km 759+359) e di Squinzano (km 783+303), presenziate da DM, vi sono interposti la stazione disabilitata e impresenziata di Tu"
+        }
+      ]
+    },
+    {
+      "name": "Squinzano",
+      "surfaces": [
+        "Squinzano",
+        "stazioni di Squinzano",
+        "Stazione di Squinzano"
+      ],
+      "category": "station",
+      "relation": "section_endpoint",
+      "relation_detail": "section endpoint",
+      "confidence": 1.0,
+      "mentions": [
+        {
+          "surface": "Squinzano",
+          "char_start": 179,
+          "char_end": 188,
+          "heading": "1.1. Breve descrizione dell'evento",
+          "page": 6,
+          "evidence": "le ore 15.40 circa, sulla linea Bari - Lecce di RFI S.p.A., nella tratta compresa tra le stazioni di Brindisi e Squinzano, a seguito della segnalazione da parte del personale del treno regionale 12576 della presenza di un telone sulla"
+        },
+        {
+          "surface": "Squinzano",
+          "char_start": 544,
+          "char_end": 553,
+          "heading": "1.1. Breve descrizione dell'evento",
+          "page": 6,
+          "evidence": "sul binario dispari. Il Dirigente Centrale (DC) disponeva la circolazione a destra dei treni regionali 12592 e 12582 da Squinzano verso Brindisi e, successivamente all'arrivo del treno 12582 nella stazione di Brindisi, la partenza del treno I"
+        },
+        {
+          "surface": "Squinzano",
+          "char_start": 696,
+          "char_end": 705,
+          "heading": "1.1. Breve descrizione dell'evento",
+          "page": 6,
+          "evidence": "essivamente all'arrivo del treno 12582 nella stazione di Brindisi, la partenza del treno IC 603 in direzione Squinzano. Il Dirigente Movimento (DM) di Brindisi, senza avere ancora ricevuto in stazione il treno 12582 (fermo al segnale di"
+        },
+        {
+          "surface": "Squinzano",
+          "char_start": 913,
+          "char_end": 922,
+          "heading": "1.1. Breve descrizione dell'evento",
+          "page": 6,
+          "evidence": "treno 12582 (fermo al segnale di partenza nella stazione impresenziata di Tuturano), richiedeva elettricamente al DM di Squinzano l'inversione del Blocco conta assi (B.ca.) sul binario dispari al fine di inoltrare il treno IC 603. L'inversione del B"
+        },
+        {
+          "surface": "Squinzano",
+          "char_start": 1125,
+          "char_end": 1134,
+          "heading": "1.1. Breve descrizione dell'evento",
+          "page": 6,
+          "evidence": "e il treno IC 603. L'inversione del B.ca. non aveva esito positivo e il DM di Brindisi, dopo aver chiesto al DM di Squinzano il giunto dell'ultimo treno inviato da Brindisi sul binario dei dispari (treno FB8803), autorizzava con prescri"
+        },
+        {
+          "surface": "Squinzano",
+          "char_start": 1314,
+          "char_end": 1323,
+          "heading": "1.1. Breve descrizione dell'evento",
+          "page": 6,
+          "evidence": "binario dei dispari (treno FB8803), autorizzava con prescrizioni il treno IC 603 a partire a via impedita in direzione Squinzano. Immediatamente dopo la partenza del treno IC 603 il DC chiamava il DM di Brindisi e, verificata la partenza del suddet"
+        },
+        {
+          "surface": "Squinzano",
+          "char_start": 4021,
+          "char_end": 4030,
+          "heading": "2.2.3. Infrastruttura e sistema di segnalamento",
+          "page": 12,
+          "evidence": "o L'evento è avvenuto in prossimità del km 51 della linea Bari C.le - Lecce, nella tratta tra le stazioni di Brindisi e Squinzano. La linea Bari C.le-Lecce, alla data dell'evento, era esercita con Dirigente Centrale Operativo in SCC nel t"
+        },
+        {
+          "surface": "Stazione di Squinzano",
+          "char_start": 7757,
+          "char_end": 7780,
+          "heading": "FASCICOLO LINEA 133",
+          "page": 17,
+          "evidence": "paragrafo II.1 ' Apparati di sicurezza e di segnalamento ' del 'Registro disposizioni di servizio' per la Stazione di Squinzano , alla data dell'evento l'impianto era dotato di Apparato Centrale Elettrico con comando ad itinerari del"
+        },
+        {
+          "surface": "Squinzano",
+          "char_start": 7771,
+          "char_end": 7780,
+          "heading": "FASCICOLO LINEA 133",
+          "page": 17,
+          "evidence": "I.1 ' Apparati di sicurezza e di segnalamento ' del 'Registro disposizioni di servizio' per la Stazione di Squinzano , alla data dell'evento l'impianto era dotato di Apparato Centrale Elettrico con comando ad itinerari del"
+        },
+        {
+          "surface": "Squinzano",
+          "char_start": 8687,
+          "char_end": 8696,
+          "heading": "FASCICOLO LINEA 133",
+          "page": 17,
+          "evidence": "ciale del blocco conta-assi (TLBca) è distinto per binario, ma unico per l'intera tratta fra Tuturano e Squinzano, pertanto l'operazione deve essere effettuata dalla stazione che ha il blocco orientato per le partenze. In deroga a"
+        },
+        {
+          "surface": "Squinzano",
+          "char_start": 9055,
+          "char_end": 9064,
+          "heading": "FASCICOLO LINEA 133",
+          "page": 17,
+          "evidence": "one di Tuturano è disabilitata ed impresenziata, la liberazione artificiale delle sole sezioni di Blocco Conta-Assi fra Squinzano e Tuturano deve essere effettuata in ogni caso dal D.M. di Squinzano. Egli potrà tentare di ottenere la liberazione art"
+        },
+        {
+          "surface": "Squinzano",
+          "char_start": 9124,
+          "char_end": 9133,
+          "heading": "FASCICOLO LINEA 133",
+          "page": 17,
+          "evidence": "iciale delle sole sezioni di Blocco Conta-Assi fra Squinzano e Tuturano deve essere effettuata in ogni caso dal D.M. di Squinzano. Egli potrà tentare di ottenere la liberazione artificiale del B.ca facendo uso del tasto TLBca, solo ed esclusivamente"
+        },
+        {
+          "surface": "Squinzano",
+          "char_start": 9280,
+          "char_end": 9289,
+          "heading": "FASCICOLO LINEA 133",
+          "page": 17,
+          "evidence": "enere la liberazione artificiale del B.ca facendo uso del tasto TLBca, solo ed esclusivamente quando l'intera tratta da Squinzano a Brindisi sia libera da treni, relativamente al binario interessato dall'anormalità.' Figura 10 - Banco ACEI e Quadro"
+        },
+        {
+          "surface": "Stazione di Squinzano",
+          "char_start": 9424,
+          "char_end": 9445,
+          "heading": "FASCICOLO LINEA 133",
+          "page": 17,
+          "evidence": "libera da treni, relativamente al binario interessato dall'anormalità.' Figura 10 - Banco ACEI e Quadro Luminoso della Stazione di Squinzano Figura 11 - Ripetizione dell'orientamento del Blocco Conta Assi, dello stato di occupazione della sezione di blocco del"
+        },
+        {
+          "surface": "Squinzano",
+          "char_start": 9436,
+          "char_end": 9445,
+          "heading": "FASCICOLO LINEA 133",
+          "page": 17,
+          "evidence": "reni, relativamente al binario interessato dall'anormalità.' Figura 10 - Banco ACEI e Quadro Luminoso della Stazione di Squinzano Figura 11 - Ripetizione dell'orientamento del Blocco Conta Assi, dello stato di occupazione della sezione di blocco del"
+        },
+        {
+          "surface": "Squinzano",
+          "char_start": 9575,
+          "char_end": 9584,
+          "heading": "FASCICOLO LINEA 133",
+          "page": 17,
+          "evidence": "- Ripetizione dell'orientamento del Blocco Conta Assi, dello stato di occupazione della sezione di blocco della tratta Squinzano-Tuturano. In base a quanto dichiarato da RFI, in data 05.06.2017 non erano in corso lavori presso gli impianti inte"
+        },
+        {
+          "surface": "Squinzano",
+          "char_start": 10050,
+          "char_end": 10059,
+          "heading": "2.2.5. Attivazione del piano di emergenza ferroviaria e dei servizi pubblici di soccorso, della polizia, dei servizi sanitari e relativa catena di eventi",
+          "page": 19,
+          "evidence": "a di eventi Alle ore 17.27 il DC di Bari, avuto notizia da parte del DM di Brindisi dell'inoltro del treno IC 603 verso Squinzano, ordinava immediatamente al DM stesso l'attivazione della chiamata di emergenza. Il DC di Bari chiedeva inoltre al DOTE"
+        },
+        {
+          "surface": "Squinzano",
+          "char_start": 10579,
+          "char_end": 10588,
+          "heading": "2.2.5. Attivazione del piano di emergenza ferroviaria e dei servizi pubblici di soccorso, della polizia, dei servizi sanitari e relativa catena di eventi",
+          "page": 19,
+          "evidence": "ssava la chiamata di emergenza. Alle ore 18.00 il DM di Brindisi veniva sostituito da altro DM. Alle ore 19.30 il DM di Squinzano veniva sostituito da altro DM. ## 3.2.1. Quadro organizzativo e modalità di assegnazione ed esecuzione degli incarichi"
+        },
+        {
+          "surface": "Squinzano",
+          "char_start": 24078,
+          "char_end": 24087,
+          "heading": "3.4.1. Sistema di segnalamento e comando-controllo, registrazione da parte di apparecchi automatici di registrazione",
+          "page": 30,
+          "evidence": "omando e Controllo). Figura 14 - Fascicolo Linea 133 Tra le due stazioni di Brindisi (prog. km 759+359) e di Squinzano (km 783+303), presenziate da DM, vi sono interposti la stazione disabilitata e impresenziata di Tuturano (km 769+473)"
+        },
+        {
+          "surface": "Squinzano",
+          "char_start": 25141,
+          "char_end": 25150,
+          "heading": "3.4.1. Sistema di segnalamento e comando-controllo, registrazione da parte di apparecchi automatici di registrazione",
+          "page": 31,
+          "evidence": "turano per treno FB 8803 - 16:36:25 Consenso inversione di blocco del DM di Brindisi a seguito richiesta da Squinzano - 16:36:28 Inversione di blocco ultimata con successo - blocco invertito - 16:54:05 Blocco Tuturano - Brindisi occupa"
+        },
+        {
+          "surface": "Squinzano",
+          "char_start": 26368,
+          "char_end": 26377,
+          "heading": "3.4.1. Sistema di segnalamento e comando-controllo, registrazione da parte di apparecchi automatici di registrazione",
+          "page": 31,
+          "evidence": "ito si riportano i dati ricavati dall'analisi dei registratori cronologici di eventi (RCE) della stazione di Squinzano : - 16:35:55 Arrivo treno FB8803 a Squinzano - 16:36:17 Richiesta di inversione di Blocco del DM di Squinzano - 16:36"
+        },
+        {
+          "surface": "Squinzano",
+          "char_start": 26414,
+          "char_end": 26423,
+          "heading": "3.4.1. Sistema di segnalamento e comando-controllo, registrazione da parte di apparecchi automatici di registrazione",
+          "page": 31,
+          "evidence": "alisi dei registratori cronologici di eventi (RCE) della stazione di Squinzano : - 16:35:55 Arrivo treno FB8803 a Squinzano - 16:36:17 Richiesta di inversione di Blocco del DM di Squinzano - 16:36:35 Blocco invertito con successo - 16:36:36"
+        },
+        {
+          "surface": "Squinzano",
+          "char_start": 26480,
+          "char_end": 26489,
+          "heading": "3.4.1. Sistema di segnalamento e comando-controllo, registrazione da parte di apparecchi automatici di registrazione",
+          "page": 31,
+          "evidence": "ione di Squinzano : - 16:35:55 Arrivo treno FB8803 a Squinzano - 16:36:17 Richiesta di inversione di Blocco del DM di Squinzano - 16:36:35 Blocco invertito con successo - 16:36:36 Condizioni di blocco regolari - 16:37:13 Segnale di partenza di"
+        },
+        {
+          "surface": "Squinzano",
+          "char_start": 26609,
+          "char_end": 26618,
+          "heading": "3.4.1. Sistema di segnalamento e comando-controllo, registrazione da parte di apparecchi automatici di registrazione",
+          "page": 31,
+          "evidence": "- 16:36:35 Blocco invertito con successo - 16:36:36 Condizioni di blocco regolari - 16:37:13 Segnale di partenza di Squinzano dal III Binario a VL per treno 12592 - 16:38:41 Treno 12592 partito con occupazione segnale - 16:39:11 Sez. B.ca. Squ"
+        },
+        {
+          "surface": "Squinzano",
+          "char_start": 26735,
+          "char_end": 26744,
+          "heading": "3.4.1. Sistema di segnalamento e comando-controllo, registrazione da parte di apparecchi automatici di registrazione",
+          "page": 31,
+          "evidence": "ano dal III Binario a VL per treno 12592 - 16:38:41 Treno 12592 partito con occupazione segnale - 16:39:11 Sez. B.ca. Squinzano-San Pietro occupata da treno 12592 - 16:42:32 Sez. B.ca. Squinzano-San Pietro liberata da treno 12592 - 16:42:32 Cond"
+        },
+        {
+          "surface": "Squinzano",
+          "char_start": 26803,
+          "char_end": 26812,
+          "heading": "3.4.1. Sistema di segnalamento e comando-controllo, registrazione da parte di apparecchi automatici di registrazione",
+          "page": 31,
+          "evidence": "tito con occupazione segnale - 16:39:11 Sez. B.ca. Squinzano-San Pietro occupata da treno 12592 - 16:42:32 Sez. B.ca. Squinzano-San Pietro liberata da treno 12592 - 16:42:32 Condizioni di blocco regolari - 16:43:55 segnale di partenza di Squinza"
+        },
+        {
+          "surface": "Squinzano",
+          "char_start": 26925,
+          "char_end": 26934,
+          "heading": "3.4.1. Sistema di segnalamento e comando-controllo, registrazione da parte di apparecchi automatici di registrazione",
+          "page": 31,
+          "evidence": "uinzano-San Pietro liberata da treno 12592 - 16:42:32 Condizioni di blocco regolari - 16:43:55 segnale di partenza di Squinzano dal III Binario a VL per treno 12582 - 16:45:14 Treno 12582 partito con occupazione segnale - 16:45:49 Sez. B.ca. Squ"
+        },
+        {
+          "surface": "Squinzano",
+          "char_start": 27051,
+          "char_end": 27060,
+          "heading": "3.4.1. Sistema di segnalamento e comando-controllo, registrazione da parte di apparecchi automatici di registrazione",
+          "page": 31,
+          "evidence": "ano dal III Binario a VL per treno 12582 - 16:45:14 Treno 12582 partito con occupazione segnale - 16:45:49 Sez. B.ca. Squinzano-San Pietro occupata da treno 12582 - 16:55:58 Sez. B.ca. Squinzano-San Pietro liberata da treno 12582 - 16:55:58 Condi"
+        },
+        {
+          "surface": "Squinzano",
+          "char_start": 27119,
+          "char_end": 27128,
+          "heading": "3.4.1. Sistema di segnalamento e comando-controllo, registrazione da parte di apparecchi automatici di registrazione",
+          "page": 31,
+          "evidence": "tito con occupazione segnale - 16:45:49 Sez. B.ca. Squinzano-San Pietro occupata da treno 12582 - 16:55:58 Sez. B.ca. Squinzano-San Pietro liberata da treno 12582 - 16:55:58 Condizioni di blocco regolari ## 3.4.2. Infrastruttura La parte di linea"
+        },
+        {
+          "surface": "Squinzano",
+          "char_start": 27327,
+          "char_end": 27336,
+          "heading": "3.4.2. Infrastruttura",
+          "page": 32,
+          "evidence": "# 3.4.2. Infrastruttura La parte di linea sulla quale è accaduto l'evento è compresa tra le due stazioni di Brindisi e Squinzano, è a doppio binario con elettrificazione a 3 kV cc., ed è attrezzata con B.ca banalizzato e SCMT. ## Lettura ZTE del L"
+        },
+        {
+          "surface": "Squinzano",
+          "char_start": 29279,
+          "char_end": 29288,
+          "heading": "Lettura ZTE del Locomotore E464-655-084 in testa al treno R12582:",
+          "page": 33,
+          "evidence": "R12582: - -16:30:45 il treno parte da Lecce in direzione Bari; - -16:42:20 il treno si arresta nella stazione di Squinzano (fermata non prevista dall'orario) e riparte alle ore 16:44:20; - -16:50:20 il treno si arresta a S. Pietro Vernoti"
+        },
+        {
+          "surface": "Squinzano",
+          "char_start": 30178,
+          "char_end": 30187,
+          "heading": "4.1. Resoconto finale della catena di eventi",
+          "page": 38,
+          "evidence": "talia S.p.A., con particolare riferimento a: - a) Registratore Cronologico di Eventi (RCE) delle stazioni di Brindisi e Squinzano; - b) Zone Tachigrafiche Elettroniche (ZTE) estratte dal registratore di eventi del Sotto Sistema di Bordo del Sistema"
+        },
+        {
+          "surface": "Squinzano",
+          "char_start": 30524,
+          "char_end": 30533,
+          "heading": "4.1. Resoconto finale della catena di eventi",
+          "page": 38,
+          "evidence": "del Posto Centrale di Bari Lamasinata, avvenute durante l'evento tra il DC e i DM delle stazioni di Brindisi e di Squinzano; - d) Rapporti di servizio del DC, dei DM, dei macchinisti e capotreni coinvolti nell'evento; - e) Documenti ut"
+        },
+        {
+          "surface": "Squinzano",
+          "char_start": 31488,
+          "char_end": 31497,
+          "heading": "Ricostruzione cronologica della catena di eventi",
+          "page": 38,
+          "evidence": "a di eventi ore 15:40 - Il personale del treno regionale 12576 diretto da Lecce a Bari informa il DC di Bari e il DM di Squinzano della presenza di un telone pendente sulla linea di contatto sul binario dei pari tra Squinzano e Brindisi, in prossimi"
+        },
+        {
+          "surface": "Squinzano",
+          "char_start": 31584,
+          "char_end": 31593,
+          "heading": "Ricostruzione cronologica della catena di eventi",
+          "page": 38,
+          "evidence": "l DC di Bari e il DM di Squinzano della presenza di un telone pendente sulla linea di contatto sul binario dei pari tra Squinzano e Brindisi, in prossimità della fermata di S. Pietro Vernotico (PBI n. 32); ore 16:00 - E' interrotta la circolazione"
+        },
+        {
+          "surface": "Squinzano",
+          "char_start": 31738,
+          "char_end": 31747,
+          "heading": "Ricostruzione cronologica della catena di eventi",
+          "page": 38,
+          "evidence": "à della fermata di S. Pietro Vernotico (PBI n. 32); ore 16:00 - E' interrotta la circolazione sul binario dei pari tra Squinzano e Brindisi e viene attivata la circolazione a binario unico sul binario dei dispari; ore 16.21 - Il DM di Brindisi aggi"
+        },
+        {
+          "surface": "Squinzano",
+          "char_start": 32342,
+          "char_end": 32351,
+          "heading": "Ricostruzione cronologica della catena di eventi",
+          "page": 38,
+          "evidence": "3 arriva a Tuturano; ore 16:30:45 - Il treno R12582 parte da Lecce in direzione Bari; ore 16.33 - Il DC ordina al DM di Squinzano di far partire e ricevere i treni nel seguente ordine: R12592, R12582, IC 603, ES8326, R12598; ore 16:35:55 - Il treno"
+        },
+        {
+          "surface": "Squinzano",
+          "char_start": 32488,
+          "char_end": 32497,
+          "heading": "Ricostruzione cronologica della catena di eventi",
+          "page": 38,
+          "evidence": "ricevere i treni nel seguente ordine: R12592, R12582, IC 603, ES8326, R12598; ore 16:35:55 - Il treno FB8803 arriva a Squinzano; ore 16:36:17 - Il DM di Squinzano richiede l'inversione di blocco per l'invio dei treni R12592 e 12582"
+        },
+        {
+          "surface": "Squinzano",
+          "char_start": 32531,
+          "char_end": 32540,
+          "heading": "Ricostruzione cronologica della catena di eventi",
+          "page": 38,
+          "evidence": "92, R12582, IC 603, ES8326, R12598; ore 16:35:55 - Il treno FB8803 arriva a Squinzano; ore 16:36:17 - Il DM di Squinzano richiede l'inversione di blocco per l'invio dei treni R12592 e 12582, come concordato con il DC di Bari; ore 16"
+        },
+        {
+          "surface": "Squinzano",
+          "char_start": 32798,
+          "char_end": 32807,
+          "heading": "Ricostruzione cronologica della catena di eventi",
+          "page": 38,
+          "evidence": "Brindisi dà il consenso all'inversione di blocco. Blocco invertito con successo; ore 16:38 - Il treno R12592 parte da Squinzano direzione Brindisi, con arrivo a S. Pietro Vernotico alle ore 16:42; ore 16:40:25 - Il treno IC603 arriva nella stazion"
+        },
+        {
+          "surface": "Squinzano",
+          "char_start": 33250,
+          "char_end": 33259,
+          "heading": "Ricostruzione cronologica della catena di eventi",
+          "page": 39,
+          "evidence": "modo da far arrivare a Brindisi i treni pari R12592 e R12582; ore 16:42 - Il treno R12582 si arresta nella stazione di Squinzano (fermata non prevista dall'orario); ore 16:45:14 - Il treno R12582 parte da Squinzano direzione Brindisi; ore 16:45:32"
+        },
+        {
+          "surface": "Squinzano",
+          "char_start": 33336,
+          "char_end": 33345,
+          "heading": "Ricostruzione cronologica della catena di eventi",
+          "page": 39,
+          "evidence": "2582 si arresta nella stazione di Squinzano (fermata non prevista dall'orario); ore 16:45:14 - Il treno R12582 parte da Squinzano direzione Brindisi; ore 16:45:32 - Il treno R12592 arriva a Tuturano; ore 16:50:20 il treno R12582 si arresta a"
+        },
+        {
+          "surface": "Squinzano",
+          "char_start": 33922,
+          "char_end": 33931,
+          "heading": "Ricostruzione cronologica della catena di eventi",
+          "page": 39,
+          "evidence": "; ore 17:00:50 il treno R12582 si ferma a Tuturano dove rimane fermo fino alle ore 19:05:40; ore 17.06 - Il DM di Squinzano informa il DC che dalle 17.05 riprende la circolazione normale sul binario pari. Il DC ordina quindi d"
+        },
+        {
+          "surface": "Squinzano",
+          "char_start": 35128,
+          "char_end": 35137,
+          "heading": "Ricostruzione cronologica della catena di eventi",
+          "page": 40,
+          "evidence": "chiesta inversione di blocco da parte del DM di Brindisi dopo arrivo in stazione del treno R12592. Il DM di Squinzano dà il consenso all'inversione di blocco. Il ciclo dell'inversione di blocco non parte in quanto gli impianti ACEI non h"
+        },
+        {
+          "surface": "Squinzano",
+          "char_start": 35446,
+          "char_end": 35455,
+          "heading": "Ricostruzione cronologica della catena di eventi",
+          "page": 40,
+          "evidence": "enza del treno R12582 fermo nella stazione di Tuturano; ore 17:20 circa - Il DM di Brindisi chiede al DM di Squinzano il giunto dell'ultimo treno dispari; ore 17:21 - Il DM di Squinzano comunica, con dispaccio n. 7/24, che l'ultimo t"
+        },
+        {
+          "surface": "Squinzano",
+          "char_start": 35518,
+          "char_end": 35527,
+          "heading": "Ricostruzione cronologica della catena di eventi",
+          "page": 40,
+          "evidence": "a - Il DM di Brindisi chiede al DM di Squinzano il giunto dell'ultimo treno dispari; ore 17:21 - Il DM di Squinzano comunica, con dispaccio n. 7/24, che l'ultimo treno giunto è il FB8803, arrivato in stazione al binario dispari alle or"
+        },
+        {
+          "surface": "Squinzano",
+          "char_start": 35677,
+          "char_end": 35686,
+          "heading": "Ricostruzione cronologica della catena di eventi",
+          "page": 40,
+          "evidence": "24, che l'ultimo treno giunto è il FB8803, arrivato in stazione al binario dispari alle ore 16:36; ore 17.26 - Il DM di Squinzano informa il DC che è stata tentata l'inversione di blocco del binario dispari su richiesta del DM di Brindisi e che tale"
+        },
+        {
+          "surface": "Squinzano",
+          "char_start": 36073,
+          "char_end": 36082,
+          "heading": "Ricostruzione cronologica della catena di eventi",
+          "page": 40,
+          "evidence": "ltre che il DM di Brindisi sta praticando le prescrizioni al treno IC603 per la partenza da Brindisi, comunica al DM di Squinzano che c'è ancora il treno R12582 in linea fermo a Tuturano; ore 17:26:32 - Il treno IC603 parte dalla stazione d"
+        },
+        {
+          "surface": "Squinzano",
+          "char_start": 36226,
+          "char_end": 36235,
+          "heading": "Ricostruzione cronologica della catena di eventi",
+          "page": 40,
+          "evidence": "R12582 in linea fermo a Tuturano; ore 17:26:32 - Il treno IC603 parte dalla stazione di Brindisi direzione Squinzano, con segnale disposto a via impedita e relative prescrizioni impartite con Mod. M. 40 D.L. (B.m/B.ca.) ."
+        },
+        {
+          "surface": "Squinzano",
+          "char_start": 36426,
+          "char_end": 36435,
+          "heading": "Ricostruzione cronologica della catena di eventi",
+          "page": 40,
+          "evidence": "impartite con Mod. M. 40 D.L. (B.m/B.ca.) . Nel modulo è riportato che ' Esiste via libera telefonica di Squinzano (dispaccio n. 7/24) ' e che il ' Blocco elettrico non funziona da Brindisi a Tuturano '; ore 17.27 - Il DC chiede"
+        },
+        {
+          "surface": "Squinzano",
+          "char_start": 38975,
+          "char_end": 38984,
+          "heading": "Ricostruzione cronologica della catena di eventi",
+          "page": 41,
+          "evidence": "603 parte dalla stazione di Brindisi e prosegue fino alla stazione di termine corsa. ore 19:30 - Sostituzione del DM di Squinzano con altro DM. ## IESBE - Parte V - Sezione II -  Art. 6 - Comma 1 . L'operatore che sia a conoscenza di ano"
+        },
+        {
+          "surface": "Squinzano",
+          "char_start": 41554,
+          "char_end": 41563,
+          "heading": "IESBE - Parte V - Sezione II",
+          "page": 42,
+          "evidence": "nicato al DC di Bari il 'presunto' guasto del B.ca. a Tuturano (inversione di blocco richiesta alle 17.15). Il DM di Squinzano, alle ore 17.26, informa il DC del tentativo di inversione del blocco non andato a buon fine (registrazione"
+        },
+        {
+          "surface": "Squinzano",
+          "char_start": 41896,
+          "char_end": 41905,
+          "heading": "IESBE - Parte V - Sezione II",
+          "page": 43,
+          "evidence": "o le modalità suindicate e previste nei casi di mancata inversione del B.ca., ma si è limitato a chiedere al DM di Squinzano, alle ore 17:20, il giunto dell'ultimo treno dispari, confermato con dispaccio dal DM di Squinzano (l'ultimo"
+        },
+        {
+          "surface": "Squinzano",
+          "char_start": 42005,
+          "char_end": 42014,
+          "heading": "IESBE - Parte V - Sezione II",
+          "page": 43,
+          "evidence": "l DM di Squinzano, alle ore 17:20, il giunto dell'ultimo treno dispari, confermato con dispaccio dal DM di Squinzano (l'ultimo treno giunto era il FB8803, arrivato in stazione alle ore 16:36). Il DM di Squinzano, avendo verificato la ma"
+        },
+        {
+          "surface": "Squinzano",
+          "char_start": 42100,
+          "char_end": 42109,
+          "heading": "IESBE - Parte V - Sezione II",
+          "page": 43,
+          "evidence": "con dispaccio dal DM di Squinzano (l'ultimo treno giunto era il FB8803, arrivato in stazione alle ore 16:36). Il DM di Squinzano, avendo verificato la mancata inversione del B.ca., non rilevava l'incongruenza della richiesta effettuata dal DM"
+        },
+        {
+          "surface": "Squinzano",
+          "char_start": 42304,
+          "char_end": 42313,
+          "heading": "IESBE - Parte V - Sezione II",
+          "page": 43,
+          "evidence": "uenza della richiesta effettuata dal DM di Brindisi relativa al ' giunto dell'ultimo treno in stazione ' (Squinzano), in quanto il B.ca. era orientato per la circolazione da Squinzano a Brindisi per i treni pari, e la richies"
+        },
+        {
+          "surface": "Squinzano",
+          "char_start": 42382,
+          "char_end": 42391,
+          "heading": "IESBE - Parte V - Sezione II",
+          "page": 43,
+          "evidence": "unto dell'ultimo treno in stazione ' (Squinzano), in quanto il B.ca. era orientato per la circolazione da Squinzano a Brindisi per i treni pari, e la richiesta di giunto da parte del DM di Brindisi è stata effettuata invece per un tren"
+        },
+        {
+          "surface": "Squinzano",
+          "char_start": 42579,
+          "char_end": 42588,
+          "heading": "IESBE - Parte V - Sezione II",
+          "page": 43,
+          "evidence": "DM di Brindisi è stata effettuata invece per un treno dispari. Inoltre, a causa del presunto guasto del B.ca., il DM di Squinzano avrebbe dovuto attendersi, secondo quanto stabilito dall'art. 6.16 delle IESBE, l'istituzione del blocco tele"
+        }
+      ]
+    },
+    {
+      "name": "783+303",
+      "surfaces": [
+        "km 783+303"
+      ],
+      "category": "kilometre post",
+      "relation": "section_endpoint",
+      "relation_detail": "kilometre post of Squinzano",
+      "confidence": 1.0,
+      "mentions": [
+        {
+          "surface": "km 783+303",
+          "char_start": 24090,
+          "char_end": 24101,
+          "heading": "3.4.1. Sistema di segnalamento e comando-controllo, registrazione da parte di apparecchi automatici di registrazione",
+          "page": 30,
+          "evidence": "trollo). Figura 14 - Fascicolo Linea 133 Tra le due stazioni di Brindisi (prog. km 759+359) e di Squinzano (km 783+303), presenziate da DM, vi sono interposti la stazione disabilitata e impresenziata di Tuturano (km 769+473), il PBI 32 (k"
+        },
+        {
+          "surface": "783+303",
+          "char_start": 24094,
+          "char_end": 24101,
+          "heading": "3.4.1. Sistema di segnalamento e comando-controllo, registrazione da parte di apparecchi automatici di registrazione",
+          "page": 30,
+          "evidence": "lo). Figura 14 - Fascicolo Linea 133 Tra le due stazioni di Brindisi (prog. km 759+359) e di Squinzano (km 783+303), presenziate da DM, vi sono interposti la stazione disabilitata e impresenziata di Tuturano (km 769+473), il PBI 32 (k"
+        }
+      ]
+    },
+    {
+      "name": "Tuturano",
+      "surfaces": [
+        "Tuturano",
+        "stazione impresenziata di Tuturano",
+        "stazione di Tuturano",
+        "Stazione di Tuturano",
+        "stazione disabilitata e impresenziata di Tuturano"
+      ],
+      "category": "small station",
+      "relation": "site",
+      "relation_detail": "station where train 12582 was stopped",
+      "confidence": 1.0,
+      "mentions": [
+        {
+          "surface": "stazione impresenziata di Tuturano",
+          "char_start": 841,
+          "char_end": 875,
+          "heading": "1.1. Breve descrizione dell'evento",
+          "page": 6,
+          "evidence": "Movimento (DM) di Brindisi, senza avere ancora ricevuto in stazione il treno 12582 (fermo al segnale di partenza nella stazione impresenziata di Tuturano), richiedeva elettricamente al DM di Squinzano l'inversione del Blocco conta assi (B.ca.) sul binario dispari al fine d"
+        },
+        {
+          "surface": "Tuturano",
+          "char_start": 867,
+          "char_end": 875,
+          "heading": "1.1. Breve descrizione dell'evento",
+          "page": 6,
+          "evidence": "i, senza avere ancora ricevuto in stazione il treno 12582 (fermo al segnale di partenza nella stazione impresenziata di Tuturano), richiedeva elettricamente al DM di Squinzano l'inversione del Blocco conta assi (B.ca.) sul binario dispari al fine d"
+        },
+        {
+          "surface": "stazione di Tuturano",
+          "char_start": 1502,
+          "char_end": 1522,
+          "heading": "1.1. Breve descrizione dell'evento",
+          "page": 6,
+          "evidence": "iamava il DM di Brindisi e, verificata la partenza del suddetto treno nonostante la presenza del treno 12582 fermo alla stazione di Tuturano, ordinava al DM di diramare subito la chiamata di emergenza ed al DOTE di disalimentare la linea aerea di conta"
+        },
+        {
+          "surface": "Tuturano",
+          "char_start": 1514,
+          "char_end": 1522,
+          "heading": "1.1. Breve descrizione dell'evento",
+          "page": 6,
+          "evidence": "di Brindisi e, verificata la partenza del suddetto treno nonostante la presenza del treno 12582 fermo alla stazione di Tuturano, ordinava al DM di diramare subito la chiamata di emergenza ed al DOTE di disalimentare la linea aerea di conta"
+        },
+        {
+          "surface": "Tuturano",
+          "char_start": 1687,
+          "char_end": 1695,
+          "heading": "1.1. Breve descrizione dell'evento",
+          "page": 6,
+          "evidence": "ta di emergenza ed al DOTE di disalimentare la linea aerea di contatto del binario dispari tra Brindisi e Tuturano. Il treno IC 603 si arrestava tra il segnale di protezione e il segnale di avviso di Brindisi per le provenienze da Tut"
+        },
+        {
+          "surface": "Tuturano",
+          "char_start": 1812,
+          "char_end": 1820,
+          "heading": "1.1. Breve descrizione dell'evento",
+          "page": 6,
+          "evidence": "ano. Il treno IC 603 si arrestava tra il segnale di protezione e il segnale di avviso di Brindisi per le provenienze da Tuturano. Il DM di Brindisi ha infine provveduto a liberare la linea, facendo retrocedere il treno IC 603 nella stazione di Brin"
+        },
+        {
+          "surface": "stazione di Tuturano",
+          "char_start": 1982,
+          "char_end": 2002,
+          "heading": "1.1. Breve descrizione dell'evento",
+          "page": 6,
+          "evidence": "liberare la linea, facendo retrocedere il treno IC 603 nella stazione di Brindisi, causa la mancanza di deviatoi nella stazione di Tuturano. La causa diretta dell'evento è sinteticamente riconducibile ad una non corretta gestione del traffico da"
+        },
+        {
+          "surface": "Tuturano",
+          "char_start": 1994,
+          "char_end": 2002,
+          "heading": "1.1. Breve descrizione dell'evento",
+          "page": 6,
+          "evidence": "linea, facendo retrocedere il treno IC 603 nella stazione di Brindisi, causa la mancanza di deviatoi nella stazione di Tuturano. La causa diretta dell'evento è sinteticamente riconducibile ad una non corretta gestione del traffico da"
+        },
+        {
+          "surface": "Tuturano",
+          "char_start": 4580,
+          "char_end": 4588,
+          "heading": "2.2.3. Infrastruttura e sistema di segnalamento",
+          "page": 12,
+          "evidence": "5 ) e binario di dx ( Figura 6 ) e per il senso di marcia dei treni pari ( Figura 7). Sul tratto di linea Brindisi-Tuturano la circolazione dei treni è regolata col regime del blocco elettrico conta-assi banalizzato. Il controllo della marcia"
+        },
+        {
+          "surface": "Tuturano",
+          "char_start": 6760,
+          "char_end": 6768,
+          "heading": "FASCICOLO LINEA 133",
+          "page": 15,
+          "evidence": "ai segnali di avviso (AvvB e AvvB Jll), agli annunci treno per la circolazione sui binari di linea pari e dispari lato Tuturano. In particolare le ripetizioni ottiche relative al blocco consistono nelle frecce che indicano il senso d"
+        },
+        {
+          "surface": "Tuturano",
+          "char_start": 7063,
+          "char_end": 7071,
+          "heading": "FASCICOLO LINEA 133",
+          "page": 15,
+          "evidence": "inari di linea e alla rappresentazione dello stato di occupazione della sezione di blocco tra Brindisi e Tuturano. Infine nel caso di impresenziamento della stazione di Tuturano (come nel caso in esame), erano riportate"
+        },
+        {
+          "surface": "stazione di Tuturano",
+          "char_start": 7121,
+          "char_end": 7143,
+          "heading": "FASCICOLO LINEA 133",
+          "page": 15,
+          "evidence": "di occupazione della sezione di blocco tra Brindisi e Tuturano. Infine nel caso di impresenziamento della stazione di Tuturano (come nel caso in esame), erano riportate le ripetizioni ottiche dell'occupazione dei circuiti di binario"
+        },
+        {
+          "surface": "Tuturano",
+          "char_start": 7135,
+          "char_end": 7143,
+          "heading": "FASCICOLO LINEA 133",
+          "page": 15,
+          "evidence": "e della sezione di blocco tra Brindisi e Tuturano. Infine nel caso di impresenziamento della stazione di Tuturano (come nel caso in esame), erano riportate le ripetizioni ottiche dell'occupazione dei circuiti di binario"
+        },
+        {
+          "surface": "Tuturano",
+          "char_start": 7285,
+          "char_end": 7293,
+          "heading": "FASCICOLO LINEA 133",
+          "page": 15,
+          "evidence": "esame), erano riportate le ripetizioni ottiche dell'occupazione dei circuiti di binario di stazionamento di Tuturano ( Figura 9 ). Figura 8 - Banco ACEI e Quadro Luminoso della Stazione di Brindisi Figura 9 - Ripetizione dell'orientamen"
+        },
+        {
+          "surface": "Tuturano",
+          "char_start": 7512,
+          "char_end": 7520,
+          "heading": "FASCICOLO LINEA 133",
+          "page": 16,
+          "evidence": "zione dell'orientamento del Blocco Conta Assi, dello stato di occupazione della sezione di blocco della tratta Brindisi-Tuturano e dello stato di occupazione del circuito di binario di stazionamento della Stazione di Tuturano Come riportato al p"
+        },
+        {
+          "surface": "Stazione di Tuturano",
+          "char_start": 7597,
+          "char_end": 7617,
+          "heading": "FASCICOLO LINEA 133",
+          "page": 16,
+          "evidence": "ne di blocco della tratta Brindisi-Tuturano e dello stato di occupazione del circuito di binario di stazionamento della Stazione di Tuturano Come riportato al paragrafo II.1 ' Apparati di sicurezza e di segnalamento ' del 'Registro disposizioni di"
+        },
+        {
+          "surface": "Tuturano",
+          "char_start": 7609,
+          "char_end": 7617,
+          "heading": "FASCICOLO LINEA 133",
+          "page": 16,
+          "evidence": "della tratta Brindisi-Tuturano e dello stato di occupazione del circuito di binario di stazionamento della Stazione di Tuturano Come riportato al paragrafo II.1 ' Apparati di sicurezza e di segnalamento ' del 'Registro disposizioni di"
+        },
+        {
+          "surface": "stazione di Tuturano",
+          "char_start": 8213,
+          "char_end": 8233,
+          "heading": "FASCICOLO LINEA 133",
+          "page": 17,
+          "evidence": ". Nel paragrafo II.2) ' Regime di Circolazione' sono inoltre riportate le corrispondenze di blocco Lato Brindisi con la stazione di Tuturano: due sezioni di blocco (PBI 32 e PB 30 senso pari e PB 31 e PBI 33 senso dispari). Inoltre è indicato che: ' Le indicaz"
+        },
+        {
+          "surface": "Tuturano",
+          "char_start": 8225,
+          "char_end": 8233,
+          "heading": "FASCICOLO LINEA 133",
+          "page": 17,
+          "evidence": "afo II.2) ' Regime di Circolazione' sono inoltre riportate le corrispondenze di blocco Lato Brindisi con la stazione di Tuturano: due sezioni di blocco (PBI 32 e PB 30 senso pari e PB 31 e PBI 33 senso dispari). Inoltre è indicato che: ' Le indicaz"
+        },
+        {
+          "surface": "Tuturano",
+          "char_start": 8674,
+          "char_end": 8682,
+          "heading": "FASCICOLO LINEA 133",
+          "page": 17,
+          "evidence": "zione artificiale del blocco conta-assi (TLBca) è distinto per binario, ma unico per l'intera tratta fra Tuturano e Squinzano, pertanto l'operazione deve essere effettuata dalla stazione che ha il blocco orientato per le partenze."
+        },
+        {
+          "surface": "stazione di Tuturano",
+          "char_start": 8930,
+          "char_end": 8950,
+          "heading": "FASCICOLO LINEA 133",
+          "page": 17,
+          "evidence": "oga all'Art. 3 comma 3 della IESBE - Parte V - Sezione II - Linee e doppio binario banalizzate, quando la stazione di Tuturano è disabilitata ed impresenziata, la liberazione artificiale delle sole sezioni di Blocco Conta-Assi fra Squinzano e Tut"
+        },
+        {
+          "surface": "Tuturano",
+          "char_start": 8942,
+          "char_end": 8950,
+          "heading": "FASCICOLO LINEA 133",
+          "page": 17,
+          "evidence": ". 3 comma 3 della IESBE - Parte V - Sezione II - Linee e doppio binario banalizzate, quando la stazione di Tuturano è disabilitata ed impresenziata, la liberazione artificiale delle sole sezioni di Blocco Conta-Assi fra Squinzano e Tut"
+        },
+        {
+          "surface": "Tuturano",
+          "char_start": 9067,
+          "char_end": 9075,
+          "heading": "FASCICOLO LINEA 133",
+          "page": 17,
+          "evidence": "ano è disabilitata ed impresenziata, la liberazione artificiale delle sole sezioni di Blocco Conta-Assi fra Squinzano e Tuturano deve essere effettuata in ogni caso dal D.M. di Squinzano. Egli potrà tentare di ottenere la liberazione artificiale de"
+        },
+        {
+          "surface": "Tuturano",
+          "char_start": 9585,
+          "char_end": 9593,
+          "heading": "FASCICOLO LINEA 133",
+          "page": 17,
+          "evidence": "ione dell'orientamento del Blocco Conta Assi, dello stato di occupazione della sezione di blocco della tratta Squinzano-Tuturano. In base a quanto dichiarato da RFI, in data 05.06.2017 non erano in corso lavori presso gli impianti interessati"
+        },
+        {
+          "surface": "Tuturano",
+          "char_start": 10253,
+          "char_end": 10261,
+          "heading": "2.2.5. Attivazione del piano di emergenza ferroviaria e dei servizi pubblici di soccorso, della polizia, dei servizi sanitari e relativa catena di eventi",
+          "page": 19,
+          "evidence": "rgenza. Il DC di Bari chiedeva inoltre al DOTE di disalimentare la linea di contatto del binario dispari tra Brindisi e Tuturano. Alle ore 17.31 il treno IC 603 si arrestava nel tratto di binario dispari compreso tra il segnale di protezione e il s"
+        },
+        {
+          "surface": "Tuturano",
+          "char_start": 10432,
+          "char_end": 10440,
+          "heading": "2.2.5. Attivazione del piano di emergenza ferroviaria e dei servizi pubblici di soccorso, della polizia, dei servizi sanitari e relativa catena di eventi",
+          "page": 19,
+          "evidence": "ratto di binario dispari compreso tra il segnale di protezione e il segnale di avviso di Brindisi per le provenienze da Tuturano. Alle ore 17.40 cessava la chiamata di emergenza. Alle ore 18.00 il DM di Brindisi veniva sostituito da altro DM. Alle"
+        },
+        {
+          "surface": "stazione disabilitata e impresenziata di Tuturano",
+          "char_start": 24145,
+          "char_end": 24194,
+          "heading": "3.4.1. Sistema di segnalamento e comando-controllo, registrazione da parte di apparecchi automatici di registrazione",
+          "page": 30,
+          "evidence": "stazioni di Brindisi (prog. km 759+359) e di Squinzano (km 783+303), presenziate da DM, vi sono interposti la stazione disabilitata e impresenziata di Tuturano (km 769+473), il PBI 32 (km 776+313) e la fermata di San Pietro Vernotico (km 776+562). Il P.B.I. 32 ha i segnali"
+        },
+        {
+          "surface": "Tuturano",
+          "char_start": 24186,
+          "char_end": 24194,
+          "heading": "3.4.1. Sistema di segnalamento e comando-controllo, registrazione da parte di apparecchi automatici di registrazione",
+          "page": 30,
+          "evidence": "59) e di Squinzano (km 783+303), presenziate da DM, vi sono interposti la stazione disabilitata e impresenziata di Tuturano (km 769+473), il PBI 32 (km 776+313) e la fermata di San Pietro Vernotico (km 776+562). Il P.B.I. 32 ha i segnali"
+        },
+        {
+          "surface": "stazione di Tuturano",
+          "char_start": 24375,
+          "char_end": 24396,
+          "heading": "3.4.1. Sistema di segnalamento e comando-controllo, registrazione da parte di apparecchi automatici di registrazione",
+          "page": 30,
+          "evidence": "tro Vernotico (km 776+562). Il P.B.I. 32 ha i segnali di blocco sussidiati da lettere 'A' luminose, e la stazione di Tuturano ha i segnali di protezione e di partenza sussidiati rispettivamente dalle lettere luminose 'D' e 'A'. Di segui"
+        },
+        {
+          "surface": "Tuturano",
+          "char_start": 24388,
+          "char_end": 24396,
+          "heading": "3.4.1. Sistema di segnalamento e comando-controllo, registrazione da parte di apparecchi automatici di registrazione",
+          "page": 30,
+          "evidence": "(km 776+562). Il P.B.I. 32 ha i segnali di blocco sussidiati da lettere 'A' luminose, e la stazione di Tuturano ha i segnali di protezione e di partenza sussidiati rispettivamente dalle lettere luminose 'D' e 'A'. Di segui"
+        },
+        {
+          "surface": "Tuturano",
+          "char_start": 24802,
+          "char_end": 24810,
+          "heading": "3.4.1. Sistema di segnalamento e comando-controllo, registrazione da parte di apparecchi automatici di registrazione",
+          "page": 31,
+          "evidence": "VL per treno FB8803 - 16:24:10 Occupazione del segnale - treno FB8803 partito - 16:25:13 Occupazione B.ca.. Brindisi-Tuturano per treno FB8803 - 16:25:14 Condizioni di blocco inefficienti per treno in linea - 16:29:50 Arrivo treno FB8803 a Tut"
+        },
+        {
+          "surface": "Tuturano",
+          "char_start": 24927,
+          "char_end": 24935,
+          "heading": "3.4.1. Sistema di segnalamento e comando-controllo, registrazione da parte di apparecchi automatici di registrazione",
+          "page": 31,
+          "evidence": "ano per treno FB8803 - 16:25:14 Condizioni di blocco inefficienti per treno in linea - 16:29:50 Arrivo treno FB8803 a Tuturano e blocco libero - 16:30:12 Condizioni di blocco efficienti dopo liberazione cdb a Tuturano per treno FB 8803 - 16:36:2"
+        },
+        {
+          "surface": "Tuturano",
+          "char_start": 25019,
+          "char_end": 25027,
+          "heading": "3.4.1. Sistema di segnalamento e comando-controllo, registrazione da parte di apparecchi automatici di registrazione",
+          "page": 31,
+          "evidence": "9:50 Arrivo treno FB8803 a Tuturano e blocco libero - 16:30:12 Condizioni di blocco efficienti dopo liberazione cdb a Tuturano per treno FB 8803 - 16:36:25 Consenso inversione di blocco del DM di Brindisi a seguito richiesta da Squinz"
+        },
+        {
+          "surface": "Tuturano",
+          "char_start": 25244,
+          "char_end": 25252,
+          "heading": "3.4.1. Sistema di segnalamento e comando-controllo, registrazione da parte di apparecchi automatici di registrazione",
+          "page": 31,
+          "evidence": "o richiesta da Squinzano - 16:36:28 Inversione di blocco ultimata con successo - blocco invertito - 16:54:05 Blocco Tuturano - Brindisi occupato per treno 12592 partito da Tuturano con segnale S03s a VI - 16:54:05 Annuncio treni punto 2 in att"
+        },
+        {
+          "surface": "Tuturano",
+          "char_start": 25300,
+          "char_end": 25308,
+          "heading": "3.4.1. Sistema di segnalamento e comando-controllo, registrazione da parte di apparecchi automatici di registrazione",
+          "page": 31,
+          "evidence": "cco ultimata con successo - blocco invertito - 16:54:05 Blocco Tuturano - Brindisi occupato per treno 12592 partito da Tuturano con segnale S03s a VI - 16:54:05 Annuncio treni punto 2 in atto a Brindisi - 17:05:04 Azionamento TZ del DM di B"
+        },
+        {
+          "surface": "Tuturano",
+          "char_start": 25548,
+          "char_end": 25556,
+          "heading": "3.4.1. Sistema di segnalamento e comando-controllo, registrazione da parte di apparecchi automatici di registrazione",
+          "page": 31,
+          "evidence": "rindisi per mancanza registrazione itinerari di arrivo dal punto 2 - 17:11:38 Treno 12592 libera la sezione B.ca. Tuturano - Brindisi - 17:14:13 TZ ritorna a riposo a cura del DM - 17:15:01 Richiesta inversione di blocco del DM di"
+        },
+        {
+          "surface": "Tuturano",
+          "char_start": 25783,
+          "char_end": 25791,
+          "heading": "3.4.1. Sistema di segnalamento e comando-controllo, registrazione da parte di apparecchi automatici di registrazione",
+          "page": 31,
+          "evidence": "del DM di Brindisi dopo arrivo treno 12592 (non va a buon fine) - 17:29:00 Treno 603 occupa sez B.ca. Brindisi - Tuturano dopo partenza a VI - 18:48:01 Treno 603 retrocesso a Brindisi con liberazione sez B.ca. Brindisi - Tuturano - 19:07:02"
+        },
+        {
+          "surface": "Tuturano",
+          "char_start": 25892,
+          "char_end": 25900,
+          "heading": "3.4.1. Sistema di segnalamento e comando-controllo, registrazione da parte di apparecchi automatici di registrazione",
+          "page": 31,
+          "evidence": "Brindisi - Tuturano dopo partenza a VI - 18:48:01 Treno 603 retrocesso a Brindisi con liberazione sez B.ca. Brindisi - Tuturano - 19:07:02 Treno 12582 occupa sez B.ca. Tuturano - Brindisi dopo partenza con NO da Brindisi - 19:19:28 Arrivo treno 1"
+        },
+        {
+          "surface": "Tuturano",
+          "char_start": 25941,
+          "char_end": 25949,
+          "heading": "3.4.1. Sistema di segnalamento e comando-controllo, registrazione da parte di apparecchi automatici di registrazione",
+          "page": 31,
+          "evidence": "Treno 603 retrocesso a Brindisi con liberazione sez B.ca. Brindisi - Tuturano - 19:07:02 Treno 12582 occupa sez B.ca. Tuturano - Brindisi dopo partenza con NO da Brindisi - 19:19:28 Arrivo treno 12582 a Brindisi con segnale di protezione a VL -"
+        },
+        {
+          "surface": "Tuturano",
+          "char_start": 29502,
+          "char_end": 29510,
+          "heading": "Lettura ZTE del Locomotore E464-655-084 in testa al treno R12582:",
+          "page": 33,
+          "evidence": "rresta a S. Pietro Vernotico (fermata non prevista dall'orari) e riparte alle 16:55:03; - -17:00:50 il treno si ferma a Tuturano dove rimane fermo fino alle ore 19:05:40; - -17:28:18 il treno riceve la chiamata d'emergenza, fino alle ore 17:39:37;"
+        },
+        {
+          "surface": "Tuturano",
+          "char_start": 29745,
+          "char_end": 29753,
+          "heading": "Lettura ZTE del Locomotore E464-655-084 in testa al treno R12582:",
+          "page": 33,
+          "evidence": ":37; - -17:33:48 è registrata l'assenza della tensione di linea fino alle ore 18:44:42; - -19:05:40 il treno riparte da Tuturano e arriva a Brindisi alle ore 19:21:32. ## 4.1. Resoconto finale della catena di eventi La ricostruzione cronologica de"
+        },
+        {
+          "surface": "Tuturano",
+          "char_start": 32233,
+          "char_end": 32241,
+          "heading": "Ricostruzione cronologica della catena di eventi",
+          "page": 38,
+          "evidence": "treni 'pari'; ore 16:24:10 - Il treno FB8803 parte da Brindisi direzione Lecce; ore 16:29:50 - Il treno FB8803 arriva a Tuturano; ore 16:30:45 - Il treno R12582 parte da Lecce in direzione Bari; ore 16.33 - Il DC ordina al DM di Squinzano di far pa"
+        },
+        {
+          "surface": "Tuturano",
+          "char_start": 33406,
+          "char_end": 33414,
+          "heading": "Ricostruzione cronologica della catena di eventi",
+          "page": 39,
+          "evidence": "'orario); ore 16:45:14 - Il treno R12582 parte da Squinzano direzione Brindisi; ore 16:45:32 - Il treno R12592 arriva a Tuturano; ore 16:50:20 il treno R12582 si arresta a S. Pietro Vernotico (fermata non prevista dall'orario); ore 16:"
+        },
+        {
+          "surface": "Tuturano",
+          "char_start": 33565,
+          "char_end": 33573,
+          "heading": "Ricostruzione cronologica della catena di eventi",
+          "page": 39,
+          "evidence": "582 si arresta a S. Pietro Vernotico (fermata non prevista dall'orario); ore 16:54 - Il treno R12592 parte da Tuturano direzione Brindisi con segnale disposto a via impedita e lettera A accesa a luce fissa, con le prescrizioni di supero r"
+        },
+        {
+          "surface": "Tuturano",
+          "char_start": 33844,
+          "char_end": 33852,
+          "heading": "Ricostruzione cronologica della catena di eventi",
+          "page": 39,
+          "evidence": "i; ore 16:55 - Il treno R12582 parte da S. Pietro Vernotico direzione Brindisi; ore 17:00:50 il treno R12582 si ferma a Tuturano dove rimane fermo fino alle ore 19:05:40; ore 17.06 - Il DM di Squinzano informa il DC che dalle 17.05 rip"
+        },
+        {
+          "surface": "Tuturano",
+          "char_start": 34608,
+          "char_end": 34616,
+          "heading": "Ricostruzione cronologica della catena di eventi",
+          "page": 39,
+          "evidence": "e al DC di Bari se possono far partire il treno IC603, tenuto conto che c'è un treno regionale pari fermo a Tuturano. Il DC chiede di parlare direttamente con il DM, e poi comunque comunica al Deviatore che è passato i"
+        },
+        {
+          "surface": "Tuturano",
+          "char_start": 34979,
+          "char_end": 34987,
+          "heading": "Ricostruzione cronologica della catena di eventi",
+          "page": 39,
+          "evidence": "ndi ordina che, su tale binario, deve essere inviato il treno IC 603 solo dopo l'arrivo del treno R12582 fermo a Tuturano; ore 17:15 - Richiesta inversione di blocco da parte del DM di Brindisi dopo arrivo in stazione del tr"
+        },
+        {
+          "surface": "stazione di Tuturano",
+          "char_start": 35360,
+          "char_end": 35380,
+          "heading": "Ricostruzione cronologica della catena di eventi",
+          "page": 40,
+          "evidence": "pianti ACEI non hanno le condizioni di blocco e di linea efficienti a causa della presenza del treno R12582 fermo nella stazione di Tuturano; ore 17:20 circa - Il DM di Brindisi chiede al DM di Squinzano il giunto dell'ultimo treno dispari; ore"
+        },
+        {
+          "surface": "Tuturano",
+          "char_start": 35372,
+          "char_end": 35380,
+          "heading": "Ricostruzione cronologica della catena di eventi",
+          "page": 40,
+          "evidence": "non hanno le condizioni di blocco e di linea efficienti a causa della presenza del treno R12582 fermo nella stazione di Tuturano; ore 17:20 circa - Il DM di Brindisi chiede al DM di Squinzano il giunto dell'ultimo treno dispari; ore"
+        },
+        {
+          "surface": "Tuturano",
+          "char_start": 35905,
+          "char_end": 35913,
+          "heading": "Ricostruzione cronologica della catena di eventi",
+          "page": 40,
+          "evidence": "i Brindisi e che tale operazione non è andata a buon fine: informa inoltre che gli operai si stanno recando a Tuturano per intervenire. Il DC, appreso inoltre che il DM di Brindisi sta praticando le prescrizioni al treno IC603 per la"
+        },
+        {
+          "surface": "Tuturano",
+          "char_start": 36131,
+          "char_end": 36139,
+          "heading": "Ricostruzione cronologica della catena di eventi",
+          "page": 40,
+          "evidence": "al treno IC603 per la partenza da Brindisi, comunica al DM di Squinzano che c'è ancora il treno R12582 in linea fermo a Tuturano; ore 17:26:32 - Il treno IC603 parte dalla stazione di Brindisi direzione Squinzano, con segnale disposto"
+        },
+        {
+          "surface": "Tuturano",
+          "char_start": 36513,
+          "char_end": 36521,
+          "heading": "Ricostruzione cronologica della catena di eventi",
+          "page": 40,
+          "evidence": "te via libera telefonica di Squinzano (dispaccio n. 7/24) ' e che il ' Blocco elettrico non funziona da Brindisi a Tuturano '; ore 17.27 - Il DC chiede al DM di Brindisi dove sia il treno R12582 che era fermo a Tuturano. Il D"
+        },
+        {
+          "surface": "Tuturano",
+          "char_start": 36627,
+          "char_end": 36635,
+          "heading": "Ricostruzione cronologica della catena di eventi",
+          "page": 40,
+          "evidence": "isi a Tuturano '; ore 17.27 - Il DC chiede al DM di Brindisi dove sia il treno R12582 che era fermo a Tuturano. Il DM, avuto conferma che il DC si sta riferendo al binario dispari, lo informa di aver appena inoltrato su quel binar"
+        },
+        {
+          "surface": "Stazione di Tuturano",
+          "char_start": 37935,
+          "char_end": 37957,
+          "heading": "Ricostruzione cronologica della catena di eventi",
+          "page": 40,
+          "evidence": "e 18:20 - Nei Mod. 100b e Mod. 40 (piccolo) è riportato: ' CS Brindisi Tr. 12582 fermo al segnale di partenza della Stazione di Tuturano sul binario di destra vincolato al vostro benestare' Si evidenzia che il nominativo del DM di Brindisi riportato"
+        },
+        {
+          "surface": "Tuturano",
+          "char_start": 37949,
+          "char_end": 37957,
+          "heading": "Ricostruzione cronologica della catena di eventi",
+          "page": 40,
+          "evidence": "Mod. 100b e Mod. 40 (piccolo) è riportato: ' CS Brindisi Tr. 12582 fermo al segnale di partenza della Stazione di Tuturano sul binario di destra vincolato al vostro benestare' Si evidenzia che il nominativo del DM di Brindisi riportato"
+        },
+        {
+          "surface": "Tuturano",
+          "char_start": 38696,
+          "char_end": 38704,
+          "heading": "Ricostruzione cronologica della catena di eventi",
+          "page": 41,
+          "evidence": "di Brindisi dopo aver percorso uno spazio di 1912 metri in retrocessione; ore 19:05 - Il treno R12582 riparte da Tuturano; ore 19:19 - Il treno R12582 arriva a Brindisi; ore 19:26:09 - Blocco invertito regolarmente per le partenze da Brin"
+        },
+        {
+          "surface": "Tuturano",
+          "char_start": 41488,
+          "char_end": 41496,
+          "heading": "IESBE - Parte V - Sezione II",
+          "page": 42,
+          "evidence": "umentazione acquisita non risulta che il DM di Brindisi abbia comunicato al DC di Bari il 'presunto' guasto del B.ca. a Tuturano (inversione di blocco richiesta alle 17.15). Il DM di Squinzano, alle ore 17.26, informa il DC del tentativo"
+        }
+      ]
+    },
+    {
+      "name": "769+473",
+      "surfaces": [
+        "km 769+473"
+      ],
+      "category": "kilometre post",
+      "relation": "site",
+      "relation_detail": "kilometre post of Tuturano",
+      "confidence": 1.0,
+      "mentions": [
+        {
+          "surface": "km 769+473",
+          "char_start": 24196,
+          "char_end": 24206,
+          "heading": "3.4.1. Sistema di segnalamento e comando-controllo, registrazione da parte di apparecchi automatici di registrazione",
+          "page": 30,
+          "evidence": "Squinzano (km 783+303), presenziate da DM, vi sono interposti la stazione disabilitata e impresenziata di Tuturano (km 769+473), il PBI 32 (km 776+313) e la fermata di San Pietro Vernotico (km 776+562). Il P.B.I. 32 ha i segnali di blocco"
+        },
+        {
+          "surface": "769+473",
+          "char_start": 24199,
+          "char_end": 24206,
+          "heading": "3.4.1. Sistema di segnalamento e comando-controllo, registrazione da parte di apparecchi automatici di registrazione",
+          "page": 30,
+          "evidence": "quinzano (km 783+303), presenziate da DM, vi sono interposti la stazione disabilitata e impresenziata di Tuturano (km 769+473), il PBI 32 (km 776+313) e la fermata di San Pietro Vernotico (km 776+562). Il P.B.I. 32 ha i segnali di blocco"
+        }
+      ]
+    },
+    {
+      "name": "San Pietro Vernotico",
+      "surfaces": [
+        "San Pietro Vernotico",
+        "S. Pietro Vernotico",
+        "San Pietro",
+        "fermata di San Pietro Vernotico",
+        "fermata di S. Pietro Vernotico"
+      ],
+      "category": "passenger stop",
+      "relation": "route_point",
+      "relation_detail": "unscheduled stop of train 12582",
+      "confidence": 1.0,
+      "mentions": [
+        {
+          "surface": "fermata di San Pietro Vernotico",
+          "char_start": 24237,
+          "char_end": 24268,
+          "heading": "3.4.1. Sistema di segnalamento e comando-controllo, registrazione da parte di apparecchi automatici di registrazione",
+          "page": 30,
+          "evidence": "a DM, vi sono interposti la stazione disabilitata e impresenziata di Tuturano (km 769+473), il PBI 32 (km 776+313) e la fermata di San Pietro Vernotico (km 776+562). Il P.B.I. 32 ha i segnali di blocco sussidiati da lettere 'A' luminose, e la stazione di"
+        },
+        {
+          "surface": "San Pietro Vernotico",
+          "char_start": 24248,
+          "char_end": 24268,
+          "heading": "3.4.1. Sistema di segnalamento e comando-controllo, registrazione da parte di apparecchi automatici di registrazione",
+          "page": 30,
+          "evidence": "no interposti la stazione disabilitata e impresenziata di Tuturano (km 769+473), il PBI 32 (km 776+313) e la fermata di San Pietro Vernotico (km 776+562). Il P.B.I. 32 ha i segnali di blocco sussidiati da lettere 'A' luminose, e la stazione di"
+        },
+        {
+          "surface": "San Pietro",
+          "char_start": 24248,
+          "char_end": 24258,
+          "heading": "3.4.1. Sistema di segnalamento e comando-controllo, registrazione da parte di apparecchi automatici di registrazione",
+          "page": 30,
+          "evidence": "no interposti la stazione disabilitata e impresenziata di Tuturano (km 769+473), il PBI 32 (km 776+313) e la fermata di San Pietro Vernotico (km 776+562). Il P.B.I. 32 ha i segnali di blocco sussidiati da lettere 'A' luminose, e la sta"
+        },
+        {
+          "surface": "San Pietro",
+          "char_start": 26745,
+          "char_end": 26755,
+          "heading": "3.4.1. Sistema di segnalamento e comando-controllo, registrazione da parte di apparecchi automatici di registrazione",
+          "page": 31,
+          "evidence": "I Binario a VL per treno 12592 - 16:38:41 Treno 12592 partito con occupazione segnale - 16:39:11 Sez. B.ca. Squinzano-San Pietro occupata da treno 12592 - 16:42:32 Sez. B.ca. Squinzano-San Pietro liberata da treno 12592 - 16:42:32 Condizioni di b"
+        },
+        {
+          "surface": "San Pietro",
+          "char_start": 26813,
+          "char_end": 26823,
+          "heading": "3.4.1. Sistema di segnalamento e comando-controllo, registrazione da parte di apparecchi automatici di registrazione",
+          "page": 31,
+          "evidence": "ccupazione segnale - 16:39:11 Sez. B.ca. Squinzano-San Pietro occupata da treno 12592 - 16:42:32 Sez. B.ca. Squinzano-San Pietro liberata da treno 12592 - 16:42:32 Condizioni di blocco regolari - 16:43:55 segnale di partenza di Squinzano dal III"
+        },
+        {
+          "surface": "San Pietro",
+          "char_start": 27061,
+          "char_end": 27071,
+          "heading": "3.4.1. Sistema di segnalamento e comando-controllo, registrazione da parte di apparecchi automatici di registrazione",
+          "page": 31,
+          "evidence": "I Binario a VL per treno 12582 - 16:45:14 Treno 12582 partito con occupazione segnale - 16:45:49 Sez. B.ca. Squinzano-San Pietro occupata da treno 12582 - 16:55:58 Sez. B.ca. Squinzano-San Pietro liberata da treno 12582 - 16:55:58 Condizioni di bl"
+        },
+        {
+          "surface": "San Pietro",
+          "char_start": 27129,
+          "char_end": 27139,
+          "heading": "3.4.1. Sistema di segnalamento e comando-controllo, registrazione da parte di apparecchi automatici di registrazione",
+          "page": 31,
+          "evidence": "ccupazione segnale - 16:45:49 Sez. B.ca. Squinzano-San Pietro occupata da treno 12582 - 16:55:58 Sez. B.ca. Squinzano-San Pietro liberata da treno 12582 - 16:55:58 Condizioni di blocco regolari ## 3.4.2. Infrastruttura La parte di linea sulla qual"
+        },
+        {
+          "surface": "S. Pietro Vernotico",
+          "char_start": 29391,
+          "char_end": 29410,
+          "heading": "Lettura ZTE del Locomotore E464-655-084 in testa al treno R12582:",
+          "page": 33,
+          "evidence": "ne di Squinzano (fermata non prevista dall'orario) e riparte alle ore 16:44:20; - -16:50:20 il treno si arresta a S. Pietro Vernotico (fermata non prevista dall'orari) e riparte alle 16:55:03; - -17:00:50 il treno si ferma a Tuturano dove rimane fermo f"
+        },
+        {
+          "surface": "fermata di S. Pietro Vernotico",
+          "char_start": 31626,
+          "char_end": 31656,
+          "heading": "Ricostruzione cronologica della catena di eventi",
+          "page": 38,
+          "evidence": "esenza di un telone pendente sulla linea di contatto sul binario dei pari tra Squinzano e Brindisi, in prossimità della fermata di S. Pietro Vernotico (PBI n. 32); ore 16:00 - E' interrotta la circolazione sul binario dei pari tra Squinzano e Brindisi e viene attivata"
+        },
+        {
+          "surface": "S. Pietro Vernotico",
+          "char_start": 31637,
+          "char_end": 31656,
+          "heading": "Ricostruzione cronologica della catena di eventi",
+          "page": 38,
+          "evidence": "n telone pendente sulla linea di contatto sul binario dei pari tra Squinzano e Brindisi, in prossimità della fermata di S. Pietro Vernotico (PBI n. 32); ore 16:00 - E' interrotta la circolazione sul binario dei pari tra Squinzano e Brindisi e viene attivata"
+        },
+        {
+          "surface": "S. Pietro Vernotico",
+          "char_start": 32841,
+          "char_end": 32860,
+          "heading": "Ricostruzione cronologica della catena di eventi",
+          "page": 38,
+          "evidence": "blocco. Blocco invertito con successo; ore 16:38 - Il treno R12592 parte da Squinzano direzione Brindisi, con arrivo a S. Pietro Vernotico alle ore 16:42; ore 16:40:25 - Il treno IC603 arriva nella stazione di Brindisi e si arresta a circa 234 metri dal segn"
+        },
+        {
+          "surface": "S. Pietro Vernotico",
+          "char_start": 33466,
+          "char_end": 33487,
+          "heading": "Ricostruzione cronologica della catena di eventi",
+          "page": 39,
+          "evidence": "direzione Brindisi; ore 16:45:32 - Il treno R12592 arriva a Tuturano; ore 16:50:20 il treno R12582 si arresta a S. Pietro Vernotico (fermata non prevista dall'orario); ore 16:54 - Il treno R12592 parte da Tuturano direzione Brindisi con segnale di"
+        },
+        {
+          "surface": "S. Pietro Vernotico",
+          "char_start": 33764,
+          "char_end": 33783,
+          "heading": "Ricostruzione cronologica della catena di eventi",
+          "page": 39,
+          "evidence": "esa a luce fissa, con le prescrizioni di supero rosso da parte del DM di Brindisi; ore 16:55 - Il treno R12582 parte da S. Pietro Vernotico direzione Brindisi; ore 17:00:50 il treno R12582 si ferma a Tuturano dove rimane fermo fino alle ore 19:05:40; ore 17."
+        }
+      ]
+    },
+    {
+      "name": "776+562",
+      "surfaces": [
+        "km 776+562"
+      ],
+      "category": "kilometre post",
+      "relation": "route_point",
+      "relation_detail": "kilometre post of San Pietro Vernotico",
+      "confidence": 1.0,
+      "mentions": [
+        {
+          "surface": "km 776+562",
+          "char_start": 24270,
+          "char_end": 24280,
+          "heading": "3.4.1. Sistema di segnalamento e comando-controllo, registrazione da parte di apparecchi automatici di registrazione",
+          "page": 30,
+          "evidence": "one disabilitata e impresenziata di Tuturano (km 769+473), il PBI 32 (km 776+313) e la fermata di San Pietro Vernotico (km 776+562). Il P.B.I. 32 ha i segnali di blocco sussidiati da lettere 'A' luminose, e la stazione di Tuturano ha"
+        },
+        {
+          "surface": "776+562",
+          "char_start": 24273,
+          "char_end": 24280,
+          "heading": "3.4.1. Sistema di segnalamento e comando-controllo, registrazione da parte di apparecchi automatici di registrazione",
+          "page": 30,
+          "evidence": "disabilitata e impresenziata di Tuturano (km 769+473), il PBI 32 (km 776+313) e la fermata di San Pietro Vernotico (km 776+562). Il P.B.I. 32 ha i segnali di blocco sussidiati da lettere 'A' luminose, e la stazione di Tuturano ha"
+        }
+      ]
+    },
+    {
+      "name": "Bologna",
+      "surfaces": [
+        "Bologna"
+      ],
+      "category": "passenger terminal",
+      "relation": "route_point",
+      "relation_detail": "departure station of IC 603",
+      "confidence": 1.0,
+      "mentions": [
+        {
+          "surface": "Bologna",
+          "char_start": 2840,
+          "char_end": 2847,
+          "heading": "2.1.1. Descrizione degli eventi e del sito dell'incidente",
+          "page": 7,
+          "evidence": "rindisiSquinzano della linea ferroviaria Bari-Lecce. Sono stati coinvolti il treno IC 603 di Trenitalia, proveniente da Bologna e diretto a Lecce con 50 viaggiatori a bordo, e il treno Reg. 12582 di Trenitalia, proveniente da Lecce e diretto a Bar"
+        }
+      ]
+    },
+    {
+      "name": "Lecce",
+      "surfaces": [
+        "Lecce"
+      ],
+      "category": "station",
+      "relation": "route_point",
+      "relation_detail": "destination of IC 603 and origin of Reg 12582",
+      "confidence": 1.0,
+      "mentions": [
+        {
+          "surface": "Lecce",
+          "char_start": 98,
+          "char_end": 103,
+          "heading": "1.1. Breve descrizione dell'evento",
+          "page": 6,
+          "evidence": "## 1.1. Breve descrizione dell'evento In data 05.06.2017 alle ore 15.40 circa, sulla linea Bari - Lecce di RFI S.p.A., nella tratta compresa tra le stazioni di Brindisi e Squinzano, a seguito della segnalazione"
+        },
+        {
+          "surface": "Lecce",
+          "char_start": 2766,
+          "char_end": 2771,
+          "heading": "2.1.1. Descrizione degli eventi e del sito dell'incidente",
+          "page": 7,
+          "evidence": "o si è verificato in data 05.06.2017, alle ore 17.25 circa, sulla tratta BrindisiSquinzano della linea ferroviaria Bari-Lecce. Sono stati coinvolti il treno IC 603 di Trenitalia, proveniente da Bologna e diretto a Lecce con 50 viaggiatori a bord"
+        },
+        {
+          "surface": "Lecce",
+          "char_start": 2860,
+          "char_end": 2865,
+          "heading": "2.1.1. Descrizione degli eventi e del sito dell'incidente",
+          "page": 7,
+          "evidence": "la linea ferroviaria Bari-Lecce. Sono stati coinvolti il treno IC 603 di Trenitalia, proveniente da Bologna e diretto a Lecce con 50 viaggiatori a bordo, e il treno Reg. 12582 di Trenitalia, proveniente da Lecce e diretto a Bari con 80 viaggiato"
+        },
+        {
+          "surface": "Lecce",
+          "char_start": 2946,
+          "char_end": 2951,
+          "heading": "2.1.1. Descrizione degli eventi e del sito dell'incidente",
+          "page": 7,
+          "evidence": "roveniente da Bologna e diretto a Lecce con 50 viaggiatori a bordo, e il treno Reg. 12582 di Trenitalia, proveniente da Lecce e diretto a Bari con 80 viaggiatori a bordo. ## 2.2.2. Treni e relativa composizione I treni coinvolti nell'evento son"
+        },
+        {
+          "surface": "Lecce",
+          "char_start": 3971,
+          "char_end": 3976,
+          "heading": "2.2.3. Infrastruttura e sistema di segnalamento",
+          "page": 12,
+          "evidence": "## 2.2.3. Infrastruttura e sistema di segnalamento L'evento è avvenuto in prossimità del km 51 della linea Bari C.le - Lecce, nella tratta tra le stazioni di Brindisi e Squinzano. La linea Bari C.le-Lecce, alla data dell'evento, era ese"
+        },
+        {
+          "surface": "Lecce",
+          "char_start": 4054,
+          "char_end": 4059,
+          "heading": "2.2.3. Infrastruttura e sistema di segnalamento",
+          "page": 12,
+          "evidence": "tà del km 51 della linea Bari C.le - Lecce, nella tratta tra le stazioni di Brindisi e Squinzano. La linea Bari C.le-Lecce, alla data dell'evento, era esercita con Dirigente Centrale Operativo in SCC nel tratto da Bari C.le a Brindisi"
+        },
+        {
+          "surface": "Lecce",
+          "char_start": 4254,
+          "char_end": 4259,
+          "heading": "2.2.3. Infrastruttura e sistema di segnalamento",
+          "page": 12,
+          "evidence": "ivo in SCC nel tratto da Bari C.le a Brindisi (Sede Bari Lamasinata), e con Dirigente Centrale nel tratto da Brindisi a Lecce (Sede Bari Lamasinata). Nel seguito si riportano le caratteristiche della linea Bari C.le - Lecce e le fiancate di line"
+        },
+        {
+          "surface": "Lecce",
+          "char_start": 4352,
+          "char_end": 4357,
+          "heading": "2.2.3. Infrastruttura e sistema di segnalamento",
+          "page": 12,
+          "evidence": "tratto da Brindisi a Lecce (Sede Bari Lamasinata). Nel seguito si riportano le caratteristiche della linea Bari C.le - Lecce e le fiancate di linea, per il senso di marcia dei treni dispari - binario di sx ( Figura 5 ) e binario"
+        },
+        {
+          "surface": "Lecce",
+          "char_start": 4822,
+          "char_end": 4827,
+          "heading": "FASCICOLO LINEA 133",
+          "page": 13,
+          "evidence": "arcia dei treni si realizza con il sistema SCMT. ## FASCICOLO LINEA 133 Figura 5 - Fiancata di Linea (tratta Bari C.le-Lecce) senso dispari, binario di sx Figura 6 - Fiancata di Linea (tratta Bari C.le - Lecce) senso dispari, binario di dx Figu"
+        },
+        {
+          "surface": "Lecce",
+          "char_start": 4907,
+          "char_end": 4912,
+          "heading": "FASCICOLO LINEA 133",
+          "page": 13,
+          "evidence": "iancata di Linea (tratta Bari C.le-Lecce) senso dispari, binario di sx Figura 6 - Fiancata di Linea (tratta Bari C.le - Lecce) senso dispari, binario di dx Figura 7 - Fiancata di Linea (tratta Lecce-Bari C.le) senso pari Come riportato al par"
+        },
+        {
+          "surface": "Lecce",
+          "char_start": 4980,
+          "char_end": 4985,
+          "heading": "FASCICOLO LINEA 133",
+          "page": 13,
+          "evidence": "gura 6 - Fiancata di Linea (tratta Bari C.le - Lecce) senso dispari, binario di dx Figura 7 - Fiancata di Linea (tratta Lecce-Bari C.le) senso pari Come riportato al paragrafo II.1 ' Apparati di sicurezza e di segnalamento ' del ' Reg"
+        },
+        {
+          "surface": "Lecce",
+          "char_start": 23607,
+          "char_end": 23612,
+          "heading": "3.4.1. Sistema di segnalamento e comando-controllo, registrazione da parte di apparecchi automatici di registrazione",
+          "page": 29,
+          "evidence": "a parte di apparecchi automatici di registrazione Nella parte di linea in cui è avvenuto l'evento appartiene alla linea Lecce-Bari C.le (FL n. 133 Figura 14 ), attrezzata con Blocco conta assi banalizzato e SCMT. La circolazione, al"
+        },
+        {
+          "surface": "Lecce",
+          "char_start": 23855,
+          "char_end": 23860,
+          "heading": "3.4.1. Sistema di segnalamento e comando-controllo, registrazione da parte di apparecchi automatici di registrazione",
+          "page": 29,
+          "evidence": "mento dell'evento, era esercita mediante Dirigenza Locale con Dirigente Centrale (DC, con sede a Bari Lamanisata) da Lecce a Brindisi: il DC svolgeva le mansioni di DCO nella tratta Bari C.le-Brindisi (SCC - Sistema di Comando e Controllo). F"
+        },
+        {
+          "surface": "Lecce",
+          "char_start": 29197,
+          "char_end": 29202,
+          "heading": "Lettura ZTE del Locomotore E464-655-084 in testa al treno R12582:",
+          "page": 33,
+          "evidence": "e di termine corsa. ## Lettura ZTE del Locomotore E464-655-084 in testa al treno R12582: - -16:30:45 il treno parte da Lecce in direzione Bari; - -16:42:20 il treno si arresta nella stazione di Squinzano (fermata non prevista dall'ora"
+        },
+        {
+          "surface": "Lecce",
+          "char_start": 31442,
+          "char_end": 31447,
+          "heading": "Ricostruzione cronologica della catena di eventi",
+          "page": 38,
+          "evidence": "tà). ## Ricostruzione cronologica della catena di eventi ore 15:40 - Il personale del treno regionale 12576 diretto da Lecce a Bari informa il DC di Bari e il DM di Squinzano della presenza di un telone pendente sulla linea di contatto sul bina"
+        },
+        {
+          "surface": "Lecce",
+          "char_start": 32044,
+          "char_end": 32049,
+          "heading": "Ricostruzione cronologica della catena di eventi",
+          "page": 38,
+          "evidence": "aerea e la conseguente interruzione del binario pari. Il DC comunica al DM che, dopo la partenza da Brindisi direzione Lecce del treno FB8803, vorrebbe far arrivare a Brindisi almeno due treni 'pari'; ore 16:24:10 - Il treno FB8803 parte da Br"
+        },
+        {
+          "surface": "Lecce",
+          "char_start": 32186,
+          "char_end": 32191,
+          "heading": "Ricostruzione cronologica della catena di eventi",
+          "page": 38,
+          "evidence": "3, vorrebbe far arrivare a Brindisi almeno due treni 'pari'; ore 16:24:10 - Il treno FB8803 parte da Brindisi direzione Lecce; ore 16:29:50 - Il treno FB8803 arriva a Tuturano; ore 16:30:45 - Il treno R12582 parte da Lecce in direzione Bari; ore"
+        },
+        {
+          "surface": "Lecce",
+          "char_start": 32283,
+          "char_end": 32288,
+          "heading": "Ricostruzione cronologica della catena di eventi",
+          "page": 38,
+          "evidence": "da Brindisi direzione Lecce; ore 16:29:50 - Il treno FB8803 arriva a Tuturano; ore 16:30:45 - Il treno R12582 parte da Lecce in direzione Bari; ore 16.33 - Il DC ordina al DM di Squinzano di far partire e ricevere i treni nel seguente ordine: R"
+        }
+      ]
+    },
+    {
+      "name": "Bari C.le",
+      "surfaces": [
+        "Bari",
+        "Bari C.le"
+      ],
+      "category": "passenger terminal",
+      "relation": "route_point",
+      "relation_detail": "destination station of train 12582",
+      "confidence": 1.0,
+      "mentions": [
+        {
+          "surface": "Bari",
+          "char_start": 91,
+          "char_end": 95,
+          "heading": "1.1. Breve descrizione dell'evento",
+          "page": 6,
+          "evidence": "## 1.1. Breve descrizione dell'evento In data 05.06.2017 alle ore 15.40 circa, sulla linea Bari - Lecce di RFI S.p.A., nella tratta compresa tra le stazioni di Brindisi e Squinzano, a seguito della segna"
+        },
+        {
+          "surface": "Bari",
+          "char_start": 2761,
+          "char_end": 2765,
+          "heading": "2.1.1. Descrizione degli eventi e del sito dell'incidente",
+          "page": 7,
+          "evidence": "evento si è verificato in data 05.06.2017, alle ore 17.25 circa, sulla tratta BrindisiSquinzano della linea ferroviaria Bari-Lecce. Sono stati coinvolti il treno IC 603 di Trenitalia, proveniente da Bologna e diretto a Lecce con 50 viaggiatori"
+        },
+        {
+          "surface": "Bari",
+          "char_start": 2964,
+          "char_end": 2968,
+          "heading": "2.1.1. Descrizione degli eventi e del sito dell'incidente",
+          "page": 7,
+          "evidence": "gna e diretto a Lecce con 50 viaggiatori a bordo, e il treno Reg. 12582 di Trenitalia, proveniente da Lecce e diretto a Bari con 80 viaggiatori a bordo. ## 2.2.2. Treni e relativa composizione I treni coinvolti nell'evento sono stati: - -Treno"
+        },
+        {
+          "surface": "Bari C.le",
+          "char_start": 3959,
+          "char_end": 3968,
+          "heading": "2.2.3. Infrastruttura e sistema di segnalamento",
+          "page": 12,
+          "evidence": "onale 12582 ## 2.2.3. Infrastruttura e sistema di segnalamento L'evento è avvenuto in prossimità del km 51 della linea Bari C.le - Lecce, nella tratta tra le stazioni di Brindisi e Squinzano. La linea Bari C.le-Lecce, alla data dell'evento,"
+        },
+        {
+          "surface": "Bari",
+          "char_start": 3959,
+          "char_end": 3963,
+          "heading": "2.2.3. Infrastruttura e sistema di segnalamento",
+          "page": 12,
+          "evidence": "onale 12582 ## 2.2.3. Infrastruttura e sistema di segnalamento L'evento è avvenuto in prossimità del km 51 della linea Bari C.le - Lecce, nella tratta tra le stazioni di Brindisi e Squinzano. La linea Bari C.le-Lecce, alla data dell'even"
+        },
+        {
+          "surface": "Bari C.le",
+          "char_start": 4043,
+          "char_end": 4053,
+          "heading": "2.2.3. Infrastruttura e sistema di segnalamento",
+          "page": 12,
+          "evidence": "in prossimità del km 51 della linea Bari C.le - Lecce, nella tratta tra le stazioni di Brindisi e Squinzano. La linea Bari C.le-Lecce, alla data dell'evento, era esercita con Dirigente Centrale Operativo in SCC nel tratto da Bari C.le a Br"
+        },
+        {
+          "surface": "Bari",
+          "char_start": 4043,
+          "char_end": 4047,
+          "heading": "2.2.3. Infrastruttura e sistema di segnalamento",
+          "page": 12,
+          "evidence": "in prossimità del km 51 della linea Bari C.le - Lecce, nella tratta tra le stazioni di Brindisi e Squinzano. La linea Bari C.le-Lecce, alla data dell'evento, era esercita con Dirigente Centrale Operativo in SCC nel tratto da Bari C.l"
+        },
+        {
+          "surface": "Bari C.le",
+          "char_start": 4159,
+          "char_end": 4168,
+          "heading": "2.2.3. Infrastruttura e sistema di segnalamento",
+          "page": 12,
+          "evidence": "ea Bari C.le-Lecce, alla data dell'evento, era esercita con Dirigente Centrale Operativo in SCC nel tratto da Bari C.le a Brindisi (Sede Bari Lamasinata), e con Dirigente Centrale nel tratto da Brindisi a Lecce (Sede Bari Lamasinata). Nel"
+        },
+        {
+          "surface": "Bari",
+          "char_start": 4159,
+          "char_end": 4163,
+          "heading": "2.2.3. Infrastruttura e sistema di segnalamento",
+          "page": 12,
+          "evidence": "ea Bari C.le-Lecce, alla data dell'evento, era esercita con Dirigente Centrale Operativo in SCC nel tratto da Bari C.le a Brindisi (Sede Bari Lamasinata), e con Dirigente Centrale nel tratto da Brindisi a Lecce (Sede Bari Lamasinata)."
+        },
+        {
+          "surface": "Bari",
+          "char_start": 4186,
+          "char_end": 4190,
+          "heading": "2.2.3. Infrastruttura e sistema di segnalamento",
+          "page": 12,
+          "evidence": "data dell'evento, era esercita con Dirigente Centrale Operativo in SCC nel tratto da Bari C.le a Brindisi (Sede Bari Lamasinata), e con Dirigente Centrale nel tratto da Brindisi a Lecce (Sede Bari Lamasinata). Nel seguito si riportano l"
+        },
+        {
+          "surface": "Bari",
+          "char_start": 4266,
+          "char_end": 4270,
+          "heading": "2.2.3. Infrastruttura e sistema di segnalamento",
+          "page": 12,
+          "evidence": "el tratto da Bari C.le a Brindisi (Sede Bari Lamasinata), e con Dirigente Centrale nel tratto da Brindisi a Lecce (Sede Bari Lamasinata). Nel seguito si riportano le caratteristiche della linea Bari C.le - Lecce e le fiancate di linea, per il"
+        },
+        {
+          "surface": "Bari C.le",
+          "char_start": 4340,
+          "char_end": 4349,
+          "heading": "2.2.3. Infrastruttura e sistema di segnalamento",
+          "page": 12,
+          "evidence": "Centrale nel tratto da Brindisi a Lecce (Sede Bari Lamasinata). Nel seguito si riportano le caratteristiche della linea Bari C.le - Lecce e le fiancate di linea, per il senso di marcia dei treni dispari - binario di sx ( Figura 5 ) e"
+        },
+        {
+          "surface": "Bari",
+          "char_start": 4340,
+          "char_end": 4344,
+          "heading": "2.2.3. Infrastruttura e sistema di segnalamento",
+          "page": 12,
+          "evidence": "Centrale nel tratto da Brindisi a Lecce (Sede Bari Lamasinata). Nel seguito si riportano le caratteristiche della linea Bari C.le - Lecce e le fiancate di linea, per il senso di marcia dei treni dispari - binario di sx ( Figura 5"
+        },
+        {
+          "surface": "Bari C.le",
+          "char_start": 4812,
+          "char_end": 4821,
+          "heading": "FASCICOLO LINEA 133",
+          "page": 13,
+          "evidence": "lo della marcia dei treni si realizza con il sistema SCMT. ## FASCICOLO LINEA 133 Figura 5 - Fiancata di Linea (tratta Bari C.le-Lecce) senso dispari, binario di sx Figura 6 - Fiancata di Linea (tratta Bari C.le - Lecce) senso dispari, binario di d"
+        },
+        {
+          "surface": "Bari",
+          "char_start": 4812,
+          "char_end": 4816,
+          "heading": "FASCICOLO LINEA 133",
+          "page": 13,
+          "evidence": "lo della marcia dei treni si realizza con il sistema SCMT. ## FASCICOLO LINEA 133 Figura 5 - Fiancata di Linea (tratta Bari C.le-Lecce) senso dispari, binario di sx Figura 6 - Fiancata di Linea (tratta Bari C.le - Lecce) senso dispari, binario"
+        },
+        {
+          "surface": "Bari C.le",
+          "char_start": 4895,
+          "char_end": 4904,
+          "heading": "FASCICOLO LINEA 133",
+          "page": 13,
+          "evidence": "Figura 5 - Fiancata di Linea (tratta Bari C.le-Lecce) senso dispari, binario di sx Figura 6 - Fiancata di Linea (tratta Bari C.le - Lecce) senso dispari, binario di dx Figura 7 - Fiancata di Linea (tratta Lecce-Bari C.le) senso pari Come riportato"
+        },
+        {
+          "surface": "Bari",
+          "char_start": 4895,
+          "char_end": 4899,
+          "heading": "FASCICOLO LINEA 133",
+          "page": 13,
+          "evidence": "Figura 5 - Fiancata di Linea (tratta Bari C.le-Lecce) senso dispari, binario di sx Figura 6 - Fiancata di Linea (tratta Bari C.le - Lecce) senso dispari, binario di dx Figura 7 - Fiancata di Linea (tratta Lecce-Bari C.le) senso pari Come ripor"
+        },
+        {
+          "surface": "Bari C.le",
+          "char_start": 4986,
+          "char_end": 4995,
+          "heading": "FASCICOLO LINEA 133",
+          "page": 13,
+          "evidence": "- Fiancata di Linea (tratta Bari C.le - Lecce) senso dispari, binario di dx Figura 7 - Fiancata di Linea (tratta Lecce-Bari C.le) senso pari Come riportato al paragrafo II.1 ' Apparati di sicurezza e di segnalamento ' del ' Registro dis"
+        },
+        {
+          "surface": "Bari",
+          "char_start": 4986,
+          "char_end": 4990,
+          "heading": "FASCICOLO LINEA 133",
+          "page": 13,
+          "evidence": "- Fiancata di Linea (tratta Bari C.le - Lecce) senso dispari, binario di dx Figura 7 - Fiancata di Linea (tratta Lecce-Bari C.le) senso pari Come riportato al paragrafo II.1 ' Apparati di sicurezza e di segnalamento ' del ' Registro"
+        },
+        {
+          "surface": "Bari",
+          "char_start": 9966,
+          "char_end": 9970,
+          "heading": "2.2.5. Attivazione del piano di emergenza ferroviaria e dei servizi pubblici di soccorso, della polizia, dei servizi sanitari e relativa catena di eventi",
+          "page": 19,
+          "evidence": "i servizi pubblici di soccorso, della polizia, dei servizi sanitari e relativa catena di eventi Alle ore 17.27 il DC di Bari, avuto notizia da parte del DM di Brindisi dell'inoltro del treno IC 603 verso Squinzano, ordinava immediatamente al DM"
+        },
+        {
+          "surface": "Bari",
+          "char_start": 10150,
+          "char_end": 10154,
+          "heading": "2.2.5. Attivazione del piano di emergenza ferroviaria e dei servizi pubblici di soccorso, della polizia, dei servizi sanitari e relativa catena di eventi",
+          "page": 19,
+          "evidence": "treno IC 603 verso Squinzano, ordinava immediatamente al DM stesso l'attivazione della chiamata di emergenza. Il DC di Bari chiedeva inoltre al DOTE di disalimentare la linea di contatto del binario dispari tra Brindisi e Tuturano. Alle ore 17"
+        },
+        {
+          "surface": "Bari C.le",
+          "char_start": 23613,
+          "char_end": 23622,
+          "heading": "3.4.1. Sistema di segnalamento e comando-controllo, registrazione da parte di apparecchi automatici di registrazione",
+          "page": 29,
+          "evidence": "e di apparecchi automatici di registrazione Nella parte di linea in cui è avvenuto l'evento appartiene alla linea Lecce-Bari C.le (FL n. 133 Figura 14 ), attrezzata con Blocco conta assi banalizzato e SCMT. La circolazione, al momento"
+        },
+        {
+          "surface": "Bari",
+          "char_start": 23613,
+          "char_end": 23617,
+          "heading": "3.4.1. Sistema di segnalamento e comando-controllo, registrazione da parte di apparecchi automatici di registrazione",
+          "page": 29,
+          "evidence": "e di apparecchi automatici di registrazione Nella parte di linea in cui è avvenuto l'evento appartiene alla linea Lecce-Bari C.le (FL n. 133 Figura 14 ), attrezzata con Blocco conta assi banalizzato e SCMT. La circolazione, al mome"
+        },
+        {
+          "surface": "Bari",
+          "char_start": 23835,
+          "char_end": 23839,
+          "heading": "3.4.1. Sistema di segnalamento e comando-controllo, registrazione da parte di apparecchi automatici di registrazione",
+          "page": 29,
+          "evidence": "circolazione, al momento dell'evento, era esercita mediante Dirigenza Locale con Dirigente Centrale (DC, con sede a Bari Lamanisata) da Lecce a Brindisi: il DC svolgeva le mansioni di DCO nella tratta Bari C.le-Brindisi (SCC - Sistema di Co"
+        },
+        {
+          "surface": "Bari C.le",
+          "char_start": 23920,
+          "char_end": 23929,
+          "heading": "3.4.1. Sistema di segnalamento e comando-controllo, registrazione da parte di apparecchi automatici di registrazione",
+          "page": 29,
+          "evidence": "Dirigente Centrale (DC, con sede a Bari Lamanisata) da Lecce a Brindisi: il DC svolgeva le mansioni di DCO nella tratta Bari C.le-Brindisi (SCC - Sistema di Comando e Controllo). Figura 14 - Fascicolo Linea 133 Tra le due stazioni di Brindisi"
+        },
+        {
+          "surface": "Bari",
+          "char_start": 23920,
+          "char_end": 23924,
+          "heading": "3.4.1. Sistema di segnalamento e comando-controllo, registrazione da parte di apparecchi automatici di registrazione",
+          "page": 29,
+          "evidence": "Dirigente Centrale (DC, con sede a Bari Lamanisata) da Lecce a Brindisi: il DC svolgeva le mansioni di DCO nella tratta Bari C.le-Brindisi (SCC - Sistema di Comando e Controllo). Figura 14 - Fascicolo Linea 133 Tra le due stazioni di Brind"
+        },
+        {
+          "surface": "Bari",
+          "char_start": 29216,
+          "char_end": 29220,
+          "heading": "Lettura ZTE del Locomotore E464-655-084 in testa al treno R12582:",
+          "page": 33,
+          "evidence": "## Lettura ZTE del Locomotore E464-655-084 in testa al treno R12582: - -16:30:45 il treno parte da Lecce in direzione Bari; - -16:42:20 il treno si arresta nella stazione di Squinzano (fermata non prevista dall'orario) e riparte all"
+        },
+        {
+          "surface": "Bari",
+          "char_start": 30431,
+          "char_end": 30435,
+          "heading": "4.1. Resoconto finale della catena di eventi",
+          "page": 38,
+          "evidence": "rollo Marcia Treni dei treni IC 603 e R 12582; - c) Comunicazioni Verbali Registrate (CVR) del Posto Centrale di Bari Lamasinata, avvenute durante l'evento tra il DC e i DM delle stazioni di Brindisi e di Squinzano; - d) Rapporti di se"
+        },
+        {
+          "surface": "Bari",
+          "char_start": 31450,
+          "char_end": 31454,
+          "heading": "Ricostruzione cronologica della catena di eventi",
+          "page": 38,
+          "evidence": "Ricostruzione cronologica della catena di eventi ore 15:40 - Il personale del treno regionale 12576 diretto da Lecce a Bari informa il DC di Bari e il DM di Squinzano della presenza di un telone pendente sulla linea di contatto sul binario dei"
+        },
+        {
+          "surface": "Bari",
+          "char_start": 31472,
+          "char_end": 31476,
+          "heading": "Ricostruzione cronologica della catena di eventi",
+          "page": 38,
+          "evidence": "gica della catena di eventi ore 15:40 - Il personale del treno regionale 12576 diretto da Lecce a Bari informa il DC di Bari e il DM di Squinzano della presenza di un telone pendente sulla linea di contatto sul binario dei pari tra Squinzano e"
+        },
+        {
+          "surface": "Bari",
+          "char_start": 31881,
+          "char_end": 31885,
+          "heading": "Ricostruzione cronologica della catena di eventi",
+          "page": 38,
+          "evidence": "viene attivata la circolazione a binario unico sul binario dei dispari; ore 16.21 - Il DM di Brindisi aggiorna il DC di Bari circa la presenza del telo sulla linea aerea e la conseguente interruzione del binario pari. Il DC comunica al DM che,"
+        },
+        {
+          "surface": "Bari",
+          "char_start": 32302,
+          "char_end": 32306,
+          "heading": "Ricostruzione cronologica della catena di eventi",
+          "page": 38,
+          "evidence": "one Lecce; ore 16:29:50 - Il treno FB8803 arriva a Tuturano; ore 16:30:45 - Il treno R12582 parte da Lecce in direzione Bari; ore 16.33 - Il DC ordina al DM di Squinzano di far partire e ricevere i treni nel seguente ordine: R12592, R12582, IC"
+        },
+        {
+          "surface": "Bari",
+          "char_start": 32648,
+          "char_end": 32652,
+          "heading": "Ricostruzione cronologica della catena di eventi",
+          "page": 38,
+          "evidence": "i Squinzano richiede l'inversione di blocco per l'invio dei treni R12592 e 12582, come concordato con il DC di Bari; ore 16:36:35 - Il DM di Brindisi dà il consenso all'inversione di blocco. Blocco invertito con successo; ore 16:38 -"
+        },
+        {
+          "surface": "Bari",
+          "char_start": 34500,
+          "char_end": 34504,
+          "heading": "Ricostruzione cronologica della catena di eventi",
+          "page": 39,
+          "evidence": "uito di registrazione itinerari; ore 17.14 - Il Deviatore in servizio presso la stazione di Brindisi chiede al DC di Bari se possono far partire il treno IC603, tenuto conto che c'è un treno regionale pari fermo a Tuturano. Il D"
+        },
+        {
+          "surface": "Bari",
+          "char_start": 41450,
+          "char_end": 41454,
+          "heading": "IESBE - Parte V - Sezione II",
+          "page": 42,
+          "evidence": ") interessate ai lavori. […] Dalla documentazione acquisita non risulta che il DM di Brindisi abbia comunicato al DC di Bari il 'presunto' guasto del B.ca. a Tuturano (inversione di blocco richiesta alle 17.15). Il DM di Squinzano, alle or"
+        }
+      ]
+    },
+    {
+      "name": "binario dispari",
+      "surfaces": [
+        "binario dispari",
+        "binario dei dispari"
+      ],
+      "category": "track",
+      "relation": "site",
+      "relation_detail": "track of unauthorized movement",
+      "confidence": 0.95,
+      "mentions": [
+        {
+          "surface": "binario dispari",
+          "char_start": 428,
+          "char_end": 443,
+          "heading": "1.1. Breve descrizione dell'evento",
+          "page": 6,
+          "evidence": "linea di contatto sul binario pari, veniva interrotto il binario stesso e istituita la circolazione a binario unico sul binario dispari. Il Dirigente Centrale (DC) disponeva la circolazione a destra dei treni regionali 12592 e 12582 da Squinzano verso Bri"
+        },
+        {
+          "surface": "binario dispari",
+          "char_start": 970,
+          "char_end": 985,
+          "heading": "1.1. Breve descrizione dell'evento",
+          "page": 6,
+          "evidence": "impresenziata di Tuturano), richiedeva elettricamente al DM di Squinzano l'inversione del Blocco conta assi (B.ca.) sul binario dispari al fine di inoltrare il treno IC 603. L'inversione del B.ca. non aveva esito positivo e il DM di Brindisi, dopo aver"
+        },
+        {
+          "surface": "binario dei dispari",
+          "char_start": 1195,
+          "char_end": 1214,
+          "heading": "1.1. Breve descrizione dell'evento",
+          "page": 6,
+          "evidence": "l DM di Brindisi, dopo aver chiesto al DM di Squinzano il giunto dell'ultimo treno inviato da Brindisi sul binario dei dispari (treno FB8803), autorizzava con prescrizioni il treno IC 603 a partire a via impedita in direzione Squinzano. Immediata"
+        },
+        {
+          "surface": "binario dispari",
+          "char_start": 1652,
+          "char_end": 1668,
+          "heading": "1.1. Breve descrizione dell'evento",
+          "page": 6,
+          "evidence": "al DM di diramare subito la chiamata di emergenza ed al DOTE di disalimentare la linea aerea di contatto del binario dispari tra Brindisi e Tuturano. Il treno IC 603 si arrestava tra il segnale di protezione e il segnale di avviso di Brindis"
+        },
+        {
+          "surface": "binario dispari",
+          "char_start": 10222,
+          "char_end": 10237,
+          "heading": "2.2.5. Attivazione del piano di emergenza ferroviaria e dei servizi pubblici di soccorso, della polizia, dei servizi sanitari e relativa catena di eventi",
+          "page": 19,
+          "evidence": "tivazione della chiamata di emergenza. Il DC di Bari chiedeva inoltre al DOTE di disalimentare la linea di contatto del binario dispari tra Brindisi e Tuturano. Alle ore 17.31 il treno IC 603 si arrestava nel tratto di binario dispari compreso tra il segn"
+        },
+        {
+          "surface": "binario dispari",
+          "char_start": 10321,
+          "char_end": 10336,
+          "heading": "2.2.5. Attivazione del piano di emergenza ferroviaria e dei servizi pubblici di soccorso, della polizia, dei servizi sanitari e relativa catena di eventi",
+          "page": 19,
+          "evidence": "inea di contatto del binario dispari tra Brindisi e Tuturano. Alle ore 17.31 il treno IC 603 si arrestava nel tratto di binario dispari compreso tra il segnale di protezione e il segnale di avviso di Brindisi per le provenienze da Tuturano. Alle ore 17.40"
+        },
+        {
+          "surface": "binario dei dispari",
+          "char_start": 31812,
+          "char_end": 31831,
+          "heading": "Ricostruzione cronologica della catena di eventi",
+          "page": 38,
+          "evidence": "otta la circolazione sul binario dei pari tra Squinzano e Brindisi e viene attivata la circolazione a binario unico sul binario dei dispari; ore 16.21 - Il DM di Brindisi aggiorna il DC di Bari circa la presenza del telo sulla linea aerea e la conseguente int"
+        },
+        {
+          "surface": "binario dispari",
+          "char_start": 34835,
+          "char_end": 34851,
+          "heading": "Ricostruzione cronologica della catena di eventi",
+          "page": 39,
+          "evidence": "e che è passato il treno ES8326 sul binario dei pari (riattivato), che il treno regionale è fermo sul binario dispari e quindi ordina che, su tale binario, deve essere inviato il treno IC 603 solo dopo l'arrivo del treno R12582"
+        },
+        {
+          "surface": "binario dispari",
+          "char_start": 35624,
+          "char_end": 35639,
+          "heading": "Ricostruzione cronologica della catena di eventi",
+          "page": 40,
+          "evidence": "21 - Il DM di Squinzano comunica, con dispaccio n. 7/24, che l'ultimo treno giunto è il FB8803, arrivato in stazione al binario dispari alle ore 16:36; ore 17.26 - Il DM di Squinzano informa il DC che è stata tentata l'inversione di blocco del binario dis"
+        },
+        {
+          "surface": "binario dispari",
+          "char_start": 35748,
+          "char_end": 35763,
+          "heading": "Ricostruzione cronologica della catena di eventi",
+          "page": 40,
+          "evidence": "rio dispari alle ore 16:36; ore 17.26 - Il DM di Squinzano informa il DC che è stata tentata l'inversione di blocco del binario dispari su richiesta del DM di Brindisi e che tale operazione non è andata a buon fine: informa inoltre che gli operai si"
+        },
+        {
+          "surface": "binario dispari",
+          "char_start": 36689,
+          "char_end": 36704,
+          "heading": "Ricostruzione cronologica della catena di eventi",
+          "page": 40,
+          "evidence": "rindisi dove sia il treno R12582 che era fermo a Tuturano. Il DM, avuto conferma che il DC si sta riferendo al binario dispari, lo informa di aver appena inoltrato su quel binario il treno IC603. Il DC ordina immediatamente al DM di Brindisi di e"
+        }
+      ]
+    },
+    {
+      "name": "segnale di partenza (P.I. 773)",
+      "surfaces": [
+        "segnale di partenza di Brindisi (P.I. 773)",
+        "P.I. 773",
+        "Segnale di partenza D",
+        "segnale di partenza D",
+        "segnale di partenza della stazione di Brindisi"
+      ],
+      "category": "signal",
+      "relation": "site",
+      "relation_detail": "signal passed at danger",
+      "confidence": 0.95,
+      "mentions": [
+        {
+          "surface": "Segnale di partenza D",
+          "char_start": 24659,
+          "char_end": 24680,
+          "heading": "3.4.1. Sistema di segnalamento e comando-controllo, registrazione da parte di apparecchi automatici di registrazione",
+          "page": 31,
+          "evidence": "ati ricavati dall'analisi dei registratori cronologici di eventi ( RCE) della stazione di Brindisi : - 16:19:08 Segnale di partenza D a VL per treno FB8803 - 16:24:10 Occupazione del segnale - treno FB8803 partito - 16:25:13 Occupazione B.ca.. Brindis"
+        },
+        {
+          "surface": "Segnale di partenza D",
+          "char_start": 26197,
+          "char_end": 26218,
+          "heading": "3.4.1. Sistema di segnalamento e comando-controllo, registrazione da parte di apparecchi automatici di registrazione",
+          "page": 31,
+          "evidence": "Richiesta di inversione a buon fine - 19:26:09 Blocco invertito regolarmente per le partenze da Brindisi - 19:27:32 Segnale di partenza D a VL per treno 603 - Di seguito si riportano i dati ricavati dall'analisi dei registratori cronologici di e"
+        },
+        {
+          "surface": "segnale di partenza di Brindisi (P.I. 773)",
+          "char_start": 27897,
+          "char_end": 27939,
+          "heading": "Lettura ZTE del Locomotore E444-084 in testa al treno IC603:",
+          "page": 32,
+          "evidence": "osta di 46'6' riprende la marcia con la segnalazione 'Porte Chiuse' in cabina di guida; - -17:27:16 Il treno supera il segnale di partenza di Brindisi (P.I. 773) disposto a Via Impedita alla velocità di 25 km/h, dopo che il macchinista aveva azionato il pulsante Supero Rosso; - -"
+        },
+        {
+          "surface": "P.I. 773",
+          "char_start": 27930,
+          "char_end": 27938,
+          "heading": "Lettura ZTE del Locomotore E444-084 in testa al treno IC603:",
+          "page": 32,
+          "evidence": "con la segnalazione 'Porte Chiuse' in cabina di guida; - -17:27:16 Il treno supera il segnale di partenza di Brindisi (P.I. 773) disposto a Via Impedita alla velocità di 25 km/h, dopo che il macchinista aveva azionato il pulsante Supero Rosso; -"
+        },
+        {
+          "surface": "segnale di partenza della stazione di Brindisi",
+          "char_start": 28980,
+          "char_end": 29026,
+          "heading": "Lettura ZTE del Locomotore E444-084 in testa al treno IC603:",
+          "page": 32,
+          "evidence": "37'52', riprende la corsa con l'apparecchiatura SCMT in modalità operativa 'Pred. CMT'; - -19:29:14 Il treno supera il segnale di partenza della stazione di Brindisi disposto a Via Libera e prosegue fino alla stazione di termine corsa. ## Lettura ZTE del Locomotore E464-655-084 in te"
+        }
+      ]
+    }
+  ]
+}

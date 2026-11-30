@@ -1,0 +1,1787 @@
+{
+  "doc_id": "FR-5915",
+  "model_version": "gemini-3.7-flash",
+  "entities": [
+    {
+      "name": "Paris-Gare de Lyon",
+      "surfaces": [
+        "Paris",
+        "Paris-Gare de Lyon",
+        "Paris - Gare de Lyon"
+      ],
+      "category": "passenger terminal",
+      "relation": "route_point",
+      "relation_detail": "departure station of TGV 6145",
+      "confidence": 1.0,
+      "mentions": [
+        {
+          "surface": "Paris",
+          "char_start": 77,
+          "char_end": 82,
+          "heading": "Résumé",
+          "page": 11,
+          "evidence": "## Résumé Vendredi 24 août 2018 peu avant 18 h, le TGV 6145 en provenance de Paris arrive en gare de Marseille Saint-Charles, son terminus. Le TGV est constitué de deux rames élémentaires couplées en un"
+        },
+        {
+          "surface": "Paris",
+          "char_start": 2910,
+          "char_end": 2915,
+          "heading": "1.1 Les circonstances de l'accident",
+          "page": 13,
+          "evidence": "aible rayon. ## 1.1 Les circonstances de l'accident Vendredi 24 août 2018 peu avant 18 h, le TGV 6145 en provenance de Paris arrive en gare de Marseille Saint-Charles, son terminus. Le TGV est constitué de deux rames élémentaires couplées en un"
+        },
+        {
+          "surface": "Paris-Gare de Lyon",
+          "char_start": 12294,
+          "char_end": 12312,
+          "heading": "3.1.1 Le témoignage du conducteur du train",
+          "page": 23,
+          "evidence": "a obtenu sa licence de conduite en 2000. Il conduit les TGV depuis juin 2016. Le train est parti à l'heure à 14 h 37 de Paris-Gare de Lyon, et est arrivé à 17 h 59 à Marseille Saint-Charles pour un horaire prévu à 18 h. Dans la périphérie de Marseille, la li"
+        },
+        {
+          "surface": "Paris",
+          "char_start": 12294,
+          "char_end": 12299,
+          "heading": "3.1.1 Le témoignage du conducteur du train",
+          "page": 23,
+          "evidence": "a obtenu sa licence de conduite en 2000. Il conduit les TGV depuis juin 2016. Le train est parti à l'heure à 14 h 37 de Paris-Gare de Lyon, et est arrivé à 17 h 59 à Marseille Saint-Charles pour un horaire prévu à 18 h. Dans la périphérie de Mar"
+        },
+        {
+          "surface": "Paris",
+          "char_start": 43923,
+          "char_end": 43928,
+          "heading": "5 Analyse du déroulement de l'accident et des secours",
+          "page": 59,
+          "evidence": "aiguillage 312a. ## 5 Analyse du déroulement de l'accident et des secours Vendredi 24 août 2018, le TGV 6145, parti de Paris - Gare de Lyon à l'heure, est en approche de Marseille-Saint-Charles son terminus, peu avant 18 h, l'horaire d'arrivée"
+        },
+        {
+          "surface": "Paris - Gare de Lyon",
+          "char_start": 43923,
+          "char_end": 43943,
+          "heading": "5 Analyse du déroulement de l'accident et des secours",
+          "page": 59,
+          "evidence": "aiguillage 312a. ## 5 Analyse du déroulement de l'accident et des secours Vendredi 24 août 2018, le TGV 6145, parti de Paris - Gare de Lyon à l'heure, est en approche de Marseille-Saint-Charles son terminus, peu avant 18 h, l'horaire d'arrivée prévu. À 17 h 5"
+        }
+      ]
+    },
+    {
+      "name": "Marseille Saint-Charles",
+      "surfaces": [
+        "Marseille Saint-Charles",
+        "Marseille",
+        "Marseille-Saint-Charles"
+      ],
+      "category": "station",
+      "relation": "site",
+      "relation_detail": "accident station and terminus",
+      "confidence": 1.0,
+      "mentions": [
+        {
+          "surface": "Marseille Saint-Charles",
+          "char_start": 101,
+          "char_end": 124,
+          "heading": "Résumé",
+          "page": 11,
+          "evidence": "## Résumé Vendredi 24 août 2018 peu avant 18 h, le TGV 6145 en provenance de Paris arrive en gare de Marseille Saint-Charles, son terminus. Le TGV est constitué de deux rames élémentaires couplées en une unité multiple. Alors que le train roule"
+        },
+        {
+          "surface": "Marseille",
+          "char_start": 101,
+          "char_end": 110,
+          "heading": "Résumé",
+          "page": 11,
+          "evidence": "## Résumé Vendredi 24 août 2018 peu avant 18 h, le TGV 6145 en provenance de Paris arrive en gare de Marseille Saint-Charles, son terminus. Le TGV est constitué de deux rames élémentaires couplées en une unité multiple. Alors que"
+        },
+        {
+          "surface": "Marseille Saint-Charles",
+          "char_start": 2934,
+          "char_end": 2957,
+          "heading": "1.1 Les circonstances de l'accident",
+          "page": 13,
+          "evidence": "circonstances de l'accident Vendredi 24 août 2018 peu avant 18 h, le TGV 6145 en provenance de Paris arrive en gare de Marseille Saint-Charles, son terminus. Le TGV est constitué de deux rames élémentaires couplées en une unité multiple. Alors que le train roule"
+        },
+        {
+          "surface": "Marseille",
+          "char_start": 2934,
+          "char_end": 2943,
+          "heading": "1.1 Les circonstances de l'accident",
+          "page": 13,
+          "evidence": "circonstances de l'accident Vendredi 24 août 2018 peu avant 18 h, le TGV 6145 en provenance de Paris arrive en gare de Marseille Saint-Charles, son terminus. Le TGV est constitué de deux rames élémentaires couplées en une unité multiple. Alors que"
+        },
+        {
+          "surface": "Marseille",
+          "char_start": 6181,
+          "char_end": 6190,
+          "heading": "2.4 Généralités sur les aiguillages",
+          "page": 19,
+          "evidence": "illage sur lequel s'est produit la rupture de rail et le déraillement. Figure 8 : branchement simple n° 312a en gare de Marseille, à déviation à gauche. Cerclé en rouge, l'emplacement de la rupture de rail. Figure 9 : extrait du schéma de gare et it"
+        },
+        {
+          "surface": "Marseille",
+          "char_start": 10531,
+          "char_end": 10540,
+          "heading": "2.5 Le risque de rupture de rail",
+          "page": 22,
+          "evidence": "e Sibelin à Solaize 1 . Cet accident, sur voie de service, a un point commun avec le déraillement du 24 août 2018 à Marseille, c'est de s'être produit dans une courbe de voie de faible rayon. En 2017, il s'est produit 172 ruptures de rail sur le"
+        },
+        {
+          "surface": "Marseille",
+          "char_start": 11225,
+          "char_end": 11234,
+          "heading": "2.5 Le risque de rupture de rail",
+          "page": 22,
+          "evidence": "tique du gestionnaire d'infrastructure permettant de mettre en œuvre cette prévention. L'accident du 24 août 2018 à Marseille s'est de plus produit dans un appareil de voie. Un rapport du BEA-TT a déjà concerné un déraillement survenu dans un ap"
+        },
+        {
+          "surface": "Marseille Saint-Charles",
+          "char_start": 12340,
+          "char_end": 12363,
+          "heading": "3.1.1 Le témoignage du conducteur du train",
+          "page": 23,
+          "evidence": "nduit les TGV depuis juin 2016. Le train est parti à l'heure à 14 h 37 de Paris-Gare de Lyon, et est arrivé à 17 h 59 à Marseille Saint-Charles pour un horaire prévu à 18 h. Dans la périphérie de Marseille, la ligne TGV emprunte un long tunnel, puis il y a une su"
+        },
+        {
+          "surface": "Marseille",
+          "char_start": 12340,
+          "char_end": 12349,
+          "heading": "3.1.1 Le témoignage du conducteur du train",
+          "page": 23,
+          "evidence": "nduit les TGV depuis juin 2016. Le train est parti à l'heure à 14 h 37 de Paris-Gare de Lyon, et est arrivé à 17 h 59 à Marseille Saint-Charles pour un horaire prévu à 18 h. Dans la périphérie de Marseille, la ligne TGV emprunte un long tunnel, puis"
+        },
+        {
+          "surface": "Marseille",
+          "char_start": 12416,
+          "char_end": 12425,
+          "heading": "3.1.1 Le témoignage du conducteur du train",
+          "page": 23,
+          "evidence": "ris-Gare de Lyon, et est arrivé à 17 h 59 à Marseille Saint-Charles pour un horaire prévu à 18 h. Dans la périphérie de Marseille, la ligne TGV emprunte un long tunnel, puis il y a une succession de limitations de vitesse, 140 km/h, 90 km/h, 60 km/h"
+        },
+        {
+          "surface": "Marseille",
+          "char_start": 15473,
+          "char_end": 15482,
+          "heading": "3.1.2 Le témoignage du chef-circulation du poste d'aiguillage",
+          "page": 24,
+          "evidence": "du chef-circulation du poste d'aiguillage Le chef-circulation du poste est entré à la SNCF en 1999. Il est au poste de Marseille depuis 2004. Il assure la mission de chef-circulation, c'est-à-dire d'encadrement du poste, depuis 3 ans. La journée"
+        },
+        {
+          "surface": "Marseille",
+          "char_start": 43974,
+          "char_end": 43983,
+          "heading": "5 Analyse du déroulement de l'accident et des secours",
+          "page": 59,
+          "evidence": "accident et des secours Vendredi 24 août 2018, le TGV 6145, parti de Paris - Gare de Lyon à l'heure, est en approche de Marseille-Saint-Charles son terminus, peu avant 18 h, l'horaire d'arrivée prévu. À 17 h 57 min 58 s , le TGV franchit le portique"
+        },
+        {
+          "surface": "Marseille-Saint-Charles",
+          "char_start": 43974,
+          "char_end": 43997,
+          "heading": "5 Analyse du déroulement de l'accident et des secours",
+          "page": 59,
+          "evidence": "accident et des secours Vendredi 24 août 2018, le TGV 6145, parti de Paris - Gare de Lyon à l'heure, est en approche de Marseille-Saint-Charles son terminus, peu avant 18 h, l'horaire d'arrivée prévu. À 17 h 57 min 58 s , le TGV franchit le portique P3 d'entrée d"
+        }
+      ]
+    },
+    {
+      "name": "branchement simple n° 312a",
+      "surfaces": [
+        "branchement simple n° 312a",
+        "BS 312a",
+        "312a",
+        "branchement simple 312a",
+        "aiguillage 312a",
+        "branchement 312a"
+      ],
+      "category": "switch",
+      "relation": "site",
+      "relation_detail": "broken rail and derailment switch",
+      "confidence": 1.0,
+      "mentions": [
+        {
+          "surface": "branchement simple n° 312a",
+          "char_start": 5774,
+          "char_end": 5800,
+          "heading": "2.4 Généralités sur les aiguillages",
+          "page": 19,
+          "evidence": "s général, une voie rectiligne, dite voie directe, et une voie courbe, dite voie déviée. La figure ci-dessous montre le branchement simple n° 312a, avec déviation à gauche, en entrée de gare. Il a été emprunté par le TGV 6145 dans le sens de la photographie en étant"
+        },
+        {
+          "surface": "312a",
+          "char_start": 5796,
+          "char_end": 5800,
+          "heading": "2.4 Généralités sur les aiguillages",
+          "page": 19,
+          "evidence": "ctiligne, dite voie directe, et une voie courbe, dite voie déviée. La figure ci-dessous montre le branchement simple n° 312a, avec déviation à gauche, en entrée de gare. Il a été emprunté par le TGV 6145 dans le sens de la photographie en étant"
+        },
+        {
+          "surface": "branchement simple n° 312a",
+          "char_start": 6143,
+          "char_end": 6169,
+          "heading": "2.4 Généralités sur les aiguillages",
+          "page": 19,
+          "evidence": "en voie directe). Il s'agit de l'aiguillage sur lequel s'est produit la rupture de rail et le déraillement. Figure 8 : branchement simple n° 312a en gare de Marseille, à déviation à gauche. Cerclé en rouge, l'emplacement de la rupture de rail. Figure 9 : extrait du"
+        },
+        {
+          "surface": "312a",
+          "char_start": 6165,
+          "char_end": 6169,
+          "heading": "2.4 Généralités sur les aiguillages",
+          "page": 19,
+          "evidence": "s'agit de l'aiguillage sur lequel s'est produit la rupture de rail et le déraillement. Figure 8 : branchement simple n° 312a en gare de Marseille, à déviation à gauche. Cerclé en rouge, l'emplacement de la rupture de rail. Figure 9 : extrait du"
+        },
+        {
+          "surface": "BS 312a",
+          "char_start": 6539,
+          "char_end": 6546,
+          "heading": "2.4 Généralités sur les aiguillages",
+          "page": 21,
+          "evidence": "» (TO) permet d'assurer le croisement sans échange de deux voies (un spécimen est visible sur la figure 8 au-dessus du BS 312a en voie directe). La « traversée jonction double » (TJD) est un appareil plus complexe. Il permet d'assurer le croiseme"
+        },
+        {
+          "surface": "312a",
+          "char_start": 6542,
+          "char_end": 6546,
+          "heading": "2.4 Généralités sur les aiguillages",
+          "page": 21,
+          "evidence": "(TO) permet d'assurer le croisement sans échange de deux voies (un spécimen est visible sur la figure 8 au-dessus du BS 312a en voie directe). La « traversée jonction double » (TJD) est un appareil plus complexe. Il permet d'assurer le croiseme"
+        },
+        {
+          "surface": "BS 312a",
+          "char_start": 6814,
+          "char_end": 6821,
+          "heading": "2.4 Généralités sur les aiguillages",
+          "page": 21,
+          "evidence": "tous les mouvements d'aiguillage entre ces deux voies (un spécimen est visible sur la photo de la figure 8 au-dessus du BS 312a en voie déviée à gauche). De façon précise, l'itinéraire d'entrée en gare du TGV 6145 empruntait le BS 302a en voie dir"
+        },
+        {
+          "surface": "312a",
+          "char_start": 6817,
+          "char_end": 6821,
+          "heading": "2.4 Généralités sur les aiguillages",
+          "page": 21,
+          "evidence": "s les mouvements d'aiguillage entre ces deux voies (un spécimen est visible sur la photo de la figure 8 au-dessus du BS 312a en voie déviée à gauche). De façon précise, l'itinéraire d'entrée en gare du TGV 6145 empruntait le BS 302a en voie dir"
+        },
+        {
+          "surface": "BS 312a",
+          "char_start": 6955,
+          "char_end": 6962,
+          "heading": "2.4 Généralités sur les aiguillages",
+          "page": 21,
+          "evidence": "e à gauche). De façon précise, l'itinéraire d'entrée en gare du TGV 6145 empruntait le BS 302a en voie directe, puis le BS 312a et la TJD 319c/312d en voie déviée, puis le BS 329, le BS 330a et enfin la TJD 351a/333d en voie directe. Dans la suite"
+        },
+        {
+          "surface": "312a",
+          "char_start": 6958,
+          "char_end": 6962,
+          "heading": "2.4 Généralités sur les aiguillages",
+          "page": 21,
+          "evidence": "gauche). De façon précise, l'itinéraire d'entrée en gare du TGV 6145 empruntait le BS 302a en voie directe, puis le BS 312a et la TJD 319c/312d en voie déviée, puis le BS 329, le BS 330a et enfin la TJD 351a/333d en voie directe. Dans la suite"
+        },
+        {
+          "surface": "branchement simple 312a",
+          "char_start": 7213,
+          "char_end": 7236,
+          "heading": "2.4 Généralités sur les aiguillages",
+          "page": 21,
+          "evidence": "nous allons particulièrement nous intéresser à l'appareil de voie sur lequel s'est produit le déraillement, qui est le branchement simple 312a à déviation vers la gauche, montré sur la figure 8. Nous donnons ci-après quelques notions plus détaillées sur le fonct"
+        },
+        {
+          "surface": "312a",
+          "char_start": 7232,
+          "char_end": 7236,
+          "heading": "2.4 Généralités sur les aiguillages",
+          "page": 21,
+          "evidence": "ulièrement nous intéresser à l'appareil de voie sur lequel s'est produit le déraillement, qui est le branchement simple 312a à déviation vers la gauche, montré sur la figure 8. Nous donnons ci-après quelques notions plus détaillées sur le fonct"
+        },
+        {
+          "surface": "aiguillage 312a",
+          "char_start": 8402,
+          "char_end": 8417,
+          "heading": "2.4 Généralités sur les aiguillages",
+          "page": 21,
+          "evidence": "le point d'origine du déraillement, s'est produite dans la partie de voie intermédiaire de l'aiguillage 312a, juste avant le cœur (voir la localisation en rouge sur la figure ci-dessous). Figure 10 : principaux constituants de l"
+        },
+        {
+          "surface": "312a",
+          "char_start": 8413,
+          "char_end": 8417,
+          "heading": "2.4 Généralités sur les aiguillages",
+          "page": 21,
+          "evidence": "nt d'origine du déraillement, s'est produite dans la partie de voie intermédiaire de l'aiguillage 312a, juste avant le cœur (voir la localisation en rouge sur la figure ci-dessous). Figure 10 : principaux constituants de l"
+        },
+        {
+          "surface": "aiguillage 312a",
+          "char_start": 8581,
+          "char_end": 8596,
+          "heading": "2.4 Généralités sur les aiguillages",
+          "page": 21,
+          "evidence": "en rouge sur la figure ci-dessous). Figure 10 : principaux constituants de l'aiguillage et localisation de la rupture L'aiguillage 312a est du modèle « tangente 0,13 court » selon le catalogue des aiguillages de SNCF Réseau. La désignation « tangente 0,13"
+        },
+        {
+          "surface": "312a",
+          "char_start": 8592,
+          "char_end": 8596,
+          "heading": "2.4 Généralités sur les aiguillages",
+          "page": 21,
+          "evidence": "r la figure ci-dessous). Figure 10 : principaux constituants de l'aiguillage et localisation de la rupture L'aiguillage 312a est du modèle « tangente 0,13 court » selon le catalogue des aiguillages de SNCF Réseau. La désignation « tangente 0,13"
+        },
+        {
+          "surface": "branchement 312a",
+          "char_start": 17513,
+          "char_end": 17529,
+          "heading": "3.5 Les constats sur l'infrastructure",
+          "page": 30,
+          "evidence": "à 19 h 05. ## 3.5 Les constats sur l'infrastructure La première dégradation rencontrée est une rupture de rail sur le branchement 312a. Elle est localisée sur la file de droite de la voie déviée dans la partie intermédiaire, 1 160 mm avant le joint avec"
+        },
+        {
+          "surface": "312a",
+          "char_start": 17525,
+          "char_end": 17529,
+          "heading": "3.5 Les constats sur l'infrastructure",
+          "page": 30,
+          "evidence": "## 3.5 Les constats sur l'infrastructure La première dégradation rencontrée est une rupture de rail sur le branchement 312a. Elle est localisée sur la file de droite de la voie déviée dans la partie intermédiaire, 1 160 mm avant le joint avec"
+        },
+        {
+          "surface": "aiguillage 312a",
+          "char_start": 19052,
+          "char_end": 19067,
+          "heading": "3.5 Les constats sur l'infrastructure",
+          "page": 30,
+          "evidence": "t produite entre 50 cm et 1,50 m après la rupture, vers la droite de la voie. Figure 17 : dégradations constatées sur l'aiguillage 312a Au-delà de l'aiguillage 312a, de nombreux dégâts sont constatés sur l'ensemble de l'infrastructure au sol. Les"
+        },
+        {
+          "surface": "312a",
+          "char_start": 19063,
+          "char_end": 19067,
+          "heading": "3.5 Les constats sur l'infrastructure",
+          "page": 30,
+          "evidence": "entre 50 cm et 1,50 m après la rupture, vers la droite de la voie. Figure 17 : dégradations constatées sur l'aiguillage 312a Au-delà de l'aiguillage 312a, de nombreux dégâts sont constatés sur l'ensemble de l'infrastructure au sol. Les"
+        },
+        {
+          "surface": "aiguillage 312a",
+          "char_start": 19081,
+          "char_end": 19097,
+          "heading": "3.5 Les constats sur l'infrastructure",
+          "page": 31,
+          "evidence": "0 m après la rupture, vers la droite de la voie. Figure 17 : dégradations constatées sur l'aiguillage 312a Au-delà de l'aiguillage 312a, de nombreux dégâts sont constatés sur l'ensemble de l'infrastructure au sol. Les plus significatifs porte"
+        },
+        {
+          "surface": "312a",
+          "char_start": 19093,
+          "char_end": 19097,
+          "heading": "3.5 Les constats sur l'infrastructure",
+          "page": 31,
+          "evidence": "rupture, vers la droite de la voie. Figure 17 : dégradations constatées sur l'aiguillage 312a Au-delà de l'aiguillage 312a, de nombreux dégâts sont constatés sur l'ensemble de l'infrastructure au sol. Les plus significatifs porte"
+        },
+        {
+          "surface": "aiguillage 312a",
+          "char_start": 19627,
+          "char_end": 19644,
+          "heading": "3.5 Les constats sur l'infrastructure",
+          "page": 31,
+          "evidence": "ourant traction en voie détruits. La caténaire n'est pas affectée. L'ensemble de ces dégâts à l'aval de l'aiguillage 312a sont des conséquences du passage des roues déraillées. Figure 18 : dégradations sur la trajectoire après dérail"
+        },
+        {
+          "surface": "312a",
+          "char_start": 19640,
+          "char_end": 19644,
+          "heading": "3.5 Les constats sur l'infrastructure",
+          "page": 31,
+          "evidence": "on en voie détruits. La caténaire n'est pas affectée. L'ensemble de ces dégâts à l'aval de l'aiguillage 312a sont des conséquences du passage des roues déraillées. Figure 18 : dégradations sur la trajectoire après dérail"
+        },
+        {
+          "surface": "312a",
+          "char_start": 21954,
+          "char_end": 21958,
+          "heading": "3.7 Le désarchivage du poste Mistral",
+          "page": 35,
+          "evidence": "igure 22 : schéma simplifié de signalisation sur l'itinéraire du train 17:56:09, Évènement = Mouvement des aiguillages 312a et 312bd en position gauche, et de l'aiguillage 329 en position droite (la numérotation des aiguillages et autres éléme"
+        },
+        {
+          "surface": "aiguillage 312a",
+          "char_start": 22185,
+          "char_end": 22200,
+          "heading": "3.7 Le désarchivage du poste Mistral",
+          "page": 35,
+          "evidence": "autres éléments de signalisation est reprise sur la figure ci-après). Ouverture du signal Cv 323 situé à l'aplomb de l'aiguillage 312a. Il s'agit d'un signal de manœuvre, positionné au raz du sol, dit « carré violet ». Il n'est observé que par les conduc"
+        },
+        {
+          "surface": "312a",
+          "char_start": 22196,
+          "char_end": 22200,
+          "heading": "3.7 Le désarchivage du poste Mistral",
+          "page": 35,
+          "evidence": "ments de signalisation est reprise sur la figure ci-après). Ouverture du signal Cv 323 situé à l'aplomb de l'aiguillage 312a. Il s'agit d'un signal de manœuvre, positionné au raz du sol, dit « carré violet ». Il n'est observé que par les conduc"
+        },
+        {
+          "surface": "aiguillage 312a",
+          "char_start": 22780,
+          "char_end": 22795,
+          "heading": "3.7 Le désarchivage du poste Mistral",
+          "page": 35,
+          "evidence": "l C 301.. 17:58:14, Évènement = Occupation de la zone z390 à l'amont du Cv 323, indiquant l'approche du TGV 6145 de l'aiguillage 312a.. 17:58:21, Évènement = Occupation de la zone z304 indiquant le passage de l'avant du TGV 6145 sur l'aiguillage 312a.."
+        },
+        {
+          "surface": "312a",
+          "char_start": 22791,
+          "char_end": 22795,
+          "heading": "3.7 Le désarchivage du poste Mistral",
+          "page": 35,
+          "evidence": "17:58:14, Évènement = Occupation de la zone z390 à l'amont du Cv 323, indiquant l'approche du TGV 6145 de l'aiguillage 312a.. 17:58:21, Évènement = Occupation de la zone z304 indiquant le passage de l'avant du TGV 6145 sur l'aiguillage 312a.."
+        },
+        {
+          "surface": "aiguillage 312a",
+          "char_start": 22897,
+          "char_end": 22912,
+          "heading": "3.7 Le désarchivage du poste Mistral",
+          "page": 35,
+          "evidence": "l'aiguillage 312a.. 17:58:21, Évènement = Occupation de la zone z304 indiquant le passage de l'avant du TGV 6145 sur l'aiguillage 312a.. 17:58:25, Évènement = Occupation de la zone z315 indiquant le passage du TGV 6145 sur les aiguillages 319ac et 312bd."
+        },
+        {
+          "surface": "312a",
+          "char_start": 22908,
+          "char_end": 22912,
+          "heading": "3.7 Le désarchivage du poste Mistral",
+          "page": 35,
+          "evidence": "ge 312a.. 17:58:21, Évènement = Occupation de la zone z304 indiquant le passage de l'avant du TGV 6145 sur l'aiguillage 312a.. 17:58:25, Évènement = Occupation de la zone z315 indiquant le passage du TGV 6145 sur les aiguillages 319ac et 312bd."
+        },
+        {
+          "surface": "aiguillage 312a",
+          "char_start": 24324,
+          "char_end": 24339,
+          "heading": "3.7 Le désarchivage du poste Mistral",
+          "page": 36,
+          "evidence": "avant le déraillement. Il concerne l'aiguille 312bd qui est empruntée par le TGV. Elle est située juste à la suite de l'aiguillage 312a où a eu lieu le déraillement. La perte de contrôle s'est renouvelée, de manière intermittente, 13 foi"
+        },
+        {
+          "surface": "312a",
+          "char_start": 24335,
+          "char_end": 24339,
+          "heading": "3.7 Le désarchivage du poste Mistral",
+          "page": 36,
+          "evidence": "raillement. Il concerne l'aiguille 312bd qui est empruntée par le TGV. Elle est située juste à la suite de l'aiguillage 312a où a eu lieu le déraillement. La perte de contrôle s'est renouvelée, de manière intermittente, 13 foi"
+        },
+        {
+          "surface": "aiguillage 312a",
+          "char_start": 24821,
+          "char_end": 24836,
+          "heading": "3.7 Le désarchivage du poste Mistral",
+          "page": 36,
+          "evidence": "x décontrôles de l'aiguille 312bd, il se produit un battement du carré de manœuvre Cv 323 qui est situé à l'aplomb de l'aiguillage 312a. Les cycles de battement sont corrélés à la perte de contrôle de l'aiguille 312bd. Lorsque le contrôle de l'aiguille es"
+        },
+        {
+          "surface": "312a",
+          "char_start": 24832,
+          "char_end": 24836,
+          "heading": "3.7 Le désarchivage du poste Mistral",
+          "page": 36,
+          "evidence": "es de l'aiguille 312bd, il se produit un battement du carré de manœuvre Cv 323 qui est situé à l'aplomb de l'aiguillage 312a. Les cycles de battement sont corrélés à la perte de contrôle de l'aiguille 312bd. Lorsque le contrôle de l'aiguille es"
+        },
+        {
+          "surface": "aiguillage 312a",
+          "char_start": 29080,
+          "char_end": 29095,
+          "heading": "4.1 La fréquentation de l'aiguillage 312a",
+          "page": 47,
+          "evidence": "es de l'accident. Figure 24 : aiguillages ayant perdu leur contrôle après le déraillement ## 4.1 La fréquentation de l'aiguillage 312a Pour évaluer l'intensité d'utilisation de l'aiguillage 312a, nous avons dénombré les trains ayant circulé avant le déra"
+        },
+        {
+          "surface": "312a",
+          "char_start": 29091,
+          "char_end": 29095,
+          "heading": "4.1 La fréquentation de l'aiguillage 312a",
+          "page": 47,
+          "evidence": "ident. Figure 24 : aiguillages ayant perdu leur contrôle après le déraillement ## 4.1 La fréquentation de l'aiguillage 312a Pour évaluer l'intensité d'utilisation de l'aiguillage 312a, nous avons dénombré les trains ayant circulé avant le déra"
+        },
+        {
+          "surface": "aiguillage 312a",
+          "char_start": 29140,
+          "char_end": 29155,
+          "heading": "4.1 La fréquentation de l'aiguillage 312a",
+          "page": 47,
+          "evidence": "ontrôle après le déraillement ## 4.1 La fréquentation de l'aiguillage 312a Pour évaluer l'intensité d'utilisation de l'aiguillage 312a, nous avons dénombré les trains ayant circulé avant le déraillement en entrée et sortie de gare, par itinéraire et par"
+        },
+        {
+          "surface": "312a",
+          "char_start": 29151,
+          "char_end": 29155,
+          "heading": "4.1 La fréquentation de l'aiguillage 312a",
+          "page": 47,
+          "evidence": "ès le déraillement ## 4.1 La fréquentation de l'aiguillage 312a Pour évaluer l'intensité d'utilisation de l'aiguillage 312a, nous avons dénombré les trains ayant circulé avant le déraillement en entrée et sortie de gare, par itinéraire et par"
+        },
+        {
+          "surface": "aiguillage 312a",
+          "char_start": 30233,
+          "char_end": 30248,
+          "heading": "4.1 La fréquentation de l'aiguillage 312a",
+          "page": 47,
+          "evidence": "ssages en pointe et en talon. Un passage en déviation en pointe (en rouge) correspond à la situation d'utilisation de l'aiguillage 312a par le TGV 6145. Figure 34 : classement des 15 aiguillages les plus utilisés L'aiguillage le plus fréquenté de la gare,"
+        },
+        {
+          "surface": "312a",
+          "char_start": 30244,
+          "char_end": 30248,
+          "heading": "4.1 La fréquentation de l'aiguillage 312a",
+          "page": 47,
+          "evidence": "ointe et en talon. Un passage en déviation en pointe (en rouge) correspond à la situation d'utilisation de l'aiguillage 312a par le TGV 6145. Figure 34 : classement des 15 aiguillages les plus utilisés L'aiguillage le plus fréquenté de la gare,"
+        },
+        {
+          "surface": "aiguillage 312a",
+          "char_start": 30419,
+          "char_end": 30434,
+          "heading": "4.1 La fréquentation de l'aiguillage 312a",
+          "page": 47,
+          "evidence": "uillages les plus utilisés L'aiguillage le plus fréquenté de la gare, avec 13 011 passages en déviation, est le 363 . L'aiguillage 312a arrive en 6 e position pour sa fréquentation globale, et en 2 e position pour les passages en déviation en pointe avec"
+        },
+        {
+          "surface": "312a",
+          "char_start": 30430,
+          "char_end": 30434,
+          "heading": "4.1 La fréquentation de l'aiguillage 312a",
+          "page": 47,
+          "evidence": "s plus utilisés L'aiguillage le plus fréquenté de la gare, avec 13 011 passages en déviation, est le 363 . L'aiguillage 312a arrive en 6 e position pour sa fréquentation globale, et en 2 e position pour les passages en déviation en pointe avec"
+        },
+        {
+          "surface": "312a",
+          "char_start": 32008,
+          "char_end": 32012,
+          "heading": "4.1 La fréquentation de l'aiguillage 312a",
+          "page": 48,
+          "evidence": "n entrée de gare.. Accès aux quais A à I, pour l'arrivée par la voie D circulation., Caractéristique des circulations = 312a Les TGV ont de nombreux essieux par rame (26 sur une unité simple et 52 sur une unité multiple). Ils ont également des"
+        },
+        {
+          "surface": "aiguillage 312a",
+          "char_start": 32578,
+          "char_end": 32593,
+          "heading": "4.1 La fréquentation de l'aiguillage 312a",
+          "page": 48,
+          "evidence": "re précédente et l'agressivité des circulations donnée dans le tableau ci-dessus, il apparaît que l'aiguillage 312a connaît un degré de sollicitation (fréquentation x agressivité) qui est le plus élevé parmi tous les branchements simpl"
+        },
+        {
+          "surface": "312a",
+          "char_start": 32589,
+          "char_end": 32593,
+          "heading": "4.1 La fréquentation de l'aiguillage 312a",
+          "page": 48,
+          "evidence": "te et l'agressivité des circulations donnée dans le tableau ci-dessus, il apparaît que l'aiguillage 312a connaît un degré de sollicitation (fréquentation x agressivité) qui est le plus élevé parmi tous les branchements simpl"
+        },
+        {
+          "surface": "aiguillage 312a",
+          "char_start": 32837,
+          "char_end": 32852,
+          "heading": "4.1 La fréquentation de l'aiguillage 312a",
+          "page": 48,
+          "evidence": "e la gare. Il est suivi de l'aiguillage 305a, qui lui est voisin dans le plan de voie. Nous pouvons donc affirmer que l'aiguillage 312a a une intensité d'utilisation, en déviation en pointe, la plus élevée de tous les branchements simples de la gare. ##"
+        },
+        {
+          "surface": "312a",
+          "char_start": 32848,
+          "char_end": 32852,
+          "heading": "4.1 La fréquentation de l'aiguillage 312a",
+          "page": 48,
+          "evidence": "Il est suivi de l'aiguillage 305a, qui lui est voisin dans le plan de voie. Nous pouvons donc affirmer que l'aiguillage 312a a une intensité d'utilisation, en déviation en pointe, la plus élevée de tous les branchements simples de la gare. ##"
+        },
+        {
+          "surface": "branchement simple 312a",
+          "char_start": 34213,
+          "char_end": 34236,
+          "heading": "4.2 L'évaluation numérique des efforts sur le rail de déviation",
+          "page": 49,
+          "evidence": "t donné en fonction de la distance de parcours (delta x) sur le tracé en « S » qui comprend une première courbe avec le branchement simple 312a (BS sur la figure) et une contre-courbe avec la traversée jonction double 319c/312d (TJ sur la"
+        },
+        {
+          "surface": "312a",
+          "char_start": 34232,
+          "char_end": 34236,
+          "heading": "4.2 L'évaluation numérique des efforts sur le rail de déviation",
+          "page": 49,
+          "evidence": "de la distance de parcours (delta x) sur le tracé en « S » qui comprend une première courbe avec le branchement simple 312a (BS sur la figure) et une contre-courbe avec la traversée jonction double 319c/312d (TJ sur la"
+        },
+        {
+          "surface": "branchement 312a",
+          "char_start": 34558,
+          "char_end": 34574,
+          "heading": "4.2 L'évaluation numérique des efforts sur le rail de déviation",
+          "page": 49,
+          "evidence": "remier pic d'effort transversal sur le rail (graphique de gauche) se produit dès l'aiguille de déviation à l'entrée du branchement 312a, sur la roue droite (RD sur la figure). Cet effort se maintient quasiment avec la même intensité sur la partie interméd"
+        },
+        {
+          "surface": "312a",
+          "char_start": 34570,
+          "char_end": 34574,
+          "heading": "4.2 L'évaluation numérique des efforts sur le rail de déviation",
+          "page": 49,
+          "evidence": "'effort transversal sur le rail (graphique de gauche) se produit dès l'aiguille de déviation à l'entrée du branchement 312a, sur la roue droite (RD sur la figure). Cet effort se maintient quasiment avec la même intensité sur la partie interméd"
+        },
+        {
+          "surface": "branchement 312a",
+          "char_start": 34918,
+          "char_end": 34934,
+          "heading": "4.2 L'évaluation numérique des efforts sur le rail de déviation",
+          "page": 49,
+          "evidence": "rtical est également maximal sur la roue droite par effet de l'effort de guidage vers la droite. Puis le contre-rail du branchement 312a (premier pic en vert) joue un effet de rappel, l'effort transversal se déporte sur la roue gauche (RG sur la figure). P"
+        },
+        {
+          "surface": "312a",
+          "char_start": 34930,
+          "char_end": 34934,
+          "heading": "4.2 L'évaluation numérique des efforts sur le rail de déviation",
+          "page": 49,
+          "evidence": "galement maximal sur la roue droite par effet de l'effort de guidage vers la droite. Puis le contre-rail du branchement 312a (premier pic en vert) joue un effet de rappel, l'effort transversal se déporte sur la roue gauche (RG sur la figure). P"
+        },
+        {
+          "surface": "312a",
+          "char_start": 36267,
+          "char_end": 36271,
+          "heading": "4.2 L'évaluation numérique des efforts sur le rail de déviation",
+          "page": 49,
+          "evidence": ", Effort horizontal Y max en kN = 63. BS, Effort vertical Q max en kN = 105. BS, Combinaison (│Y│ + 0,5 Q) max = 114.3. 312a, = avec défauts. 312a, Effort horizontal Y max en kN = 68.8. 312a, Effort vertical Q max en kN = 115.7. 312a, Combinai"
+        },
+        {
+          "surface": "312a",
+          "char_start": 36290,
+          "char_end": 36294,
+          "heading": "4.2 L'évaluation numérique des efforts sur le rail de déviation",
+          "page": 49,
+          "evidence": "ax en kN = 63. BS, Effort vertical Q max en kN = 105. BS, Combinaison (│Y│ + 0,5 Q) max = 114.3. 312a, = avec défauts. 312a, Effort horizontal Y max en kN = 68.8. 312a, Effort vertical Q max en kN = 115.7. 312a, Combinaison (│Y│ + 0,5 Q) max ="
+        },
+        {
+          "surface": "312a",
+          "char_start": 36334,
+          "char_end": 36338,
+          "heading": "4.2 L'évaluation numérique des efforts sur le rail de déviation",
+          "page": 49,
+          "evidence": "kN = 105. BS, Combinaison (│Y│ + 0,5 Q) max = 114.3. 312a, = avec défauts. 312a, Effort horizontal Y max en kN = 68.8. 312a, Effort vertical Q max en kN = 115.7. 312a, Combinaison (│Y│ + 0,5 Q) max = 118.3. TJ, = sans défaut. TJ, Effort hori"
+        },
+        {
+          "surface": "312a",
+          "char_start": 36377,
+          "char_end": 36381,
+          "heading": "4.2 L'évaluation numérique des efforts sur le rail de déviation",
+          "page": 49,
+          "evidence": "= 114.3. 312a, = avec défauts. 312a, Effort horizontal Y max en kN = 68.8. 312a, Effort vertical Q max en kN = 115.7. 312a, Combinaison (│Y│ + 0,5 Q) max = 118.3. TJ, = sans défaut. TJ, Effort horizontal Y max en kN = 65.2. TJ, Effort verti"
+        },
+        {
+          "surface": "branchement 312a",
+          "char_start": 37026,
+          "char_end": 37042,
+          "heading": "4.2 L'évaluation numérique des efforts sur le rail de déviation",
+          "page": 49,
+          "evidence": "néanmoins que, en ordre de grandeur, les efforts de contact roue/rail sont élevés, notamment dans la partie courante du branchement 312a. La sollicitation la plus forte est obtenue en sortie de traversée jonction double, où elle dépasse même"
+        },
+        {
+          "surface": "312a",
+          "char_start": 37038,
+          "char_end": 37042,
+          "heading": "4.2 L'évaluation numérique des efforts sur le rail de déviation",
+          "page": 49,
+          "evidence": "e, en ordre de grandeur, les efforts de contact roue/rail sont élevés, notamment dans la partie courante du branchement 312a. La sollicitation la plus forte est obtenue en sortie de traversée jonction double, où elle dépasse même"
+        },
+        {
+          "surface": "branchement 312a",
+          "char_start": 37266,
+          "char_end": 37282,
+          "heading": "4.2 L'évaluation numérique des efforts sur le rail de déviation",
+          "page": 49,
+          "evidence": "dépasse même certains seuils indicatifs. La traversée n'est toutefois empruntée en voie déviée à la suite du branchement 312a que pour la seule entrée des trains vers le quai I. La traversée ne comporte pas non plus, par construction, de partie"
+        },
+        {
+          "surface": "312a",
+          "char_start": 37278,
+          "char_end": 37282,
+          "heading": "4.2 L'évaluation numérique des efforts sur le rail de déviation",
+          "page": 49,
+          "evidence": "ême certains seuils indicatifs. La traversée n'est toutefois empruntée en voie déviée à la suite du branchement 312a que pour la seule entrée des trains vers le quai I. La traversée ne comporte pas non plus, par construction, de partie"
+        },
+        {
+          "surface": "aiguillage 312a",
+          "char_start": 37506,
+          "char_end": 37521,
+          "heading": "4.2 L'évaluation numérique des efforts sur le rail de déviation",
+          "page": 50,
+          "evidence": "tion, de partie de voie intermédiaire mais un double cœur. Nous confirmons donc en conclusion de ces deux parties que l'aiguillage 312a, et plus particulièrement la zone de voie intermédiaire du 312a, connaît un niveau de sollicitation très important dans"
+        },
+        {
+          "surface": "312a",
+          "char_start": 37517,
+          "char_end": 37521,
+          "heading": "4.2 L'évaluation numérique des efforts sur le rail de déviation",
+          "page": 50,
+          "evidence": "rtie de voie intermédiaire mais un double cœur. Nous confirmons donc en conclusion de ces deux parties que l'aiguillage 312a, et plus particulièrement la zone de voie intermédiaire du 312a, connaît un niveau de sollicitation très important dans"
+        },
+        {
+          "surface": "312a",
+          "char_start": 37581,
+          "char_end": 37585,
+          "heading": "4.2 L'évaluation numérique des efforts sur le rail de déviation",
+          "page": 50,
+          "evidence": "donc en conclusion de ces deux parties que l'aiguillage 312a, et plus particulièrement la zone de voie intermédiaire du 312a, connaît un niveau de sollicitation très important dans le plan de voie de la gare, tant en termes de fréquentation que"
+        },
+        {
+          "surface": "aiguillage 312a",
+          "char_start": 37884,
+          "char_end": 37899,
+          "heading": "4.3 Généralités sur la maintenance des appareils de voie",
+          "page": 50,
+          "evidence": "ce des appareils de voie Afin de comprendre les effets, dans le temps, des intenses sollicitations qui s'exercent sur l'aiguillage 312a telles que nous venons de les voir, nous avons examiné les données de la maintenance de l'aiguillage. En préalable, nou"
+        },
+        {
+          "surface": "312a",
+          "char_start": 37895,
+          "char_end": 37899,
+          "heading": "4.3 Généralités sur la maintenance des appareils de voie",
+          "page": 50,
+          "evidence": "reils de voie Afin de comprendre les effets, dans le temps, des intenses sollicitations qui s'exercent sur l'aiguillage 312a telles que nous venons de les voir, nous avons examiné les données de la maintenance de l'aiguillage. En préalable, nou"
+        },
+        {
+          "surface": "312a",
+          "char_start": 42195,
+          "char_end": 42199,
+          "heading": "4.5.3 Les nouvelles règles de maintenance pour les branchements à faible rayon",
+          "page": 57,
+          "evidence": "décidé de mettre en place une surveillance et une maintenance renforcées pour les aiguillages de la même famille que le 312a. La mesure porte sur les branchements simples de tangente 0,13, posés sur les voies principales, âgés de plus de cinq a"
+        },
+        {
+          "surface": "aiguillage 312a",
+          "char_start": 43803,
+          "char_end": 43818,
+          "heading": "4.5.3 Les nouvelles règles de maintenance pour les branchements à faible rayon",
+          "page": 57,
+          "evidence": "ntermédiaire. Ces vérifications nous semblent de nature à assurer un suivi spécifique des pathologies identifiées sur l'aiguillage 312a. ## 5 Analyse du déroulement de l'accident et des secours Vendredi 24 août 2018, le TGV 6145, parti de Paris - Gare de"
+        },
+        {
+          "surface": "312a",
+          "char_start": 43814,
+          "char_end": 43818,
+          "heading": "4.5.3 Les nouvelles règles de maintenance pour les branchements à faible rayon",
+          "page": 57,
+          "evidence": "e. Ces vérifications nous semblent de nature à assurer un suivi spécifique des pathologies identifiées sur l'aiguillage 312a. ## 5 Analyse du déroulement de l'accident et des secours Vendredi 24 août 2018, le TGV 6145, parti de Paris - Gare de"
+        },
+        {
+          "surface": "branchement simple 312a",
+          "char_start": 44195,
+          "char_end": 44218,
+          "heading": "5 Analyse du déroulement de l'accident et des secours",
+          "page": 59,
+          "evidence": "le TGV franchit le portique P3 d'entrée de gare puis il s'engage dans les lacets d'accès à la voie I en passant sur le branchement simple 312a en déviation. Il a une vitesse de 29 km/h. Le conducteur roule sur l'erre. À 17 h 58 min 18 s , 155 m après le portique"
+        },
+        {
+          "surface": "312a",
+          "char_start": 44214,
+          "char_end": 44218,
+          "heading": "5 Analyse du déroulement de l'accident et des secours",
+          "page": 59,
+          "evidence": "portique P3 d'entrée de gare puis il s'engage dans les lacets d'accès à la voie I en passant sur le branchement simple 312a en déviation. Il a une vitesse de 29 km/h. Le conducteur roule sur l'erre. À 17 h 58 min 18 s , 155 m après le portique"
+        },
+        {
+          "surface": "branchement simple 312a",
+          "char_start": 44604,
+          "char_end": 44627,
+          "heading": "5 Analyse du déroulement de l'accident et des secours",
+          "page": 59,
+          "evidence": "h 58 min 54 s , alors que l'avant du TGV est 430 m après le portique P3, le bogie 7 de la rame de queue déraille sur le branchement simple 312a. Une rupture du rail situé sur la file de rail extérieure de la voie déviée de ce branchement vient de se produire sous"
+        },
+        {
+          "surface": "312a",
+          "char_start": 44623,
+          "char_end": 44627,
+          "heading": "5 Analyse du déroulement de l'accident et des secours",
+          "page": 59,
+          "evidence": "rs que l'avant du TGV est 430 m après le portique P3, le bogie 7 de la rame de queue déraille sur le branchement simple 312a. Une rupture du rail situé sur la file de rail extérieure de la voie déviée de ce branchement vient de se produire sous"
+        },
+        {
+          "surface": "aiguillage 312a",
+          "char_start": 48704,
+          "char_end": 48719,
+          "heading": "6.2 Les causes de l'accident",
+          "page": 62,
+          "evidence": "u déraillement est la rupture, lors du passage du TGV 6145, du rail situé sur la file extérieure de la voie déviée de l'aiguillage 312a. La rupture du rail a résulté de la combinaison de trois facteurs : - Ce rail a été soumis à un niveau de sollicitation"
+        },
+        {
+          "surface": "312a",
+          "char_start": 48715,
+          "char_end": 48719,
+          "heading": "6.2 Les causes de l'accident",
+          "page": 62,
+          "evidence": "ent est la rupture, lors du passage du TGV 6145, du rail situé sur la file extérieure de la voie déviée de l'aiguillage 312a. La rupture du rail a résulté de la combinaison de trois facteurs : - Ce rail a été soumis à un niveau de sollicitation"
+        },
+        {
+          "surface": "aiguillage 312a",
+          "char_start": 50365,
+          "char_end": 50380,
+          "heading": "7.1 Conclusions",
+          "page": 65,
+          "evidence": "u déraillement est la rupture, lors du passage du TGV 6145, du rail situé sur la file extérieure de la voie déviée de l'aiguillage 312a. La rupture du rail a résulté de la combinaison de trois facteurs : - Ce rail est soumis à un niveau de sollicitation t"
+        },
+        {
+          "surface": "312a",
+          "char_start": 50376,
+          "char_end": 50380,
+          "heading": "7.1 Conclusions",
+          "page": 65,
+          "evidence": "ent est la rupture, lors du passage du TGV 6145, du rail situé sur la file extérieure de la voie déviée de l'aiguillage 312a. La rupture du rail a résulté de la combinaison de trois facteurs : - Ce rail est soumis à un niveau de sollicitation t"
+        }
+      ]
+    },
+    {
+      "name": "portique n° 3",
+      "surfaces": [
+        "portique n° 3",
+        "portique P3",
+        "P3"
+      ],
+      "category": "signal",
+      "relation": "site",
+      "relation_detail": "signal passed before derailment",
+      "confidence": 0.95,
+      "mentions": [
+        {
+          "surface": "portique n° 3",
+          "char_start": 12576,
+          "char_end": 12589,
+          "heading": "3.1.1 Le témoignage du conducteur du train",
+          "page": 23,
+          "evidence": "tunnel, puis il y a une succession de limitations de vitesse, 140 km/h, 90 km/h, 60 km/h et enfin 30 km/h au niveau du portique n° 3 qui est le dernier signal avant le heurtoir. Le conducteur a abordé ce portique à une vitesse inférieure à 30 km/h. L'i"
+        },
+        {
+          "surface": "portique P3",
+          "char_start": 20500,
+          "char_end": 20511,
+          "heading": "3.7 Le désarchivage du poste Mistral",
+          "page": 34,
+          "evidence": "V 6145 en gare, quatre autres trains effectuent un mouvement dans la zone d'avant-gare délimitée par le portique P3 : - le TER 879630, en direction d'Avignon, quitte la voie N vers la voie F circulation à 17:58:24, 30 secondes avant le"
+        },
+        {
+          "surface": "P3",
+          "char_start": 20509,
+          "char_end": 20511,
+          "heading": "3.7 Le désarchivage du poste Mistral",
+          "page": 34,
+          "evidence": "en gare, quatre autres trains effectuent un mouvement dans la zone d'avant-gare délimitée par le portique P3 : - le TER 879630, en direction d'Avignon, quitte la voie N vers la voie F circulation à 17:58:24, 30 secondes avant le"
+        },
+        {
+          "surface": "portique P3",
+          "char_start": 44095,
+          "char_end": 44106,
+          "heading": "5 Analyse du déroulement de l'accident et des secours",
+          "page": 59,
+          "evidence": "arseille-Saint-Charles son terminus, peu avant 18 h, l'horaire d'arrivée prévu. À 17 h 57 min 58 s , le TGV franchit le portique P3 d'entrée de gare puis il s'engage dans les lacets d'accès à la voie I en passant sur le branchement simple 312a en dévi"
+        },
+        {
+          "surface": "P3",
+          "char_start": 44104,
+          "char_end": 44106,
+          "heading": "5 Analyse du déroulement de l'accident et des secours",
+          "page": 59,
+          "evidence": "Saint-Charles son terminus, peu avant 18 h, l'horaire d'arrivée prévu. À 17 h 57 min 58 s , le TGV franchit le portique P3 d'entrée de gare puis il s'engage dans les lacets d'accès à la voie I en passant sur le branchement simple 312a en dévi"
+        },
+        {
+          "surface": "portique P3",
+          "char_start": 44330,
+          "char_end": 44341,
+          "heading": "5 Analyse du déroulement de l'accident et des secours",
+          "page": 59,
+          "evidence": "ple 312a en déviation. Il a une vitesse de 29 km/h. Le conducteur roule sur l'erre. À 17 h 58 min 18 s , 155 m après le portique P3, le conducteur se remet en position de traction sur 305 m pour atteindre le heurtoir, avant de couper, à 28 km/h, à nou"
+        },
+        {
+          "surface": "P3",
+          "char_start": 44339,
+          "char_end": 44341,
+          "heading": "5 Analyse du déroulement de l'accident et des secours",
+          "page": 59,
+          "evidence": "en déviation. Il a une vitesse de 29 km/h. Le conducteur roule sur l'erre. À 17 h 58 min 18 s , 155 m après le portique P3, le conducteur se remet en position de traction sur 305 m pour atteindre le heurtoir, avant de couper, à 28 km/h, à nou"
+        },
+        {
+          "surface": "portique P3",
+          "char_start": 44544,
+          "char_end": 44555,
+          "heading": "5 Analyse du déroulement de l'accident et des secours",
+          "page": 59,
+          "evidence": "ir, avant de couper, à 28 km/h, à nouveau la traction. À 17 h 58 min 54 s , alors que l'avant du TGV est 430 m après le portique P3, le bogie 7 de la rame de queue déraille sur le branchement simple 312a. Une rupture du rail situé sur la file de rail"
+        },
+        {
+          "surface": "P3",
+          "char_start": 44553,
+          "char_end": 44555,
+          "heading": "5 Analyse du déroulement de l'accident et des secours",
+          "page": 59,
+          "evidence": "de couper, à 28 km/h, à nouveau la traction. À 17 h 58 min 54 s , alors que l'avant du TGV est 430 m après le portique P3, le bogie 7 de la rame de queue déraille sur le branchement simple 312a. Une rupture du rail situé sur la file de rail"
+        }
+      ]
+    },
+    {
+      "name": "voie I",
+      "surfaces": [
+        "voie I",
+        "quai I",
+        "voie du quai I"
+      ],
+      "category": "track",
+      "relation": "site",
+      "relation_detail": "arrival track of TGV 6145",
+      "confidence": 0.95,
+      "mentions": [
+        {
+          "surface": "voie I",
+          "char_start": 12938,
+          "char_end": 12944,
+          "heading": "3.1.1 Le témoignage du conducteur du train",
+          "page": 23,
+          "evidence": "s tractionner. Il analysait la vitesse, main positionnée sur le frein, prêt à s'arrêter. Il a constaté qu'il arrivait « voie I ». Le quai était à sa gauche. Il a appuyé sur le bouton de verrouillage des portes droites pour que celles-ci restent v"
+        },
+        {
+          "surface": "voie I",
+          "char_start": 15998,
+          "char_end": 16004,
+          "heading": "3.1.2 Le témoignage du chef-circulation du poste d'aiguillage",
+          "page": 24,
+          "evidence": "rivé à l'heure, par la voie « D circulation ». Son itinéraire s'est tracé automatiquement par la programmation, vers la voie I en gare. Une minute avant 18 h, alors que le train arrivait en gare, une sonnerie de discordance 3 d'aiguille a retenti"
+        },
+        {
+          "surface": "voie I",
+          "char_start": 19422,
+          "char_end": 19428,
+          "heading": "3.5 Les constats sur l'infrastructure",
+          "page": 31,
+          "evidence": "e, moteur, contrôleurs « Paulvé » et tringlerie), une artère de câbles et une chambre de raccordement écrasées entre la voie I et J, ainsi que divers matériels de signalisation et de circuit de retour de courant traction en voie détruits. La caté"
+        },
+        {
+          "surface": "voie du quai I",
+          "char_start": 21342,
+          "char_end": 21356,
+          "heading": "3.7 Le désarchivage du poste Mistral",
+          "page": 34,
+          "evidence": "Aucun de ces trains n'est entré en collision avec le TGV 6145 puisqu'ils ne roulaient pas sur les voies adjacentes à la voie du quai I. Figure 21 : circulation des trains en gare au moment de l'accident L'examen séquence par séquence du fichier a montré"
+        },
+        {
+          "surface": "quai I",
+          "char_start": 21350,
+          "char_end": 21356,
+          "heading": "3.7 Le désarchivage du poste Mistral",
+          "page": 34,
+          "evidence": "ces trains n'est entré en collision avec le TGV 6145 puisqu'ils ne roulaient pas sur les voies adjacentes à la voie du quai I. Figure 21 : circulation des trains en gare au moment de l'accident L'examen séquence par séquence du fichier a montré"
+        },
+        {
+          "surface": "voie I",
+          "char_start": 22548,
+          "char_end": 22554,
+          "heading": "3.7 Le désarchivage du poste Mistral",
+          "page": 35,
+          "evidence": "dernier signal observé par les conducteurs de ligne avant la gare. L'itinéraire du TGV de la voie D circulation vers la voie I à quai est tracé.. 17:58:02, Évènement = Occupation de la zone z300 à l'aval du C 301. Fermeture du signal C 301.. 17"
+        },
+        {
+          "surface": "voie I",
+          "char_start": 23518,
+          "char_end": 23524,
+          "heading": "3.7 Le désarchivage du poste Mistral",
+          "page": 35,
+          "evidence": "es aiguillages 351ac et 333bd.. 17:58:43, Évènement = Occupation de la zone z335 indiquant l'arrivée du TGV 6145 sur la voie I.. 17:58:57, Évènement = Fermeture (sans battement) du signal Cv 323.. 17:58:57 à 18:00:00, Évènement = Perte de contrôl"
+        },
+        {
+          "surface": "voie I",
+          "char_start": 28794,
+          "char_end": 28800,
+          "heading": "3.7 Le désarchivage du poste Mistral",
+          "page": 37,
+          "evidence": "s. Les aiguilles décontrôlent en raison de l'endommagement d'une artère de câbles de signalisation entre la voie I et J par les roues déraillées du train, qui a conduit au sectionnement des câbles de contrôle-commande de ces aiguillag"
+        },
+        {
+          "surface": "quai I",
+          "char_start": 37327,
+          "char_end": 37333,
+          "heading": "4.2 L'évaluation numérique des efforts sur le rail de déviation",
+          "page": 49,
+          "evidence": "sée n'est toutefois empruntée en voie déviée à la suite du branchement 312a que pour la seule entrée des trains vers le quai I. La traversée ne comporte pas non plus, par construction, de partie de voie intermédiaire mais un double cœur. Nous con"
+        },
+        {
+          "surface": "voie I",
+          "char_start": 44170,
+          "char_end": 44176,
+          "heading": "5 Analyse du déroulement de l'accident et des secours",
+          "page": 59,
+          "evidence": "évu. À 17 h 57 min 58 s , le TGV franchit le portique P3 d'entrée de gare puis il s'engage dans les lacets d'accès à la voie I en passant sur le branchement simple 312a en déviation. Il a une vitesse de 29 km/h. Le conducteur roule sur l'erre. À"
+        }
+      ]
+    },
+    {
+      "name": "voie D circulation",
+      "surfaces": [
+        "voie « D circulation »",
+        "voie D circulation",
+        "D circulation"
+      ],
+      "category": "track",
+      "relation": "site",
+      "relation_detail": "entry track of TGV 6145",
+      "confidence": 0.95,
+      "mentions": [
+        {
+          "surface": "voie « D circulation »",
+          "char_start": 15901,
+          "char_end": 15923,
+          "heading": "3.1.2 Le témoignage du chef-circulation du poste d'aiguillage",
+          "page": 24,
+          "evidence": "lien avec les équipes commerciales de la gare, un chef de secteur et lui-même. Le TGV 6145 est arrivé à l'heure, par la voie « D circulation ». Son itinéraire s'est tracé automatiquement par la programmation, vers la voie I en gare. Une minute avant 18 h, alors"
+        },
+        {
+          "surface": "D circulation",
+          "char_start": 15908,
+          "char_end": 15921,
+          "heading": "3.1.2 Le témoignage du chef-circulation du poste d'aiguillage",
+          "page": 24,
+          "evidence": "ec les équipes commerciales de la gare, un chef de secteur et lui-même. Le TGV 6145 est arrivé à l'heure, par la voie « D circulation ». Son itinéraire s'est tracé automatiquement par la programmation, vers la voie I en gare. Une minute avant 18 h, alor"
+        },
+        {
+          "surface": "voie D circulation",
+          "char_start": 22521,
+          "char_end": 22539,
+          "heading": "3.7 Le désarchivage du poste Mistral",
+          "page": 35,
+          "evidence": "signal C 301. Il s'agit du dernier signal observé par les conducteurs de ligne avant la gare. L'itinéraire du TGV de la voie D circulation vers la voie I à quai est tracé.. 17:58:02, Évènement = Occupation de la zone z300 à l'aval du C 301. Fermeture du sign"
+        },
+        {
+          "surface": "D circulation",
+          "char_start": 22526,
+          "char_end": 22539,
+          "heading": "3.7 Le désarchivage du poste Mistral",
+          "page": 35,
+          "evidence": "l C 301. Il s'agit du dernier signal observé par les conducteurs de ligne avant la gare. L'itinéraire du TGV de la voie D circulation vers la voie I à quai est tracé.. 17:58:02, Évènement = Occupation de la zone z300 à l'aval du C 301. Fermeture du sign"
+        },
+        {
+          "surface": "voie D circulation",
+          "char_start": 27111,
+          "char_end": 27129,
+          "heading": "3.7 Le désarchivage du poste Mistral",
+          "page": 37,
+          "evidence": "extrêmement fréquents lors des passages des trains. Ils concernaient environ un train sur trois entrant en gare par la voie D circulation. Les décontrôles, lorsqu'ils se produisent, ne délivrent pas automatiquement une alarme de discordance aux agents d'exp"
+        },
+        {
+          "surface": "D circulation",
+          "char_start": 27116,
+          "char_end": 27129,
+          "heading": "3.7 Le désarchivage du poste Mistral",
+          "page": 37,
+          "evidence": "êmement fréquents lors des passages des trains. Ils concernaient environ un train sur trois entrant en gare par la voie D circulation. Les décontrôles, lorsqu'ils se produisent, ne délivrent pas automatiquement une alarme de discordance aux agents d'exp"
+        },
+        {
+          "surface": "D circulation",
+          "char_start": 30981,
+          "char_end": 30994,
+          "heading": "4.1 La fréquentation de l'aiguillage 312a",
+          "page": 48,
+          "evidence": "cès aux quais K à N,, Caractéristique des circulations = 363. Accès aux quais A et I, pour l'arrivée par les voies C et D circulation., Fonction = TGV et TER ; tonnage et nombre d'essieux fort. Équilibre entre prise en pointe et en talon.. Accès aux qua"
+        },
+        {
+          "surface": "D circulation",
+          "char_start": 31159,
+          "char_end": 31172,
+          "heading": "4.1 La fréquentation de l'aiguillage 312a",
+          "page": 48,
+          "evidence": "d'essieux fort. Équilibre entre prise en pointe et en talon.. Accès aux quais A et I, pour l'arrivée par les voies C et D circulation., Caractéristique des circulations = 305a. Accès aux quais courts 3, 5 et A., Fonction = TER ; tonnage et nombre d'essi"
+        },
+        {
+          "surface": "voie D circulation",
+          "char_start": 31793,
+          "char_end": 31811,
+          "heading": "4.1 La fréquentation de l'aiguillage 312a",
+          "page": 48,
+          "evidence": "363 pour l'accès aux voies L à N, Caractéristique des circulations = 365. Accès aux quais A à I, pour l'arrivée par la voie D circulation., Fonction = TGV et TER ; tonnage et nombre d'essieux fort. Pris en pointe en entrée de gare.. Accès aux quais A à I, p"
+        },
+        {
+          "surface": "D circulation",
+          "char_start": 31798,
+          "char_end": 31811,
+          "heading": "4.1 La fréquentation de l'aiguillage 312a",
+          "page": 48,
+          "evidence": "pour l'accès aux voies L à N, Caractéristique des circulations = 365. Accès aux quais A à I, pour l'arrivée par la voie D circulation., Fonction = TGV et TER ; tonnage et nombre d'essieux fort. Pris en pointe en entrée de gare.. Accès aux quais A à I, p"
+        },
+        {
+          "surface": "voie D circulation",
+          "char_start": 31952,
+          "char_end": 31970,
+          "heading": "4.1 La fréquentation de l'aiguillage 312a",
+          "page": 48,
+          "evidence": "TER ; tonnage et nombre d'essieux fort. Pris en pointe en entrée de gare.. Accès aux quais A à I, pour l'arrivée par la voie D circulation., Caractéristique des circulations = 312a Les TGV ont de nombreux essieux par rame (26 sur une unité simple et 52 sur u"
+        },
+        {
+          "surface": "D circulation",
+          "char_start": 31957,
+          "char_end": 31970,
+          "heading": "4.1 La fréquentation de l'aiguillage 312a",
+          "page": 48,
+          "evidence": "tonnage et nombre d'essieux fort. Pris en pointe en entrée de gare.. Accès aux quais A à I, pour l'arrivée par la voie D circulation., Caractéristique des circulations = 312a Les TGV ont de nombreux essieux par rame (26 sur une unité simple et 52 sur u"
+        }
+      ]
+    },
+    {
+      "name": "signal C 301",
+      "surfaces": [
+        "signal C 301",
+        "C 301"
+      ],
+      "category": "signal",
+      "relation": "site",
+      "relation_detail": "signal on entry route",
+      "confidence": 0.9,
+      "mentions": [
+        {
+          "surface": "signal C 301",
+          "char_start": 22401,
+          "char_end": 22413,
+          "heading": "3.7 Le désarchivage du poste Mistral",
+          "page": 35,
+          "evidence": "». Il n'est observé que par les conducteurs effectuant une manœuvre en gare (coupe-accroche par exemple). Ouverture du signal C 301. Il s'agit du dernier signal observé par les conducteurs de ligne avant la gare. L'itinéraire du TGV de la voie D circu"
+        },
+        {
+          "surface": "C 301",
+          "char_start": 22408,
+          "char_end": 22413,
+          "heading": "3.7 Le désarchivage du poste Mistral",
+          "page": 35,
+          "evidence": "n'est observé que par les conducteurs effectuant une manœuvre en gare (coupe-accroche par exemple). Ouverture du signal C 301. Il s'agit du dernier signal observé par les conducteurs de ligne avant la gare. L'itinéraire du TGV de la voie D circu"
+        },
+        {
+          "surface": "C 301",
+          "char_start": 22635,
+          "char_end": 22640,
+          "heading": "3.7 Le désarchivage du poste Mistral",
+          "page": 35,
+          "evidence": "de la voie D circulation vers la voie I à quai est tracé.. 17:58:02, Évènement = Occupation de la zone z300 à l'aval du C 301. Fermeture du signal C 301.. 17:58:14, Évènement = Occupation de la zone z390 à l'amont du Cv 323, indiquant l'approc"
+        },
+        {
+          "surface": "signal C 301",
+          "char_start": 22655,
+          "char_end": 22667,
+          "heading": "3.7 Le désarchivage du poste Mistral",
+          "page": 35,
+          "evidence": "tion vers la voie I à quai est tracé.. 17:58:02, Évènement = Occupation de la zone z300 à l'aval du C 301. Fermeture du signal C 301.. 17:58:14, Évènement = Occupation de la zone z390 à l'amont du Cv 323, indiquant l'approche du TGV 6145 de l'aiguill"
+        },
+        {
+          "surface": "C 301",
+          "char_start": 22662,
+          "char_end": 22667,
+          "heading": "3.7 Le désarchivage du poste Mistral",
+          "page": 35,
+          "evidence": "rs la voie I à quai est tracé.. 17:58:02, Évènement = Occupation de la zone z300 à l'aval du C 301. Fermeture du signal C 301.. 17:58:14, Évènement = Occupation de la zone z390 à l'amont du Cv 323, indiquant l'approche du TGV 6145 de l'aiguill"
+        }
+      ]
+    },
+    {
+      "name": "signal Cv 323",
+      "surfaces": [
+        "signal Cv 323",
+        "Cv 323",
+        "Cv323",
+        "carré de manœuvre Cv 323"
+      ],
+      "category": "signal",
+      "relation": "site",
+      "relation_detail": "shunting signal at switch 312a",
+      "confidence": 0.9,
+      "mentions": [
+        {
+          "surface": "signal Cv 323",
+          "char_start": 22149,
+          "char_end": 22162,
+          "heading": "3.7 Le désarchivage du poste Mistral",
+          "page": 35,
+          "evidence": "(la numérotation des aiguillages et autres éléments de signalisation est reprise sur la figure ci-après). Ouverture du signal Cv 323 situé à l'aplomb de l'aiguillage 312a. Il s'agit d'un signal de manœuvre, positionné au raz du sol, dit « carré violet"
+        },
+        {
+          "surface": "Cv 323",
+          "char_start": 22156,
+          "char_end": 22162,
+          "heading": "3.7 Le désarchivage du poste Mistral",
+          "page": 35,
+          "evidence": "mérotation des aiguillages et autres éléments de signalisation est reprise sur la figure ci-après). Ouverture du signal Cv 323 situé à l'aplomb de l'aiguillage 312a. Il s'agit d'un signal de manœuvre, positionné au raz du sol, dit « carré violet"
+        },
+        {
+          "surface": "Cv 323",
+          "char_start": 22734,
+          "char_end": 22740,
+          "heading": "3.7 Le désarchivage du poste Mistral",
+          "page": 35,
+          "evidence": "one z300 à l'aval du C 301. Fermeture du signal C 301.. 17:58:14, Évènement = Occupation de la zone z390 à l'amont du Cv 323, indiquant l'approche du TGV 6145 de l'aiguillage 312a.. 17:58:21, Évènement = Occupation de la zone z304 indiquant le"
+        },
+        {
+          "surface": "Cv 323",
+          "char_start": 23169,
+          "char_end": 23175,
+          "heading": "3.7 Le désarchivage du poste Mistral",
+          "page": 35,
+          "evidence": "8:55, Évènement = Perte de contrôle par intermittence de l'aiguillage 312bd (14 pertes de contrôle) et battement du feu Cv 323 (13 battements).. 17:58:30, Évènement = Occupation de la zone z319 indiquant le passage du TGV 6145 sur les aiguillages"
+        },
+        {
+          "surface": "signal Cv 323",
+          "char_start": 23579,
+          "char_end": 23592,
+          "heading": "3.7 Le désarchivage du poste Mistral",
+          "page": 35,
+          "evidence": "ion de la zone z335 indiquant l'arrivée du TGV 6145 sur la voie I.. 17:58:57, Évènement = Fermeture (sans battement) du signal Cv 323.. 17:58:57 à 18:00:00, Évènement = Perte de contrôle avec quelques intermittences de 13 aiguillages 319ac, 312bd, 329,"
+        },
+        {
+          "surface": "Cv 323",
+          "char_start": 23586,
+          "char_end": 23592,
+          "heading": "3.7 Le désarchivage du poste Mistral",
+          "page": 35,
+          "evidence": "la zone z335 indiquant l'arrivée du TGV 6145 sur la voie I.. 17:58:57, Évènement = Fermeture (sans battement) du signal Cv 323.. 17:58:57 à 18:00:00, Évènement = Perte de contrôle avec quelques intermittences de 13 aiguillages 319ac, 312bd, 329,"
+        },
+        {
+          "surface": "carré de manœuvre Cv 323",
+          "char_start": 24766,
+          "char_end": 24790,
+          "heading": "3.7 Le désarchivage du poste Mistral",
+          "page": 36,
+          "evidence": "de contrôle d'aiguilles sont apparues. Simultanément aux décontrôles de l'aiguille 312bd, il se produit un battement du carré de manœuvre Cv 323 qui est situé à l'aplomb de l'aiguillage 312a. Les cycles de battement sont corrélés à la perte de contrôle de l'aiguil"
+        },
+        {
+          "surface": "Cv 323",
+          "char_start": 24784,
+          "char_end": 24790,
+          "heading": "3.7 Le désarchivage du poste Mistral",
+          "page": 36,
+          "evidence": "illes sont apparues. Simultanément aux décontrôles de l'aiguille 312bd, il se produit un battement du carré de manœuvre Cv 323 qui est situé à l'aplomb de l'aiguillage 312a. Les cycles de battement sont corrélés à la perte de contrôle de l'aiguil"
+        },
+        {
+          "surface": "Cv323",
+          "char_start": 25450,
+          "char_end": 25455,
+          "heading": "3.7 Le désarchivage du poste Mistral",
+          "page": 36,
+          "evidence": "upérieure avec le visuel du train) avec les plages de perte de contrôle de l'aiguille 312bd, celles de battement du feu Cv323, celles de battement de la zone z313 et celles de perte de contrôle des autres aiguilles en fonction des mêmes instants"
+        },
+        {
+          "surface": "signal Cv 323",
+          "char_start": 25932,
+          "char_end": 25947,
+          "heading": "3.7 Le désarchivage du poste Mistral",
+          "page": 36,
+          "evidence": "u passage de l'avant du train. Il s'agit de la perte de contrôle de l'aiguille 312bd et du battement du signal Cv 323. Les anomalies se produisent en correspondance exacte avec le passage des 13 bogies de l'avant du train sur l'aig"
+        },
+        {
+          "surface": "Cv 323",
+          "char_start": 25941,
+          "char_end": 25947,
+          "heading": "3.7 Le désarchivage du poste Mistral",
+          "page": 36,
+          "evidence": "de l'avant du train. Il s'agit de la perte de contrôle de l'aiguille 312bd et du battement du signal Cv 323. Les anomalies se produisent en correspondance exacte avec le passage des 13 bogies de l'avant du train sur l'aig"
+        }
+      ]
+    },
+    {
+      "name": "BS 302a",
+      "surfaces": [
+        "BS 302a"
+      ],
+      "category": "switch",
+      "relation": "site",
+      "relation_detail": "switch on entry route",
+      "confidence": 0.85,
+      "mentions": [
+        {
+          "surface": "BS 302a",
+          "char_start": 6922,
+          "char_end": 6929,
+          "heading": "2.4 Généralités sur les aiguillages",
+          "page": 21,
+          "evidence": "u-dessus du BS 312a en voie déviée à gauche). De façon précise, l'itinéraire d'entrée en gare du TGV 6145 empruntait le BS 302a en voie directe, puis le BS 312a et la TJD 319c/312d en voie déviée, puis le BS 329, le BS 330a et enfin la TJD 351a/33"
+        }
+      ]
+    },
+    {
+      "name": "TJD 319c/312d",
+      "surfaces": [
+        "TJD 319c/312d",
+        "traversée jonction double 319c/312d",
+        "319c/312d"
+      ],
+      "category": "switch",
+      "relation": "site",
+      "relation_detail": "switch on entry route",
+      "confidence": 0.85,
+      "mentions": [
+        {
+          "surface": "TJD 319c/312d",
+          "char_start": 6969,
+          "char_end": 6982,
+          "heading": "2.4 Généralités sur les aiguillages",
+          "page": 21,
+          "evidence": "e façon précise, l'itinéraire d'entrée en gare du TGV 6145 empruntait le BS 302a en voie directe, puis le BS 312a et la TJD 319c/312d en voie déviée, puis le BS 329, le BS 330a et enfin la TJD 351a/333d en voie directe. Dans la suite du rapport nous all"
+        },
+        {
+          "surface": "319c/312d",
+          "char_start": 6973,
+          "char_end": 6982,
+          "heading": "2.4 Généralités sur les aiguillages",
+          "page": 21,
+          "evidence": "çon précise, l'itinéraire d'entrée en gare du TGV 6145 empruntait le BS 302a en voie directe, puis le BS 312a et la TJD 319c/312d en voie déviée, puis le BS 329, le BS 330a et enfin la TJD 351a/333d en voie directe. Dans la suite du rapport nous all"
+        },
+        {
+          "surface": "traversée jonction double 319c/312d",
+          "char_start": 34297,
+          "char_end": 34338,
+          "heading": "4.2 L'évaluation numérique des efforts sur le rail de déviation",
+          "page": 49,
+          "evidence": "omprend une première courbe avec le branchement simple 312a (BS sur la figure) et une contre-courbe avec la traversée jonction double 319c/312d (TJ sur la figure). Pour rappel, l'itinéraire emprunté par le TGV est donné en figure 9. Un premier pic d'effort"
+        },
+        {
+          "surface": "319c/312d",
+          "char_start": 34329,
+          "char_end": 34338,
+          "heading": "4.2 L'évaluation numérique des efforts sur le rail de déviation",
+          "page": 49,
+          "evidence": "le branchement simple 312a (BS sur la figure) et une contre-courbe avec la traversée jonction double 319c/312d (TJ sur la figure). Pour rappel, l'itinéraire emprunté par le TGV est donné en figure 9. Un premier pic d'effort"
+        },
+        {
+          "surface": "traversée jonction double 319c/312d",
+          "char_start": 35061,
+          "char_end": 35096,
+          "heading": "4.2 L'évaluation numérique des efforts sur le rail de déviation",
+          "page": 49,
+          "evidence": "er pic en vert) joue un effet de rappel, l'effort transversal se déporte sur la roue gauche (RG sur la figure). Pour la traversée jonction double 319c/312d, l'effort horizontal maximum est obtenu en fin de celle-ci sur la roue gauche, avec, comme pour le branchement mais en"
+        },
+        {
+          "surface": "319c/312d",
+          "char_start": 35087,
+          "char_end": 35096,
+          "heading": "4.2 L'évaluation numérique des efforts sur le rail de déviation",
+          "page": 49,
+          "evidence": "fet de rappel, l'effort transversal se déporte sur la roue gauche (RG sur la figure). Pour la traversée jonction double 319c/312d, l'effort horizontal maximum est obtenu en fin de celle-ci sur la roue gauche, avec, comme pour le branchement mais en"
+        },
+        {
+          "surface": "319c/312d",
+          "char_start": 36569,
+          "char_end": 36578,
+          "heading": "4.2 L'évaluation numérique des efforts sur le rail de déviation",
+          "page": 49,
+          "evidence": "fort horizontal Y max en kN = 65.2. TJ, Effort vertical Q max en kN = 109.4. TJ, Combinaison (│Y│ + 0,5 Q) max = 119.8. 319c/312d, = avec défauts. 319c/312d, Effort horizontal Y max en kN = 99.1. 319c/312d, Effort vertical Q max en kN = 123.1. 319c"
+        },
+        {
+          "surface": "319c/312d",
+          "char_start": 36597,
+          "char_end": 36606,
+          "heading": "4.2 L'évaluation numérique des efforts sur le rail de déviation",
+          "page": 49,
+          "evidence": "= 65.2. TJ, Effort vertical Q max en kN = 109.4. TJ, Combinaison (│Y│ + 0,5 Q) max = 119.8. 319c/312d, = avec défauts. 319c/312d, Effort horizontal Y max en kN = 99.1. 319c/312d, Effort vertical Q max en kN = 123.1. 319c/312d, Combinaison (│Y│ + 0,"
+        },
+        {
+          "surface": "319c/312d",
+          "char_start": 36646,
+          "char_end": 36655,
+          "heading": "4.2 L'évaluation numérique des efforts sur le rail de déviation",
+          "page": 49,
+          "evidence": "TJ, Combinaison (│Y│ + 0,5 Q) max = 119.8. 319c/312d, = avec défauts. 319c/312d, Effort horizontal Y max en kN = 99.1. 319c/312d, Effort vertical Q max en kN = 123.1. 319c/312d, Combinaison (│Y│ + 0,5 Q) max = 160.5 Ces résultats sont ceux d'une si"
+        },
+        {
+          "surface": "319c/312d",
+          "char_start": 36694,
+          "char_end": 36703,
+          "heading": "4.2 L'évaluation numérique des efforts sur le rail de déviation",
+          "page": 49,
+          "evidence": "312d, = avec défauts. 319c/312d, Effort horizontal Y max en kN = 99.1. 319c/312d, Effort vertical Q max en kN = 123.1. 319c/312d, Combinaison (│Y│ + 0,5 Q) max = 160.5 Ces résultats sont ceux d'une simulation et ils doivent être analysés avec tout"
+        }
+      ]
+    },
+    {
+      "name": "aiguillage 312bd",
+      "surfaces": [
+        "aiguillage 312bd",
+        "312bd",
+        "aiguille 312bd",
+        "aiguilles 312bd",
+        "312bd"
+      ],
+      "category": "switch",
+      "relation": "site",
+      "relation_detail": "switch traversed and damaged",
+      "confidence": 0.9,
+      "mentions": [
+        {
+          "surface": "312bd",
+          "char_start": 16405,
+          "char_end": 16410,
+          "heading": "3.1.2 Le témoignage du chef-circulation du poste d'aiguillage",
+          "page": 24,
+          "evidence": "ché du tableau et a relevé dix discordances sur les aiguilles n° 327bd, 323ac, 319ac, 330a, 330bd, 333bd, 351ac, 349ac, 312bd et 329. Il s'est alors produit une alerte radio en provenance du TGV 6145, puis un appel par la radio sol-train du"
+        },
+        {
+          "surface": "312bd",
+          "char_start": 21962,
+          "char_end": 21967,
+          "heading": "3.7 Le désarchivage du poste Mistral",
+          "page": 35,
+          "evidence": ": schéma simplifié de signalisation sur l'itinéraire du train 17:56:09, Évènement = Mouvement des aiguillages 312a et 312bd en position gauche, et de l'aiguillage 329 en position droite (la numérotation des aiguillages et autres éléments de si"
+        },
+        {
+          "surface": "312bd",
+          "char_start": 23026,
+          "char_end": 23031,
+          "heading": "3.7 Le désarchivage du poste Mistral",
+          "page": 35,
+          "evidence": "e 312a.. 17:58:25, Évènement = Occupation de la zone z315 indiquant le passage du TGV 6145 sur les aiguillages 319ac et 312bd.. 17:58:27 à 17:58:55, Évènement = Perte de contrôle par intermittence de l'aiguillage 312bd (14 pertes de contrôle) et"
+        },
+        {
+          "surface": "aiguillage 312bd",
+          "char_start": 23108,
+          "char_end": 23124,
+          "heading": "3.7 Le désarchivage du poste Mistral",
+          "page": 35,
+          "evidence": "TGV 6145 sur les aiguillages 319ac et 312bd.. 17:58:27 à 17:58:55, Évènement = Perte de contrôle par intermittence de l'aiguillage 312bd (14 pertes de contrôle) et battement du feu Cv 323 (13 battements).. 17:58:30, Évènement = Occupation de la zone z319 i"
+        },
+        {
+          "surface": "312bd",
+          "char_start": 23119,
+          "char_end": 23124,
+          "heading": "3.7 Le désarchivage du poste Mistral",
+          "page": 35,
+          "evidence": "r les aiguillages 319ac et 312bd.. 17:58:27 à 17:58:55, Évènement = Perte de contrôle par intermittence de l'aiguillage 312bd (14 pertes de contrôle) et battement du feu Cv 323 (13 battements).. 17:58:30, Évènement = Occupation de la zone z319 i"
+        },
+        {
+          "surface": "312bd",
+          "char_start": 23700,
+          "char_end": 23705,
+          "heading": "3.7 Le désarchivage du poste Mistral",
+          "page": 35,
+          "evidence": "ignal Cv 323.. 17:58:57 à 18:00:00, Évènement = Perte de contrôle avec quelques intermittences de 13 aiguillages 319ac, 312bd, 329, 330a, 349ac, 330bd, 333bd, 327bd, 317ac, 310 ac, 308b, 351ac, 323ac.. 17:58:59 à 17:59:20, Évènement = Dérangemen"
+        },
+        {
+          "surface": "aiguille 312bd",
+          "char_start": 24241,
+          "char_end": 24255,
+          "heading": "3.7 Le désarchivage du poste Mistral",
+          "page": 36,
+          "evidence": "contrôle d'aiguille se produit au passage du TGV à 17 h 58 min 27 s, 27 secondes avant le déraillement. Il concerne l'aiguille 312bd qui est empruntée par le TGV. Elle est située juste à la suite de l'aiguillage 312a où a eu lieu le déraillement. La pe"
+        },
+        {
+          "surface": "312bd",
+          "char_start": 24250,
+          "char_end": 24255,
+          "heading": "3.7 Le désarchivage du poste Mistral",
+          "page": 36,
+          "evidence": "d'aiguille se produit au passage du TGV à 17 h 58 min 27 s, 27 secondes avant le déraillement. Il concerne l'aiguille 312bd qui est empruntée par le TGV. Elle est située juste à la suite de l'aiguillage 312a où a eu lieu le déraillement. La pe"
+        },
+        {
+          "surface": "aiguille 312bd",
+          "char_start": 24720,
+          "char_end": 24734,
+          "heading": "3.7 Le désarchivage du poste Mistral",
+          "page": 36,
+          "evidence": "e en même temps que de nombreux autres pertes de contrôle d'aiguilles sont apparues. Simultanément aux décontrôles de l'aiguille 312bd, il se produit un battement du carré de manœuvre Cv 323 qui est situé à l'aplomb de l'aiguillage 312a. Les cycles de ba"
+        },
+        {
+          "surface": "312bd",
+          "char_start": 24729,
+          "char_end": 24734,
+          "heading": "3.7 Le désarchivage du poste Mistral",
+          "page": 36,
+          "evidence": "temps que de nombreux autres pertes de contrôle d'aiguilles sont apparues. Simultanément aux décontrôles de l'aiguille 312bd, il se produit un battement du carré de manœuvre Cv 323 qui est situé à l'aplomb de l'aiguillage 312a. Les cycles de ba"
+        },
+        {
+          "surface": "aiguille 312bd",
+          "char_start": 24904,
+          "char_end": 24918,
+          "heading": "3.7 Le désarchivage du poste Mistral",
+          "page": 36,
+          "evidence": "Cv 323 qui est situé à l'aplomb de l'aiguillage 312a. Les cycles de battement sont corrélés à la perte de contrôle de l'aiguille 312bd. Lorsque le contrôle de l'aiguille est perdu, le carré se ferme. Même si le carré de manœuvre n'a pas à être observé pa"
+        },
+        {
+          "surface": "312bd",
+          "char_start": 24913,
+          "char_end": 24918,
+          "heading": "3.7 Le désarchivage du poste Mistral",
+          "page": 36,
+          "evidence": "i est situé à l'aplomb de l'aiguillage 312a. Les cycles de battement sont corrélés à la perte de contrôle de l'aiguille 312bd. Lorsque le contrôle de l'aiguille est perdu, le carré se ferme. Même si le carré de manœuvre n'a pas à être observé pa"
+        },
+        {
+          "surface": "aiguille 312bd",
+          "char_start": 25306,
+          "char_end": 25320,
+          "heading": "3.7 Le désarchivage du poste Mistral",
+          "page": 36,
+          "evidence": "re ci-dessous représente la mise en correspondance du segment du train qui passe à chaque instant donné à l'aplomb de l'aiguille 312bd (partie supérieure avec le visuel du train) avec les plages de perte de contrôle de l'aiguille 312bd, celles de batteme"
+        },
+        {
+          "surface": "312bd",
+          "char_start": 25315,
+          "char_end": 25320,
+          "heading": "3.7 Le désarchivage du poste Mistral",
+          "page": 36,
+          "evidence": "sous représente la mise en correspondance du segment du train qui passe à chaque instant donné à l'aplomb de l'aiguille 312bd (partie supérieure avec le visuel du train) avec les plages de perte de contrôle de l'aiguille 312bd, celles de batteme"
+        },
+        {
+          "surface": "aiguille 312bd",
+          "char_start": 25407,
+          "char_end": 25421,
+          "heading": "3.7 Le désarchivage du poste Mistral",
+          "page": 36,
+          "evidence": "né à l'aplomb de l'aiguille 312bd (partie supérieure avec le visuel du train) avec les plages de perte de contrôle de l'aiguille 312bd, celles de battement du feu Cv323, celles de battement de la zone z313 et celles de perte de contrôle des autres aiguil"
+        },
+        {
+          "surface": "312bd",
+          "char_start": 25416,
+          "char_end": 25421,
+          "heading": "3.7 Le désarchivage du poste Mistral",
+          "page": 36,
+          "evidence": "lomb de l'aiguille 312bd (partie supérieure avec le visuel du train) avec les plages de perte de contrôle de l'aiguille 312bd, celles de battement du feu Cv323, celles de battement de la zone z313 et celles de perte de contrôle des autres aiguil"
+        },
+        {
+          "surface": "aiguille 312bd",
+          "char_start": 25886,
+          "char_end": 25902,
+          "heading": "3.7 Le désarchivage du poste Mistral",
+          "page": 36,
+          "evidence": "e du graphique), des anomalies se produisent au passage de l'avant du train. Il s'agit de la perte de contrôle de l'aiguille 312bd et du battement du signal Cv 323. Les anomalies se produisent en correspondance exacte avec le passag"
+        },
+        {
+          "surface": "312bd",
+          "char_start": 25897,
+          "char_end": 25902,
+          "heading": "3.7 Le désarchivage du poste Mistral",
+          "page": 36,
+          "evidence": "que), des anomalies se produisent au passage de l'avant du train. Il s'agit de la perte de contrôle de l'aiguille 312bd et du battement du signal Cv 323. Les anomalies se produisent en correspondance exacte avec le passag"
+        },
+        {
+          "surface": "aiguille 312bd",
+          "char_start": 26064,
+          "char_end": 26078,
+          "heading": "3.7 Le désarchivage du poste Mistral",
+          "page": 36,
+          "evidence": "323. Les anomalies se produisent en correspondance exacte avec le passage des 13 bogies de l'avant du train sur l'aiguille 312bd qui perd son contrôle ; - à partir du passage du bogie 7 de la rame 818, bogie qui a déraillé, de nombreuses anomalies"
+        },
+        {
+          "surface": "312bd",
+          "char_start": 26073,
+          "char_end": 26078,
+          "heading": "3.7 Le désarchivage du poste Mistral",
+          "page": 36,
+          "evidence": "s anomalies se produisent en correspondance exacte avec le passage des 13 bogies de l'avant du train sur l'aiguille 312bd qui perd son contrôle ; - à partir du passage du bogie 7 de la rame 818, bogie qui a déraillé, de nombreuses anomalies"
+        },
+        {
+          "surface": "aiguille 312bd",
+          "char_start": 26532,
+          "char_end": 26546,
+          "heading": "3.7 Le désarchivage du poste Mistral",
+          "page": 36,
+          "evidence": "agit de conséquences directes du déraillement du bogie 7 et des suivants. Figure 23 : correspondance du décontrôle de l'aiguille 312bd avec le passage des bogies de l'avant du train Dans le cadre de nos investigations, nous avons recherché"
+        },
+        {
+          "surface": "312bd",
+          "char_start": 26541,
+          "char_end": 26546,
+          "heading": "3.7 Le désarchivage du poste Mistral",
+          "page": 36,
+          "evidence": "onséquences directes du déraillement du bogie 7 et des suivants. Figure 23 : correspondance du décontrôle de l'aiguille 312bd avec le passage des bogies de l'avant du train Dans le cadre de nos investigations, nous avons recherché"
+        },
+        {
+          "surface": "aiguilles 312bd",
+          "char_start": 26968,
+          "char_end": 26983,
+          "heading": "3.7 Le désarchivage du poste Mistral",
+          "page": 37,
+          "evidence": "archivages Mistral pendant les 15 jours qui ont précédé l'accident, il s'avère que les décontrôles des aiguilles 312bd étaient extrêmement fréquents lors des passages des trains. Ils concernaient environ un train sur trois entrant en gare"
+        },
+        {
+          "surface": "312bd",
+          "char_start": 26978,
+          "char_end": 26983,
+          "heading": "3.7 Le désarchivage du poste Mistral",
+          "page": 37,
+          "evidence": "ges Mistral pendant les 15 jours qui ont précédé l'accident, il s'avère que les décontrôles des aiguilles 312bd étaient extrêmement fréquents lors des passages des trains. Ils concernaient environ un train sur trois entrant en gare"
+        },
+        {
+          "surface": "aiguille 312bd",
+          "char_start": 27862,
+          "char_end": 27876,
+          "heading": "3.7 Le désarchivage du poste Mistral",
+          "page": 37,
+          "evidence": "rès le déraillement, qui sont devenus permanents, ont activé l'alarme de discordance. Les décontrôles intempestifs de l'aiguille 312bd étaient connus de longue date du service de maintenance électrique, détecté par leur analyse périodique des désarchivag"
+        },
+        {
+          "surface": "312bd",
+          "char_start": 27871,
+          "char_end": 27876,
+          "heading": "3.7 Le désarchivage du poste Mistral",
+          "page": 37,
+          "evidence": "raillement, qui sont devenus permanents, ont activé l'alarme de discordance. Les décontrôles intempestifs de l'aiguille 312bd étaient connus de longue date du service de maintenance électrique, détecté par leur analyse périodique des désarchivag"
+        },
+        {
+          "surface": "aiguille 312bd",
+          "char_start": 28172,
+          "char_end": 28186,
+          "heading": "3.7 Le désarchivage du poste Mistral",
+          "page": 37,
+          "evidence": "rande sensibilité des capteurs des contrôleurs d'aiguille aux déformations de l'aiguillage lors du passage des roues. L'aiguille 312bd avait été équipée de contrôleurs renforcés sans que cette action ne règle le défaut. En synthèse de ces analyses, il ap"
+        },
+        {
+          "surface": "312bd",
+          "char_start": 28181,
+          "char_end": 28186,
+          "heading": "3.7 Le désarchivage du poste Mistral",
+          "page": 37,
+          "evidence": "sibilité des capteurs des contrôleurs d'aiguille aux déformations de l'aiguillage lors du passage des roues. L'aiguille 312bd avait été équipée de contrôleurs renforcés sans que cette action ne règle le défaut. En synthèse de ces analyses, il ap"
+        },
+        {
+          "surface": "aiguille 312bd",
+          "char_start": 28351,
+          "char_end": 28365,
+          "heading": "3.7 Le désarchivage du poste Mistral",
+          "page": 37,
+          "evidence": "ans que cette action ne règle le défaut. En synthèse de ces analyses, il apparaît que les décontrôles intempestifs de l'aiguille 312bd qui ont précédé le déraillement n'ont aucun lien direct avec l'accident. La figure ci-après donne la localisat"
+        },
+        {
+          "surface": "312bd",
+          "char_start": 28360,
+          "char_end": 28365,
+          "heading": "3.7 Le désarchivage du poste Mistral",
+          "page": 37,
+          "evidence": "ette action ne règle le défaut. En synthèse de ces analyses, il apparaît que les décontrôles intempestifs de l'aiguille 312bd qui ont précédé le déraillement n'ont aucun lien direct avec l'accident. La figure ci-après donne la localisat"
+        }
+      ]
+    },
+    {
+      "name": "BS 329",
+      "surfaces": [
+        "BS 329",
+        "aiguillage 329",
+        "329"
+      ],
+      "category": "switch",
+      "relation": "site",
+      "relation_detail": "switch on entry route",
+      "confidence": 0.85,
+      "mentions": [
+        {
+          "surface": "BS 329",
+          "char_start": 7007,
+          "char_end": 7013,
+          "heading": "2.4 Généralités sur les aiguillages",
+          "page": 21,
+          "evidence": "en gare du TGV 6145 empruntait le BS 302a en voie directe, puis le BS 312a et la TJD 319c/312d en voie déviée, puis le BS 329, le BS 330a et enfin la TJD 351a/333d en voie directe. Dans la suite du rapport nous allons particulièrement nous intér"
+        },
+        {
+          "surface": "329",
+          "char_start": 7010,
+          "char_end": 7013,
+          "heading": "2.4 Généralités sur les aiguillages",
+          "page": 21,
+          "evidence": "gare du TGV 6145 empruntait le BS 302a en voie directe, puis le BS 312a et la TJD 319c/312d en voie déviée, puis le BS 329, le BS 330a et enfin la TJD 351a/333d en voie directe. Dans la suite du rapport nous allons particulièrement nous intér"
+        },
+        {
+          "surface": "329",
+          "char_start": 16414,
+          "char_end": 16417,
+          "heading": "3.1.2 Le témoignage du chef-circulation du poste d'aiguillage",
+          "page": 24,
+          "evidence": "bleau et a relevé dix discordances sur les aiguilles n° 327bd, 323ac, 319ac, 330a, 330bd, 333bd, 351ac, 349ac, 312bd et 329. Il s'est alors produit une alerte radio en provenance du TGV 6145, puis un appel par la radio sol-train du condu"
+        },
+        {
+          "surface": "aiguillage 329",
+          "char_start": 21996,
+          "char_end": 22010,
+          "heading": "3.7 Le désarchivage du poste Mistral",
+          "page": 35,
+          "evidence": "on sur l'itinéraire du train 17:56:09, Évènement = Mouvement des aiguillages 312a et 312bd en position gauche, et de l'aiguillage 329 en position droite (la numérotation des aiguillages et autres éléments de signalisation est reprise sur la figure ci-ap"
+        },
+        {
+          "surface": "329",
+          "char_start": 22007,
+          "char_end": 22010,
+          "heading": "3.7 Le désarchivage du poste Mistral",
+          "page": 35,
+          "evidence": "inéraire du train 17:56:09, Évènement = Mouvement des aiguillages 312a et 312bd en position gauche, et de l'aiguillage 329 en position droite (la numérotation des aiguillages et autres éléments de signalisation est reprise sur la figure ci-ap"
+        },
+        {
+          "surface": "329",
+          "char_start": 23296,
+          "char_end": 23299,
+          "heading": "3.7 Le désarchivage du poste Mistral",
+          "page": 35,
+          "evidence": "(13 battements).. 17:58:30, Évènement = Occupation de la zone z319 indiquant le passage du TGV 6145 sur les aiguillages 329 et 330a.. 17:58:36, Évènement = Occupation de la zone z324 indiquant le passage du TGV 6145 sur les aiguillages 351ac"
+        },
+        {
+          "surface": "329",
+          "char_start": 23707,
+          "char_end": 23710,
+          "heading": "3.7 Le désarchivage du poste Mistral",
+          "page": 35,
+          "evidence": "v 323.. 17:58:57 à 18:00:00, Évènement = Perte de contrôle avec quelques intermittences de 13 aiguillages 319ac, 312bd, 329, 330a, 349ac, 330bd, 333bd, 327bd, 317ac, 310 ac, 308b, 351ac, 323ac.. 17:58:59 à 17:59:20, Évènement = Dérangement int"
+        }
+      ]
+    },
+    {
+      "name": "BS 330a",
+      "surfaces": [
+        "BS 330a",
+        "aiguillage 330a",
+        "330a"
+      ],
+      "category": "switch",
+      "relation": "site",
+      "relation_detail": "switch on entry route",
+      "confidence": 0.85,
+      "mentions": [
+        {
+          "surface": "BS 330a",
+          "char_start": 7018,
+          "char_end": 7025,
+          "heading": "2.4 Généralités sur les aiguillages",
+          "page": 21,
+          "evidence": "TGV 6145 empruntait le BS 302a en voie directe, puis le BS 312a et la TJD 319c/312d en voie déviée, puis le BS 329, le BS 330a et enfin la TJD 351a/333d en voie directe. Dans la suite du rapport nous allons particulièrement nous intéresser à l'ap"
+        },
+        {
+          "surface": "330a",
+          "char_start": 7021,
+          "char_end": 7025,
+          "heading": "2.4 Généralités sur les aiguillages",
+          "page": 21,
+          "evidence": "V 6145 empruntait le BS 302a en voie directe, puis le BS 312a et la TJD 319c/312d en voie déviée, puis le BS 329, le BS 330a et enfin la TJD 351a/333d en voie directe. Dans la suite du rapport nous allons particulièrement nous intéresser à l'ap"
+        },
+        {
+          "surface": "330a",
+          "char_start": 16371,
+          "char_end": 16375,
+          "heading": "3.1.2 Le témoignage du chef-circulation du poste d'aiguillage",
+          "page": 24,
+          "evidence": "ce. Le chef de secteur s'est approché du tableau et a relevé dix discordances sur les aiguilles n° 327bd, 323ac, 319ac, 330a, 330bd, 333bd, 351ac, 349ac, 312bd et 329. Il s'est alors produit une alerte radio en provenance du TGV 6145, puis un a"
+        },
+        {
+          "surface": "330a",
+          "char_start": 23303,
+          "char_end": 23307,
+          "heading": "3.7 Le désarchivage du poste Mistral",
+          "page": 35,
+          "evidence": "tements).. 17:58:30, Évènement = Occupation de la zone z319 indiquant le passage du TGV 6145 sur les aiguillages 329 et 330a.. 17:58:36, Évènement = Occupation de la zone z324 indiquant le passage du TGV 6145 sur les aiguillages 351ac et 333bd"
+        },
+        {
+          "surface": "330a",
+          "char_start": 23712,
+          "char_end": 23716,
+          "heading": "3.7 Le désarchivage du poste Mistral",
+          "page": 35,
+          "evidence": ".. 17:58:57 à 18:00:00, Évènement = Perte de contrôle avec quelques intermittences de 13 aiguillages 319ac, 312bd, 329, 330a, 349ac, 330bd, 333bd, 327bd, 317ac, 310 ac, 308b, 351ac, 323ac.. 17:58:59 à 17:59:20, Évènement = Dérangement intermitt"
+        }
+      ]
+    },
+    {
+      "name": "TJD 351a/333d",
+      "surfaces": [
+        "TJD 351a/333d"
+      ],
+      "category": "switch",
+      "relation": "site",
+      "relation_detail": "switch on entry route",
+      "confidence": 0.85,
+      "mentions": [
+        {
+          "surface": "TJD 351a/333d",
+          "char_start": 7038,
+          "char_end": 7051,
+          "heading": "2.4 Généralités sur les aiguillages",
+          "page": 21,
+          "evidence": "le BS 302a en voie directe, puis le BS 312a et la TJD 319c/312d en voie déviée, puis le BS 329, le BS 330a et enfin la TJD 351a/333d en voie directe. Dans la suite du rapport nous allons particulièrement nous intéresser à l'appareil de voie sur lequel"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,1095 @@
+{
+  "doc_id": "SE-5513",
+  "model_version": "gemini-3.7-flash",
+  "entities": [
+    {
+      "name": "Ludvika",
+      "surfaces": [
+        "Ludvika",
+        "driftplatsen Ludvika",
+        "Ludvika driftplats"
+      ],
+      "category": "station",
+      "relation": "site",
+      "relation_detail": "derailment location",
+      "confidence": 1.0,
+      "mentions": [
+        {
+          "surface": "Ludvika",
+          "char_start": 52,
+          "char_end": 59,
+          "heading": "Slutrapport RJ 2019:02",
+          "page": 1,
+          "evidence": "## Slutrapport RJ 2019:02 Urspårning med tåg 5678 i Ludvika, Dalarnas län, den 12 oktober 2017 Diarienr J-22/17 2019-03-27 SHK utreder olyckor och tillbud från säkerhetssynpunkt."
+        },
+        {
+          "surface": "Ludvika",
+          "char_start": 1625,
+          "char_end": 1632,
+          "heading": "Slutrapport RJ 2019:02",
+          "page": 7,
+          "evidence": "astrukturförvaltare:, 1 = Trafikverket. Tidpunkt för händelsen: Plats:, 1 = Den 12 oktober 2017, kl. 02.22 Driftplatsen Ludvika, Dalarnas län, i längdmätningen. Hastighet vid händelsen:, 1 = 70+710 km-punkt 70 km/tim. Största tillåtna hastighet:,"
+        },
+        {
+          "surface": "driftplatsen Ludvika",
+          "char_start": 3779,
+          "char_end": 3799,
+          "heading": "SAMMANFATTNING",
+          "page": 8,
+          "evidence": "godståg på väg från Hallsberg till Borlänge spårade ur kl. 02.22 den 12 oktober 2017 när det skulle passera driftplatsen Ludvika. Tåget drogs av ett Rd2-lok och bestod i övrigt av ett V5-lok i transport och ytterligare 36 vagnar. Strax efter pass"
+        },
+        {
+          "surface": "Ludvika",
+          "char_start": 3792,
+          "char_end": 3799,
+          "heading": "SAMMANFATTNING",
+          "page": 8,
+          "evidence": "väg från Hallsberg till Borlänge spårade ur kl. 02.22 den 12 oktober 2017 när det skulle passera driftplatsen Ludvika. Tåget drogs av ett Rd2-lok och bestod i övrigt av ett V5-lok i transport och ytterligare 36 vagnar. Strax efter pass"
+        },
+        {
+          "surface": "Ludvika",
+          "char_start": 7311,
+          "char_end": 7318,
+          "heading": "1.1 Händelseförloppet",
+          "page": 14,
+          "evidence": "rat bromsens funktion avgick tåget kl. 00.14 mot Borlänge. Föraren hade ingenting att anmärka på under färden fram till Ludvika utöver att hastigheten fick reduceras under delar av sträckan till följd av regn och medföljande spårhalka 2 . När tåge"
+        },
+        {
+          "surface": "Ludvika",
+          "char_start": 7452,
+          "char_end": 7459,
+          "heading": "1.1 Händelseförloppet",
+          "page": 14,
+          "evidence": "stigheten fick reduceras under delar av sträckan till följd av regn och medföljande spårhalka 2 . När tåget närmade sig Ludvika minskade föraren hastigheten, först till 80 km/tim och sedan till 70 km/tim, i enlighet med gällande hastighetsbesked."
+        },
+        {
+          "surface": "Ludvika",
+          "char_start": 7613,
+          "char_end": 7620,
+          "heading": "1.1 Händelseförloppet",
+          "page": 14,
+          "evidence": "st till 80 km/tim och sedan till 70 km/tim, i enlighet med gällande hastighetsbesked. Tåget hade tågväg genom spår 3 på Ludvika driftplats. Strax efter passagen av Lyviksvägen, en vägövergång mellan väg 50 och infartsvägen till företaget ABB AB, u"
+        },
+        {
+          "surface": "Ludvika driftplats",
+          "char_start": 7613,
+          "char_end": 7631,
+          "heading": "1.1 Händelseförloppet",
+          "page": 14,
+          "evidence": "st till 80 km/tim och sedan till 70 km/tim, i enlighet med gällande hastighetsbesked. Tåget hade tågväg genom spår 3 på Ludvika driftplats. Strax efter passagen av Lyviksvägen, en vägövergång mellan väg 50 och infartsvägen till företaget ABB AB, upplevde för"
+        },
+        {
+          "surface": "Ludvika",
+          "char_start": 9269,
+          "char_end": 9276,
+          "heading": "1.1 Händelseförloppet",
+          "page": 14,
+          "evidence": "igur 1. Fotografi över olycksplatsen. Foto: Frivilliga Flygkåren på uppdrag av Trafikverket. Figur 2. Satellitbild över Ludvika driftplats med platsangivelser tillagda av haverikommissionen. © Lantmäteriet Dnr R61749_190001. Figur 3. Pilen markera"
+        },
+        {
+          "surface": "Ludvika driftplats",
+          "char_start": 9269,
+          "char_end": 9287,
+          "heading": "1.1 Händelseförloppet",
+          "page": 14,
+          "evidence": "igur 1. Fotografi över olycksplatsen. Foto: Frivilliga Flygkåren på uppdrag av Trafikverket. Figur 2. Satellitbild över Ludvika driftplats med platsangivelser tillagda av haverikommissionen. © Lantmäteriet Dnr R61749_190001. Figur 3. Pilen markerar Rd2-loket"
+        },
+        {
+          "surface": "Ludvika",
+          "char_start": 12328,
+          "char_end": 12335,
+          "heading": "1.3 Räddningsinsatsen",
+          "page": 17,
+          "evidence": "kort diskussion blev SOS-operatören hänvisad till att kontakta Trafikcentralen i Hallsberg, som ledde trafiken i Ludvika. Under samtalet användes termer som att 'göra strömlöst', 'totalt elstopp' och 'bryta elen' i stället för den korrekta"
+        },
+        {
+          "surface": "Ludvika",
+          "char_start": 15446,
+          "char_end": 15453,
+          "heading": "1.3 Räddningsinsatsen",
+          "page": 18,
+          "evidence": "re resurser för att arbetsjorda; klockan var då 02.43. Resurser från räddningstjänsten i Borlänge kom fram till Ludvika kl. 03.32. Även personal från Trafikverkets entreprenör Infranord AB samt från räddningstjänsten i Falun kom till plats"
+        },
+        {
+          "surface": "driftplatsen Ludvika",
+          "char_start": 17156,
+          "char_end": 17176,
+          "heading": "1.4.3 Infrastruktur och signalsystem",
+          "page": 21,
+          "evidence": "a för tåg 5678. ## 1.4.3 Infrastruktur och signalsystem Trafikverket är infrastrukturförvaltare för sträckan som driftplatsen Ludvika ligger på. Sträckan trafikeras enligt system H, som är baserat på fjärrstyrning av banavsnitt som har linjeblockering o"
+        },
+        {
+          "surface": "Ludvika",
+          "char_start": 17169,
+          "char_end": 17176,
+          "heading": "1.4.3 Infrastruktur och signalsystem",
+          "page": 21,
+          "evidence": "8. ## 1.4.3 Infrastruktur och signalsystem Trafikverket är infrastrukturförvaltare för sträckan som driftplatsen Ludvika ligger på. Sträckan trafikeras enligt system H, som är baserat på fjärrstyrning av banavsnitt som har linjeblockering o"
+        },
+        {
+          "surface": "Ludvika",
+          "char_start": 17378,
+          "char_end": 17385,
+          "heading": "1.4.3 Infrastruktur och signalsystem",
+          "page": 21,
+          "evidence": "v banavsnitt som har linjeblockering och driftplatser med fullständiga signalanläggningar. Största tillåtna hastighet i Ludvika är 70 km/tim. ## 2.2 Signal- och trafikledningssystem Av Trafikverkets logg från manöversystemet framgår att tåg 5678"
+        },
+        {
+          "surface": "Ludvika",
+          "char_start": 17554,
+          "char_end": 17561,
+          "heading": "2.2 Signal- och trafikledningssystem",
+          "page": 22,
+          "evidence": "system Av Trafikverkets logg från manöversystemet framgår att tåg 5678 hade en normal och säkrad tågväg genom spår 3 på Ludvika driftplats. Loggen visar att tåg 5678 började belägga Lyviksvägens mittspårledning kl. 02.21.44 (se figur 8-9). Fem sek"
+        },
+        {
+          "surface": "Ludvika driftplats",
+          "char_start": 17554,
+          "char_end": 17572,
+          "heading": "2.2 Signal- och trafikledningssystem",
+          "page": 22,
+          "evidence": "system Av Trafikverkets logg från manöversystemet framgår att tåg 5678 hade en normal och säkrad tågväg genom spår 3 på Ludvika driftplats. Loggen visar att tåg 5678 började belägga Lyviksvägens mittspårledning kl. 02.21.44 (se figur 8-9). Fem sekunder senar"
+        },
+        {
+          "surface": "Ludvika",
+          "char_start": 18425,
+          "char_end": 18432,
+          "heading": "2.3.1 Olycksplatsen",
+          "page": 23,
+          "evidence": "m illustrerar indikeringarna i manöversystemet. ## 2.3.1 Olycksplatsen Haverikommissionen undersökte spåret på plats i Ludvika samma dag som olyckan inträffade och efterföljande dag. Före olycksplatsen löper spåret rakt, parallellt med väg 50, fö"
+        },
+        {
+          "surface": "Ludvika",
+          "char_start": 18604,
+          "char_end": 18611,
+          "heading": "2.3.1 Olycksplatsen",
+          "page": 23,
+          "evidence": "dag. Före olycksplatsen löper spåret rakt, parallellt med väg 50, för att efter Lyviksvägen svänga svagt åt höger in på Ludvika driftplats. Spåret har räler av typen SJ50 med pandrolbefästning i betongsliper och makadam. Den i huvudsak berörda"
+        },
+        {
+          "surface": "Ludvika driftplats",
+          "char_start": 18604,
+          "char_end": 18622,
+          "heading": "2.3.1 Olycksplatsen",
+          "page": 23,
+          "evidence": "dag. Före olycksplatsen löper spåret rakt, parallellt med väg 50, för att efter Lyviksvägen svänga svagt åt höger in på Ludvika driftplats. Spåret har räler av typen SJ50 med pandrolbefästning i betongsliper och makadam. Den i huvudsak berörda växeln 468"
+        },
+        {
+          "surface": "Ludvika",
+          "char_start": 28390,
+          "char_end": 28397,
+          "heading": "2.3.2 Spårstatus",
+          "page": 31,
+          "evidence": "sådant obelastat mätresultat ha varit tillåtet att köra i max 50 km/tim strax före växel 468 på spår 3 i Ludvika. Trafikverket har uppgett att de inte känner till i vilken utsträckning som ramptalen användes, men har uppgett at"
+        },
+        {
+          "surface": "Ludvika",
+          "char_start": 30856,
+          "char_end": 30863,
+          "heading": "2.4.1 Hastighet och loggfiler",
+          "page": 33,
+          "evidence": "2010. 9 VCU - Vehicle Control Unit. 10 ATC - Automatic Train Control. De närmast föregående inbromsningarna mot Ludvika genomfördes normalt, med begränsad sänkning av huvudledningstrycket först från 90 till 80 km/tim följt av 80 till 70 k"
+        }
+      ]
+    },
+    {
+      "name": "Hallsberg",
+      "surfaces": [
+        "Hallsberg"
+      ],
+      "category": "station",
+      "relation": "route_point",
+      "relation_detail": "origin of train 5678",
+      "confidence": 1.0,
+      "mentions": [
+        {
+          "surface": "Hallsberg",
+          "char_start": 3684,
+          "char_end": 3693,
+          "heading": "SAMMANFATTNING",
+          "page": 8,
+          "evidence": "de haverikommissionen det faktaunderlag som förelåg vid den tidpunkten. ## SAMMANFATTNING Ett godståg på väg från Hallsberg till Borlänge spårade ur kl. 02.22 den 12 oktober 2017 när det skulle passera driftplatsen Ludvika. Tåget drogs"
+        },
+        {
+          "surface": "Hallsberg",
+          "char_start": 6618,
+          "char_end": 6627,
+          "heading": "1.1 Händelseförloppet",
+          "page": 14,
+          "evidence": "pande insatser kan behöva vidtas i spårområdet. ## 1.1 Händelseförloppet Green Cargo AB:s tåg 5678, utgick från Hallsberg strax efter midnatt den 12 oktober 2017. Föraren som skulle framföra tåget hade påbörjat sin tjänstgöring kl. 22.53"
+        },
+        {
+          "surface": "Hallsberg",
+          "char_start": 10967,
+          "char_end": 10976,
+          "heading": "1.3 Räddningsinsatsen",
+          "page": 17,
+          "evidence": "kraftigt och att han hade nödbromsat tåget. Föraren gav också motsvarande information till fjärrtågklareraren i Hallsberg. Klockan 02.28 kom räddningstjänsten fram till Tanka, men kunde varken se någon rök eller lågor. De upptäckte i"
+        },
+        {
+          "surface": "Hallsberg",
+          "char_start": 12291,
+          "char_end": 12300,
+          "heading": "1.3 Räddningsinsatsen",
+          "page": 17,
+          "evidence": "tillämpas. Efter ytterligare en kort diskussion blev SOS-operatören hänvisad till att kontakta Trafikcentralen i Hallsberg, som ledde trafiken i Ludvika. Under samtalet användes termer som att 'göra strömlöst', 'totalt elstopp' och 'bry"
+        },
+        {
+          "surface": "Hallsberg",
+          "char_start": 12924,
+          "char_end": 12933,
+          "heading": "1.3 Räddningsinsatsen",
+          "page": 17,
+          "evidence": "gen. Räddningsledaren hade i detta läge inte varit i kontakt med föraren. En SOS-operatör ringde till Trafikcentralen i Hallsberg för att begära trafikstopp och fick veta att den åtgärden redan var vidtagen. En eldriftingenjör, som fanns med på medl"
+        }
+      ]
+    },
+    {
+      "name": "Borlänge",
+      "surfaces": [
+        "Borlänge"
+      ],
+      "category": "station",
+      "relation": "route_point",
+      "relation_detail": "destination of train 5678",
+      "confidence": 1.0,
+      "mentions": [
+        {
+          "surface": "Borlänge",
+          "char_start": 3701,
+          "char_end": 3709,
+          "heading": "SAMMANFATTNING",
+          "page": 8,
+          "evidence": "onen det faktaunderlag som förelåg vid den tidpunkten. ## SAMMANFATTNING Ett godståg på väg från Hallsberg till Borlänge spårade ur kl. 02.22 den 12 oktober 2017 när det skulle passera driftplatsen Ludvika. Tåget drogs av ett Rd2-lok o"
+        },
+        {
+          "surface": "Borlänge",
+          "char_start": 7240,
+          "char_end": 7248,
+          "heading": "1.1 Händelseförloppet",
+          "page": 14,
+          "evidence": "romskvitto. Efter att föraren gått igenom dokumentationen och kontrollerat bromsens funktion avgick tåget kl. 00.14 mot Borlänge. Föraren hade ingenting att anmärka på under färden fram till Ludvika utöver att hastigheten fick reduceras under delar"
+        },
+        {
+          "surface": "Borlänge",
+          "char_start": 15420,
+          "char_end": 15428,
+          "heading": "1.3 Räddningsinsatsen",
+          "page": 18,
+          "evidence": "räddningsledaren ytterligare resurser för att arbetsjorda; klockan var då 02.43. Resurser från räddningstjänsten i Borlänge kom fram till Ludvika kl. 03.32. Även personal från Trafikverkets entreprenör Infranord AB samt från räddningstjänst"
+        }
+      ]
+    },
+    {
+      "name": "spår 3",
+      "surfaces": [
+        "spår 3"
+      ],
+      "category": "track",
+      "relation": "site",
+      "relation_detail": "track of derailment",
+      "confidence": 1.0,
+      "mentions": [
+        {
+          "surface": "spår 3",
+          "char_start": 7603,
+          "char_end": 7609,
+          "heading": "1.1 Händelseförloppet",
+          "page": 14,
+          "evidence": "heten, först till 80 km/tim och sedan till 70 km/tim, i enlighet med gällande hastighetsbesked. Tåget hade tågväg genom spår 3 på Ludvika driftplats. Strax efter passagen av Lyviksvägen, en vägövergång mellan väg 50 och infartsvägen till företage"
+        },
+        {
+          "surface": "spår 3",
+          "char_start": 17544,
+          "char_end": 17550,
+          "heading": "2.2 Signal- och trafikledningssystem",
+          "page": 22,
+          "evidence": "ikledningssystem Av Trafikverkets logg från manöversystemet framgår att tåg 5678 hade en normal och säkrad tågväg genom spår 3 på Ludvika driftplats. Loggen visar att tåg 5678 började belägga Lyviksvägens mittspårledning kl. 02.21.44 (se figur 8-"
+        },
+        {
+          "surface": "spår 3",
+          "char_start": 17975,
+          "char_end": 17981,
+          "heading": "2.2 Signal- och trafikledningssystem",
+          "page": 22,
+          "evidence": "464 på ett intilliggande spår att den gick ur kontroll, sannolikt till följd av att växelmotorn, placerad på sidan mot spår 3, skadades av ett passerande urspårat fordon. Under följande 30 sekunder indikerade växlar och spårledningar ett"
+        },
+        {
+          "surface": "spår 3",
+          "char_start": 21835,
+          "char_end": 21841,
+          "heading": "2.3.1 Olycksplatsen",
+          "page": 26,
+          "evidence": "ående ränder (vid position 1 och 6 i figur 15). Mellan tungpartiet och korsningen, över den vänstra rälen som leder mot spår 3, fanns ett diagonalt märke motsvarande en fläns som förflyttat sig åt vänster (se figur 17). Figur 17. Delförstoring so"
+        },
+        {
+          "surface": "spår 3",
+          "char_start": 22091,
+          "char_end": 22097,
+          "heading": "2.3.1 Olycksplatsen",
+          "page": 26,
+          "evidence": "agonalt märke över vänster räl. Vid korsningspartiet i växel 468, mellan korsningen och moträlen på den högra rälen mot spår 3, påträffades de första tydliga skadorna direkt på slipers. Det börjar med mindre märken motsvarande en fläns och ökar t"
+        },
+        {
+          "surface": "spår 3",
+          "char_start": 28378,
+          "char_end": 28385,
+          "heading": "2.3.2 Spårstatus",
+          "page": 31,
+          "evidence": "det med ett sådant obelastat mätresultat ha varit tillåtet att köra i max 50 km/tim strax före växel 468 på spår 3 i Ludvika. Trafikverket har uppgett att de inte känner till i vilken utsträckning som ramptalen användes, men har"
+        },
+        {
+          "surface": "spår 3",
+          "char_start": 38936,
+          "char_end": 38942,
+          "heading": "Urspårningen och dess orsaker",
+          "page": 60,
+          "evidence": "gick i transport. En krökning av vänster räl efter tungpartiet samt skador på bultar innanför höger räl (mot spår 3) tyder på att den urspårade hjulaxeln klivit över den vänstra rälen och fortsatt mellan de båda spåren (se"
+        },
+        {
+          "surface": "spår 3",
+          "char_start": 39592,
+          "char_end": 39598,
+          "heading": "Urspårningen och dess orsaker",
+          "page": 61,
+          "evidence": "n av den urspårade hjulaxeln är det rimligt att anta att flera av V5-lokets hjulaxlar tvingats ur spår. Vänster räl mot spår 3 uppvisar också mellan tung- och korsningspartiet ett diagonalt spår, motsvarande en hjulfläns, över rälens huvud mot vä"
+        },
+        {
+          "surface": "spår 3",
+          "char_start": 39922,
+          "char_end": 39928,
+          "heading": "Urspårningen och dess orsaker",
+          "page": 61,
+          "evidence": "akadam. Parallellt med korsningspartiet i växel 468 upptäcktes de första skadorna i slipers, mellan rälerna mot spår 3 (se avsnitt 2.3.1). Däremot saknades märken efter ett parallellt hjul i slipers till vänster eller höger. Haverikommiss"
+        },
+        {
+          "surface": "spår 3",
+          "char_start": 41769,
+          "char_end": 41775,
+          "heading": "Fortsatt händelseförlopp",
+          "page": 62,
+          "evidence": "ter i spåret. Kopplet lossnade till följd av sidoförskjutningen från det dragande Rd2-loket (som fortsatte på spår 3 ytterligare ca 450 meter). Efter växel 468 ökar skadorna i makadamen och betongsliprarna mellan rälerna uppvisar påve"
+        },
+        {
+          "surface": "spår 3",
+          "char_start": 42395,
+          "char_end": 42401,
+          "heading": "Fortsatt händelseförlopp",
+          "page": 62,
+          "evidence": "ar haverikommissionen slutsatsen att V5-loket i detta skede har förflyttat sig till vänster i sidled, i eller utanför spår 3, och kört över växelmotorn till växel 464. Därefter har V5-loket fortsatt att vrida sig utåt vänster från spår 3 tills"
+        },
+        {
+          "surface": "spår 3",
+          "char_start": 42508,
+          "char_end": 42514,
+          "heading": "Fortsatt händelseförlopp",
+          "page": 62,
+          "evidence": "tanför spår 3, och kört över växelmotorn till växel 464. Därefter har V5-loket fortsatt att vrida sig utåt vänster från spår 3 tills loket har fastnat i makadamen mot intilliggande spår. V5-loket kom därmed att blockera delar av spår 3, vilket le"
+        },
+        {
+          "surface": "spår 3",
+          "char_start": 42617,
+          "char_end": 42623,
+          "heading": "Fortsatt händelseförlopp",
+          "page": 62,
+          "evidence": "nster från spår 3 tills loket har fastnat i makadamen mot intilliggande spår. V5-loket kom därmed att blockera delar av spår 3, vilket ledde till att de första godsvagnarna tvingades att spåra ur åt höger och passera V5loket på höger sida. När de"
+        },
+        {
+          "surface": "spår 3",
+          "char_start": 43102,
+          "char_end": 43108,
+          "heading": "Fortsatt händelseförlopp",
+          "page": 63,
+          "evidence": "seenergin i tåget (se figur 51). Figur 51. V5-loket tvärställde sig slutligen och fastnade i makadammen till vänster om spår 3, vilket tvingade de efterföljande godsvagnarna ur spåret åt höger. När även vagn 2-5 stannat upp bromsades de bakomvara"
+        }
+      ]
+    },
+    {
+      "name": "Lyviksvägen",
+      "surfaces": [
+        "Lyviksvägen",
+        "Plankorsningen Lyviksvägen",
+        "Lyviksvägens plankorsning",
+        "Lyviksvägens vägövergång"
+      ],
+      "category": "level crossing",
+      "relation": "site",
+      "relation_detail": "derailment site",
+      "confidence": 1.0,
+      "mentions": [
+        {
+          "surface": "Lyviksvägen",
+          "char_start": 7657,
+          "char_end": 7668,
+          "heading": "1.1 Händelseförloppet",
+          "page": 14,
+          "evidence": "i enlighet med gällande hastighetsbesked. Tåget hade tågväg genom spår 3 på Ludvika driftplats. Strax efter passagen av Lyviksvägen, en vägövergång mellan väg 50 och infartsvägen till företaget ABB AB, upplevde föraren att loket studsade till kraftigt"
+        },
+        {
+          "surface": "Lyviksvägen",
+          "char_start": 18291,
+          "char_end": 18302,
+          "heading": "2.2 Signal- och trafikledningssystem",
+          "page": 22,
+          "evidence": "från Trafikverkets manöversystem med tider och kommentarer. Figur 9. Bild bakåt i tågets färdriktning mot växel 468 och Lyviksvägen som illustrerar indikeringarna i manöversystemet. ## 2.3.1 Olycksplatsen Haverikommissionen undersökte spåret på plats"
+        },
+        {
+          "surface": "Lyviksvägen",
+          "char_start": 18564,
+          "char_end": 18575,
+          "heading": "2.3.1 Olycksplatsen",
+          "page": 23,
+          "evidence": "om olyckan inträffade och efterföljande dag. Före olycksplatsen löper spåret rakt, parallellt med väg 50, för att efter Lyviksvägen svänga svagt åt höger in på Ludvika driftplats. Spåret har räler av typen SJ50 med pandrolbefästning i betongsliper"
+        },
+        {
+          "surface": "Lyviksvägen",
+          "char_start": 18803,
+          "char_end": 18814,
+          "heading": "2.3.1 Olycksplatsen",
+          "page": 23,
+          "evidence": "etongsliper och makadam. Den i huvudsak berörda växeln 468 är av typen EV-SJ50-12-1:12. Största tillåtna hastighet före Lyviksvägen är 80 km/tim. Från Lyviksvägen och över platsen för urspårningen är den största tillåtna hastigheten 70 km/tim. Från ca"
+        },
+        {
+          "surface": "Lyviksvägen",
+          "char_start": 18834,
+          "char_end": 18845,
+          "heading": "2.3.1 Olycksplatsen",
+          "page": 23,
+          "evidence": "huvudsak berörda växeln 468 är av typen EV-SJ50-12-1:12. Största tillåtna hastighet före Lyviksvägen är 80 km/tim. Från Lyviksvägen och över platsen för urspårningen är den största tillåtna hastigheten 70 km/tim. Från ca 300 meter söder om och fram mo"
+        },
+        {
+          "surface": "Lyviksvägen",
+          "char_start": 18967,
+          "char_end": 18978,
+          "heading": "2.3.1 Olycksplatsen",
+          "page": 23,
+          "evidence": "ch över platsen för urspårningen är den största tillåtna hastigheten 70 km/tim. Från ca 300 meter söder om och fram mot Lyviksvägen identifierade haverikommissionen olika mindre islagsmärken på betongslipers utan synbar systematik (se figur 10). Figur"
+        },
+        {
+          "surface": "Plankorsningen Lyviksvägen",
+          "char_start": 19176,
+          "char_end": 19203,
+          "heading": "2.3.1 Olycksplatsen",
+          "page": 23,
+          "evidence": "tan synbar systematik (se figur 10). Figur 10. Bild mot olycksplatsen med islagsmärken synliga på den närmaste slipern. Plankorsningen Lyviksvägen har en överfart för vägtrafik vid km 70+722 och en gång- och cykelväg vid km 70+710 (se figur 11 och 13). I vägö"
+        },
+        {
+          "surface": "Lyviksvägen",
+          "char_start": 19192,
+          "char_end": 19203,
+          "heading": "2.3.1 Olycksplatsen",
+          "page": 23,
+          "evidence": "matik (se figur 10). Figur 10. Bild mot olycksplatsen med islagsmärken synliga på den närmaste slipern. Plankorsningen Lyviksvägen har en överfart för vägtrafik vid km 70+722 och en gång- och cykelväg vid km 70+710 (se figur 11 och 13). I vägö"
+        },
+        {
+          "surface": "Lyviksvägens plankorsning",
+          "char_start": 19686,
+          "char_end": 19711,
+          "heading": "2.3.1 Olycksplatsen",
+          "page": 24,
+          "evidence": "ngelementen i vägövergången fanns inga tydliga märken eller tecken på urspårning. Figur 11. Bild mot olycksplatsen över Lyviksvägens plankorsning. Den infällda bilden visar makadamstenen i den vänstra flänsrännan. Mellan vägen och gångvägen fanns ett märke efter en"
+        },
+        {
+          "surface": "Lyviksvägen",
+          "char_start": 23906,
+          "char_end": 23917,
+          "heading": "2.3.2 Spårstatus",
+          "page": 28,
+          "evidence": "tt fel i längdmätningen med cirka 20-25 meter. Korrekt position för spårlägesfelet bedöms vara cirka km 70+720, dvs. i Lyviksvägen. Figur 20. Lyviksvägens vägövergång med markeringar av höjdskillnader i spåret. (Notera att bilden togs efter händelsen"
+        },
+        {
+          "surface": "Lyviksvägens vägövergång",
+          "char_start": 23929,
+          "char_end": 23953,
+          "heading": "2.3.2 Spårstatus",
+          "page": 28,
+          "evidence": "n med cirka 20-25 meter. Korrekt position för spårlägesfelet bedöms vara cirka km 70+720, dvs. i Lyviksvägen. Figur 20. Lyviksvägens vägövergång med markeringar av höjdskillnader i spåret. (Notera att bilden togs efter händelsen när spåret var obelastat. Spårläget"
+        },
+        {
+          "surface": "Lyviksvägen",
+          "char_start": 31061,
+          "char_end": 31072,
+          "heading": "2.4.1 Hastighet och loggfiler",
+          "page": 33,
+          "evidence": "ån 90 till 80 km/tim följt av 80 till 70 km/tim. Balisgruppen 11 för hastighetstavlan för 70 km/tim, belägen strax före Lyviksvägen, passerades i 71 km/tim. Ungefär tio meter före balisgruppen för orientering om hastighetsnedsättning till 60 km/tim"
+        },
+        {
+          "surface": "Lyviksvägen",
+          "char_start": 32255,
+          "char_end": 32266,
+          "heading": "Uteslutna orsaksfaktorer",
+          "page": 57,
+          "evidence": "s. Beträffande spåret har som framgått noterats ett antal anslag och märken på slipers före plankorsningen vid Lyviksvägen. Märkena var dock inte systematiska på ett sådant sätt att de skulle kunna vara förenliga med en urspårad axel eller et"
+        },
+        {
+          "surface": "Lyviksvägen",
+          "char_start": 33951,
+          "char_end": 33962,
+          "heading": "Urspårningen och dess orsaker",
+          "page": 58,
+          "evidence": "kommissionen starkt för att det var V5-loket som spårade ur först och att detta skedde vid passagen av spårlägesfelen i Lyviksvägen. Även om någon urspårning inte inträffade under simuleringarna så visade dessa att vänster hjul på V5-lokets ax"
+        },
+        {
+          "surface": "Lyviksvägen",
+          "char_start": 34495,
+          "char_end": 34506,
+          "heading": "Urspårningen och dess orsaker",
+          "page": 58,
+          "evidence": "bination med lateral förflyttning. Platsen med störst risk för flänsklättring sammanfaller väl med den plats i Lyviksvägen där vänster räl uppvisar ett märke efter en diagonal förflyttning av en fläns åt vänster. Platsen för urspårningen s"
+        },
+        {
+          "surface": "Lyviksvägen",
+          "char_start": 35549,
+          "char_end": 35560,
+          "heading": "Urspårningen och dess orsaker",
+          "page": 59,
+          "evidence": "Mot ovan redovisad bakgrund har haverikommissionen dragit slutsatsen att kombinationen av spårlägesfelen i Lyviksvägen och V5lokets bristande gångegenskaper orsakade en rotation kring fordonets lateralaxel ('nickande rörelser'). Rotatio"
+        },
+        {
+          "surface": "Lyviksvägen",
+          "char_start": 36128,
+          "char_end": 36139,
+          "heading": "Urspårningen och dess orsaker",
+          "page": 59,
+          "evidence": "ket ytterligare förstärker denna hypotes. Figur 48. I skissen har V5-loket (orange färg) passerat över spårlägesfelen i Lyviksvägen och spårat ur med en hjulaxel till vänster i färdriktningen. Fram till växel 468 fanns skador orsakade uppifrån"
+        }
+      ]
+    },
+    {
+      "name": "växel 468",
+      "surfaces": [
+        "växel 468",
+        "första skarvväxel 468"
+      ],
+      "category": "switch",
+      "relation": "site",
+      "relation_detail": "traversed during derailment",
+      "confidence": 1.0,
+      "mentions": [
+        {
+          "surface": "växel 468",
+          "char_start": 17735,
+          "char_end": 17745,
+          "heading": "2.2 Signal- och trafikledningssystem",
+          "page": 22,
+          "evidence": "Lyviksvägens mittspårledning kl. 02.21.44 (se figur 8-9). Fem sekunder senare belades efterföljande spårledning för växel 468. Samtidigt gick växeln ur sitt kontrollbekräftade läge. Efter ytterligare tre sekunder indikerade växel 464 på et"
+        },
+        {
+          "surface": "växel 468",
+          "char_start": 18277,
+          "char_end": 18286,
+          "heading": "2.2 Signal- och trafikledningssystem",
+          "page": 22,
+          "evidence": "nblicksbilder från Trafikverkets manöversystem med tider och kommentarer. Figur 9. Bild bakåt i tågets färdriktning mot växel 468 och Lyviksvägen som illustrerar indikeringarna i manöversystemet. ## 2.3.1 Olycksplatsen Haverikommissionen undersökte"
+        },
+        {
+          "surface": "växel 468",
+          "char_start": 20432,
+          "char_end": 20441,
+          "heading": "2.3.1 Olycksplatsen",
+          "page": 25,
+          "evidence": "tt vagnshjul (se figur 13). Figur 13. Bild mot olycksplatsen på de skadade plankorna i gång- och cykelvägen. Vidare mot växel 468 hade de fjädrande rälsbefästningarna (av typen pandrol) påverkats av en kraft uppifrån på vänster sida av respektive rä"
+        },
+        {
+          "surface": "växel 468",
+          "char_start": 20778,
+          "char_end": 20787,
+          "heading": "2.3.1 Olycksplatsen",
+          "page": 25,
+          "evidence": "Haverikommissionen har inte observerat några islagsmärken på slipers eller i makadam (se figur 14). Figur 14. Bild mot växel 468. Exempel på skadade pandrolbefästningar utmed rälerna och på skadade mellanlägg. I växel 468 fanns ett antal skador kop"
+        },
+        {
+          "surface": "växel 468",
+          "char_start": 20871,
+          "char_end": 20880,
+          "heading": "2.3.1 Olycksplatsen",
+          "page": 25,
+          "evidence": "ur 14). Figur 14. Bild mot växel 468. Exempel på skadade pandrolbefästningar utmed rälerna och på skadade mellanlägg. I växel 468 fanns ett antal skador kopplade till urspårningen. Skadorna redovisas i det följande med nummer motsvarande de"
+        },
+        {
+          "surface": "växel 468",
+          "char_start": 21598,
+          "char_end": 21607,
+          "heading": "2.3.1 Olycksplatsen",
+          "page": 26,
+          "evidence": "smärken på bultförband utanför den högra rälen på spåret som leder mot vänster, motsvarande en fläns. Figur 15. Bild av växel 468. Olika skador i numrerade delförstoringar. Figur 16. Specifika skador på bultförband i växel 468 med längsgående ränder"
+        },
+        {
+          "surface": "växel 468",
+          "char_start": 21695,
+          "char_end": 21704,
+          "heading": "2.3.1 Olycksplatsen",
+          "page": 26,
+          "evidence": "äns. Figur 15. Bild av växel 468. Olika skador i numrerade delförstoringar. Figur 16. Specifika skador på bultförband i växel 468 med längsgående ränder (vid position 1 och 6 i figur 15). Mellan tungpartiet och korsningen, över den vänstra rälen som"
+        },
+        {
+          "surface": "växel 468",
+          "char_start": 22026,
+          "char_end": 22035,
+          "heading": "2.3.1 Olycksplatsen",
+          "page": 26,
+          "evidence": "ig åt vänster (se figur 17). Figur 17. Delförstoring som visar diagonalt märke över vänster räl. Vid korsningspartiet i växel 468, mellan korsningen och moträlen på den högra rälen mot spår 3, påträffades de första tydliga skadorna direkt på slipers"
+        },
+        {
+          "surface": "växel 468",
+          "char_start": 22422,
+          "char_end": 22431,
+          "heading": "2.3.1 Olycksplatsen",
+          "page": 27,
+          "evidence": "arallellt hjul till vänster eller höger (se figur 18). Figur 18. Skador på träslipers mellan korsning och moträl. Efter växel 468 konstaterades tydliga märken i slipers och makadam. En eller flera hjulaxlar har förflyttats åt vänster i spåret. Trots"
+        },
+        {
+          "surface": "första skarvväxel 468",
+          "char_start": 23364,
+          "char_end": 23387,
+          "heading": "2.3.2 Spårstatus",
+          "page": 28,
+          "evidence": "t besiktningsanmärkningar (Bessy sp3 La) efter sådana ordinarie spårmätningar från infartssignalen km 71+035 till första skarvväxel 468 km 70+634. De två senaste mätningarna före olyckan, den 22 augusti och den 26 september 2017, genomfördes av"
+        },
+        {
+          "surface": "växel 468",
+          "char_start": 27016,
+          "char_end": 27025,
+          "heading": "2.3.2 Spårstatus",
+          "page": 31,
+          "evidence": "d på uppdrag av haverikommissionen. Mätningen redovisar ett värde varannan meter från infartsignalen La 180 till växel 468, totalt 368 meter. Spårviddsmätningen redovisar från -2 mm till +8 mm mot normalvärdet för spårvidden 1 435 mm. Notera"
+        },
+        {
+          "surface": "växel 468",
+          "char_start": 28127,
+          "char_end": 28136,
+          "heading": "2.3.2 Spårstatus",
+          "page": 31,
+          "evidence": "oterat vilket ramptal mätningen skulle ha resulterat i om tabellen fortfarande hade tillämpats. Vid en punkt strax före växel 468 uppmättes den största skevningen på 15 mm över sex meters längd vilket ger ett ramptal på 400. Följer man tabellen skul"
+        },
+        {
+          "surface": "växel 468",
+          "char_start": 28362,
+          "char_end": 28372,
+          "heading": "2.3.2 Spårstatus",
+          "page": 31,
+          "evidence": "tabellen skulle det med ett sådant obelastat mätresultat ha varit tillåtet att köra i max 50 km/tim strax före växel 468 på spår 3 i Ludvika. Trafikverket har uppgett att de inte känner till i vilken utsträckning som ramptalen använde"
+        },
+        {
+          "surface": "växel 468",
+          "char_start": 31391,
+          "char_end": 31400,
+          "heading": "2.4.1 Hastighet och loggfiler",
+          "page": 33,
+          "evidence": "ll följd av att luftslangskopplingen mellan Rd2- och V5-loket hade brustit (se figur 23). Figur 23. Bild bakåt mot växel 468 med den inringade balisgruppen för orientering om hastighetsnedsättning till 60 km/tim samt det troliga området där Rd2"
+        },
+        {
+          "surface": "växel 468",
+          "char_start": 36213,
+          "char_end": 36223,
+          "heading": "Urspårningen och dess orsaker",
+          "page": 59,
+          "evidence": "rg) passerat över spårlägesfelen i Lyviksvägen och spårat ur med en hjulaxel till vänster i färdriktningen. Fram till växel 468 fanns skador orsakade uppifrån på pandrolinfästningar till vänster om respektive räl, däremot inga märken"
+        },
+        {
+          "surface": "växel 468",
+          "char_start": 37091,
+          "char_end": 37100,
+          "heading": "Urspårningen och dess orsaker",
+          "page": 60,
+          "evidence": "mycket väl kan ha varit monterade nära det minsta tillåtna måttet 90 mm över räl (se avsnitt 2.4.4). Framme vid växel 468 har den urspårade hjulaxelns högra fläns gjort ett avtryck på första glidplanet för höger växeltunga. Det finn"
+        },
+        {
+          "surface": "växel 468",
+          "char_start": 38073,
+          "char_end": 38082,
+          "heading": "Urspårningen och dess orsaker",
+          "page": 60,
+          "evidence": "tt V5-lokets relativt höga axelvikt är orsaken till att växeltungan bockades så kraftigt. Skadorna på vissa bultar i växel 468 uppvisar randiga mönster som motsvarar de nysvarvade hjulaxlarnas flänsar på V5-loket (se figur 34). Hjulaxlar"
+        },
+        {
+          "surface": "växel 468",
+          "char_start": 38605,
+          "char_end": 38614,
+          "heading": "Urspårningen och dess orsaker",
+          "page": 60,
+          "evidence": "nolikt att det är en av V5-lokets axlar som har gått urspårad igenom växeln. Loggen från manöversystemet visar även att växel 468 skadades och gick ur sitt kontrollbekräftade läge samtidigt som växelspårledningen belades. Detta tyder på att den kraf"
+        },
+        {
+          "surface": "växel 468",
+          "char_start": 39126,
+          "char_end": 39135,
+          "heading": "Urspårningen och dess orsaker",
+          "page": 60,
+          "evidence": "ra rälen och fortsatt mellan de båda spåren (se figur 49). Figur 49. Den urspårade hjulaxelns bedömda väg genom växel 468 markerad med streckade gula linjer. Fram till korsningspartiet saknas märken i växelns träslipers. Några bultar"
+        },
+        {
+          "surface": "växel 468",
+          "char_start": 39848,
+          "char_end": 39858,
+          "heading": "Urspårningen och dess orsaker",
+          "page": 61,
+          "evidence": "er sidoförflyttningen saknas märken efter en urspårad axel i slipers och makadam. Parallellt med korsningspartiet i växel 468 upptäcktes de första skadorna i slipers, mellan rälerna mot spår 3 (se avsnitt 2.3.1). Däremot saknades märken efter"
+        },
+        {
+          "surface": "växel 468",
+          "char_start": 40532,
+          "char_end": 40541,
+          "heading": "Urspårningen och dess orsaker",
+          "page": 61,
+          "evidence": "tra sidans hjulflänsar på V5lokets axel 1 och 3 bedöms ha uppkommit när flänsarna tvingats mot utsidan av rälerna genom växel 468. ## Fortsatt händelseförlopp Under urspårningsförloppet har kopplen på Rd2- och V5-loken överbelastats av den stora fö"
+        },
+        {
+          "surface": "växel 468",
+          "char_start": 41372,
+          "char_end": 41381,
+          "heading": "Fortsatt händelseförlopp",
+          "page": 62,
+          "evidence": "eddes före balisgruppen för orientering om sänkt hastighet till 60 km/tim, vilken är belägen vid km 70+625, strax efter växel 468 (se figur 23). Haverikommissionen gör därför bedömningen att separationen mellan Rd2och V5-loket inträffade i eller dir"
+        },
+        {
+          "surface": "växel 468",
+          "char_start": 41511,
+          "char_end": 41520,
+          "heading": "Fortsatt händelseförlopp",
+          "page": 62,
+          "evidence": "23). Haverikommissionen gör därför bedömningen att separationen mellan Rd2och V5-loket inträffade i eller direkt efter växel 468 (se figur 50). Figur 50. Under passage av växel 468 spårade V5-loket ur med flera hjulaxlar och började förskjuta sig"
+        },
+        {
+          "surface": "växel 468",
+          "char_start": 41563,
+          "char_end": 41572,
+          "heading": "Fortsatt händelseförlopp",
+          "page": 62,
+          "evidence": "separationen mellan Rd2och V5-loket inträffade i eller direkt efter växel 468 (se figur 50). Figur 50. Under passage av växel 468 spårade V5-loket ur med flera hjulaxlar och började förskjuta sig åt vänster i spåret. Kopplet lossnade till f"
+        },
+        {
+          "surface": "växel 468",
+          "char_start": 41809,
+          "char_end": 41818,
+          "heading": "Fortsatt händelseförlopp",
+          "page": 62,
+          "evidence": "följd av sidoförskjutningen från det dragande Rd2-loket (som fortsatte på spår 3 ytterligare ca 450 meter). Efter växel 468 ökar skadorna i makadamen och betongsliprarna mellan rälerna uppvisar påverkan av flera urspårade axlar som gra"
+        },
+        {
+          "surface": "växel 468",
+          "char_start": 42251,
+          "char_end": 42261,
+          "heading": "Fortsatt händelseförlopp",
+          "page": 62,
+          "evidence": "direkt ner till marknivå. Manöverloggen visar att växel 464 lämnade sitt kontrollbekräftade läge tre sekunder efter växel 468. Av det drar haverikommissionen slutsatsen att V5-loket i detta skede har förflyttat sig till vänster i sidled, i"
+        }
+      ]
+    },
+    {
+      "name": "växel 464",
+      "surfaces": [
+        "växel 464"
+      ],
+      "category": "switch",
+      "relation": "site",
+      "relation_detail": "damaged by derailed locomotive",
+      "confidence": 1.0,
+      "mentions": [
+        {
+          "surface": "växel 464",
+          "char_start": 17850,
+          "char_end": 17859,
+          "heading": "2.2 Signal- och trafikledningssystem",
+          "page": 22,
+          "evidence": "för växel 468. Samtidigt gick växeln ur sitt kontrollbekräftade läge. Efter ytterligare tre sekunder indikerade växel 464 på ett intilliggande spår att den gick ur kontroll, sannolikt till följd av att växelmotorn, placerad på sidan mot spår"
+        },
+        {
+          "surface": "växel 464",
+          "char_start": 42182,
+          "char_end": 42191,
+          "heading": "Fortsatt händelseförlopp",
+          "page": 62,
+          "evidence": "n har skadats. Hjulaxlarna förhindrades därför inte längre att komma direkt ner till marknivå. Manöverloggen visar att växel 464 lämnade sitt kontrollbekräftade läge tre sekunder efter växel 468. Av det drar haverikommissionen slutsatsen a"
+        },
+        {
+          "surface": "växel 464",
+          "char_start": 42434,
+          "char_end": 42443,
+          "heading": "Fortsatt händelseförlopp",
+          "page": 62,
+          "evidence": "V5-loket i detta skede har förflyttat sig till vänster i sidled, i eller utanför spår 3, och kört över växelmotorn till växel 464. Därefter har V5-loket fortsatt att vrida sig utåt vänster från spår 3 tills loket har fastnat i makadamen mot intillig"
+        }
+      ]
+    },
+    {
+      "name": "infartssignal La 180",
+      "surfaces": [
+        "infartsignal La 180",
+        "infartssignalen La 180",
+        "infartssignalen",
+        "La 180",
+        "infartssignalen km 71+035"
+      ],
+      "category": "signal",
+      "relation": "route_point",
+      "relation_detail": "entry signal passed by train",
+      "confidence": 0.95,
+      "mentions": [
+        {
+          "surface": "infartssignalen",
+          "char_start": 23329,
+          "char_end": 23344,
+          "heading": "2.3.2 Spårstatus",
+          "page": 28,
+          "evidence": "ag av haverikommissionen granskat besiktningsanmärkningar (Bessy sp3 La) efter sådana ordinarie spårmätningar från infartssignalen km 71+035 till första skarvväxel 468 km 70+634. De två senaste mätningarna före olyckan, den 22 augusti"
+        },
+        {
+          "surface": "infartssignalen km 71+035",
+          "char_start": 23329,
+          "char_end": 23356,
+          "heading": "2.3.2 Spårstatus",
+          "page": 28,
+          "evidence": "ag av haverikommissionen granskat besiktningsanmärkningar (Bessy sp3 La) efter sådana ordinarie spårmätningar från infartssignalen km 71+035 till första skarvväxel 468 km 70+634. De två senaste mätningarna före olyckan, den 22 augusti och den 26"
+        },
+        {
+          "surface": "La 180",
+          "char_start": 27004,
+          "char_end": 27010,
+          "heading": "2.3.2 Spårstatus",
+          "page": 31,
+          "evidence": "och spårvidd på uppdrag av haverikommissionen. Mätningen redovisar ett värde varannan meter från infartsignalen La 180 till växel 468, totalt 368 meter. Spårviddsmätningen redovisar från -2 mm till +8 mm mot normalvärdet för spårvidden 1"
+        }
+      ]
+    },
+    {
+      "name": "km 70+710",
+      "surfaces": [
+        "70+710",
+        "km 70+710",
+        "70+710 km-punkt"
+      ],
+      "category": "kilometre post",
+      "relation": "site",
+      "relation_detail": "derailment location",
+      "confidence": 1.0,
+      "mentions": [
+        {
+          "surface": "70+710",
+          "char_start": 1696,
+          "char_end": 1702,
+          "heading": "Slutrapport RJ 2019:02",
+          "page": 7,
+          "evidence": "1 = Den 12 oktober 2017, kl. 02.22 Driftplatsen Ludvika, Dalarnas län, i längdmätningen. Hastighet vid händelsen:, 1 = 70+710 km-punkt 70 km/tim. Största tillåtna hastighet:, 1 = 70 km/tim. Väder:, 1 = Sex plusgrader och regn. Personskador:, 1 ="
+        },
+        {
+          "surface": "70+710 km-punkt",
+          "char_start": 1696,
+          "char_end": 1711,
+          "heading": "Slutrapport RJ 2019:02",
+          "page": 7,
+          "evidence": "1 = Den 12 oktober 2017, kl. 02.22 Driftplatsen Ludvika, Dalarnas län, i längdmätningen. Hastighet vid händelsen:, 1 = 70+710 km-punkt 70 km/tim. Största tillåtna hastighet:, 1 = 70 km/tim. Väder:, 1 = Sex plusgrader och regn. Personskador:, 1 = Inga. Sk"
+        },
+        {
+          "surface": "km 70+710",
+          "char_start": 19285,
+          "char_end": 19294,
+          "heading": "2.3.1 Olycksplatsen",
+          "page": 23,
+          "evidence": "e slipern. Plankorsningen Lyviksvägen har en överfart för vägtrafik vid km 70+722 och en gång- och cykelväg vid km 70+710 (se figur 11 och 13). I vägövergångens gummiklädda flänsrännor fanns två makadamstenar, en i varje flänsränna, med"
+        },
+        {
+          "surface": "70+710",
+          "char_start": 19288,
+          "char_end": 19294,
+          "heading": "2.3.1 Olycksplatsen",
+          "page": 23,
+          "evidence": "lipern. Plankorsningen Lyviksvägen har en överfart för vägtrafik vid km 70+722 och en gång- och cykelväg vid km 70+710 (se figur 11 och 13). I vägövergångens gummiklädda flänsrännor fanns två makadamstenar, en i varje flänsränna, med"
+        }
+      ]
+    },
+    {
+      "name": "km 70+722",
+      "surfaces": [
+        "km 70+722",
+        "70+722"
+      ],
+      "category": "kilometre post",
+      "relation": "site",
+      "relation_detail": "level crossing road crossing position",
+      "confidence": 1.0,
+      "mentions": [
+        {
+          "surface": "km 70+722",
+          "char_start": 19245,
+          "char_end": 19254,
+          "heading": "2.3.1 Olycksplatsen",
+          "page": 23,
+          "evidence": "med islagsmärken synliga på den närmaste slipern. Plankorsningen Lyviksvägen har en överfart för vägtrafik vid km 70+722 och en gång- och cykelväg vid km 70+710 (se figur 11 och 13). I vägövergångens gummiklädda flänsrännor fanns två makada"
+        },
+        {
+          "surface": "70+722",
+          "char_start": 19248,
+          "char_end": 19254,
+          "heading": "2.3.1 Olycksplatsen",
+          "page": 23,
+          "evidence": "d islagsmärken synliga på den närmaste slipern. Plankorsningen Lyviksvägen har en överfart för vägtrafik vid km 70+722 och en gång- och cykelväg vid km 70+710 (se figur 11 och 13). I vägövergångens gummiklädda flänsrännor fanns två makada"
+        }
+      ]
+    },
+    {
+      "name": "km 70+720",
+      "surfaces": [
+        "km 70+720",
+        "70+720"
+      ],
+      "category": "kilometre post",
+      "relation": "site",
+      "relation_detail": "track defect location",
+      "confidence": 1.0,
+      "mentions": [
+        {
+          "surface": "km 70+720",
+          "char_start": 23888,
+          "char_end": 23897,
+          "heading": "2.3.2 Spårstatus",
+          "page": 28,
+          "evidence": "ätresultatet har ett fel i längdmätningen med cirka 20-25 meter. Korrekt position för spårlägesfelet bedöms vara cirka km 70+720, dvs. i Lyviksvägen. Figur 20. Lyviksvägens vägövergång med markeringar av höjdskillnader i spåret. (Notera att bilden"
+        },
+        {
+          "surface": "70+720",
+          "char_start": 23891,
+          "char_end": 23897,
+          "heading": "2.3.2 Spårstatus",
+          "page": 28,
+          "evidence": "esultatet har ett fel i längdmätningen med cirka 20-25 meter. Korrekt position för spårlägesfelet bedöms vara cirka km 70+720, dvs. i Lyviksvägen. Figur 20. Lyviksvägens vägövergång med markeringar av höjdskillnader i spåret. (Notera att bilden"
+        },
+        {
+          "surface": "70+720",
+          "char_start": 26250,
+          "char_end": 26256,
+          "heading": "2.3.2 Spårstatus",
+          "page": 30,
+          "evidence": "ena närmast före och efter felen. 70+716,1, Höjd kortvåg vänster = + 11,9 mm. 70+716,1, Höjd kortvåg höger = + 9,2 mm. 70+720,4, Höjd kortvåg vänster = - 20,1 mm. 70+720,4, Höjd kortvåg höger = - 21,0 mm. 70+724,6, Höjd kortvåg vänster = + 11,2"
+        },
+        {
+          "surface": "70+720",
+          "char_start": 26294,
+          "char_end": 26300,
+          "heading": "2.3.2 Spårstatus",
+          "page": 30,
+          "evidence": "Höjd kortvåg vänster = + 11,9 mm. 70+716,1, Höjd kortvåg höger = + 9,2 mm. 70+720,4, Höjd kortvåg vänster = - 20,1 mm. 70+720,4, Höjd kortvåg höger = - 21,0 mm. 70+724,6, Höjd kortvåg vänster = + 11,2 mm. 70+724,6, Höjd kortvåg höger = + 16,1 mm"
+        },
+        {
+          "surface": "km 70+720",
+          "char_start": 26636,
+          "char_end": 26645,
+          "heading": "2.3.2 Spårstatus",
+          "page": 31,
+          "evidence": "Notera att diagrammet och mätvärdena ska justeras ca 20 meter åt höger, dvs. att UH2felen fysiskt är positionerade vid km 70+720. Notera också att kurvorna har positiva värden uppåt och negativa neråt, dvs. visar de faktiska höjdfelen 'upp och ner'"
+        },
+        {
+          "surface": "70+720",
+          "char_start": 26639,
+          "char_end": 26645,
+          "heading": "2.3.2 Spårstatus",
+          "page": 31,
+          "evidence": "tera att diagrammet och mätvärdena ska justeras ca 20 meter åt höger, dvs. att UH2felen fysiskt är positionerade vid km 70+720. Notera också att kurvorna har positiva värden uppåt och negativa neråt, dvs. visar de faktiska höjdfelen 'upp och ner'"
+        }
+      ]
+    },
+    {
+      "name": "km 70+634",
+      "surfaces": [
+        "km 70+634",
+        "70+634"
+      ],
+      "category": "kilometre post",
+      "relation": "site",
+      "relation_detail": "location of switch 468",
+      "confidence": 1.0,
+      "mentions": [
+        {
+          "surface": "km 70+634",
+          "char_start": 23388,
+          "char_end": 23397,
+          "heading": "2.3.2 Spårstatus",
+          "page": 28,
+          "evidence": "r (Bessy sp3 La) efter sådana ordinarie spårmätningar från infartssignalen km 71+035 till första skarvväxel 468 km 70+634. De två senaste mätningarna före olyckan, den 22 augusti och den 26 september 2017, genomfördes av Infranord"
+        },
+        {
+          "surface": "70+634",
+          "char_start": 23391,
+          "char_end": 23397,
+          "heading": "2.3.2 Spårstatus",
+          "page": 28,
+          "evidence": "Bessy sp3 La) efter sådana ordinarie spårmätningar från infartssignalen km 71+035 till första skarvväxel 468 km 70+634. De två senaste mätningarna före olyckan, den 22 augusti och den 26 september 2017, genomfördes av Infranord"
+        }
+      ]
+    },
+    {
+      "name": "km 70+625",
+      "surfaces": [
+        "km 70+625",
+        "70+625"
+      ],
+      "category": "kilometre post",
+      "relation": "site",
+      "relation_detail": "locomotive separation point",
+      "confidence": 1.0,
+      "mentions": [
+        {
+          "surface": "km 70+625",
+          "char_start": 31199,
+          "char_end": 31209,
+          "heading": "2.4.1 Hastighet och loggfiler",
+          "page": 33,
+          "evidence": "rades i 71 km/tim. Ungefär tio meter före balisgruppen för orientering om hastighetsnedsättning till 60 km/tim vid km 70+625 sjönk huvudledningstrycket under 3,5 bar, troligtvis till följd av att luftslangskopplingen mellan Rd2- och"
+        },
+        {
+          "surface": "70+625",
+          "char_start": 31203,
+          "char_end": 31209,
+          "heading": "2.4.1 Hastighet och loggfiler",
+          "page": 33,
+          "evidence": "s i 71 km/tim. Ungefär tio meter före balisgruppen för orientering om hastighetsnedsättning till 60 km/tim vid km 70+625 sjönk huvudledningstrycket under 3,5 bar, troligtvis till följd av att luftslangskopplingen mellan Rd2- och"
+        },
+        {
+          "surface": "km 70+625",
+          "char_start": 41349,
+          "char_end": 41358,
+          "heading": "Fortsatt händelseförlopp",
+          "page": 62,
+          "evidence": "att en nödbromsning inleddes före balisgruppen för orientering om sänkt hastighet till 60 km/tim, vilken är belägen vid km 70+625, strax efter växel 468 (se figur 23). Haverikommissionen gör därför bedömningen att separationen mellan Rd2och V5-loket"
+        },
+        {
+          "surface": "70+625",
+          "char_start": 41352,
+          "char_end": 41358,
+          "heading": "Fortsatt händelseförlopp",
+          "page": 62,
+          "evidence": "en nödbromsning inleddes före balisgruppen för orientering om sänkt hastighet till 60 km/tim, vilken är belägen vid km 70+625, strax efter växel 468 (se figur 23). Haverikommissionen gör därför bedömningen att separationen mellan Rd2och V5-loket"
+        }
+      ]
+    },
+    {
+      "name": "km 71+035",
+      "surfaces": [
+        "km 71+035",
+        "71+035"
+      ],
+      "category": "kilometre post",
+      "relation": "route_point",
+      "relation_detail": "entry signal position",
+      "confidence": 1.0,
+      "mentions": [
+        {
+          "surface": "km 71+035",
+          "char_start": 23346,
+          "char_end": 23356,
+          "heading": "2.3.2 Spårstatus",
+          "page": 28,
+          "evidence": "missionen granskat besiktningsanmärkningar (Bessy sp3 La) efter sådana ordinarie spårmätningar från infartssignalen km 71+035 till första skarvväxel 468 km 70+634. De två senaste mätningarna före olyckan, den 22 augusti och den 26"
+        },
+        {
+          "surface": "71+035",
+          "char_start": 23350,
+          "char_end": 23356,
+          "heading": "2.3.2 Spårstatus",
+          "page": 28,
+          "evidence": "ionen granskat besiktningsanmärkningar (Bessy sp3 La) efter sådana ordinarie spårmätningar från infartssignalen km 71+035 till första skarvväxel 468 km 70+634. De två senaste mätningarna före olyckan, den 22 augusti och den 26"
+        }
+      ]
+    }
+  ]
+}

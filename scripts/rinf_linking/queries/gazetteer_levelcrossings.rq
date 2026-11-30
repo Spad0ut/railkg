@@ -1,0 +1,13 @@
+# Level-crossing rows with source graph and canonical URI
+
+PREFIX era: <http://data.europa.eu/949/>
+PREFIX rdfs: <http://www.w3.org/2000/01/rdf-schema#>
+
+SELECT ?graph ?version_uri (STR(?label) AS ?name_raw) ?canonical
+WHERE {
+  GRAPH ?graph {
+    ?version_uri a era:LevelCrossing ;
+                 rdfs:label ?label .
+    OPTIONAL { ?version_uri era:canonicalURI ?canonical }
+  }
+}

@@ -1,0 +1,1432 @@
+{
+  "doc_id": "AT-5492",
+  "model_version": "gemini-3.7-flash",
+  "entities": [
+    {
+      "name": "Schwechat",
+      "surfaces": [
+        "Schwechat",
+        "Betriebsstelle Schwechat",
+        "Gs"
+      ],
+      "category": "station",
+      "relation": "site",
+      "relation_detail": "station where the accident occurred",
+      "confidence": 1.0,
+      "mentions": [
+        {
+          "surface": "Gs",
+          "char_start": 80,
+          "char_end": 82,
+          "heading": "Hergang",
+          "page": 9,
+          "evidence": "## Hergang Am Dienstag den 18. April 2017 wurde eine gezogene Verschubfahrt von Gs Gleis 507 nach Kls Gleis 305 durchgeführt. Im Zuge der Verschubvorbereitung wurde ein Hemmschuh, welcher als Sicherungs"
+        },
+        {
+          "surface": "Betriebsstelle Schwechat",
+          "char_start": 1880,
+          "char_end": 1904,
+          "heading": "Abbildung 4 Lageskizze Betriebsstelle Schwechat",
+          "page": 13,
+          "evidence": "an Fahrzeugen und Ladegut' aufgeschlüsselt. Es wurden keine Personen verletzt oder getötet. ## Abbildung 4 Lageskizze Betriebsstelle Schwechat Quelle: IB/SUB Abbildung 4 zeigt einen Ausschnitt aus der Lageskizze der Betriebsstelle Schwechat. Die Weiche 203, in w"
+        },
+        {
+          "surface": "Schwechat",
+          "char_start": 1895,
+          "char_end": 1904,
+          "heading": "Abbildung 4 Lageskizze Betriebsstelle Schwechat",
+          "page": 13,
+          "evidence": "und Ladegut' aufgeschlüsselt. Es wurden keine Personen verletzt oder getötet. ## Abbildung 4 Lageskizze Betriebsstelle Schwechat Quelle: IB/SUB Abbildung 4 zeigt einen Ausschnitt aus der Lageskizze der Betriebsstelle Schwechat. Die Weiche 203, in w"
+        },
+        {
+          "surface": "Betriebsstelle Schwechat",
+          "char_start": 1978,
+          "char_end": 2002,
+          "heading": "Abbildung 4 Lageskizze Betriebsstelle Schwechat",
+          "page": 13,
+          "evidence": "bbildung 4 Lageskizze Betriebsstelle Schwechat Quelle: IB/SUB Abbildung 4 zeigt einen Ausschnitt aus der Lageskizze der Betriebsstelle Schwechat. Die Weiche 203, in welcher sich der Hemmschuh verkeilte, ist rot eingekreist und beschriftet. Das Gleis 507, welches S"
+        },
+        {
+          "surface": "Schwechat",
+          "char_start": 1993,
+          "char_end": 2002,
+          "heading": "Abbildung 4 Lageskizze Betriebsstelle Schwechat",
+          "page": 13,
+          "evidence": "skizze Betriebsstelle Schwechat Quelle: IB/SUB Abbildung 4 zeigt einen Ausschnitt aus der Lageskizze der Betriebsstelle Schwechat. Die Weiche 203, in welcher sich der Hemmschuh verkeilte, ist rot eingekreist und beschriftet. Das Gleis 507, welches S"
+        },
+        {
+          "surface": "Gs",
+          "char_start": 5202,
+          "char_end": 5204,
+          "heading": "2.1 Ereignisbeschreibung",
+          "page": 27,
+          "evidence": "hend aus einem Verschubtriebfahrzeug (92 81 2016 005-8) und 17 Güterwagen [8] (siehe auch Abbildung 7) vom Gleis 507 in Gs nach Gleis 305 in Kls durchgeführt. Zweck der Verschubfahrt war die Zugbildung von Z 47860. Die auf Gleis 507 stehende"
+        },
+        {
+          "surface": "Gs",
+          "char_start": 6494,
+          "char_end": 6496,
+          "heading": "2.1 Ereignisbeschreibung",
+          "page": 27,
+          "evidence": "ltifunktional kommunizierte mit der Fahrdienstleitung und erhielt eine verbindliche Verschubwegfreimeldung von Kls nach Gs. Da weder Fahrdienstleitung noch Verschubleitung Multifunktional wussten, ob die 17 Wagen auf Gleis 505 oder Gleis 507"
+        },
+        {
+          "surface": "Gs",
+          "char_start": 6709,
+          "char_end": 6711,
+          "heading": "2.1 Ereignisbeschreibung",
+          "page": 27,
+          "evidence": "f Gleis 505 oder Gleis 507 standen, wurde das Gleis 505 als Zielgleis bekannt gegeben [19] . Auf der Fahrt von Kls nach Gs Gleis 505 befand sich die gesamte Verschubreserve auf dem Führerstand des Verschubtriebfahrzeugs. Während der Fahrt tei"
+        },
+        {
+          "surface": "Gs",
+          "char_start": 9411,
+          "char_end": 9413,
+          "heading": "2.1 Ereignisbeschreibung",
+          "page": 28,
+          "evidence": "on mit der Fahrdienstleitung, ausgehend von der Verschubleitung, in welcher die verbindliche Verschubwegfreimeldung von Gs Gleis 507 nach Kls Gleis 305 erteilt wurde. Nach zustimmender Signalisierung für die Fahrt setzte die Verschubtriebfahr"
+        },
+        {
+          "surface": "Gs",
+          "char_start": 10316,
+          "char_end": 10318,
+          "heading": "2.1 Ereignisbeschreibung",
+          "page": 29,
+          "evidence": "Eine verbindliche Verschubwegfreimeldung für eine weitere Verschubfahrt, ausgehend von Gleis 303 (Kls) nach Gleis 305 (Gs), wurde aufgrund eines vermuteten Schienenbruchs im Bereich der Weiche 205 nicht erteilt. Der am Gleis liegengebliebene"
+        },
+        {
+          "surface": "Schwechat",
+          "char_start": 20576,
+          "char_end": 20585,
+          "heading": "Tabelle 7 Notfallverfahren Eisenbahn",
+          "page": 48,
+          "evidence": "eibung = NOKO setzt sich telefonisch mit der Tfzf des Z 698 in Verbindung und fragt ob es Unregelmäßigkeiten im Bereich Schwechat gegeben hat  Auskunft: keine Unregelmäßigkeiten [19]. -, Beschreibung = NOKO versucht Tfzf Z 9046 zu erreichen  nicht"
+        },
+        {
+          "surface": "Gs",
+          "char_start": 21500,
+          "char_end": 21502,
+          "heading": "6.4.1 Verbindliche Verschubwegfreimeldung auf Gleis 505",
+          "page": 55,
+          "evidence": "ekanntgabe hinsichtlich der verbindlichen Verschubwegfreimeldung vom Gleis 307 in Kls bis zum Verschubsignal 'V441R' in Gs. Es sollte das Gleis 505 in Gs befahren werden [38] . Diese Aufzeichnung fand um 14:15:36 Uhr statt, dauerte 74 Sekunde"
+        },
+        {
+          "surface": "Gs",
+          "char_start": 21531,
+          "char_end": 21533,
+          "heading": "6.4.1 Verbindliche Verschubwegfreimeldung auf Gleis 505",
+          "page": 55,
+          "evidence": "bindlichen Verschubwegfreimeldung vom Gleis 307 in Kls bis zum Verschubsignal 'V441R' in Gs. Es sollte das Gleis 505 in Gs befahren werden [38] . Diese Aufzeichnung fand um 14:15:36 Uhr statt, dauerte 74 Sekunden und ist mit der Identifikatio"
+        },
+        {
+          "surface": "Gs",
+          "char_start": 23239,
+          "char_end": 23241,
+          "heading": "Befragung durch SUB",
+          "page": 58,
+          "evidence": "ltifunktional. Die Verschubleitung Multifunktional gab an, dass ca. um 14:00 Uhr das Verschubtriebfahrzeug von Kls nach Gs bewegt wurde. Alle drei Mitarbeiter:innen (Verschubleitung Multifunktional, Verschubleitung und Verschubtriebfahrzeugfü"
+        },
+        {
+          "surface": "Gs",
+          "char_start": 26592,
+          "char_end": 26594,
+          "heading": "Befragung durch SUB",
+          "page": 60,
+          "evidence": "ine außergewöhnlichen 'Zustände' oder Vorfälle. Die Verschubleitung gab an, dass das Verschubtriebfahrzeug von Kls nach Gs bewegt wurde. Während der Fahrt nach Gs wurde der weitere Arbeitsablauf zwischen der Verschubleitung Multifunktional un"
+        },
+        {
+          "surface": "Gs",
+          "char_start": 26632,
+          "char_end": 26634,
+          "heading": "Befragung durch SUB",
+          "page": 60,
+          "evidence": "rfälle. Die Verschubleitung gab an, dass das Verschubtriebfahrzeug von Kls nach Gs bewegt wurde. Während der Fahrt nach Gs wurde der weitere Arbeitsablauf zwischen der Verschubleitung Multifunktional und der Verschubleitung besprochen. Alle d"
+        },
+        {
+          "surface": "Schwechat",
+          "char_start": 33531,
+          "char_end": 33540,
+          "heading": "6.6.7 Befragung Notfallkoordination (NOKO)",
+          "page": 63,
+          "evidence": "ebfahrzeugführung des Z 698 telefonisch kontaktiert hätte um sich zu erkundigen, ob diese Unregelmäßigkeiten im Bereich Schwechat bemerkt hätte. Die Triebfahrzeugführung verneinte und fügte hinzu, dass auch zum Zeitpunkt des Anrufes keine Ungewöhnli"
+        },
+        {
+          "surface": "Betriebsstelle Schwechat",
+          "char_start": 35160,
+          "char_end": 35184,
+          "heading": "6.8.2 Wagentechnische Untersuchung Z 698",
+          "page": 67,
+          "evidence": "getauscht wurden Aufgrund dessen, dass die Triebfahrzeugführung des Z 698 keine Unregelmäßigkeiten beim Durchfahren der Betriebsstelle Schwechat und in weiterer Folge auch keine Unregelmäßigkeiten in der Laufruhe feststellen konnte, war für das EVU 1 nicht klar, o"
+        },
+        {
+          "surface": "Schwechat",
+          "char_start": 35175,
+          "char_end": 35184,
+          "heading": "6.8.2 Wagentechnische Untersuchung Z 698",
+          "page": 67,
+          "evidence": "n Aufgrund dessen, dass die Triebfahrzeugführung des Z 698 keine Unregelmäßigkeiten beim Durchfahren der Betriebsstelle Schwechat und in weiterer Folge auch keine Unregelmäßigkeiten in der Laufruhe feststellen konnte, war für das EVU 1 nicht klar, o"
+        },
+        {
+          "surface": "Betriebsstelle Schwechat",
+          "char_start": 36157,
+          "char_end": 36181,
+          "heading": "Abbildung 24 Werkstättenbericht auszugsweise",
+          "page": 68,
+          "evidence": "en Tausch der Radsätze ersichtlich. Aufgrund dessen, dass für das EVU 2 nicht klar war, ob der Zug den Hemmschuh in der Betriebsstelle Schwechat überfahren hat oder nicht, wurde die Garnitur nicht sofort eingezogen. Erst nach einem gemeinschaftlichen Lokalaugensch"
+        },
+        {
+          "surface": "Schwechat",
+          "char_start": 36172,
+          "char_end": 36181,
+          "heading": "Abbildung 24 Werkstättenbericht auszugsweise",
+          "page": 68,
+          "evidence": "adsätze ersichtlich. Aufgrund dessen, dass für das EVU 2 nicht klar war, ob der Zug den Hemmschuh in der Betriebsstelle Schwechat überfahren hat oder nicht, wurde die Garnitur nicht sofort eingezogen. Erst nach einem gemeinschaftlichen Lokalaugensch"
+        }
+      ]
+    },
+    {
+      "name": "Weiche 203",
+      "surfaces": [
+        "Weiche 203",
+        "W. 203"
+      ],
+      "category": "switch",
+      "relation": "site",
+      "relation_detail": "switch where scotch block wedged and trains derailed",
+      "confidence": 1.0,
+      "mentions": [
+        {
+          "surface": "Weiche 203",
+          "char_start": 520,
+          "char_end": 530,
+          "heading": "Hergang",
+          "page": 9,
+          "evidence": "fernte Hemmschuh, im Zuge der Verschubfahrt von km 12,500 bis km 12,266 mitgeschliffen, wo sich dieser im Herzstück der Weiche 203 verkeilte. Der Hemmschuh wurde in seiner verkeilten Position von der dritten Achse des ersten Wagens und den restlichen"
+        },
+        {
+          "surface": "Weiche 203",
+          "char_start": 1148,
+          "char_end": 1158,
+          "heading": "Hergang",
+          "page": 9,
+          "evidence": "einen:eine Mitarbeiter:in der SAE des IB welche:r im Zuge der Besichtigung den verkeilten Hemmschuh im Weichenherz der Weiche 203 entdeckte. ## Folgen Durch das Mitschleifen und anschließende Verkeilen des Hemmschuhs wurde die Infrastruktur leicht"
+        },
+        {
+          "surface": "Weiche 203",
+          "char_start": 2008,
+          "char_end": 2018,
+          "heading": "Abbildung 4 Lageskizze Betriebsstelle Schwechat",
+          "page": 13,
+          "evidence": "stelle Schwechat Quelle: IB/SUB Abbildung 4 zeigt einen Ausschnitt aus der Lageskizze der Betriebsstelle Schwechat. Die Weiche 203, in welcher sich der Hemmschuh verkeilte, ist rot eingekreist und beschriftet. Das Gleis 507, welches Startpunkt der Ve"
+        },
+        {
+          "surface": "Weiche 203",
+          "char_start": 2298,
+          "char_end": 2308,
+          "heading": "Abbildung 4 Lageskizze Betriebsstelle Schwechat",
+          "page": 13,
+          "evidence": "ngekreist und beschriftet. Ein Teil des Verschubwegs, ausgehend vom Gleis 507, verlief über die Weiche 206, Weiche 205, Weiche 203 und Weiche 202 auf das Gleis 421. Dieser ist orange dargestellt und beschriftet. Quelle: IB Abbildung 5 zeigt den Auszu"
+        },
+        {
+          "surface": "Weiche 203",
+          "char_start": 10596,
+          "char_end": 10606,
+          "heading": "2.1 Ereignisbeschreibung",
+          "page": 29,
+          "evidence": "Verschubfahrt von Gleis 507 nach Gleis 305 vom km 12,500 bis km 12,266 mitgeschliffen, verkeilte sich im Herzstück der Weiche 203 und wurde von 66 Achsen der Verschubfahrt überstiegen. Die Verschubfahrt hatte zum Zeitpunkt des Mitschleifens und ansc"
+        },
+        {
+          "surface": "Weiche 203",
+          "char_start": 11086,
+          "char_end": 11096,
+          "heading": "2.1 Ereignisbeschreibung",
+          "page": 29,
+          "evidence": "s entgleist. Es folgte ein selbsttätiges Wiedereingleisen der Radscheiben. In weiterer Folge wurde der im Herzstück der Weiche 203 verkeilte Hemmschuh von Z 698, Z 9046 und Z 24598 jeweils mit allen rechten Rädern überfahren. Auch diese Züge haben di"
+        },
+        {
+          "surface": "Weiche 203",
+          "char_start": 11423,
+          "char_end": 11433,
+          "heading": "2.1 Ereignisbeschreibung",
+          "page": 29,
+          "evidence": "nfalls als entgleist. Auch hier erfolgte ein selbsttätiges Wiedereingleisen der betroffenen Räder. Der im Herzstück der Weiche 203 verklemmte Hemmschuh wurde von keiner der Fahrten (Verschubfahrt, Z 698 und Z 9046) bemerkt. Die Triebfahrzeugführung d"
+        },
+        {
+          "surface": "Weiche 203",
+          "char_start": 15760,
+          "char_end": 15770,
+          "heading": "2.7 Bilddokumentation",
+          "page": 42,
+          "evidence": "g (siehe auch §14 (7)) 40 km/h, nicht übersteigen.' ## 2.7 Bilddokumentation Abbildung 15 Hemmschuh im Weichenherz der Weiche 203 Quelle: IB/SUB Abbildung 15 zeigt den Hemmschuh, welcher am Vorfallstag als Sicherungsmittel auf dem Gleis 507 verwende"
+        },
+        {
+          "surface": "Weiche 203",
+          "char_start": 15992,
+          "char_end": 16002,
+          "heading": "2.7 Bilddokumentation",
+          "page": 42,
+          "evidence": "Gleis 507 verwendet wurde. Der nicht entfernte Hemmschuh wurde durch die gezogene Verschubfahrt bis zum Weichenherz der Weiche 203 mitgeschliffen, in dem sich dieser anschließend verkeilte. Der Hemmschuh weist starke Deformationen auf, welche durch d"
+        },
+        {
+          "surface": "W. 203",
+          "char_start": 16310,
+          "char_end": 16316,
+          "heading": "2.7 Bilddokumentation",
+          "page": 42,
+          "evidence": "d Z 24598) entstanden sind. In gelber Farbe wurde vor Ort durch die Vorfalluntersuchung des IB auf Höhe des Hemmschuhs 'W. 203' geschrieben um die Lage des Hemmschuhs am Foto zu dokumentieren. Durch die SUB wurde in der Abbildung ein roter Fahrtr"
+        },
+        {
+          "surface": "Weiche 203",
+          "char_start": 19233,
+          "char_end": 19243,
+          "heading": "Tabelle 7 Notfallverfahren Eisenbahn",
+          "page": 48,
+          "evidence": "205 an die Fdl [38]. -, Beschreibung = Ein:e Mitarbeiter:in der Fdl verständigt NOKO über Hemmschuh im Weichenherz der Weiche 203 [19]. -, Beschreibung = NOKO korrigiert über das REM-System ursprüngliches ZSB 26 Ereignis (vermutlicher Schienenbruch)"
+        },
+        {
+          "surface": "Weiche 203",
+          "char_start": 30173,
+          "char_end": 30183,
+          "heading": "Befragung durch SUB",
+          "page": 60,
+          "evidence": "n Dienst. Nach Dienstende wurde die Verschubleitung von der Verschubleitung Multifunktional über einen Hemmschuh in der Weiche 203 informiert. ## 6.6.3 Schriftliche Meldung - Triebfahrzeugführung Verschub (Z 47860) Eine schriftliche Meldung [39] wur"
+        },
+        {
+          "surface": "Weiche 203",
+          "char_start": 31874,
+          "char_end": 31884,
+          "heading": "6.6.7 Befragung Notfallkoordination (NOKO)",
+          "page": 63,
+          "evidence": "der Fahrdienstleitung (BFZ Stellbereich 3) informiert worden zu sein, dass Züge über einen Hemmschuh im Weichenherz der Weiche 203 gefahren sind. Da die Fahrdienstleitung vorerst einen Schienenbruch (ZSB 26 Ereignis) vermutete, wurde im REM-System di"
+        },
+        {
+          "surface": "Weiche 203",
+          "char_start": 32816,
+          "char_end": 32826,
+          "heading": "6.6.7 Befragung Notfallkoordination (NOKO)",
+          "page": 63,
+          "evidence": "ie Gleismeister:in die Notfallkoordination, dass Entgleisungsspuren zu sehen seien und ein Hemmschuh im Weichenherz der Weiche 203 stecke. Die Fahrdienstleitung Stellbereich wurde kontaktiert um Auskunft über die vorhergehenden Verschubfahrten zu erh"
+        },
+        {
+          "surface": "Weiche 203",
+          "char_start": 33066,
+          "char_end": 33076,
+          "heading": "6.6.7 Befragung Notfallkoordination (NOKO)",
+          "page": 63,
+          "evidence": "alten. Mit dieser Information konnte der zeitliche Rahmen eingegrenzt werden und die involvierten Züge (die bereits die Weiche 203 nach der Verschubfahrt überfahren haben) ausfindig gemacht werden. Die Kenntnis welche Züge betroffen waren, war der No"
+        },
+        {
+          "surface": "Weiche 203",
+          "char_start": 36657,
+          "char_end": 36667,
+          "heading": "Notfallkette",
+          "page": 76,
+          "evidence": "Notfallkoordination hatte um ca. 16:30 Uhr alle Informationen bezüglich der Lage vor Ort (Hemmschuh im Weichenherz der Weiche 203) und den betroffenen Zügen (Z 698, Z 9046 und Z 24598). Diese Informationen wurden der Vorfalluntersuchung des IB mitge"
+        },
+        {
+          "surface": "Weiche 203",
+          "char_start": 37718,
+          "char_end": 37728,
+          "heading": "Notfallkette",
+          "page": 76,
+          "evidence": "kette vom IB bis hin zu den EVU nicht einwandfrei funktioniert. Wann genau die EVU von dem Hemmschuh im Weichenherz der Weiche 203 in Kenntnis gesetzt wurden konnte nicht eruiert werden [49] . Jedoch ist die Ungewissheit ob die Züge über den Hemmschu"
+        }
+      ]
+    },
+    {
+      "name": "km 12,266",
+      "surfaces": [
+        "km 12,266"
+      ],
+      "category": "kilometre post",
+      "relation": "site",
+      "relation_detail": "location of switch 203 and derailments",
+      "confidence": 1.0,
+      "mentions": [
+        {
+          "surface": "km 12,266",
+          "char_start": 462,
+          "char_end": 471,
+          "heading": "Hergang",
+          "page": 9,
+          "evidence": "htung rechten Seite. In weiterer Folge wurde der nicht entfernte Hemmschuh, im Zuge der Verschubfahrt von km 12,500 bis km 12,266 mitgeschliffen, wo sich dieser im Herzstück der Weiche 203 verkeilte. Der Hemmschuh wurde in seiner verkeilten Position"
+        },
+        {
+          "surface": "km 12,266",
+          "char_start": 4869,
+          "char_end": 4878,
+          "heading": "1.6.2 Auszug aus IB Buchfahrplan für Z 698",
+          "page": 23,
+          "evidence": "ngefügt, welcher eine Referenz dazu hergestellt. Im Muster 2946 ist zusätzlich eine rote Linie mit kilometrischer Lage (km 12,266) zu sehen, welche sich auf die schematische Lage des verkeilten Hemmschuhs bezieht. ## 2.1 Ereignisbeschreibung Am Die"
+        },
+        {
+          "surface": "km 12,266",
+          "char_start": 10538,
+          "char_end": 10547,
+          "heading": "2.1 Ereignisbeschreibung",
+          "page": 29,
+          "evidence": "eis liegengebliebene Hemmschuh wurde bei der eingeleiteten Verschubfahrt von Gleis 507 nach Gleis 305 vom km 12,500 bis km 12,266 mitgeschliffen, verkeilte sich im Herzstück der Weiche 203 und wurde von 66 Achsen der Verschubfahrt überstiegen. Die V"
+        }
+      ]
+    },
+    {
+      "name": "km 12,500",
+      "surfaces": [
+        "km 12,500"
+      ],
+      "category": "kilometre post",
+      "relation": "site",
+      "relation_detail": "start of scotch block dragging",
+      "confidence": 1.0,
+      "mentions": [
+        {
+          "surface": "km 12,500",
+          "char_start": 448,
+          "char_end": 457,
+          "heading": "Hergang",
+          "page": 9,
+          "evidence": "er in Fahrtrichtung rechten Seite. In weiterer Folge wurde der nicht entfernte Hemmschuh, im Zuge der Verschubfahrt von km 12,500 bis km 12,266 mitgeschliffen, wo sich dieser im Herzstück der Weiche 203 verkeilte. Der Hemmschuh wurde in seiner verke"
+        },
+        {
+          "surface": "km 12,500",
+          "char_start": 10524,
+          "char_end": 10533,
+          "heading": "2.1 Ereignisbeschreibung",
+          "page": 29,
+          "evidence": "ilt. Der am Gleis liegengebliebene Hemmschuh wurde bei der eingeleiteten Verschubfahrt von Gleis 507 nach Gleis 305 vom km 12,500 bis km 12,266 mitgeschliffen, verkeilte sich im Herzstück der Weiche 203 und wurde von 66 Achsen der Verschubfahrt über"
+        }
+      ]
+    },
+    {
+      "name": "Gleis 507",
+      "surfaces": [
+        "Gleis 507"
+      ],
+      "category": "track",
+      "relation": "site",
+      "relation_detail": "start track of shunting movement",
+      "confidence": 1.0,
+      "mentions": [
+        {
+          "surface": "Gleis 507",
+          "char_start": 83,
+          "char_end": 92,
+          "heading": "Hergang",
+          "page": 9,
+          "evidence": "## Hergang Am Dienstag den 18. April 2017 wurde eine gezogene Verschubfahrt von Gs Gleis 507 nach Kls Gleis 305 durchgeführt. Im Zuge der Verschubvorbereitung wurde ein Hemmschuh, welcher als Sicherungsmittel ver"
+        },
+        {
+          "surface": "Gleis 507",
+          "char_start": 2102,
+          "char_end": 2111,
+          "heading": "Abbildung 4 Lageskizze Betriebsstelle Schwechat",
+          "page": 13,
+          "evidence": "iebsstelle Schwechat. Die Weiche 203, in welcher sich der Hemmschuh verkeilte, ist rot eingekreist und beschriftet. Das Gleis 507, welches Startpunkt der Verschubbewegung war, ist ebenfalls rot eingekreist und beschriftet. Ein Teil des Verschubwegs,"
+        },
+        {
+          "surface": "Gleis 507",
+          "char_start": 2246,
+          "char_end": 2255,
+          "heading": "Abbildung 4 Lageskizze Betriebsstelle Schwechat",
+          "page": 13,
+          "evidence": "punkt der Verschubbewegung war, ist ebenfalls rot eingekreist und beschriftet. Ein Teil des Verschubwegs, ausgehend vom Gleis 507, verlief über die Weiche 206, Weiche 205, Weiche 203 und Weiche 202 auf das Gleis 421. Dieser ist orange dargestellt un"
+        },
+        {
+          "surface": "Gleis 507",
+          "char_start": 2542,
+          "char_end": 2551,
+          "heading": "Abbildung 4 Lageskizze Betriebsstelle Schwechat",
+          "page": 14,
+          "evidence": "Auszug aus der Betriebsstellenbeschreibung Kaiserebersdorf [6] . In der Tabelle ' Neigungen größer 2,5 ‰ ' scheint das Gleis 507 nicht auf. Daher ist eine doppelte Sicherung stillstehender Fahrzeuge nicht notwendig. Die Sicherung erfolgt gemäß Anwe"
+        },
+        {
+          "surface": "Gleis 507",
+          "char_start": 5189,
+          "char_end": 5198,
+          "heading": "2.1 Ereignisbeschreibung",
+          "page": 27,
+          "evidence": "ubfahrt bestehend aus einem Verschubtriebfahrzeug (92 81 2016 005-8) und 17 Güterwagen [8] (siehe auch Abbildung 7) vom Gleis 507 in Gs nach Gleis 305 in Kls durchgeführt. Zweck der Verschubfahrt war die Zugbildung von Z 47860. Die auf Gleis 507 ste"
+        },
+        {
+          "surface": "Gleis 507",
+          "char_start": 5305,
+          "char_end": 5314,
+          "heading": "2.1 Ereignisbeschreibung",
+          "page": 27,
+          "evidence": "vom Gleis 507 in Gs nach Gleis 305 in Kls durchgeführt. Zweck der Verschubfahrt war die Zugbildung von Z 47860. Die auf Gleis 507 stehende Wagengruppe war gegen unbeabsichtigtes Bewegen gemäß Bsb Kaiserebersdorf mit einer Handbremse und vier Hemmsch"
+        },
+        {
+          "surface": "Gleis 507",
+          "char_start": 6606,
+          "char_end": 6615,
+          "heading": "2.1 Ereignisbeschreibung",
+          "page": 27,
+          "evidence": "ls nach Gs. Da weder Fahrdienstleitung noch Verschubleitung Multifunktional wussten, ob die 17 Wagen auf Gleis 505 oder Gleis 507 standen, wurde das Gleis 505 als Zielgleis bekannt gegeben [19] . Auf der Fahrt von Kls nach Gs Gleis 505 befand sich d"
+        },
+        {
+          "surface": "Gleis 507",
+          "char_start": 7121,
+          "char_end": 7130,
+          "heading": "2.1 Ereignisbeschreibung",
+          "page": 28,
+          "evidence": "] . Am Gleis 505 angekommen, stieg die Verschubleitung Multifunktional ab, stellte fest, dass sich die 17 Wagen auf dem Gleis 507 befanden, setzte sich mit der Fahrdienstleitung in Verbindung und ersuchte um eine weitere Fahrt von Gleis 505 auf das"
+        },
+        {
+          "surface": "Gleis 507",
+          "char_start": 7289,
+          "char_end": 7298,
+          "heading": "2.1 Ereignisbeschreibung",
+          "page": 28,
+          "evidence": "stleitung in Verbindung und ersuchte um eine weitere Fahrt von Gleis 505 auf das ' richtige Gleis ', in diesem Fall das Gleis 507 [19] . In weiterer Folge querte die Verschubleitung Multifunktional die Gleise und öffnete bei der stehenden Wagengrupp"
+        },
+        {
+          "surface": "Gleis 507",
+          "char_start": 7424,
+          "char_end": 7433,
+          "heading": "2.1 Ereignisbeschreibung",
+          "page": 28,
+          "evidence": ". In weiterer Folge querte die Verschubleitung Multifunktional die Gleise und öffnete bei der stehenden Wagengruppe auf Gleis 507 die Handbremse am ersten Wagen und entfernte den Hemmschuh unter der ersten Achse des ersten Wagens [19] . Nach der Übe"
+        },
+        {
+          "surface": "Gleis 507",
+          "char_start": 7608,
+          "char_end": 7617,
+          "heading": "2.1 Ereignisbeschreibung",
+          "page": 28,
+          "evidence": "chuh unter der ersten Achse des ersten Wagens [19] . Nach der Überstellung des Verschubtriebfahrzeugs von Gleis 505 auf Gleis 507 über das Verschubsignal 'V441R', kuppelte die Verschubleitung Multifunktional das Verschubtriebfahrzeug mit den 17 Wage"
+        },
+        {
+          "surface": "Gleis 507",
+          "char_start": 9414,
+          "char_end": 9423,
+          "heading": "2.1 Ereignisbeschreibung",
+          "page": 28,
+          "evidence": "mit der Fahrdienstleitung, ausgehend von der Verschubleitung, in welcher die verbindliche Verschubwegfreimeldung von Gs Gleis 507 nach Kls Gleis 305 erteilt wurde. Nach zustimmender Signalisierung für die Fahrt setzte die Verschubtriebfahrzeugführun"
+        },
+        {
+          "surface": "Gleis 507",
+          "char_start": 10495,
+          "char_end": 10504,
+          "heading": "2.1 Ereignisbeschreibung",
+          "page": 29,
+          "evidence": "ich der Weiche 205 nicht erteilt. Der am Gleis liegengebliebene Hemmschuh wurde bei der eingeleiteten Verschubfahrt von Gleis 507 nach Gleis 305 vom km 12,500 bis km 12,266 mitgeschliffen, verkeilte sich im Herzstück der Weiche 203 und wurde von 66"
+        },
+        {
+          "surface": "Gleis 507",
+          "char_start": 15872,
+          "char_end": 15881,
+          "heading": "2.7 Bilddokumentation",
+          "page": 42,
+          "evidence": "erz der Weiche 203 Quelle: IB/SUB Abbildung 15 zeigt den Hemmschuh, welcher am Vorfallstag als Sicherungsmittel auf dem Gleis 507 verwendet wurde. Der nicht entfernte Hemmschuh wurde durch die gezogene Verschubfahrt bis zum Weichenherz der Weiche 20"
+        },
+        {
+          "surface": "Gleis 507",
+          "char_start": 21330,
+          "char_end": 21339,
+          "heading": "6.4.1 Verbindliche Verschubwegfreimeldung auf Gleis 505",
+          "page": 55,
+          "evidence": "nung der Verschubleitung-Multifunktional mit der Fahrdienstleitung vor, in der abgesprochen wurde, ob in Gleis 505 oder Gleis 507 eingefahren werden soll. Es folgte die Bekanntgabe hinsichtlich der verbindlichen Verschubwegfreimeldung vom Gleis 307"
+        },
+        {
+          "surface": "Gleis 507",
+          "char_start": 23663,
+          "char_end": 23672,
+          "heading": "Befragung durch SUB",
+          "page": 59,
+          "evidence": "schubwegfreimeldung auf das Gleis 505 erteilt. Die Verschubreserve fuhr auf das Gleis 505, die Wagen standen jedoch auf Gleis 507. Daher nahm die Verschubleitung Multifunktional erneut Kontakt mit der Fahrdienstleitung auf und ersuchte um eine verbi"
+        },
+        {
+          "surface": "Gleis 507",
+          "char_start": 23951,
+          "char_end": 23960,
+          "heading": "Befragung durch SUB",
+          "page": 59,
+          "evidence": "Fahrt von Gleis 505 auf 507. Die Verschubleitung Multifunktional war bei der Umstellung des Verschubtriebfahrzeuges auf Gleis 507 nicht mehr am Führerstand, da diese zum Gleis 507 ging, bei der dort abgestellten Wagengruppe einen Hemmschuh entfernte"
+        },
+        {
+          "surface": "Gleis 507",
+          "char_start": 24001,
+          "char_end": 24010,
+          "heading": "Befragung durch SUB",
+          "page": 59,
+          "evidence": "ultifunktional war bei der Umstellung des Verschubtriebfahrzeuges auf Gleis 507 nicht mehr am Führerstand, da diese zum Gleis 507 ging, bei der dort abgestellten Wagengruppe einen Hemmschuh entfernte und die Handbremse öffnete. Es wurde der Hemmschu"
+        },
+        {
+          "surface": "Gleis 507",
+          "char_start": 25218,
+          "char_end": 25227,
+          "heading": "Befragung durch SUB",
+          "page": 59,
+          "evidence": "'M-Gleisen', um die Verschubvorbereitung von ca. drei Zügen durchzuführen. Das in Bewegung setzen des Verschubteils auf Gleis 507 wurde von der Verschubleitung Multifunktional akustisch wahrgenommen, jedoch ist dieser nichts Außergewöhnliches aufgef"
+        },
+        {
+          "surface": "Gleis 507",
+          "char_start": 25717,
+          "char_end": 25726,
+          "heading": "Befragung durch SUB",
+          "page": 59,
+          "evidence": "ng beauftragt wurde den betroffenen Streckenabschnitt zu prüfen). Zum Vorfallszeitpunkt war die stehende Wagengruppe am Gleis 507 mit vier Hemmschuhen (Achse 1 und 3 bei Wagen 33 84 7933 151-8 und Achse 66 und 68 bei Wagen 33 84 7933 158-3) und eine"
+        },
+        {
+          "surface": "Gleis 507",
+          "char_start": 26994,
+          "char_end": 27003,
+          "heading": "Befragung durch SUB",
+          "page": 60,
+          "evidence": "serve waren am Führerstand. Es wurde eine Verschubbewegung auf das Gleis 505 durchgeführt, jedoch standen die Wagen auf Gleis 507. Die Umstellung auf das Gleis 507 erfolgte ohne die Verschubleitung Multifunktional, da diese zu den Wagen gegangen ist"
+        },
+        {
+          "surface": "Gleis 507",
+          "char_start": 27028,
+          "char_end": 27037,
+          "heading": "Befragung durch SUB",
+          "page": 60,
+          "evidence": "de eine Verschubbewegung auf das Gleis 505 durchgeführt, jedoch standen die Wagen auf Gleis 507. Die Umstellung auf das Gleis 507 erfolgte ohne die Verschubleitung Multifunktional, da diese zu den Wagen gegangen ist und Sicherungsmittel entfernt hat"
+        },
+        {
+          "surface": "Gleis 507",
+          "char_start": 27162,
+          "char_end": 27171,
+          "heading": "Befragung durch SUB",
+          "page": 60,
+          "evidence": "lgte ohne die Verschubleitung Multifunktional, da diese zu den Wagen gegangen ist und Sicherungsmittel entfernt hat. Am Gleis 507 wurde das Verschubtriebfahrzeug von der Verschubleitung Multifunktional straff gekuppelt. Die Verschubleitung stieg vom"
+        }
+      ]
+    },
+    {
+      "name": "Weiche 205",
+      "surfaces": [
+        "Weiche 205"
+      ],
+      "category": "switch",
+      "relation": "site",
+      "relation_detail": "switch along shunting route where irregularity was noted",
+      "confidence": 0.95,
+      "mentions": [
+        {
+          "surface": "Weiche 205",
+          "char_start": 972,
+          "char_end": 982,
+          "heading": "Hergang",
+          "page": 9,
+          "evidence": "gen auszugehen. Die Triebfahrzeugführung des Z 24598 meldete der Fahrdienstleitung eine Unregelmäßigkeit im Bereich der Weiche 205. Daraufhin verständigte die Fahrdienstleitung einen:eine Mitarbeiter:in der SAE des IB welche:r im Zuge der Besichtigun"
+        },
+        {
+          "surface": "Weiche 205",
+          "char_start": 2286,
+          "char_end": 2296,
+          "heading": "Abbildung 4 Lageskizze Betriebsstelle Schwechat",
+          "page": 13,
+          "evidence": "falls rot eingekreist und beschriftet. Ein Teil des Verschubwegs, ausgehend vom Gleis 507, verlief über die Weiche 206, Weiche 205, Weiche 203 und Weiche 202 auf das Gleis 421. Dieser ist orange dargestellt und beschriftet. Quelle: IB Abbildung 5 zei"
+        },
+        {
+          "surface": "Weiche 205",
+          "char_start": 10383,
+          "char_end": 10393,
+          "heading": "2.1 Ereignisbeschreibung",
+          "page": 29,
+          "evidence": "fahrt, ausgehend von Gleis 303 (Kls) nach Gleis 305 (Gs), wurde aufgrund eines vermuteten Schienenbruchs im Bereich der Weiche 205 nicht erteilt. Der am Gleis liegengebliebene Hemmschuh wurde bei der eingeleiteten Verschubfahrt von Gleis 507 nach Gle"
+        },
+        {
+          "surface": "Weiche 205",
+          "char_start": 11609,
+          "char_end": 11619,
+          "heading": "2.1 Ereignisbeschreibung",
+          "page": 29,
+          "evidence": "chubfahrt, Z 698 und Z 9046) bemerkt. Die Triebfahrzeugführung des Z 24598 meldete eine Unregelmäßigkeit im Bereich der Weiche 205 an die Fahrdienstleitung der BFZ. Basierend auf dieser Meldung wurde anschließend ein:e Mitarbeiter:in der SAE zur Kont"
+        },
+        {
+          "surface": "Weiche 205",
+          "char_start": 19107,
+          "char_end": 19117,
+          "heading": "Tabelle 7 Notfallverfahren Eisenbahn",
+          "page": 48,
+          "evidence": "14:56 Uhr, Beschreibung = Z 24598 überfährt den verkeilten Hemmschuh, Tfzf meldet eine Unregelmäßigkeit im Bereich der Weiche 205 an die Fdl [38]. -, Beschreibung = Ein:e Mitarbeiter:in der Fdl verständigt NOKO über Hemmschuh im Weichenherz der Weic"
+        },
+        {
+          "surface": "Weiche 205",
+          "char_start": 22441,
+          "char_end": 22451,
+          "heading": "6.4.6 Meldung Unregelmäßigkeit von der Triebfahrzeugführung des Z 24598",
+          "page": 57,
+          "evidence": "eine Unregelmäßigkeiten aufwies. Die Triebfahrzeugführung gab auf Nachfrage der Fahrdienstleitung die örtliche Lage der Weiche 205 als erste Weiche nach dem Zwischensignal bekannt [38] . Diese Aufzeichnung fand um 14:56:04 Uhr statt, dauerte 86 Sekun"
+        }
+      ]
+    },
+    {
+      "name": "Weiche 206",
+      "surfaces": [
+        "Weiche 206"
+      ],
+      "category": "switch",
+      "relation": "site",
+      "relation_detail": "switch traversed during shunting movement",
+      "confidence": 0.9,
+      "mentions": [
+        {
+          "surface": "Weiche 206",
+          "char_start": 2274,
+          "char_end": 2284,
+          "heading": "Abbildung 4 Lageskizze Betriebsstelle Schwechat",
+          "page": 13,
+          "evidence": "ar, ist ebenfalls rot eingekreist und beschriftet. Ein Teil des Verschubwegs, ausgehend vom Gleis 507, verlief über die Weiche 206, Weiche 205, Weiche 203 und Weiche 202 auf das Gleis 421. Dieser ist orange dargestellt und beschriftet. Quelle: IB Abb"
+        }
+      ]
+    },
+    {
+      "name": "Weiche 202",
+      "surfaces": [
+        "Weiche 202"
+      ],
+      "category": "switch",
+      "relation": "site",
+      "relation_detail": "switch traversed during shunting movement",
+      "confidence": 0.9,
+      "mentions": [
+        {
+          "surface": "Weiche 202",
+          "char_start": 2313,
+          "char_end": 2323,
+          "heading": "Abbildung 4 Lageskizze Betriebsstelle Schwechat",
+          "page": 13,
+          "evidence": "eschriftet. Ein Teil des Verschubwegs, ausgehend vom Gleis 507, verlief über die Weiche 206, Weiche 205, Weiche 203 und Weiche 202 auf das Gleis 421. Dieser ist orange dargestellt und beschriftet. Quelle: IB Abbildung 5 zeigt den Auszug aus der Betri"
+        }
+      ]
+    },
+    {
+      "name": "Gleis 421",
+      "surfaces": [
+        "Gleis 421"
+      ],
+      "category": "track",
+      "relation": "site",
+      "relation_detail": "track traversed during shunting movement",
+      "confidence": 0.9,
+      "mentions": [
+        {
+          "surface": "Gleis 421",
+          "char_start": 2332,
+          "char_end": 2341,
+          "heading": "Abbildung 4 Lageskizze Betriebsstelle Schwechat",
+          "page": 13,
+          "evidence": "l des Verschubwegs, ausgehend vom Gleis 507, verlief über die Weiche 206, Weiche 205, Weiche 203 und Weiche 202 auf das Gleis 421. Dieser ist orange dargestellt und beschriftet. Quelle: IB Abbildung 5 zeigt den Auszug aus der Betriebsstellenbeschrei"
+        }
+      ]
+    },
+    {
+      "name": "Verschubsignal 'V441R'",
+      "surfaces": [
+        "Verschubsignal 'V441R'",
+        "V441R"
+      ],
+      "category": "signal",
+      "relation": "site",
+      "relation_detail": "shunting signal passed during movement",
+      "confidence": 0.9,
+      "mentions": [
+        {
+          "surface": "Verschubsignal 'V441R'",
+          "char_start": 7627,
+          "char_end": 7649,
+          "heading": "2.1 Ereignisbeschreibung",
+          "page": 28,
+          "evidence": "en Achse des ersten Wagens [19] . Nach der Überstellung des Verschubtriebfahrzeugs von Gleis 505 auf Gleis 507 über das Verschubsignal 'V441R', kuppelte die Verschubleitung Multifunktional das Verschubtriebfahrzeug mit den 17 Wagen straff. Die Verschubleitung st"
+        },
+        {
+          "surface": "V441R",
+          "char_start": 7643,
+          "char_end": 7648,
+          "heading": "2.1 Ereignisbeschreibung",
+          "page": 28,
+          "evidence": "ten Wagens [19] . Nach der Überstellung des Verschubtriebfahrzeugs von Gleis 505 auf Gleis 507 über das Verschubsignal 'V441R', kuppelte die Verschubleitung Multifunktional das Verschubtriebfahrzeug mit den 17 Wagen straff. Die Verschubleitung s"
+        },
+        {
+          "surface": "Verschubsignal 'V441R'",
+          "char_start": 21474,
+          "char_end": 21496,
+          "heading": "6.4.1 Verbindliche Verschubwegfreimeldung auf Gleis 505",
+          "page": 55,
+          "evidence": "rden soll. Es folgte die Bekanntgabe hinsichtlich der verbindlichen Verschubwegfreimeldung vom Gleis 307 in Kls bis zum Verschubsignal 'V441R' in Gs. Es sollte das Gleis 505 in Gs befahren werden [38] . Diese Aufzeichnung fand um 14:15:36 Uhr statt, dauerte 74 S"
+        },
+        {
+          "surface": "V441R",
+          "char_start": 21490,
+          "char_end": 21495,
+          "heading": "6.4.1 Verbindliche Verschubwegfreimeldung auf Gleis 505",
+          "page": 55,
+          "evidence": "lgte die Bekanntgabe hinsichtlich der verbindlichen Verschubwegfreimeldung vom Gleis 307 in Kls bis zum Verschubsignal 'V441R' in Gs. Es sollte das Gleis 505 in Gs befahren werden [38] . Diese Aufzeichnung fand um 14:15:36 Uhr statt, dauerte 74"
+        }
+      ]
+    },
+    {
+      "name": "Flughafen Wien - Wien Hauptbahnhof",
+      "surfaces": [
+        "Flughafen Wien (in Fws)-Wien Hauptbahnhof (in Wbf)"
+      ],
+      "category": "line",
+      "relation": "site",
+      "relation_detail": "line section of occurrence",
+      "confidence": 0.95,
+      "mentions": [
+        {
+          "surface": "Flughafen Wien (in Fws)-Wien Hauptbahnhof (in Wbf)",
+          "char_start": 4219,
+          "char_end": 4269,
+          "heading": "1.6.2 Auszug aus IB Buchfahrplan für Z 698",
+          "page": 23,
+          "evidence": "en wurde die Strecke, für welche dieser Buchfahrplan gilt, rot unterstrichen. In diesem Fall betrifft das die Strecke ' Flughafen Wien (in Fws)-Wien Hauptbahnhof (in Wbf) '. Die Tabelle in der rechten oberen Hälfte dient als Übersicht, welche angibt, wo das zugehörige Muster für einen Zug"
+        }
+      ]
+    },
+    {
+      "name": "Kaiserebersdorf",
+      "surfaces": [
+        "Kaiserebersdorf",
+        "Kls"
+      ],
+      "category": "station",
+      "relation": "route_point",
+      "relation_detail": "destination of shunting movement",
+      "confidence": 1.0,
+      "mentions": [
+        {
+          "surface": "Kls",
+          "char_start": 98,
+          "char_end": 101,
+          "heading": "Hergang",
+          "page": 9,
+          "evidence": "## Hergang Am Dienstag den 18. April 2017 wurde eine gezogene Verschubfahrt von Gs Gleis 507 nach Kls Gleis 305 durchgeführt. Im Zuge der Verschubvorbereitung wurde ein Hemmschuh, welcher als Sicherungsmittel verwendet wu"
+        },
+        {
+          "surface": "Kaiserebersdorf",
+          "char_start": 2466,
+          "char_end": 2481,
+          "heading": "Abbildung 4 Lageskizze Betriebsstelle Schwechat",
+          "page": 14,
+          "evidence": "ser ist orange dargestellt und beschriftet. Quelle: IB Abbildung 5 zeigt den Auszug aus der Betriebsstellenbeschreibung Kaiserebersdorf [6] . In der Tabelle ' Neigungen größer 2,5 ‰ ' scheint das Gleis 507 nicht auf. Daher ist eine doppelte Sicherung stil"
+        },
+        {
+          "surface": "Kaiserebersdorf",
+          "char_start": 2764,
+          "char_end": 2779,
+          "heading": "Abbildung 4 Lageskizze Betriebsstelle Schwechat",
+          "page": 14,
+          "evidence": "icherung erfolgt gemäß Anweisung der Betriebsleitung zum § 18 des RW 30.01. (DV V3) und der Betriebsstellenbeschreibung Kaiserebersdorf. ## 1.5.4 Wagenliste für Z 24598 Abbildung 10 Wagenliste für Z 24598 Quelle: IB Der SUB liegt die für die Zugfahrt Bez"
+        },
+        {
+          "surface": "Kls",
+          "char_start": 5223,
+          "char_end": 5226,
+          "heading": "2.1 Ereignisbeschreibung",
+          "page": 27,
+          "evidence": "ubtriebfahrzeug (92 81 2016 005-8) und 17 Güterwagen [8] (siehe auch Abbildung 7) vom Gleis 507 in Gs nach Gleis 305 in Kls durchgeführt. Zweck der Verschubfahrt war die Zugbildung von Z 47860. Die auf Gleis 507 stehende Wagengruppe war gegen"
+        },
+        {
+          "surface": "Kaiserebersdorf",
+          "char_start": 5381,
+          "char_end": 5396,
+          "heading": "2.1 Ereignisbeschreibung",
+          "page": 27,
+          "evidence": "hrt war die Zugbildung von Z 47860. Die auf Gleis 507 stehende Wagengruppe war gegen unbeabsichtigtes Bewegen gemäß Bsb Kaiserebersdorf mit einer Handbremse und vier Hemmschuhen gesichert [17] . Die verwendete Handbremse wurde am ersten Wagen (33 84 7933"
+        },
+        {
+          "surface": "Kls",
+          "char_start": 6485,
+          "char_end": 6488,
+          "heading": "2.1 Ereignisbeschreibung",
+          "page": 27,
+          "evidence": "eitung Multifunktional kommunizierte mit der Fahrdienstleitung und erhielt eine verbindliche Verschubwegfreimeldung von Kls nach Gs. Da weder Fahrdienstleitung noch Verschubleitung Multifunktional wussten, ob die 17 Wagen auf Gleis 505 oder Gl"
+        },
+        {
+          "surface": "Kls",
+          "char_start": 6700,
+          "char_end": 6703,
+          "heading": "2.1 Ereignisbeschreibung",
+          "page": 27,
+          "evidence": "Wagen auf Gleis 505 oder Gleis 507 standen, wurde das Gleis 505 als Zielgleis bekannt gegeben [19] . Auf der Fahrt von Kls nach Gs Gleis 505 befand sich die gesamte Verschubreserve auf dem Führerstand des Verschubtriebfahrzeugs. Während der F"
+        },
+        {
+          "surface": "Kls",
+          "char_start": 9429,
+          "char_end": 9432,
+          "heading": "2.1 Ereignisbeschreibung",
+          "page": 28,
+          "evidence": "nstleitung, ausgehend von der Verschubleitung, in welcher die verbindliche Verschubwegfreimeldung von Gs Gleis 507 nach Kls Gleis 305 erteilt wurde. Nach zustimmender Signalisierung für die Fahrt setzte die Verschubtriebfahrzeugführung das Ver"
+        },
+        {
+          "surface": "Kls",
+          "char_start": 10179,
+          "char_end": 10182,
+          "heading": "2.1 Ereignisbeschreibung",
+          "page": 29,
+          "evidence": "triebfahrzeug auf, jedoch ohne ' Nachschau ' gehalten zu haben. Anschließend wurde die Verschubfahrt hin zum Gleis 303 (Kls) fortgesetzt. Eine verbindliche Verschubwegfreimeldung für eine weitere Verschubfahrt, ausgehend von Gleis 303 (Kls) na"
+        },
+        {
+          "surface": "Kls",
+          "char_start": 10295,
+          "char_end": 10298,
+          "heading": "2.1 Ereignisbeschreibung",
+          "page": 29,
+          "evidence": "03 (Kls) fortgesetzt. Eine verbindliche Verschubwegfreimeldung für eine weitere Verschubfahrt, ausgehend von Gleis 303 (Kls) nach Gleis 305 (Gs), wurde aufgrund eines vermuteten Schienenbruchs im Bereich der Weiche 205 nicht erteilt. Der am Gl"
+        },
+        {
+          "surface": "Kls",
+          "char_start": 21462,
+          "char_end": 21465,
+          "heading": "6.4.1 Verbindliche Verschubwegfreimeldung auf Gleis 505",
+          "page": 55,
+          "evidence": "ngefahren werden soll. Es folgte die Bekanntgabe hinsichtlich der verbindlichen Verschubwegfreimeldung vom Gleis 307 in Kls bis zum Verschubsignal 'V441R' in Gs. Es sollte das Gleis 505 in Gs befahren werden [38] . Diese Aufzeichnung fand um 1"
+        },
+        {
+          "surface": "Kls",
+          "char_start": 22966,
+          "char_end": 22969,
+          "heading": "Befragung durch SUB",
+          "page": 58,
+          "evidence": "nal führte zum Zeitpunkt des Vorfalls seit ca. 30 Jahren den Verschubdienst aus. In dieser Zeit war diese vorwiegend in Kls tätig. Am Tag des Vorfalls gab es laut eigener Aussage keine außergewöhnlichen 'Zustände' oder Vorfälle im persönlichen"
+        },
+        {
+          "surface": "Kls",
+          "char_start": 23230,
+          "char_end": 23233,
+          "heading": "Befragung durch SUB",
+          "page": 58,
+          "evidence": "eitung Multifunktional. Die Verschubleitung Multifunktional gab an, dass ca. um 14:00 Uhr das Verschubtriebfahrzeug von Kls nach Gs bewegt wurde. Alle drei Mitarbeiter:innen (Verschubleitung Multifunktional, Verschubleitung und Verschubtriebfa"
+        },
+        {
+          "surface": "Kls",
+          "char_start": 25017,
+          "char_end": 25020,
+          "heading": "Befragung durch SUB",
+          "page": 59,
+          "evidence": "n die Verschubleitung den ' Zug zu Bremsen ' (Bremsprobe), die einzelnen Wagen ' straff zu kuppeln ' und die Wagen nach Kls zu überstellen. Anschließend ging die Verschubleitung Multifunktional zu den 'M-Gleisen', um die Verschubvorbereitung v"
+        },
+        {
+          "surface": "Kls",
+          "char_start": 26310,
+          "char_end": 26313,
+          "heading": "Befragung durch SUB",
+          "page": 60,
+          "evidence": "ung war zum Zeitpunkt des Vorfalls seit ca. drei Jahren im Verschubdienst tätig. In dieser Zeit war diese vorwiegend in Kls tätig, wobei innerhalb dieser zwei Jahre mehrere Fortbildungskurse absolviert wurden. Am Tag des Vorfalls gab es im per"
+        },
+        {
+          "surface": "Kls",
+          "char_start": 26583,
+          "char_end": 26586,
+          "heading": "Befragung durch SUB",
+          "page": 60,
+          "evidence": "eitung keine außergewöhnlichen 'Zustände' oder Vorfälle. Die Verschubleitung gab an, dass das Verschubtriebfahrzeug von Kls nach Gs bewegt wurde. Während der Fahrt nach Gs wurde der weitere Arbeitsablauf zwischen der Verschubleitung Multifunkt"
+        },
+        {
+          "surface": "Kls",
+          "char_start": 29669,
+          "char_end": 29672,
+          "heading": "Befragung durch SUB",
+          "page": 60,
+          "evidence": "Verschubleitung im Bogen, mit Blick durch das Fenster, ob sich alle Achsen drehten. Die Verschubleitung gab an, dass in Kls angekommen diese von der Verschubleitung Multifunktional von einem Problem in Kenntnis gesetzt wurde und weitere Versch"
+        },
+        {
+          "surface": "Kls",
+          "char_start": 30570,
+          "char_end": 30573,
+          "heading": "6.6.3 Schriftliche Meldung - Triebfahrzeugführung Verschub (Z 47860)",
+          "page": 62,
+          "evidence": "reicher Vollbremsprobe und einem Auftrag zur Fahrt mit verbindliche Verschubwegfreimeldung den Verschubteil in Richtung Kls in Bewegung setzte. Nach ungefähr 20 m hielt die Triebfahrzeugführung den Verschubteil an, da dieser ein schleifendes G"
+        }
+      ]
+    },
+    {
+      "name": "Gleis 305",
+      "surfaces": [
+        "Gleis 305"
+      ],
+      "category": "track",
+      "relation": "route_point",
+      "relation_detail": "destination track of shunting movement",
+      "confidence": 0.95,
+      "mentions": [
+        {
+          "surface": "Gleis 305",
+          "char_start": 102,
+          "char_end": 111,
+          "heading": "Hergang",
+          "page": 9,
+          "evidence": "## Hergang Am Dienstag den 18. April 2017 wurde eine gezogene Verschubfahrt von Gs Gleis 507 nach Kls Gleis 305 durchgeführt. Im Zuge der Verschubvorbereitung wurde ein Hemmschuh, welcher als Sicherungsmittel verwendet wurde, nicht"
+        },
+        {
+          "surface": "Gleis 305",
+          "char_start": 5210,
+          "char_end": 5219,
+          "heading": "2.1 Ereignisbeschreibung",
+          "page": 27,
+          "evidence": "einem Verschubtriebfahrzeug (92 81 2016 005-8) und 17 Güterwagen [8] (siehe auch Abbildung 7) vom Gleis 507 in Gs nach Gleis 305 in Kls durchgeführt. Zweck der Verschubfahrt war die Zugbildung von Z 47860. Die auf Gleis 507 stehende Wagengruppe war"
+        },
+        {
+          "surface": "Gleis 305",
+          "char_start": 9433,
+          "char_end": 9442,
+          "heading": "2.1 Ereignisbeschreibung",
+          "page": 28,
+          "evidence": "eitung, ausgehend von der Verschubleitung, in welcher die verbindliche Verschubwegfreimeldung von Gs Gleis 507 nach Kls Gleis 305 erteilt wurde. Nach zustimmender Signalisierung für die Fahrt setzte die Verschubtriebfahrzeugführung das Verschubtrieb"
+        },
+        {
+          "surface": "Gleis 305",
+          "char_start": 10305,
+          "char_end": 10314,
+          "heading": "2.1 Ereignisbeschreibung",
+          "page": 29,
+          "evidence": "ortgesetzt. Eine verbindliche Verschubwegfreimeldung für eine weitere Verschubfahrt, ausgehend von Gleis 303 (Kls) nach Gleis 305 (Gs), wurde aufgrund eines vermuteten Schienenbruchs im Bereich der Weiche 205 nicht erteilt. Der am Gleis liegengeblie"
+        },
+        {
+          "surface": "Gleis 305",
+          "char_start": 10510,
+          "char_end": 10519,
+          "heading": "2.1 Ereignisbeschreibung",
+          "page": 29,
+          "evidence": "205 nicht erteilt. Der am Gleis liegengebliebene Hemmschuh wurde bei der eingeleiteten Verschubfahrt von Gleis 507 nach Gleis 305 vom km 12,500 bis km 12,266 mitgeschliffen, verkeilte sich im Herzstück der Weiche 203 und wurde von 66 Achsen der Vers"
+        }
+      ]
+    },
+    {
+      "name": "Gleis 505",
+      "surfaces": [
+        "Gleis 505"
+      ],
+      "category": "track",
+      "relation": "route_point",
+      "relation_detail": "intermediate track of shunting movement",
+      "confidence": 0.95,
+      "mentions": [
+        {
+          "surface": "Gleis 505",
+          "char_start": 6591,
+          "char_end": 6600,
+          "heading": "2.1 Ereignisbeschreibung",
+          "page": 27,
+          "evidence": "eimeldung von Kls nach Gs. Da weder Fahrdienstleitung noch Verschubleitung Multifunktional wussten, ob die 17 Wagen auf Gleis 505 oder Gleis 507 standen, wurde das Gleis 505 als Zielgleis bekannt gegeben [19] . Auf der Fahrt von Kls nach Gs Gleis 50"
+        },
+        {
+          "surface": "Gleis 505",
+          "char_start": 6635,
+          "char_end": 6644,
+          "heading": "2.1 Ereignisbeschreibung",
+          "page": 27,
+          "evidence": "stleitung noch Verschubleitung Multifunktional wussten, ob die 17 Wagen auf Gleis 505 oder Gleis 507 standen, wurde das Gleis 505 als Zielgleis bekannt gegeben [19] . Auf der Fahrt von Kls nach Gs Gleis 505 befand sich die gesamte Verschubreserve au"
+        },
+        {
+          "surface": "Gleis 505",
+          "char_start": 6712,
+          "char_end": 6721,
+          "heading": "2.1 Ereignisbeschreibung",
+          "page": 27,
+          "evidence": "leis 505 oder Gleis 507 standen, wurde das Gleis 505 als Zielgleis bekannt gegeben [19] . Auf der Fahrt von Kls nach Gs Gleis 505 befand sich die gesamte Verschubreserve auf dem Führerstand des Verschubtriebfahrzeugs. Während der Fahrt teilte die Ve"
+        },
+        {
+          "surface": "Gleis 505",
+          "char_start": 7008,
+          "char_end": 7017,
+          "heading": "2.1 Ereignisbeschreibung",
+          "page": 28,
+          "evidence": "als Verschubleitung) den weiteren Arbeitsvorgang der Verschubleitung (in der Funktion als Verschieber:in) mit [19] . Am Gleis 505 angekommen, stieg die Verschubleitung Multifunktional ab, stellte fest, dass sich die 17 Wagen auf dem Gleis 507 befand"
+        },
+        {
+          "surface": "Gleis 505",
+          "char_start": 7232,
+          "char_end": 7241,
+          "heading": "2.1 Ereignisbeschreibung",
+          "page": 28,
+          "evidence": "auf dem Gleis 507 befanden, setzte sich mit der Fahrdienstleitung in Verbindung und ersuchte um eine weitere Fahrt von Gleis 505 auf das ' richtige Gleis ', in diesem Fall das Gleis 507 [19] . In weiterer Folge querte die Verschubleitung Multifunkt"
+        },
+        {
+          "surface": "Gleis 505",
+          "char_start": 7594,
+          "char_end": 7603,
+          "heading": "2.1 Ereignisbeschreibung",
+          "page": 28,
+          "evidence": "rnte den Hemmschuh unter der ersten Achse des ersten Wagens [19] . Nach der Überstellung des Verschubtriebfahrzeugs von Gleis 505 auf Gleis 507 über das Verschubsignal 'V441R', kuppelte die Verschubleitung Multifunktional das Verschubtriebfahrzeug m"
+        },
+        {
+          "surface": "Gleis 505",
+          "char_start": 9098,
+          "char_end": 9107,
+          "heading": "2.1 Ereignisbeschreibung",
+          "page": 28,
+          "evidence": "se des ersten Wagens und wechselte anschließend erneut über den hinteren Bremsstand des ersten Wagens die Seite (hin zu Gleis 505) [19] . Die Verschubleitung stieg auf das Verschubtriebfahrzeug auf und gab die Beendigung der Bremsprobe mündlich der"
+        },
+        {
+          "surface": "Gleis 505",
+          "char_start": 21164,
+          "char_end": 21173,
+          "heading": "6.4.1 Verbindliche Verschubwegfreimeldung auf Gleis 505",
+          "page": 55,
+          "evidence": "ne Rückmeldung der Vorfalluntersuchung ob Z 698 untersucht wurde [19] ## 6.4.1 Verbindliche Verschubwegfreimeldung auf Gleis 505 Der SUB liegt eine Gesprächsaufzeichnung der Verschubleitung-Multifunktional mit der Fahrdienstleitung vor, in der abge"
+        },
+        {
+          "surface": "Gleis 505",
+          "char_start": 21315,
+          "char_end": 21324,
+          "heading": "6.4.1 Verbindliche Verschubwegfreimeldung auf Gleis 505",
+          "page": 55,
+          "evidence": "sprächsaufzeichnung der Verschubleitung-Multifunktional mit der Fahrdienstleitung vor, in der abgesprochen wurde, ob in Gleis 505 oder Gleis 507 eingefahren werden soll. Es folgte die Bekanntgabe hinsichtlich der verbindlichen Verschubwegfreimeldung"
+        },
+        {
+          "surface": "Gleis 505",
+          "char_start": 21518,
+          "char_end": 21527,
+          "heading": "6.4.1 Verbindliche Verschubwegfreimeldung auf Gleis 505",
+          "page": 55,
+          "evidence": "tlich der verbindlichen Verschubwegfreimeldung vom Gleis 307 in Kls bis zum Verschubsignal 'V441R' in Gs. Es sollte das Gleis 505 in Gs befahren werden [38] . Diese Aufzeichnung fand um 14:15:36 Uhr statt, dauerte 74 Sekunden und ist mit der Identif"
+        },
+        {
+          "surface": "Gleis 505",
+          "char_start": 23571,
+          "char_end": 23580,
+          "heading": "Befragung durch SUB",
+          "page": 59,
+          "evidence": "agen nicht bekannt war, wurde von der diensthabenden Fahrdienstleitung eine verbindliche Verschubwegfreimeldung auf das Gleis 505 erteilt. Die Verschubreserve fuhr auf das Gleis 505, die Wagen standen jedoch auf Gleis 507. Daher nahm die Verschublei"
+        },
+        {
+          "surface": "Gleis 505",
+          "char_start": 23623,
+          "char_end": 23632,
+          "heading": "Befragung durch SUB",
+          "page": 59,
+          "evidence": "Fahrdienstleitung eine verbindliche Verschubwegfreimeldung auf das Gleis 505 erteilt. Die Verschubreserve fuhr auf das Gleis 505, die Wagen standen jedoch auf Gleis 507. Daher nahm die Verschubleitung Multifunktional erneut Kontakt mit der Fahrdien"
+        },
+        {
+          "surface": "Gleis 505",
+          "char_start": 23841,
+          "char_end": 23850,
+          "heading": "Befragung durch SUB",
+          "page": 59,
+          "evidence": "erneut Kontakt mit der Fahrdienstleitung auf und ersuchte um eine verbindliche Verschubwegfreimeldung für die Fahrt von Gleis 505 auf 507. Die Verschubleitung Multifunktional war bei der Umstellung des Verschubtriebfahrzeuges auf Gleis 507 nicht meh"
+        },
+        {
+          "surface": "Gleis 505",
+          "char_start": 24563,
+          "char_end": 24572,
+          "heading": "Befragung durch SUB",
+          "page": 59,
+          "evidence": "tung Multifunktional straff gekuppelt und die Hauptluftleitung verbunden. Danach ging diese die Wagengruppe auf der zum Gleis 505 zugewandten Seite ab (Fahrtrichtung links), kontrollierte gemäß ZSB 31 den Zustand der Wagen und erfasste die Zugdaten"
+        },
+        {
+          "surface": "Gleis 505",
+          "char_start": 26941,
+          "char_end": 26950,
+          "heading": "Befragung durch SUB",
+          "page": 60,
+          "evidence": "tung und Verschubtriebfahrzeugführung) der Verschubreserve waren am Führerstand. Es wurde eine Verschubbewegung auf das Gleis 505 durchgeführt, jedoch standen die Wagen auf Gleis 507. Die Umstellung auf das Gleis 507 erfolgte ohne die Verschubleitun"
+        },
+        {
+          "surface": "Gleis 505",
+          "char_start": 27326,
+          "char_end": 27335,
+          "heading": "Befragung durch SUB",
+          "page": 60,
+          "evidence": "n der Verschubleitung Multifunktional straff gekuppelt. Die Verschubleitung stieg vom Verschubtriebfahrzeug auf der zum Gleis 505 gewandten Seite ab. Die Verschubleitung Multifunktional sagte zur Verschubleitung: ' Hemmschuh weg, Handbremse offen '."
+        },
+        {
+          "surface": "Gleis 505",
+          "char_start": 28508,
+          "char_end": 28517,
+          "heading": "Befragung durch SUB",
+          "page": 60,
+          "evidence": "Am ersten Wagen wurde die letzte Achse (vierte Achse) überprüft bevor ein erneuter Seitenwechsel (zugewandte Seite zum Gleis 505, Fahrtrichtung links) über den hinteren Bremsstand des ersten Wagens erfolgte. Die Verschubleitung ist auf das Verschub"
+        }
+      ]
+    },
+    {
+      "name": "Gleis 303",
+      "surfaces": [
+        "Gleis 303"
+      ],
+      "category": "track",
+      "relation": "route_point",
+      "relation_detail": "intermediate track in Kaiserebersdorf",
+      "confidence": 0.9,
+      "mentions": [
+        {
+          "surface": "Gleis 303",
+          "char_start": 10168,
+          "char_end": 10177,
+          "heading": "2.1 Ereignisbeschreibung",
+          "page": 29,
+          "evidence": "as Verschubtriebfahrzeug auf, jedoch ohne ' Nachschau ' gehalten zu haben. Anschließend wurde die Verschubfahrt hin zum Gleis 303 (Kls) fortgesetzt. Eine verbindliche Verschubwegfreimeldung für eine weitere Verschubfahrt, ausgehend von Gleis 303 (Kl"
+        },
+        {
+          "surface": "Gleis 303",
+          "char_start": 10284,
+          "char_end": 10293,
+          "heading": "2.1 Ereignisbeschreibung",
+          "page": 29,
+          "evidence": "zum Gleis 303 (Kls) fortgesetzt. Eine verbindliche Verschubwegfreimeldung für eine weitere Verschubfahrt, ausgehend von Gleis 303 (Kls) nach Gleis 305 (Gs), wurde aufgrund eines vermuteten Schienenbruchs im Bereich der Weiche 205 nicht erteilt. Der"
+        }
+      ]
+    },
+    {
+      "name": "Gleis 307",
+      "surfaces": [
+        "Gleis 307"
+      ],
+      "category": "track",
+      "relation": "route_point",
+      "relation_detail": "initial track in Kaiserebersdorf",
+      "confidence": 0.9,
+      "mentions": [
+        {
+          "surface": "Gleis 307",
+          "char_start": 21449,
+          "char_end": 21458,
+          "heading": "6.4.1 Verbindliche Verschubwegfreimeldung auf Gleis 505",
+          "page": 55,
+          "evidence": "Gleis 507 eingefahren werden soll. Es folgte die Bekanntgabe hinsichtlich der verbindlichen Verschubwegfreimeldung vom Gleis 307 in Kls bis zum Verschubsignal 'V441R' in Gs. Es sollte das Gleis 505 in Gs befahren werden [38] . Diese Aufzeichnung fa"
+        }
+      ]
+    },
+    {
+      "name": "Flughafen Wien",
+      "surfaces": [
+        "Flughafen Wien",
+        "Fws"
+      ],
+      "category": "station",
+      "relation": "route_point",
+      "relation_detail": "origin/endpoint of involved trains",
+      "confidence": 1.0,
+      "mentions": [
+        {
+          "surface": "Flughafen Wien",
+          "char_start": 4219,
+          "char_end": 4233,
+          "heading": "1.6.2 Auszug aus IB Buchfahrplan für Z 698",
+          "page": 23,
+          "evidence": "en wurde die Strecke, für welche dieser Buchfahrplan gilt, rot unterstrichen. In diesem Fall betrifft das die Strecke ' Flughafen Wien (in Fws)-Wien Hauptbahnhof (in Wbf) '. Die Tabelle in der rechten oberen Hälfte dient als Übersicht, welche angibt, wo"
+        },
+        {
+          "surface": "Fws",
+          "char_start": 4238,
+          "char_end": 4241,
+          "heading": "1.6.2 Auszug aus IB Buchfahrplan für Z 698",
+          "page": 23,
+          "evidence": "e, für welche dieser Buchfahrplan gilt, rot unterstrichen. In diesem Fall betrifft das die Strecke ' Flughafen Wien (in Fws)-Wien Hauptbahnhof (in Wbf) '. Die Tabelle in der rechten oberen Hälfte dient als Übersicht, welche angibt, wo das zuge"
+        },
+        {
+          "surface": "Flughafen Wien",
+          "char_start": 12304,
+          "char_end": 12318,
+          "heading": "2.1 Ereignisbeschreibung",
+          "page": 29,
+          "evidence": "es IB zwischen 21:27 Uhr bis 21:29 Uhr [17] . Z 9046 setzte seine planmäßigen Fahrten, pendelnd zwischen Wien Mitte und Flughafen Wien, bis 23:55 Uhr fort und absolvierte insgesamt 18 Fahrten. Es folgte eine Überstellungsfahrt nach Wien Matzleinsdorf in"
+        }
+      ]
+    },
+    {
+      "name": "Wien Hauptbahnhof",
+      "surfaces": [
+        "Wien Hauptbahnhof",
+        "Wbf"
+      ],
+      "category": "station",
+      "relation": "route_point",
+      "relation_detail": "scheduled stop of Z 698",
+      "confidence": 1.0,
+      "mentions": [
+        {
+          "surface": "Wien Hauptbahnhof",
+          "char_start": 4243,
+          "char_end": 4260,
+          "heading": "1.6.2 Auszug aus IB Buchfahrplan für Z 698",
+          "page": 23,
+          "evidence": "r welche dieser Buchfahrplan gilt, rot unterstrichen. In diesem Fall betrifft das die Strecke ' Flughafen Wien (in Fws)-Wien Hauptbahnhof (in Wbf) '. Die Tabelle in der rechten oberen Hälfte dient als Übersicht, welche angibt, wo das zugehörige Muster für e"
+        },
+        {
+          "surface": "Wbf",
+          "char_start": 4265,
+          "char_end": 4268,
+          "heading": "1.6.2 Auszug aus IB Buchfahrplan für Z 698",
+          "page": 23,
+          "evidence": "hrplan gilt, rot unterstrichen. In diesem Fall betrifft das die Strecke ' Flughafen Wien (in Fws)-Wien Hauptbahnhof (in Wbf) '. Die Tabelle in der rechten oberen Hälfte dient als Übersicht, welche angibt, wo das zugehörige Muster für einen Zug"
+        },
+        {
+          "surface": "Wien Hauptbahnhof",
+          "char_start": 11929,
+          "char_end": 11946,
+          "heading": "2.1 Ereignisbeschreibung",
+          "page": 29,
+          "evidence": "n entdeckt wurde. Z 698 setzte seine Fahrt planmäßig bis nach Klagenfurt Hbf fort [17] . Im Zuglauf wurden die Bahnhöfe Wien Hauptbahnhof in Wbf, Linz Hbf in Lz und Salzburg Hbf in Sb, wobei in diesem Bahnhof ein längerer Aufenthalt von ca. 30 Minuten statt"
+        },
+        {
+          "surface": "Wbf",
+          "char_start": 11950,
+          "char_end": 11953,
+          "heading": "2.1 Ereignisbeschreibung",
+          "page": 29,
+          "evidence": "98 setzte seine Fahrt planmäßig bis nach Klagenfurt Hbf fort [17] . Im Zuglauf wurden die Bahnhöfe Wien Hauptbahnhof in Wbf, Linz Hbf in Lz und Salzburg Hbf in Sb, wobei in diesem Bahnhof ein längerer Aufenthalt von ca. 30 Minuten stattgefunde"
+        }
+      ]
+    },
+    {
+      "name": "Linz Hbf",
+      "surfaces": [
+        "Linz Hbf",
+        "Lz"
+      ],
+      "category": "station",
+      "relation": "route_point",
+      "relation_detail": "scheduled stop of Z 698",
+      "confidence": 1.0,
+      "mentions": [
+        {
+          "surface": "Linz Hbf",
+          "char_start": 11955,
+          "char_end": 11963,
+          "heading": "2.1 Ereignisbeschreibung",
+          "page": 29,
+          "evidence": "tzte seine Fahrt planmäßig bis nach Klagenfurt Hbf fort [17] . Im Zuglauf wurden die Bahnhöfe Wien Hauptbahnhof in Wbf, Linz Hbf in Lz und Salzburg Hbf in Sb, wobei in diesem Bahnhof ein längerer Aufenthalt von ca. 30 Minuten stattgefunden hat, dur"
+        },
+        {
+          "surface": "Lz",
+          "char_start": 11967,
+          "char_end": 11969,
+          "heading": "2.1 Ereignisbeschreibung",
+          "page": 29,
+          "evidence": "ahrt planmäßig bis nach Klagenfurt Hbf fort [17] . Im Zuglauf wurden die Bahnhöfe Wien Hauptbahnhof in Wbf, Linz Hbf in Lz und Salzburg Hbf in Sb, wobei in diesem Bahnhof ein längerer Aufenthalt von ca. 30 Minuten stattgefunden hat, durchfahr"
+        },
+        {
+          "surface": "Linz Hbf",
+          "char_start": 36875,
+          "char_end": 36883,
+          "heading": "Notfallkette",
+          "page": 76,
+          "evidence": "Vorfalluntersuchung des IB mitgeteilt. Zu diesem Zeitpunkt (ca. 16:30 Uhr) befand sich Z 698 laut ARAMIS Datenauszug in Linz Hbf in Richtung Bf Klagenfurt. Entsprechende Maßnahmen wurden nicht gesetzt. Weitere sechs Stunden vergingen, bis der Zug i"
+        }
+      ]
+    },
+    {
+      "name": "Salzburg Hbf",
+      "surfaces": [
+        "Salzburg Hbf",
+        "Sb"
+      ],
+      "category": "station",
+      "relation": "route_point",
+      "relation_detail": "scheduled stop of Z 698",
+      "confidence": 1.0,
+      "mentions": [
+        {
+          "surface": "Salzburg Hbf",
+          "char_start": 11974,
+          "char_end": 11986,
+          "heading": "2.1 Ereignisbeschreibung",
+          "page": 29,
+          "evidence": "anmäßig bis nach Klagenfurt Hbf fort [17] . Im Zuglauf wurden die Bahnhöfe Wien Hauptbahnhof in Wbf, Linz Hbf in Lz und Salzburg Hbf in Sb, wobei in diesem Bahnhof ein längerer Aufenthalt von ca. 30 Minuten stattgefunden hat, durchfahren. Eine Untersuc"
+        },
+        {
+          "surface": "Sb",
+          "char_start": 11990,
+          "char_end": 11992,
+          "heading": "2.1 Ereignisbeschreibung",
+          "page": 29,
+          "evidence": "Klagenfurt Hbf fort [17] . Im Zuglauf wurden die Bahnhöfe Wien Hauptbahnhof in Wbf, Linz Hbf in Lz und Salzburg Hbf in Sb, wobei in diesem Bahnhof ein längerer Aufenthalt von ca. 30 Minuten stattgefunden hat, durchfahren. Eine Untersuchung e"
+        },
+        {
+          "surface": "Salzburg Hbf",
+          "char_start": 37334,
+          "char_end": 37346,
+          "heading": "Notfallkette",
+          "page": 76,
+          "evidence": "chung durchgeführt werden konnte. In diesen sechs Stunden hatte der Zug einen längeren Aufenthalt von ca. 30 Minuten in Salzburg Hbf, wo dieser hätte überprüft werden können. Z 9046 absolvierte währenddessen die dritte Fahrt. Der Zug wurde nicht eingez"
+        }
+      ]
+    },
+    {
+      "name": "Klagenfurt Hbf",
+      "surfaces": [
+        "Klagenfurt Hbf",
+        "Bf Klagenfurt"
+      ],
+      "category": "station",
+      "relation": "route_point",
+      "relation_detail": "destination of Z 698",
+      "confidence": 1.0,
+      "mentions": [
+        {
+          "surface": "Klagenfurt Hbf",
+          "char_start": 11871,
+          "char_end": 11885,
+          "heading": "2.1 Ereignisbeschreibung",
+          "page": 29,
+          "evidence": "chickt, bei der der Hemmschuh in seiner verkeilten Position entdeckt wurde. Z 698 setzte seine Fahrt planmäßig bis nach Klagenfurt Hbf fort [17] . Im Zuglauf wurden die Bahnhöfe Wien Hauptbahnhof in Wbf, Linz Hbf in Lz und Salzburg Hbf in Sb, wobei in di"
+        },
+        {
+          "surface": "Bf Klagenfurt",
+          "char_start": 12136,
+          "char_end": 12149,
+          "heading": "2.1 Ereignisbeschreibung",
+          "page": 29,
+          "evidence": "f ein längerer Aufenthalt von ca. 30 Minuten stattgefunden hat, durchfahren. Eine Untersuchung erfolgte nach Ankunft im Bf Klagenfurt durch die Technische Überwachung des IB zwischen 21:27 Uhr bis 21:29 Uhr [17] . Z 9046 setzte seine planmäßigen Fahrten"
+        },
+        {
+          "surface": "Bf Klagenfurt",
+          "char_start": 34627,
+          "char_end": 34640,
+          "heading": "6.8.2 Wagentechnische Untersuchung Z 698",
+          "page": 66,
+          "evidence": "vor, dass: - Z 698 nach Bekanntwerden des Vorfalls von einem:einer Mitarbeiter:in der technischen Überwachung des IB im Bf Klagenfurt auf Schäden überprüft wurde - vor Ort keine Mängel am Laufwerk bzw. an den Radsätzen festgestellt werden konnten - Z 69"
+        },
+        {
+          "surface": "Bf Klagenfurt",
+          "char_start": 34786,
+          "char_end": 34799,
+          "heading": "6.8.2 Wagentechnische Untersuchung Z 698",
+          "page": 66,
+          "evidence": "de - vor Ort keine Mängel am Laufwerk bzw. an den Radsätzen festgestellt werden konnten - Z 698 als Leerpersonenzug von Bf Klagenfurt nach Wien Matzleinsdorf geführt wurde - die beteiligten Wagen gemäß den gültigen Richtlinien des EVU 1 in eine Werkstät"
+        },
+        {
+          "surface": "Bf Klagenfurt",
+          "char_start": 35360,
+          "char_end": 35373,
+          "heading": "6.8.2 Wagentechnische Untersuchung Z 698",
+          "page": 67,
+          "evidence": "der Laufruhe feststellen konnte, war für das EVU 1 nicht klar, ob der Zug den Hemmschuh überfahren hatte oder nicht. Im Bf Klagenfurt wurde der Zug auf Schäden untersucht [17] . Wie schon oben angeführt, konnten keine offensichtlichen Mängel an den Lauf"
+        },
+        {
+          "surface": "Bf Klagenfurt",
+          "char_start": 36896,
+          "char_end": 36909,
+          "heading": "Notfallkette",
+          "page": 76,
+          "evidence": "es IB mitgeteilt. Zu diesem Zeitpunkt (ca. 16:30 Uhr) befand sich Z 698 laut ARAMIS Datenauszug in Linz Hbf in Richtung Bf Klagenfurt. Entsprechende Maßnahmen wurden nicht gesetzt. Weitere sechs Stunden vergingen, bis der Zug im Bf Klagenfurt durch die"
+        },
+        {
+          "surface": "Bf Klagenfurt",
+          "char_start": 37005,
+          "char_end": 37018,
+          "heading": "Notfallkette",
+          "page": 76,
+          "evidence": "n Richtung Bf Klagenfurt. Entsprechende Maßnahmen wurden nicht gesetzt. Weitere sechs Stunden vergingen, bis der Zug im Bf Klagenfurt durch die technische Überwachung des IB zwischen 21:27 Uhr und 21:29 Uhr auf Mängel überprüft wurde. Die SUB kann nicht"
+        }
+      ]
+    },
+    {
+      "name": "Wien Mitte",
+      "surfaces": [
+        "Wien Mitte"
+      ],
+      "category": "station",
+      "relation": "route_point",
+      "relation_detail": "terminal station of Z 9046",
+      "confidence": 1.0,
+      "mentions": [
+        {
+          "surface": "Wien Mitte",
+          "char_start": 12289,
+          "char_end": 12299,
+          "heading": "2.1 Ereignisbeschreibung",
+          "page": 29,
+          "evidence": "e Überwachung des IB zwischen 21:27 Uhr bis 21:29 Uhr [17] . Z 9046 setzte seine planmäßigen Fahrten, pendelnd zwischen Wien Mitte und Flughafen Wien, bis 23:55 Uhr fort und absolvierte insgesamt 18 Fahrten. Es folgte eine Überstellungsfahrt nach Wie"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,1176 @@
+{
+  "doc_id": "AT-5329",
+  "model_version": "gemini-3.7-flash",
+  "entities": [
+    {
+      "name": "10501",
+      "surfaces": [
+        "Strecke 10501",
+        "Wien Hbf Südosttangente - Staatsgrenze nächst Spielfeld Straß"
+      ],
+      "category": "line",
+      "relation": "site",
+      "relation_detail": "line of the occurrence",
+      "confidence": 1.0,
+      "mentions": [
+        {
+          "surface": "Strecke 10501",
+          "char_start": 71,
+          "char_end": 84,
+          "heading": "1.2 Örtlichkeit und örtliche Verhältnisse",
+          "page": 10,
+          "evidence": "## 1.2 Örtlichkeit und örtliche Verhältnisse IM ÖBB-Infrastruktur AG - Strecke 10501 (Wien Hbf Südosttangente - Staatsgrenze nächst Spielfeld Straß) - Fahrplanbezugszugspunkt Wien Meidling - DKW 282/283 -"
+        },
+        {
+          "surface": "10501",
+          "char_start": 79,
+          "char_end": 84,
+          "heading": "1.2 Örtlichkeit und örtliche Verhältnisse",
+          "page": 10,
+          "evidence": "## 1.2 Örtlichkeit und örtliche Verhältnisse IM ÖBB-Infrastruktur AG - Strecke 10501 (Wien Hbf Südosttangente - Staatsgrenze nächst Spielfeld Straß) - Fahrplanbezugszugspunkt Wien Meidling - DKW 282/283 -"
+        },
+        {
+          "surface": "Wien Hbf Südosttangente - Staatsgrenze nächst Spielfeld Straß",
+          "char_start": 86,
+          "char_end": 147,
+          "heading": "1.2 Örtlichkeit und örtliche Verhältnisse",
+          "page": 10,
+          "evidence": "## 1.2 Örtlichkeit und örtliche Verhältnisse IM ÖBB-Infrastruktur AG - Strecke 10501 (Wien Hbf Südosttangente - Staatsgrenze nächst Spielfeld Straß) - Fahrplanbezugszugspunkt Wien Meidling - DKW 282/283 - ca. km 3,200 ## 2.1 Allgemeines Der fertig gebildete Z 2246 s"
+        }
+      ]
+    },
+    {
+      "name": "Wien Meidling",
+      "surfaces": [
+        "Wien Meidling",
+        "Bahnhof Meidling",
+        "Bf. Wien Meidling",
+        "Meidling",
+        "Wien STB Meidling",
+        "Wien Hbf Bahnhofsteil Wien Meidling"
+      ],
+      "category": "station",
+      "relation": "site",
+      "relation_detail": "station of the occurrence",
+      "confidence": 1.0,
+      "mentions": [
+        {
+          "surface": "Wien Meidling",
+          "char_start": 175,
+          "char_end": 188,
+          "heading": "1.2 Örtlichkeit und örtliche Verhältnisse",
+          "page": 10,
+          "evidence": "rastruktur AG - Strecke 10501 (Wien Hbf Südosttangente - Staatsgrenze nächst Spielfeld Straß) - Fahrplanbezugszugspunkt Wien Meidling - DKW 282/283 - ca. km 3,200 ## 2.1 Allgemeines Der fertig gebildete Z 2246 sollte von Gl 360 als Verschubfahrt in süd"
+        },
+        {
+          "surface": "Meidling",
+          "char_start": 180,
+          "char_end": 188,
+          "heading": "1.2 Örtlichkeit und örtliche Verhältnisse",
+          "page": 10,
+          "evidence": "uktur AG - Strecke 10501 (Wien Hbf Südosttangente - Staatsgrenze nächst Spielfeld Straß) - Fahrplanbezugszugspunkt Wien Meidling - DKW 282/283 - ca. km 3,200 ## 2.1 Allgemeines Der fertig gebildete Z 2246 sollte von Gl 360 als Verschubfahrt in süd"
+        },
+        {
+          "surface": "Wien STB Meidling",
+          "char_start": 561,
+          "char_end": 578,
+          "heading": "2.1 Allgemeines",
+          "page": 17,
+          "evidence": "ereitschaft eine taugliche Verschubfahrstraße vom ZS 'K 360' bis zum haltzeigenden Verschubsignal 'V 282' durch die BFZ Wien STB Meidling gestellt. Z 631 fuhr von Bf Wien Hbf kommend ebenfalls Richtung Süden um am Gl 502 (Bstg 5) einen Fahrgastwechsel durch"
+        },
+        {
+          "surface": "Meidling",
+          "char_start": 570,
+          "char_end": 578,
+          "heading": "2.1 Allgemeines",
+          "page": 17,
+          "evidence": "ft eine taugliche Verschubfahrstraße vom ZS 'K 360' bis zum haltzeigenden Verschubsignal 'V 282' durch die BFZ Wien STB Meidling gestellt. Z 631 fuhr von Bf Wien Hbf kommend ebenfalls Richtung Süden um am Gl 502 (Bstg 5) einen Fahrgastwechsel durch"
+        },
+        {
+          "surface": "Bahnhof Meidling",
+          "char_start": 13272,
+          "char_end": 13288,
+          "heading": "Stellungnahme BMVIT-IV/E4 Oberste Eisenbahnbehörde Überwachung",
+          "page": 52,
+          "evidence": "ung vorläufiger Untersuchungsbericht der Sicherheitsuntersuchungsstelle des Bundes Kollision Z 631 mit Verschubfahrt im Bahnhof Meidling am 15. April 2017 do. GZ: BMVIT-228.202/0002-IV/E4/2017 vom 25. August 2017 Stellungnahme der Sicherheitsbehörde Zum ge"
+        },
+        {
+          "surface": "Meidling",
+          "char_start": 13280,
+          "char_end": 13288,
+          "heading": "Stellungnahme BMVIT-IV/E4 Oberste Eisenbahnbehörde Überwachung",
+          "page": 52,
+          "evidence": "äufiger Untersuchungsbericht der Sicherheitsuntersuchungsstelle des Bundes Kollision Z 631 mit Verschubfahrt im Bahnhof Meidling am 15. April 2017 do. GZ: BMVIT-228.202/0002-IV/E4/2017 vom 25. August 2017 Stellungnahme der Sicherheitsbehörde Zum ge"
+        },
+        {
+          "surface": "Bf. Wien Meidling",
+          "char_start": 15050,
+          "char_end": 15067,
+          "heading": "Stellungnahme der ÖBB Infrastruktur AG",
+          "page": 55,
+          "evidence": "anstalt für Verkehr, Sicherheitsuntersuchungsstelle zu Vorfall am 15. April 2017: Kollision RJ 631 mit Verschubfahrt im Bf. Wien Meidling (GZ. 795.382/0002-IV/SUB/SCH/2017 vom 25.08.2017) Sehr geehrte Damen und Herren! Die ÖBB-Infrastruktur AG übermittelt e"
+        },
+        {
+          "surface": "Wien Meidling",
+          "char_start": 15054,
+          "char_end": 15067,
+          "heading": "Stellungnahme der ÖBB Infrastruktur AG",
+          "page": 55,
+          "evidence": "alt für Verkehr, Sicherheitsuntersuchungsstelle zu Vorfall am 15. April 2017: Kollision RJ 631 mit Verschubfahrt im Bf. Wien Meidling (GZ. 795.382/0002-IV/SUB/SCH/2017 vom 25.08.2017) Sehr geehrte Damen und Herren! Die ÖBB-Infrastruktur AG übermittelt e"
+        },
+        {
+          "surface": "Meidling",
+          "char_start": 15059,
+          "char_end": 15067,
+          "heading": "Stellungnahme der ÖBB Infrastruktur AG",
+          "page": 55,
+          "evidence": "ür Verkehr, Sicherheitsuntersuchungsstelle zu Vorfall am 15. April 2017: Kollision RJ 631 mit Verschubfahrt im Bf. Wien Meidling (GZ. 795.382/0002-IV/SUB/SCH/2017 vom 25.08.2017) Sehr geehrte Damen und Herren! Die ÖBB-Infrastruktur AG übermittelt e"
+        },
+        {
+          "surface": "Wien Hbf Bahnhofsteil Wien Meidling",
+          "char_start": 19952,
+          "char_end": 19987,
+          "heading": "Stellungnahme des/der RA des/der Tfzf der Verschubfahrt",
+          "page": 57,
+          "evidence": "sb regeln kann, in der festgelegt ist, was als gefährdender Verschub gilt. Auf Seite 26 wird erklärt, in der Bsb des Bf Wien Hbf Bahnhofsteil Wien Meidling sei der von der Verschubfahrt befahrende Gleisabschnitt nicht als gefährdender Verschub festgelegt. Eine solche Bsb exi"
+        },
+        {
+          "surface": "Wien Meidling",
+          "char_start": 19974,
+          "char_end": 19987,
+          "heading": "Stellungnahme des/der RA des/der Tfzf der Verschubfahrt",
+          "page": 57,
+          "evidence": "festgelegt ist, was als gefährdender Verschub gilt. Auf Seite 26 wird erklärt, in der Bsb des Bf Wien Hbf Bahnhofsteil Wien Meidling sei der von der Verschubfahrt befahrende Gleisabschnitt nicht als gefährdender Verschub festgelegt. Eine solche Bsb exi"
+        },
+        {
+          "surface": "Meidling",
+          "char_start": 19979,
+          "char_end": 19987,
+          "heading": "Stellungnahme des/der RA des/der Tfzf der Verschubfahrt",
+          "page": 57,
+          "evidence": "gelegt ist, was als gefährdender Verschub gilt. Auf Seite 26 wird erklärt, in der Bsb des Bf Wien Hbf Bahnhofsteil Wien Meidling sei der von der Verschubfahrt befahrende Gleisabschnitt nicht als gefährdender Verschub festgelegt. Eine solche Bsb exi"
+        }
+      ]
+    },
+    {
+      "name": "3,200",
+      "surfaces": [
+        "ca. km 3,200",
+        "km 3,200"
+      ],
+      "category": "kilometre post",
+      "relation": "site",
+      "relation_detail": "accident location",
+      "confidence": 1.0,
+      "mentions": [
+        {
+          "surface": "ca. km 3,200",
+          "char_start": 205,
+          "char_end": 217,
+          "heading": "1.2 Örtlichkeit und örtliche Verhältnisse",
+          "page": 10,
+          "evidence": "(Wien Hbf Südosttangente - Staatsgrenze nächst Spielfeld Straß) - Fahrplanbezugszugspunkt Wien Meidling - DKW 282/283 - ca. km 3,200 ## 2.1 Allgemeines Der fertig gebildete Z 2246 sollte von Gl 360 als Verschubfahrt in südliche Richtung nach Gl 504 (B"
+        },
+        {
+          "surface": "km 3,200",
+          "char_start": 209,
+          "char_end": 217,
+          "heading": "1.2 Örtlichkeit und örtliche Verhältnisse",
+          "page": 10,
+          "evidence": "n Hbf Südosttangente - Staatsgrenze nächst Spielfeld Straß) - Fahrplanbezugszugspunkt Wien Meidling - DKW 282/283 - ca. km 3,200 ## 2.1 Allgemeines Der fertig gebildete Z 2246 sollte von Gl 360 als Verschubfahrt in südliche Richtung nach Gl 504 (B"
+        },
+        {
+          "surface": "3,200",
+          "char_start": 212,
+          "char_end": 217,
+          "heading": "1.2 Örtlichkeit und örtliche Verhältnisse",
+          "page": 10,
+          "evidence": "bf Südosttangente - Staatsgrenze nächst Spielfeld Straß) - Fahrplanbezugszugspunkt Wien Meidling - DKW 282/283 - ca. km 3,200 ## 2.1 Allgemeines Der fertig gebildete Z 2246 sollte von Gl 360 als Verschubfahrt in südliche Richtung nach Gl 504 (B"
+        }
+      ]
+    },
+    {
+      "name": "DKW 282/283",
+      "surfaces": [
+        "DKW 282/283",
+        "W 282",
+        "Weiche 282",
+        "Weiche 282/283"
+      ],
+      "category": "switch",
+      "relation": "site",
+      "relation_detail": "collision and derailment location",
+      "confidence": 1.0,
+      "mentions": [
+        {
+          "surface": "DKW 282/283",
+          "char_start": 191,
+          "char_end": 202,
+          "heading": "1.2 Örtlichkeit und örtliche Verhältnisse",
+          "page": 10,
+          "evidence": "Strecke 10501 (Wien Hbf Südosttangente - Staatsgrenze nächst Spielfeld Straß) - Fahrplanbezugszugspunkt Wien Meidling - DKW 282/283 - ca. km 3,200 ## 2.1 Allgemeines Der fertig gebildete Z 2246 sollte von Gl 360 als Verschubfahrt in südliche Richtung"
+        },
+        {
+          "surface": "DKW 282/283",
+          "char_start": 1149,
+          "char_end": 1160,
+          "heading": "2.1 Allgemeines",
+          "page": 17,
+          "evidence": "eitet. Trotz der eingeleiteten Schnellbremsung wurde das haltzeigende Verschubsignal 'V 282' überfahren. Im Bereich der DKW 282/283 kam es zu einer Flankenfahrt der Verschubfahrt mit dem 4. Wagen des Z 631. ## 2.2.1 Z 631 - 4. Wagen (73 81 22-90 432-"
+        },
+        {
+          "surface": "W 282",
+          "char_start": 3015,
+          "char_end": 3020,
+          "heading": "2.2.3 Z 631 - 6. Wagen (73 81 19-90 632-4)",
+          "page": 18,
+          "evidence": "nden Verschubfahrt und entgleiste mit beiden Drehgestellen nach rechts und kam unmittelbar auf dem abgehenden Gleis der W 282 zum Stehen (siehe Abbildung 13). Das von der W 282 nach rechts abgehende Gleis zog den 6. Wagen zusätzlich nach rechts"
+        },
+        {
+          "surface": "W 282",
+          "char_start": 3066,
+          "char_end": 3071,
+          "heading": "2.2.3 Z 631 - 6. Wagen (73 81 19-90 632-4)",
+          "page": 18,
+          "evidence": "stellen nach rechts und kam unmittelbar auf dem abgehenden Gleis der W 282 zum Stehen (siehe Abbildung 13). Das von der W 282 nach rechts abgehende Gleis zog den 6. Wagen zusätzlich nach rechts weg. ## Abbildung 16: Haltzeigendes Verschubsignal"
+        },
+        {
+          "surface": "DKW 282/283",
+          "char_start": 3413,
+          "char_end": 3424,
+          "heading": "Abbildung 16: Haltzeigendes Verschubsignal 'V 282'",
+          "page": 25,
+          "evidence": ", kurz vor dem Ende des Kabelkanals aus Beton, in einem Abstand von ca. 19,5 m vor der Grenzmarke (rot eingekreist) der DKW 282/283. ## 3.5 Betriebsbehinderungen Es kam zu umfangreichen Ausfällen und Verspätungen im Nah- und Fernverkehr. Durch die au"
+        },
+        {
+          "surface": "DKW 282/283",
+          "char_start": 9444,
+          "char_end": 9455,
+          "heading": "10 Schlussfolgerungen",
+          "page": 45,
+          "evidence": "fgehoben' gezeigt hat bzw. eine Rücknahme der Verschubstraße erfolgt ist. Das Tfz der Verschubfahrt kollidierte auf der DKW 282/283 seitlich mit dem 4. Wagen von Z 631. Dabei kam es zur Entgleisung vom 4. bis zum 7. Wagen von Z 631. Der 4. und der 7."
+        },
+        {
+          "surface": "Weiche 282",
+          "char_start": 17839,
+          "char_end": 17849,
+          "heading": "Stellungnahme des/der RA des/der Tfzf der Verschubfahrt",
+          "page": 56,
+          "evidence": "Verschubstraße von ZS K 360 bis V 282 gestellt. Der Tfzf 2246 wusste, dass seine Verschubfahrt über V 282, V 460 R und Weiche 282 auf Gleis 502 oder Gleis 504 gehen soll, damit er dort die Zugfahrt beginnen kann. [Es wird in diesem Punkt zunächst au"
+        },
+        {
+          "surface": "Weiche 282",
+          "char_start": 18340,
+          "char_end": 18350,
+          "heading": "Stellungnahme des/der RA des/der Tfzf der Verschubfahrt",
+          "page": 56,
+          "evidence": "en Untersuchungsbericht -, dass die taugliche Fahrstraße für (RJ) Z 631 erst zu einem nachfolgenden Zeitpunkt über u.a. Weiche 282 verlaufend gestellt worden ist und zwar über den Selbststellbetrieb. Wenn in Punkt 2.1 und 7.1, Seiten 12 und 21 des vo"
+        },
+        {
+          "surface": "Weiche 282",
+          "char_start": 19056,
+          "char_end": 19066,
+          "heading": "Stellungnahme des/der RA des/der Tfzf der Verschubfahrt",
+          "page": 56,
+          "evidence": "Fahrdienstleiter der BFZ \"händisch\" gestellt worden ist. Die taugliche Fahrstraße für Z 631 von ZS K 2 bis ZS L 2 über Weiche 282 ist gemäß den richtig wiedergegebenen Aufzeichnungen um 16:28:30, somit exakt zwei Minuten zwei Sekunden nach Einstellu"
+        },
+        {
+          "surface": "Weiche 282",
+          "char_start": 20734,
+          "char_end": 20744,
+          "heading": "Stellungnahme des/der RA des/der Tfzf der Verschubfahrt",
+          "page": 57,
+          "evidence": "! 5. Aus dem vorläufigen Untersuchungsbericht geht aber immerhin indirekt hervor, dass eine Flankenschutzeinrichtung zu Weiche 282 nicht vorhanden ist. V 282 ist nach der Weiche 279 situiert, die mit dem Gleis 552 A eine geeignete Flankenschutzeinric"
+        },
+        {
+          "surface": "Weiche 282",
+          "char_start": 24466,
+          "char_end": 24476,
+          "heading": "Stellungnahme des/der RA des/der Tfzf der Verschubfahrt",
+          "page": 58,
+          "evidence": "lichen Fall selbst bei Einhaltung der vorgeschriebenen Geschwindigkeit und bestmöglicher Reaktion ein Durchrutschen auf Weiche 282/283 die nicht mehr vermeidbare Folge! 9. Aus dem Untersuchungsbericht ist nicht ersichtlich, ob der Infrastrukturbetrei"
+        },
+        {
+          "surface": "Weiche 282/283",
+          "char_start": 24466,
+          "char_end": 24480,
+          "heading": "Stellungnahme des/der RA des/der Tfzf der Verschubfahrt",
+          "page": 58,
+          "evidence": "lichen Fall selbst bei Einhaltung der vorgeschriebenen Geschwindigkeit und bestmöglicher Reaktion ein Durchrutschen auf Weiche 282/283 die nicht mehr vermeidbare Folge! 9. Aus dem Untersuchungsbericht ist nicht ersichtlich, ob der Infrastrukturbetreiber"
+        }
+      ]
+    },
+    {
+      "name": "V 282",
+      "surfaces": [
+        "V 282",
+        "Verschubsignal 'V 282'",
+        "Verschubsignales 'V 282'",
+        "Signal V 282",
+        "Signal 'V 282'"
+      ],
+      "category": "signal",
+      "relation": "site",
+      "relation_detail": "passed at danger",
+      "confidence": 1.0,
+      "mentions": [
+        {
+          "surface": "Verschubsignal 'V 282'",
+          "char_start": 524,
+          "char_end": 546,
+          "heading": "2.1 Allgemeines",
+          "page": 17,
+          "evidence": "Uhr wurde nach Meldung der Verschubbereitschaft eine taugliche Verschubfahrstraße vom ZS 'K 360' bis zum haltzeigenden Verschubsignal 'V 282' durch die BFZ Wien STB Meidling gestellt. Z 631 fuhr von Bf Wien Hbf kommend ebenfalls Richtung Süden um am Gl 502 (Bst"
+        },
+        {
+          "surface": "V 282",
+          "char_start": 540,
+          "char_end": 545,
+          "heading": "2.1 Allgemeines",
+          "page": 17,
+          "evidence": "Meldung der Verschubbereitschaft eine taugliche Verschubfahrstraße vom ZS 'K 360' bis zum haltzeigenden Verschubsignal 'V 282' durch die BFZ Wien STB Meidling gestellt. Z 631 fuhr von Bf Wien Hbf kommend ebenfalls Richtung Süden um am Gl 502 (Bs"
+        },
+        {
+          "surface": "V 282",
+          "char_start": 922,
+          "char_end": 927,
+          "heading": "2.1 Allgemeines",
+          "page": 17,
+          "evidence": "'L 2' gestellt. Das Signalbild am ZS 'K 2' zeigte die Stellung 'FREI'. Nach Erkennen des haltzeigenden Verschubsignals 'V 282' durch die Verschubfahrt, wurde eine Schnellbremsung bei einer Geschwindigkeit von ca. 24 km/h eingeleitet. Trotz der e"
+        },
+        {
+          "surface": "Verschubsignal 'V 282'",
+          "char_start": 1099,
+          "char_end": 1121,
+          "heading": "2.1 Allgemeines",
+          "page": 17,
+          "evidence": "g bei einer Geschwindigkeit von ca. 24 km/h eingeleitet. Trotz der eingeleiteten Schnellbremsung wurde das haltzeigende Verschubsignal 'V 282' überfahren. Im Bereich der DKW 282/283 kam es zu einer Flankenfahrt der Verschubfahrt mit dem 4. Wagen des Z 631. ## 2"
+        },
+        {
+          "surface": "V 282",
+          "char_start": 1115,
+          "char_end": 1120,
+          "heading": "2.1 Allgemeines",
+          "page": 17,
+          "evidence": "hwindigkeit von ca. 24 km/h eingeleitet. Trotz der eingeleiteten Schnellbremsung wurde das haltzeigende Verschubsignal 'V 282' überfahren. Im Bereich der DKW 282/283 kam es zu einer Flankenfahrt der Verschubfahrt mit dem 4. Wagen des Z 631. ##"
+        },
+        {
+          "surface": "Verschubsignal 'V 282'",
+          "char_start": 3177,
+          "char_end": 3199,
+          "heading": "Abbildung 16: Haltzeigendes Verschubsignal 'V 282'",
+          "page": 25,
+          "evidence": "von der W 282 nach rechts abgehende Gleis zog den 6. Wagen zusätzlich nach rechts weg. ## Abbildung 16: Haltzeigendes Verschubsignal 'V 282' Quelle SUB Das Verschubsignal 'V 282' steht rechts neben dem Gleis der Verschubfahrt (Z 2246), kurz vor dem Ende des Ka"
+        },
+        {
+          "surface": "V 282",
+          "char_start": 3193,
+          "char_end": 3198,
+          "heading": "Abbildung 16: Haltzeigendes Verschubsignal 'V 282'",
+          "page": 25,
+          "evidence": "ach rechts abgehende Gleis zog den 6. Wagen zusätzlich nach rechts weg. ## Abbildung 16: Haltzeigendes Verschubsignal 'V 282' Quelle SUB Das Verschubsignal 'V 282' steht rechts neben dem Gleis der Verschubfahrt (Z 2246), kurz vor dem Ende des K"
+        },
+        {
+          "surface": "Verschubsignal 'V 282'",
+          "char_start": 3215,
+          "char_end": 3237,
+          "heading": "Abbildung 16: Haltzeigendes Verschubsignal 'V 282'",
+          "page": 25,
+          "evidence": "leis zog den 6. Wagen zusätzlich nach rechts weg. ## Abbildung 16: Haltzeigendes Verschubsignal 'V 282' Quelle SUB Das Verschubsignal 'V 282' steht rechts neben dem Gleis der Verschubfahrt (Z 2246), kurz vor dem Ende des Kabelkanals aus Beton, in einem Abstand"
+        },
+        {
+          "surface": "V 282",
+          "char_start": 3231,
+          "char_end": 3236,
+          "heading": "Abbildung 16: Haltzeigendes Verschubsignal 'V 282'",
+          "page": 25,
+          "evidence": "Wagen zusätzlich nach rechts weg. ## Abbildung 16: Haltzeigendes Verschubsignal 'V 282' Quelle SUB Das Verschubsignal 'V 282' steht rechts neben dem Gleis der Verschubfahrt (Z 2246), kurz vor dem Ende des Kabelkanals aus Beton, in einem Abstand"
+        },
+        {
+          "surface": "Verschubsignal 'V 282'",
+          "char_start": 4337,
+          "char_end": 4359,
+          "heading": "7.6.2 Tfzf Verschubfahrt",
+          "page": 36,
+          "evidence": "te der/die Tfzf festzustellen, auf welchem Gleis die Verschubstraße gestellt wurde. Als der/die Tfzf bemerkte, dass das Verschubsignal 'V 282' das Signal 'Verschubverbot' zeigte, wurde sofort eine Schnellbremsung eingeleitet. Eine Kollision mit Z 631 konnte nich"
+        },
+        {
+          "surface": "V 282",
+          "char_start": 4353,
+          "char_end": 4358,
+          "heading": "7.6.2 Tfzf Verschubfahrt",
+          "page": 36,
+          "evidence": "festzustellen, auf welchem Gleis die Verschubstraße gestellt wurde. Als der/die Tfzf bemerkte, dass das Verschubsignal 'V 282' das Signal 'Verschubverbot' zeigte, wurde sofort eine Schnellbremsung eingeleitet. Eine Kollision mit Z 631 konnte nic"
+        },
+        {
+          "surface": "Verschubsignal 'V 282'",
+          "char_start": 8965,
+          "char_end": 8987,
+          "heading": "10 Schlussfolgerungen",
+          "page": 45,
+          "evidence": "liche Zugfahrstraße gestellt. Die Verschubfahrt (gezogen) befand sich auf dem Weg von 'K 360' zum Gl 504 (Bstg. 4). Das Verschubsignal 'V 282' zeigte das Signalbild 'VERSCHUBVERBOT' und wurde durch die Verschubfahrt überfahren. Der befahrene Gleisabschnitt gilt"
+        },
+        {
+          "surface": "V 282",
+          "char_start": 8981,
+          "char_end": 8986,
+          "heading": "10 Schlussfolgerungen",
+          "page": 45,
+          "evidence": "aße gestellt. Die Verschubfahrt (gezogen) befand sich auf dem Weg von 'K 360' zum Gl 504 (Bstg. 4). Das Verschubsignal 'V 282' zeigte das Signalbild 'VERSCHUBVERBOT' und wurde durch die Verschubfahrt überfahren. Der befahrene Gleisabschnitt gilt"
+        },
+        {
+          "surface": "Verschubsignal 'V 282'",
+          "char_start": 9271,
+          "char_end": 9293,
+          "heading": "10 Schlussfolgerungen",
+          "page": 45,
+          "evidence": "rschubsignalen zur passiven Flankenschutzeinrichtung abgesichert ist. Die SUB hat keine Hinweise festgestellt, dass das Verschubsignal 'V 282' den Begriff 'Verschubverbot aufgehoben' gezeigt hat bzw. eine Rücknahme der Verschubstraße erfolgt ist. Das Tfz der Ver"
+        },
+        {
+          "surface": "V 282",
+          "char_start": 9287,
+          "char_end": 9292,
+          "heading": "10 Schlussfolgerungen",
+          "page": 45,
+          "evidence": "ur passiven Flankenschutzeinrichtung abgesichert ist. Die SUB hat keine Hinweise festgestellt, dass das Verschubsignal 'V 282' den Begriff 'Verschubverbot aufgehoben' gezeigt hat bzw. eine Rücknahme der Verschubstraße erfolgt ist. Das Tfz der Ve"
+        },
+        {
+          "surface": "Verschubsignales 'V 282'",
+          "char_start": 10714,
+          "char_end": 10738,
+          "heading": "15.2 Sicherheitsempfehlungen gemäß § 16 Abs. 1 UUG 2005",
+          "page": 50,
+          "evidence": "barkeit und eindeutige Zuordnung der Verschubsignale zu überprüfen. Begründung: Um die Sichtbarkeit und Wahrnehmung des Verschubsignales 'V 282' bei der Annäherung zu gewährleisten.. A-2017/005, Ergeht an = NSA. A-2017/005, betrifft = IM. A-2017/006, Sicherheitsem"
+        },
+        {
+          "surface": "V 282",
+          "char_start": 10732,
+          "char_end": 10737,
+          "heading": "15.2 Sicherheitsempfehlungen gemäß § 16 Abs. 1 UUG 2005",
+          "page": 50,
+          "evidence": "tige Zuordnung der Verschubsignale zu überprüfen. Begründung: Um die Sichtbarkeit und Wahrnehmung des Verschubsignales 'V 282' bei der Annäherung zu gewährleisten.. A-2017/005, Ergeht an = NSA. A-2017/005, betrifft = IM. A-2017/006, Sicherheitse"
+        },
+        {
+          "surface": "Verschubsignal 'V 282'",
+          "char_start": 10909,
+          "char_end": 10931,
+          "heading": "15.2 Sicherheitsempfehlungen gemäß § 16 Abs. 1 UUG 2005",
+          "page": 50,
+          "evidence": "Ergeht an = NSA. A-2017/005, betrifft = IM. A-2017/006, Sicherheitsempfehlung (unfallkausal) = Es ist zu prüfen, ob das Verschubsignal 'V 282' vor die Weiche 279 (auf Höhe des Verschubsignal 'V 276') versetzt werden kann. Begründung: Um die Weiche 279 als aktive"
+        },
+        {
+          "surface": "V 282",
+          "char_start": 10925,
+          "char_end": 10930,
+          "heading": "15.2 Sicherheitsempfehlungen gemäß § 16 Abs. 1 UUG 2005",
+          "page": 50,
+          "evidence": "A-2017/005, betrifft = IM. A-2017/006, Sicherheitsempfehlung (unfallkausal) = Es ist zu prüfen, ob das Verschubsignal 'V 282' vor die Weiche 279 (auf Höhe des Verschubsignal 'V 276') versetzt werden kann. Begründung: Um die Weiche 279 als aktiv"
+        },
+        {
+          "surface": "V 282",
+          "char_start": 11139,
+          "char_end": 11144,
+          "heading": "15.2 Sicherheitsempfehlungen gemäß § 16 Abs. 1 UUG 2005",
+          "page": 50,
+          "evidence": "ng: Um die Weiche 279 als aktive Flankenschutzeinrichtung verwenden zu können, müsste der Standort des Verschubsignals 'V 282' zurückversetzt werden. Eine Überfahrung des Verschubsignals 'V 282' würde das Schienenfahrzeug auf das Stumpfgleis 55"
+        },
+        {
+          "surface": "V 282",
+          "char_start": 11208,
+          "char_end": 11213,
+          "heading": "15.2 Sicherheitsempfehlungen gemäß § 16 Abs. 1 UUG 2005",
+          "page": 50,
+          "evidence": "u können, müsste der Standort des Verschubsignals 'V 282' zurückversetzt werden. Eine Überfahrung des Verschubsignals 'V 282' würde das Schienenfahrzeug auf das Stumpfgleis 552a leiten und damit eine Kollision mit einem anderen Schienenfahrzeug"
+        },
+        {
+          "surface": "Signal V 282",
+          "char_start": 13633,
+          "char_end": 13645,
+          "heading": "Flankenschutzeinrichtungen",
+          "page": 53,
+          "evidence": "sten Eisenbahnbehörde festzuhalten: ## Flankenschutzeinrichtungen In Kapitel 7.1 auf Seite 21 wird angegeben, dass das Signal V 282 in der Stellung 'Verschubverbot' die Funktion einer Flankenschutzeinrichtung ausübe. Aus betrieblicher Sichtweise ersch"
+        },
+        {
+          "surface": "V 282",
+          "char_start": 13640,
+          "char_end": 13645,
+          "heading": "Flankenschutzeinrichtungen",
+          "page": 53,
+          "evidence": "senbahnbehörde festzuhalten: ## Flankenschutzeinrichtungen In Kapitel 7.1 auf Seite 21 wird angegeben, dass das Signal V 282 in der Stellung 'Verschubverbot' die Funktion einer Flankenschutzeinrichtung ausübe. Aus betrieblicher Sichtweise ersch"
+        },
+        {
+          "surface": "V 282",
+          "char_start": 17752,
+          "char_end": 17757,
+          "heading": "Stellungnahme des/der RA des/der Tfzf der Verschubfahrt",
+          "page": 56,
+          "evidence": "rsuchungsbericht hat der zuständige Fahrdienstleiter zunächst für Z 2246 eine taugliche Verschubstraße von ZS K 360 bis V 282 gestellt. Der Tfzf 2246 wusste, dass seine Verschubfahrt über V 282, V 460 R und Weiche 282 auf Gleis 502 oder Gleis 50"
+        },
+        {
+          "surface": "V 282",
+          "char_start": 17820,
+          "char_end": 17825,
+          "heading": "Stellungnahme des/der RA des/der Tfzf der Verschubfahrt",
+          "page": 56,
+          "evidence": "2246 eine taugliche Verschubstraße von ZS K 360 bis V 282 gestellt. Der Tfzf 2246 wusste, dass seine Verschubfahrt über V 282, V 460 R und Weiche 282 auf Gleis 502 oder Gleis 504 gehen soll, damit er dort die Zugfahrt beginnen kann. [Es wird in"
+        },
+        {
+          "surface": "V 282",
+          "char_start": 18025,
+          "char_end": 18030,
+          "heading": "Stellungnahme des/der RA des/der Tfzf der Verschubfahrt",
+          "page": 56,
+          "evidence": "die Zugfahrt beginnen kann. [Es wird in diesem Punkt zunächst außer Acht gelassen, dass nach Erinnerung des Tfzf Z 2246 V 282 in ursprünglicher Annäherung die Signalstellung \"Verschubverbot aufgehoben\" hatte (siehe dazu die Stellungnahme im Punk"
+        },
+        {
+          "surface": "V 282",
+          "char_start": 18903,
+          "char_end": 18908,
+          "heading": "Stellungnahme des/der RA des/der Tfzf der Verschubfahrt",
+          "page": 56,
+          "evidence": "4 \"Chronologie der Ereignisse\" auf Seite 19 ist klar ersichtlich, dass die taugliche Verschubstraße vom ZS K 360 bis zu V 282 um 16:26:28 vom zuständigen Fahrdienstleiter der BFZ \"händisch\" gestellt worden ist. Die taugliche Fahrstraße für Z 631"
+        },
+        {
+          "surface": "V 282",
+          "char_start": 20766,
+          "char_end": 20771,
+          "heading": "Stellungnahme des/der RA des/der Tfzf der Verschubfahrt",
+          "page": 57,
+          "evidence": "chungsbericht geht aber immerhin indirekt hervor, dass eine Flankenschutzeinrichtung zu Weiche 282 nicht vorhanden ist. V 282 ist nach der Weiche 279 situiert, die mit dem Gleis 552 A eine geeignete Flankenschutzeinrichtung wäre (Schutzweiche in"
+        },
+        {
+          "surface": "V 282",
+          "char_start": 22221,
+          "char_end": 22226,
+          "heading": "Stellungnahme des/der RA des/der Tfzf der Verschubfahrt",
+          "page": 58,
+          "evidence": "rzeugführer Z 2246 ist auch nach dem Abstand von einigen Monaten seit dem Unfall der Überzeugung, dass in Annäherung an V 282 dieses Signal zunächst auf \"Verschubverbot aufgehoben\" stand. Die SUB-Schiene untermauert ihr Ermittlungsergebnis, dass"
+        },
+        {
+          "surface": "V 282",
+          "char_start": 22409,
+          "char_end": 22414,
+          "heading": "Stellungnahme des/der RA des/der Tfzf der Verschubfahrt",
+          "page": 58,
+          "evidence": "Die SUB-Schiene untermauert ihr Ermittlungsergebnis, dass die Verschubstraße lediglich von ZS K 360 über V 460 R bis zu V 282 gestellt worden ist das letzte Signal V 282 sei stets auf \"Verschubverbot\" belassen worden -, durch keine Urkunde. Zur"
+        },
+        {
+          "surface": "Signal V 282",
+          "char_start": 22446,
+          "char_end": 22458,
+          "heading": "Stellungnahme des/der RA des/der Tfzf der Verschubfahrt",
+          "page": 58,
+          "evidence": "tlungsergebnis, dass die Verschubstraße lediglich von ZS K 360 über V 460 R bis zu V 282 gestellt worden ist das letzte Signal V 282 sei stets auf \"Verschubverbot\" belassen worden -, durch keine Urkunde. Zur besseren Nachvollziehbarkeit dieses Untersuc"
+        },
+        {
+          "surface": "V 282",
+          "char_start": 22453,
+          "char_end": 22458,
+          "heading": "Stellungnahme des/der RA des/der Tfzf der Verschubfahrt",
+          "page": 58,
+          "evidence": "rgebnis, dass die Verschubstraße lediglich von ZS K 360 über V 460 R bis zu V 282 gestellt worden ist das letzte Signal V 282 sei stets auf \"Verschubverbot\" belassen worden -, durch keine Urkunde. Zur besseren Nachvollziehbarkeit dieses Untersuc"
+        },
+        {
+          "surface": "V 282",
+          "char_start": 23047,
+          "char_end": 23052,
+          "heading": "Stellungnahme des/der RA des/der Tfzf der Verschubfahrt",
+          "page": 58,
+          "evidence": "e gar nicht so wichtige Auswertung der Registriereinrichtungen ablichtet. 7. Zu beachten ist, dass (unter anderem auch) V 282 ein Zwergsignal ist. Ein Zwergsignal ca. 20 m vor der gefährlichen Weiche, noch dazu aufgestellt ohne Schutzweiche, ste"
+        },
+        {
+          "surface": "V 282",
+          "char_start": 23941,
+          "char_end": 23946,
+          "heading": "Stellungnahme des/der RA des/der Tfzf der Verschubfahrt",
+          "page": 58,
+          "evidence": "r \"Verschubverbot aufgehoben\" steht. 8. Eine Signalstandortbestimmung betreffend die Verschubsignale K 360, V 460 R und V 282 wird dringend angeregt. Lediglich auf der knappen 70 m langen Fahrt von K 360 bis zu V 460 R ist relativ kurz eine Sich"
+        },
+        {
+          "surface": "V 282",
+          "char_start": 24123,
+          "char_end": 24128,
+          "heading": "Stellungnahme des/der RA des/der Tfzf der Verschubfahrt",
+          "page": 58,
+          "evidence": "angen Fahrt von K 360 bis zu V 460 R ist relativ kurz eine Sicht durch einen \"Dschungel aus Fahrleitungsmasten\" auf das V 282 objektiv möglich. Nach Passieren des V 460 R ist V 282 nicht mehr sichtbar bzw. erst relativ knapp vor dem Signal selbs"
+        },
+        {
+          "surface": "V 282",
+          "char_start": 24178,
+          "char_end": 24183,
+          "heading": "Stellungnahme des/der RA des/der Tfzf der Verschubfahrt",
+          "page": 58,
+          "evidence": "ine Sicht durch einen \"Dschungel aus Fahrleitungsmasten\" auf das V 282 objektiv möglich. Nach Passieren des V 460 R ist V 282 nicht mehr sichtbar bzw. erst relativ knapp vor dem Signal selbst. Bei dieser erstmals wieder nach knapp 400 m sichtbar"
+        },
+        {
+          "surface": "V 282",
+          "char_start": 24319,
+          "char_end": 24324,
+          "heading": "Stellungnahme des/der RA des/der Tfzf der Verschubfahrt",
+          "page": 58,
+          "evidence": "tbar bzw. erst relativ knapp vor dem Signal selbst. Bei dieser erstmals wieder nach knapp 400 m sichtbaren Stellung des V 282 ist wie im gegenständlichen Fall selbst bei Einhaltung der vorgeschriebenen Geschwindigkeit und bestmöglicher Reaktion"
+        },
+        {
+          "surface": "V 282",
+          "char_start": 24807,
+          "char_end": 24812,
+          "heading": "Stellungnahme des/der RA des/der Tfzf der Verschubfahrt",
+          "page": 59,
+          "evidence": "s für den unfallgegenständlichen Bereich erhoben hat. Ebenfalls nicht ersichtlich ist, ob anlässlich der Errichtung von V 282 die einschlägigen Bauvorschriften (zumindest im Sinn der Verordnung für geringfügige Baumaßnahmen) eingehalten worden s"
+        }
+      ]
+    },
+    {
+      "name": "Wien Hbf",
+      "surfaces": [
+        "Wien Hbf",
+        "Bf Wien Hbf"
+      ],
+      "category": "station",
+      "relation": "route_point",
+      "relation_detail": "departure station of Z 631",
+      "confidence": 1.0,
+      "mentions": [
+        {
+          "surface": "Wien Hbf",
+          "char_start": 86,
+          "char_end": 94,
+          "heading": "1.2 Örtlichkeit und örtliche Verhältnisse",
+          "page": 10,
+          "evidence": "## 1.2 Örtlichkeit und örtliche Verhältnisse IM ÖBB-Infrastruktur AG - Strecke 10501 (Wien Hbf Südosttangente - Staatsgrenze nächst Spielfeld Straß) - Fahrplanbezugszugspunkt Wien Meidling - DKW 282/283 - ca. km 3,"
+        },
+        {
+          "surface": "Bf Wien Hbf",
+          "char_start": 604,
+          "char_end": 615,
+          "heading": "2.1 Allgemeines",
+          "page": 17,
+          "evidence": "ße vom ZS 'K 360' bis zum haltzeigenden Verschubsignal 'V 282' durch die BFZ Wien STB Meidling gestellt. Z 631 fuhr von Bf Wien Hbf kommend ebenfalls Richtung Süden um am Gl 502 (Bstg 5) einen Fahrgastwechsel durchzuführen. Um 16:26:30 Uhr wurde für Z"
+        },
+        {
+          "surface": "Wien Hbf",
+          "char_start": 607,
+          "char_end": 615,
+          "heading": "2.1 Allgemeines",
+          "page": 17,
+          "evidence": "vom ZS 'K 360' bis zum haltzeigenden Verschubsignal 'V 282' durch die BFZ Wien STB Meidling gestellt. Z 631 fuhr von Bf Wien Hbf kommend ebenfalls Richtung Süden um am Gl 502 (Bstg 5) einen Fahrgastwechsel durchzuführen. Um 16:26:30 Uhr wurde für Z"
+        },
+        {
+          "surface": "Bf Wien Hbf",
+          "char_start": 19949,
+          "char_end": 19960,
+          "heading": "Stellungnahme des/der RA des/der Tfzf der Verschubfahrt",
+          "page": 57,
+          "evidence": "e Bsb regeln kann, in der festgelegt ist, was als gefährdender Verschub gilt. Auf Seite 26 wird erklärt, in der Bsb des Bf Wien Hbf Bahnhofsteil Wien Meidling sei der von der Verschubfahrt befahrende Gleisabschnitt nicht als gefährdender Verschub fest"
+        },
+        {
+          "surface": "Wien Hbf",
+          "char_start": 19952,
+          "char_end": 19960,
+          "heading": "Stellungnahme des/der RA des/der Tfzf der Verschubfahrt",
+          "page": 57,
+          "evidence": "sb regeln kann, in der festgelegt ist, was als gefährdender Verschub gilt. Auf Seite 26 wird erklärt, in der Bsb des Bf Wien Hbf Bahnhofsteil Wien Meidling sei der von der Verschubfahrt befahrende Gleisabschnitt nicht als gefährdender Verschub fest"
+        }
+      ]
+    },
+    {
+      "name": "Gl 360",
+      "surfaces": [
+        "Gl 360"
+      ],
+      "category": "track",
+      "relation": "route_point",
+      "relation_detail": "origin track of shunting movement",
+      "confidence": 1.0,
+      "mentions": [
+        {
+          "surface": "Gl 360",
+          "char_start": 277,
+          "char_end": 283,
+          "heading": "2.1 Allgemeines",
+          "page": 17,
+          "evidence": "anbezugszugspunkt Wien Meidling - DKW 282/283 - ca. km 3,200 ## 2.1 Allgemeines Der fertig gebildete Z 2246 sollte von Gl 360 als Verschubfahrt in südliche Richtung nach Gl 504 (Bstg 4) geführt werden um dort die Zugfahrt zu beginnen. Um 16:26:2"
+        }
+      ]
+    },
+    {
+      "name": "Gl 504",
+      "surfaces": [
+        "Gl 504"
+      ],
+      "category": "track",
+      "relation": "route_point",
+      "relation_detail": "destination track of shunting movement",
+      "confidence": 1.0,
+      "mentions": [
+        {
+          "surface": "Gl 504",
+          "char_start": 328,
+          "char_end": 334,
+          "heading": "2.1 Allgemeines",
+          "page": 17,
+          "evidence": "km 3,200 ## 2.1 Allgemeines Der fertig gebildete Z 2246 sollte von Gl 360 als Verschubfahrt in südliche Richtung nach Gl 504 (Bstg 4) geführt werden um dort die Zugfahrt zu beginnen. Um 16:26:28 Uhr wurde nach Meldung der Verschubbereitschaft e"
+        },
+        {
+          "surface": "Gl 504",
+          "char_start": 8943,
+          "char_end": 8949,
+          "heading": "10 Schlussfolgerungen",
+          "page": 45,
+          "evidence": "eine signalmäßig taugliche Zugfahrstraße gestellt. Die Verschubfahrt (gezogen) befand sich auf dem Weg von 'K 360' zum Gl 504 (Bstg. 4). Das Verschubsignal 'V 282' zeigte das Signalbild 'VERSCHUBVERBOT' und wurde durch die Verschubfahrt überfahr"
+        }
+      ]
+    },
+    {
+      "name": "Bstg 4",
+      "surfaces": [
+        "Bstg 4",
+        "Bstg. 4"
+      ],
+      "category": "other element",
+      "relation": "route_point",
+      "relation_detail": "destination platform of shunting movement",
+      "confidence": 1.0,
+      "mentions": [
+        {
+          "surface": "Bstg 4",
+          "char_start": 336,
+          "char_end": 342,
+          "heading": "2.1 Allgemeines",
+          "page": 17,
+          "evidence": "0 ## 2.1 Allgemeines Der fertig gebildete Z 2246 sollte von Gl 360 als Verschubfahrt in südliche Richtung nach Gl 504 (Bstg 4) geführt werden um dort die Zugfahrt zu beginnen. Um 16:26:28 Uhr wurde nach Meldung der Verschubbereitschaft eine taug"
+        },
+        {
+          "surface": "Bstg. 4",
+          "char_start": 8951,
+          "char_end": 8958,
+          "heading": "10 Schlussfolgerungen",
+          "page": 45,
+          "evidence": "gnalmäßig taugliche Zugfahrstraße gestellt. Die Verschubfahrt (gezogen) befand sich auf dem Weg von 'K 360' zum Gl 504 (Bstg. 4). Das Verschubsignal 'V 282' zeigte das Signalbild 'VERSCHUBVERBOT' und wurde durch die Verschubfahrt überfahren. Der b"
+        }
+      ]
+    },
+    {
+      "name": "Gl 502",
+      "surfaces": [
+        "Gl 502"
+      ],
+      "category": "track",
+      "relation": "route_point",
+      "relation_detail": "stop track of Z 631",
+      "confidence": 1.0,
+      "mentions": [
+        {
+          "surface": "Gl 502",
+          "char_start": 655,
+          "char_end": 661,
+          "heading": "2.1 Allgemeines",
+          "page": 17,
+          "evidence": "nal 'V 282' durch die BFZ Wien STB Meidling gestellt. Z 631 fuhr von Bf Wien Hbf kommend ebenfalls Richtung Süden um am Gl 502 (Bstg 5) einen Fahrgastwechsel durchzuführen. Um 16:26:30 Uhr wurde für Z 631 eine signalmäßig taugliche Zugstrasse vom"
+        }
+      ]
+    },
+    {
+      "name": "Bstg 5",
+      "surfaces": [
+        "Bstg 5"
+      ],
+      "category": "other element",
+      "relation": "route_point",
+      "relation_detail": "stop platform of Z 631",
+      "confidence": 1.0,
+      "mentions": [
+        {
+          "surface": "Bstg 5",
+          "char_start": 663,
+          "char_end": 669,
+          "heading": "2.1 Allgemeines",
+          "page": 17,
+          "evidence": "82' durch die BFZ Wien STB Meidling gestellt. Z 631 fuhr von Bf Wien Hbf kommend ebenfalls Richtung Süden um am Gl 502 (Bstg 5) einen Fahrgastwechsel durchzuführen. Um 16:26:30 Uhr wurde für Z 631 eine signalmäßig taugliche Zugstrasse vom ZS 'K 2"
+        }
+      ]
+    },
+    {
+      "name": "ZS K 360",
+      "surfaces": [
+        "ZS 'K 360'",
+        "K 360",
+        "ZS K 360",
+        "Verschubsignal ZS 'K 360'",
+        "Verschubsignale K 360"
+      ],
+      "category": "signal",
+      "relation": "route_point",
+      "relation_detail": "start signal of shunting route",
+      "confidence": 1.0,
+      "mentions": [
+        {
+          "surface": "ZS 'K 360'",
+          "char_start": 491,
+          "char_end": 501,
+          "heading": "2.1 Allgemeines",
+          "page": 17,
+          "evidence": "Zugfahrt zu beginnen. Um 16:26:28 Uhr wurde nach Meldung der Verschubbereitschaft eine taugliche Verschubfahrstraße vom ZS 'K 360' bis zum haltzeigenden Verschubsignal 'V 282' durch die BFZ Wien STB Meidling gestellt. Z 631 fuhr von Bf Wien Hbf komme"
+        },
+        {
+          "surface": "K 360",
+          "char_start": 495,
+          "char_end": 500,
+          "heading": "2.1 Allgemeines",
+          "page": 17,
+          "evidence": "ahrt zu beginnen. Um 16:26:28 Uhr wurde nach Meldung der Verschubbereitschaft eine taugliche Verschubfahrstraße vom ZS 'K 360' bis zum haltzeigenden Verschubsignal 'V 282' durch die BFZ Wien STB Meidling gestellt. Z 631 fuhr von Bf Wien Hbf komm"
+        },
+        {
+          "surface": "Verschubsignal ZS 'K 360'",
+          "char_start": 4017,
+          "char_end": 4042,
+          "heading": "7.6.2 Tfzf Verschubfahrt",
+          "page": 36,
+          "evidence": "hrt wurden meldete sich der/die Tfzf der Verschubfahrt bei dem/der Fdl 'Verschubbereit'. Etwas später bekam er/sie beim Verschubsignal ZS 'K 360' das Signal 'Verschubverbot aufgehoben', woraufhin die Fahrt begann. Bei der Vorbeifahrt beim Verschubsignal 'V460', ebe"
+        },
+        {
+          "surface": "ZS 'K 360'",
+          "char_start": 4032,
+          "char_end": 4042,
+          "heading": "7.6.2 Tfzf Verschubfahrt",
+          "page": 36,
+          "evidence": "ete sich der/die Tfzf der Verschubfahrt bei dem/der Fdl 'Verschubbereit'. Etwas später bekam er/sie beim Verschubsignal ZS 'K 360' das Signal 'Verschubverbot aufgehoben', woraufhin die Fahrt begann. Bei der Vorbeifahrt beim Verschubsignal 'V460', ebe"
+        },
+        {
+          "surface": "K 360",
+          "char_start": 4036,
+          "char_end": 4041,
+          "heading": "7.6.2 Tfzf Verschubfahrt",
+          "page": 36,
+          "evidence": "sich der/die Tfzf der Verschubfahrt bei dem/der Fdl 'Verschubbereit'. Etwas später bekam er/sie beim Verschubsignal ZS 'K 360' das Signal 'Verschubverbot aufgehoben', woraufhin die Fahrt begann. Bei der Vorbeifahrt beim Verschubsignal 'V460', eb"
+        },
+        {
+          "surface": "K 360",
+          "char_start": 8932,
+          "char_end": 8937,
+          "heading": "10 Schlussfolgerungen",
+          "page": 45,
+          "evidence": "ogen) wurde eine signalmäßig taugliche Zugfahrstraße gestellt. Die Verschubfahrt (gezogen) befand sich auf dem Weg von 'K 360' zum Gl 504 (Bstg. 4). Das Verschubsignal 'V 282' zeigte das Signalbild 'VERSCHUBVERBOT' und wurde durch die Verschubfa"
+        },
+        {
+          "surface": "ZS K 360",
+          "char_start": 17739,
+          "char_end": 17747,
+          "heading": "Stellungnahme des/der RA des/der Tfzf der Verschubfahrt",
+          "page": 56,
+          "evidence": "läufigem Untersuchungsbericht hat der zuständige Fahrdienstleiter zunächst für Z 2246 eine taugliche Verschubstraße von ZS K 360 bis V 282 gestellt. Der Tfzf 2246 wusste, dass seine Verschubfahrt über V 282, V 460 R und Weiche 282 auf Gleis 502 ode"
+        },
+        {
+          "surface": "K 360",
+          "char_start": 17742,
+          "char_end": 17747,
+          "heading": "Stellungnahme des/der RA des/der Tfzf der Verschubfahrt",
+          "page": 56,
+          "evidence": "figem Untersuchungsbericht hat der zuständige Fahrdienstleiter zunächst für Z 2246 eine taugliche Verschubstraße von ZS K 360 bis V 282 gestellt. Der Tfzf 2246 wusste, dass seine Verschubfahrt über V 282, V 460 R und Weiche 282 auf Gleis 502 ode"
+        },
+        {
+          "surface": "ZS K 360",
+          "char_start": 18887,
+          "char_end": 18895,
+          "heading": "Stellungnahme des/der RA des/der Tfzf der Verschubfahrt",
+          "page": 56,
+          "evidence": "! Aus Kapitel 2.4 \"Chronologie der Ereignisse\" auf Seite 19 ist klar ersichtlich, dass die taugliche Verschubstraße vom ZS K 360 bis zu V 282 um 16:26:28 vom zuständigen Fahrdienstleiter der BFZ \"händisch\" gestellt worden ist. Die taugliche Fahrstr"
+        },
+        {
+          "surface": "K 360",
+          "char_start": 18890,
+          "char_end": 18895,
+          "heading": "Stellungnahme des/der RA des/der Tfzf der Verschubfahrt",
+          "page": 56,
+          "evidence": "us Kapitel 2.4 \"Chronologie der Ereignisse\" auf Seite 19 ist klar ersichtlich, dass die taugliche Verschubstraße vom ZS K 360 bis zu V 282 um 16:26:28 vom zuständigen Fahrdienstleiter der BFZ \"händisch\" gestellt worden ist. Die taugliche Fahrstr"
+        },
+        {
+          "surface": "ZS K 360",
+          "char_start": 22380,
+          "char_end": 22388,
+          "heading": "Stellungnahme des/der RA des/der Tfzf der Verschubfahrt",
+          "page": 58,
+          "evidence": "hubverbot aufgehoben\" stand. Die SUB-Schiene untermauert ihr Ermittlungsergebnis, dass die Verschubstraße lediglich von ZS K 360 über V 460 R bis zu V 282 gestellt worden ist das letzte Signal V 282 sei stets auf \"Verschubverbot\" belassen worden -,"
+        },
+        {
+          "surface": "K 360",
+          "char_start": 22383,
+          "char_end": 22388,
+          "heading": "Stellungnahme des/der RA des/der Tfzf der Verschubfahrt",
+          "page": 58,
+          "evidence": "verbot aufgehoben\" stand. Die SUB-Schiene untermauert ihr Ermittlungsergebnis, dass die Verschubstraße lediglich von ZS K 360 über V 460 R bis zu V 282 gestellt worden ist das letzte Signal V 282 sei stets auf \"Verschubverbot\" belassen worden -,"
+        },
+        {
+          "surface": "Verschubsignale K 360",
+          "char_start": 23906,
+          "char_end": 23927,
+          "heading": "Stellungnahme des/der RA des/der Tfzf der Verschubfahrt",
+          "page": 58,
+          "evidence": "alstellung auf \"Verschubverbot\" oder \"Verschubverbot aufgehoben\" steht. 8. Eine Signalstandortbestimmung betreffend die Verschubsignale K 360, V 460 R und V 282 wird dringend angeregt. Lediglich auf der knappen 70 m langen Fahrt von K 360 bis zu V 460 R ist rel"
+        },
+        {
+          "surface": "K 360",
+          "char_start": 23922,
+          "char_end": 23927,
+          "heading": "Stellungnahme des/der RA des/der Tfzf der Verschubfahrt",
+          "page": 58,
+          "evidence": "Verschubverbot\" oder \"Verschubverbot aufgehoben\" steht. 8. Eine Signalstandortbestimmung betreffend die Verschubsignale K 360, V 460 R und V 282 wird dringend angeregt. Lediglich auf der knappen 70 m langen Fahrt von K 360 bis zu V 460 R ist rel"
+        },
+        {
+          "surface": "K 360",
+          "char_start": 24019,
+          "char_end": 24024,
+          "heading": "Stellungnahme des/der RA des/der Tfzf der Verschubfahrt",
+          "page": 58,
+          "evidence": "nd die Verschubsignale K 360, V 460 R und V 282 wird dringend angeregt. Lediglich auf der knappen 70 m langen Fahrt von K 360 bis zu V 460 R ist relativ kurz eine Sicht durch einen \"Dschungel aus Fahrleitungsmasten\" auf das V 282 objektiv möglic"
+        }
+      ]
+    },
+    {
+      "name": "V 460 R",
+      "surfaces": [
+        "V460",
+        "V 460 R",
+        "Verschubsignal 'V460'"
+      ],
+      "category": "signal",
+      "relation": "route_point",
+      "relation_detail": "passed signal of shunting movement",
+      "confidence": 1.0,
+      "mentions": [
+        {
+          "surface": "Verschubsignal 'V460'",
+          "char_start": 4136,
+          "char_end": 4157,
+          "heading": "7.6.2 Tfzf Verschubfahrt",
+          "page": 36,
+          "evidence": "Verschubsignal ZS 'K 360' das Signal 'Verschubverbot aufgehoben', woraufhin die Fahrt begann. Bei der Vorbeifahrt beim Verschubsignal 'V460', ebenfalls in Stellung 'Verschubverbot aufgehoben', versuchte der/die Tfzf festzustellen, auf welchem Gleis die Verschu"
+        },
+        {
+          "surface": "V460",
+          "char_start": 4152,
+          "char_end": 4156,
+          "heading": "7.6.2 Tfzf Verschubfahrt",
+          "page": 36,
+          "evidence": "ZS 'K 360' das Signal 'Verschubverbot aufgehoben', woraufhin die Fahrt begann. Bei der Vorbeifahrt beim Verschubsignal 'V460', ebenfalls in Stellung 'Verschubverbot aufgehoben', versuchte der/die Tfzf festzustellen, auf welchem Gleis die Versch"
+        },
+        {
+          "surface": "V 460 R",
+          "char_start": 17827,
+          "char_end": 17834,
+          "heading": "Stellungnahme des/der RA des/der Tfzf der Verschubfahrt",
+          "page": 56,
+          "evidence": "ne taugliche Verschubstraße von ZS K 360 bis V 282 gestellt. Der Tfzf 2246 wusste, dass seine Verschubfahrt über V 282, V 460 R und Weiche 282 auf Gleis 502 oder Gleis 504 gehen soll, damit er dort die Zugfahrt beginnen kann. [Es wird in diesem Pu"
+        },
+        {
+          "surface": "V 460 R",
+          "char_start": 22394,
+          "char_end": 22401,
+          "heading": "Stellungnahme des/der RA des/der Tfzf der Verschubfahrt",
+          "page": 58,
+          "evidence": "ehoben\" stand. Die SUB-Schiene untermauert ihr Ermittlungsergebnis, dass die Verschubstraße lediglich von ZS K 360 über V 460 R bis zu V 282 gestellt worden ist das letzte Signal V 282 sei stets auf \"Verschubverbot\" belassen worden -, durch keine"
+        },
+        {
+          "surface": "V 460 R",
+          "char_start": 23929,
+          "char_end": 23936,
+          "heading": "Stellungnahme des/der RA des/der Tfzf der Verschubfahrt",
+          "page": 58,
+          "evidence": "bverbot\" oder \"Verschubverbot aufgehoben\" steht. 8. Eine Signalstandortbestimmung betreffend die Verschubsignale K 360, V 460 R und V 282 wird dringend angeregt. Lediglich auf der knappen 70 m langen Fahrt von K 360 bis zu V 460 R ist relativ kurz"
+        },
+        {
+          "surface": "V 460 R",
+          "char_start": 24032,
+          "char_end": 24039,
+          "heading": "Stellungnahme des/der RA des/der Tfzf der Verschubfahrt",
+          "page": 58,
+          "evidence": "ubsignale K 360, V 460 R und V 282 wird dringend angeregt. Lediglich auf der knappen 70 m langen Fahrt von K 360 bis zu V 460 R ist relativ kurz eine Sicht durch einen \"Dschungel aus Fahrleitungsmasten\" auf das V 282 objektiv möglich. Nach Passier"
+        },
+        {
+          "surface": "V 460 R",
+          "char_start": 24166,
+          "char_end": 24173,
+          "heading": "Stellungnahme des/der RA des/der Tfzf der Verschubfahrt",
+          "page": 58,
+          "evidence": "lativ kurz eine Sicht durch einen \"Dschungel aus Fahrleitungsmasten\" auf das V 282 objektiv möglich. Nach Passieren des V 460 R ist V 282 nicht mehr sichtbar bzw. erst relativ knapp vor dem Signal selbst. Bei dieser erstmals wieder nach knapp 400"
+        }
+      ]
+    },
+    {
+      "name": "ZS K 2",
+      "surfaces": [
+        "ZS 'K 2'",
+        "ZS \"K 2\"",
+        "K 2"
+      ],
+      "category": "signal",
+      "relation": "route_point",
+      "relation_detail": "passed signal of Z 631",
+      "confidence": 1.0,
+      "mentions": [
+        {
+          "surface": "ZS 'K 2'",
+          "char_start": 782,
+          "char_end": 790,
+          "heading": "2.1 Allgemeines",
+          "page": 17,
+          "evidence": "(Bstg 5) einen Fahrgastwechsel durchzuführen. Um 16:26:30 Uhr wurde für Z 631 eine signalmäßig taugliche Zugstrasse vom ZS 'K 2' bis zum ZS 'L 2' gestellt. Das Signalbild am ZS 'K 2' zeigte die Stellung 'FREI'. Nach Erkennen des haltzeigenden Versc"
+        },
+        {
+          "surface": "K 2",
+          "char_start": 786,
+          "char_end": 789,
+          "heading": "2.1 Allgemeines",
+          "page": 17,
+          "evidence": "g 5) einen Fahrgastwechsel durchzuführen. Um 16:26:30 Uhr wurde für Z 631 eine signalmäßig taugliche Zugstrasse vom ZS 'K 2' bis zum ZS 'L 2' gestellt. Das Signalbild am ZS 'K 2' zeigte die Stellung 'FREI'. Nach Erkennen des haltzeigenden Vers"
+        },
+        {
+          "surface": "ZS 'K 2'",
+          "char_start": 836,
+          "char_end": 844,
+          "heading": "2.1 Allgemeines",
+          "page": 17,
+          "evidence": ":30 Uhr wurde für Z 631 eine signalmäßig taugliche Zugstrasse vom ZS 'K 2' bis zum ZS 'L 2' gestellt. Das Signalbild am ZS 'K 2' zeigte die Stellung 'FREI'. Nach Erkennen des haltzeigenden Verschubsignals 'V 282' durch die Verschubfahrt, wurde eine"
+        },
+        {
+          "surface": "K 2",
+          "char_start": 840,
+          "char_end": 843,
+          "heading": "2.1 Allgemeines",
+          "page": 17,
+          "evidence": "Uhr wurde für Z 631 eine signalmäßig taugliche Zugstrasse vom ZS 'K 2' bis zum ZS 'L 2' gestellt. Das Signalbild am ZS 'K 2' zeigte die Stellung 'FREI'. Nach Erkennen des haltzeigenden Verschubsignals 'V 282' durch die Verschubfahrt, wurde ein"
+        },
+        {
+          "surface": "ZS K 2",
+          "char_start": 19033,
+          "char_end": 19039,
+          "heading": "Stellungnahme des/der RA des/der Tfzf der Verschubfahrt",
+          "page": 56,
+          "evidence": "6:26:28 vom zuständigen Fahrdienstleiter der BFZ \"händisch\" gestellt worden ist. Die taugliche Fahrstraße für Z 631 von ZS K 2 bis ZS L 2 über Weiche 282 ist gemäß den richtig wiedergegebenen Aufzeichnungen um 16:28:30, somit exakt zwei Minuten z"
+        },
+        {
+          "surface": "K 2",
+          "char_start": 19036,
+          "char_end": 19039,
+          "heading": "Stellungnahme des/der RA des/der Tfzf der Verschubfahrt",
+          "page": 56,
+          "evidence": "6:28 vom zuständigen Fahrdienstleiter der BFZ \"händisch\" gestellt worden ist. Die taugliche Fahrstraße für Z 631 von ZS K 2 bis ZS L 2 über Weiche 282 ist gemäß den richtig wiedergegebenen Aufzeichnungen um 16:28:30, somit exakt zwei Minuten z"
+        },
+        {
+          "surface": "ZS \"K 2\"",
+          "char_start": 19367,
+          "char_end": 19375,
+          "heading": "Stellungnahme des/der RA des/der Tfzf der Verschubfahrt",
+          "page": 56,
+          "evidence": "tere Ungereimtheit ist, dass gemäß Seite 19 des vorläufigen Untersuchungsberichtes um 16:28:28 die Vorbeifahrt Z 631 am ZS \"K 2\" erfolgt sei und damit die Belegung des Gleisabschnittes 402, wo doch die taugliche Fahrstraße für Z 631 von ZS \"K 2\" bi"
+        },
+        {
+          "surface": "K 2",
+          "char_start": 19371,
+          "char_end": 19374,
+          "heading": "Stellungnahme des/der RA des/der Tfzf der Verschubfahrt",
+          "page": 56,
+          "evidence": "Ungereimtheit ist, dass gemäß Seite 19 des vorläufigen Untersuchungsberichtes um 16:28:28 die Vorbeifahrt Z 631 am ZS \"K 2\" erfolgt sei und damit die Belegung des Gleisabschnittes 402, wo doch die taugliche Fahrstraße für Z 631 von ZS \"K 2\" b"
+        },
+        {
+          "surface": "ZS \"K 2\"",
+          "char_start": 19484,
+          "char_end": 19492,
+          "heading": "Stellungnahme des/der RA des/der Tfzf der Verschubfahrt",
+          "page": 56,
+          "evidence": "am ZS \"K 2\" erfolgt sei und damit die Belegung des Gleisabschnittes 402, wo doch die taugliche Fahrstraße für Z 631 von ZS \"K 2\" bis ZS \"L 2\" erst zwei Sekunden später gestellt worden sein soll, nämlich um 16:28:30! 4. Auf Seite 25 zitiert die SUB-"
+        },
+        {
+          "surface": "K 2",
+          "char_start": 19488,
+          "char_end": 19491,
+          "heading": "Stellungnahme des/der RA des/der Tfzf der Verschubfahrt",
+          "page": 56,
+          "evidence": "S \"K 2\" erfolgt sei und damit die Belegung des Gleisabschnittes 402, wo doch die taugliche Fahrstraße für Z 631 von ZS \"K 2\" bis ZS \"L 2\" erst zwei Sekunden später gestellt worden sein soll, nämlich um 16:28:30! 4. Auf Seite 25 zitiert die SUB"
+        }
+      ]
+    },
+    {
+      "name": "ZS L 2",
+      "surfaces": [
+        "ZS 'L 2'",
+        "ZS \"L 2\"",
+        "L 2"
+      ],
+      "category": "signal",
+      "relation": "route_point",
+      "relation_detail": "destination signal of train route",
+      "confidence": 1.0,
+      "mentions": [
+        {
+          "surface": "ZS 'L 2'",
+          "char_start": 799,
+          "char_end": 807,
+          "heading": "2.1 Allgemeines",
+          "page": 17,
+          "evidence": "hrgastwechsel durchzuführen. Um 16:26:30 Uhr wurde für Z 631 eine signalmäßig taugliche Zugstrasse vom ZS 'K 2' bis zum ZS 'L 2' gestellt. Das Signalbild am ZS 'K 2' zeigte die Stellung 'FREI'. Nach Erkennen des haltzeigenden Verschubsignals 'V 282"
+        },
+        {
+          "surface": "L 2",
+          "char_start": 803,
+          "char_end": 806,
+          "heading": "2.1 Allgemeines",
+          "page": 17,
+          "evidence": "stwechsel durchzuführen. Um 16:26:30 Uhr wurde für Z 631 eine signalmäßig taugliche Zugstrasse vom ZS 'K 2' bis zum ZS 'L 2' gestellt. Das Signalbild am ZS 'K 2' zeigte die Stellung 'FREI'. Nach Erkennen des haltzeigenden Verschubsignals 'V 28"
+        },
+        {
+          "surface": "ZS L 2",
+          "char_start": 19044,
+          "char_end": 19050,
+          "heading": "Stellungnahme des/der RA des/der Tfzf der Verschubfahrt",
+          "page": 56,
+          "evidence": "zuständigen Fahrdienstleiter der BFZ \"händisch\" gestellt worden ist. Die taugliche Fahrstraße für Z 631 von ZS K 2 bis ZS L 2 über Weiche 282 ist gemäß den richtig wiedergegebenen Aufzeichnungen um 16:28:30, somit exakt zwei Minuten zwei Sekunde"
+        },
+        {
+          "surface": "L 2",
+          "char_start": 19047,
+          "char_end": 19050,
+          "heading": "Stellungnahme des/der RA des/der Tfzf der Verschubfahrt",
+          "page": 56,
+          "evidence": "ständigen Fahrdienstleiter der BFZ \"händisch\" gestellt worden ist. Die taugliche Fahrstraße für Z 631 von ZS K 2 bis ZS L 2 über Weiche 282 ist gemäß den richtig wiedergegebenen Aufzeichnungen um 16:28:30, somit exakt zwei Minuten zwei Sekunde"
+        },
+        {
+          "surface": "ZS \"L 2\"",
+          "char_start": 19497,
+          "char_end": 19505,
+          "heading": "Stellungnahme des/der RA des/der Tfzf der Verschubfahrt",
+          "page": 56,
+          "evidence": "rfolgt sei und damit die Belegung des Gleisabschnittes 402, wo doch die taugliche Fahrstraße für Z 631 von ZS \"K 2\" bis ZS \"L 2\" erst zwei Sekunden später gestellt worden sein soll, nämlich um 16:28:30! 4. Auf Seite 25 zitiert die SUB-Schiene zunäc"
+        },
+        {
+          "surface": "L 2",
+          "char_start": 19501,
+          "char_end": 19504,
+          "heading": "Stellungnahme des/der RA des/der Tfzf der Verschubfahrt",
+          "page": 56,
+          "evidence": "gt sei und damit die Belegung des Gleisabschnittes 402, wo doch die taugliche Fahrstraße für Z 631 von ZS \"K 2\" bis ZS \"L 2\" erst zwei Sekunden später gestellt worden sein soll, nämlich um 16:28:30! 4. Auf Seite 25 zitiert die SUB-Schiene zunä"
+        }
+      ]
+    },
+    {
+      "name": "Gleisabschnitt 402",
+      "surfaces": [
+        "Gleisabschnittes 402"
+      ],
+      "category": "track",
+      "relation": "route_point",
+      "relation_detail": "track section occupied by Z 631",
+      "confidence": 0.95,
+      "mentions": [
+        {
+          "surface": "Gleisabschnittes 402",
+          "char_start": 19415,
+          "char_end": 19435,
+          "heading": "Stellungnahme des/der RA des/der Tfzf der Verschubfahrt",
+          "page": 56,
+          "evidence": "vorläufigen Untersuchungsberichtes um 16:28:28 die Vorbeifahrt Z 631 am ZS \"K 2\" erfolgt sei und damit die Belegung des Gleisabschnittes 402, wo doch die taugliche Fahrstraße für Z 631 von ZS \"K 2\" bis ZS \"L 2\" erst zwei Sekunden später gestellt worden sein so"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,541 @@
+{
+  "doc_id": "DE-5280",
+  "model_version": "gemini-3.7-flash",
+  "entities": [
+    {
+      "name": "Frankfurt/M-Griesheim",
+      "surfaces": [
+        "Frankfurt/M-Griesheim",
+        "Ffm-Griesheim",
+        "Frankfurt/M Griesheim"
+      ],
+      "category": "station",
+      "relation": "site",
+      "relation_detail": "station of collision",
+      "confidence": 1.0,
+      "mentions": [
+        {
+          "surface": "Frankfurt/M-Griesheim",
+          "char_start": 137,
+          "char_end": 158,
+          "heading": "Gefährliches Ereignis im Eisenbahnbetrieb",
+          "page": 1,
+          "evidence": "reignis im Eisenbahnbetrieb Ereignisart:, 1 = Zugkollision. Datum:, 1 = 17.02.2017. Zeit:, 1 = 01:39 Uhr. Bahnhof:, 1 = Frankfurt/M-Griesheim. Gleis:, 1 = 207. Streckennummer:, 1 = 3621 ## Abkürzungsverzeichnis AEG, 1 = Allgemeines Eisenbahngesetz. BEVVG, 1 ="
+        },
+        {
+          "surface": "Frankfurt/M-Griesheim",
+          "char_start": 1258,
+          "char_end": 1279,
+          "heading": "1.1 Kurzbeschreibung des Ereignisses",
+          "page": 7,
+          "evidence": "## 1.1 Kurzbeschreibung des Ereignisses Am 17.02.2017 gegen 01:39 Uhr kollidiert LPFT-T 78730 (Lw: Frankfurt/Main Hbf - Frankfurt/M-Griesheim) bei der Einfahrt nach Gleis 207 im Bahnhof (Bf) Frankfurt/M-Griesheim mit dem Gleisabschluss. Der Zug entgleist mit dr"
+        },
+        {
+          "surface": "Frankfurt/M-Griesheim",
+          "char_start": 1329,
+          "char_end": 1350,
+          "heading": "1.1 Kurzbeschreibung des Ereignisses",
+          "page": 7,
+          "evidence": "ollidiert LPFT-T 78730 (Lw: Frankfurt/Main Hbf - Frankfurt/M-Griesheim) bei der Einfahrt nach Gleis 207 im Bahnhof (Bf) Frankfurt/M-Griesheim mit dem Gleisabschluss. Der Zug entgleist mit drei Achsen und kommt auf dem Bahnsteig zum Stehen. ## 1.3 Ursachen Ursä"
+        },
+        {
+          "surface": "Ffm-Griesheim",
+          "char_start": 5832,
+          "char_end": 5845,
+          "heading": "Stellungnahme des örtlich zuständigen Fahrdienstleiters (özF):",
+          "page": 13,
+          "evidence": "ienstleiters (özF): Gegen ca. 01:35 Uhr habe er die Fahrstraße für Zug 78730 von Niederrad kommend nach Gleis 207 im Bf Ffm-Griesheim mit der Start-Ziel-Bedienung eingestellt. Die Einstellung habe störungsfrei funktioniert. Gegen 01:37 Uhr habe ihn ein"
+        },
+        {
+          "surface": "Ffm-Griesheim",
+          "char_start": 6917,
+          "char_end": 6930,
+          "heading": "Stellungnahme des örtlich zuständigen Fahrdienstleiters (özF):",
+          "page": 13,
+          "evidence": "t und den gesamten Sach­ verhalt der Notfallleitstelle mitgeteilt. Später habe er auf Anweisung des Nmg den gesamten Bf Ffm-Griesheim gesperrt und er habe auch die Oberleitung abschalten lassen. ## 4.3.1 Allgemeine Angaben zur Infrastruktur Bei der Str"
+        },
+        {
+          "surface": "Frankfurt/M-Griesheim",
+          "char_start": 7079,
+          "char_end": 7100,
+          "heading": "4.3.1 Allgemeine Angaben zur Infrastruktur",
+          "page": 14,
+          "evidence": "e Oberleitung abschalten lassen. ## 4.3.1 Allgemeine Angaben zur Infrastruktur Bei der Strecke Frankfurt/M-Niederrad - Frankfurt/M-Griesheim (3621) handelt es sich um eine elektrifizierte, eingleisige Hauptbahn mit einem Bremswegabstand von 1000 m. D"
+        },
+        {
+          "surface": "Frankfurt/M-Griesheim",
+          "char_start": 7821,
+          "char_end": 7842,
+          "heading": "4.4 Untersuchung der Leit- und Sicherungstechnik",
+          "page": 15,
+          "evidence": "de Untersuchung des Gleisabschlusses ver­ zichtet werden. ## 4.4 Untersuchung der Leit- und Sicherungstechnik Der Bf Frankfurt/M-Griesheim ist mit einem elektronischen Stellwerk der Fa. Siemens (ESTW-A Ffm-Griesheim der Bauart SIMIS C.) ausgestattet."
+        },
+        {
+          "surface": "Ffm-Griesheim",
+          "char_start": 7914,
+          "char_end": 7927,
+          "heading": "4.4 Untersuchung der Leit- und Sicherungstechnik",
+          "page": 15,
+          "evidence": "Sicherungstechnik Der Bf Frankfurt/M-Griesheim ist mit einem elektronischen Stellwerk der Fa. Siemens (ESTW-A Ffm-Griesheim der Bauart SIMIS C.) ausgestattet. Der Bedienplatz des özF befin- Abb. 6: baugleicher Gleisabschluss Quelle: DB Netz AG"
+        },
+        {
+          "surface": "Frankfurt/M-Griesheim",
+          "char_start": 8266,
+          "char_end": 8287,
+          "heading": "4.4 Untersuchung der Leit- und Sicherungstechnik",
+          "page": 16,
+          "evidence": "e Sperrsignale, sind mit PZB-90-Gleismagneten ausgerüstet. Die zugelassene Einfahrgeschwindigkeit nach Gleis 207 des Bf Frankfurt/M-Griesheim be­ trägt 30 km/h. Die Geschwindigkeit wird durch Zusatzsignale Zs 3 und Zs 3v signalisiert. Der Zug LPFT-T 78730 ist a"
+        },
+        {
+          "surface": "Frankfurt/M-Griesheim",
+          "char_start": 8592,
+          "char_end": 8613,
+          "heading": "4.4 Untersuchung der Leit- und Sicherungstechnik",
+          "page": 16,
+          "evidence": "von Frankfurt/M Hbf über Frankfurt/M-Niederrad - Kelsterbach (mit Fahrtrichtungswech­ sel) - Frankfurt/M-Niederrad nach Frankfurt/M-Griesheim eingelegt. Die Zugfahrt des LPFT­ T 78730 vom Bf Frankfurt/M-Niederrad nach Frankfurt/M-Griesheim wird auf Haup"
+        },
+        {
+          "surface": "Frankfurt/M-Griesheim",
+          "char_start": 8695,
+          "char_end": 8716,
+          "heading": "4.4 Untersuchung der Leit- und Sicherungstechnik",
+          "page": 16,
+          "evidence": "M-Niederrad nach Frankfurt/M-Griesheim eingelegt. Die Zugfahrt des LPFT­ T 78730 vom Bf Frankfurt/M-Niederrad nach Frankfurt/M-Griesheim wird auf Hauptsignal durchgeführt. Die Einfahrt des Zuges in das Stumpfgleis 207 erfolgt auf Signalstellung \"Ks 2 -"
+        },
+        {
+          "surface": "Frankfurt/M Griesheim",
+          "char_start": 10813,
+          "char_end": 10834,
+          "heading": "4.5.1 Auswertung der Elektronische Fahrten-Registrierung",
+          "page": 17,
+          "evidence": "hren. Die Aufzeichnungen wurden auf Streckenkilometrierung (Bezug: 1000 Hz-Beeinflussung am Standort des Einfahrsignals Frankfurt/M Griesheim = km 35,324) normiert. Die nach den Fahrplanunterlagen zul. Geschwindigkeit von 30 km/h wurde um bis zu 9 km/h überschr"
+        },
+        {
+          "surface": "Frankfurt/M-Griesheim",
+          "char_start": 15000,
+          "char_end": 15021,
+          "heading": "Fahrverhalten des Tf des Leerreisezuges LPFT -T 78730",
+          "page": 22,
+          "evidence": "## Fahrverhalten des Tf des Leerreisezuges LPFT -T 78730 Die zugelassene Einfahrgeschwindigkeit nach Gleis 207 des Bf Frankfurt/M-Griesheim be­ trägt 30 km/h. Die Geschwindigkeit wird durch Zusatzsignale Zs 3 und Zs 3v angezeigt. Nach dem Ergebnis der Auswert"
+        }
+      ]
+    },
+    {
+      "name": "Gleis 207",
+      "surfaces": [
+        "Gleis 207",
+        "Stumpfgleis 207"
+      ],
+      "category": "track",
+      "relation": "site",
+      "relation_detail": "collision track",
+      "confidence": 1.0,
+      "mentions": [
+        {
+          "surface": "Gleis 207",
+          "char_start": 1303,
+          "char_end": 1312,
+          "heading": "1.1 Kurzbeschreibung des Ereignisses",
+          "page": 7,
+          "evidence": ".02.2017 gegen 01:39 Uhr kollidiert LPFT-T 78730 (Lw: Frankfurt/Main Hbf - Frankfurt/M-Griesheim) bei der Einfahrt nach Gleis 207 im Bahnhof (Bf) Frankfurt/M-Griesheim mit dem Gleisabschluss. Der Zug entgleist mit drei Achsen und kommt auf dem Bahns"
+        },
+        {
+          "surface": "Gleis 207",
+          "char_start": 5816,
+          "char_end": 5825,
+          "heading": "Stellungnahme des örtlich zuständigen Fahrdienstleiters (özF):",
+          "page": 13,
+          "evidence": "uständigen Fahrdienstleiters (özF): Gegen ca. 01:35 Uhr habe er die Fahrstraße für Zug 78730 von Niederrad kommend nach Gleis 207 im Bf Ffm-Griesheim mit der Start-Ziel-Bedienung eingestellt. Die Einstellung habe störungsfrei funktioniert. Gegen 01:"
+        },
+        {
+          "surface": "Gleis 207",
+          "char_start": 6563,
+          "char_end": 6572,
+          "heading": "Stellungnahme des örtlich zuständigen Fahrdienstleiters (özF):",
+          "page": 13,
+          "evidence": "habe sich der Tf 2676 des im Gleis 201 stehenden Zuges per Mobilte­ lefon gemeldet und habe ihm mitgeteilt, dass es im Gleis 207 zu einer Kollision eines ICEParks und einem Prellbock gekommen sei. Der Tf habe ihm ferner mitgeteilt, dass sich das 1."
+        },
+        {
+          "surface": "Gleis 207",
+          "char_start": 8249,
+          "char_end": 8258,
+          "heading": "4.4 Untersuchung der Leit- und Sicherungstechnik",
+          "page": 16,
+          "evidence": "sowie be­ stimmte Sperrsignale, sind mit PZB-90-Gleismagneten ausgerüstet. Die zugelassene Einfahrgeschwindigkeit nach Gleis 207 des Bf Frankfurt/M-Griesheim be­ trägt 30 km/h. Die Geschwindigkeit wird durch Zusatzsignale Zs 3 und Zs 3v signalisier"
+        },
+        {
+          "surface": "Stumpfgleis 207",
+          "char_start": 8785,
+          "char_end": 8800,
+          "heading": "4.4 Untersuchung der Leit- und Sicherungstechnik",
+          "page": 16,
+          "evidence": "Frankfurt/M-Niederrad nach Frankfurt/M-Griesheim wird auf Hauptsignal durchgeführt. Die Einfahrt des Zuges in das Stumpfgleis 207 erfolgt auf Signalstellung \"Ks 2 - Halt erwarten\" am Einfahrsignal A237 (Esig A237) in Verbindung mit dem Zus"
+        },
+        {
+          "surface": "Gleis 207",
+          "char_start": 14983,
+          "char_end": 14992,
+          "heading": "Fahrverhalten des Tf des Leerreisezuges LPFT -T 78730",
+          "page": 22,
+          "evidence": "ngenommen werden. ## Fahrverhalten des Tf des Leerreisezuges LPFT -T 78730 Die zugelassene Einfahrgeschwindigkeit nach Gleis 207 des Bf Frankfurt/M-Griesheim be­ trägt 30 km/h. Die Geschwindigkeit wird durch Zusatzsignale Zs 3 und Zs 3v angezeigt."
+        },
+        {
+          "surface": "Stumpfgleis 207",
+          "char_start": 16087,
+          "char_end": 16102,
+          "heading": "Fahrverhalten des Tf des Leerreisezuges LPFT -T 78730",
+          "page": 22,
+          "evidence": "überschritten wurde. Die Kollision ist darauf zurückzuführen, dass der Tf seine Aufgaben während der Fahrt in das Stumpfgleis 207 nicht mit der gebotenen Sorgfalt durchführte. Er hat als Tf, an der Spit­ ze eines Zuges ständig u.a. die zu befahrende"
+        }
+      ]
+    },
+    {
+      "name": "3621",
+      "surfaces": [
+        "3621",
+        "Frankfurt/M-Niederrad - Frankfurt/M-Griesheim (3621)",
+        "Strecke 3621"
+      ],
+      "category": "line",
+      "relation": "site",
+      "relation_detail": "line of occurrence",
+      "confidence": 1.0,
+      "mentions": [
+        {
+          "surface": "3621",
+          "char_start": 198,
+          "char_end": 202,
+          "heading": "Gefährliches Ereignis im Eisenbahnbetrieb",
+          "page": 1,
+          "evidence": "atum:, 1 = 17.02.2017. Zeit:, 1 = 01:39 Uhr. Bahnhof:, 1 = Frankfurt/M-Griesheim. Gleis:, 1 = 207. Streckennummer:, 1 = 3621 ## Abkürzungsverzeichnis AEG, 1 = Allgemeines Eisenbahngesetz. BEVVG, 1 = Bundeseisenbahnverkehrsverwaltungsgesetz. B"
+        },
+        {
+          "surface": "Frankfurt/M-Niederrad - Frankfurt/M-Griesheim (3621)",
+          "char_start": 7055,
+          "char_end": 7107,
+          "heading": "4.3.1 Allgemeine Angaben zur Infrastruktur",
+          "page": 14,
+          "evidence": "errt und er habe auch die Oberleitung abschalten lassen. ## 4.3.1 Allgemeine Angaben zur Infrastruktur Bei der Strecke Frankfurt/M-Niederrad - Frankfurt/M-Griesheim (3621) handelt es sich um eine elektrifizierte, eingleisige Hauptbahn mit einem Bremswegabstand von 1000 m. Die maxi"
+        },
+        {
+          "surface": "3621",
+          "char_start": 7102,
+          "char_end": 7106,
+          "heading": "4.3.1 Allgemeine Angaben zur Infrastruktur",
+          "page": 14,
+          "evidence": "n lassen. ## 4.3.1 Allgemeine Angaben zur Infrastruktur Bei der Strecke Frankfurt/M-Niederrad - Frankfurt/M-Griesheim (3621) handelt es sich um eine elektrifizierte, eingleisige Hauptbahn mit einem Bremswegabstand von 1000 m. Die max"
+        },
+        {
+          "surface": "Strecke 3621",
+          "char_start": 7265,
+          "char_end": 7278,
+          "heading": "4.3.1 Allgemeine Angaben zur Infrastruktur",
+          "page": 14,
+          "evidence": "rte, eingleisige Hauptbahn mit einem Bremswegabstand von 1000 m. Die maximal zulässige Geschwindigkeit der Strecke 3621 beträgt laut Verzeichnis der örtlich zulässigen Geschwindigkeiten (VzG) = 60 km/h. Die Strecke 3621 ist"
+        },
+        {
+          "surface": "3621",
+          "char_start": 7274,
+          "char_end": 7278,
+          "heading": "4.3.1 Allgemeine Angaben zur Infrastruktur",
+          "page": 14,
+          "evidence": "gleisige Hauptbahn mit einem Bremswegabstand von 1000 m. Die maximal zulässige Geschwindigkeit der Strecke 3621 beträgt laut Verzeichnis der örtlich zulässigen Geschwindigkeiten (VzG) = 60 km/h. Die Strecke 3621 ist"
+        },
+        {
+          "surface": "Strecke 3621",
+          "char_start": 7378,
+          "char_end": 7391,
+          "heading": "4.3.1 Allgemeine Angaben zur Infrastruktur",
+          "page": 14,
+          "evidence": "der Strecke 3621 beträgt laut Verzeichnis der örtlich zulässigen Geschwindigkeiten (VzG) = 60 km/h. Die Strecke 3621 ist keine Strecke der Transeuropäischen Netze (TEN). Sie ist mit Zugfunk und Punktförmige Zugbeeinflussung"
+        },
+        {
+          "surface": "3621",
+          "char_start": 7387,
+          "char_end": 7391,
+          "heading": "4.3.1 Allgemeine Angaben zur Infrastruktur",
+          "page": 14,
+          "evidence": "recke 3621 beträgt laut Verzeichnis der örtlich zulässigen Geschwindigkeiten (VzG) = 60 km/h. Die Strecke 3621 ist keine Strecke der Transeuropäischen Netze (TEN). Sie ist mit Zugfunk und Punktförmige Zugbeeinflussung"
+        }
+      ]
+    },
+    {
+      "name": "Frankfurt/Main Hbf",
+      "surfaces": [
+        "Frankfurt/Main Hbf",
+        "Frankfurt/M Hbf"
+      ],
+      "category": "passenger terminal",
+      "relation": "route_point",
+      "relation_detail": "train origin",
+      "confidence": 1.0,
+      "mentions": [
+        {
+          "surface": "Frankfurt/Main Hbf",
+          "char_start": 1237,
+          "char_end": 1255,
+          "heading": "1.1 Kurzbeschreibung des Ereignisses",
+          "page": 7,
+          "evidence": "r Geschwindigkeiten ## 1.1 Kurzbeschreibung des Ereignisses Am 17.02.2017 gegen 01:39 Uhr kollidiert LPFT-T 78730 (Lw: Frankfurt/Main Hbf - Frankfurt/M-Griesheim) bei der Einfahrt nach Gleis 207 im Bahnhof (Bf) Frankfurt/M-Griesheim mit dem Gleisabschluss."
+        },
+        {
+          "surface": "Frankfurt/M Hbf",
+          "char_start": 8476,
+          "char_end": 8491,
+          "heading": "4.4 Untersuchung der Leit- und Sicherungstechnik",
+          "page": 16,
+          "evidence": "und Zs 3v signalisiert. Der Zug LPFT-T 78730 ist am 17.02.2017 gemäß Fahrplananordnung (Fplo) 50364 MI DB Fernv N1 von Frankfurt/M Hbf über Frankfurt/M-Niederrad - Kelsterbach (mit Fahrtrichtungswech­ sel) - Frankfurt/M-Niederrad nach Frankfurt/M-Grieshe"
+        }
+      ]
+    },
+    {
+      "name": "Frankfurt/M-Niederrad",
+      "surfaces": [
+        "Frankfurt/M-Niederrad",
+        "Niederrad"
+      ],
+      "category": "station",
+      "relation": "route_point",
+      "relation_detail": "intermediate station",
+      "confidence": 1.0,
+      "mentions": [
+        {
+          "surface": "Niederrad",
+          "char_start": 5793,
+          "char_end": 5802,
+          "heading": "Stellungnahme des örtlich zuständigen Fahrdienstleiters (özF):",
+          "page": 13,
+          "evidence": "lungnahme des örtlich zuständigen Fahrdienstleiters (özF): Gegen ca. 01:35 Uhr habe er die Fahrstraße für Zug 78730 von Niederrad kommend nach Gleis 207 im Bf Ffm-Griesheim mit der Start-Ziel-Bedienung eingestellt. Die Einstellung habe störungsfrei"
+        },
+        {
+          "surface": "Frankfurt/M-Niederrad",
+          "char_start": 7055,
+          "char_end": 7076,
+          "heading": "4.3.1 Allgemeine Angaben zur Infrastruktur",
+          "page": 14,
+          "evidence": "errt und er habe auch die Oberleitung abschalten lassen. ## 4.3.1 Allgemeine Angaben zur Infrastruktur Bei der Strecke Frankfurt/M-Niederrad - Frankfurt/M-Griesheim (3621) handelt es sich um eine elektrifizierte, eingleisige Hauptbahn mit einem Bremswega"
+        },
+        {
+          "surface": "Niederrad",
+          "char_start": 7067,
+          "char_end": 7076,
+          "heading": "4.3.1 Allgemeine Angaben zur Infrastruktur",
+          "page": 14,
+          "evidence": "habe auch die Oberleitung abschalten lassen. ## 4.3.1 Allgemeine Angaben zur Infrastruktur Bei der Strecke Frankfurt/M-Niederrad - Frankfurt/M-Griesheim (3621) handelt es sich um eine elektrifizierte, eingleisige Hauptbahn mit einem Bremswega"
+        },
+        {
+          "surface": "Frankfurt/M-Niederrad",
+          "char_start": 8497,
+          "char_end": 8518,
+          "heading": "4.4 Untersuchung der Leit- und Sicherungstechnik",
+          "page": 16,
+          "evidence": "rt. Der Zug LPFT-T 78730 ist am 17.02.2017 gemäß Fahrplananordnung (Fplo) 50364 MI DB Fernv N1 von Frankfurt/M Hbf über Frankfurt/M-Niederrad - Kelsterbach (mit Fahrtrichtungswech­ sel) - Frankfurt/M-Niederrad nach Frankfurt/M-Griesheim eingelegt. Die Zugfahrt"
+        },
+        {
+          "surface": "Niederrad",
+          "char_start": 8509,
+          "char_end": 8518,
+          "heading": "4.4 Untersuchung der Leit- und Sicherungstechnik",
+          "page": 16,
+          "evidence": "LPFT-T 78730 ist am 17.02.2017 gemäß Fahrplananordnung (Fplo) 50364 MI DB Fernv N1 von Frankfurt/M Hbf über Frankfurt/M-Niederrad - Kelsterbach (mit Fahrtrichtungswech­ sel) - Frankfurt/M-Niederrad nach Frankfurt/M-Griesheim eingelegt. Die Zugfahrt"
+        },
+        {
+          "surface": "Frankfurt/M-Niederrad",
+          "char_start": 8565,
+          "char_end": 8586,
+          "heading": "4.4 Untersuchung der Leit- und Sicherungstechnik",
+          "page": 16,
+          "evidence": "Fplo) 50364 MI DB Fernv N1 von Frankfurt/M Hbf über Frankfurt/M-Niederrad - Kelsterbach (mit Fahrtrichtungswech­ sel) - Frankfurt/M-Niederrad nach Frankfurt/M-Griesheim eingelegt. Die Zugfahrt des LPFT­ T 78730 vom Bf Frankfurt/M-Niederrad nach Frankfurt/M"
+        },
+        {
+          "surface": "Niederrad",
+          "char_start": 8577,
+          "char_end": 8586,
+          "heading": "4.4 Untersuchung der Leit- und Sicherungstechnik",
+          "page": 16,
+          "evidence": "MI DB Fernv N1 von Frankfurt/M Hbf über Frankfurt/M-Niederrad - Kelsterbach (mit Fahrtrichtungswech­ sel) - Frankfurt/M-Niederrad nach Frankfurt/M-Griesheim eingelegt. Die Zugfahrt des LPFT­ T 78730 vom Bf Frankfurt/M-Niederrad nach Frankfurt/M"
+        },
+        {
+          "surface": "Frankfurt/M-Niederrad",
+          "char_start": 8666,
+          "char_end": 8687,
+          "heading": "4.4 Untersuchung der Leit- und Sicherungstechnik",
+          "page": 16,
+          "evidence": "htungswech­ sel) - Frankfurt/M-Niederrad nach Frankfurt/M-Griesheim eingelegt. Die Zugfahrt des LPFT­ T 78730 vom Bf Frankfurt/M-Niederrad nach Frankfurt/M-Griesheim wird auf Hauptsignal durchgeführt. Die Einfahrt des Zuges in das Stumpfgleis 207 erfolg"
+        },
+        {
+          "surface": "Niederrad",
+          "char_start": 8678,
+          "char_end": 8687,
+          "heading": "4.4 Untersuchung der Leit- und Sicherungstechnik",
+          "page": 16,
+          "evidence": "sel) - Frankfurt/M-Niederrad nach Frankfurt/M-Griesheim eingelegt. Die Zugfahrt des LPFT­ T 78730 vom Bf Frankfurt/M-Niederrad nach Frankfurt/M-Griesheim wird auf Hauptsignal durchgeführt. Die Einfahrt des Zuges in das Stumpfgleis 207 erfolg"
+        }
+      ]
+    },
+    {
+      "name": "Kelsterbach",
+      "surfaces": [
+        "Kelsterbach"
+      ],
+      "category": "station",
+      "relation": "route_point",
+      "relation_detail": "train reversal point",
+      "confidence": 1.0,
+      "mentions": [
+        {
+          "surface": "Kelsterbach",
+          "char_start": 8521,
+          "char_end": 8532,
+          "heading": "4.4 Untersuchung der Leit- und Sicherungstechnik",
+          "page": 16,
+          "evidence": "ist am 17.02.2017 gemäß Fahrplananordnung (Fplo) 50364 MI DB Fernv N1 von Frankfurt/M Hbf über Frankfurt/M-Niederrad - Kelsterbach (mit Fahrtrichtungswech­ sel) - Frankfurt/M-Niederrad nach Frankfurt/M-Griesheim eingelegt. Die Zugfahrt des LPFT­ T 78"
+        }
+      ]
+    },
+    {
+      "name": "Einfahrsignal A237",
+      "surfaces": [
+        "Einfahrsignal A237",
+        "Esig A237",
+        "Einfahrsignals A237"
+      ],
+      "category": "signal",
+      "relation": "site",
+      "relation_detail": "entry signal passed",
+      "confidence": 1.0,
+      "mentions": [
+        {
+          "surface": "Einfahrsignal A237",
+          "char_start": 8857,
+          "char_end": 8876,
+          "heading": "4.4 Untersuchung der Leit- und Sicherungstechnik",
+          "page": 16,
+          "evidence": "nal durchgeführt. Die Einfahrt des Zuges in das Stumpfgleis 207 erfolgt auf Signalstellung \"Ks 2 - Halt erwarten\" am Einfahrsignal A237 (Esig A237) in Verbindung mit dem Zusatzsignal \"Zs 3 - Geschwindigkeitsanzeiger\" mit Kennziffer \"3\". Am Standort"
+        },
+        {
+          "surface": "Esig A237",
+          "char_start": 8879,
+          "char_end": 8888,
+          "heading": "4.4 Untersuchung der Leit- und Sicherungstechnik",
+          "page": 16,
+          "evidence": "Einfahrt des Zuges in das Stumpfgleis 207 erfolgt auf Signalstellung \"Ks 2 - Halt erwarten\" am Einfahrsignal A237 (Esig A237) in Verbindung mit dem Zusatzsignal \"Zs 3 - Geschwindigkeitsanzeiger\" mit Kennziffer \"3\". Am Standort des Vorsigna"
+        },
+        {
+          "surface": "Esig A237",
+          "char_start": 9776,
+          "char_end": 9785,
+          "heading": "Simulation der Leit- und Sicherungstechnik (ereignisbezogener Datensatz)",
+          "page": 16,
+          "evidence": "eß sich das Ereignis hinsichtlich wie folgt rekonstruieren: Der Fahrweg war ordnungsgemäß eingestellt und verschlossen. Esig A237 hat Ks 2 gezeigt mit einem Zs 3 Kennziffer '3'. Die ordnungsgemäße Signalanschaltung (Ks 2 mit Zs 3 \"3\") wurde vor Or"
+        },
+        {
+          "surface": "Einfahrsignal A237",
+          "char_start": 14512,
+          "char_end": 14530,
+          "heading": "4.5.4 Feststellungen zum Eisenbahnbetrieb",
+          "page": 20,
+          "evidence": "rhanden. Die Ruhezeitpausen sind nachweislich eingehalten. ## 4.5.4 Feststellungen zum Eisenbahnbetrieb - Zwischen dem Einfahrsignal A237 und Prellbock wird die Geschwindigkeit un­ 4 zulässig um ca. 9 km/h überschritten - Die Zugkollision ist auf das nicht"
+        },
+        {
+          "surface": "Einfahrsignals A237",
+          "char_start": 15224,
+          "char_end": 15243,
+          "heading": "Fahrverhalten des Tf des Leerreisezuges LPFT -T 78730",
+          "page": 22,
+          "evidence": "ezeigt. Nach dem Ergebnis der Auswertung der EFR der Zugfahrt des LPFT-T 78730 erfolgte die Vorbeifahrt am Standort des Einfahrsignals A237 mit einer Geschwindigkeit von ca. 28 km/h. Anschließend erhöht sich die Geschwindigkeit des Zuges auf ca. 39 km/h bevor"
+        }
+      ]
+    },
+    {
+      "name": "Vorsignalwiederholer a237",
+      "surfaces": [
+        "Vorsignalwiederholers a237",
+        "Vw a237"
+      ],
+      "category": "signal",
+      "relation": "site",
+      "relation_detail": "distant signal repeater passed",
+      "confidence": 0.95,
+      "mentions": [
+        {
+          "surface": "Vw a237",
+          "char_start": 9030,
+          "char_end": 9037,
+          "heading": "4.4 Untersuchung der Leit- und Sicherungstechnik",
+          "page": 16,
+          "evidence": "dem Zusatzsignal \"Zs 3 - Geschwindigkeitsanzeiger\" mit Kennziffer \"3\". Am Standort des Vorsignalwiederho­ lers a237 (Vw a237) war bereits die Information \"Zs 3v - Geschwindigkeitsvoranzeiger\" mit Kennziffer \"3\" dem Tf vorangezeigt worden."
+        }
+      ]
+    },
+    {
+      "name": "km 35,324",
+      "surfaces": [
+        "km 35,324",
+        "35,324"
+      ],
+      "category": "kilometre post",
+      "relation": "site",
+      "relation_detail": "location of entry signal",
+      "confidence": 0.95,
+      "mentions": [
+        {
+          "surface": "km 35,324",
+          "char_start": 10837,
+          "char_end": 10846,
+          "heading": "4.5.1 Auswertung der Elektronische Fahrten-Registrierung",
+          "page": 17,
+          "evidence": "wurden auf Streckenkilometrierung (Bezug: 1000 Hz-Beeinflussung am Standort des Einfahrsignals Frankfurt/M Griesheim = km 35,324) normiert. Die nach den Fahrplanunterlagen zul. Geschwindigkeit von 30 km/h wurde um bis zu 9 km/h überschritten. Der"
+        },
+        {
+          "surface": "35,324",
+          "char_start": 10840,
+          "char_end": 10846,
+          "heading": "4.5.1 Auswertung der Elektronische Fahrten-Registrierung",
+          "page": 17,
+          "evidence": "rden auf Streckenkilometrierung (Bezug: 1000 Hz-Beeinflussung am Standort des Einfahrsignals Frankfurt/M Griesheim = km 35,324) normiert. Die nach den Fahrplanunterlagen zul. Geschwindigkeit von 30 km/h wurde um bis zu 9 km/h überschritten. Der"
+        }
+      ]
+    },
+    {
+      "name": "km 35,775",
+      "surfaces": [
+        "km 35,775"
+      ],
+      "category": "kilometre post",
+      "relation": "site",
+      "relation_detail": "acceleration location",
+      "confidence": 0.95,
+      "mentions": [
+        {
+          "surface": "km 35,775",
+          "char_start": 11728,
+          "char_end": 11738,
+          "heading": "4.5.2 Fahrverhalten des Tf LPFT-T 78730",
+          "page": 19,
+          "evidence": "28 km/h eine 1000 Hz-Beeinflussung mit ordnungsgemäßer Bedienung der Wachsamkeitstaste registriert. - Ab ca. km 35,775 (bezogen auf die vorgenommene Normierung) wurde die Ge­ schwindigkeit des Triebzuges bis auf ca. 39 km/h erhöht"
+        }
+      ]
+    },
+    {
+      "name": "km 35,950",
+      "surfaces": [
+        "km 35,950"
+      ],
+      "category": "kilometre post",
+      "relation": "site",
+      "relation_detail": "braking location",
+      "confidence": 0.95,
+      "mentions": [
+        {
+          "surface": "km 35,950",
+          "char_start": 11869,
+          "char_end": 11878,
+          "heading": "4.5.2 Fahrverhalten des Tf LPFT-T 78730",
+          "page": 19,
+          "evidence": "auf die vorgenommene Normierung) wurde die Ge­ schwindigkeit des Triebzuges bis auf ca. 39 km/h erhöht. - In ca. km 35,950 (bezogen auf die vorgenommene Normierung) erfolgte eine Redu­ zierung der Geschwindigkeit auf V ca. 35 km/h. - Mit 00:4"
+        }
+      ]
+    }
+  ]
+}

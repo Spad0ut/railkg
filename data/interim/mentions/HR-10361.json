@@ -1,0 +1,2803 @@
+{
+  "doc_id": "HR-10361",
+  "model_version": "gemini-3.7-flash",
+  "entities": [
+    {
+      "name": "R101",
+      "surfaces": [
+        "R101",
+        "DG - Buzet - Pula",
+        "DG - Buzet Pula",
+        "Pula -Lupoglav - Buzet - DG"
+      ],
+      "category": "line",
+      "relation": "site",
+      "relation_detail": "line of the accident",
+      "confidence": 1.0,
+      "mentions": [
+        {
+          "surface": "R101",
+          "char_start": 191,
+          "char_end": 195,
+          "heading": "POJMOVNIK OZNAKA I KRATICA",
+          "page": 6,
+          "evidence": "a u zračnom, pomorskom i željezničkom prometu (engl. Air, Maritime and Railway Traffic Accidents Investigation Agency). R101, 1 = Oznaka pruge za regionalni promet: DG - Buzet - Pula. km, 1 = Kilometarski položaj pruge. SR, 1 = Sigurnosna prepo"
+        },
+        {
+          "surface": "DG - Buzet - Pula",
+          "char_start": 236,
+          "char_end": 253,
+          "heading": "POJMOVNIK OZNAKA I KRATICA",
+          "page": 6,
+          "evidence": "(engl. Air, Maritime and Railway Traffic Accidents Investigation Agency). R101, 1 = Oznaka pruge za regionalni promet: DG - Buzet - Pula. km, 1 = Kilometarski položaj pruge. SR, 1 = Sigurnosna preporuka. RDU, 1 = R adiodispečersk i uređaj. ASŽ, 1 = Agencij"
+        },
+        {
+          "surface": "R101",
+          "char_start": 1296,
+          "char_end": 1300,
+          "heading": "1. SAŽETAK",
+          "page": 7,
+          "evidence": "i dolazi do kvara i zaustavljanja vlaka broj 4717 između kolodvora Vodnjana i Pula u km 114+600 na pruzi oznake R101 DG - Buzet - Pula. U 22:53 sata dolazi do samopokretanja i nekontrolira ne vožnje vlaka u smjeru kolodvora Pula. Dolas"
+        },
+        {
+          "surface": "DG - Buzet - Pula",
+          "char_start": 1301,
+          "char_end": 1319,
+          "heading": "1. SAŽETAK",
+          "page": 7,
+          "evidence": "lazi do kvara i zaustavljanja vlaka broj 4717 između kolodvora Vodnjana i Pula u km 114+600 na pruzi oznake R101 DG - Buzet - Pula. U 22:53 sata dolazi do samopokretanja i nekontrolira ne vožnje vlaka u smjeru kolodvora Pula. Dolaskom i prolaskom kro"
+        },
+        {
+          "surface": "R101",
+          "char_start": 5184,
+          "char_end": 5188,
+          "heading": "3.1. 2. Datum, točno vrijeme i mjesto izvanrednog događaja",
+          "page": 12,
+          "evidence": "3:00 sati Mjesto nesreće: Željeznički kolodvor Pula, industrijski kolosijek 'Uljanik', km 000+186, pruga oznake R101. ## 3.1.3. Opis lokacije izvanrednog događaja, uključujući vremenske i zemljopisne uvjete u trenutku njegova nastanka"
+        },
+        {
+          "surface": "R101",
+          "char_start": 5464,
+          "char_end": 5468,
+          "heading": "3.1.3. Opis lokacije izvanrednog događaja, uključujući vremenske i zemljopisne uvjete u trenutku njegova nastanka te jesu su na mjestu izvanrednog događaja ili u njegovoj blizini bili u tijeku ikakvi radovi",
+          "page": 12,
+          "evidence": "ađaja ili u njegovoj blizini bili u tijeku ikakvi radovi Predmetna nesreća ( Slika 1. i 2.) dogodila se na pruzi oznake R101 u kolodvoru Pula na industrijskom kolosijeku 'Uljanik' u km 000+186. Kolodvor Pula je krajnji kolodvor na jednoko"
+        },
+        {
+          "surface": "R101",
+          "char_start": 5615,
+          "char_end": 5619,
+          "heading": "3.1.3. Opis lokacije izvanrednog događaja, uključujući vremenske i zemljopisne uvjete u trenutku njegova nastanka te jesu su na mjestu izvanrednog događaja ili u njegovoj blizini bili u tijeku ikakvi radovi",
+          "page": 12,
+          "evidence": "rijskom kolosijeku 'Uljanik' u km 000+186. Kolodvor Pula je krajnji kolodvor na jednokolosiječnoj pruzi oznake R101 DG -Buzet - Pula. Kolodvorska prihvatna zgrada svojom sredinom nalazi se na lijevoj strani pruge u km 121+790 i na n"
+        },
+        {
+          "surface": "Pula -Lupoglav - Buzet - DG",
+          "char_start": 5866,
+          "char_end": 5893,
+          "heading": "3.1.3. Opis lokacije izvanrednog događaja, uključujući vremenske i zemljopisne uvjete u trenutku njegova nastanka te jesu su na mjestu izvanrednog događaja ili u njegovoj blizini bili u tijeku ikakvi radovi",
+          "page": 12,
+          "evidence": "oj visini od 1,61 m. Prema zadaći u reguliranju prometa kolodvor Pula je rasporedni kolodvor za rasporedni odsjek pruge Pula -Lupoglav - Buzet - DG. Kolodvorska zgrada je jednokatna, površine 1031 m2, izgrađena 1875 godine. Prema zadacima u obavljanju prijevoza"
+        },
+        {
+          "surface": "DG - Buzet Pula",
+          "char_start": 6292,
+          "char_end": 6307,
+          "heading": "3.1.3. Opis lokacije izvanrednog događaja, uključujući vremenske i zemljopisne uvjete u trenutku njegova nastanka te jesu su na mjestu izvanrednog događaja ili u njegovoj blizini bili u tijeku ikakvi radovi",
+          "page": 12,
+          "evidence": "u odnosu na otvorenu prugu su: - -Ulazni svjetlosni signal 'A' od strane kolo dvora Vodnjan u km 120+797, - -Kraj pruge DG - Buzet Pula na 'B2 strani kolodvora u km 122+339 gdje ujedno graniči i sa industrijskim kolosijekom 'Uljanik' , - -Granica depoa H"
+        },
+        {
+          "surface": "R101",
+          "char_start": 12889,
+          "char_end": 12893,
+          "heading": "3.1. 8. Opis odgovarajućih dijelova infrastrukture i signalnog sustava - vrsta pruge, skretnice, signalnosigurnosni uređaji, signal, sustavi za zaštitu vlakova",
+          "page": 18,
+          "evidence": ".) dogodila se u kolodvoru Pula. Kolodvor Pula je krajnji kolodvor na jednokolosiječnoj neelektrificiranoj pruzi oznake R101, DG -Buzet -Pula. Najveći dopušteni osovinski pritisak pruge je 20 tona, a brzina pruge je Vmax 80 km/h. ## Način osi"
+        },
+        {
+          "surface": "R101",
+          "char_start": 18231,
+          "char_end": 18235,
+          "heading": "Izjave sudionika nesreće:",
+          "page": 20,
+          "evidence": "ten za upravljanje željezničk im vozilima serije 7122 , a za koju je položio 2019. godine, i ispit o poznavanju pruge R101 položio je 2019. godine. Dozvola za strojovođu izdana je 2019. godine. Dostavljeni su podaci o redovnom poučava"
+        }
+      ]
+    },
+    {
+      "name": "Lupoglav",
+      "surfaces": [
+        "Lupoglav"
+      ],
+      "category": "station",
+      "relation": "route_point",
+      "relation_detail": "departure station of train 4717",
+      "confidence": 1.0,
+      "mentions": [
+        {
+          "surface": "Lupoglav",
+          "char_start": 1592,
+          "char_end": 1600,
+          "heading": "1. SAŽETAK",
+          "page": 7,
+          "evidence": "000+186 (Industrijski kolosijek 'Uljanik') došlo je do naleta putničkog vlaka broj 4717 koji je prometovao na relaciji Lupoglav - Pula na kombi cestovno vozilo koje je bilo parkirano na industrijskom kolosijeku. U nesreć i nije bilo ozlijeđenih os"
+        },
+        {
+          "surface": "Lupoglav",
+          "char_start": 5872,
+          "char_end": 5880,
+          "heading": "3.1.3. Opis lokacije izvanrednog događaja, uključujući vremenske i zemljopisne uvjete u trenutku njegova nastanka te jesu su na mjestu izvanrednog događaja ili u njegovoj blizini bili u tijeku ikakvi radovi",
+          "page": 12,
+          "evidence": "ini od 1,61 m. Prema zadaći u reguliranju prometa kolodvor Pula je rasporedni kolodvor za rasporedni odsjek pruge Pula -Lupoglav - Buzet - DG. Kolodvorska zgrada je jednokatna, površine 1031 m2, izgrađena 1875 godine. Prema zadacima u obavljanju"
+        },
+        {
+          "surface": "Lupoglav",
+          "char_start": 20164,
+          "char_end": 20172,
+          "heading": "3.2.1 . Uzročno -posljedični slijed događaja koji su doveli do nastanka izvanrednog događaja",
+          "page": 21,
+          "evidence": "ka broj 4717 započeo je radnu smjenu 14.01.2022. godine u 14:00 sati u kolodvoru Pazin. Od kolodvora Pazin do kolodvora Lupoglav putuje vlakom broj 4708. U kolodvoru Lupoglav preuzima DMV 95 78 7122 024-1 te radi pripremu za vlak 4717. V ožnj a"
+        },
+        {
+          "surface": "Lupoglav",
+          "char_start": 20210,
+          "char_end": 20218,
+          "heading": "3.2.1 . Uzročno -posljedični slijed događaja koji su doveli do nastanka izvanrednog događaja",
+          "page": 21,
+          "evidence": "2. godine u 14:00 sati u kolodvoru Pazin. Od kolodvora Pazin do kolodvora Lupoglav putuje vlakom broj 4708. U kolodvoru Lupoglav preuzima DMV 95 78 7122 024-1 te radi pripremu za vlak 4717. V ožnj a vlaka započinje prema odredišnom kolodvoru"
+        },
+        {
+          "surface": "Lupoglav",
+          "char_start": 28861,
+          "char_end": 28869,
+          "heading": "5.1. Sažetak analize uzroka izvanrednog događaja",
+          "page": 32,
+          "evidence": "ka broj 4717 započeo je radnu smjenu 14.01.2022. godine u 14:00 sati u kolodvoru Pazin. Od kolodvora Pazin do kolodvora Lupoglav putuje vlakom broj 4708. U kolodvoru Lupoglav preuzima DMV 95 78 7122 024-1 te radi pripremu za vlak 4717. Vožnja vla"
+        },
+        {
+          "surface": "Lupoglav",
+          "char_start": 28907,
+          "char_end": 28915,
+          "heading": "5.1. Sažetak analize uzroka izvanrednog događaja",
+          "page": 32,
+          "evidence": "2. godine u 14:00 sati u kolodvoru Pazin. Od kolodvora Pazin do kolodvora Lupoglav putuje vlakom broj 4708. U kolodvoru Lupoglav preuzima DMV 95 78 7122 024-1 te radi pripremu za vlak 4717. Vožnja vlaka započinje prema odredišnom kolodvoru P"
+        },
+        {
+          "surface": "Lupoglav",
+          "char_start": 30761,
+          "char_end": 30769,
+          "heading": "5.1. A summary of the analysis and conclusions with regard to the causes of the occurrence",
+          "page": 33,
+          "evidence": "er 4717 started his shift on January 14, 2022 at 02:00 p.m. at station Pazin. He traveled from station Pazin to station Lupoglav by train number 4708. At station Lupoglav, he took diesel engine train 95 78 7122 024-1 and prepared for train"
+        },
+        {
+          "surface": "Lupoglav",
+          "char_start": 30803,
+          "char_end": 30811,
+          "heading": "5.1. A summary of the analysis and conclusions with regard to the causes of the occurrence",
+          "page": 33,
+          "evidence": "022 at 02:00 p.m. at station Pazin. He traveled from station Pazin to station Lupoglav by train number 4708. At station Lupoglav, he took diesel engine train 95 78 7122 024-1 and prepared for train 4717. The train journey started towar"
+        }
+      ]
+    },
+    {
+      "name": "Vodnjan",
+      "surfaces": [
+        "Vodnjana",
+        "Vodnjan"
+      ],
+      "category": "station",
+      "relation": "route_point",
+      "relation_detail": "station passed before breakdown",
+      "confidence": 1.0,
+      "mentions": [
+        {
+          "surface": "Vodnjana",
+          "char_start": 1251,
+          "char_end": 1259,
+          "heading": "1. SAŽETAK",
+          "page": 7,
+          "evidence": "ana 14. siječnja 2023. godine u 21:51 sati dolazi do kvara i zaustavljanja vlaka broj 4717 između kolodvora Vodnjana i Pula u km 114+600 na pruzi oznake R101 DG - Buzet - Pula. U 22:53 sata dolazi do samopokretanja i nekontrolira ne vo"
+        },
+        {
+          "surface": "Vodnjan",
+          "char_start": 6256,
+          "char_end": 6263,
+          "heading": "3.1.3. Opis lokacije izvanrednog događaja, uključujući vremenske i zemljopisne uvjete u trenutku njegova nastanka te jesu su na mjestu izvanrednog događaja ili u njegovoj blizini bili u tijeku ikakvi radovi",
+          "page": 12,
+          "evidence": "nika. Granice kolodvorskog područja u odnosu na otvorenu prugu su: - -Ulazni svjetlosni signal 'A' od strane kolo dvora Vodnjan u km 120+797, - -Kraj pruge DG - Buzet Pula na 'B2 strani kolodvora u km 122+339 gdje ujedno graniči i sa industrijski"
+        },
+        {
+          "surface": "Vodnjana",
+          "char_start": 13577,
+          "char_end": 13585,
+          "heading": "Način osiguranja kolodvora",
+          "page": 18,
+          "evidence": "anicima. Daljinska kontrola je izvedena preko kontrolnog ormarića ugrađenog u prometnom uredu kolodvora Pula. Iz smjera Vodnjana kolodvor Pula osiguran je svjetlosnim ulaznim signalom i predsignalom te skupinskim izlaznim signalom prema Vodnjanu. S"
+        },
+        {
+          "surface": "Vodnjan",
+          "char_start": 14407,
+          "char_end": 14414,
+          "heading": "Način osiguranja kolodvora",
+          "page": 18,
+          "evidence": "utom za rukovanje kolodvorskim SS -uređajem koja je dodatak II/1 ovog poslovnog reda kolodvora. Iz pravca \"A\" kolodvora Vodnjan, kolodvor Pula osiguran je svjetlosnim ulaznim signalom i svjetlosnim predsignalom te signalom granica manevriranja. Na"
+        }
+      ]
+    },
+    {
+      "name": "Galižana",
+      "surfaces": [
+        "Galižana",
+        "Galizana"
+      ],
+      "category": "passenger stop",
+      "relation": "route_point",
+      "relation_detail": "scheduled stop of train 4717",
+      "confidence": 1.0,
+      "mentions": [
+        {
+          "surface": "Galižana",
+          "char_start": 9362,
+          "char_end": 9370,
+          "heading": "3.1.7. Opis i identifikatori vlakova i njihova sastava, uključujući željeznička vozila i njihove registracijske brojeve",
+          "page": 16,
+          "evidence": "alizom zapisa brzine i kretanja vlaka broj 4717 (Slika 4.) vidljivo je zaustavljanje vlaka u 21:51:55 sati u stajalištu Galižana , te polazak u 21:51:01 sati (pritisak u glavnom vodu je 5,1 bar, a pritisak u kočionim cilindrima 0,00 bara) U 21:52:0"
+        },
+        {
+          "surface": "Galižana",
+          "char_start": 16301,
+          "char_end": 16309,
+          "heading": "Izjave sudionika nesreće:",
+          "page": 20,
+          "evidence": "'. Strojovođa vlaka broj 4717, HŽPP izjavio je: ' Dana 14.01.2023. godine u 21.45 sati na vlaku 4717 poslije stajališta Galižana u km 114+600 došlo je do zaustavlj anja vlaka zbog kvara na oba kompresora. Nakon toga zategnuo sam ručnu kočnicu i oba"
+        },
+        {
+          "surface": "Galižana",
+          "char_start": 17409,
+          "char_end": 17417,
+          "heading": "Izjave sudionika nesreće:",
+          "page": 20,
+          "evidence": "14.01.2023. godine obavljao sam službu konduktera kada je na vlaku došlo do kvara. Zaustavili smo se između stajališta Galižana i kolodvora Pula. Nakon nekoga vremena vlak se sam pokrenuo i strojovođa je rekao da ga ne može zaustaviti. Tada smo se"
+        },
+        {
+          "surface": "Galižana",
+          "char_start": 20401,
+          "char_end": 20409,
+          "heading": "3.2.1 . Uzročno -posljedični slijed događaja koji su doveli do nastanka izvanrednog događaja",
+          "page": 21,
+          "evidence": ". V ožnj a vlaka započinje prema odredišnom kolodvoru Pula u 20:17 sati. U 21:50:55 vlak se zaustavlja u stajalištu Galižana te se pokreće u 21:51:01 sati. Vlak ubrzava do Vmax 72 km/h u 21:52:03 sati te od tog trenutka brzina pada i vlak se za"
+        },
+        {
+          "surface": "Galižana",
+          "char_start": 29102,
+          "char_end": 29110,
+          "heading": "5.1. Sažetak analize uzroka izvanrednog događaja",
+          "page": 32,
+          "evidence": "ja vlaka započinje prema odredišnom kolodvoru Pula u 20:17 sati. U 21:50:55 vlak se zaustavlja u stajalištu Galižana te se pokreće u 21:51:01 sati. Vlak ubrzava do Vmax 72 km/h u 21:52:03 sati te od tog trenutka brzina pada i vlak se za"
+        },
+        {
+          "surface": "Galizana",
+          "char_start": 31025,
+          "char_end": 31033,
+          "heading": "5.1. A summary of the analysis and conclusions with regard to the causes of the occurrence",
+          "page": 33,
+          "evidence": "n journey started towards the destination station Pula at 08:17 p.m. At 09:50:55 p.m. the train stoped at the stop Galizana and started at 09:51:01 p.m. The train accelerated to Vmax 72 km/h at 09:52:03 p.m. and from that moment the speed fell"
+        }
+      ]
+    },
+    {
+      "name": "Pula",
+      "surfaces": [
+        "Pula",
+        "Pulu"
+      ],
+      "category": "station",
+      "relation": "site",
+      "relation_detail": "station where runaway and collision occurred",
+      "confidence": 1.0,
+      "mentions": [
+        {
+          "surface": "Pula",
+          "char_start": 249,
+          "char_end": 253,
+          "heading": "POJMOVNIK OZNAKA I KRATICA",
+          "page": 6,
+          "evidence": "Maritime and Railway Traffic Accidents Investigation Agency). R101, 1 = Oznaka pruge za regionalni promet: DG - Buzet - Pula. km, 1 = Kilometarski položaj pruge. SR, 1 = Sigurnosna preporuka. RDU, 1 = R adiodispečersk i uređaj. ASŽ, 1 = Agencij"
+        },
+        {
+          "surface": "Pula",
+          "char_start": 1262,
+          "char_end": 1266,
+          "heading": "1. SAŽETAK",
+          "page": 7,
+          "evidence": "ečnja 2023. godine u 21:51 sati dolazi do kvara i zaustavljanja vlaka broj 4717 između kolodvora Vodnjana i Pula u km 114+600 na pruzi oznake R101 DG - Buzet - Pula. U 22:53 sata dolazi do samopokretanja i nekontrolira ne vožnje vl"
+        },
+        {
+          "surface": "Pula",
+          "char_start": 1315,
+          "char_end": 1319,
+          "heading": "1. SAŽETAK",
+          "page": 7,
+          "evidence": "a i zaustavljanja vlaka broj 4717 između kolodvora Vodnjana i Pula u km 114+600 na pruzi oznake R101 DG - Buzet - Pula. U 22:53 sata dolazi do samopokretanja i nekontrolira ne vožnje vlaka u smjeru kolodvora Pula. Dolaskom i prolaskom kro"
+        },
+        {
+          "surface": "Pula",
+          "char_start": 1409,
+          "char_end": 1413,
+          "heading": "1. SAŽETAK",
+          "page": 7,
+          "evidence": "oznake R101 DG - Buzet - Pula. U 22:53 sata dolazi do samopokretanja i nekontrolira ne vožnje vlaka u smjeru kolodvora Pula. Dolaskom i prolaskom kroz kolodvor Pula u 23:00 sata u km 000+186 (Industrijski kolosijek 'Uljanik') došlo je do nalet"
+        },
+        {
+          "surface": "Pula",
+          "char_start": 1450,
+          "char_end": 1454,
+          "heading": "1. SAŽETAK",
+          "page": 7,
+          "evidence": "ata dolazi do samopokretanja i nekontrolira ne vožnje vlaka u smjeru kolodvora Pula. Dolaskom i prolaskom kroz kolodvor Pula u 23:00 sata u km 000+186 (Industrijski kolosijek 'Uljanik') došlo je do naleta putničkog vlaka broj 4717 koji je prome"
+        },
+        {
+          "surface": "Pula",
+          "char_start": 1603,
+          "char_end": 1607,
+          "heading": "1. SAŽETAK",
+          "page": 7,
+          "evidence": "ndustrijski kolosijek 'Uljanik') došlo je do naleta putničkog vlaka broj 4717 koji je prometovao na relaciji Lupoglav - Pula na kombi cestovno vozilo koje je bilo parkirano na industrijskom kolosijeku. U nesreć i nije bilo ozlijeđenih osoba , t"
+        },
+        {
+          "surface": "Pula",
+          "char_start": 2710,
+          "char_end": 2714,
+          "heading": "2.4. Skupni opis tehničkih mogućnosti i funkcija osoba u timu istražitelja",
+          "page": 9,
+          "evidence": "okviru svojih ovlasti sukladno nacionalnim propisima i sporazumima. Obaviještena je i PU Istarska, policijska postaja Pula. Na mjesto nesre će izašli su policijski službenici te n apisali zapisnik o nastalom izvanrednom događaju i izvršili ne"
+        },
+        {
+          "surface": "Pula",
+          "char_start": 3801,
+          "char_end": 3805,
+          "heading": "2.4. Skupni opis tehničkih mogućnosti i funkcija osoba u timu istražitelja",
+          "page": 10,
+          "evidence": "i željezničkoj infrastrukturi . Dizel motorni vlak je nakon obavljenog policijskog očevida otpremljen u radionicu TSŽV Pula . ## 2.7. Opis istražnih metoda i tehnika, kao i metoda analize primijenjenih radi utvrđivanja činjenica i nalaza iz i"
+        },
+        {
+          "surface": "Pula",
+          "char_start": 5114,
+          "char_end": 5118,
+          "heading": "3.1. 2. Datum, točno vrijeme i mjesto izvanrednog događaja",
+          "page": 12,
+          "evidence": "g događaja Datum nesreće: 14. siječnja 2023. godine Vrijeme nesreće: 23:00 sati Mjesto nesreće: Željeznički kolodvor Pula, industrijski kolosijek 'Uljanik', km 000+186, pruga oznake R101. ## 3.1.3. Opis lokacije izvanrednog događaja, u"
+        },
+        {
+          "surface": "Pula",
+          "char_start": 5481,
+          "char_end": 5485,
+          "heading": "3.1.3. Opis lokacije izvanrednog događaja, uključujući vremenske i zemljopisne uvjete u trenutku njegova nastanka te jesu su na mjestu izvanrednog događaja ili u njegovoj blizini bili u tijeku ikakvi radovi",
+          "page": 12,
+          "evidence": "voj blizini bili u tijeku ikakvi radovi Predmetna nesreća ( Slika 1. i 2.) dogodila se na pruzi oznake R101 u kolodvoru Pula na industrijskom kolosijeku 'Uljanik' u km 000+186. Kolodvor Pula je krajnji kolodvor na jednokolosiječnoj pruzi"
+        },
+        {
+          "surface": "Pula",
+          "char_start": 5548,
+          "char_end": 5552,
+          "heading": "3.1.3. Opis lokacije izvanrednog događaja, uključujući vremenske i zemljopisne uvjete u trenutku njegova nastanka te jesu su na mjestu izvanrednog događaja ili u njegovoj blizini bili u tijeku ikakvi radovi",
+          "page": 12,
+          "evidence": ". i 2.) dogodila se na pruzi oznake R101 u kolodvoru Pula na industrijskom kolosijeku 'Uljanik' u km 000+186. Kolodvor Pula je krajnji kolodvor na jednokolosiječnoj pruzi oznake R101 DG -Buzet - Pula. Kolodvorska prihvatna zgrada svo"
+        },
+        {
+          "surface": "Pula",
+          "char_start": 5634,
+          "char_end": 5638,
+          "heading": "3.1.3. Opis lokacije izvanrednog događaja, uključujući vremenske i zemljopisne uvjete u trenutku njegova nastanka te jesu su na mjestu izvanrednog događaja ili u njegovoj blizini bili u tijeku ikakvi radovi",
+          "page": 12,
+          "evidence": "'Uljanik' u km 000+186. Kolodvor Pula je krajnji kolodvor na jednokolosiječnoj pruzi oznake R101 DG -Buzet - Pula. Kolodvorska prihvatna zgrada svojom sredinom nalazi se na lijevoj strani pruge u km 121+790 i na nadmorskoj visini od"
+        },
+        {
+          "surface": "Pula",
+          "char_start": 5811,
+          "char_end": 5815,
+          "heading": "3.1.3. Opis lokacije izvanrednog događaja, uključujući vremenske i zemljopisne uvjete u trenutku njegova nastanka te jesu su na mjestu izvanrednog događaja ili u njegovoj blizini bili u tijeku ikakvi radovi",
+          "page": 12,
+          "evidence": "se na lijevoj strani pruge u km 121+790 i na nadmorskoj visini od 1,61 m. Prema zadaći u reguliranju prometa kolodvor Pula je rasporedni kolodvor za rasporedni odsjek pruge Pula -Lupoglav - Buzet - DG. Kolodvorska zgrada je jednokatna, površi"
+        },
+        {
+          "surface": "Pula",
+          "char_start": 5866,
+          "char_end": 5870,
+          "heading": "3.1.3. Opis lokacije izvanrednog događaja, uključujući vremenske i zemljopisne uvjete u trenutku njegova nastanka te jesu su na mjestu izvanrednog događaja ili u njegovoj blizini bili u tijeku ikakvi radovi",
+          "page": 12,
+          "evidence": "oj visini od 1,61 m. Prema zadaći u reguliranju prometa kolodvor Pula je rasporedni kolodvor za rasporedni odsjek pruge Pula -Lupoglav - Buzet - DG. Kolodvorska zgrada je jednokatna, površine 1031 m2, izgrađena 1875 godine. Prema zadacima u"
+        },
+        {
+          "surface": "Pula",
+          "char_start": 6041,
+          "char_end": 6045,
+          "heading": "3.1.3. Opis lokacije izvanrednog događaja, uključujući vremenske i zemljopisne uvjete u trenutku njegova nastanka te jesu su na mjestu izvanrednog događaja ili u njegovoj blizini bili u tijeku ikakvi radovi",
+          "page": 12,
+          "evidence": "okatna, površine 1031 m2, izgrađena 1875 godine. Prema zadacima u obavljanju prijevoza putnika i robe kolodvor Pula otvoren je za cjelokupan transportno-komercijalni promet kao i za prijem i otpremu putnika. Granice kolodvorskog po"
+        },
+        {
+          "surface": "Pula",
+          "char_start": 6303,
+          "char_end": 6307,
+          "heading": "3.1.3. Opis lokacije izvanrednog događaja, uključujući vremenske i zemljopisne uvjete u trenutku njegova nastanka te jesu su na mjestu izvanrednog događaja ili u njegovoj blizini bili u tijeku ikakvi radovi",
+          "page": 12,
+          "evidence": "otvorenu prugu su: - -Ulazni svjetlosni signal 'A' od strane kolo dvora Vodnjan u km 120+797, - -Kraj pruge DG - Buzet Pula na 'B2 strani kolodvora u km 122+339 gdje ujedno graniči i sa industrijskim kolosijekom 'Uljanik' , - -Granica depoa H"
+        },
+        {
+          "surface": "Pula",
+          "char_start": 10376,
+          "char_end": 10380,
+          "heading": "3.1.7. Opis i identifikatori vlakova i njihova sastava, uključujući željeznička vozila i njihove registracijske brojeve",
+          "page": 16,
+          "evidence": "a zadnji mjesečni pregled 'KP1' prije nastanka nesreće obavljen je 23.12.2022. godine. U društvu TSŽV d.o.o pogon Pula, vlak je una trag godinu dana od dana nastanka nesreće bio na sljedećim pregledima: KP1-7 puta, KP2-2 puta, KP3-1 puta"
+        },
+        {
+          "surface": "Pula",
+          "char_start": 12796,
+          "char_end": 12800,
+          "heading": "3.1. 8. Opis odgovarajućih dijelova infrastrukture i signalnog sustava - vrsta pruge, skretnice, signalnosigurnosni uređaji, signal, sustavi za zaštitu vlakova",
+          "page": 18,
+          "evidence": "ignalnosigurnosni uređaji, signal, sustavi za zaštitu vlakova Predmetna nesreća (Slike 5. i 6.) dogodila se u kolodvoru Pula. Kolodvor Pula je krajnji kolodvor na jednokolosiječnoj neelektrificiranoj pruzi oznake R101, DG -Buzet -Pula. Najveći"
+        },
+        {
+          "surface": "Pula",
+          "char_start": 12811,
+          "char_end": 12815,
+          "heading": "3.1. 8. Opis odgovarajućih dijelova infrastrukture i signalnog sustava - vrsta pruge, skretnice, signalnosigurnosni uređaji, signal, sustavi za zaštitu vlakova",
+          "page": 18,
+          "evidence": "ni uređaji, signal, sustavi za zaštitu vlakova Predmetna nesreća (Slike 5. i 6.) dogodila se u kolodvoru Pula. Kolodvor Pula je krajnji kolodvor na jednokolosiječnoj neelektrificiranoj pruzi oznake R101, DG -Buzet -Pula. Najveći dopušteni osovi"
+        },
+        {
+          "surface": "Pula",
+          "char_start": 12906,
+          "char_end": 12910,
+          "heading": "3.1. 8. Opis odgovarajućih dijelova infrastrukture i signalnog sustava - vrsta pruge, skretnice, signalnosigurnosni uređaji, signal, sustavi za zaštitu vlakova",
+          "page": 18,
+          "evidence": "kolodvoru Pula. Kolodvor Pula je krajnji kolodvor na jednokolosiječnoj neelektrificiranoj pruzi oznake R101, DG -Buzet -Pula. Najveći dopušteni osovinski pritisak pruge je 20 tona, a brzina pruge je Vmax 80 km/h. ## Način osiguranja kolodvora"
+        },
+        {
+          "surface": "Pula",
+          "char_start": 13040,
+          "char_end": 13044,
+          "heading": "Način osiguranja kolodvora",
+          "page": 18,
+          "evidence": "dopušteni osovinski pritisak pruge je 20 tona, a brzina pruge je Vmax 80 km/h. ## Način osiguranja kolodvora Kolodvor Pula osiguran je kombiniranim elektromehaničkim i elektro -relejnim signalno-sigurnosnim uređajem. Skretnice se postavljaju"
+        },
+        {
+          "surface": "Pula",
+          "char_start": 13561,
+          "char_end": 13565,
+          "heading": "Način osiguranja kolodvora",
+          "page": 18,
+          "evidence": "m signalima i branicima. Daljinska kontrola je izvedena preko kontrolnog ormarića ugrađenog u prometnom uredu kolodvora Pula. Iz smjera Vodnjana kolodvor Pula osiguran je svjetlosnim ulaznim signalom i predsignalom te skupinskim izlaznim signal"
+        },
+        {
+          "surface": "Pula",
+          "char_start": 13595,
+          "char_end": 13599,
+          "heading": "Način osiguranja kolodvora",
+          "page": 18,
+          "evidence": "kontrola je izvedena preko kontrolnog ormarića ugrađenog u prometnom uredu kolodvora Pula. Iz smjera Vodnjana kolodvor Pula osiguran je svjetlosnim ulaznim signalom i predsignalom te skupinskim izlaznim signalom prema Vodnjanu. Sigurnosni uređ"
+        },
+        {
+          "surface": "Pula",
+          "char_start": 14425,
+          "char_end": 14429,
+          "heading": "Način osiguranja kolodvora",
+          "page": 18,
+          "evidence": "kolodvorskim SS -uređajem koja je dodatak II/1 ovog poslovnog reda kolodvora. Iz pravca \"A\" kolodvora Vodnjan, kolodvor Pula osiguran je svjetlosnim ulaznim signalom i svjetlosnim predsignalom te signalom granica manevriranja. Na \"B\" strani kol"
+        },
+        {
+          "surface": "Pula",
+          "char_start": 14601,
+          "char_end": 14605,
+          "heading": "Način osiguranja kolodvora",
+          "page": 18,
+          "evidence": "nim predsignalom te signalom granica manevriranja. Na \"B\" strani kolodvora nema osiguranja niti signala jer je kolodvor Pula krajnji kolodvor. Kraj pruge je u km 122+339,53 gdje počinje industrijski kolosijek 'Uljanik'. Slika 5. -Bliža slika mj"
+        },
+        {
+          "surface": "Pula",
+          "char_start": 14867,
+          "char_end": 14871,
+          "heading": "Izjave sudionika nesreće:",
+          "page": 20,
+          "evidence": "ike: HŽI ) Slika 6. -S lika mjesta nesreće (Izvor slike: AIN) ## Izjave sudionika nesreće: Prometnik vlakova kolodvora Pula izjavio je: 'Dana 14.01.2023. oko 22:00 sati obavješten sam od strane strojovođe vlaka broj 4717 da je vlak ostao u kv"
+        },
+        {
+          "surface": "Pula",
+          "char_start": 15397,
+          "char_end": 15401,
+          "heading": "Izjave sudionika nesreće:",
+          "page": 20,
+          "evidence": "prometni ured i obavještava me da je došlo do samopokretanja vlaka broj 4717 i da nekontrolirano kreće prema kolodvoru Pula. Odmah sam pozvao skretničara da ga obavijestim o nastaloj situaciji, međutim tada je vlak već bio prolazio pored skret"
+        },
+        {
+          "surface": "Pula",
+          "char_start": 16128,
+          "char_end": 16132,
+          "heading": "Izjave sudionika nesreće:",
+          "page": 20,
+          "evidence": "a kolodvoru nisam čuo nikakav zv učni signa l znak vučnog osoblja. Nakon što se vlak zaustavio obavijestio sam PP Pula te prometnog dispečera kao i ostale službe'. Strojovođa vlaka broj 4717, HŽPP izjavio je: ' Dana 14.01.2023. godi"
+        },
+        {
+          "surface": "Pulu",
+          "char_start": 16746,
+          "char_end": 16750,
+          "heading": "Izjave sudionika nesreće:",
+          "page": 20,
+          "evidence": "ci. Primjetio sam da ručna kočnica uopće ne drži vlak zakočenim te da je došlo do kvara. Odmah sam obavijestio kolodvor Pulu te upozorio na opasnost nekontlorilarnog kretanja i da vlak nije pod mojom kontrolom. Rekao sam im da ne šalju pomoćni"
+        },
+        {
+          "surface": "Pula",
+          "char_start": 17430,
+          "char_end": 17434,
+          "heading": "Izjave sudionika nesreće:",
+          "page": 20,
+          "evidence": "bavljao sam službu konduktera kada je na vlaku došlo do kvara. Zaustavili smo se između stajališta Galižana i kolodvora Pula. Nakon nekoga vremena vlak se sam pokrenuo i strojovođa je rekao da ga ne može zaustaviti. Tada smo se putnici i ja pov"
+        },
+        {
+          "surface": "Pula",
+          "char_start": 17598,
+          "char_end": 17602,
+          "heading": "Izjave sudionika nesreće:",
+          "page": 20,
+          "evidence": "i strojovođa je rekao da ga ne može zaustaviti. Tada smo se putnici i ja povukli u zadnji dio vlaka. Ulaskom u kolodvor Pula čuo sam lupanje i osjetio da vlak udara u nešto. Vlak se zaustavio kod Lučke kapetanije Pula'. Na mjestu nesreće obavlj"
+        },
+        {
+          "surface": "Pula",
+          "char_start": 17691,
+          "char_end": 17695,
+          "heading": "Izjave sudionika nesreće:",
+          "page": 20,
+          "evidence": "vlaka. Ulaskom u kolodvor Pula čuo sam lupanje i osjetio da vlak udara u nešto. Vlak se zaustavio kod Lučke kapetanije Pula'. Na mjestu nesreće obavljeno je alkotestiranje strojovođe te su rezultati bili negativni. RU društvo HŽPP , za strojo"
+        },
+        {
+          "surface": "Pula",
+          "char_start": 19455,
+          "char_end": 19459,
+          "heading": "Izjave sudionika nesreće:",
+          "page": 21,
+          "evidence": "i sati su bili u skladu s propisima, a kondukter je bio zdravstveno sposoban. IM , HŽI, za prometnika vlakova kolodvora Pula dostavio je Svjedodžbu o položenom stručnom ispitu kojeg je položio 19.05.1986. godine. Dostavljeni su podaci o redovno"
+        },
+        {
+          "surface": "Pula",
+          "char_start": 20339,
+          "char_end": 20343,
+          "heading": "3.2.1 . Uzročno -posljedični slijed događaja koji su doveli do nastanka izvanrednog događaja",
+          "page": 21,
+          "evidence": "preuzima DMV 95 78 7122 024-1 te radi pripremu za vlak 4717. V ožnj a vlaka započinje prema odredišnom kolodvoru Pula u 20:17 sati. U 21:50:55 vlak se zaustavlja u stajalištu Galižana te se pokreće u 21:51:01 sati. Vlak ubrzava do Vmax 7"
+        },
+        {
+          "surface": "Pula",
+          "char_start": 21113,
+          "char_end": 21117,
+          "heading": "3.2.1 . Uzročno -posljedični slijed događaja koji su doveli do nastanka izvanrednog događaja",
+          "page": 21,
+          "evidence": "a brzina se povećava . U 23:04:13 sati brzina vlaka je Vmax 85,07 km/h kada prolazi pored ulaznog signala 'A' kolodvora Pula km 120+197 koji pokazuje sig nalni znak 'STOJ' , preko skretnica broj 1, 2, 3, 6, 9, 15, 18, 19 kreće se po prvom 'a' k"
+        },
+        {
+          "surface": "Pula",
+          "char_start": 21956,
+          "char_end": 21960,
+          "heading": "3.2.1 . Uzročno -posljedični slijed događaja koji su doveli do nastanka izvanrednog događaja",
+          "page": 21,
+          "evidence": "brzine i kretanja vlaka je + 7 minuta. Na putu od samopokretanja vlaka u km 114+600 do ulaznog signala 'A' kolodvora Pula u km 12 0+797 vlak je prošao kroz četriri ŽCP -a od kojih su tri pasivno zaštićena (Loborički prilaz km 114+940, Stanci"
+        },
+        {
+          "surface": "Pula",
+          "char_start": 22735,
+          "char_end": 22739,
+          "heading": "3.2.2. Slijed događaja od nastanka izvanrednog događaja do završetka djelovanja službi za spašavanje",
+          "page": 22,
+          "evidence": "e službe i vatrogasaca. Na mjesto događaja pristi gli su policijski službenici PU Istraske, Policijska postaja Pula. Policijski službenici su osigurali mjesto nesreće , te obavili očevid. I stražitelji željezničkih nesreća AIN -a o"
+        },
+        {
+          "surface": "Pula",
+          "char_start": 23603,
+          "char_end": 23607,
+          "heading": "3.2.3. Očevid",
+          "page": 22,
+          "evidence": "m prometu dana 16.01.2023. Dolaskom na mjesto događaja vozila su bila uklonjena, sukladno komunikaciji HŽI, HŽPP, PU Pula i AIN. Pregledano je mjesto zaustavljanja vlaka nakon kvara u km 114+600 gdje nagib pruge iznosi 14,60 ‰ . Nakon toga"
+        },
+        {
+          "surface": "Pula",
+          "char_start": 23780,
+          "char_end": 23784,
+          "heading": "3.2.3. Očevid",
+          "page": 22,
+          "evidence": "on kvara u km 114+600 gdje nagib pruge iznosi 14,60 ‰ . Nakon toga pregledana je željeznička infrastruktura u kolodvoru Pula te su uočena sljedeća oštećenja: brava na skretnici broj 30 i brava na skretnici broj 31, iskliznica broj 1. i isklizni"
+        },
+        {
+          "surface": "Pula",
+          "char_start": 24035,
+          "char_end": 24039,
+          "heading": "3.2.3. Očevid",
+          "page": 22,
+          "evidence": "Dizel motorni vlak broj 95 78 7122-024-1 od kojeg je bio sastavljen vlak broj 4717 smješten je u radionici TSŽV d.o.o. Pula. Vlak je pregledan u prisustvu svih uključenih strana te je ispitana ručna kočnica. Kod upravljačnice 'A' i 'B' zatečen"
+        },
+        {
+          "surface": "Pula",
+          "char_start": 29034,
+          "char_end": 29038,
+          "heading": "5.1. Sažetak analize uzroka izvanrednog događaja",
+          "page": 32,
+          "evidence": "v preuzima DMV 95 78 7122 024-1 te radi pripremu za vlak 4717. Vožnja vlaka započinje prema odredišnom kolodvoru Pula u 20:17 sati. U 21:50:55 vlak se zaustavlja u stajalištu Galižana te se pokreće u 21:51:01 sati. Vlak ubrzava do"
+        },
+        {
+          "surface": "Pula",
+          "char_start": 29750,
+          "char_end": 29754,
+          "heading": "5.1. Sažetak analize uzroka izvanrednog događaja",
+          "page": 32,
+          "evidence": "brzina se povećava. U 23:04:13 sati brzina vlaka j e Vmax 85,07 km/h kada prolazi pored ulaznog signala 'A' kolodvora Pula km 120+197 koji pokazuje signalni znak 'STOJ' , preko skretnica broj 1, 2, 3, 6, 9, 15, 18, 19 kreće se po prvom 'a' ko"
+        },
+        {
+          "surface": "Pula",
+          "char_start": 30960,
+          "char_end": 30964,
+          "heading": "5.1. A summary of the analysis and conclusions with regard to the causes of the occurrence",
+          "page": 33,
+          "evidence": "95 78 7122 024-1 and prepared for train 4717. The train journey started towards the destination station Pula at 08:17 p.m. At 09:50:55 p.m. the train stoped at the stop Galizana and started at 09:51:01 p.m. The train accelerated"
+        },
+        {
+          "surface": "Pula",
+          "char_start": 31764,
+          "char_end": 31768,
+          "heading": "5.1. A summary of the analysis and conclusions with regard to the causes of the occurrence",
+          "page": 33,
+          "evidence": "creased. At 11:04:13 p.m., the speed of the train was Vmax 85.07 km/h when it passed the entrance signal \"A\" of station Pula at km 120+197 which showed the signal sign \"STOP\", via switches number 1, 2, 3, 6, 9, 15, 18, 19 moved along the first"
+        }
+      ]
+    },
+    {
+      "name": "km 114+600",
+      "surfaces": [
+        "km 114+600"
+      ],
+      "category": "kilometre post",
+      "relation": "site",
+      "relation_detail": "breakdown and runaway start location",
+      "confidence": 1.0,
+      "mentions": [
+        {
+          "surface": "km 114+600",
+          "char_start": 1269,
+          "char_end": 1279,
+          "heading": "1. SAŽETAK",
+          "page": 7,
+          "evidence": "023. godine u 21:51 sati dolazi do kvara i zaustavljanja vlaka broj 4717 između kolodvora Vodnjana i Pula u km 114+600 na pruzi oznake R101 DG - Buzet - Pula. U 22:53 sata dolazi do samopokretanja i nekontrolira ne vožnje vlaka u smjeru"
+        },
+        {
+          "surface": "km 114+600",
+          "char_start": 9604,
+          "char_end": 9614,
+          "heading": "3.1.7. Opis i identifikatori vlakova i njihova sastava, uključujući željeznička vozila i njihove registracijske brojeve",
+          "page": 16,
+          "evidence": "1:52:03 sati vlak ubrzava do max brzine 72.12 km/h te od tog trenutka brzina pada. U 21:53:19 sati vlak se zaustavlja u km 114+600. U 22:53:41 dolazi do laganog pokretanja vlaka (tlak u glavnom vodu je 4,5 bara, a pritisak u kočionim cilindrima 0,6 b"
+        },
+        {
+          "surface": "km 114+600",
+          "char_start": 12207,
+          "char_end": 12218,
+          "heading": "3.1.7. Opis i identifikatori vlakova i njihova sastava, uključujući željeznička vozila i njihove registracijske brojeve",
+          "page": 17,
+          "evidence": "za dobavu stlačenog zraka za zračne kočnice . Navedeno je i razlog zaustavljanja vlaka na otvorenoj pruzi u km 114+600. Na glavi kompresora (motor 'A') za zrak došlo je do izbijanja crijeva koja povezuje kompresor i glavni spremnik zrak"
+        },
+        {
+          "surface": "km 114+600",
+          "char_start": 14997,
+          "char_end": 15007,
+          "heading": "Izjave sudionika nesreće:",
+          "page": 20,
+          "evidence": "io je: 'Dana 14.01.2023. oko 22:00 sati obavješten sam od strane strojovođe vlaka broj 4717 da je vlak ostao u kvaru u km 114+600 i da ne može nastaviti vožnju te da je obavijestio svog dispečera u HŽ PP u Zagrebu da mu je potrebno pomoćno vučno voz"
+        },
+        {
+          "surface": "km 114+600",
+          "char_start": 16312,
+          "char_end": 16322,
+          "heading": "Izjave sudionika nesreće:",
+          "page": 20,
+          "evidence": "đa vlaka broj 4717, HŽPP izjavio je: ' Dana 14.01.2023. godine u 21.45 sati na vlaku 4717 poslije stajališta Galižana u km 114+600 došlo je do zaustavlj anja vlaka zbog kvara na oba kompresora. Nakon toga zategnuo sam ručnu kočnicu i obavijestio disp"
+        },
+        {
+          "surface": "km 114+600",
+          "char_start": 20556,
+          "char_end": 20566,
+          "heading": "3.2.1 . Uzročno -posljedični slijed događaja koji su doveli do nastanka izvanrednog događaja",
+          "page": 21,
+          "evidence": "ati. Vlak ubrzava do Vmax 72 km/h u 21:52:03 sati te od tog trenutka brzina pada i vlak se zaustavlja u 21:53:19 sati u km 114+600. Nagib pruge na mjestu zaustavljanja vlaka iznosi 14,60 ‰ . Strojovođa vlaka utvrđuje kvar na sustavu za dobavu st"
+        },
+        {
+          "surface": "km 114+600",
+          "char_start": 21910,
+          "char_end": 21920,
+          "heading": "3.2.1 . Uzročno -posljedični slijed događaja koji su doveli do nastanka izvanrednog događaja",
+          "page": 21,
+          "evidence": "ena koju je bilježio uređaj na vlaku za zapis brzine i kretanja vlaka je + 7 minuta. Na putu od samopokretanja vlaka u km 114+600 do ulaznog signala 'A' kolodvora Pula u km 12 0+797 vlak je prošao kroz četriri ŽCP -a od kojih su tri pasivno zaštić"
+        },
+        {
+          "surface": "km 114+600",
+          "char_start": 23671,
+          "char_end": 23681,
+          "heading": "3.2.3. Očevid",
+          "page": 22,
+          "evidence": "ila uklonjena, sukladno komunikaciji HŽI, HŽPP, PU Pula i AIN. Pregledano je mjesto zaustavljanja vlaka nakon kvara u km 114+600 gdje nagib pruge iznosi 14,60 ‰ . Nakon toga pregledana je željeznička infrastruktura u kolodvoru Pula te su uočena slj"
+        },
+        {
+          "surface": "km 114+600",
+          "char_start": 29257,
+          "char_end": 29267,
+          "heading": "5.1. Sažetak analize uzroka izvanrednog događaja",
+          "page": 32,
+          "evidence": "ati. Vlak ubrzava do Vmax 72 km/h u 21:52:03 sati te od tog trenutka brzina pada i vlak se zaustavlja u 21:53:19 sati u km 114+600. Strojovođa vlaka utvrđuje kvar na sustavu za dobavu stlačenog zraka kočnicama te aktivira ručnu kočnicu, obavještava d"
+        },
+        {
+          "surface": "km 114+600",
+          "char_start": 31195,
+          "char_end": 31205,
+          "heading": "5.1. A summary of the analysis and conclusions with regard to the causes of the occurrence",
+          "page": 33,
+          "evidence": "celerated to Vmax 72 km/h at 09:52:03 p.m. and from that moment the speed fell and the train stoped at 09:53:19 p.m. at km 114+600. The train driver determined a fault in the system for supplying compressed air to the brakes and activated the"
+        }
+      ]
+    },
+    {
+      "name": "Loborički prilaz",
+      "surfaces": [
+        "Loborički prilaz"
+      ],
+      "category": "level crossing",
+      "relation": "site",
+      "relation_detail": "level crossing passed during runaway",
+      "confidence": 1.0,
+      "mentions": [
+        {
+          "surface": "Loborički prilaz",
+          "char_start": 22045,
+          "char_end": 22061,
+          "heading": "3.2.1 . Uzročno -posljedični slijed događaja koji su doveli do nastanka izvanrednog događaja",
+          "page": 21,
+          "evidence": "ulaznog signala 'A' kolodvora Pula u km 12 0+797 vlak je prošao kroz četriri ŽCP -a od kojih su tri pasivno zaštićena (Loborički prilaz km 114+940, Stancija km 118+104 i Vernalska km 118+861) i jedan aktivno zaštićen (Šijana km 119+572) . ## 3.2.2. Slij"
+        }
+      ]
+    },
+    {
+      "name": "km 114+940",
+      "surfaces": [
+        "km 114+940"
+      ],
+      "category": "kilometre post",
+      "relation": "site",
+      "relation_detail": "location of Loborički prilaz LC",
+      "confidence": 1.0,
+      "mentions": [
+        {
+          "surface": "km 114+940",
+          "char_start": 22062,
+          "char_end": 22072,
+          "heading": "3.2.1 . Uzročno -posljedični slijed događaja koji su doveli do nastanka izvanrednog događaja",
+          "page": 21,
+          "evidence": "'A' kolodvora Pula u km 12 0+797 vlak je prošao kroz četriri ŽCP -a od kojih su tri pasivno zaštićena (Loborički prilaz km 114+940, Stancija km 118+104 i Vernalska km 118+861) i jedan aktivno zaštićen (Šijana km 119+572) . ## 3.2.2. Slijed događaja"
+        }
+      ]
+    },
+    {
+      "name": "Stancija",
+      "surfaces": [
+        "Stancija"
+      ],
+      "category": "level crossing",
+      "relation": "site",
+      "relation_detail": "level crossing passed during runaway",
+      "confidence": 1.0,
+      "mentions": [
+        {
+          "surface": "Stancija",
+          "char_start": 22074,
+          "char_end": 22082,
+          "heading": "3.2.1 . Uzročno -posljedični slijed događaja koji su doveli do nastanka izvanrednog događaja",
+          "page": 21,
+          "evidence": "a Pula u km 12 0+797 vlak je prošao kroz četriri ŽCP -a od kojih su tri pasivno zaštićena (Loborički prilaz km 114+940, Stancija km 118+104 i Vernalska km 118+861) i jedan aktivno zaštićen (Šijana km 119+572) . ## 3.2.2. Slijed događaja od nastan"
+        }
+      ]
+    },
+    {
+      "name": "km 118+104",
+      "surfaces": [
+        "km 118+104"
+      ],
+      "category": "kilometre post",
+      "relation": "site",
+      "relation_detail": "location of Stancija LC",
+      "confidence": 1.0,
+      "mentions": [
+        {
+          "surface": "km 118+104",
+          "char_start": 22083,
+          "char_end": 22093,
+          "heading": "3.2.1 . Uzročno -posljedični slijed događaja koji su doveli do nastanka izvanrednog događaja",
+          "page": 21,
+          "evidence": "km 12 0+797 vlak je prošao kroz četriri ŽCP -a od kojih su tri pasivno zaštićena (Loborički prilaz km 114+940, Stancija km 118+104 i Vernalska km 118+861) i jedan aktivno zaštićen (Šijana km 119+572) . ## 3.2.2. Slijed događaja od nastanka izvanred"
+        }
+      ]
+    },
+    {
+      "name": "Vernalska",
+      "surfaces": [
+        "Vernalska"
+      ],
+      "category": "level crossing",
+      "relation": "site",
+      "relation_detail": "level crossing passed during runaway",
+      "confidence": 1.0,
+      "mentions": [
+        {
+          "surface": "Vernalska",
+          "char_start": 22096,
+          "char_end": 22105,
+          "heading": "3.2.1 . Uzročno -posljedični slijed događaja koji su doveli do nastanka izvanrednog događaja",
+          "page": 21,
+          "evidence": "lak je prošao kroz četriri ŽCP -a od kojih su tri pasivno zaštićena (Loborički prilaz km 114+940, Stancija km 118+104 i Vernalska km 118+861) i jedan aktivno zaštićen (Šijana km 119+572) . ## 3.2.2. Slijed događaja od nastanka izvanrednog događaja"
+        }
+      ]
+    },
+    {
+      "name": "km 118+861",
+      "surfaces": [
+        "km 118+861"
+      ],
+      "category": "kilometre post",
+      "relation": "site",
+      "relation_detail": "location of Vernalska LC",
+      "confidence": 1.0,
+      "mentions": [
+        {
+          "surface": "km 118+861",
+          "char_start": 22106,
+          "char_end": 22116,
+          "heading": "3.2.1 . Uzročno -posljedični slijed događaja koji su doveli do nastanka izvanrednog događaja",
+          "page": 21,
+          "evidence": "šao kroz četriri ŽCP -a od kojih su tri pasivno zaštićena (Loborički prilaz km 114+940, Stancija km 118+104 i Vernalska km 118+861) i jedan aktivno zaštićen (Šijana km 119+572) . ## 3.2.2. Slijed događaja od nastanka izvanrednog događaja do završet"
+        }
+      ]
+    },
+    {
+      "name": "Šijana",
+      "surfaces": [
+        "Šijana",
+        "cestovni prijelaz 'Šijana'"
+      ],
+      "category": "level crossing",
+      "relation": "site",
+      "relation_detail": "level crossing passed during runaway",
+      "confidence": 1.0,
+      "mentions": [
+        {
+          "surface": "cestovni prijelaz 'Šijana'",
+          "char_start": 13368,
+          "char_end": 13396,
+          "heading": "Način osiguranja kolodvora",
+          "page": 18,
+          "evidence": "oka u zavisnosti sa svjetlosnim signalima. Signali se postavljaju iz skretničkog bloka 1. U km 119+572 nalazi se cestovni prijelaz 'Šijana' osiguran automatskim uređajem sa cestovnim signalima i branicima. Daljinska kontrola je izvedena preko kontrolnog or"
+        },
+        {
+          "surface": "Šijana",
+          "char_start": 13389,
+          "char_end": 13395,
+          "heading": "Način osiguranja kolodvora",
+          "page": 18,
+          "evidence": "vjetlosnim signalima. Signali se postavljaju iz skretničkog bloka 1. U km 119+572 nalazi se cestovni prijelaz 'Šijana' osiguran automatskim uređajem sa cestovnim signalima i branicima. Daljinska kontrola je izvedena preko kontrolnog o"
+        },
+        {
+          "surface": "Šijana",
+          "char_start": 22145,
+          "char_end": 22151,
+          "heading": "3.2.1 . Uzročno -posljedični slijed događaja koji su doveli do nastanka izvanrednog događaja",
+          "page": 21,
+          "evidence": "pasivno zaštićena (Loborički prilaz km 114+940, Stancija km 118+104 i Vernalska km 118+861) i jedan aktivno zaštićen (Šijana km 119+572) . ## 3.2.2. Slijed događaja od nastanka izvanrednog događaja do završetka djelovanja službi za spašavanje"
+        }
+      ]
+    },
+    {
+      "name": "km 119+572",
+      "surfaces": [
+        "km 119+572"
+      ],
+      "category": "kilometre post",
+      "relation": "site",
+      "relation_detail": "location of Šijana LC",
+      "confidence": 1.0,
+      "mentions": [
+        {
+          "surface": "km 119+572",
+          "char_start": 13343,
+          "char_end": 13354,
+          "heading": "Način osiguranja kolodvora",
+          "page": 18,
+          "evidence": "reko elektromehaničkog bloka u zavisnosti sa svjetlosnim signalima. Signali se postavljaju iz skretničkog bloka 1. U km 119+572 nalazi se cestovni prijelaz 'Šijana' osiguran automatskim uređajem sa cestovnim signalima i branicima. Daljinsk"
+        },
+        {
+          "surface": "km 119+572",
+          "char_start": 22152,
+          "char_end": 22162,
+          "heading": "3.2.1 . Uzročno -posljedični slijed događaja koji su doveli do nastanka izvanrednog događaja",
+          "page": 21,
+          "evidence": "o zaštićena (Loborički prilaz km 114+940, Stancija km 118+104 i Vernalska km 118+861) i jedan aktivno zaštićen (Šijana km 119+572) . ## 3.2.2. Slijed događaja od nastanka izvanrednog događaja do završetka djelovanja službi za spašavanje Nakon nalet"
+        }
+      ]
+    },
+    {
+      "name": "ulazni signal 'A'",
+      "surfaces": [
+        "Ulazni svjetlosni signal 'A'",
+        "ulaznog signala 'A'",
+        "ulaznog signala 'A' kolodvora Pula",
+        "entrance signal \"A\"",
+        "svjetlosnim ulaznim signalom"
+      ],
+      "category": "signal",
+      "relation": "site",
+      "relation_detail": "signal passed at danger",
+      "confidence": 1.0,
+      "mentions": [
+        {
+          "surface": "Ulazni svjetlosni signal 'A'",
+          "char_start": 6206,
+          "char_end": 6234,
+          "heading": "3.1.3. Opis lokacije izvanrednog događaja, uključujući vremenske i zemljopisne uvjete u trenutku njegova nastanka te jesu su na mjestu izvanrednog događaja ili u njegovoj blizini bili u tijeku ikakvi radovi",
+          "page": 12,
+          "evidence": "-komercijalni promet kao i za prijem i otpremu putnika. Granice kolodvorskog područja u odnosu na otvorenu prugu su: - -Ulazni svjetlosni signal 'A' od strane kolo dvora Vodnjan u km 120+797, - -Kraj pruge DG - Buzet Pula na 'B2 strani kolodvora u km 122+339 gdje uje"
+        },
+        {
+          "surface": "svjetlosnim ulaznim signalom",
+          "char_start": 13612,
+          "char_end": 13640,
+          "heading": "Način osiguranja kolodvora",
+          "page": 18,
+          "evidence": "dena preko kontrolnog ormarića ugrađenog u prometnom uredu kolodvora Pula. Iz smjera Vodnjana kolodvor Pula osiguran je svjetlosnim ulaznim signalom i predsignalom te skupinskim izlaznim signalom prema Vodnjanu. Sigurnosni uređaj se sastoji od blok aparata u prometnom"
+        },
+        {
+          "surface": "svjetlosnim ulaznim signalom",
+          "char_start": 14442,
+          "char_end": 14470,
+          "heading": "Način osiguranja kolodvora",
+          "page": 18,
+          "evidence": "uređajem koja je dodatak II/1 ovog poslovnog reda kolodvora. Iz pravca \"A\" kolodvora Vodnjan, kolodvor Pula osiguran je svjetlosnim ulaznim signalom i svjetlosnim predsignalom te signalom granica manevriranja. Na \"B\" strani kolodvora nema osiguranja niti signala jer j"
+        },
+        {
+          "surface": "ulaznog signala 'A'",
+          "char_start": 21083,
+          "char_end": 21102,
+          "heading": "3.2.1 . Uzročno -posljedični slijed događaja koji su doveli do nastanka izvanrednog događaja",
+          "page": 21,
+          "evidence": "23:00:03 sati , od tog trenutka brzina se povećava . U 23:04:13 sati brzina vlaka je Vmax 85,07 km/h kada prolazi pored ulaznog signala 'A' kolodvora Pula km 120+197 koji pokazuje sig nalni znak 'STOJ' , preko skretnica broj 1, 2, 3, 6, 9, 15, 18, 19 kreće se"
+        },
+        {
+          "surface": "ulaznog signala 'A' kolodvora Pula",
+          "char_start": 21083,
+          "char_end": 21117,
+          "heading": "3.2.1 . Uzročno -posljedični slijed događaja koji su doveli do nastanka izvanrednog događaja",
+          "page": 21,
+          "evidence": "23:00:03 sati , od tog trenutka brzina se povećava . U 23:04:13 sati brzina vlaka je Vmax 85,07 km/h kada prolazi pored ulaznog signala 'A' kolodvora Pula km 120+197 koji pokazuje sig nalni znak 'STOJ' , preko skretnica broj 1, 2, 3, 6, 9, 15, 18, 19 kreće se po prvom 'a' k"
+        },
+        {
+          "surface": "ulaznog signala 'A'",
+          "char_start": 21925,
+          "char_end": 21945,
+          "heading": "3.2.1 . Uzročno -posljedični slijed događaja koji su doveli do nastanka izvanrednog događaja",
+          "page": 21,
+          "evidence": "ježio uređaj na vlaku za zapis brzine i kretanja vlaka je + 7 minuta. Na putu od samopokretanja vlaka u km 114+600 do ulaznog signala 'A' kolodvora Pula u km 12 0+797 vlak je prošao kroz četriri ŽCP -a od kojih su tri pasivno zaštićena (Loborički prilaz km"
+        },
+        {
+          "surface": "ulaznog signala 'A' kolodvora Pula",
+          "char_start": 21925,
+          "char_end": 21960,
+          "heading": "3.2.1 . Uzročno -posljedični slijed događaja koji su doveli do nastanka izvanrednog događaja",
+          "page": 21,
+          "evidence": "ježio uređaj na vlaku za zapis brzine i kretanja vlaka je + 7 minuta. Na putu od samopokretanja vlaka u km 114+600 do ulaznog signala 'A' kolodvora Pula u km 12 0+797 vlak je prošao kroz četriri ŽCP -a od kojih su tri pasivno zaštićena (Loborički prilaz km 114+940, Stanci"
+        },
+        {
+          "surface": "ulaznog signala 'A'",
+          "char_start": 29719,
+          "char_end": 29738,
+          "heading": "5.1. Sažetak analize uzroka izvanrednog događaja",
+          "page": 32,
+          "evidence": "23:00:03 sati, od tog trenutka brzina se povećava. U 23:04:13 sati brzina vlaka j e Vmax 85,07 km/h kada prolazi pored ulaznog signala 'A' kolodvora Pula km 120+197 koji pokazuje signalni znak 'STOJ' , preko skretnica broj 1, 2, 3, 6, 9, 15, 18, 19 kreće se"
+        },
+        {
+          "surface": "ulaznog signala 'A' kolodvora Pula",
+          "char_start": 29719,
+          "char_end": 29754,
+          "heading": "5.1. Sažetak analize uzroka izvanrednog događaja",
+          "page": 32,
+          "evidence": "23:00:03 sati, od tog trenutka brzina se povećava. U 23:04:13 sati brzina vlaka j e Vmax 85,07 km/h kada prolazi pored ulaznog signala 'A' kolodvora Pula km 120+197 koji pokazuje signalni znak 'STOJ' , preko skretnica broj 1, 2, 3, 6, 9, 15, 18, 19 kreće se po prvom 'a' ko"
+        },
+        {
+          "surface": "entrance signal \"A\"",
+          "char_start": 31733,
+          "char_end": 31752,
+          "heading": "5.1. A summary of the analysis and conclusions with regard to the causes of the occurrence",
+          "page": 33,
+          "evidence": ", from that moment the speed increased. At 11:04:13 p.m., the speed of the train was Vmax 85.07 km/h when it passed the entrance signal \"A\" of station Pula at km 120+197 which showed the signal sign \"STOP\", via switches number 1, 2, 3, 6, 9, 15, 18, 19 moved"
+        }
+      ]
+    },
+    {
+      "name": "km 120+197",
+      "surfaces": [
+        "km 120+197"
+      ],
+      "category": "kilometre post",
+      "relation": "site",
+      "relation_detail": "location of entrance signal A",
+      "confidence": 1.0,
+      "mentions": [
+        {
+          "surface": "km 120+197",
+          "char_start": 21118,
+          "char_end": 21128,
+          "heading": "3.2.1 . Uzročno -posljedični slijed događaja koji su doveli do nastanka izvanrednog događaja",
+          "page": 21,
+          "evidence": "ina se povećava . U 23:04:13 sati brzina vlaka je Vmax 85,07 km/h kada prolazi pored ulaznog signala 'A' kolodvora Pula km 120+197 koji pokazuje sig nalni znak 'STOJ' , preko skretnica broj 1, 2, 3, 6, 9, 15, 18, 19 kreće se po prvom 'a' kolosijeku,"
+        },
+        {
+          "surface": "km 120+197",
+          "char_start": 29755,
+          "char_end": 29765,
+          "heading": "5.1. Sažetak analize uzroka izvanrednog događaja",
+          "page": 32,
+          "evidence": "na se povećava. U 23:04:13 sati brzina vlaka j e Vmax 85,07 km/h kada prolazi pored ulaznog signala 'A' kolodvora Pula km 120+197 koji pokazuje signalni znak 'STOJ' , preko skretnica broj 1, 2, 3, 6, 9, 15, 18, 19 kreće se po prvom 'a' kolosijeku, p"
+        },
+        {
+          "surface": "km 120+197",
+          "char_start": 31772,
+          "char_end": 31782,
+          "heading": "5.1. A summary of the analysis and conclusions with regard to the causes of the occurrence",
+          "page": 33,
+          "evidence": "At 11:04:13 p.m., the speed of the train was Vmax 85.07 km/h when it passed the entrance signal \"A\" of station Pula at km 120+197 which showed the signal sign \"STOP\", via switches number 1, 2, 3, 6, 9, 15, 18, 19 moved along the first \"a\" track, cro"
+        }
+      ]
+    },
+    {
+      "name": "km 120+797",
+      "surfaces": [
+        "km 120+797"
+      ],
+      "category": "kilometre post",
+      "relation": "site",
+      "relation_detail": "location of entrance signal A",
+      "confidence": 1.0,
+      "mentions": [
+        {
+          "surface": "km 120+797",
+          "char_start": 6266,
+          "char_end": 6276,
+          "heading": "3.1.3. Opis lokacije izvanrednog događaja, uključujući vremenske i zemljopisne uvjete u trenutku njegova nastanka te jesu su na mjestu izvanrednog događaja ili u njegovoj blizini bili u tijeku ikakvi radovi",
+          "page": 12,
+          "evidence": "ice kolodvorskog područja u odnosu na otvorenu prugu su: - -Ulazni svjetlosni signal 'A' od strane kolo dvora Vodnjan u km 120+797, - -Kraj pruge DG - Buzet Pula na 'B2 strani kolodvora u km 122+339 gdje ujedno graniči i sa industrijskim kolosijekom"
+        }
+      ]
+    },
+    {
+      "name": "skretnica broj 1",
+      "surfaces": [
+        "skretnica broj 1",
+        "switches number 1"
+      ],
+      "category": "switch",
+      "relation": "site",
+      "relation_detail": "switch crossed during runaway",
+      "confidence": 1.0,
+      "mentions": [
+        {
+          "surface": "skretnica broj 1",
+          "char_start": 21173,
+          "char_end": 21189,
+          "heading": "3.2.1 . Uzročno -posljedični slijed događaja koji su doveli do nastanka izvanrednog događaja",
+          "page": 21,
+          "evidence": "85,07 km/h kada prolazi pored ulaznog signala 'A' kolodvora Pula km 120+197 koji pokazuje sig nalni znak 'STOJ' , preko skretnica broj 1, 2, 3, 6, 9, 15, 18, 19 kreće se po prvom 'a' kolosijeku, presijeca skretnice broj 30 i 31. U km 122+300 dolazi"
+        },
+        {
+          "surface": "skretnica broj 1",
+          "char_start": 29809,
+          "char_end": 29825,
+          "heading": "5.1. Sažetak analize uzroka izvanrednog događaja",
+          "page": 32,
+          "evidence": "85,07 km/h kada prolazi pored ulaznog signala 'A' kolodvora Pula km 120+197 koji pokazuje signalni znak 'STOJ' , preko skretnica broj 1, 2, 3, 6, 9, 15, 18, 19 kreće se po prvom 'a' kolosijeku, presijeca skretnice broj 30 i 31. U km 122+300 dolazi do nale"
+        },
+        {
+          "surface": "switches number 1",
+          "char_start": 31824,
+          "char_end": 31841,
+          "heading": "5.1. A summary of the analysis and conclusions with regard to the causes of the occurrence",
+          "page": 33,
+          "evidence": "5.07 km/h when it passed the entrance signal \"A\" of station Pula at km 120+197 which showed the signal sign \"STOP\", via switches number 1, 2, 3, 6, 9, 15, 18, 19 moved along the first \"a\" track, crossing switches number 30 and 31. At km 122+300, train colli"
+        }
+      ]
+    },
+    {
+      "name": "skretnica broj 2",
+      "surfaces": [
+        "skretnica broj 2",
+        "2"
+      ],
+      "category": "switch",
+      "relation": "site",
+      "relation_detail": "switch crossed during runaway",
+      "confidence": 1.0,
+      "mentions": [
+        {
+          "surface": "2",
+          "char_start": 1970,
+          "char_end": 1971,
+          "heading": "1. SAŽETAK",
+          "page": 7,
+          "evidence": "k predmetne nesreće je samopokretanje putničkog vlaka broj 4717 uslijed nedovoljno zategnute ručne kočnice (poglavlje 3.2). ## 2.4. Skupni opis tehničkih mogućnosti i funkcija osoba u timu istražitelja AIN je dojavu o nesreći zaprimio dana"
+        },
+        {
+          "surface": "2",
+          "char_start": 1978,
+          "char_end": 1979,
+          "heading": "2.4. Skupni opis tehničkih mogućnosti i funkcija osoba u timu istražitelja",
+          "page": 9,
+          "evidence": "tne nesreće je samopokretanje putničkog vlaka broj 4717 uslijed nedovoljno zategnute ručne kočnice (poglavlje 3.2). ## 2.4. Skupni opis tehničkih mogućnosti i funkcija osoba u timu istražitelja AIN je dojavu o nesreći zaprimio dana 14. sije"
+        },
+        {
+          "surface": "2",
+          "char_start": 3812,
+          "char_end": 3813,
+          "heading": "2.7. Opis istražnih metoda i tehnika, kao i metoda analize primijenjenih radi utvrđivanja činjenica i nalaza iz izvješća",
+          "page": 10,
+          "evidence": "čkoj infrastrukturi . Dizel motorni vlak je nakon obavljenog policijskog očevida otpremljen u radionicu TSŽV Pula . ## 2.7. Opis istražnih metoda i tehnika, kao i metoda analize primijenjenih radi utvrđivanja činjenica i nalaza iz izvješća"
+        },
+        {
+          "surface": "2",
+          "char_start": 4951,
+          "char_end": 4952,
+          "heading": "3.1. 2. Datum, točno vrijeme i mjesto izvanrednog događaja",
+          "page": 12,
+          "evidence": "akata, nacionalnih zakona i podzakonskih akata te internih uputa korištenih tijekom istrage navedene nesreće: ## 3.1. 2. Datum, točno vrijeme i mjesto izvanrednog događaja Datum nesreće: 14. siječnja 2023. godine Vrijeme nesreće: 23:00 sat"
+        },
+        {
+          "surface": "2",
+          "char_start": 5432,
+          "char_end": 5433,
+          "heading": "3.1.3. Opis lokacije izvanrednog događaja, uključujući vremenske i zemljopisne uvjete u trenutku njegova nastanka te jesu su na mjestu izvanrednog događaja ili u njegovoj blizini bili u tijeku ikakvi radovi",
+          "page": 12,
+          "evidence": "esu su na mjestu izvanrednog događaja ili u njegovoj blizini bili u tijeku ikakvi radovi Predmetna nesreća ( Slika 1. i 2.) dogodila se na pruzi oznake R101 u kolodvoru Pula na industrijskom kolosijeku 'Uljanik' u km 000+186. Kolodvor Pula"
+        },
+        {
+          "surface": "2",
+          "char_start": 6738,
+          "char_end": 6739,
+          "heading": "Vrste kolosijeka i njihovi nazivi:",
+          "page": 13,
+          "evidence": "koji sa kolodvora vodi na industrijsku zonu 'Tivoli'. ## Vrste kolosijeka i njihovi nazivi: - -k olosijeci broj 1., 2. i 3. služe za prihvat i i otpremu vlakov a za prijevoz putnika (glavni kolosijeci), - -k olosijeci broj 4"
+        },
+        {
+          "surface": "2",
+          "char_start": 10481,
+          "char_end": 10482,
+          "heading": "3.1.7. Opis i identifikatori vlakova i njihova sastava, uključujući željeznička vozila i njihove registracijske brojeve",
+          "page": 16,
+          "evidence": "ŽV d.o.o pogon Pula, vlak je una trag godinu dana od dana nastanka nesreće bio na sljedećim pregledima: KP1-7 puta, KP2-2 puta, KP3-1 puta , obavljen je 'SP' - 39 puta (servisni pregled). Tijekom 2022. godine obavljeno je 35 izvanrednih pop"
+        },
+        {
+          "surface": "2",
+          "char_start": 14242,
+          "char_end": 14243,
+          "heading": "Način osiguranja kolodvora",
+          "page": 18,
+          "evidence": "nom uredu i skretničarske blok postavnice osigurava se ulazak i izlazak vlakova na glavne kolosijeke i to: 1, 2, 3, 4, 5 i 6. Rad na uređaju propisan je Uputom za rukovanje kolodvorskim SS -uređajem koja je dodatak II/1 ovog poslov"
+        },
+        {
+          "surface": "2",
+          "char_start": 19939,
+          "char_end": 19940,
+          "heading": "3.2.1 . Uzročno -posljedični slijed događaja koji su doveli do nastanka izvanrednog događaja",
+          "page": 21,
+          "evidence": "nje o zdravstvenoj sposobnosti. Radni sati bili su u skladu s propisima, a prometnik je bio zdravstveno sposoban. ## 3.2.1 . Uzročno -posljedični slijed događaja koji su doveli do nastanka izvanrednog događaja Strojovođa vlaka broj 4717 zap"
+        },
+        {
+          "surface": "2",
+          "char_start": 21191,
+          "char_end": 21192,
+          "heading": "3.2.1 . Uzročno -posljedični slijed događaja koji su doveli do nastanka izvanrednog događaja",
+          "page": 21,
+          "evidence": "olazi pored ulaznog signala 'A' kolodvora Pula km 120+197 koji pokazuje sig nalni znak 'STOJ' , preko skretnica broj 1, 2, 3, 6, 9, 15, 18, 19 kreće se po prvom 'a' kolosijeku, presijeca skretnice broj 30 i 31. U km 122+300 dolazi d"
+        },
+        {
+          "surface": "2",
+          "char_start": 21649,
+          "char_end": 21650,
+          "heading": "3.2.1 . Uzročno -posljedični slijed događaja koji su doveli do nastanka izvanrednog događaja",
+          "page": 21,
+          "evidence": "zaključane iskliznice broj 1, te neosiguranog ŽCP -a u km 000+010 i nakon ŽCP -a prelazi zaključa nu iskliznicu broj 2. U 23:07:02 sati v lak se zaustavlja na industrijskom kolosijeku 'Uljanik' u km 000+186. Razlika između stv"
+        },
+        {
+          "surface": "2",
+          "char_start": 22172,
+          "char_end": 22173,
+          "heading": "3.2.2. Slijed događaja od nastanka izvanrednog događaja do završetka djelovanja službi za spašavanje",
+          "page": 22,
+          "evidence": "ki prilaz km 114+940, Stancija km 118+104 i Vernalska km 118+861) i jedan aktivno zaštićen (Šijana km 119+572) . ## 3.2.2. Slijed događaja od nastanka izvanrednog događaja do završetka djelovanja službi za spašavanje Nakon naleta dizel mot"
+        },
+        {
+          "surface": "2",
+          "char_start": 22174,
+          "char_end": 22175,
+          "heading": "3.2.2. Slijed događaja od nastanka izvanrednog događaja do završetka djelovanja službi za spašavanje",
+          "page": 22,
+          "evidence": "prilaz km 114+940, Stancija km 118+104 i Vernalska km 118+861) i jedan aktivno zaštićen (Šijana km 119+572) . ## 3.2.2. Slijed događaja od nastanka izvanrednog događaja do završetka djelovanja službi za spašavanje Nakon naleta dizel motor"
+        },
+        {
+          "surface": "2",
+          "char_start": 23394,
+          "char_end": 23395,
+          "heading": "3.2.3. Očevid",
+          "page": 22,
+          "evidence": "ekid željezničkog prometa trajao je od 14.01.2023. u 21:45 sati do 15.01.2023. u 04:05 sati, ukupno 06:20 sati. ## 3.2.3. Očevid O čevid su obavili istražitelji AINa, Odjela za istrage u željezničkom prometu dana 16.01.2023. Dol"
+        },
+        {
+          "surface": "2",
+          "char_start": 23912,
+          "char_end": 23913,
+          "heading": "3.2.3. Očevid",
+          "page": 22,
+          "evidence": "očena sljedeća oštećenja: brava na skretnici broj 30 i brava na skretnici broj 31, iskliznica broj 1. i iskliznica broj 2. Dizel motorni vlak broj 95 78 7122-024-1 od kojeg je bio sastavljen vlak broj 4717 smješten je u radionici TSŽV d.o.o"
+        },
+        {
+          "surface": "2",
+          "char_start": 25403,
+          "char_end": 25404,
+          "heading": "3.2.3. Očevid",
+          "page": 22,
+          "evidence": "en je ispravan dizel motorni vlak kako bi se mogao ostvariti pogon te se pristupilo ispitvanju ručne kočnice. U tablici 2. su zabilježene vrijednosti kod ispitivanja. ## 2. POZNAVANJE VOZILA Za upravljanje lokomotivom, strojovođe moraju bit"
+        },
+        {
+          "surface": "2",
+          "char_start": 25454,
+          "char_end": 25455,
+          "heading": "2. POZNAVANJE VOZILA",
+          "page": 26,
+          "evidence": "ostvariti pogon te se pristupilo ispitvanju ručne kočnice. U tablici 2. su zabilježene vrijednosti kod ispitivanja. ## 2. POZNAVANJE VOZILA Za upravljanje lokomotivom, strojovođe moraju biti upoznati s upravljačkim elementima i pokazivačima"
+        },
+        {
+          "surface": "2",
+          "char_start": 27104,
+          "char_end": 27105,
+          "heading": "4.2.1 . Oni koji proizlaze iz konstrukcije željezničkih vozila, željezničke infrastrukture ili tehničkih postrojenja",
+          "page": 29,
+          "evidence": "k prednost sigurnosti željezničkog prometa i osoba i - -poznavati raspoloživa zaštitna i komunikacijska sredstva. ## 4.2.1 . Oni koji proizlaze iz konstrukcije željezničkih vozila, željezničke infrastrukture ili tehničkih postrojenja Nakon"
+        },
+        {
+          "surface": "2",
+          "char_start": 27702,
+          "char_end": 27703,
+          "heading": "4.2.4 . Oni koji proizlaze iz održavanja željezničkih vozila ili tehničkih postrojenja i/ili preinaka izvršenih na željezničkim vozilima ili tehničkim postrojenjima",
+          "page": 29,
+          "evidence": "oj okretaja motora 1000-1100 okr/min). Ručna kočnica djeluje na kočno polužje i papuče prve osovine postolja 'A'. ## 4.2.4 . Oni koji proizlaze iz održavanja željezničkih vozila ili tehničkih postrojenja i/ili preinaka izvršenih na željezni"
+        },
+        {
+          "surface": "2",
+          "char_start": 28176,
+          "char_end": 28177,
+          "heading": "4.2.4 . Oni koji proizlaze iz održavanja željezničkih vozila ili tehničkih postrojenja i/ili preinaka izvršenih na željezničkim vozilima ili tehničkim postrojenjima",
+          "page": 29,
+          "evidence": "rni vlak 95 78 7122 024-1 je untarag godinu dana od dana nastan ka nesreće bio na sljedećim pregledima: KP1-7 puta, KP2-2 puta, KP31puta, obavljeno je 'SP' - 39 puta (servisni pregled). Tijekom 2022. godine obavljeno je 35 izvanrednih popra"
+        },
+        {
+          "surface": "2",
+          "char_start": 29827,
+          "char_end": 29828,
+          "heading": "5.1. Sažetak analize uzroka izvanrednog događaja",
+          "page": 32,
+          "evidence": "olazi pored ulaznog signala 'A' kolodvora Pula km 120+197 koji pokazuje signalni znak 'STOJ' , preko skretnica broj 1, 2, 3, 6, 9, 15, 18, 19 kreće se po prvom 'a' kolosijeku, presijeca skretnice broj 30 i 31. U km 122+300 dolazi do naleta"
+        },
+        {
+          "surface": "2",
+          "char_start": 30250,
+          "char_end": 30251,
+          "heading": "5.1. Sažetak analize uzroka izvanrednog događaja",
+          "page": 32,
+          "evidence": "ko zaključane iskliznice broj 1, te neosiguranog ŽCP -a u km 000+010 i nakon ŽCP -a prelazi zaključanu iskliznicu broj 2. U 23:07:02 sati vlak se zaustavlja na industrijskom kolosijeku 'Uljanik' u km 000+186. ## 5.1. A summary of the ana"
+        },
+        {
+          "surface": "2",
+          "char_start": 31843,
+          "char_end": 31844,
+          "heading": "5.1. A summary of the analysis and conclusions with regard to the causes of the occurrence",
+          "page": 33,
+          "evidence": "assed the entrance signal \"A\" of station Pula at km 120+197 which showed the signal sign \"STOP\", via switches number 1, 2, 3, 6, 9, 15, 18, 19 moved along the first \"a\" track, crossing switches number 30 and 31. At km 122+300, train collided"
+        },
+        {
+          "surface": "2",
+          "char_start": 32271,
+          "char_end": 32272,
+          "heading": "5.1. A summary of the analysis and conclusions with regard to the causes of the occurrence",
+          "page": 33,
+          "evidence": "the locked derailer number 1, and the unsecured LC at km 000+010 and after the LC crossed the locked derailer number 2. At 11:07:02 p.m. the train stoped at the industrial track \"Uljanik\" at km 000+186."
+        }
+      ]
+    },
+    {
+      "name": "skretnica broj 3",
+      "surfaces": [
+        "skretnica broj 3",
+        "3"
+      ],
+      "category": "switch",
+      "relation": "site",
+      "relation_detail": "switch crossed during runaway",
+      "confidence": 1.0,
+      "mentions": [
+        {
+          "surface": "3",
+          "char_start": 612,
+          "char_end": 613,
+          "heading": "POJMOVNIK OZNAKA I KRATICA",
+          "page": 6,
+          "evidence": "Putnički prijevoz d.o.o.. ERA, 1 = Agencija Europske unije za željeznice (engl. European Union Agency for Railways). ID-3, 1 = Istražno izvješće o provedenoj istrazi Istražnog povjerenstva. IM, 1 = Upravitelj infrastrukture (engl. Infrastru"
+        },
+        {
+          "surface": "3",
+          "char_start": 1968,
+          "char_end": 1969,
+          "heading": "1. SAŽETAK",
+          "page": 7,
+          "evidence": "nik predmetne nesreće je samopokretanje putničkog vlaka broj 4717 uslijed nedovoljno zategnute ručne kočnice (poglavlje 3.2). ## 2.4. Skupni opis tehničkih mogućnosti i funkcija osoba u timu istražitelja AIN je dojavu o nesreći zaprimio dan"
+        },
+        {
+          "surface": "3",
+          "char_start": 3528,
+          "char_end": 3529,
+          "heading": "2.4. Skupni opis tehničkih mogućnosti i funkcija osoba u timu istražitelja",
+          "page": 9,
+          "evidence": "provelo tehničku istragu nesreće sukladno važećoj legislativi. Po okončanju istrage izrađen o je i stražno izvješće ID-3. U nesreći nije bilo ozlijeđenih osoba, te je nastala veća materijalna šteta na kombi cestovnom vozilu i manja materija"
+        },
+        {
+          "surface": "3",
+          "char_start": 4946,
+          "char_end": 4947,
+          "heading": "3.1. 2. Datum, točno vrijeme i mjesto izvanrednog događaja",
+          "page": 12,
+          "evidence": "avnih akata, nacionalnih zakona i podzakonskih akata te internih uputa korištenih tijekom istrage navedene nesreće: ## 3.1. 2. Datum, točno vrijeme i mjesto izvanrednog događaja Datum nesreće: 14. siječnja 2023. godine Vrijeme nesreće: 23:0"
+        },
+        {
+          "surface": "3",
+          "char_start": 5194,
+          "char_end": 5195,
+          "heading": "3.1.3. Opis lokacije izvanrednog događaja, uključujući vremenske i zemljopisne uvjete u trenutku njegova nastanka te jesu su na mjestu izvanrednog događaja ili u njegovoj blizini bili u tijeku ikakvi radovi",
+          "page": 12,
+          "evidence": "Mjesto nesreće: Željeznički kolodvor Pula, industrijski kolosijek 'Uljanik', km 000+186, pruga oznake R101. ## 3.1.3. Opis lokacije izvanrednog događaja, uključujući vremenske i zemljopisne uvjete u trenutku njegova nastanka te jesu"
+        },
+        {
+          "surface": "3",
+          "char_start": 5198,
+          "char_end": 5199,
+          "heading": "3.1.3. Opis lokacije izvanrednog događaja, uključujući vremenske i zemljopisne uvjete u trenutku njegova nastanka te jesu su na mjestu izvanrednog događaja ili u njegovoj blizini bili u tijeku ikakvi radovi",
+          "page": 12,
+          "evidence": "to nesreće: Željeznički kolodvor Pula, industrijski kolosijek 'Uljanik', km 000+186, pruga oznake R101. ## 3.1.3. Opis lokacije izvanrednog događaja, uključujući vremenske i zemljopisne uvjete u trenutku njegova nastanka te jesu su"
+        },
+        {
+          "surface": "3",
+          "char_start": 6745,
+          "char_end": 6746,
+          "heading": "Vrste kolosijeka i njihovi nazivi:",
+          "page": 13,
+          "evidence": "kolodvora vodi na industrijsku zonu 'Tivoli'. ## Vrste kolosijeka i njihovi nazivi: - -k olosijeci broj 1., 2. i 3. služe za prihvat i i otpremu vlakov a za prijevoz putnika (glavni kolosijeci), - -k olosijeci broj 4., 5. i"
+        },
+        {
+          "surface": "3",
+          "char_start": 7915,
+          "char_end": 7916,
+          "heading": "3.1. 5. Opis drugih posljedica, uključujući utjecaj izvanrednog događaja na redovite operacije uključenih subjekata",
+          "page": 15,
+          "evidence": "istog se odvaja kolosijek 'Puljanke', - -kolosijek broj 8. je krnji kolosijek na kraju kojeg se nalazi čeona rampa. ## 3.1. 5. Opis drugih posljedica, uključujući utjecaj izvanrednog događaja na redovite operacije uključenih subjekata Preki"
+        },
+        {
+          "surface": "3",
+          "char_start": 8192,
+          "char_end": 8193,
+          "heading": "3.1.7. Opis i identifikatori vlakova i njihova sastava, uključujući željeznička vozila i njihove registracijske brojeve",
+          "page": 15,
+          "evidence": "iječnja 2023. u 21:45 sati do 15. siječnja 2023. u 04:05. Kasnio je jedan putnički vlak, što je iznosilo 61 minutu. ## 3.1.7. Opis i identifikatori vlakova i njihova sastava, uključujući željeznička vozila i njihove registracijske brojeve U"
+        },
+        {
+          "surface": "3",
+          "char_start": 8477,
+          "char_end": 8478,
+          "heading": "3.1.7. Opis i identifikatori vlakova i njihova sastava, uključujući željeznička vozila i njihove registracijske brojeve",
+          "page": 15,
+          "evidence": "ki vlak broj 4717 -dizel motorni vlak serije 7122, FIATKALAMAR (95 78 7122 024-1). Dizel motorni vlak (Slika 3.) FIAT-KALMAR serija 7122 izradile su u suradnji talijanska tvrtka Fiat -Ferroviaria i švedska tvrtka Kalmar"
+        },
+        {
+          "surface": "3",
+          "char_start": 9187,
+          "char_end": 9188,
+          "heading": "3.1.7. Opis i identifikatori vlakova i njihova sastava, uključujući željeznička vozila i njihove registracijske brojeve",
+          "page": 15,
+          "evidence": "inskih postolja je 15320 mm , sjedećih mjesta je 68, masa vlaka je 40 tona. Maksimalna brzina vlaka je 120 km/h. Slika 3. Dizel motorni vlak serije 7122 (Izvor slike: AIN) Analizom zapisa brzine i kretanja vlaka broj 4717 (Slika 4.) vidljiv"
+        },
+        {
+          "surface": "3",
+          "char_start": 12578,
+          "char_end": 12579,
+          "heading": "3.1. 8. Opis odgovarajućih dijelova infrastrukture i signalnog sustava - vrsta pruge, skretnice, signalnosigurnosni uređaji, signal, sustavi za zaštitu vlakova",
+          "page": 18,
+          "evidence": "g pražnjenja sustav a zraka (slika 4.). Slika 4. Zapis brzine kretanja vlaka broj 4717 ( Izvor slike: HŽPP d.o.o. ) ## 3.1. 8. Opis odgovarajućih dijelova infrastrukture i signalnog sustava - vrsta pruge, skretnice, signalnosigurnosni uređa"
+        },
+        {
+          "surface": "3",
+          "char_start": 14245,
+          "char_end": 14246,
+          "heading": "Način osiguranja kolodvora",
+          "page": 18,
+          "evidence": "uredu i skretničarske blok postavnice osigurava se ulazak i izlazak vlakova na glavne kolosijeke i to: 1, 2, 3, 4, 5 i 6. Rad na uređaju propisan je Uputom za rukovanje kolodvorskim SS -uređajem koja je dodatak II/1 ovog poslovnog"
+        },
+        {
+          "surface": "3",
+          "char_start": 19937,
+          "char_end": 19938,
+          "heading": "3.2.1 . Uzročno -posljedični slijed događaja koji su doveli do nastanka izvanrednog događaja",
+          "page": 21,
+          "evidence": "renje o zdravstvenoj sposobnosti. Radni sati bili su u skladu s propisima, a prometnik je bio zdravstveno sposoban. ## 3.2.1 . Uzročno -posljedični slijed događaja koji su doveli do nastanka izvanrednog događaja Strojovođa vlaka broj 4717 z"
+        },
+        {
+          "surface": "3",
+          "char_start": 21194,
+          "char_end": 21195,
+          "heading": "3.2.1 . Uzročno -posljedični slijed događaja koji su doveli do nastanka izvanrednog događaja",
+          "page": 21,
+          "evidence": "zi pored ulaznog signala 'A' kolodvora Pula km 120+197 koji pokazuje sig nalni znak 'STOJ' , preko skretnica broj 1, 2, 3, 6, 9, 15, 18, 19 kreće se po prvom 'a' kolosijeku, presijeca skretnice broj 30 i 31. U km 122+300 dolazi do"
+        },
+        {
+          "surface": "3",
+          "char_start": 22170,
+          "char_end": 22171,
+          "heading": "3.2.2. Slijed događaja od nastanka izvanrednog događaja do završetka djelovanja službi za spašavanje",
+          "page": 22,
+          "evidence": "ički prilaz km 114+940, Stancija km 118+104 i Vernalska km 118+861) i jedan aktivno zaštićen (Šijana km 119+572) . ## 3.2.2. Slijed događaja od nastanka izvanrednog događaja do završetka djelovanja službi za spašavanje Nakon naleta dizel m"
+        },
+        {
+          "surface": "3",
+          "char_start": 23167,
+          "char_end": 23168,
+          "heading": "3.2.2. Slijed događaja od nastanka izvanrednog događaja do završetka djelovanja službi za spašavanje",
+          "page": 22,
+          "evidence": "meljem Pravilnika o postupanju u slučaju izvanrednog događaja (Pravilnik HŽI -631), te izradili istražn o izvješće ID-3. Cestovno kombi vozilo i dizel motorni vlak su uklonjeni s mjesta događaja 15.01.2023. do 04:05 sati. Prekid željeznič"
+        },
+        {
+          "surface": "3",
+          "char_start": 23392,
+          "char_end": 23393,
+          "heading": "3.2.3. Očevid",
+          "page": 22,
+          "evidence": "Prekid željezničkog prometa trajao je od 14.01.2023. u 21:45 sati do 15.01.2023. u 04:05 sati, ukupno 06:20 sati. ## 3.2.3. Očevid O čevid su obavili istražitelji AINa, Odjela za istrage u željezničkom prometu dana 16.01.2023. D"
+        },
+        {
+          "surface": "3",
+          "char_start": 23396,
+          "char_end": 23397,
+          "heading": "3.2.3. Očevid",
+          "page": 22,
+          "evidence": "id željezničkog prometa trajao je od 14.01.2023. u 21:45 sati do 15.01.2023. u 04:05 sati, ukupno 06:20 sati. ## 3.2.3. Očevid O čevid su obavili istražitelji AINa, Odjela za istrage u željezničkom prometu dana 16.01.2023. Dolas"
+        },
+        {
+          "surface": "3",
+          "char_start": 29830,
+          "char_end": 29831,
+          "heading": "5.1. Sažetak analize uzroka izvanrednog događaja",
+          "page": 32,
+          "evidence": "zi pored ulaznog signala 'A' kolodvora Pula km 120+197 koji pokazuje signalni znak 'STOJ' , preko skretnica broj 1, 2, 3, 6, 9, 15, 18, 19 kreće se po prvom 'a' kolosijeku, presijeca skretnice broj 30 i 31. U km 122+300 dolazi do naleta na"
+        },
+        {
+          "surface": "3",
+          "char_start": 31846,
+          "char_end": 31847,
+          "heading": "5.1. A summary of the analysis and conclusions with regard to the causes of the occurrence",
+          "page": 33,
+          "evidence": "ed the entrance signal \"A\" of station Pula at km 120+197 which showed the signal sign \"STOP\", via switches number 1, 2, 3, 6, 9, 15, 18, 19 moved along the first \"a\" track, crossing switches number 30 and 31. At km 122+300, train collided wi"
+        }
+      ]
+    },
+    {
+      "name": "skretnica broj 6",
+      "surfaces": [
+        "skretnica broj 6",
+        "6"
+      ],
+      "category": "switch",
+      "relation": "site",
+      "relation_detail": "switch crossed during runaway",
+      "confidence": 1.0,
+      "mentions": [
+        {
+          "surface": "6",
+          "char_start": 6867,
+          "char_end": 6868,
+          "heading": "Vrste kolosijeka i njihovi nazivi:",
+          "page": 13,
+          "evidence": "služe za prihvat i i otpremu vlakov a za prijevoz putnika (glavni kolosijeci), - -k olosijeci broj 4., 5. i 6. služe za prihvat i otpremu teretnih vagona (glavni kolosijeci ), - -kolosijeci broj 1a., 7. i 8. su utovarno istovarni"
+        },
+        {
+          "surface": "6",
+          "char_start": 9731,
+          "char_end": 9732,
+          "heading": "3.1.7. Opis i identifikatori vlakova i njihova sastava, uključujući željeznička vozila i njihove registracijske brojeve",
+          "page": 16,
+          "evidence": "600. U 22:53:41 dolazi do laganog pokretanja vlaka (tlak u glavnom vodu je 4,5 bara, a pritisak u kočionim cilindrima 0,6 bara). U 22:53:41 sati post iže brzinu do 45,48 km/h te u tom trenutku dolazi do pada brzine do 22,95 km/h"
+        },
+        {
+          "surface": "6",
+          "char_start": 12768,
+          "char_end": 12769,
+          "heading": "3.1. 8. Opis odgovarajućih dijelova infrastrukture i signalnog sustava - vrsta pruge, skretnice, signalnosigurnosni uređaji, signal, sustavi za zaštitu vlakova",
+          "page": 18,
+          "evidence": "- vrsta pruge, skretnice, signalnosigurnosni uređaji, signal, sustavi za zaštitu vlakova Predmetna nesreća (Slike 5. i 6.) dogodila se u kolodvoru Pula. Kolodvor Pula je krajnji kolodvor na jednokolosiječnoj neelektrificiranoj pruzi oznake"
+        },
+        {
+          "surface": "6",
+          "char_start": 14255,
+          "char_end": 14256,
+          "heading": "Način osiguranja kolodvora",
+          "page": 18,
+          "evidence": "skretničarske blok postavnice osigurava se ulazak i izlazak vlakova na glavne kolosijeke i to: 1, 2, 3, 4, 5 i 6. Rad na uređaju propisan je Uputom za rukovanje kolodvorskim SS -uređajem koja je dodatak II/1 ovog poslovnog reda kolo"
+        },
+        {
+          "surface": "6",
+          "char_start": 14764,
+          "char_end": 14765,
+          "heading": "Način osiguranja kolodvora",
+          "page": 18,
+          "evidence": "22+339,53 gdje počinje industrijski kolosijek 'Uljanik'. Slika 5. -Bliža slika mjesta nesreće (Izvor slike: HŽI ) Slika 6. -S lika mjesta nesreće (Izvor slike: AIN) ## Izjave sudionika nesreće: Prometnik vlakova kolodvora Pula izjavio je:"
+        },
+        {
+          "surface": "6",
+          "char_start": 19237,
+          "char_end": 19238,
+          "heading": "Izjave sudionika nesreće:",
+          "page": 21,
+          "evidence": "događajima. RU društvo HŽPP za konduktera vlaka dostavio je Svjedodžbu o položenom stručnom ispitu kojeg je položio 23.6.1995. godine. Dostavljene su evidencije radnih sati i Uvjerenje o zdravstvenoj sposobnosti. Radni sati su bili u skladu"
+        },
+        {
+          "surface": "6",
+          "char_start": 21197,
+          "char_end": 21198,
+          "heading": "3.2.1 . Uzročno -posljedični slijed događaja koji su doveli do nastanka izvanrednog događaja",
+          "page": 21,
+          "evidence": "pored ulaznog signala 'A' kolodvora Pula km 120+197 koji pokazuje sig nalni znak 'STOJ' , preko skretnica broj 1, 2, 3, 6, 9, 15, 18, 19 kreće se po prvom 'a' kolosijeku, presijeca skretnice broj 30 i 31. U km 122+300 dolazi do nal"
+        },
+        {
+          "surface": "6",
+          "char_start": 29833,
+          "char_end": 29834,
+          "heading": "5.1. Sažetak analize uzroka izvanrednog događaja",
+          "page": 32,
+          "evidence": "pored ulaznog signala 'A' kolodvora Pula km 120+197 koji pokazuje signalni znak 'STOJ' , preko skretnica broj 1, 2, 3, 6, 9, 15, 18, 19 kreće se po prvom 'a' kolosijeku, presijeca skretnice broj 30 i 31. U km 122+300 dolazi do naleta na nep"
+        },
+        {
+          "surface": "6",
+          "char_start": 31849,
+          "char_end": 31850,
+          "heading": "5.1. A summary of the analysis and conclusions with regard to the causes of the occurrence",
+          "page": 33,
+          "evidence": "the entrance signal \"A\" of station Pula at km 120+197 which showed the signal sign \"STOP\", via switches number 1, 2, 3, 6, 9, 15, 18, 19 moved along the first \"a\" track, crossing switches number 30 and 31. At km 122+300, train collided with"
+        }
+      ]
+    },
+    {
+      "name": "skretnica broj 9",
+      "surfaces": [
+        "skretnica broj 9",
+        "skretnice broj 9",
+        "9"
+      ],
+      "category": "switch",
+      "relation": "site",
+      "relation_detail": "switch crossed during runaway",
+      "confidence": 1.0,
+      "mentions": [
+        {
+          "surface": "skretnice broj 9",
+          "char_start": 6457,
+          "char_end": 6473,
+          "heading": "3.1.3. Opis lokacije izvanrednog događaja, uključujući vremenske i zemljopisne uvjete u trenutku njegova nastanka te jesu su na mjestu izvanrednog događaja ili u njegovoj blizini bili u tijeku ikakvi radovi",
+          "page": 13,
+          "evidence": "122+339 gdje ujedno graniči i sa industrijskim kolosijekom 'Uljanik' , - -Granica depoa HŽ putničkog pr ijevoza je kod skretnice broj 9 u km 121+555 i kod skretnice broj 19 u km 121+809 na 1. kolosijeku, - -Granica sa industrijskom zonom 'Tivoli' je u km"
+        },
+        {
+          "surface": "9",
+          "char_start": 6472,
+          "char_end": 6473,
+          "heading": "3.1.3. Opis lokacije izvanrednog događaja, uključujući vremenske i zemljopisne uvjete u trenutku njegova nastanka te jesu su na mjestu izvanrednog događaja ili u njegovoj blizini bili u tijeku ikakvi radovi",
+          "page": 13,
+          "evidence": "jedno graniči i sa industrijskim kolosijekom 'Uljanik' , - -Granica depoa HŽ putničkog pr ijevoza je kod skretnice broj 9 u km 121+555 i kod skretnice broj 19 u km 121+809 na 1. kolosijeku, - -Granica sa industrijskom zonom 'Tivoli' je u km"
+        },
+        {
+          "surface": "9",
+          "char_start": 7400,
+          "char_end": 7401,
+          "heading": "Vrste kolosijeka i njihovi nazivi:",
+          "page": 13,
+          "evidence": "., 12b. i 12c. s u kolosijeci u depou HŽ Putničkog prijevoza i služe za njihove potrebe, - -kolosijek broj 9. je izvlačni kolosijek i služi za potrebe manevarskih poslova i od istog se nastavlja industrijski kolosije"
+        },
+        {
+          "surface": "9",
+          "char_start": 7745,
+          "char_end": 7746,
+          "heading": "Vrste kolosijeka i njihovi nazivi:",
+          "page": 13,
+          "evidence": "se nastavljaju industrijski kolosijeci, - -kolosijeci broj 16., 16a, i 16b. koji se odvajaju skretnicom broj 9. su industrijski kolosijeci 'Brijunke', a od istog se odvaja kolosijek 'Puljanke', - -kolosijek broj 8. je krnji kol"
+        },
+        {
+          "surface": "9",
+          "char_start": 21200,
+          "char_end": 21201,
+          "heading": "3.2.1 . Uzročno -posljedični slijed događaja koji su doveli do nastanka izvanrednog događaja",
+          "page": 21,
+          "evidence": "ed ulaznog signala 'A' kolodvora Pula km 120+197 koji pokazuje sig nalni znak 'STOJ' , preko skretnica broj 1, 2, 3, 6, 9, 15, 18, 19 kreće se po prvom 'a' kolosijeku, presijeca skretnice broj 30 i 31. U km 122+300 dolazi do naleta"
+        },
+        {
+          "surface": "9",
+          "char_start": 29836,
+          "char_end": 29837,
+          "heading": "5.1. Sažetak analize uzroka izvanrednog događaja",
+          "page": 32,
+          "evidence": "ed ulaznog signala 'A' kolodvora Pula km 120+197 koji pokazuje signalni znak 'STOJ' , preko skretnica broj 1, 2, 3, 6, 9, 15, 18, 19 kreće se po prvom 'a' kolosijeku, presijeca skretnice broj 30 i 31. U km 122+300 dolazi do naleta na neprop"
+        },
+        {
+          "surface": "9",
+          "char_start": 31852,
+          "char_end": 31853,
+          "heading": "5.1. A summary of the analysis and conclusions with regard to the causes of the occurrence",
+          "page": 33,
+          "evidence": "entrance signal \"A\" of station Pula at km 120+197 which showed the signal sign \"STOP\", via switches number 1, 2, 3, 6, 9, 15, 18, 19 moved along the first \"a\" track, crossing switches number 30 and 31. At km 122+300, train collided with an"
+        }
+      ]
+    },
+    {
+      "name": "skretnica broj 15",
+      "surfaces": [
+        "skretnica broj 15",
+        "15"
+      ],
+      "category": "switch",
+      "relation": "site",
+      "relation_detail": "switch crossed during runaway",
+      "confidence": 1.0,
+      "mentions": [
+        {
+          "surface": "15",
+          "char_start": 8102,
+          "char_end": 8104,
+          "heading": "3.1. 5. Opis drugih posljedica, uključujući utjecaj izvanrednog događaja na redovite operacije uključenih subjekata",
+          "page": 15,
+          "evidence": "ađaja na redovite operacije uključenih subjekata Prekid prometa vlakova trajao je od 14. siječnja 2023. u 21:45 sati do 15. siječnja 2023. u 04:05. Kasnio je jedan putnički vlak, što je iznosilo 61 minutu. ## 3.1.7. Opis i identifikatori vla"
+        },
+        {
+          "surface": "15",
+          "char_start": 11780,
+          "char_end": 11782,
+          "heading": "3.1.7. Opis i identifikatori vlakova i njihova sastava, uključujući željeznička vozila i njihove registracijske brojeve",
+          "page": 17,
+          "evidence": "6.07.2022., popravak mehanizma ručne kočnice. = Zamjena nepovratnih ventila, ventila i brtve glave kompresora na DM\"A\". 15.09.2022., = Kvar na sustavu za kočenje. 15.09.2022., mehanizma pritvrdne kočnice = Kočnik u \"B\" upravljačnici sporo di"
+        },
+        {
+          "surface": "15",
+          "char_start": 11824,
+          "char_end": 11826,
+          "heading": "3.1.7. Opis i identifikatori vlakova i njihova sastava, uključujući željeznička vozila i njihove registracijske brojeve",
+          "page": 17,
+          "evidence": ". = Zamjena nepovratnih ventila, ventila i brtve glave kompresora na DM\"A\". 15.09.2022., = Kvar na sustavu za kočenje. 15.09.2022., mehanizma pritvrdne kočnice = Kočnik u \"B\" upravljačnici sporo diže pritisak u glavnm vodu. 15.09.2022., pop"
+        },
+        {
+          "surface": "15",
+          "char_start": 11930,
+          "char_end": 11932,
+          "heading": "3.1.7. Opis i identifikatori vlakova i njihova sastava, uključujući željeznička vozila i njihove registracijske brojeve",
+          "page": 17,
+          "evidence": "u za kočenje. 15.09.2022., mehanizma pritvrdne kočnice = Kočnik u \"B\" upravljačnici sporo diže pritisak u glavnm vodu. 15.09.2022., popravak mehanizma ručne kočnice. = Zamjena indirektnog kočnika \"B\" strana Vlak je u trenutku nesreće bi o ne"
+        },
+        {
+          "surface": "15",
+          "char_start": 21203,
+          "char_end": 21205,
+          "heading": "3.2.1 . Uzročno -posljedični slijed događaja koji su doveli do nastanka izvanrednog događaja",
+          "page": 21,
+          "evidence": "ulaznog signala 'A' kolodvora Pula km 120+197 koji pokazuje sig nalni znak 'STOJ' , preko skretnica broj 1, 2, 3, 6, 9, 15, 18, 19 kreće se po prvom 'a' kolosijeku, presijeca skretnice broj 30 i 31. U km 122+300 dolazi do naleta na"
+        },
+        {
+          "surface": "15",
+          "char_start": 23244,
+          "char_end": 23246,
+          "heading": "3.2.2. Slijed događaja od nastanka izvanrednog događaja do završetka djelovanja službi za spašavanje",
+          "page": 22,
+          "evidence": "I -631), te izradili istražn o izvješće ID-3. Cestovno kombi vozilo i dizel motorni vlak su uklonjeni s mjesta događaja 15.01.2023. do 04:05 sati. Prekid željezničkog prometa trajao je od 14.01.2023. u 21:45 sati do 15.01.2023. u 04:05 sat"
+        },
+        {
+          "surface": "15",
+          "char_start": 23343,
+          "char_end": 23345,
+          "heading": "3.2.2. Slijed događaja od nastanka izvanrednog događaja do završetka djelovanja službi za spašavanje",
+          "page": 22,
+          "evidence": "ni s mjesta događaja 15.01.2023. do 04:05 sati. Prekid željezničkog prometa trajao je od 14.01.2023. u 21:45 sati do 15.01.2023. u 04:05 sati, ukupno 06:20 sati. ## 3.2.3. Očevid O čevid su obavili istražitelji AINa, Odjela za istra"
+        },
+        {
+          "surface": "15",
+          "char_start": 29839,
+          "char_end": 29841,
+          "heading": "5.1. Sažetak analize uzroka izvanrednog događaja",
+          "page": 32,
+          "evidence": "ulaznog signala 'A' kolodvora Pula km 120+197 koji pokazuje signalni znak 'STOJ' , preko skretnica broj 1, 2, 3, 6, 9, 15, 18, 19 kreće se po prvom 'a' kolosijeku, presijeca skretnice broj 30 i 31. U km 122+300 dolazi do naleta na nepropisno"
+        },
+        {
+          "surface": "15",
+          "char_start": 31855,
+          "char_end": 31857,
+          "heading": "5.1. A summary of the analysis and conclusions with regard to the causes of the occurrence",
+          "page": 33,
+          "evidence": "trance signal \"A\" of station Pula at km 120+197 which showed the signal sign \"STOP\", via switches number 1, 2, 3, 6, 9, 15, 18, 19 moved along the first \"a\" track, crossing switches number 30 and 31. At km 122+300, train collided with an ille"
+        }
+      ]
+    },
+    {
+      "name": "skretnica broj 18",
+      "surfaces": [
+        "skretnica broj 18",
+        "18"
+      ],
+      "category": "switch",
+      "relation": "site",
+      "relation_detail": "switch crossed during runaway",
+      "confidence": 1.0,
+      "mentions": [
+        {
+          "surface": "18",
+          "char_start": 21207,
+          "char_end": 21209,
+          "heading": "3.2.1 . Uzročno -posljedični slijed događaja koji su doveli do nastanka izvanrednog događaja",
+          "page": 21,
+          "evidence": "nog signala 'A' kolodvora Pula km 120+197 koji pokazuje sig nalni znak 'STOJ' , preko skretnica broj 1, 2, 3, 6, 9, 15, 18, 19 kreće se po prvom 'a' kolosijeku, presijeca skretnice broj 30 i 31. U km 122+300 dolazi do naleta na ne"
+        },
+        {
+          "surface": "18",
+          "char_start": 29843,
+          "char_end": 29845,
+          "heading": "5.1. Sažetak analize uzroka izvanrednog događaja",
+          "page": 32,
+          "evidence": "nog signala 'A' kolodvora Pula km 120+197 koji pokazuje signalni znak 'STOJ' , preko skretnica broj 1, 2, 3, 6, 9, 15, 18, 19 kreće se po prvom 'a' kolosijeku, presijeca skretnice broj 30 i 31. U km 122+300 dolazi do naleta na nepropisno par"
+        },
+        {
+          "surface": "18",
+          "char_start": 31859,
+          "char_end": 31861,
+          "heading": "5.1. A summary of the analysis and conclusions with regard to the causes of the occurrence",
+          "page": 33,
+          "evidence": "ce signal \"A\" of station Pula at km 120+197 which showed the signal sign \"STOP\", via switches number 1, 2, 3, 6, 9, 15, 18, 19 moved along the first \"a\" track, crossing switches number 30 and 31. At km 122+300, train collided with an illegall"
+        }
+      ]
+    },
+    {
+      "name": "skretnica broj 19",
+      "surfaces": [
+        "skretnica broj 19",
+        "skretnice broj 19",
+        "19"
+      ],
+      "category": "switch",
+      "relation": "site",
+      "relation_detail": "switch crossed during runaway",
+      "confidence": 1.0,
+      "mentions": [
+        {
+          "surface": "skretnice broj 19",
+          "char_start": 6493,
+          "char_end": 6510,
+          "heading": "3.1.3. Opis lokacije izvanrednog događaja, uključujući vremenske i zemljopisne uvjete u trenutku njegova nastanka te jesu su na mjestu izvanrednog događaja ili u njegovoj blizini bili u tijeku ikakvi radovi",
+          "page": 13,
+          "evidence": "dustrijskim kolosijekom 'Uljanik' , - -Granica depoa HŽ putničkog pr ijevoza je kod skretnice broj 9 u km 121+555 i kod skretnice broj 19 u km 121+809 na 1. kolosijeku, - -Granica sa industrijskom zonom 'Tivoli' je u km 121+045 na 10 kolosijeku koji sa kolo"
+        },
+        {
+          "surface": "19",
+          "char_start": 6508,
+          "char_end": 6510,
+          "heading": "3.1.3. Opis lokacije izvanrednog događaja, uključujući vremenske i zemljopisne uvjete u trenutku njegova nastanka te jesu su na mjestu izvanrednog događaja ili u njegovoj blizini bili u tijeku ikakvi radovi",
+          "page": 13,
+          "evidence": "osijekom 'Uljanik' , - -Granica depoa HŽ putničkog pr ijevoza je kod skretnice broj 9 u km 121+555 i kod skretnice broj 19 u km 121+809 na 1. kolosijeku, - -Granica sa industrijskom zonom 'Tivoli' je u km 121+045 na 10 kolosijeku koji sa kolo"
+        },
+        {
+          "surface": "19",
+          "char_start": 9575,
+          "char_end": 9577,
+          "heading": "3.1.7. Opis i identifikatori vlakova i njihova sastava, uključujući željeznička vozila i njihove registracijske brojeve",
+          "page": 16,
+          "evidence": "nim cilindrima 0,00 bara) U 21:52:03 sati vlak ubrzava do max brzine 72.12 km/h te od tog trenutka brzina pada. U 21:53:19 sati vlak se zaustavlja u km 114+600. U 22:53:41 dolazi do laganog pokretanja vlaka (tlak u glavnom vodu je 4,5 bara, a"
+        },
+        {
+          "surface": "19",
+          "char_start": 19528,
+          "char_end": 19530,
+          "heading": "Izjave sudionika nesreće:",
+          "page": 21,
+          "evidence": "ban. IM , HŽI, za prometnika vlakova kolodvora Pula dostavio je Svjedodžbu o položenom stručnom ispitu kojeg je položio 19.05.1986. godine. Dostavljeni su podaci o redovnom poučavanju za ciklus, mjesec veljača/ožuja/travanj 2022., svibanj/li"
+        },
+        {
+          "surface": "19",
+          "char_start": 20546,
+          "char_end": 20548,
+          "heading": "3.2.1 . Uzročno -posljedični slijed događaja koji su doveli do nastanka izvanrednog događaja",
+          "page": 21,
+          "evidence": "21:51:01 sati. Vlak ubrzava do Vmax 72 km/h u 21:52:03 sati te od tog trenutka brzina pada i vlak se zaustavlja u 21:53:19 sati u km 114+600. Nagib pruge na mjestu zaustavljanja vlaka iznosi 14,60 ‰ . Strojovođa vlaka utvrđuje kvar na sus"
+        },
+        {
+          "surface": "19",
+          "char_start": 21211,
+          "char_end": 21213,
+          "heading": "3.2.1 . Uzročno -posljedični slijed događaja koji su doveli do nastanka izvanrednog događaja",
+          "page": 21,
+          "evidence": "signala 'A' kolodvora Pula km 120+197 koji pokazuje sig nalni znak 'STOJ' , preko skretnica broj 1, 2, 3, 6, 9, 15, 18, 19 kreće se po prvom 'a' kolosijeku, presijeca skretnice broj 30 i 31. U km 122+300 dolazi do naleta na neprop"
+        },
+        {
+          "surface": "19",
+          "char_start": 29247,
+          "char_end": 29249,
+          "heading": "5.1. Sažetak analize uzroka izvanrednog događaja",
+          "page": 32,
+          "evidence": "21:51:01 sati. Vlak ubrzava do Vmax 72 km/h u 21:52:03 sati te od tog trenutka brzina pada i vlak se zaustavlja u 21:53:19 sati u km 114+600. Strojovođa vlaka utvrđuje kvar na sustavu za dobavu stlačenog zraka kočnicama te aktivira ručnu kočn"
+        },
+        {
+          "surface": "19",
+          "char_start": 29847,
+          "char_end": 29849,
+          "heading": "5.1. Sažetak analize uzroka izvanrednog događaja",
+          "page": 32,
+          "evidence": "signala 'A' kolodvora Pula km 120+197 koji pokazuje signalni znak 'STOJ' , preko skretnica broj 1, 2, 3, 6, 9, 15, 18, 19 kreće se po prvom 'a' kolosijeku, presijeca skretnice broj 30 i 31. U km 122+300 dolazi do naleta na nepropisno parkira"
+        },
+        {
+          "surface": "19",
+          "char_start": 31184,
+          "char_end": 31186,
+          "heading": "5.1. A summary of the analysis and conclusions with regard to the causes of the occurrence",
+          "page": 33,
+          "evidence": "he train accelerated to Vmax 72 km/h at 09:52:03 p.m. and from that moment the speed fell and the train stoped at 09:53:19 p.m. at km 114+600. The train driver determined a fault in the system for supplying compressed air to the brakes"
+        },
+        {
+          "surface": "19",
+          "char_start": 31863,
+          "char_end": 31865,
+          "heading": "5.1. A summary of the analysis and conclusions with regard to the causes of the occurrence",
+          "page": 33,
+          "evidence": "ignal \"A\" of station Pula at km 120+197 which showed the signal sign \"STOP\", via switches number 1, 2, 3, 6, 9, 15, 18, 19 moved along the first \"a\" track, crossing switches number 30 and 31. At km 122+300, train collided with an illegally pa"
+        }
+      ]
+    },
+    {
+      "name": "skretnica broj 30",
+      "surfaces": [
+        "skretnice broj 30",
+        "skretnici broj 30",
+        "switches number 30"
+      ],
+      "category": "switch",
+      "relation": "site",
+      "relation_detail": "switch trailed through and damaged",
+      "confidence": 1.0,
+      "mentions": [
+        {
+          "surface": "skretnice broj 30",
+          "char_start": 21258,
+          "char_end": 21277,
+          "heading": "3.2.1 . Uzročno -posljedični slijed događaja koji su doveli do nastanka izvanrednog događaja",
+          "page": 21,
+          "evidence": "zuje sig nalni znak 'STOJ' , preko skretnica broj 1, 2, 3, 6, 9, 15, 18, 19 kreće se po prvom 'a' kolosijeku, presijeca skretnice broj 30 i 31. U km 122+300 dolazi do naleta na nepropisno parkirano kombi cestovno vozilo koje gura pred sobom"
+        },
+        {
+          "surface": "skretnici broj 30",
+          "char_start": 23827,
+          "char_end": 23844,
+          "heading": "3.2.3. Očevid",
+          "page": 22,
+          "evidence": "4,60 ‰ . Nakon toga pregledana je željeznička infrastruktura u kolodvoru Pula te su uočena sljedeća oštećenja: brava na skretnici broj 30 i brava na skretnici broj 31, iskliznica broj 1. i iskliznica broj 2. Dizel motorni vlak broj 95 78 7122-024-1 od koje"
+        },
+        {
+          "surface": "skretnice broj 30",
+          "char_start": 29894,
+          "char_end": 29911,
+          "heading": "5.1. Sažetak analize uzroka izvanrednog događaja",
+          "page": 32,
+          "evidence": "azuje signalni znak 'STOJ' , preko skretnica broj 1, 2, 3, 6, 9, 15, 18, 19 kreće se po prvom 'a' kolosijeku, presijeca skretnice broj 30 i 31. U km 122+300 dolazi do naleta na nepropisno parkirano kombi cestovno vozilo koje gura pred sobom do km 122+339 gd"
+        },
+        {
+          "surface": "switches number 30",
+          "char_start": 31908,
+          "char_end": 31926,
+          "heading": "5.1. A summary of the analysis and conclusions with regard to the causes of the occurrence",
+          "page": 33,
+          "evidence": "showed the signal sign \"STOP\", via switches number 1, 2, 3, 6, 9, 15, 18, 19 moved along the first \"a\" track, crossing switches number 30 and 31. At km 122+300, train collided with an illegally parked van which was pushed in front of it until km 122+339 whe"
+        }
+      ]
+    },
+    {
+      "name": "skretnica broj 31",
+      "surfaces": [
+        "skretnice broj 31",
+        "skretnici broj 31",
+        "31"
+      ],
+      "category": "switch",
+      "relation": "site",
+      "relation_detail": "switch trailed through and damaged",
+      "confidence": 1.0,
+      "mentions": [
+        {
+          "surface": "31",
+          "char_start": 21282,
+          "char_end": 21284,
+          "heading": "3.2.1 . Uzročno -posljedični slijed događaja koji su doveli do nastanka izvanrednog događaja",
+          "page": 21,
+          "evidence": "J' , preko skretnica broj 1, 2, 3, 6, 9, 15, 18, 19 kreće se po prvom 'a' kolosijeku, presijeca skretnice broj 30 i 31. U km 122+300 dolazi do naleta na nepropisno parkirano kombi cestovno vozilo koje gura pred sobom do k"
+        },
+        {
+          "surface": "skretnici broj 31",
+          "char_start": 23856,
+          "char_end": 23873,
+          "heading": "3.2.3. Očevid",
+          "page": 22,
+          "evidence": "a je željeznička infrastruktura u kolodvoru Pula te su uočena sljedeća oštećenja: brava na skretnici broj 30 i brava na skretnici broj 31, iskliznica broj 1. i iskliznica broj 2. Dizel motorni vlak broj 95 78 7122-024-1 od kojeg je bio sastavljen vlak broj"
+        },
+        {
+          "surface": "31",
+          "char_start": 23871,
+          "char_end": 23873,
+          "heading": "3.2.3. Očevid",
+          "page": 22,
+          "evidence": "a infrastruktura u kolodvoru Pula te su uočena sljedeća oštećenja: brava na skretnici broj 30 i brava na skretnici broj 31, iskliznica broj 1. i iskliznica broj 2. Dizel motorni vlak broj 95 78 7122-024-1 od kojeg je bio sastavljen vlak broj"
+        },
+        {
+          "surface": "31",
+          "char_start": 29914,
+          "char_end": 29916,
+          "heading": "5.1. Sažetak analize uzroka izvanrednog događaja",
+          "page": 32,
+          "evidence": "'STOJ' , preko skretnica broj 1, 2, 3, 6, 9, 15, 18, 19 kreće se po prvom 'a' kolosijeku, presijeca skretnice broj 30 i 31. U km 122+300 dolazi do naleta na nepropisno parkirano kombi cestovno vozilo koje gura pred sobom do km 122+339 gdje je"
+        },
+        {
+          "surface": "31",
+          "char_start": 31931,
+          "char_end": 31933,
+          "heading": "5.1. A summary of the analysis and conclusions with regard to the causes of the occurrence",
+          "page": 33,
+          "evidence": "\"STOP\", via switches number 1, 2, 3, 6, 9, 15, 18, 19 moved along the first \"a\" track, crossing switches number 30 and 31. At km 122+300, train collided with an illegally parked van which was pushed in front of it until km 122+339 where the"
+        }
+      ]
+    },
+    {
+      "name": "kolosijek broj 1a",
+      "surfaces": [
+        "prvom 'a' kolosijeku",
+        "prvi 'a' kolosijek",
+        "kolosijeci broj 1a.",
+        "first \"a\" track"
+      ],
+      "category": "track",
+      "relation": "site",
+      "relation_detail": "track used by runaway train",
+      "confidence": 1.0,
+      "mentions": [
+        {
+          "surface": "kolosijeci broj 1a.",
+          "char_start": 6938,
+          "char_end": 6957,
+          "heading": "Vrste kolosijeka i njihovi nazivi:",
+          "page": 13,
+          "evidence": "glavni kolosijeci), - -k olosijeci broj 4., 5. i 6. služe za prihvat i otpremu teretnih vagona (glavni kolosijeci ), - -kolosijeci broj 1a., 7. i 8. su utovarno istovarni kolosijeci (sporedni kolosijeci), - -kolosijeci broj 2a., i 3c. su sporedni kolosijeci z"
+        },
+        {
+          "surface": "prvom 'a' kolosijeku",
+          "char_start": 15794,
+          "char_end": 15816,
+          "heading": "Izjave sudionika nesreće:",
+          "page": 20,
+          "evidence": "ca 25 metara u daljinu od mjesta postavljanja i jedan metar dalje od lijeve tračnice. Vlak je nastavio vožnju po prvom 'a' kolosijeku. U km 122+300 naletio je na nepropisno parkirano kombi vozilo te ga nastavio gurati do km 000+186 na Industrijsko"
+        },
+        {
+          "surface": "prvom 'a' kolosijeku",
+          "char_start": 21226,
+          "char_end": 21246,
+          "heading": "3.2.1 . Uzročno -posljedični slijed događaja koji su doveli do nastanka izvanrednog događaja",
+          "page": 21,
+          "evidence": "odvora Pula km 120+197 koji pokazuje sig nalni znak 'STOJ' , preko skretnica broj 1, 2, 3, 6, 9, 15, 18, 19 kreće se po prvom 'a' kolosijeku, presijeca skretnice broj 30 i 31. U km 122+300 dolazi do naleta na nepropisno parkirano kombi cestovno"
+        },
+        {
+          "surface": "prvom 'a' kolosijeku",
+          "char_start": 29862,
+          "char_end": 29882,
+          "heading": "5.1. Sažetak analize uzroka izvanrednog događaja",
+          "page": 32,
+          "evidence": "lodvora Pula km 120+197 koji pokazuje signalni znak 'STOJ' , preko skretnica broj 1, 2, 3, 6, 9, 15, 18, 19 kreće se po prvom 'a' kolosijeku, presijeca skretnice broj 30 i 31. U km 122+300 dolazi do naleta na nepropisno parkirano kombi cestovno vozilo koje gur"
+        },
+        {
+          "surface": "first \"a\" track",
+          "char_start": 31882,
+          "char_end": 31897,
+          "heading": "5.1. A summary of the analysis and conclusions with regard to the causes of the occurrence",
+          "page": 33,
+          "evidence": "n Pula at km 120+197 which showed the signal sign \"STOP\", via switches number 1, 2, 3, 6, 9, 15, 18, 19 moved along the first \"a\" track, crossing switches number 30 and 31. At km 122+300, train collided with an illegally parked van which was pushed in fro"
+        }
+      ]
+    },
+    {
+      "name": "km 122+300",
+      "surfaces": [
+        "km 122+300"
+      ],
+      "category": "kilometre post",
+      "relation": "site",
+      "relation_detail": "collision location with van",
+      "confidence": 1.0,
+      "mentions": [
+        {
+          "surface": "km 122+300",
+          "char_start": 15822,
+          "char_end": 15833,
+          "heading": "Izjave sudionika nesreće:",
+          "page": 20,
+          "evidence": "esta postavljanja i jedan metar dalje od lijeve tračnice. Vlak je nastavio vožnju po prvom 'a' kolosijeku. U km 122+300 naletio je na nepropisno parkirano kombi vozilo te ga nastavio gurati do km 000+186 na Industrijskom kolosijeku 'Ulj"
+        },
+        {
+          "surface": "km 122+300",
+          "char_start": 21290,
+          "char_end": 21301,
+          "heading": "3.2.1 . Uzročno -posljedični slijed događaja koji su doveli do nastanka izvanrednog događaja",
+          "page": 21,
+          "evidence": "ko skretnica broj 1, 2, 3, 6, 9, 15, 18, 19 kreće se po prvom 'a' kolosijeku, presijeca skretnice broj 30 i 31. U km 122+300 dolazi do naleta na nepropisno parkirano kombi cestovno vozilo koje gura pred sobom do km 122+339 gdje"
+        },
+        {
+          "surface": "km 122+300",
+          "char_start": 22343,
+          "char_end": 22353,
+          "heading": "3.2.2. Slijed događaja od nastanka izvanrednog događaja do završetka djelovanja službi za spašavanje",
+          "page": 22,
+          "evidence": "ja do završetka djelovanja službi za spašavanje Nakon naleta dizel motornog vlaka broj 4717 na kombi cestovno vozilo u km 122+300, došlo je do guranja kombi cestovnog vozila u dužini od 225 metara. Vlak se zaustavio na industrijskom kolosijeku u km"
+        },
+        {
+          "surface": "km 122+300",
+          "char_start": 29920,
+          "char_end": 29930,
+          "heading": "5.1. Sažetak analize uzroka izvanrednog događaja",
+          "page": 32,
+          "evidence": ", preko skretnica broj 1, 2, 3, 6, 9, 15, 18, 19 kreće se po prvom 'a' kolosijeku, presijeca skretnice broj 30 i 31. U km 122+300 dolazi do naleta na nepropisno parkirano kombi cestovno vozilo koje gura pred sobom do km 122+339 gdje je kraj pruge, n"
+        },
+        {
+          "surface": "km 122+300",
+          "char_start": 31938,
+          "char_end": 31948,
+          "heading": "5.1. A summary of the analysis and conclusions with regard to the causes of the occurrence",
+          "page": 33,
+          "evidence": ", via switches number 1, 2, 3, 6, 9, 15, 18, 19 moved along the first \"a\" track, crossing switches number 30 and 31. At km 122+300, train collided with an illegally parked van which was pushed in front of it until km 122+339 where the track ends, con"
+        }
+      ]
+    },
+    {
+      "name": "km 122+339,53",
+      "surfaces": [
+        "km 122+339,53",
+        "km 122+339"
+      ],
+      "category": "kilometre post",
+      "relation": "site",
+      "relation_detail": "end of line R101",
+      "confidence": 1.0,
+      "mentions": [
+        {
+          "surface": "km 122+339",
+          "char_start": 6334,
+          "char_end": 6344,
+          "heading": "3.1.3. Opis lokacije izvanrednog događaja, uključujući vremenske i zemljopisne uvjete u trenutku njegova nastanka te jesu su na mjestu izvanrednog događaja ili u njegovoj blizini bili u tijeku ikakvi radovi",
+          "page": 12,
+          "evidence": "vjetlosni signal 'A' od strane kolo dvora Vodnjan u km 120+797, - -Kraj pruge DG - Buzet Pula na 'B2 strani kolodvora u km 122+339 gdje ujedno graniči i sa industrijskim kolosijekom 'Uljanik' , - -Granica depoa HŽ putničkog pr ijevoza je kod skretni"
+        },
+        {
+          "surface": "km 122+339,53",
+          "char_start": 14640,
+          "char_end": 14653,
+          "heading": "Način osiguranja kolodvora",
+          "page": 18,
+          "evidence": "nevriranja. Na \"B\" strani kolodvora nema osiguranja niti signala jer je kolodvor Pula krajnji kolodvor. Kraj pruge je u km 122+339,53 gdje počinje industrijski kolosijek 'Uljanik'. Slika 5. -Bliža slika mjesta nesreće (Izvor slike: HŽI ) Slika 6. -S lik"
+        },
+        {
+          "surface": "km 122+339",
+          "char_start": 14640,
+          "char_end": 14650,
+          "heading": "Način osiguranja kolodvora",
+          "page": 18,
+          "evidence": "nevriranja. Na \"B\" strani kolodvora nema osiguranja niti signala jer je kolodvor Pula krajnji kolodvor. Kraj pruge je u km 122+339,53 gdje počinje industrijski kolosijek 'Uljanik'. Slika 5. -Bliža slika mjesta nesreće (Izvor slike: HŽI ) Slika 6. -S"
+        },
+        {
+          "surface": "km 122+339",
+          "char_start": 21403,
+          "char_end": 21414,
+          "heading": "3.2.1 . Uzročno -posljedični slijed događaja koji su doveli do nastanka izvanrednog događaja",
+          "page": 21,
+          "evidence": "1. U km 122+300 dolazi do naleta na nepropisno parkirano kombi cestovno vozilo koje gura pred sobom do km 122+339 gdje je kraj pruge, nastavlja vožnju od km 000+000 po industrijskom kolosijeku 'Uljanik' , prelazi preko zakl"
+        },
+        {
+          "surface": "km 122+339",
+          "char_start": 30018,
+          "char_end": 30028,
+          "heading": "5.1. Sažetak analize uzroka izvanrednog događaja",
+          "page": 32,
+          "evidence": "tnice broj 30 i 31. U km 122+300 dolazi do naleta na nepropisno parkirano kombi cestovno vozilo koje gura pred sobom do km 122+339 gdje je kraj pruge, nastavlja vožnju od km 000+000 po industrijskom kolosijeku 'Uljanik', prelazi preko zaključane iskl"
+        },
+        {
+          "surface": "km 122+339",
+          "char_start": 32032,
+          "char_end": 32042,
+          "heading": "5.1. A summary of the analysis and conclusions with regard to the causes of the occurrence",
+          "page": 33,
+          "evidence": "ches number 30 and 31. At km 122+300, train collided with an illegally parked van which was pushed in front of it until km 122+339 where the track ends, continued driving from km 000+000 on the industrial track \"Uljanik\", crossed the lock"
+        }
+      ]
+    },
+    {
+      "name": "km 000+000",
+      "surfaces": [
+        "km 000+000"
+      ],
+      "category": "kilometre post",
+      "relation": "site",
+      "relation_detail": "start of Uljanik industrial track",
+      "confidence": 1.0,
+      "mentions": [
+        {
+          "surface": "km 000+000",
+          "char_start": 21461,
+          "char_end": 21471,
+          "heading": "3.2.1 . Uzročno -posljedični slijed događaja koji su doveli do nastanka izvanrednog događaja",
+          "page": 21,
+          "evidence": "rkirano kombi cestovno vozilo koje gura pred sobom do km 122+339 gdje je kraj pruge, nastavlja vožnju od km 000+000 po industrijskom kolosijeku 'Uljanik' , prelazi preko zaključane iskliznice broj 1, te neosiguranog ŽCP -a u km 00"
+        },
+        {
+          "surface": "km 000+000",
+          "char_start": 30069,
+          "char_end": 30079,
+          "heading": "5.1. Sažetak analize uzroka izvanrednog događaja",
+          "page": 32,
+          "evidence": "a nepropisno parkirano kombi cestovno vozilo koje gura pred sobom do km 122+339 gdje je kraj pruge, nastavlja vožnju od km 000+000 po industrijskom kolosijeku 'Uljanik', prelazi preko zaključane iskliznice broj 1, te neosiguranog ŽCP -a u km 000+010"
+        },
+        {
+          "surface": "km 000+000",
+          "char_start": 32091,
+          "char_end": 32102,
+          "heading": "5.1. A summary of the analysis and conclusions with regard to the causes of the occurrence",
+          "page": 33,
+          "evidence": "n illegally parked van which was pushed in front of it until km 122+339 where the track ends, continued driving from km 000+000 on the industrial track \"Uljanik\", crossed the locked derailer number 1, and the unsecured LC at km 000+010 and"
+        }
+      ]
+    },
+    {
+      "name": "iskliznica broj 1",
+      "surfaces": [
+        "zaključane iskliznice broj 1",
+        "iskliznica broj 1.",
+        "derailer number 1",
+        "iskliznice broj 1"
+      ],
+      "category": "other element",
+      "relation": "site",
+      "relation_detail": "derailer crossed and damaged",
+      "confidence": 1.0,
+      "mentions": [
+        {
+          "surface": "zaključane iskliznice broj 1",
+          "char_start": 21530,
+          "char_end": 21558,
+          "heading": "3.2.1 . Uzročno -posljedični slijed događaja koji su doveli do nastanka izvanrednog događaja",
+          "page": 21,
+          "evidence": "+339 gdje je kraj pruge, nastavlja vožnju od km 000+000 po industrijskom kolosijeku 'Uljanik' , prelazi preko zaključane iskliznice broj 1, te neosiguranog ŽCP -a u km 000+010 i nakon ŽCP -a prelazi zaključa nu iskliznicu broj 2. U 23:07:02 sati v lak se"
+        },
+        {
+          "surface": "iskliznice broj 1",
+          "char_start": 21541,
+          "char_end": 21558,
+          "heading": "3.2.1 . Uzročno -posljedični slijed događaja koji su doveli do nastanka izvanrednog događaja",
+          "page": 21,
+          "evidence": "je kraj pruge, nastavlja vožnju od km 000+000 po industrijskom kolosijeku 'Uljanik' , prelazi preko zaključane iskliznice broj 1, te neosiguranog ŽCP -a u km 000+010 i nakon ŽCP -a prelazi zaključa nu iskliznicu broj 2. U 23:07:02 sati v lak se"
+        },
+        {
+          "surface": "iskliznica broj 1",
+          "char_start": 23875,
+          "char_end": 23892,
+          "heading": "3.2.3. Očevid",
+          "page": 22,
+          "evidence": "frastruktura u kolodvoru Pula te su uočena sljedeća oštećenja: brava na skretnici broj 30 i brava na skretnici broj 31, iskliznica broj 1. i iskliznica broj 2. Dizel motorni vlak broj 95 78 7122-024-1 od kojeg je bio sastavljen vlak broj 4717 smješten je u"
+        },
+        {
+          "surface": "iskliznica broj 1.",
+          "char_start": 23875,
+          "char_end": 23893,
+          "heading": "3.2.3. Očevid",
+          "page": 22,
+          "evidence": "frastruktura u kolodvoru Pula te su uočena sljedeća oštećenja: brava na skretnici broj 30 i brava na skretnici broj 31, iskliznica broj 1. i iskliznica broj 2. Dizel motorni vlak broj 95 78 7122-024-1 od kojeg je bio sastavljen vlak broj 4717 smješten je u"
+        },
+        {
+          "surface": "zaključane iskliznice broj 1",
+          "char_start": 30133,
+          "char_end": 30161,
+          "heading": "5.1. Sažetak analize uzroka izvanrednog događaja",
+          "page": 32,
+          "evidence": "m do km 122+339 gdje je kraj pruge, nastavlja vožnju od km 000+000 po industrijskom kolosijeku 'Uljanik', prelazi preko zaključane iskliznice broj 1, te neosiguranog ŽCP -a u km 000+010 i nakon ŽCP -a prelazi zaključanu iskliznicu broj 2. U 23:07:02 sati vlak se zau"
+        },
+        {
+          "surface": "iskliznice broj 1",
+          "char_start": 30144,
+          "char_end": 30161,
+          "heading": "5.1. Sažetak analize uzroka izvanrednog događaja",
+          "page": 32,
+          "evidence": "+339 gdje je kraj pruge, nastavlja vožnju od km 000+000 po industrijskom kolosijeku 'Uljanik', prelazi preko zaključane iskliznice broj 1, te neosiguranog ŽCP -a u km 000+010 i nakon ŽCP -a prelazi zaključanu iskliznicu broj 2. U 23:07:02 sati vlak se zau"
+        },
+        {
+          "surface": "derailer number 1",
+          "char_start": 32165,
+          "char_end": 32182,
+          "heading": "5.1. A summary of the analysis and conclusions with regard to the causes of the occurrence",
+          "page": 33,
+          "evidence": "ere the track ends, continued driving from km 000+000 on the industrial track \"Uljanik\", crossed the locked derailer number 1, and the unsecured LC at km 000+010 and after the LC crossed the locked derailer number 2. At 11:07:02 p.m. the train s"
+        }
+      ]
+    },
+    {
+      "name": "km 000+010",
+      "surfaces": [
+        "neosiguranog ŽCP -a u km 000+010",
+        "ŽCP -a u km 000+010",
+        "unsecured LC at km 000+010"
+      ],
+      "category": "level crossing",
+      "relation": "site",
+      "relation_detail": "level crossing crossed during runaway",
+      "confidence": 1.0,
+      "mentions": [
+        {
+          "surface": "neosiguranog ŽCP -a u km 000+010",
+          "char_start": 21563,
+          "char_end": 21596,
+          "heading": "3.2.1 . Uzročno -posljedični slijed događaja koji su doveli do nastanka izvanrednog događaja",
+          "page": 21,
+          "evidence": "avlja vožnju od km 000+000 po industrijskom kolosijeku 'Uljanik' , prelazi preko zaključane iskliznice broj 1, te neosiguranog ŽCP -a u km 000+010 i nakon ŽCP -a prelazi zaključa nu iskliznicu broj 2. U 23:07:02 sati v lak se zaustavlja na industrijskom kolos"
+        },
+        {
+          "surface": "ŽCP -a u km 000+010",
+          "char_start": 21576,
+          "char_end": 21596,
+          "heading": "3.2.1 . Uzročno -posljedični slijed događaja koji su doveli do nastanka izvanrednog događaja",
+          "page": 21,
+          "evidence": "od km 000+000 po industrijskom kolosijeku 'Uljanik' , prelazi preko zaključane iskliznice broj 1, te neosiguranog ŽCP -a u km 000+010 i nakon ŽCP -a prelazi zaključa nu iskliznicu broj 2. U 23:07:02 sati v lak se zaustavlja na industrijskom kolos"
+        },
+        {
+          "surface": "km 000+010",
+          "char_start": 21586,
+          "char_end": 21596,
+          "heading": "3.2.1 . Uzročno -posljedični slijed događaja koji su doveli do nastanka izvanrednog događaja",
+          "page": 21,
+          "evidence": "0+000 po industrijskom kolosijeku 'Uljanik' , prelazi preko zaključane iskliznice broj 1, te neosiguranog ŽCP -a u km 000+010 i nakon ŽCP -a prelazi zaključa nu iskliznicu broj 2. U 23:07:02 sati v lak se zaustavlja na industrijskom kolos"
+        },
+        {
+          "surface": "neosiguranog ŽCP -a u km 000+010",
+          "char_start": 30166,
+          "char_end": 30199,
+          "heading": "5.1. Sažetak analize uzroka izvanrednog događaja",
+          "page": 32,
+          "evidence": "e, nastavlja vožnju od km 000+000 po industrijskom kolosijeku 'Uljanik', prelazi preko zaključane iskliznice broj 1, te neosiguranog ŽCP -a u km 000+010 i nakon ŽCP -a prelazi zaključanu iskliznicu broj 2. U 23:07:02 sati vlak se zaustavlja na industrijskom kolosijeku 'U"
+        },
+        {
+          "surface": "ŽCP -a u km 000+010",
+          "char_start": 30179,
+          "char_end": 30199,
+          "heading": "5.1. Sažetak analize uzroka izvanrednog događaja",
+          "page": 32,
+          "evidence": "vožnju od km 000+000 po industrijskom kolosijeku 'Uljanik', prelazi preko zaključane iskliznice broj 1, te neosiguranog ŽCP -a u km 000+010 i nakon ŽCP -a prelazi zaključanu iskliznicu broj 2. U 23:07:02 sati vlak se zaustavlja na industrijskom kolosijeku 'U"
+        },
+        {
+          "surface": "km 000+010",
+          "char_start": 30189,
+          "char_end": 30199,
+          "heading": "5.1. Sažetak analize uzroka izvanrednog događaja",
+          "page": 32,
+          "evidence": "km 000+000 po industrijskom kolosijeku 'Uljanik', prelazi preko zaključane iskliznice broj 1, te neosiguranog ŽCP -a u km 000+010 i nakon ŽCP -a prelazi zaključanu iskliznicu broj 2. U 23:07:02 sati vlak se zaustavlja na industrijskom kolosijeku 'U"
+        },
+        {
+          "surface": "unsecured LC at km 000+010",
+          "char_start": 32192,
+          "char_end": 32218,
+          "heading": "5.1. A summary of the analysis and conclusions with regard to the causes of the occurrence",
+          "page": 33,
+          "evidence": "ed driving from km 000+000 on the industrial track \"Uljanik\", crossed the locked derailer number 1, and the unsecured LC at km 000+010 and after the LC crossed the locked derailer number 2. At 11:07:02 p.m. the train stoped at the industrial track \"Uljan"
+        },
+        {
+          "surface": "km 000+010",
+          "char_start": 32208,
+          "char_end": 32218,
+          "heading": "5.1. A summary of the analysis and conclusions with regard to the causes of the occurrence",
+          "page": 33,
+          "evidence": "m km 000+000 on the industrial track \"Uljanik\", crossed the locked derailer number 1, and the unsecured LC at km 000+010 and after the LC crossed the locked derailer number 2. At 11:07:02 p.m. the train stoped at the industrial track \"Uljan"
+        }
+      ]
+    },
+    {
+      "name": "km 000+010",
+      "surfaces": [
+        "km 000+010"
+      ],
+      "category": "kilometre post",
+      "relation": "site",
+      "relation_detail": "location of level crossing",
+      "confidence": 1.0,
+      "mentions": [
+        {
+          "surface": "km 000+010",
+          "char_start": 21586,
+          "char_end": 21596,
+          "heading": "3.2.1 . Uzročno -posljedični slijed događaja koji su doveli do nastanka izvanrednog događaja",
+          "page": 21,
+          "evidence": "0+000 po industrijskom kolosijeku 'Uljanik' , prelazi preko zaključane iskliznice broj 1, te neosiguranog ŽCP -a u km 000+010 i nakon ŽCP -a prelazi zaključa nu iskliznicu broj 2. U 23:07:02 sati v lak se zaustavlja na industrijskom kolos"
+        },
+        {
+          "surface": "km 000+010",
+          "char_start": 30189,
+          "char_end": 30199,
+          "heading": "5.1. Sažetak analize uzroka izvanrednog događaja",
+          "page": 32,
+          "evidence": "km 000+000 po industrijskom kolosijeku 'Uljanik', prelazi preko zaključane iskliznice broj 1, te neosiguranog ŽCP -a u km 000+010 i nakon ŽCP -a prelazi zaključanu iskliznicu broj 2. U 23:07:02 sati vlak se zaustavlja na industrijskom kolosijeku 'U"
+        },
+        {
+          "surface": "km 000+010",
+          "char_start": 32208,
+          "char_end": 32218,
+          "heading": "5.1. A summary of the analysis and conclusions with regard to the causes of the occurrence",
+          "page": 33,
+          "evidence": "m km 000+000 on the industrial track \"Uljanik\", crossed the locked derailer number 1, and the unsecured LC at km 000+010 and after the LC crossed the locked derailer number 2. At 11:07:02 p.m. the train stoped at the industrial track \"Uljan"
+        }
+      ]
+    },
+    {
+      "name": "iskliznica broj 2",
+      "surfaces": [
+        "zaključanu iskliznicu broj 2",
+        "iskliznica broj 2.",
+        "derailer number 2",
+        "iskliznicu broj 2"
+      ],
+      "category": "other element",
+      "relation": "site",
+      "relation_detail": "derailer crossed and damaged",
+      "confidence": 1.0,
+      "mentions": [
+        {
+          "surface": "iskliznicu broj 2",
+          "char_start": 21633,
+          "char_end": 21650,
+          "heading": "3.2.1 . Uzročno -posljedični slijed događaja koji su doveli do nastanka izvanrednog događaja",
+          "page": 21,
+          "evidence": ", prelazi preko zaključane iskliznice broj 1, te neosiguranog ŽCP -a u km 000+010 i nakon ŽCP -a prelazi zaključa nu iskliznicu broj 2. U 23:07:02 sati v lak se zaustavlja na industrijskom kolosijeku 'Uljanik' u km 000+186. Razlika između stv"
+        },
+        {
+          "surface": "iskliznica broj 2",
+          "char_start": 23896,
+          "char_end": 23913,
+          "heading": "3.2.3. Očevid",
+          "page": 22,
+          "evidence": "oru Pula te su uočena sljedeća oštećenja: brava na skretnici broj 30 i brava na skretnici broj 31, iskliznica broj 1. i iskliznica broj 2. Dizel motorni vlak broj 95 78 7122-024-1 od kojeg je bio sastavljen vlak broj 4717 smješten je u radionici TSŽV d.o.o"
+        },
+        {
+          "surface": "iskliznica broj 2.",
+          "char_start": 23896,
+          "char_end": 23914,
+          "heading": "3.2.3. Očevid",
+          "page": 22,
+          "evidence": "oru Pula te su uočena sljedeća oštećenja: brava na skretnici broj 30 i brava na skretnici broj 31, iskliznica broj 1. i iskliznica broj 2. Dizel motorni vlak broj 95 78 7122-024-1 od kojeg je bio sastavljen vlak broj 4717 smješten je u radionici TSŽV d.o.o."
+        },
+        {
+          "surface": "zaključanu iskliznicu broj 2",
+          "char_start": 30223,
+          "char_end": 30251,
+          "heading": "5.1. Sažetak analize uzroka izvanrednog događaja",
+          "page": 32,
+          "evidence": "jeku 'Uljanik', prelazi preko zaključane iskliznice broj 1, te neosiguranog ŽCP -a u km 000+010 i nakon ŽCP -a prelazi zaključanu iskliznicu broj 2. U 23:07:02 sati vlak se zaustavlja na industrijskom kolosijeku 'Uljanik' u km 000+186. ## 5.1. A summary of the ana"
+        },
+        {
+          "surface": "iskliznicu broj 2",
+          "char_start": 30234,
+          "char_end": 30251,
+          "heading": "5.1. Sažetak analize uzroka izvanrednog događaja",
+          "page": 32,
+          "evidence": "ik', prelazi preko zaključane iskliznice broj 1, te neosiguranog ŽCP -a u km 000+010 i nakon ŽCP -a prelazi zaključanu iskliznicu broj 2. U 23:07:02 sati vlak se zaustavlja na industrijskom kolosijeku 'Uljanik' u km 000+186. ## 5.1. A summary of the ana"
+        },
+        {
+          "surface": "derailer number 2",
+          "char_start": 32255,
+          "char_end": 32272,
+          "heading": "5.1. A summary of the analysis and conclusions with regard to the causes of the occurrence",
+          "page": 33,
+          "evidence": "janik\", crossed the locked derailer number 1, and the unsecured LC at km 000+010 and after the LC crossed the locked derailer number 2. At 11:07:02 p.m. the train stoped at the industrial track \"Uljanik\" at km 000+186."
+        }
+      ]
+    },
+    {
+      "name": "Uljanik",
+      "surfaces": [
+        "Industrijski kolosijek 'Uljanik'",
+        "industrijskom kolosijeku 'Uljanik'",
+        "industrijski kolosijek 'Uljanik'",
+        "industrial track \"Uljanik\"",
+        "industrijskom kolosijeku"
+      ],
+      "category": "private siding",
+      "relation": "site",
+      "relation_detail": "siding where train and vehicle stopped",
+      "confidence": 1.0,
+      "mentions": [
+        {
+          "surface": "Industrijski kolosijek 'Uljanik'",
+          "char_start": 1482,
+          "char_end": 1514,
+          "heading": "1. SAŽETAK",
+          "page": 7,
+          "evidence": "ekontrolira ne vožnje vlaka u smjeru kolodvora Pula. Dolaskom i prolaskom kroz kolodvor Pula u 23:00 sata u km 000+186 (Industrijski kolosijek 'Uljanik') došlo je do naleta putničkog vlaka broj 4717 koji je prometovao na relaciji Lupoglav - Pula na kombi cestovno vozilo k"
+        },
+        {
+          "surface": "Uljanik",
+          "char_start": 1506,
+          "char_end": 1513,
+          "heading": "1. SAŽETAK",
+          "page": 7,
+          "evidence": "aka u smjeru kolodvora Pula. Dolaskom i prolaskom kroz kolodvor Pula u 23:00 sata u km 000+186 (Industrijski kolosijek 'Uljanik') došlo je do naleta putničkog vlaka broj 4717 koji je prometovao na relaciji Lupoglav - Pula na kombi cestovno vozilo"
+        },
+        {
+          "surface": "industrijskom kolosijeku",
+          "char_start": 1659,
+          "char_end": 1683,
+          "heading": "1. SAŽETAK",
+          "page": 7,
+          "evidence": "ičkog vlaka broj 4717 koji je prometovao na relaciji Lupoglav - Pula na kombi cestovno vozilo koje je bilo parkirano na industrijskom kolosijeku. U nesreć i nije bilo ozlijeđenih osoba , te je nastala veća materijalna šteta na kombi cestovnom vozilu i manja materi"
+        },
+        {
+          "surface": "industrijski kolosijek 'Uljanik'",
+          "char_start": 5121,
+          "char_end": 5155,
+          "heading": "3.1. 2. Datum, točno vrijeme i mjesto izvanrednog događaja",
+          "page": 12,
+          "evidence": "aja Datum nesreće: 14. siječnja 2023. godine Vrijeme nesreće: 23:00 sati Mjesto nesreće: Željeznički kolodvor Pula, industrijski kolosijek 'Uljanik', km 000+186, pruga oznake R101. ## 3.1.3. Opis lokacije izvanrednog događaja, uključujući vremenske i zemljopisne uv"
+        },
+        {
+          "surface": "Uljanik",
+          "char_start": 5147,
+          "char_end": 5154,
+          "heading": "3.1. 2. Datum, točno vrijeme i mjesto izvanrednog događaja",
+          "page": 12,
+          "evidence": "ečnja 2023. godine Vrijeme nesreće: 23:00 sati Mjesto nesreće: Željeznički kolodvor Pula, industrijski kolosijek 'Uljanik', km 000+186, pruga oznake R101. ## 3.1.3. Opis lokacije izvanrednog događaja, uključujući vremenske i zemljopisne u"
+        },
+        {
+          "surface": "industrijskom kolosijeku 'Uljanik'",
+          "char_start": 5489,
+          "char_end": 5523,
+          "heading": "3.1.3. Opis lokacije izvanrednog događaja, uključujući vremenske i zemljopisne uvjete u trenutku njegova nastanka te jesu su na mjestu izvanrednog događaja ili u njegovoj blizini bili u tijeku ikakvi radovi",
+          "page": 12,
+          "evidence": "ini bili u tijeku ikakvi radovi Predmetna nesreća ( Slika 1. i 2.) dogodila se na pruzi oznake R101 u kolodvoru Pula na industrijskom kolosijeku 'Uljanik' u km 000+186. Kolodvor Pula je krajnji kolodvor na jednokolosiječnoj pruzi oznake R101 DG -Buzet - Pula. Kol"
+        },
+        {
+          "surface": "industrijskom kolosijeku",
+          "char_start": 5489,
+          "char_end": 5513,
+          "heading": "3.1.3. Opis lokacije izvanrednog događaja, uključujući vremenske i zemljopisne uvjete u trenutku njegova nastanka te jesu su na mjestu izvanrednog događaja ili u njegovoj blizini bili u tijeku ikakvi radovi",
+          "page": 12,
+          "evidence": "ini bili u tijeku ikakvi radovi Predmetna nesreća ( Slika 1. i 2.) dogodila se na pruzi oznake R101 u kolodvoru Pula na industrijskom kolosijeku 'Uljanik' u km 000+186. Kolodvor Pula je krajnji kolodvor na jednokolosiječnoj pruzi oznake R101 DG -Buzet -"
+        },
+        {
+          "surface": "Uljanik",
+          "char_start": 5515,
+          "char_end": 5522,
+          "heading": "3.1.3. Opis lokacije izvanrednog događaja, uključujući vremenske i zemljopisne uvjete u trenutku njegova nastanka te jesu su na mjestu izvanrednog događaja ili u njegovoj blizini bili u tijeku ikakvi radovi",
+          "page": 12,
+          "evidence": "adovi Predmetna nesreća ( Slika 1. i 2.) dogodila se na pruzi oznake R101 u kolodvoru Pula na industrijskom kolosijeku 'Uljanik' u km 000+186. Kolodvor Pula je krajnji kolodvor na jednokolosiječnoj pruzi oznake R101 DG -Buzet - Pula. Ko"
+        },
+        {
+          "surface": "Uljanik",
+          "char_start": 6398,
+          "char_end": 6405,
+          "heading": "3.1.3. Opis lokacije izvanrednog događaja, uključujući vremenske i zemljopisne uvjete u trenutku njegova nastanka te jesu su na mjestu izvanrednog događaja ili u njegovoj blizini bili u tijeku ikakvi radovi",
+          "page": 12,
+          "evidence": "- -Kraj pruge DG - Buzet Pula na 'B2 strani kolodvora u km 122+339 gdje ujedno graniči i sa industrijskim kolosijekom 'Uljanik' , - -Granica depoa HŽ putničkog pr ijevoza je kod skretnice broj 9 u km 121+555 i kod skretnice broj 19 u km 121+809 n"
+        },
+        {
+          "surface": "industrijski kolosijek 'Uljanik'",
+          "char_start": 7500,
+          "char_end": 7532,
+          "heading": "Vrste kolosijeka i njihovi nazivi:",
+          "page": 13,
+          "evidence": "- -kolosijek broj 9. je izvlačni kolosijek i služi za potrebe manevarskih poslova i od istog se nastavlja industrijski kolosijek 'Uljanik', - -kolosijek broj 10. služi kao sp ojni kolosijek za industrijsk u zonu 'Tivoli' od kojeg se nastavljaju industrijski"
+        },
+        {
+          "surface": "Uljanik",
+          "char_start": 7524,
+          "char_end": 7531,
+          "heading": "Vrste kolosijeka i njihovi nazivi:",
+          "page": 13,
+          "evidence": "je izvlačni kolosijek i služi za potrebe manevarskih poslova i od istog se nastavlja industrijski kolosijek 'Uljanik', - -kolosijek broj 10. služi kao sp ojni kolosijek za industrijsk u zonu 'Tivoli' od kojeg se nastavljaju industrijsk"
+        },
+        {
+          "surface": "industrijskom kolosijeku 'Uljanik'",
+          "char_start": 9983,
+          "char_end": 10017,
+          "heading": "3.1.7. Opis i identifikatori vlakova i njihova sastava, uključujući željeznička vozila i njihove registracijske brojeve",
+          "page": 16,
+          "evidence": "03 sati. U 23:04:13 sati brzina vlaka je 85,07 km/h te od tog trenutka brzina pada do potpunog zaustavljanja vlaka na industrijskom kolosijeku 'Uljanik' km 000+186 u 23:07:02 sati. Dizel motorni vlak broj 95 78 7122 024-1 bio je na srednjem popravku 'SP' (redoviti poprav"
+        },
+        {
+          "surface": "industrijskom kolosijeku",
+          "char_start": 9983,
+          "char_end": 10007,
+          "heading": "3.1.7. Opis i identifikatori vlakova i njihova sastava, uključujući željeznička vozila i njihove registracijske brojeve",
+          "page": 16,
+          "evidence": "03 sati. U 23:04:13 sati brzina vlaka je 85,07 km/h te od tog trenutka brzina pada do potpunog zaustavljanja vlaka na industrijskom kolosijeku 'Uljanik' km 000+186 u 23:07:02 sati. Dizel motorni vlak broj 95 78 7122 024-1 bio je na srednjem popravku 'SP' (redov"
+        },
+        {
+          "surface": "Uljanik",
+          "char_start": 10009,
+          "char_end": 10016,
+          "heading": "3.1.7. Opis i identifikatori vlakova i njihova sastava, uključujući željeznička vozila i njihove registracijske brojeve",
+          "page": 16,
+          "evidence": "brzina vlaka je 85,07 km/h te od tog trenutka brzina pada do potpunog zaustavljanja vlaka na industrijskom kolosijeku 'Uljanik' km 000+186 u 23:07:02 sati. Dizel motorni vlak broj 95 78 7122 024-1 bio je na srednjem popravku 'SP' (redoviti popra"
+        },
+        {
+          "surface": "industrijski kolosijek 'Uljanik'",
+          "char_start": 14667,
+          "char_end": 14699,
+          "heading": "Način osiguranja kolodvora",
+          "page": 18,
+          "evidence": "olodvora nema osiguranja niti signala jer je kolodvor Pula krajnji kolodvor. Kraj pruge je u km 122+339,53 gdje počinje industrijski kolosijek 'Uljanik'. Slika 5. -Bliža slika mjesta nesreće (Izvor slike: HŽI ) Slika 6. -S lika mjesta nesreće (Izvor slike: AIN) ## Izjave"
+        },
+        {
+          "surface": "Uljanik",
+          "char_start": 14691,
+          "char_end": 14698,
+          "heading": "Način osiguranja kolodvora",
+          "page": 18,
+          "evidence": "niti signala jer je kolodvor Pula krajnji kolodvor. Kraj pruge je u km 122+339,53 gdje počinje industrijski kolosijek 'Uljanik'. Slika 5. -Bliža slika mjesta nesreće (Izvor slike: HŽI ) Slika 6. -S lika mjesta nesreće (Izvor slike: AIN) ## Izjav"
+        },
+        {
+          "surface": "Uljanik",
+          "char_start": 15950,
+          "char_end": 15957,
+          "heading": "Izjave sudionika nesreće:",
+          "page": 20,
+          "evidence": "300 naletio je na nepropisno parkirano kombi vozilo te ga nastavio gurati do km 000+186 na Industrijskom kolosijeku 'Uljanik' gdje se zaustavio. Dok se vlak nekontrolirao prema kolodvoru nisam čuo nikakav zv učni signa l znak vučnog osoblja. Na"
+        },
+        {
+          "surface": "industrijskom kolosijeku 'Uljanik'",
+          "char_start": 21476,
+          "char_end": 21512,
+          "heading": "3.2.1 . Uzročno -posljedični slijed događaja koji su doveli do nastanka izvanrednog događaja",
+          "page": 21,
+          "evidence": "cestovno vozilo koje gura pred sobom do km 122+339 gdje je kraj pruge, nastavlja vožnju od km 000+000 po industrijskom kolosijeku 'Uljanik' , prelazi preko zaključane iskliznice broj 1, te neosiguranog ŽCP -a u km 000+010 i nakon ŽCP -a prelazi zaključa nu"
+        },
+        {
+          "surface": "industrijskom kolosijeku",
+          "char_start": 21476,
+          "char_end": 21501,
+          "heading": "3.2.1 . Uzročno -posljedični slijed događaja koji su doveli do nastanka izvanrednog događaja",
+          "page": 21,
+          "evidence": "cestovno vozilo koje gura pred sobom do km 122+339 gdje je kraj pruge, nastavlja vožnju od km 000+000 po industrijskom kolosijeku 'Uljanik' , prelazi preko zaključane iskliznice broj 1, te neosiguranog ŽCP -a u km 000+010 i nakon ŽCP -a prelazi"
+        },
+        {
+          "surface": "Uljanik",
+          "char_start": 21504,
+          "char_end": 21511,
+          "heading": "3.2.1 . Uzročno -posljedični slijed događaja koji su doveli do nastanka izvanrednog događaja",
+          "page": 21,
+          "evidence": "pred sobom do km 122+339 gdje je kraj pruge, nastavlja vožnju od km 000+000 po industrijskom kolosijeku 'Uljanik' , prelazi preko zaključane iskliznice broj 1, te neosiguranog ŽCP -a u km 000+010 i nakon ŽCP -a prelazi zaključa n"
+        },
+        {
+          "surface": "industrijskom kolosijeku 'Uljanik'",
+          "char_start": 21696,
+          "char_end": 21732,
+          "heading": "3.2.1 . Uzročno -posljedični slijed događaja koji su doveli do nastanka izvanrednog događaja",
+          "page": 21,
+          "evidence": "ŽCP -a u km 000+010 i nakon ŽCP -a prelazi zaključa nu iskliznicu broj 2. U 23:07:02 sati v lak se zaustavlja na industrijskom kolosijeku 'Uljanik' u km 000+186. Razlika između stvarnog vremena i vremena koju je bilježio uređaj na vlaku za zapis brzine i kretanj"
+        },
+        {
+          "surface": "industrijskom kolosijeku",
+          "char_start": 21696,
+          "char_end": 21721,
+          "heading": "3.2.1 . Uzročno -posljedični slijed događaja koji su doveli do nastanka izvanrednog događaja",
+          "page": 21,
+          "evidence": "ŽCP -a u km 000+010 i nakon ŽCP -a prelazi zaključa nu iskliznicu broj 2. U 23:07:02 sati v lak se zaustavlja na industrijskom kolosijeku 'Uljanik' u km 000+186. Razlika između stvarnog vremena i vremena koju je bilježio uređaj na vlaku za zapis brzin"
+        },
+        {
+          "surface": "Uljanik",
+          "char_start": 21724,
+          "char_end": 21731,
+          "heading": "3.2.1 . Uzročno -posljedični slijed događaja koji su doveli do nastanka izvanrednog događaja",
+          "page": 21,
+          "evidence": "n ŽCP -a prelazi zaključa nu iskliznicu broj 2. U 23:07:02 sati v lak se zaustavlja na industrijskom kolosijeku 'Uljanik' u km 000+186. Razlika između stvarnog vremena i vremena koju je bilježio uređaj na vlaku za zapis brzine i kretan"
+        },
+        {
+          "surface": "industrijskom kolosijeku",
+          "char_start": 22443,
+          "char_end": 22467,
+          "heading": "3.2.2. Slijed događaja od nastanka izvanrednog događaja do završetka djelovanja službi za spašavanje",
+          "page": 22,
+          "evidence": "i cestovno vozilo u km 122+300, došlo je do guranja kombi cestovnog vozila u dužini od 225 metara. Vlak se zaustavio na industrijskom kolosijeku u km 000+186. U nesreći nitko od putnika ni službenog osoblja na vlaku nije ozli jeđen . Nije bilo potrebe"
+        },
+        {
+          "surface": "industrijskom kolosijeku 'Uljanik'",
+          "char_start": 30083,
+          "char_end": 30117,
+          "heading": "5.1. Sažetak analize uzroka izvanrednog događaja",
+          "page": 32,
+          "evidence": "arkirano kombi cestovno vozilo koje gura pred sobom do km 122+339 gdje je kraj pruge, nastavlja vožnju od km 000+000 po industrijskom kolosijeku 'Uljanik', prelazi preko zaključane iskliznice broj 1, te neosiguranog ŽCP -a u km 000+010 i nakon ŽCP -a prelazi zaključanu isk"
+        },
+        {
+          "surface": "industrijskom kolosijeku",
+          "char_start": 30083,
+          "char_end": 30107,
+          "heading": "5.1. Sažetak analize uzroka izvanrednog događaja",
+          "page": 32,
+          "evidence": "arkirano kombi cestovno vozilo koje gura pred sobom do km 122+339 gdje je kraj pruge, nastavlja vožnju od km 000+000 po industrijskom kolosijeku 'Uljanik', prelazi preko zaključane iskliznice broj 1, te neosiguranog ŽCP -a u km 000+010 i nakon ŽCP -a prelazi zakl"
+        },
+        {
+          "surface": "Uljanik",
+          "char_start": 30109,
+          "char_end": 30116,
+          "heading": "5.1. Sažetak analize uzroka izvanrednog događaja",
+          "page": 32,
+          "evidence": "zilo koje gura pred sobom do km 122+339 gdje je kraj pruge, nastavlja vožnju od km 000+000 po industrijskom kolosijeku 'Uljanik', prelazi preko zaključane iskliznice broj 1, te neosiguranog ŽCP -a u km 000+010 i nakon ŽCP -a prelazi zaključanu is"
+        },
+        {
+          "surface": "industrijskom kolosijeku 'Uljanik'",
+          "char_start": 30292,
+          "char_end": 30326,
+          "heading": "5.1. Sažetak analize uzroka izvanrednog događaja",
+          "page": 32,
+          "evidence": "uranog ŽCP -a u km 000+010 i nakon ŽCP -a prelazi zaključanu iskliznicu broj 2. U 23:07:02 sati vlak se zaustavlja na industrijskom kolosijeku 'Uljanik' u km 000+186. ## 5.1. A summary of the analysis and conclusions with regard to the causes of the occurrence The cause"
+        },
+        {
+          "surface": "industrijskom kolosijeku",
+          "char_start": 30292,
+          "char_end": 30316,
+          "heading": "5.1. Sažetak analize uzroka izvanrednog događaja",
+          "page": 32,
+          "evidence": "uranog ŽCP -a u km 000+010 i nakon ŽCP -a prelazi zaključanu iskliznicu broj 2. U 23:07:02 sati vlak se zaustavlja na industrijskom kolosijeku 'Uljanik' u km 000+186. ## 5.1. A summary of the analysis and conclusions with regard to the causes of the occurrence"
+        },
+        {
+          "surface": "Uljanik",
+          "char_start": 30318,
+          "char_end": 30325,
+          "heading": "5.1. Sažetak analize uzroka izvanrednog događaja",
+          "page": 32,
+          "evidence": "0 i nakon ŽCP -a prelazi zaključanu iskliznicu broj 2. U 23:07:02 sati vlak se zaustavlja na industrijskom kolosijeku 'Uljanik' u km 000+186. ## 5.1. A summary of the analysis and conclusions with regard to the causes of the occurrence The caus"
+        },
+        {
+          "surface": "industrial track \"Uljanik\"",
+          "char_start": 32113,
+          "char_end": 32141,
+          "heading": "5.1. A summary of the analysis and conclusions with regard to the causes of the occurrence",
+          "page": 33,
+          "evidence": "which was pushed in front of it until km 122+339 where the track ends, continued driving from km 000+000 on the industrial track \"Uljanik\", crossed the locked derailer number 1, and the unsecured LC at km 000+010 and after the LC crossed the locked derail"
+        },
+        {
+          "surface": "Uljanik",
+          "char_start": 32133,
+          "char_end": 32140,
+          "heading": "5.1. A summary of the analysis and conclusions with regard to the causes of the occurrence",
+          "page": 33,
+          "evidence": "front of it until km 122+339 where the track ends, continued driving from km 000+000 on the industrial track \"Uljanik\", crossed the locked derailer number 1, and the unsecured LC at km 000+010 and after the LC crossed the locked derai"
+        },
+        {
+          "surface": "industrial track \"Uljanik\"",
+          "char_start": 32315,
+          "char_end": 32341,
+          "heading": "5.1. A summary of the analysis and conclusions with regard to the causes of the occurrence",
+          "page": 33,
+          "evidence": "ecured LC at km 000+010 and after the LC crossed the locked derailer number 2. At 11:07:02 p.m. the train stoped at the industrial track \"Uljanik\" at km 000+186."
+        },
+        {
+          "surface": "Uljanik",
+          "char_start": 32333,
+          "char_end": 32340,
+          "heading": "5.1. A summary of the analysis and conclusions with regard to the causes of the occurrence",
+          "page": 33,
+          "evidence": "0+010 and after the LC crossed the locked derailer number 2. At 11:07:02 p.m. the train stoped at the industrial track \"Uljanik\" at km 000+186."
+        }
+      ]
+    },
+    {
+      "name": "km 000+186",
+      "surfaces": [
+        "km 000+186"
+      ],
+      "category": "kilometre post",
+      "relation": "site",
+      "relation_detail": "final stopping position of train",
+      "confidence": 1.0,
+      "mentions": [
+        {
+          "surface": "km 000+186",
+          "char_start": 1470,
+          "char_end": 1480,
+          "heading": "1. SAŽETAK",
+          "page": 7,
+          "evidence": "kretanja i nekontrolira ne vožnje vlaka u smjeru kolodvora Pula. Dolaskom i prolaskom kroz kolodvor Pula u 23:00 sata u km 000+186 (Industrijski kolosijek 'Uljanik') došlo je do naleta putničkog vlaka broj 4717 koji je prometovao na relaciji Lupoglav"
+        },
+        {
+          "surface": "km 000+186",
+          "char_start": 5158,
+          "char_end": 5168,
+          "heading": "3.1. 2. Datum, točno vrijeme i mjesto izvanrednog događaja",
+          "page": 12,
+          "evidence": "godine Vrijeme nesreće: 23:00 sati Mjesto nesreće: Željeznički kolodvor Pula, industrijski kolosijek 'Uljanik', km 000+186, pruga oznake R101. ## 3.1.3. Opis lokacije izvanrednog događaja, uključujući vremenske i zemljopisne uvjete u trenut"
+        },
+        {
+          "surface": "km 000+186",
+          "char_start": 5526,
+          "char_end": 5536,
+          "heading": "3.1.3. Opis lokacije izvanrednog događaja, uključujući vremenske i zemljopisne uvjete u trenutku njegova nastanka te jesu su na mjestu izvanrednog događaja ili u njegovoj blizini bili u tijeku ikakvi radovi",
+          "page": 12,
+          "evidence": "etna nesreća ( Slika 1. i 2.) dogodila se na pruzi oznake R101 u kolodvoru Pula na industrijskom kolosijeku 'Uljanik' u km 000+186. Kolodvor Pula je krajnji kolodvor na jednokolosiječnoj pruzi oznake R101 DG -Buzet - Pula. Kolodvorska prih"
+        },
+        {
+          "surface": "km 000+186",
+          "char_start": 10018,
+          "char_end": 10028,
+          "heading": "3.1.7. Opis i identifikatori vlakova i njihova sastava, uključujući željeznička vozila i njihove registracijske brojeve",
+          "page": 16,
+          "evidence": "aka je 85,07 km/h te od tog trenutka brzina pada do potpunog zaustavljanja vlaka na industrijskom kolosijeku 'Uljanik' km 000+186 u 23:07:02 sati. Dizel motorni vlak broj 95 78 7122 024-1 bio je na srednjem popravku 'SP' (redoviti popravak visoke r"
+        },
+        {
+          "surface": "km 000+186",
+          "char_start": 15910,
+          "char_end": 15920,
+          "heading": "Izjave sudionika nesreće:",
+          "page": 20,
+          "evidence": "po prvom 'a' kolosijeku. U km 122+300 naletio je na nepropisno parkirano kombi vozilo te ga nastavio gurati do km 000+186 na Industrijskom kolosijeku 'Uljanik' gdje se zaustavio. Dok se vlak nekontrolirao prema kolodvoru nisam čuo nikakav zv"
+        },
+        {
+          "surface": "km 000+186",
+          "char_start": 21737,
+          "char_end": 21748,
+          "heading": "3.2.1 . Uzročno -posljedični slijed događaja koji su doveli do nastanka izvanrednog događaja",
+          "page": 21,
+          "evidence": "azi zaključa nu iskliznicu broj 2. U 23:07:02 sati v lak se zaustavlja na industrijskom kolosijeku 'Uljanik' u km 000+186. Razlika između stvarnog vremena i vremena koju je bilježio uređaj na vlaku za zapis brzine i kretanja vlaka je + 7 m"
+        },
+        {
+          "surface": "km 000+186",
+          "char_start": 22470,
+          "char_end": 22480,
+          "heading": "3.2.2. Slijed događaja od nastanka izvanrednog događaja do završetka djelovanja službi za spašavanje",
+          "page": 22,
+          "evidence": "300, došlo je do guranja kombi cestovnog vozila u dužini od 225 metara. Vlak se zaustavio na industrijskom kolosijeku u km 000+186. U nesreći nitko od putnika ni službenog osoblja na vlaku nije ozli jeđen . Nije bilo potrebe za interven"
+        },
+        {
+          "surface": "km 000+186",
+          "char_start": 30330,
+          "char_end": 30340,
+          "heading": "5.1. Sažetak analize uzroka izvanrednog događaja",
+          "page": 32,
+          "evidence": "P -a prelazi zaključanu iskliznicu broj 2. U 23:07:02 sati vlak se zaustavlja na industrijskom kolosijeku 'Uljanik' u km 000+186. ## 5.1. A summary of the analysis and conclusions with regard to the causes of the occurrence The cause-and-effect se"
+        },
+        {
+          "surface": "km 000+186",
+          "char_start": 32345,
+          "char_end": 32355,
+          "heading": "5.1. A summary of the analysis and conclusions with regard to the causes of the occurrence",
+          "page": 33,
+          "evidence": "ter the LC crossed the locked derailer number 2. At 11:07:02 p.m. the train stoped at the industrial track \"Uljanik\" at km 000+186."
+        }
+      ]
+    }
+  ]
+}

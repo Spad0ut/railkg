@@ -1,0 +1,452 @@
+{
+  "doc_id": "HR-5706",
+  "model_version": "gemini-3.7-flash",
+  "entities": [
+    {
+      "name": "Slavonski Brod",
+      "surfaces": [
+        "Slavonski Brod"
+      ],
+      "category": "station",
+      "relation": "site",
+      "relation_detail": "station where the accident occurred",
+      "confidence": 1.0,
+      "mentions": [
+        {
+          "surface": "Slavonski Brod",
+          "char_start": 3719,
+          "char_end": 3733,
+          "heading": "2.1. Opis događaja",
+          "page": 6,
+          "evidence": "snu preporuku: ## 2.1. Opis događaja Dana 27. lipnja 2018. godine u 08:06 sati u km 222+050 na pruzi M104 u kolodvoru Slavonski Brod tijekom manevarske vožnje grupe od devet teretnih vagona, dolazi do odvajanja i kretanja po inerciji posljednja dva vag"
+        },
+        {
+          "surface": "Slavonski Brod",
+          "char_start": 5507,
+          "char_end": 5522,
+          "heading": "2.2.2. Opis infrastrukture i signalno-sigurnosnog sustava",
+          "page": 7,
+          "evidence": "15 i 70/17), članka 110, stavka 2. ## 2.2.2. Opis infrastrukture i signalno-sigurnosnog sustava Željeznički kolodvor Slavonski Brod (Slika 1.) nalazi se na međunarodnoj pruzi oznake M104 (Novska Tovarnik -DG) u km 220+691. Kolosiječni kapac"
+        },
+        {
+          "surface": "Slavonski Brod",
+          "char_start": 8223,
+          "char_end": 8237,
+          "heading": "3.2. Očevid",
+          "page": 10,
+          "evidence": "istražitelj AIN-a naredni dan uputio se na mjesto nesreće. Dolaskom na mjesto nesreće na 35. kolosijeku u kolodvoru Slavonski Brod zatečen je teretni vagon serije Tadds-z brojčane oznake 31 78 0818 422-8, koji je probio prsobran navedenog kolosijeka"
+        },
+        {
+          "surface": "Slavonski Brod",
+          "char_start": 9353,
+          "char_end": 9367,
+          "heading": "3.2. Očevid",
+          "page": 11,
+          "evidence": "i vidljiva su bila oštećenja na odbojnoj i vlačnoj opremi istog vagona (slika 7.). Prsobran 35. kolosijeka u kolodvoru Slavonski Brod nalazi se u položaju 222+050 km pruge oznake M104. Slika 4. - Opći snimak iskliznuća, 35. kolosijek Slavonski Brod (izv"
+        },
+        {
+          "surface": "Slavonski Brod",
+          "char_start": 9468,
+          "char_end": 9482,
+          "heading": "3.2. Očevid",
+          "page": 11,
+          "evidence": "voru Slavonski Brod nalazi se u položaju 222+050 km pruge oznake M104. Slika 4. - Opći snimak iskliznuća, 35. kolosijek Slavonski Brod (izvor slike: AIN ) Slika 5. - Lijeva strana iskliznulog vagon (izvor slike: AIN ) Slika 6. - Prsobran 35. kolosijeka ("
+        },
+        {
+          "surface": "Slavonski Brod",
+          "char_start": 13529,
+          "char_end": 13544,
+          "heading": "3.7.1. Željeznička infrastruktura",
+          "page": 17,
+          "evidence": "vačilo bude lagano zategnuto odnosno da se odbojnici samo dodiruju. ## 3.7.1. Željeznička infrastruktura U kolodvoru Slavonski Brod 35. kolosijek se proteže od skretnice broj 48. preko skretnice broj 58. do prsobrana. Ukupna dužina 35."
+        }
+      ]
+    },
+    {
+      "name": "M104",
+      "surfaces": [
+        "M104",
+        "Novska Tovarnik -DG"
+      ],
+      "category": "line",
+      "relation": "site",
+      "relation_detail": "line of the occurrence",
+      "confidence": 1.0,
+      "mentions": [
+        {
+          "surface": "M104",
+          "char_start": 3702,
+          "char_end": 3706,
+          "heading": "2.1. Opis događaja",
+          "page": 6,
+          "evidence": "sljedeću sigurnosnu preporuku: ## 2.1. Opis događaja Dana 27. lipnja 2018. godine u 08:06 sati u km 222+050 na pruzi M104 u kolodvoru Slavonski Brod tijekom manevarske vožnje grupe od devet teretnih vagona, dolazi do odvajanja i kretanja po"
+        },
+        {
+          "surface": "M104",
+          "char_start": 5582,
+          "char_end": 5586,
+          "heading": "2.2.2. Opis infrastrukture i signalno-sigurnosnog sustava",
+          "page": 7,
+          "evidence": "o-sigurnosnog sustava Željeznički kolodvor Slavonski Brod (Slika 1.) nalazi se na međunarodnoj pruzi oznake M104 (Novska Tovarnik -DG) u km 220+691. Kolosiječni kapaciteti kolodvora podijeljeni su na slijedeće grupe kolosijeka: -"
+        },
+        {
+          "surface": "Novska Tovarnik -DG",
+          "char_start": 5589,
+          "char_end": 5609,
+          "heading": "2.2.2. Opis infrastrukture i signalno-sigurnosnog sustava",
+          "page": 7,
+          "evidence": "nosnog sustava Željeznički kolodvor Slavonski Brod (Slika 1.) nalazi se na međunarodnoj pruzi oznake M104 (Novska Tovarnik -DG) u km 220+691. Kolosiječni kapaciteti kolodvora podijeljeni su na slijedeće grupe kolosijeka: - a) Kolosijeci za promet"
+        },
+        {
+          "surface": "M104",
+          "char_start": 9413,
+          "char_end": 9417,
+          "heading": "3.2. Očevid",
+          "page": 11,
+          "evidence": "stog vagona (slika 7.). Prsobran 35. kolosijeka u kolodvoru Slavonski Brod nalazi se u položaju 222+050 km pruge oznake M104. Slika 4. - Opći snimak iskliznuća, 35. kolosijek Slavonski Brod (izvor slike: AIN ) Slika 5. - Lijeva strana iskliznul"
+        }
+      ]
+    },
+    {
+      "name": "km 222+050",
+      "surfaces": [
+        "km 222+050",
+        "222+050 km"
+      ],
+      "category": "kilometre post",
+      "relation": "site",
+      "relation_detail": "kilometre position of buffer stop collision",
+      "confidence": 1.0,
+      "mentions": [
+        {
+          "surface": "km 222+050",
+          "char_start": 3682,
+          "char_end": 3692,
+          "heading": "2.1. Opis događaja",
+          "page": 6,
+          "evidence": "željezničkog prometa sljedeću sigurnosnu preporuku: ## 2.1. Opis događaja Dana 27. lipnja 2018. godine u 08:06 sati u km 222+050 na pruzi M104 u kolodvoru Slavonski Brod tijekom manevarske vožnje grupe od devet teretnih vagona, dolazi do odvajanja"
+        },
+        {
+          "surface": "222+050 km",
+          "char_start": 9389,
+          "char_end": 9399,
+          "heading": "3.2. Očevid",
+          "page": 11,
+          "evidence": "ojnoj i vlačnoj opremi istog vagona (slika 7.). Prsobran 35. kolosijeka u kolodvoru Slavonski Brod nalazi se u položaju 222+050 km pruge oznake M104. Slika 4. - Opći snimak iskliznuća, 35. kolosijek Slavonski Brod (izvor slike: AIN ) Slika 5. - Lijev"
+        }
+      ]
+    },
+    {
+      "name": "35. kolosijek",
+      "surfaces": [
+        "35. kolosijek",
+        "35. kolosijeku",
+        "zapadni izvlačnjak",
+        "zapadnog izvlačnjaka"
+      ],
+      "category": "track",
+      "relation": "site",
+      "relation_detail": "track of runaway movement and derailment",
+      "confidence": 1.0,
+      "mentions": [
+        {
+          "surface": "35. kolosijeku",
+          "char_start": 3910,
+          "char_end": 3925,
+          "heading": "2.1. Opis događaja",
+          "page": 6,
+          "evidence": ", dolazi do odvajanja i kretanja po inerciji posljednja dva vagona u sastavu, te do naleta istih na prsobran na 35. kolosijeku. Manevarska lokomotiva oznake 98 78 2132 317-05 u vlasništvu je društva HŽ Cargo d.o.o., grupu od devet teretnih v"
+        },
+        {
+          "surface": "35. kolosijek",
+          "char_start": 6136,
+          "char_end": 6149,
+          "heading": "2.2.2. Opis infrastrukture i signalno-sigurnosnog sustava",
+          "page": 7,
+          "evidence": "a potrebe KM-a. Unutar grupe izvlačni kolosijeci nalaze se tri kolosijeka: - a) 20. kolosijek (istočni izvlačnjak) - b) 35. kolosijek (zapadni izvlačnjak) - c) 21. produžni kolosijek od skretnice 8 do skretnice 4a/b Na području kolodvora obavljaju s"
+        },
+        {
+          "surface": "zapadni izvlačnjak",
+          "char_start": 6151,
+          "char_end": 6169,
+          "heading": "2.2.2. Opis infrastrukture i signalno-sigurnosnog sustava",
+          "page": 7,
+          "evidence": "Unutar grupe izvlačni kolosijeci nalaze se tri kolosijeka: - a) 20. kolosijek (istočni izvlačnjak) - b) 35. kolosijek (zapadni izvlačnjak) - c) 21. produžni kolosijek od skretnice 8 do skretnice 4a/b Na području kolodvora obavljaju se poslovi ranžiranja"
+        },
+        {
+          "surface": "35. kolosijeku",
+          "char_start": 8196,
+          "char_end": 8210,
+          "heading": "3.2. Očevid",
+          "page": 10,
+          "evidence": "pravitelja infrastrukture istražitelj AIN-a naredni dan uputio se na mjesto nesreće. Dolaskom na mjesto nesreće na 35. kolosijeku u kolodvoru Slavonski Brod zatečen je teretni vagon serije Tadds-z brojčane oznake 31 78 0818 422-8, koji je probio prs"
+        },
+        {
+          "surface": "35. kolosijek",
+          "char_start": 9454,
+          "char_end": 9467,
+          "heading": "3.2. Očevid",
+          "page": 11,
+          "evidence": "sijeka u kolodvoru Slavonski Brod nalazi se u položaju 222+050 km pruge oznake M104. Slika 4. - Opći snimak iskliznuća, 35. kolosijek Slavonski Brod (izvor slike: AIN ) Slika 5. - Lijeva strana iskliznulog vagon (izvor slike: AIN ) Slika 6. - Prsobran 3"
+        },
+        {
+          "surface": "35. kolosijek",
+          "char_start": 9825,
+          "char_end": 9838,
+          "heading": "3.3. Sažetak izjava svjedoka i sudionika",
+          "page": 13,
+          "evidence": "edoka i sudionika Rukovatelj manevre je izjavio: - pregledao sam sastav i naredio sam pokretanje sastava od 9 vagona na 35. kolosijek. Kod pokretanja sastava osobno sam se nalazio na kraju sastava, međutim zadnja dva Tadds-z vagona nisu"
+        },
+        {
+          "surface": "zapadni izvlačnjak",
+          "char_start": 10894,
+          "char_end": 10912,
+          "heading": "3.3. Sažetak izjava svjedoka i sudionika",
+          "page": 14,
+          "evidence": "eka na 9. kolosijek. Rukovatelj manevre se je uputio na zadnji vagon te je naredio pokretanje sastava. Po dolasku na zapadni izvlačnjak ( 35. kolosijek) naredio je lagano i stoj te sam se zaustavio. ## Članak 19. - (1) Dopuštena manevarska brzina je do"
+        },
+        {
+          "surface": "35. kolosijek",
+          "char_start": 10915,
+          "char_end": 10928,
+          "heading": "3.3. Sažetak izjava svjedoka i sudionika",
+          "page": 14,
+          "evidence": "k. Rukovatelj manevre se je uputio na zadnji vagon te je naredio pokretanje sastava. Po dolasku na zapadni izvlačnjak ( 35. kolosijek) naredio je lagano i stoj te sam se zaustavio. ## Članak 19. - (1) Dopuštena manevarska brzina je do 30 km/h. Ako je"
+        },
+        {
+          "surface": "35. kolosijek",
+          "char_start": 13546,
+          "char_end": 13560,
+          "heading": "3.7.1. Željeznička infrastruktura",
+          "page": 17,
+          "evidence": "o zategnuto odnosno da se odbojnici samo dodiruju. ## 3.7.1. Željeznička infrastruktura U kolodvoru Slavonski Brod 35. kolosijek se proteže od skretnice broj 48. preko skretnice broj 58. do prsobrana. Ukupna dužina 35. kolosijeka je"
+        },
+        {
+          "surface": "zapadni izvlačnjak",
+          "char_start": 15597,
+          "char_end": 15616,
+          "heading": "4.1. Završni prikaz slijeda događaja",
+          "page": 19,
+          "evidence": "e pregledao je manevarski sastav i donio je odluku da se proces manevriranja obavi preko 35. kolosijeka (zapadni izvlačnjak), a ne kako je prvenstveno dogovoreno preko 20. kolosijeka (istočnog izvlačnjaka). Manevarska vožnja započ"
+        },
+        {
+          "surface": "35. kolosijek",
+          "char_start": 16875,
+          "char_end": 16888,
+          "heading": "4.2.2. Analiza željezničke infrastrukture",
+          "page": 20,
+          "evidence": "remitetima. ## 4.2.2. Analiza željezničke infrastrukture Kolosijek na kojem je došlo do naleta dva manevrirana vagona, 35. kolosijek prije samoga naleta bio je u stanju sukladno Pravilniku 314 za navedenu kategoriju kolosijeka (poglavlje 3.7.1.). ## 4"
+        }
+      ]
+    },
+    {
+      "name": "prsobran 35. kolosijeka",
+      "surfaces": [
+        "prsobran na 35. kolosijeku",
+        "prsobran 35. kolosijeka",
+        "prsobran"
+      ],
+      "category": "other element",
+      "relation": "site",
+      "relation_detail": "struck buffer stop",
+      "confidence": 1.0,
+      "mentions": [
+        {
+          "surface": "prsobran na 35. kolosijeku",
+          "char_start": 3896,
+          "char_end": 3925,
+          "heading": "2.1. Opis događaja",
+          "page": 6,
+          "evidence": "eretnih vagona, dolazi do odvajanja i kretanja po inerciji posljednja dva vagona u sastavu, te do naleta istih na prsobran na 35. kolosijeku. Manevarska lokomotiva oznake 98 78 2132 317-05 u vlasništvu je društva HŽ Cargo d.o.o., grupu od devet teretnih v"
+        },
+        {
+          "surface": "prsobran",
+          "char_start": 3896,
+          "char_end": 3904,
+          "heading": "2.1. Opis događaja",
+          "page": 6,
+          "evidence": "eretnih vagona, dolazi do odvajanja i kretanja po inerciji posljednja dva vagona u sastavu, te do naleta istih na prsobran na 35. kolosijeku. Manevarska lokomotiva oznake 98 78 2132 317-05 u vlasništvu je društva HŽ Cargo d.o.o., grup"
+        },
+        {
+          "surface": "prsobran",
+          "char_start": 4242,
+          "char_end": 4250,
+          "heading": "2.1. Opis događaja",
+          "page": 6,
+          "evidence": "goni koji nisu bili ispravno zakvačeni). Zadnji teretni vagon serije Tadds-z 31 78 0818 422-8 prilikom naleta na prsobran iskliznuo je sa oba dva okretna postolja i na istom je nastala značajna materijalna šteta. U trenutku kada je ruk"
+        },
+        {
+          "surface": "prsobran",
+          "char_start": 8327,
+          "char_end": 8335,
+          "heading": "3.2. Očevid",
+          "page": 10,
+          "evidence": "eku u kolodvoru Slavonski Brod zatečen je teretni vagon serije Tadds-z brojčane oznake 31 78 0818 422-8, koji je probio prsobran navedenog kolosijeka i zaustavio se 11,2 metara dalje od kraja 35. kolosijeka na zelenoj površini. Kod prethodno navede"
+        },
+        {
+          "surface": "prsobran 35. kolosijeka",
+          "char_start": 8755,
+          "char_end": 8779,
+          "heading": "3.2. Očevid",
+          "page": 11,
+          "evidence": "sprječavala da se vagon ne okrene na lijevi bok (slika 5.). Druga osovina se nalazila ispod samog okretnog postolja, a prsobran 35. kolosijeka nalazio se na sredini vagona sa njegove desne strane (slika 6.). Također vagon se bočno zaustavio nedal"
+        },
+        {
+          "surface": "prsobran",
+          "char_start": 8755,
+          "char_end": 8763,
+          "heading": "3.2. Očevid",
+          "page": 11,
+          "evidence": "sprječavala da se vagon ne okrene na lijevi bok (slika 5.). Druga osovina se nalazila ispod samog okretnog postolja, a prsobran 35. kolosijeka nalazio se na sredini vagona sa njegove desne strane (slika 6.). Također vagon se bočno"
+        },
+        {
+          "surface": "prsobran",
+          "char_start": 10159,
+          "char_end": 10167,
+          "heading": "3.3. Sažetak izjava svjedoka i sudionika",
+          "page": 13,
+          "evidence": "na platformi nisam imao ručnu kočnicu, te sam probao prijeći na drugu platformu ali nisam uspio. Vagoni su udarili u prsobran, te je ispao jedan vagon. Manevrist je izjavio: - išli smo na 10. kolosijek da bi prebacili vagone sa 10."
+        },
+        {
+          "surface": "prsobran 35. kolosijeka",
+          "char_start": 14977,
+          "char_end": 15000,
+          "heading": "3.7.4. Kvačenje manevarskog sastava",
+          "page": 18,
+          "evidence": "astavila i dalje ne kontrolirano kretati u smjeru vožnje. Nakon što je prvi teretni vagon (31 78 0818 422-8) naletio na prsobran 35. kolosijeka isti je u potpunosti uništio, te je iskliznuo sa oba dva okretna postolja. Drugi teretni vagon zaustavio se na prvom va"
+        },
+        {
+          "surface": "prsobran",
+          "char_start": 14977,
+          "char_end": 14985,
+          "heading": "3.7.4. Kvačenje manevarskog sastava",
+          "page": 18,
+          "evidence": "astavila i dalje ne kontrolirano kretati u smjeru vožnje. Nakon što je prvi teretni vagon (31 78 0818 422-8) naletio na prsobran 35. kolosijeka isti je u potpunosti uništio, te je iskliznuo sa oba dva okretna postolja. Drugi teretni vagon zaustavio"
+        },
+        {
+          "surface": "prsobran 35. kolosijeka",
+          "char_start": 16371,
+          "char_end": 16394,
+          "heading": "4.1. Završni prikaz slijeda događaja",
+          "page": 19,
+          "evidence": "Radnja kočenja sa pritvrdnom kočnicom mu ne uspijeva, te dolazi do naleta teretnog vagona serije Tadds-z prsobran 35. kolosijeka. Uslijed naleta teretnog vagona dolazi do pomicanja prsobrana na travnatu površinu u nastavku 35. kolosijeka, te do isk"
+        },
+        {
+          "surface": "prsobran",
+          "char_start": 16371,
+          "char_end": 16379,
+          "heading": "4.1. Završni prikaz slijeda događaja",
+          "page": 19,
+          "evidence": "Radnja kočenja sa pritvrdnom kočnicom mu ne uspijeva, te dolazi do naleta teretnog vagona serije Tadds-z prsobran 35. kolosijeka. Uslijed naleta teretnog vagona dolazi do pomicanja prsobrana na travnatu površinu u nastavku 35. kolosi"
+        }
+      ]
+    },
+    {
+      "name": "10. kolosijek",
+      "surfaces": [
+        "10. kolosijek",
+        "10. kolosijeka"
+      ],
+      "category": "track",
+      "relation": "route_point",
+      "relation_detail": "departure track of shunting movement",
+      "confidence": 0.95,
+      "mentions": [
+        {
+          "surface": "10. kolosijek",
+          "char_start": 10237,
+          "char_end": 10251,
+          "heading": "3.3. Sažetak izjava svjedoka i sudionika",
+          "page": 13,
+          "evidence": "ormu ali nisam uspio. Vagoni su udarili u prsobran, te je ispao jedan vagon. Manevrist je izjavio: - išli smo na 10. kolosijek da bi prebacili vagone sa 10. kolosijeka na 9. kolosijek. Rukovatelj manevre išao je pokraj vagona, tj. pokra"
+        },
+        {
+          "surface": "10. kolosijeka",
+          "char_start": 10284,
+          "char_end": 10299,
+          "heading": "3.3. Sažetak izjava svjedoka i sudionika",
+          "page": 13,
+          "evidence": "ran, te je ispao jedan vagon. Manevrist je izjavio: - išli smo na 10. kolosijek da bi prebacili vagone sa 10. kolosijeka na 9. kolosijek. Rukovatelj manevre išao je pokraj vagona, tj. pokraj cijelog sastava, te se je uputio na zadnji vag"
+        },
+        {
+          "surface": "10. kolosijek",
+          "char_start": 10715,
+          "char_end": 10729,
+          "heading": "3.3. Sažetak izjava svjedoka i sudionika",
+          "page": 14,
+          "evidence": "ovatelj manevre je promijenio odluku da idemo na zapad te je popratio vlak. Strojovođa je izjavio: - išli smo na 10. kolosijek da bi prebacili vagone sa 10. kolosijeka na 9. kolosijek. Rukovatelj manevre se je uputio na zadnji vagon te"
+        },
+        {
+          "surface": "10. kolosijeka",
+          "char_start": 10762,
+          "char_end": 10777,
+          "heading": "3.3. Sažetak izjava svjedoka i sudionika",
+          "page": 14,
+          "evidence": "a zapad te je popratio vlak. Strojovođa je izjavio: - išli smo na 10. kolosijek da bi prebacili vagone sa 10. kolosijeka na 9. kolosijek. Rukovatelj manevre se je uputio na zadnji vagon te je naredio pokretanje sastava. Po dolasku na zap"
+        },
+        {
+          "surface": "10. kolosijeka",
+          "char_start": 15365,
+          "char_end": 15379,
+          "heading": "4.1. Završni prikaz slijeda događaja",
+          "page": 19,
+          "evidence": "aja Dana 27.lipnja 2018. godine radnici željezničkog prijevoznika društva HŽ Cargo dobili su nalog da sa 10. kolosijeka prebace manevarski sastav od devet teretnih vagona na 9. kolosijek. Rukovatelj manevre pregledao je manev"
+        }
+      ]
+    },
+    {
+      "name": "9. kolosijek",
+      "surfaces": [
+        "9. kolosijek",
+        "9. kolosijeku",
+        "9. kolosijeka"
+      ],
+      "category": "track",
+      "relation": "route_point",
+      "relation_detail": "destination track of shunting movement",
+      "confidence": 0.95,
+      "mentions": [
+        {
+          "surface": "9. kolosijek",
+          "char_start": 10305,
+          "char_end": 10318,
+          "heading": "3.3. Sažetak izjava svjedoka i sudionika",
+          "page": 13,
+          "evidence": "n vagon. Manevrist je izjavio: - išli smo na 10. kolosijek da bi prebacili vagone sa 10. kolosijeka na 9. kolosijek. Rukovatelj manevre išao je pokraj vagona, tj. pokraj cijelog sastava, te se je uputio na zadnji vagon. Došlo je do pro"
+        },
+        {
+          "surface": "9. kolosijeku",
+          "char_start": 10530,
+          "char_end": 10543,
+          "heading": "3.3. Sažetak izjava svjedoka i sudionika",
+          "page": 13,
+          "evidence": "adnji vagon. Došlo je do promjene kretanja pravca jer smo vagone trebali izvući na istočni izvlačnjak i ja sam ostao na 9. kolosijeku da odrežem vagone koji ostaju na 9. kolosijeku. Rukovatelj manevre je promijenio odluku da idemo na zapad te je poprati"
+        },
+        {
+          "surface": "9. kolosijeku",
+          "char_start": 10577,
+          "char_end": 10590,
+          "heading": "3.3. Sažetak izjava svjedoka i sudionika",
+          "page": 13,
+          "evidence": "ca jer smo vagone trebali izvući na istočni izvlačnjak i ja sam ostao na 9. kolosijeku da odrežem vagone koji ostaju na 9. kolosijeku. Rukovatelj manevre je promijenio odluku da idemo na zapad te je popratio vlak. Strojovođa je izjavio: - išli smo"
+        },
+        {
+          "surface": "9. kolosijek",
+          "char_start": 10783,
+          "char_end": 10796,
+          "heading": "3.3. Sažetak izjava svjedoka i sudionika",
+          "page": 14,
+          "evidence": "o vlak. Strojovođa je izjavio: - išli smo na 10. kolosijek da bi prebacili vagone sa 10. kolosijeka na 9. kolosijek. Rukovatelj manevre se je uputio na zadnji vagon te je naredio pokretanje sastava. Po dolasku na zapadni izvlačnjak ( 3"
+        },
+        {
+          "surface": "9. kolosijek",
+          "char_start": 15443,
+          "char_end": 15456,
+          "heading": "4.1. Završni prikaz slijeda događaja",
+          "page": 19,
+          "evidence": "va HŽ Cargo dobili su nalog da sa 10. kolosijeka prebace manevarski sastav od devet teretnih vagona na 9. kolosijek. Rukovatelj manevre pregledao je manevarski sastav i donio je odluku da se proces manevriranja obavi pre"
+        }
+      ]
+    }
+  ]
+}

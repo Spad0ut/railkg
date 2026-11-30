@@ -1,0 +1,974 @@
+{
+  "doc_id": "PL-10628",
+  "model_version": "gemini-3.7-flash",
+  "entities": [
+    {
+      "name": "Warszawa Zachodnia",
+      "surfaces": [
+        "Warszawa Zachodnia"
+      ],
+      "category": "passenger terminal",
+      "relation": "route_point",
+      "relation_detail": "train origin",
+      "confidence": 1.0,
+      "mentions": [
+        {
+          "surface": "Warszawa Zachodnia",
+          "char_start": 553,
+          "char_end": 571,
+          "heading": "SPIS TREŚCI",
+          "page": 4,
+          "evidence": ", polegające na najechaniu przez pociąg pasażerski MPS 15102 przewoźnika kolejowego PKP Intercity S.A. relacji Warszawa Zachodnia - Gdynia Główna prowadzony lokomotywą SU160-009 na pojazd drogowy (samochód osobowy Volvo), który wjechał na przejazd"
+        },
+        {
+          "surface": "Warszawa Zachodnia",
+          "char_start": 1178,
+          "char_end": 1196,
+          "heading": "1.1. Opis typu zdarzenia",
+          "page": 11,
+          "evidence": "nia: ## 1.1. Opis typu zdarzenia Podczas jazdy pociągu pasażerskiego przewoźnika kolejowego PKP Intercity S.A. relacji Warszawa Zachodnia - Gdynia Główna, na przejeździe kolejowym kat. D (niewyposażonym w systemy i urządzenia zabezpieczenia ruchu)"
+        },
+        {
+          "surface": "Warszawa Zachodnia",
+          "char_start": 13027,
+          "char_end": 13045,
+          "heading": "2. Oparty na faktach opis wydarzeń",
+          "page": 19,
+          "evidence": "inie 13:18 ze stacji Białystok, zgodnie z rozkładem jazdy, został wyprawiony pociąg MPS 15102 PKP INTERCIY S.A. relacji Warszawa Zachodnia - Gdynia Główna. Do stacji Pisz pociąg ten przybył z opóźnieniem 5 min. Na stacji Pisz postój pociągu zosta"
+        },
+        {
+          "surface": "Warszawa Zachodnia",
+          "char_start": 17293,
+          "char_end": 17311,
+          "heading": "2. Tabor kolejowy i instalacje techniczne",
+          "page": 22,
+          "evidence": "15070756_HW_Rev_A, zainstalowanego na pojeździe SU160-009 z dnia 03.11.2024 r. podczas jazdy pociągu MPS 15102 relacji Warszawa Zachodnia - Gdynia Główna. -  Godz. 16:22:28 - uruchomienie pociągu na stacji Pisz i wzrost prędkości do ok. 120 km/h (przy dopu"
+        }
+      ]
+    },
+    {
+      "name": "Gdynia Główna",
+      "surfaces": [
+        "Gdynia Główna"
+      ],
+      "category": "passenger terminal",
+      "relation": "route_point",
+      "relation_detail": "train destination",
+      "confidence": 1.0,
+      "mentions": [
+        {
+          "surface": "Gdynia Główna",
+          "char_start": 574,
+          "char_end": 587,
+          "heading": "SPIS TREŚCI",
+          "page": 4,
+          "evidence": "jechaniu przez pociąg pasażerski MPS 15102 przewoźnika kolejowego PKP Intercity S.A. relacji Warszawa Zachodnia - Gdynia Główna prowadzony lokomotywą SU160-009 na pojazd drogowy (samochód osobowy Volvo), który wjechał na przejazd kolejowy bezpośr"
+        },
+        {
+          "surface": "Gdynia Główna",
+          "char_start": 1201,
+          "char_end": 1215,
+          "heading": "1.1. Opis typu zdarzenia",
+          "page": 11,
+          "evidence": "zdarzenia Podczas jazdy pociągu pasażerskiego przewoźnika kolejowego PKP Intercity S.A. relacji Warszawa Zachodnia - Gdynia Główna, na przejeździe kolejowym kat. D (niewyposażonym w systemy i urządzenia zabezpieczenia ruchu), kierujący pojazde"
+        },
+        {
+          "surface": "Gdynia Główna",
+          "char_start": 13048,
+          "char_end": 13061,
+          "heading": "2. Oparty na faktach opis wydarzeń",
+          "page": 19,
+          "evidence": "Białystok, zgodnie z rozkładem jazdy, został wyprawiony pociąg MPS 15102 PKP INTERCIY S.A. relacji Warszawa Zachodnia - Gdynia Główna. Do stacji Pisz pociąg ten przybył z opóźnieniem 5 min. Na stacji Pisz postój pociągu został wydłużony z"
+        },
+        {
+          "surface": "Gdynia Główna",
+          "char_start": 17314,
+          "char_end": 17327,
+          "heading": "2. Tabor kolejowy i instalacje techniczne",
+          "page": 22,
+          "evidence": "ainstalowanego na pojeździe SU160-009 z dnia 03.11.2024 r. podczas jazdy pociągu MPS 15102 relacji Warszawa Zachodnia - Gdynia Główna. -  Godz. 16:22:28 - uruchomienie pociągu na stacji Pisz i wzrost prędkości do ok. 120 km/h (przy dopuszczalnej prędko"
+        },
+        {
+          "surface": "Gdynia Główna",
+          "char_start": 22876,
+          "char_end": 22889,
+          "heading": "5. Wcześniejsze zdarzenia o podobnym charakterze",
+          "page": 25,
+          "evidence": "'D' w km 107,549, w bok lokomotywy SU160-007 pociągu pośpiesznego 15102 PKP Intercity S.A. relacji Warszawa Wschodnia - Gdynia Główna wjechał samochód osobowy marki Peugeot. Bez ofiar. Stan techniczny lokomotywy pozwalał na dalszą samodzielną jazdę. - 2"
+        },
+        {
+          "surface": "Gdynia Główna",
+          "char_start": 23515,
+          "char_end": 23528,
+          "heading": "5. Wcześniejsze zdarzenia o podobnym charakterze",
+          "page": 25,
+          "evidence": "Ełk samochód dostawczy marki Mercedes Vito najechał na lokomotywę SU160-002 pociągu 15102/3 PKP Intercity S.A. relacji Gdynia Główna - Warszawa Wschodnia. Bez ofiar. - 4) W dniu 09.02.2024 r., o godz. 19:28 na przejeździe kolejowo-drogowym kat. 'D' w k"
+        },
+        {
+          "surface": "Gdynia Główna",
+          "char_start": 24007,
+          "char_end": 24020,
+          "heading": "5. Wcześniejsze zdarzenia o podobnym charakterze",
+          "page": 25,
+          "evidence": "ejeździe kolejowo-drogowym kat. 'D' w km 48,563 szlak Szczytno - Spychowo pod pociąg 51102/3 PKP Intercity S.A. relacji Gdynia Główna - Warszawa Wschodnia wjechał samochód dostawczy marki Citroen Berlingo. Bez ofiar. - 6) W dniu 25.04.2024 r. o godzinie"
+        },
+        {
+          "surface": "Gdynia Główna",
+          "char_start": 24537,
+          "char_end": 24550,
+          "heading": "5. Wcześniejsze zdarzenia o podobnym charakterze",
+          "page": 25,
+          "evidence": "5,308 szlak Olsztyn - Marcinkowo samochód osobowy marki Subaru wjechał pod pociąg 51102/3 (PKP Intercity S.A.) relacji Gdynia Główna - Warszawa. Bez ofiar. - 8) W dniu 10.06.2024 r. o godz. 10:29, na przejeździe kolejowo-drogowym kat. 'D w km 59,677 sz"
+        }
+      ]
+    },
+    {
+      "name": "Białystok",
+      "surfaces": [
+        "Białystok",
+        "stacji Białystok"
+      ],
+      "category": "station",
+      "relation": "route_point",
+      "relation_detail": "train departure station",
+      "confidence": 1.0,
+      "mentions": [
+        {
+          "surface": "stacji Białystok",
+          "char_start": 12921,
+          "char_end": 12937,
+          "heading": "2. Oparty na faktach opis wydarzeń",
+          "page": 19,
+          "evidence": "osobowy Volvo). Kierujący pojazdem drogowym odwoził rodzinę z Kolna do Olsztyna. W tym samym dniu, o godzinie 13:18 ze stacji Białystok, zgodnie z rozkładem jazdy, został wyprawiony pociąg MPS 15102 PKP INTERCIY S.A. relacji Warszawa Zachodnia - Gdynia Gł"
+        },
+        {
+          "surface": "Białystok",
+          "char_start": 12928,
+          "char_end": 12937,
+          "heading": "2. Oparty na faktach opis wydarzeń",
+          "page": 19,
+          "evidence": "y Volvo). Kierujący pojazdem drogowym odwoził rodzinę z Kolna do Olsztyna. W tym samym dniu, o godzinie 13:18 ze stacji Białystok, zgodnie z rozkładem jazdy, został wyprawiony pociąg MPS 15102 PKP INTERCIY S.A. relacji Warszawa Zachodnia - Gdynia Gł"
+        },
+        {
+          "surface": "Białystok",
+          "char_start": 23241,
+          "char_end": 23250,
+          "heading": "5. Wcześniejsze zdarzenia o podobnym charakterze",
+          "page": 25,
+          "evidence": "echania samochodu dostawczego (bus ) na lokomotywę SU160-003 pociągu pośpiesznego 18105/4 PKP Intercity S.A. relacji Białystok - Szczecin Główny. Bez ofiar. - 3) W dniu 03.02.2024 r., o godzinie 12:20 na przejeździe kolejowo-drogowym kat. 'D' w k"
+        }
+      ]
+    },
+    {
+      "name": "Ruciane-Nida",
+      "surfaces": [
+        "Ruciane-Nida",
+        "przystanku osobowym Ruciane-Nida",
+        "przystanku osobowego Ruciane-Nida"
+      ],
+      "category": "passenger stop",
+      "relation": "route_point",
+      "relation_detail": "previous scheduled stop",
+      "confidence": 1.0,
+      "mentions": [
+        {
+          "surface": "przystanku osobowym Ruciane-Nida",
+          "char_start": 13375,
+          "char_end": 13408,
+          "heading": "2. Oparty na faktach opis wydarzeń",
+          "page": 19,
+          "evidence": "g odjechał w dalszą drogę o godzinie 16:09 z 10-minutowym opóźnieniem. Ostatni postój pociągu miał miejsce na przystanku osobowym Ruciane-Nida w godzinach 16:21 - 16:22. Z przystanku osobowego Ruciane-Nida pociąg odjechał o godzinie 16:22 z opóźnieniem"
+        },
+        {
+          "surface": "Ruciane-Nida",
+          "char_start": 13396,
+          "char_end": 13408,
+          "heading": "2. Oparty na faktach opis wydarzeń",
+          "page": 19,
+          "evidence": "rogę o godzinie 16:09 z 10-minutowym opóźnieniem. Ostatni postój pociągu miał miejsce na przystanku osobowym Ruciane-Nida w godzinach 16:21 - 16:22. Z przystanku osobowego Ruciane-Nida pociąg odjechał o godzinie 16:22 z opóźnieniem"
+        },
+        {
+          "surface": "przystanku osobowego Ruciane-Nida",
+          "char_start": 13445,
+          "char_end": 13480,
+          "heading": "2. Oparty na faktach opis wydarzeń",
+          "page": 19,
+          "evidence": "em. Ostatni postój pociągu miał miejsce na przystanku osobowym Ruciane-Nida w godzinach 16:21 - 16:22. Z przystanku osobowego Ruciane-Nida pociąg odjechał o godzinie 16:22 z opóźnieniem 11 min. Po odjeździe, pociąg z prędkością nie przekraczającą 120 km/h z"
+        },
+        {
+          "surface": "Ruciane-Nida",
+          "char_start": 13468,
+          "char_end": 13480,
+          "heading": "2. Oparty na faktach opis wydarzeń",
+          "page": 19,
+          "evidence": "ociągu miał miejsce na przystanku osobowym Ruciane-Nida w godzinach 16:21 - 16:22. Z przystanku osobowego Ruciane-Nida pociąg odjechał o godzinie 16:22 z opóźnieniem 11 min. Po odjeździe, pociąg z prędkością nie przekraczającą 120 km/h z"
+        }
+      ]
+    },
+    {
+      "name": "Spychowo",
+      "surfaces": [
+        "Spychowo"
+      ],
+      "category": "station",
+      "relation": "section_endpoint",
+      "relation_detail": "section endpoint",
+      "confidence": 1.0,
+      "mentions": [
+        {
+          "surface": "Spychowo",
+          "char_start": 854,
+          "char_end": 862,
+          "heading": "SPIS TREŚCI",
+          "page": 4,
+          "evidence": "ągu. Data zdarzenia: 03.11.2024 r., godzina 16:30. Miejsce zdarzenia: Linia kolejowa nr 219 Olsztyn Główny - Ełk, szlak Spychowo - Pisz tor nr 1, przejazd kolejowy kat. D w km 76,274 nr identyfikacyjny przejazdu kolejowodrogowego (żółta naklejka) 2"
+        },
+        {
+          "surface": "Spychowo",
+          "char_start": 1901,
+          "char_end": 1909,
+          "heading": "1.2. Data, dokładny czas i miejsce zdarzenia",
+          "page": 11,
+          "evidence": "wykolejeniu. ## 1.2. Data, dokładny czas i miejsce zdarzenia Zdarzenie zaistniało 03.11.2024 r. godz. 16:30 na szlaku Spychowo - Pisz, przejazd kolejowy kat. D w km 76,274 linii kolejowej nr 219 Olsztyn Główny - Ełk, nr identyfikacyjny przejazdu"
+        },
+        {
+          "surface": "Spychowo",
+          "char_start": 6119,
+          "char_end": 6127,
+          "heading": "1.5. Opis innych skutków, w tym wpływu zdarzenia na regularną działalność zaangażowanych podmiotów",
+          "page": 14,
+          "evidence": "nnych skutków, w tym wpływu zdarzenia na regularną działalność zaangażowanych podmiotów W wyniku zdarzenia tor szlakowy Spychowo - Pisz był zamknięty od godz. 16:32 dnia 03.11.2024 r. do godz. 02:15 dnia 04.11.2024 r. Opóźnienia doznało 28 pociągó"
+        },
+        {
+          "surface": "Spychowo",
+          "char_start": 8562,
+          "char_end": 8570,
+          "heading": "1.8. Opis odpowiednich części infrastruktury i sygnalizacji - typ toru, zwrotnica, urządzenie zależnościowe, sygnał, systemy ochrony pociągu",
+          "page": 16,
+          "evidence": "a długości 8,27 m, Raport z postępowania w sprawie wypadku kolejowego zaistniałego 03.11.2024 r. godz. 16:30 na szlaku Spychowo - Pisz, tor nr 1, przejazd kolejowy kat. D w km 76,274 linii kolejowej nr 219 Olsztyn Główny - Ełk - iloczyn ruchu na"
+        },
+        {
+          "surface": "Spychowo",
+          "char_start": 23676,
+          "char_end": 23684,
+          "heading": "5. Wcześniejsze zdarzenia o podobnym charakterze",
+          "page": 25,
+          "evidence": "fiar. - 4) W dniu 09.02.2024 r., o godz. 19:28 na przejeździe kolejowo-drogowym kat. 'D' w km 60,093 szlak Szczytno - Spychowo pod nadjeżdżający pociąg 90947 spółki POLREGIO S.A. relacji Olsztyn Główny - Ełk (autobus szynowy SA133-015) w"
+        },
+        {
+          "surface": "Spychowo",
+          "char_start": 23952,
+          "char_end": 23960,
+          "heading": "5. Wcześniejsze zdarzenia o podobnym charakterze",
+          "page": 25,
+          "evidence": "ofiar. - 5) W dniu 28.03.2024 r., o godz. 11:10 na przejeździe kolejowo-drogowym kat. 'D' w km 48,563 szlak Szczytno - Spychowo pod pociąg 51102/3 PKP Intercity S.A. relacji Gdynia Główna - Warszawa Wschodnia wjechał samochód dostawczy marki Citro"
+        },
+        {
+          "surface": "Spychowo",
+          "char_start": 27354,
+          "char_end": 27362,
+          "heading": "3. Uwagi dodatkowe",
+          "page": 26,
+          "evidence": "przebiegu wypadku. Raport z postępowania w sprawie wypadku kolejowego zaistniałego 03.11.2024 r. godz. 16:30 na szlaku Spychowo - Pisz, tor nr 1, przejazd kolejowy kat. D w km 76,274 linii kolejowej nr 219 Olsztyn Główny - Ełk"
+        }
+      ]
+    },
+    {
+      "name": "Pisz",
+      "surfaces": [
+        "Pisz",
+        "stacji Pisz"
+      ],
+      "category": "station",
+      "relation": "section_endpoint",
+      "relation_detail": "section endpoint",
+      "confidence": 1.0,
+      "mentions": [
+        {
+          "surface": "Pisz",
+          "char_start": 865,
+          "char_end": 869,
+          "heading": "SPIS TREŚCI",
+          "page": 4,
+          "evidence": "darzenia: 03.11.2024 r., godzina 16:30. Miejsce zdarzenia: Linia kolejowa nr 219 Olsztyn Główny - Ełk, szlak Spychowo - Pisz tor nr 1, przejazd kolejowy kat. D w km 76,274 nr identyfikacyjny przejazdu kolejowodrogowego (żółta naklejka) 219 076"
+        },
+        {
+          "surface": "Pisz",
+          "char_start": 1912,
+          "char_end": 1916,
+          "heading": "1.2. Data, dokładny czas i miejsce zdarzenia",
+          "page": 11,
+          "evidence": "u. ## 1.2. Data, dokładny czas i miejsce zdarzenia Zdarzenie zaistniało 03.11.2024 r. godz. 16:30 na szlaku Spychowo - Pisz, przejazd kolejowy kat. D w km 76,274 linii kolejowej nr 219 Olsztyn Główny - Ełk, nr identyfikacyjny przejazdu 219 076"
+        },
+        {
+          "surface": "Pisz",
+          "char_start": 6130,
+          "char_end": 6134,
+          "heading": "1.5. Opis innych skutków, w tym wpływu zdarzenia na regularną działalność zaangażowanych podmiotów",
+          "page": 14,
+          "evidence": "ów, w tym wpływu zdarzenia na regularną działalność zaangażowanych podmiotów W wyniku zdarzenia tor szlakowy Spychowo - Pisz był zamknięty od godz. 16:32 dnia 03.11.2024 r. do godz. 02:15 dnia 04.11.2024 r. Opóźnienia doznało 28 pociągów na 85"
+        },
+        {
+          "surface": "Pisz",
+          "char_start": 8573,
+          "char_end": 8577,
+          "heading": "1.8. Opis odpowiednich części infrastruktury i sygnalizacji - typ toru, zwrotnica, urządzenie zależnościowe, sygnał, systemy ochrony pociągu",
+          "page": 16,
+          "evidence": "8,27 m, Raport z postępowania w sprawie wypadku kolejowego zaistniałego 03.11.2024 r. godz. 16:30 na szlaku Spychowo - Pisz, tor nr 1, przejazd kolejowy kat. D w km 76,274 linii kolejowej nr 219 Olsztyn Główny - Ełk - iloczyn ruchu na przeje"
+        },
+        {
+          "surface": "stacji Pisz",
+          "char_start": 13066,
+          "char_end": 13077,
+          "heading": "2. Oparty na faktach opis wydarzeń",
+          "page": 19,
+          "evidence": "z rozkładem jazdy, został wyprawiony pociąg MPS 15102 PKP INTERCIY S.A. relacji Warszawa Zachodnia - Gdynia Główna. Do stacji Pisz pociąg ten przybył z opóźnieniem 5 min. Na stacji Pisz postój pociągu został wydłużony z powodu krzyżowan"
+        },
+        {
+          "surface": "Pisz",
+          "char_start": 13073,
+          "char_end": 13077,
+          "heading": "2. Oparty na faktach opis wydarzeń",
+          "page": 19,
+          "evidence": "ładem jazdy, został wyprawiony pociąg MPS 15102 PKP INTERCIY S.A. relacji Warszawa Zachodnia - Gdynia Główna. Do stacji Pisz pociąg ten przybył z opóźnieniem 5 min. Na stacji Pisz postój pociągu został wydłużony z powodu krzyżowan"
+        },
+        {
+          "surface": "stacji Pisz",
+          "char_start": 13129,
+          "char_end": 13141,
+          "heading": "2. Oparty na faktach opis wydarzeń",
+          "page": 19,
+          "evidence": "RCIY S.A. relacji Warszawa Zachodnia - Gdynia Główna. Do stacji Pisz pociąg ten przybył z opóźnieniem 5 min. Na stacji Pisz postój pociągu został wydłużony z powodu krzyżowania z pociągiem spółki POLREGIO S.A. i ze stacji Pisz pociąg odje"
+        },
+        {
+          "surface": "Pisz",
+          "char_start": 13137,
+          "char_end": 13141,
+          "heading": "2. Oparty na faktach opis wydarzeń",
+          "page": 19,
+          "evidence": ". relacji Warszawa Zachodnia - Gdynia Główna. Do stacji Pisz pociąg ten przybył z opóźnieniem 5 min. Na stacji Pisz postój pociągu został wydłużony z powodu krzyżowania z pociągiem spółki POLREGIO S.A. i ze stacji Pisz pociąg odje"
+        },
+        {
+          "surface": "stacji Pisz",
+          "char_start": 13238,
+          "char_end": 13249,
+          "heading": "2. Oparty na faktach opis wydarzeń",
+          "page": 19,
+          "evidence": "min. Na stacji Pisz postój pociągu został wydłużony z powodu krzyżowania z pociągiem spółki POLREGIO S.A. i ze stacji Pisz pociąg odjechał w dalszą drogę o godzinie 16:09 z 10-minutowym opóźnieniem. Ostatni postój pociągu miał miejsce"
+        },
+        {
+          "surface": "Pisz",
+          "char_start": 13245,
+          "char_end": 13249,
+          "heading": "2. Oparty na faktach opis wydarzeń",
+          "page": 19,
+          "evidence": "Na stacji Pisz postój pociągu został wydłużony z powodu krzyżowania z pociągiem spółki POLREGIO S.A. i ze stacji Pisz pociąg odjechał w dalszą drogę o godzinie 16:09 z 10-minutowym opóźnieniem. Ostatni postój pociągu miał miejsce"
+        },
+        {
+          "surface": "stacji Pisz",
+          "char_start": 17374,
+          "char_end": 17385,
+          "heading": "2. Tabor kolejowy i instalacje techniczne",
+          "page": 22,
+          "evidence": "odczas jazdy pociągu MPS 15102 relacji Warszawa Zachodnia - Gdynia Główna. -  Godz. 16:22:28 - uruchomienie pociągu na stacji Pisz i wzrost prędkości do ok. 120 km/h (przy dopuszczalnej prędkości dla tego pociągu 120 km/h na tym odcinku linii). -  G"
+        },
+        {
+          "surface": "Pisz",
+          "char_start": 17381,
+          "char_end": 17385,
+          "heading": "2. Tabor kolejowy i instalacje techniczne",
+          "page": 22,
+          "evidence": "jazdy pociągu MPS 15102 relacji Warszawa Zachodnia - Gdynia Główna. -  Godz. 16:22:28 - uruchomienie pociągu na stacji Pisz i wzrost prędkości do ok. 120 km/h (przy dopuszczalnej prędkości dla tego pociągu 120 km/h na tym odcinku linii). -  G"
+        },
+        {
+          "surface": "Pisz",
+          "char_start": 24685,
+          "char_end": 24689,
+          "heading": "5. Wcześniejsze zdarzenia o podobnym charakterze",
+          "page": 25,
+          "evidence": "z ofiar. - 8) W dniu 10.06.2024 r. o godz. 10:29, na przejeździe kolejowo-drogowym kat. 'D w km 59,677 szlak Szczytno - Pisz pociąg 90941 (POLREGIO S.A.) relacji Olsztyn Główny - Ełk najechał na samochód osobowy. Ranne 2 osoby - użytkownicy prz"
+        },
+        {
+          "surface": "Pisz",
+          "char_start": 27365,
+          "char_end": 27369,
+          "heading": "3. Uwagi dodatkowe",
+          "page": 26,
+          "evidence": "ypadku. Raport z postępowania w sprawie wypadku kolejowego zaistniałego 03.11.2024 r. godz. 16:30 na szlaku Spychowo - Pisz, tor nr 1, przejazd kolejowy kat. D w km 76,274 linii kolejowej nr 219 Olsztyn Główny - Ełk"
+        }
+      ]
+    },
+    {
+      "name": "219",
+      "surfaces": [
+        "219",
+        "Linia kolejowa nr 219 Olsztyn Główny - Ełk",
+        "linii kolejowej nr 219 Olsztyn Główny - Ełk",
+        "linii nr 219",
+        "linii kolejowej nr 219"
+      ],
+      "category": "line",
+      "relation": "site",
+      "relation_detail": "line of occurrence",
+      "confidence": 1.0,
+      "mentions": [
+        {
+          "surface": "Linia kolejowa nr 219 Olsztyn Główny - Ełk",
+          "char_start": 804,
+          "char_end": 846,
+          "heading": "SPIS TREŚCI",
+          "page": 4,
+          "evidence": "zejazd kolejowy bezpośrednio przed czoło tego pociągu. Data zdarzenia: 03.11.2024 r., godzina 16:30. Miejsce zdarzenia: Linia kolejowa nr 219 Olsztyn Główny - Ełk, szlak Spychowo - Pisz tor nr 1, przejazd kolejowy kat. D w km 76,274 nr identyfikacyjny przejazdu kolejowodrogowego (ż"
+        },
+        {
+          "surface": "219",
+          "char_start": 822,
+          "char_end": 825,
+          "heading": "SPIS TREŚCI",
+          "page": 4,
+          "evidence": "zpośrednio przed czoło tego pociągu. Data zdarzenia: 03.11.2024 r., godzina 16:30. Miejsce zdarzenia: Linia kolejowa nr 219 Olsztyn Główny - Ełk, szlak Spychowo - Pisz tor nr 1, przejazd kolejowy kat. D w km 76,274 nr identyfikacyjny przejazdu"
+        },
+        {
+          "surface": "219",
+          "char_start": 981,
+          "char_end": 984,
+          "heading": "SPIS TREŚCI",
+          "page": 4,
+          "evidence": "o - Pisz tor nr 1, przejazd kolejowy kat. D w km 76,274 nr identyfikacyjny przejazdu kolejowodrogowego (żółta naklejka) 219 076 274, położenie geograficzne 53  37'02'N, 21  26'32'E. Skutki zdarzenia: ## 1.1. Opis typu zdarzenia Podczas jazd"
+        },
+        {
+          "surface": "linii kolejowej nr 219 Olsztyn Główny - Ełk",
+          "char_start": 1955,
+          "char_end": 1998,
+          "heading": "1.2. Data, dokładny czas i miejsce zdarzenia",
+          "page": 11,
+          "evidence": "darzenia Zdarzenie zaistniało 03.11.2024 r. godz. 16:30 na szlaku Spychowo - Pisz, przejazd kolejowy kat. D w km 76,274 linii kolejowej nr 219 Olsztyn Główny - Ełk, nr identyfikacyjny przejazdu 219 076 274 (żółta naklejka na Krzyżu św. Andrzeja umieszczona od strony toru). Zdjęcie 4"
+        },
+        {
+          "surface": "linii kolejowej nr 219",
+          "char_start": 1955,
+          "char_end": 1977,
+          "heading": "1.2. Data, dokładny czas i miejsce zdarzenia",
+          "page": 11,
+          "evidence": "darzenia Zdarzenie zaistniało 03.11.2024 r. godz. 16:30 na szlaku Spychowo - Pisz, przejazd kolejowy kat. D w km 76,274 linii kolejowej nr 219 Olsztyn Główny - Ełk, nr identyfikacyjny przejazdu 219 076 274 (żółta naklejka na Krzyżu św. Andrzeja umieszczona od st"
+        },
+        {
+          "surface": "219",
+          "char_start": 1974,
+          "char_end": 1977,
+          "heading": "1.2. Data, dokładny czas i miejsce zdarzenia",
+          "page": 11,
+          "evidence": "zaistniało 03.11.2024 r. godz. 16:30 na szlaku Spychowo - Pisz, przejazd kolejowy kat. D w km 76,274 linii kolejowej nr 219 Olsztyn Główny - Ełk, nr identyfikacyjny przejazdu 219 076 274 (żółta naklejka na Krzyżu św. Andrzeja umieszczona od st"
+        },
+        {
+          "surface": "219",
+          "char_start": 2029,
+          "char_end": 2032,
+          "heading": "1.2. Data, dokładny czas i miejsce zdarzenia",
+          "page": 11,
+          "evidence": "- Pisz, przejazd kolejowy kat. D w km 76,274 linii kolejowej nr 219 Olsztyn Główny - Ełk, nr identyfikacyjny przejazdu 219 076 274 (żółta naklejka na Krzyżu św. Andrzeja umieszczona od strony toru). Zdjęcie 4. Położenie przejazdu (źródło: Goo"
+        },
+        {
+          "surface": "linii kolejowej nr 219 Olsztyn Główny - Ełk",
+          "char_start": 7776,
+          "char_end": 7820,
+          "heading": "1.8. Opis odpowiednich części infrastruktury i sygnalizacji - typ toru, zwrotnica, urządzenie zależnościowe, sygnał, systemy ochrony pociągu",
+          "page": 15,
+          "evidence": "prędkość pociągów na szlaku - 120 km/h - 2) Przejazd kolejowy: - przejazd kolejowy kategorii D stanowiący skrzyżowanie linii kolejowej nr 219 Olsztyn Główny - Ełk z drogą powiatową nr 1773N, - indywidualny numer identyfikacyjny przejazdu: 219 076 274 (żółta naklejka na Krzyż"
+        },
+        {
+          "surface": "linii kolejowej nr 219",
+          "char_start": 7776,
+          "char_end": 7798,
+          "heading": "1.8. Opis odpowiednich części infrastruktury i sygnalizacji - typ toru, zwrotnica, urządzenie zależnościowe, sygnał, systemy ochrony pociągu",
+          "page": 15,
+          "evidence": "prędkość pociągów na szlaku - 120 km/h - 2) Przejazd kolejowy: - przejazd kolejowy kategorii D stanowiący skrzyżowanie linii kolejowej nr 219 Olsztyn Główny - Ełk z drogą powiatową nr 1773N, - indywidualny numer identyfikacyjny przejazdu: 219 076 274 (żółt"
+        },
+        {
+          "surface": "219",
+          "char_start": 7795,
+          "char_end": 7798,
+          "heading": "1.8. Opis odpowiednich części infrastruktury i sygnalizacji - typ toru, zwrotnica, urządzenie zależnościowe, sygnał, systemy ochrony pociągu",
+          "page": 15,
+          "evidence": "a szlaku - 120 km/h - 2) Przejazd kolejowy: - przejazd kolejowy kategorii D stanowiący skrzyżowanie linii kolejowej nr 219 Olsztyn Główny - Ełk z drogą powiatową nr 1773N, - indywidualny numer identyfikacyjny przejazdu: 219 076 274 (żółt"
+        },
+        {
+          "surface": "219",
+          "char_start": 7900,
+          "char_end": 7903,
+          "heading": "1.8. Opis odpowiednich części infrastruktury i sygnalizacji - typ toru, zwrotnica, urządzenie zależnościowe, sygnał, systemy ochrony pociągu",
+          "page": 15,
+          "evidence": "i kolejowej nr 219 Olsztyn Główny - Ełk z drogą powiatową nr 1773N, - indywidualny numer identyfikacyjny przejazdu: 219 076 274 (żółta naklejka na Krzyżu św. Andrzeja umieszczona od strony toru), - oś przejazdu kolejowego - km 76,274"
+        },
+        {
+          "surface": "linii kolejowej nr 219 Olsztyn Główny - Ełk",
+          "char_start": 8627,
+          "char_end": 8670,
+          "heading": "1.8. Opis odpowiednich części infrastruktury i sygnalizacji - typ toru, zwrotnica, urządzenie zależnościowe, sygnał, systemy ochrony pociągu",
+          "page": 16,
+          "evidence": "wego zaistniałego 03.11.2024 r. godz. 16:30 na szlaku Spychowo - Pisz, tor nr 1, przejazd kolejowy kat. D w km 76,274 linii kolejowej nr 219 Olsztyn Główny - Ełk - iloczyn ruchu na przejeździe - 1467 pomiaru dokonano w dniach 13 i 14 października 2021 r., - długość odcinka prost"
+        },
+        {
+          "surface": "linii kolejowej nr 219",
+          "char_start": 8627,
+          "char_end": 8649,
+          "heading": "1.8. Opis odpowiednich części infrastruktury i sygnalizacji - typ toru, zwrotnica, urządzenie zależnościowe, sygnał, systemy ochrony pociągu",
+          "page": 16,
+          "evidence": "wego zaistniałego 03.11.2024 r. godz. 16:30 na szlaku Spychowo - Pisz, tor nr 1, przejazd kolejowy kat. D w km 76,274 linii kolejowej nr 219 Olsztyn Główny - Ełk - iloczyn ruchu na przejeździe - 1467 pomiaru dokonano w dniach 13 i 14 października 2021 r., -"
+        },
+        {
+          "surface": "219",
+          "char_start": 8646,
+          "char_end": 8649,
+          "heading": "1.8. Opis odpowiednich części infrastruktury i sygnalizacji - typ toru, zwrotnica, urządzenie zależnościowe, sygnał, systemy ochrony pociągu",
+          "page": 16,
+          "evidence": "3.11.2024 r. godz. 16:30 na szlaku Spychowo - Pisz, tor nr 1, przejazd kolejowy kat. D w km 76,274 linii kolejowej nr 219 Olsztyn Główny - Ełk - iloczyn ruchu na przejeździe - 1467 pomiaru dokonano w dniach 13 i 14 października 2021 r., -"
+        },
+        {
+          "surface": "linii kolejowej nr 219 Olsztyn Główny - Ełk",
+          "char_start": 22152,
+          "char_end": 22195,
+          "heading": "5. Wcześniejsze zdarzenia o podobnym charakterze",
+          "page": 25,
+          "evidence": "kalne. ## 5. Wcześniejsze zdarzenia o podobnym charakterze Wcześniejsze zdarzenia na przejeździe kolejowym w km 76,274 linii kolejowej nr 219 Olsztyn Główny - Ełk: - 1) W dniu 25.07.1992 r. pociąg 45685 najechał na samochód Nysa - bez ofiar. - 2) W dniu 15.02.2013 r. samochód cięża"
+        },
+        {
+          "surface": "linii kolejowej nr 219",
+          "char_start": 22152,
+          "char_end": 22174,
+          "heading": "5. Wcześniejsze zdarzenia o podobnym charakterze",
+          "page": 25,
+          "evidence": "kalne. ## 5. Wcześniejsze zdarzenia o podobnym charakterze Wcześniejsze zdarzenia na przejeździe kolejowym w km 76,274 linii kolejowej nr 219 Olsztyn Główny - Ełk: - 1) W dniu 25.07.1992 r. pociąg 45685 najechał na samochód Nysa - bez ofiar. - 2) W dniu 15.02.2"
+        },
+        {
+          "surface": "219",
+          "char_start": 22171,
+          "char_end": 22174,
+          "heading": "5. Wcześniejsze zdarzenia o podobnym charakterze",
+          "page": 25,
+          "evidence": "niejsze zdarzenia o podobnym charakterze Wcześniejsze zdarzenia na przejeździe kolejowym w km 76,274 linii kolejowej nr 219 Olsztyn Główny - Ełk: - 1) W dniu 25.07.1992 r. pociąg 45685 najechał na samochód Nysa - bez ofiar. - 2) W dniu 15.02.2"
+        },
+        {
+          "surface": "linii nr 219",
+          "char_start": 22473,
+          "char_end": 22485,
+          "heading": "5. Wcześniejsze zdarzenia o podobnym charakterze",
+          "page": 25,
+          "evidence": "3) W dniu 12.08.2013 r. samochód ciężarowy najechał na pociąg - bez ofiar. Zdarzenia miały miejsce przed rewitalizacją linii nr 219, która została przeprowadzona w latach 2018 - 2019. Na linii kolejowej nr 219 Olsztyn Główny - Ełk tylko w 2024 r. zais"
+        },
+        {
+          "surface": "219",
+          "char_start": 22482,
+          "char_end": 22485,
+          "heading": "5. Wcześniejsze zdarzenia o podobnym charakterze",
+          "page": 25,
+          "evidence": "u 12.08.2013 r. samochód ciężarowy najechał na pociąg - bez ofiar. Zdarzenia miały miejsce przed rewitalizacją linii nr 219, która została przeprowadzona w latach 2018 - 2019. Na linii kolejowej nr 219 Olsztyn Główny - Ełk tylko w 2024 r. zais"
+        },
+        {
+          "surface": "linii kolejowej nr 219 Olsztyn Główny - Ełk",
+          "char_start": 22541,
+          "char_end": 22584,
+          "heading": "5. Wcześniejsze zdarzenia o podobnym charakterze",
+          "page": 25,
+          "evidence": "ofiar. Zdarzenia miały miejsce przed rewitalizacją linii nr 219, która została przeprowadzona w latach 2018 - 2019. Na linii kolejowej nr 219 Olsztyn Główny - Ełk tylko w 2024 r. zaistniały następujące zdarzenia o podobnym charakterze: - 1) W dniu 03.01.2024 r. o godzinie 17"
+        },
+        {
+          "surface": "linii kolejowej nr 219",
+          "char_start": 22541,
+          "char_end": 22563,
+          "heading": "5. Wcześniejsze zdarzenia o podobnym charakterze",
+          "page": 25,
+          "evidence": "ofiar. Zdarzenia miały miejsce przed rewitalizacją linii nr 219, która została przeprowadzona w latach 2018 - 2019. Na linii kolejowej nr 219 Olsztyn Główny - Ełk tylko w 2024 r. zaistniały następujące zdarzenia o podobnym charakterze: - 1) W dniu 03.01.202"
+        },
+        {
+          "surface": "219",
+          "char_start": 22560,
+          "char_end": 22563,
+          "heading": "5. Wcześniejsze zdarzenia o podobnym charakterze",
+          "page": 25,
+          "evidence": "iały miejsce przed rewitalizacją linii nr 219, która została przeprowadzona w latach 2018 - 2019. Na linii kolejowej nr 219 Olsztyn Główny - Ełk tylko w 2024 r. zaistniały następujące zdarzenia o podobnym charakterze: - 1) W dniu 03.01.202"
+        },
+        {
+          "surface": "linii kolejowej nr 219 Olsztyn Główny - Ełk",
+          "char_start": 27419,
+          "char_end": 27462,
+          "heading": "3. Uwagi dodatkowe",
+          "page": 26,
+          "evidence": "wego zaistniałego 03.11.2024 r. godz. 16:30 na szlaku Spychowo - Pisz, tor nr 1, przejazd kolejowy kat. D w km 76,274 linii kolejowej nr 219 Olsztyn Główny - Ełk"
+        },
+        {
+          "surface": "linii kolejowej nr 219",
+          "char_start": 27419,
+          "char_end": 27441,
+          "heading": "3. Uwagi dodatkowe",
+          "page": 26,
+          "evidence": "wego zaistniałego 03.11.2024 r. godz. 16:30 na szlaku Spychowo - Pisz, tor nr 1, przejazd kolejowy kat. D w km 76,274 linii kolejowej nr 219 Olsztyn Główny - Ełk"
+        },
+        {
+          "surface": "219",
+          "char_start": 27438,
+          "char_end": 27441,
+          "heading": "3. Uwagi dodatkowe",
+          "page": 26,
+          "evidence": "3.11.2024 r. godz. 16:30 na szlaku Spychowo - Pisz, tor nr 1, przejazd kolejowy kat. D w km 76,274 linii kolejowej nr 219 Olsztyn Główny - Ełk"
+        }
+      ]
+    },
+    {
+      "name": "tor nr 1",
+      "surfaces": [
+        "tor nr 1"
+      ],
+      "category": "track",
+      "relation": "site",
+      "relation_detail": "track of occurrence",
+      "confidence": 1.0,
+      "mentions": [
+        {
+          "surface": "tor nr 1",
+          "char_start": 870,
+          "char_end": 878,
+          "heading": "SPIS TREŚCI",
+          "page": 4,
+          "evidence": "nia: 03.11.2024 r., godzina 16:30. Miejsce zdarzenia: Linia kolejowa nr 219 Olsztyn Główny - Ełk, szlak Spychowo - Pisz tor nr 1, przejazd kolejowy kat. D w km 76,274 nr identyfikacyjny przejazdu kolejowodrogowego (żółta naklejka) 219 076 274, poło"
+        },
+        {
+          "surface": "tor nr 1",
+          "char_start": 8579,
+          "char_end": 8587,
+          "heading": "1.8. Opis odpowiednich części infrastruktury i sygnalizacji - typ toru, zwrotnica, urządzenie zależnościowe, sygnał, systemy ochrony pociągu",
+          "page": 16,
+          "evidence": ", Raport z postępowania w sprawie wypadku kolejowego zaistniałego 03.11.2024 r. godz. 16:30 na szlaku Spychowo - Pisz, tor nr 1, przejazd kolejowy kat. D w km 76,274 linii kolejowej nr 219 Olsztyn Główny - Ełk - iloczyn ruchu na przejeździe - 14"
+        },
+        {
+          "surface": "tor nr 1",
+          "char_start": 27371,
+          "char_end": 27379,
+          "heading": "3. Uwagi dodatkowe",
+          "page": 26,
+          "evidence": ". Raport z postępowania w sprawie wypadku kolejowego zaistniałego 03.11.2024 r. godz. 16:30 na szlaku Spychowo - Pisz, tor nr 1, przejazd kolejowy kat. D w km 76,274 linii kolejowej nr 219 Olsztyn Główny - Ełk"
+        }
+      ]
+    },
+    {
+      "name": "219 076 274",
+      "surfaces": [
+        "219 076 274"
+      ],
+      "category": "level crossing",
+      "relation": "site",
+      "relation_detail": "struck level crossing",
+      "confidence": 1.0,
+      "mentions": [
+        {
+          "surface": "219 076 274",
+          "char_start": 981,
+          "char_end": 992,
+          "heading": "SPIS TREŚCI",
+          "page": 4,
+          "evidence": "o - Pisz tor nr 1, przejazd kolejowy kat. D w km 76,274 nr identyfikacyjny przejazdu kolejowodrogowego (żółta naklejka) 219 076 274, położenie geograficzne 53  37'02'N, 21  26'32'E. Skutki zdarzenia: ## 1.1. Opis typu zdarzenia Podczas jazdy pociąg"
+        },
+        {
+          "surface": "219 076 274",
+          "char_start": 2029,
+          "char_end": 2040,
+          "heading": "1.2. Data, dokładny czas i miejsce zdarzenia",
+          "page": 11,
+          "evidence": "- Pisz, przejazd kolejowy kat. D w km 76,274 linii kolejowej nr 219 Olsztyn Główny - Ełk, nr identyfikacyjny przejazdu 219 076 274 (żółta naklejka na Krzyżu św. Andrzeja umieszczona od strony toru). Zdjęcie 4. Położenie przejazdu (źródło: Google maps"
+        },
+        {
+          "surface": "219 076 274",
+          "char_start": 7900,
+          "char_end": 7911,
+          "heading": "1.8. Opis odpowiednich części infrastruktury i sygnalizacji - typ toru, zwrotnica, urządzenie zależnościowe, sygnał, systemy ochrony pociągu",
+          "page": 15,
+          "evidence": "i kolejowej nr 219 Olsztyn Główny - Ełk z drogą powiatową nr 1773N, - indywidualny numer identyfikacyjny przejazdu: 219 076 274 (żółta naklejka na Krzyżu św. Andrzeja umieszczona od strony toru), - oś przejazdu kolejowego - km 76,274, - kąt"
+        }
+      ]
+    },
+    {
+      "name": "76,274",
+      "surfaces": [
+        "76,274",
+        "km 76,274",
+        "kilometrze 76,274"
+      ],
+      "category": "kilometre post",
+      "relation": "site",
+      "relation_detail": "accident location",
+      "confidence": 1.0,
+      "mentions": [
+        {
+          "surface": "km 76,274",
+          "char_start": 907,
+          "char_end": 916,
+          "heading": "SPIS TREŚCI",
+          "page": 4,
+          "evidence": "ejsce zdarzenia: Linia kolejowa nr 219 Olsztyn Główny - Ełk, szlak Spychowo - Pisz tor nr 1, przejazd kolejowy kat. D w km 76,274 nr identyfikacyjny przejazdu kolejowodrogowego (żółta naklejka) 219 076 274, położenie geograficzne 53  37'02'N, 21 "
+        },
+        {
+          "surface": "76,274",
+          "char_start": 910,
+          "char_end": 916,
+          "heading": "SPIS TREŚCI",
+          "page": 4,
+          "evidence": "ce zdarzenia: Linia kolejowa nr 219 Olsztyn Główny - Ełk, szlak Spychowo - Pisz tor nr 1, przejazd kolejowy kat. D w km 76,274 nr identyfikacyjny przejazdu kolejowodrogowego (żółta naklejka) 219 076 274, położenie geograficzne 53  37'02'N, 21 "
+        },
+        {
+          "surface": "km 76,274",
+          "char_start": 1945,
+          "char_end": 1954,
+          "heading": "1.2. Data, dokładny czas i miejsce zdarzenia",
+          "page": 11,
+          "evidence": "miejsce zdarzenia Zdarzenie zaistniało 03.11.2024 r. godz. 16:30 na szlaku Spychowo - Pisz, przejazd kolejowy kat. D w km 76,274 linii kolejowej nr 219 Olsztyn Główny - Ełk, nr identyfikacyjny przejazdu 219 076 274 (żółta naklejka na Krzyżu św. And"
+        },
+        {
+          "surface": "76,274",
+          "char_start": 1948,
+          "char_end": 1954,
+          "heading": "1.2. Data, dokładny czas i miejsce zdarzenia",
+          "page": 11,
+          "evidence": "ejsce zdarzenia Zdarzenie zaistniało 03.11.2024 r. godz. 16:30 na szlaku Spychowo - Pisz, przejazd kolejowy kat. D w km 76,274 linii kolejowej nr 219 Olsztyn Główny - Ełk, nr identyfikacyjny przejazdu 219 076 274 (żółta naklejka na Krzyżu św. And"
+        },
+        {
+          "surface": "km 76,274",
+          "char_start": 8014,
+          "char_end": 8023,
+          "heading": "1.8. Opis odpowiednich części infrastruktury i sygnalizacji - typ toru, zwrotnica, urządzenie zależnościowe, sygnał, systemy ochrony pociągu",
+          "page": 15,
+          "evidence": "zdu: 219 076 274 (żółta naklejka na Krzyżu św. Andrzeja umieszczona od strony toru), - oś przejazdu kolejowego - km 76,274, - kąt skrzyżowania drogi z torem kolejowym - 72°, - nawierzchnia przejazdu kolejowego jest z prefabrykowanych żelbet"
+        },
+        {
+          "surface": "76,274",
+          "char_start": 8017,
+          "char_end": 8023,
+          "heading": "1.8. Opis odpowiednich części infrastruktury i sygnalizacji - typ toru, zwrotnica, urządzenie zależnościowe, sygnał, systemy ochrony pociągu",
+          "page": 15,
+          "evidence": ": 219 076 274 (żółta naklejka na Krzyżu św. Andrzeja umieszczona od strony toru), - oś przejazdu kolejowego - km 76,274, - kąt skrzyżowania drogi z torem kolejowym - 72°, - nawierzchnia przejazdu kolejowego jest z prefabrykowanych żelbet"
+        },
+        {
+          "surface": "km 76,274",
+          "char_start": 8617,
+          "char_end": 8626,
+          "heading": "1.8. Opis odpowiednich części infrastruktury i sygnalizacji - typ toru, zwrotnica, urządzenie zależnościowe, sygnał, systemy ochrony pociągu",
+          "page": 16,
+          "evidence": "dku kolejowego zaistniałego 03.11.2024 r. godz. 16:30 na szlaku Spychowo - Pisz, tor nr 1, przejazd kolejowy kat. D w km 76,274 linii kolejowej nr 219 Olsztyn Główny - Ełk - iloczyn ruchu na przejeździe - 1467 pomiaru dokonano w dniach 13 i 14 pa"
+        },
+        {
+          "surface": "76,274",
+          "char_start": 8620,
+          "char_end": 8626,
+          "heading": "1.8. Opis odpowiednich części infrastruktury i sygnalizacji - typ toru, zwrotnica, urządzenie zależnościowe, sygnał, systemy ochrony pociągu",
+          "page": 16,
+          "evidence": "kolejowego zaistniałego 03.11.2024 r. godz. 16:30 na szlaku Spychowo - Pisz, tor nr 1, przejazd kolejowy kat. D w km 76,274 linii kolejowej nr 219 Olsztyn Główny - Ełk - iloczyn ruchu na przejeździe - 1467 pomiaru dokonano w dniach 13 i 14 pa"
+        },
+        {
+          "surface": "kilometrze 76,274",
+          "char_start": 13637,
+          "char_end": 13654,
+          "heading": "2. Oparty na faktach opis wydarzeń",
+          "page": 19,
+          "evidence": "opóźnieniem 11 min. Po odjeździe, pociąg z prędkością nie przekraczającą 120 km/h zbliżał się do przejazdu kolejowego w kilometrze 76,274. Po minięciu wskaźnika W6b w kilometrze 77,001, odnoszącego się do tego przejazdu, maszynista podał dwukrotnie sygnał d"
+        },
+        {
+          "surface": "76,274",
+          "char_start": 13648,
+          "char_end": 13654,
+          "heading": "2. Oparty na faktach opis wydarzeń",
+          "page": 19,
+          "evidence": "11 min. Po odjeździe, pociąg z prędkością nie przekraczającą 120 km/h zbliżał się do przejazdu kolejowego w kilometrze 76,274. Po minięciu wskaźnika W6b w kilometrze 77,001, odnoszącego się do tego przejazdu, maszynista podał dwukrotnie sygnał d"
+        },
+        {
+          "surface": "km 76,274",
+          "char_start": 22142,
+          "char_end": 22151,
+          "heading": "5. Wcześniejsze zdarzenia o podobnym charakterze",
+          "page": 25,
+          "evidence": "ynki mieszkalne. ## 5. Wcześniejsze zdarzenia o podobnym charakterze Wcześniejsze zdarzenia na przejeździe kolejowym w km 76,274 linii kolejowej nr 219 Olsztyn Główny - Ełk: - 1) W dniu 25.07.1992 r. pociąg 45685 najechał na samochód Nysa - bez ofi"
+        },
+        {
+          "surface": "76,274",
+          "char_start": 22145,
+          "char_end": 22151,
+          "heading": "5. Wcześniejsze zdarzenia o podobnym charakterze",
+          "page": 25,
+          "evidence": "i mieszkalne. ## 5. Wcześniejsze zdarzenia o podobnym charakterze Wcześniejsze zdarzenia na przejeździe kolejowym w km 76,274 linii kolejowej nr 219 Olsztyn Główny - Ełk: - 1) W dniu 25.07.1992 r. pociąg 45685 najechał na samochód Nysa - bez ofi"
+        },
+        {
+          "surface": "km 76,274",
+          "char_start": 27409,
+          "char_end": 27418,
+          "heading": "3. Uwagi dodatkowe",
+          "page": 26,
+          "evidence": "dku kolejowego zaistniałego 03.11.2024 r. godz. 16:30 na szlaku Spychowo - Pisz, tor nr 1, przejazd kolejowy kat. D w km 76,274 linii kolejowej nr 219 Olsztyn Główny - Ełk"
+        },
+        {
+          "surface": "76,274",
+          "char_start": 27412,
+          "char_end": 27418,
+          "heading": "3. Uwagi dodatkowe",
+          "page": 26,
+          "evidence": "kolejowego zaistniałego 03.11.2024 r. godz. 16:30 na szlaku Spychowo - Pisz, tor nr 1, przejazd kolejowy kat. D w km 76,274 linii kolejowej nr 219 Olsztyn Główny - Ełk"
+        }
+      ]
+    },
+    {
+      "name": "75,750",
+      "surfaces": [
+        "75,750",
+        "kilometrze 75,750",
+        "km 75,750"
+      ],
+      "category": "kilometre post",
+      "relation": "site",
+      "relation_detail": "train stopping point",
+      "confidence": 1.0,
+      "mentions": [
+        {
+          "surface": "kilometrze 75,750",
+          "char_start": 14611,
+          "char_end": 14628,
+          "heading": "2. Oparty na faktach opis wydarzeń",
+          "page": 19,
+          "evidence": "mochodu osobowego. Prędkość pociągu w chwili uderzenia w samochód wynosiła 117,056 km/h. Czoło pociągu zatrzymało się w kilometrze 75,750, to jest 524 metry od osi przejazdu kolejowego. W wyniku tego uderzenia kierujący pojazdem drogowym i czworo pasażerów"
+        },
+        {
+          "surface": "75,750",
+          "char_start": 14622,
+          "char_end": 14628,
+          "heading": "2. Oparty na faktach opis wydarzeń",
+          "page": 19,
+          "evidence": "bowego. Prędkość pociągu w chwili uderzenia w samochód wynosiła 117,056 km/h. Czoło pociągu zatrzymało się w kilometrze 75,750, to jest 524 metry od osi przejazdu kolejowego. W wyniku tego uderzenia kierujący pojazdem drogowym i czworo pasażerów"
+        },
+        {
+          "surface": "km 75,750",
+          "char_start": 14904,
+          "char_end": 14913,
+          "heading": "2. Oparty na faktach opis wydarzeń",
+          "page": 19,
+          "evidence": "rogowy zakleszczony na sprzęgu lokomotywy był pchany przez pociąg aż do całkowitego jego zatrzymania o godz. 16:30:20 w km 75,750. Nie było poszkodowanych wśród pasażerów pociągu. Zdarzenie nie spowodowało wykolejenia pociągu. ## Przewoźnik kolejow"
+        },
+        {
+          "surface": "75,750",
+          "char_start": 14907,
+          "char_end": 14913,
+          "heading": "2. Oparty na faktach opis wydarzeń",
+          "page": 19,
+          "evidence": "owy zakleszczony na sprzęgu lokomotywy był pchany przez pociąg aż do całkowitego jego zatrzymania o godz. 16:30:20 w km 75,750. Nie było poszkodowanych wśród pasażerów pociągu. Zdarzenie nie spowodowało wykolejenia pociągu. ## Przewoźnik kolejow"
+        }
+      ]
+    },
+    {
+      "name": "77,001",
+      "surfaces": [
+        "77,001",
+        "km 77,001",
+        "kilometrze 77,001"
+      ],
+      "category": "kilometre post",
+      "relation": "route_point",
+      "relation_detail": "point passed by train",
+      "confidence": 1.0,
+      "mentions": [
+        {
+          "surface": "km 77,001",
+          "char_start": 9676,
+          "char_end": 9685,
+          "heading": "1.8. Opis odpowiednich części infrastruktury i sygnalizacji - typ toru, zwrotnica, urządzenie zależnościowe, sygnał, systemy ochrony pociągu",
+          "page": 16,
+          "evidence": "u przedstawiają zdjęcia 6, 7, 8), - od strony toru ustawione wskaźniki W6b: - z kierunku jadącego pociągu umieszczony w km 77,001, tj. 727 metrów przed przejazdem kolejowym, - z przeciwnego do kierunku jazdy pociągu w km 75,714, tj. 560 metrów przed"
+        },
+        {
+          "surface": "77,001",
+          "char_start": 9679,
+          "char_end": 9685,
+          "heading": "1.8. Opis odpowiednich części infrastruktury i sygnalizacji - typ toru, zwrotnica, urządzenie zależnościowe, sygnał, systemy ochrony pociągu",
+          "page": 16,
+          "evidence": "rzedstawiają zdjęcia 6, 7, 8), - od strony toru ustawione wskaźniki W6b: - z kierunku jadącego pociągu umieszczony w km 77,001, tj. 727 metrów przed przejazdem kolejowym, - z przeciwnego do kierunku jazdy pociągu w km 75,714, tj. 560 metrów przed"
+        },
+        {
+          "surface": "kilometrze 77,001",
+          "char_start": 13684,
+          "char_end": 13701,
+          "heading": "2. Oparty na faktach opis wydarzeń",
+          "page": 19,
+          "evidence": "kością nie przekraczającą 120 km/h zbliżał się do przejazdu kolejowego w kilometrze 76,274. Po minięciu wskaźnika W6b w kilometrze 77,001, odnoszącego się do tego przejazdu, maszynista podał dwukrotnie sygnał dźwiękowy 'Baczność'. Pierwszy raz o godz. 16:29"
+        },
+        {
+          "surface": "77,001",
+          "char_start": 13695,
+          "char_end": 13701,
+          "heading": "2. Oparty na faktach opis wydarzeń",
+          "page": 19,
+          "evidence": "przekraczającą 120 km/h zbliżał się do przejazdu kolejowego w kilometrze 76,274. Po minięciu wskaźnika W6b w kilometrze 77,001, odnoszącego się do tego przejazdu, maszynista podał dwukrotnie sygnał dźwiękowy 'Baczność'. Pierwszy raz o godz. 16:29"
+        }
+      ]
+    },
+    {
+      "name": "1773N",
+      "surfaces": [
+        "1773N",
+        "drogi powiatowej nr 1773N",
+        "drogą powiatową nr 1773N"
+      ],
+      "category": "road",
+      "relation": "site",
+      "relation_detail": "road at level crossing",
+      "confidence": 1.0,
+      "mentions": [
+        {
+          "surface": "drogi powiatowej nr 1773N",
+          "char_start": 2451,
+          "char_end": 2477,
+          "heading": "1.3. Opis miejsca zdarzenia, z uwzględnieniem warunków meteorologicznych i geograficznych w momencie zdarzenia oraz ewentualnych prac prowadzonych na miejscu zdarzenia lub w pobliżu miejsca zdarzenia",
+          "page": 11,
+          "evidence": "ia lub w pobliżu miejsca zdarzenia Przejazd kolejowy kategorii D, na którym zaistniało zdarzenie, położony jest w ciągu drogi powiatowej nr 1773N w miejscowości Karwica Mazurska. Współrzędne położenia przejazdu kolejowego 53  37'02'N, 21  26'32'E. Nawie"
+        },
+        {
+          "surface": "1773N",
+          "char_start": 2472,
+          "char_end": 2477,
+          "heading": "1.3. Opis miejsca zdarzenia, z uwzględnieniem warunków meteorologicznych i geograficznych w momencie zdarzenia oraz ewentualnych prac prowadzonych na miejscu zdarzenia lub w pobliżu miejsca zdarzenia",
+          "page": 11,
+          "evidence": "sca zdarzenia Przejazd kolejowy kategorii D, na którym zaistniało zdarzenie, położony jest w ciągu drogi powiatowej nr 1773N w miejscowości Karwica Mazurska. Współrzędne położenia przejazdu kolejowego 53  37'02'N, 21  26'32'E. Nawie"
+        },
+        {
+          "surface": "drogą powiatową nr 1773N",
+          "char_start": 7823,
+          "char_end": 7847,
+          "heading": "1.8. Opis odpowiednich części infrastruktury i sygnalizacji - typ toru, zwrotnica, urządzenie zależnościowe, sygnał, systemy ochrony pociągu",
+          "page": 15,
+          "evidence": "ejazd kolejowy: - przejazd kolejowy kategorii D stanowiący skrzyżowanie linii kolejowej nr 219 Olsztyn Główny - Ełk z drogą powiatową nr 1773N, - indywidualny numer identyfikacyjny przejazdu: 219 076 274 (żółta naklejka na Krzyżu św. Andrzeja umieszczona"
+        },
+        {
+          "surface": "1773N",
+          "char_start": 7842,
+          "char_end": 7847,
+          "heading": "1.8. Opis odpowiednich części infrastruktury i sygnalizacji - typ toru, zwrotnica, urządzenie zależnościowe, sygnał, systemy ochrony pociągu",
+          "page": 15,
+          "evidence": "przejazd kolejowy kategorii D stanowiący skrzyżowanie linii kolejowej nr 219 Olsztyn Główny - Ełk z drogą powiatową nr 1773N, - indywidualny numer identyfikacyjny przejazdu: 219 076 274 (żółta naklejka na Krzyżu św. Andrzeja umieszczona"
+        }
+      ]
+    },
+    {
+      "name": "Karwica Mazurska",
+      "surfaces": [
+        "Karwica Mazurska"
+      ],
+      "category": "settlement",
+      "relation": "site",
+      "relation_detail": "settlement of accident site",
+      "confidence": 1.0,
+      "mentions": [
+        {
+          "surface": "Karwica Mazurska",
+          "char_start": 2496,
+          "char_end": 2513,
+          "heading": "1.3. Opis miejsca zdarzenia, z uwzględnieniem warunków meteorologicznych i geograficznych w momencie zdarzenia oraz ewentualnych prac prowadzonych na miejscu zdarzenia lub w pobliżu miejsca zdarzenia",
+          "page": 11,
+          "evidence": "olejowy kategorii D, na którym zaistniało zdarzenie, położony jest w ciągu drogi powiatowej nr 1773N w miejscowości Karwica Mazurska. Współrzędne położenia przejazdu kolejowego 53  37'02'N, 21  26'32'E. Nawierzchnia drogi bitumiczna. Dopuszc"
+        }
+      ]
+    }
+  ]
+}

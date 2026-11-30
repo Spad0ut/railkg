@@ -1,0 +1,3003 @@
+{
+  "doc_id": "FI-5158",
+  "model_version": "gemini-3.7-flash",
+  "entities": [
+    {
+      "name": "Oulu",
+      "surfaces": [
+        "Oulun",
+        "Oulussa",
+        "Ouluun",
+        "Oulusta",
+        "Oulu",
+        "Oulun aseman",
+        "Oulun henkilöasemalle",
+        "Oulun henkilöjunaratapihan",
+        "Oulun tavararatapihan",
+        "Oulun tavararatapihalla",
+        "Oulun tavara -ratapiha",
+        "Oulun ratapiha-alueella",
+        "Oulun ratapihalla"
+      ],
+      "category": "station",
+      "relation": "site",
+      "relation_detail": "station of accident",
+      "confidence": 1.0,
+      "mentions": [
+        {
+          "surface": "Oulun",
+          "char_start": 87,
+          "char_end": 92,
+          "heading": "1.1 Tapahtuma-aika ja -paikka",
+          "page": 5,
+          "evidence": "## 1.1 Tapahtuma-aika ja -paikka Onnettomuus tapahtui lauantaina 13.8.2016 kello 16.49 Oulun tavararatapihan raiteella 118. Kuva 1. Onnettomuus tapahtui Oulun tavararatapihalla. (Kuva: OTKES) ## 1.2 Tapahtumien"
+        },
+        {
+          "surface": "Oulun tavararatapihan",
+          "char_start": 87,
+          "char_end": 108,
+          "heading": "1.1 Tapahtuma-aika ja -paikka",
+          "page": 5,
+          "evidence": "## 1.1 Tapahtuma-aika ja -paikka Onnettomuus tapahtui lauantaina 13.8.2016 kello 16.49 Oulun tavararatapihan raiteella 118. Kuva 1. Onnettomuus tapahtui Oulun tavararatapihalla. (Kuva: OTKES) ## 1.2 Tapahtumien kulku Tavarajuna"
+        },
+        {
+          "surface": "Oulun",
+          "char_start": 153,
+          "char_end": 158,
+          "heading": "1.1 Tapahtuma-aika ja -paikka",
+          "page": 5,
+          "evidence": "Onnettomuus tapahtui lauantaina 13.8.2016 kello 16.49 Oulun tavararatapihan raiteella 118. Kuva 1. Onnettomuus tapahtui Oulun tavararatapihalla. (Kuva: OTKES) ## 1.2 Tapahtumien kulku Tavarajuna 5316 lähti Kemistä kello 15.00 kohti Kontiomäkeä."
+        },
+        {
+          "surface": "Oulun tavararatapihalla",
+          "char_start": 153,
+          "char_end": 176,
+          "heading": "1.1 Tapahtuma-aika ja -paikka",
+          "page": 5,
+          "evidence": "Onnettomuus tapahtui lauantaina 13.8.2016 kello 16.49 Oulun tavararatapihan raiteella 118. Kuva 1. Onnettomuus tapahtui Oulun tavararatapihalla. (Kuva: OTKES) ## 1.2 Tapahtumien kulku Tavarajuna 5316 lähti Kemistä kello 15.00 kohti Kontiomäkeä. Juna koostui kahd"
+        },
+        {
+          "surface": "Oulussa",
+          "char_start": 413,
+          "char_end": 420,
+          "heading": "1.2 Tapahtumien kulku",
+          "page": 5,
+          "evidence": "ahdesta veturista ja 24 tyhjästä puutavaravaunusta. Junalle oli aikataulun mukainen pysähdys kuljettajan vaihtoa varten Oulussa. Junan pituuden ja kuljettajanvaihdoksen yhteydessä olevan kahden tunnin mittaisen pysähdyksen vuoksi kuljettajanvaihdo"
+        },
+        {
+          "surface": "Oulun",
+          "char_start": 574,
+          "char_end": 579,
+          "heading": "1.2 Tapahtumien kulku",
+          "page": 5,
+          "evidence": "hdoksen yhteydessä olevan kahden tunnin mittaisen pysähdyksen vuoksi kuljettajanvaihdos oli suunniteltu toteutettavaksi Oulun Nokelassa sijaitsevalle raiteelle 208. Oulun tavararatapihalla Lyötyssä, Alustassa sekä Nokelassa 1 on käsikäyttöiset v"
+        },
+        {
+          "surface": "Oulun",
+          "char_start": 619,
+          "char_end": 624,
+          "heading": "1.2 Tapahtumien kulku",
+          "page": 5,
+          "evidence": "isen pysähdyksen vuoksi kuljettajanvaihdos oli suunniteltu toteutettavaksi Oulun Nokelassa sijaitsevalle raiteelle 208. Oulun tavararatapihalla Lyötyssä, Alustassa sekä Nokelassa 1 on käsikäyttöiset vaihteet, joten vaihdemiehen on turvattava kul"
+        },
+        {
+          "surface": "Oulun tavararatapihalla",
+          "char_start": 619,
+          "char_end": 642,
+          "heading": "1.2 Tapahtumien kulku",
+          "page": 5,
+          "evidence": "isen pysähdyksen vuoksi kuljettajanvaihdos oli suunniteltu toteutettavaksi Oulun Nokelassa sijaitsevalle raiteelle 208. Oulun tavararatapihalla Lyötyssä, Alustassa sekä Nokelassa 1 on käsikäyttöiset vaihteet, joten vaihdemiehen on turvattava kulkutie. Liikenteeno"
+        },
+        {
+          "surface": "Oulun",
+          "char_start": 1108,
+          "char_end": 1113,
+          "heading": "1.2 Tapahtumien kulku",
+          "page": 5,
+          "evidence": "kulkutien raiteelle 208, raiteiden 185 ja 118 kautta. Liikenteenohjaus välitti viestin edelleen veturinkuljettajalle. 1 Oulun tavara -ratapiha koostuu kahdesta liikenteenohjausalueesta: Alusta ja Nokela . Olemme tässä tutkintaselostuksessa käytt"
+        },
+        {
+          "surface": "Oulun tavara -ratapiha",
+          "char_start": 1108,
+          "char_end": 1130,
+          "heading": "1.2 Tapahtumien kulku",
+          "page": 5,
+          "evidence": "kulkutien raiteelle 208, raiteiden 185 ja 118 kautta. Liikenteenohjaus välitti viestin edelleen veturinkuljettajalle. 1 Oulun tavara -ratapiha koostuu kahdesta liikenteenohjausalueesta: Alusta ja Nokela . Olemme tässä tutkintaselostuksessa käyttäneet Alustan poh"
+        },
+        {
+          "surface": "Oulun",
+          "char_start": 1566,
+          "char_end": 1571,
+          "heading": "1.2 Tapahtumien kulku",
+          "page": 7,
+          "evidence": "alueella sijaitsee sen niminen vaihdekoppi. Kuva 2. Liikenteenohjaaja määräsi vaihdemiehen turvaamaan junalle kulkutien Oulun aseman raiteelta 185 Nokelan raiteelle 208. Junan kulkema matka esitetty vihreällä yhtenäisellä viivalla ja loput suunn"
+        },
+        {
+          "surface": "Oulun aseman",
+          "char_start": 1566,
+          "char_end": 1578,
+          "heading": "1.2 Tapahtumien kulku",
+          "page": 7,
+          "evidence": "alueella sijaitsee sen niminen vaihdekoppi. Kuva 2. Liikenteenohjaaja määräsi vaihdemiehen turvaamaan junalle kulkutien Oulun aseman raiteelta 185 Nokelan raiteelle 208. Junan kulkema matka esitetty vihreällä yhtenäisellä viivalla ja loput suunnitellus"
+        },
+        {
+          "surface": "Oulusta",
+          "char_start": 3902,
+          "char_end": 3909,
+          "heading": "1.2 Tapahtumien kulku",
+          "page": 8,
+          "evidence": "n pelastusyksiköitä riskinarvion perusteella. Kohteeseen hälytettiin pelastustoiminnanjohtaja ja neljä pelastusyksikköä Oulusta, yksi pelastusyksikkö Kempeleestä, sekä kaksi ambulanssia Oulusta. Ensimmäiset kolme pelastusyksikköä saapuivat onnetto"
+        },
+        {
+          "surface": "Oulusta",
+          "char_start": 3968,
+          "char_end": 3975,
+          "heading": "1.2 Tapahtumien kulku",
+          "page": 8,
+          "evidence": "in pelastustoiminnanjohtaja ja neljä pelastusyksikköä Oulusta, yksi pelastusyksikkö Kempeleestä, sekä kaksi ambulanssia Oulusta. Ensimmäiset kolme pelastusyksikköä saapuivat onnettomuuspaikalle kello 17.03. Ensihoitoyksiköt saapuivat hätäkeskuksen"
+        },
+        {
+          "surface": "Oulun",
+          "char_start": 4390,
+          "char_end": 4395,
+          "heading": "1.2 Tapahtumien kulku",
+          "page": 8,
+          "evidence": "kunnes oikea kohde selviää ja sinne meno on turvallista. Veturinkuljettaja siirrettiin ratapiha-alueelta ambulanssilla Oulun Yliopistolliseen sairaalaan saamaan hoitoa. Pelastustoimintaa onnettomuuspaikalla johti päivystävä palomestari ROK30. O"
+        },
+        {
+          "surface": "Oulun",
+          "char_start": 6073,
+          "char_end": 6078,
+          "heading": "1.4 Viestintä",
+          "page": 10,
+          "evidence": "uuden jälkeen, että kyse olisi ollut kahden tavarajunan törmäyksestä. Esimerkiksi Yle-uutiset uutisoi kello 17.51, että Oulun ratapiha-alueella on tapahtunut raideliikenneonnettomuus, jossa tavarajuna törmäsi toisen tavarajunan perään. Uutisen m"
+        },
+        {
+          "surface": "Oulun ratapiha-alueella",
+          "char_start": 6073,
+          "char_end": 6096,
+          "heading": "1.4 Viestintä",
+          "page": 10,
+          "evidence": "uuden jälkeen, että kyse olisi ollut kahden tavarajunan törmäyksestä. Esimerkiksi Yle-uutiset uutisoi kello 17.51, että Oulun ratapiha-alueella on tapahtunut raideliikenneonnettomuus, jossa tavarajuna törmäsi toisen tavarajunan perään. Uutisen mukaan toisen vetur"
+        },
+        {
+          "surface": "Oulun",
+          "char_start": 6521,
+          "char_end": 6526,
+          "heading": "1.4 Viestintä",
+          "page": 10,
+          "evidence": "oksen tietoihin nojautuen ensin kello 17.59 ja uudelleen kello 20.17, että tavarajuna törmäsi toisen tavarajunan perään Oulun ratapihalla ja että törmänneen veturin kuljettaja loukkaantui tilanteessa lievästi. Molempien junien kerrottiin kuljett"
+        },
+        {
+          "surface": "Oulun ratapihalla",
+          "char_start": 6521,
+          "char_end": 6538,
+          "heading": "1.4 Viestintä",
+          "page": 10,
+          "evidence": "oksen tietoihin nojautuen ensin kello 17.59 ja uudelleen kello 20.17, että tavarajuna törmäsi toisen tavarajunan perään Oulun ratapihalla ja että törmänneen veturin kuljettaja loukkaantui tilanteessa lievästi. Molempien junien kerrottiin kuljettaneen puutav"
+        },
+        {
+          "surface": "Oulun",
+          "char_start": 8879,
+          "char_end": 8884,
+          "heading": "2.1 Paikkatutkinta",
+          "page": 11,
+          "evidence": ". Tutkijat kartoittivat onnettomuusalueen, sen laajuuden ja vahinkojen suuruuden. Paikalle pyydettiin virka-apupyyntönä Oulun rikostutkimuskeskuksen tutkijat, joka muun muassa valokuvasivat onnettomuusalueen radio-ohjattavalla pienoishelikopteri"
+        },
+        {
+          "surface": "Oulun",
+          "char_start": 9240,
+          "char_end": 9245,
+          "heading": "2.1 Paikkatutkinta",
+          "page": 11,
+          "evidence": "uvan 13.8.2016 kello 21.35, mutta samalla päätettiin pimeyden vuoksi jatkaa tapahtumapaikkatutkintaa seuraavana aamuna. Oulun tavararatapiha on jaettu pohjoisesta päin lueteltuna kahteen alueeseen: Alusta ja Nokela . Ratapiha sijaitsee tiheästi"
+        },
+        {
+          "surface": "Oulun",
+          "char_start": 10729,
+          "char_end": 10734,
+          "heading": "2.1 Paikkatutkinta",
+          "page": 12,
+          "evidence": "ohtaa raiteiden 119 ja 118 välistä kuvattuna. (Kuva: Poliisi) Tutkintaryhmä kävi uudelleen onnettomuuspaikalla ja tutki Oulun varikolla vaurioituneen veturin 16.8.2016. Onnettomuuspaikalle jääneistä veturin ohjaamon jarrukahvoista selvisi, että"
+        },
+        {
+          "surface": "Oulun",
+          "char_start": 11527,
+          "char_end": 11532,
+          "heading": "2.1 Paikkatutkinta",
+          "page": 14,
+          "evidence": "nnettomuuspaikkaa vaihteen V111 kohdalta, jossa vaihdemies pysäytti auton ja katsoi raiteen 118 suuntaan. (Kuva: OTKES) Oulun varikolla veturia tutkittaessa selvisi, että ajopöytä oli työntynyt lähes kuljettajan istuimen selkänojaa vasten ja ist"
+        },
+        {
+          "surface": "Ouluun",
+          "char_start": 13239,
+          "char_end": 13245,
+          "heading": "2.2.1 Ratapihatyönohjaajan toiminta",
+          "page": 16,
+          "evidence": "seen ja pyysi katkaisemaan sähköt radalta. Seuraavaksi hän soitti operaatiokeskukseen ja pyysi, että tavarajunaliikenne Ouluun keskeytettäisiin. Katsottuaan näytöltään ratapihan valvontakameran näyttämän ja varmistaakseen tilanteen sekä pelastusr"
+        },
+        {
+          "surface": "Oulun",
+          "char_start": 13554,
+          "char_end": 13559,
+          "heading": "2.2.3 Vaihdemiehen toiminta",
+          "page": 16,
+          "evidence": "mäyspaikalle, jossa muun muassa puhallutti vaihdemiehen. Puhallutuksen tulos oli 0,0 ‰. ## 2.2.3 Vaihdemiehen toiminta Oulun tavararatapihan Alustan vaihdemies aloitti lauantain työvuoronsa kello 12.45 oltuaan edeltävät päivät torstain ja perja"
+        },
+        {
+          "surface": "Oulun tavararatapihan",
+          "char_start": 13554,
+          "char_end": 13575,
+          "heading": "2.2.3 Vaihdemiehen toiminta",
+          "page": 16,
+          "evidence": "mäyspaikalle, jossa muun muassa puhallutti vaihdemiehen. Puhallutuksen tulos oli 0,0 ‰. ## 2.2.3 Vaihdemiehen toiminta Oulun tavararatapihan Alustan vaihdemies aloitti lauantain työvuoronsa kello 12.45 oltuaan edeltävät päivät torstain ja perjantain vapaalla."
+        },
+        {
+          "surface": "Oulussa",
+          "char_start": 17230,
+          "char_end": 17237,
+          "heading": "2.2.4 Veturinkuljettajan toiminta",
+          "page": 17,
+          "evidence": "eltua aikaisemmin kahden veturin yhteen kytkemisen vuoksi. Junalle oli suunniteltu pysähdys kuljettajanvaihdosta varten Oulussa aikataulun mukaan kello 17.09. Kuljettajanvaihdon jälkeen veturinkuljettajan oli määrä palata kaksi tuntia myöhemmin lä"
+        },
+        {
+          "surface": "Oulusta",
+          "char_start": 17374,
+          "char_end": 17381,
+          "heading": "2.2.4 Veturinkuljettajan toiminta",
+          "page": 17,
+          "evidence": "n kello 17.09. Kuljettajanvaihdon jälkeen veturinkuljettajan oli määrä palata kaksi tuntia myöhemmin lähtevällä junalla Oulusta Kemiin. Veturinkuljettaja tiedusteli kello 16.09 liikenteenohjaajalta tulevasta kuljettajanvaihdosta, saaden vastauksen"
+        },
+        {
+          "surface": "Oulun",
+          "char_start": 19625,
+          "char_end": 19630,
+          "heading": "2.5 Turvalaitteet",
+          "page": 18,
+          "evidence": "Obrk-vaunua ja yksi Hkba-välivaunu. Vaunuryhmä oli pituudeltaan 389 metriä ja painoi 593 tonnia. ## 2.5 Turvalaitteet Oulun henkilöjunaratapihan vaihteet ovat sähköisesti käännettäviä ja niissä on sähköinen asennonvalvonta. Liikenteenohjaaja o"
+        },
+        {
+          "surface": "Oulun henkilöjunaratapihan",
+          "char_start": 19625,
+          "char_end": 19651,
+          "heading": "2.5 Turvalaitteet",
+          "page": 18,
+          "evidence": "Obrk-vaunua ja yksi Hkba-välivaunu. Vaunuryhmä oli pituudeltaan 389 metriä ja painoi 593 tonnia. ## 2.5 Turvalaitteet Oulun henkilöjunaratapihan vaihteet ovat sähköisesti käännettäviä ja niissä on sähköinen asennonvalvonta. Liikenteenohjaaja ohjaa näitä vaihteita"
+        },
+        {
+          "surface": "Oulun",
+          "char_start": 20910,
+          "char_end": 20915,
+          "heading": "2.8.2 Henkilöt",
+          "page": 20,
+          "evidence": "illa. Kuljettajan terveydentila oli hyvä. Junaa 5316 hän ei ollut kuljettanut aikaisemmin, mutta Sr1-veturi samoin kuin Oulun ratapihakin olivat hänelle tuttuja. Koulutuksissa ei ollut puutteita eikä koulutuksiin liittyvissä liikenneturvallisuud"
+        },
+        {
+          "surface": "Oulun",
+          "char_start": 21646,
+          "char_end": 21651,
+          "heading": "2.8.2 Henkilöt",
+          "page": 20,
+          "evidence": "yksessä, jossa hänen oli tehtävä hätäjarrutus yhteentörmäyksen välttämiseksi. Vaihdemiehen tehtävässä oli VR Transpoint Oulun palveluksessa oleva 38-vuotias mies. Hänellä oli vaihtotyönjohtajan pätevyys sekä perehdytys ja koulutus vaihdemiehen t"
+        },
+        {
+          "surface": "Oulun",
+          "char_start": 22418,
+          "char_end": 22423,
+          "heading": "2.8.2 Henkilöt",
+          "page": 20,
+          "evidence": "varmistaa, että vaihteet ovat oikeissa asennoissa ja kyseinen raide on vapaana. Ratapihatyönohjaajana oli VR Transpoint Oulun palveluksessa oleva 45-vuotias mieshenkilö. Hän oli toiminut nykyisessä tehtävässään noin neljä vuotta. Kokemusta rauta"
+        },
+        {
+          "surface": "Oulun",
+          "char_start": 22865,
+          "char_end": 22870,
+          "heading": "2.8.2 Henkilöt",
+          "page": 20,
+          "evidence": "vänä oli suunnitella päivystäjän työt, junien kokoonpanot sekä tuloja lähtöraiteet. Junaliikennettä ohjasi Finrail Oy:n Oulun ohjauspalvelukeskuksessa työskentelevä 58vuotias mies. Hän ohjasi junan liikennettä 5316 lähtöpaikasta Kemistä lähtien."
+        },
+        {
+          "surface": "Oulun",
+          "char_start": 28958,
+          "char_end": 28963,
+          "heading": "2.10.3Liikenteenohjauksen puhetallenteet",
+          "page": 23,
+          "evidence": "ja kertoo alkavansa turvaamaan kulkutietä. = Hätäkeskuspäivystäjä tiedustelee liikenteenohjaajalta, onko heillä tietoa Oulun ratapihalla tapahtuneesta kahden junan törmäyksestä ja saadaanko paikalta liikenne poikki. Hätäkes- kuspäivystäjä kerto"
+        },
+        {
+          "surface": "Oulun ratapihalla",
+          "char_start": 28958,
+          "char_end": 28975,
+          "heading": "2.10.3Liikenteenohjauksen puhetallenteet",
+          "page": 23,
+          "evidence": "ja kertoo alkavansa turvaamaan kulkutietä. = Hätäkeskuspäivystäjä tiedustelee liikenteenohjaajalta, onko heillä tietoa Oulun ratapihalla tapahtuneesta kahden junan törmäyksestä ja saadaanko paikalta liikenne poikki. Hätäkes- kuspäivystäjä kertoo ainakin to"
+        },
+        {
+          "surface": "Oulun",
+          "char_start": 30378,
+          "char_end": 30383,
+          "heading": "2.10.6Muut tallenteet",
+          "page": 24,
+          "evidence": "aaja tiedustelee myös kuljettajan tilannetta ja vaihdemies kertoo juuri jututta- vansa häntä. ## 2.10.6Muut tallenteet Oulun tavararatapihalla oli onnettomuushetkellä yksi tallentava valvontakamera suunnattuna onnettomuuspaikan suuntaan. Valvon"
+        },
+        {
+          "surface": "Oulun tavararatapihalla",
+          "char_start": 30378,
+          "char_end": 30401,
+          "heading": "2.10.6Muut tallenteet",
+          "page": 24,
+          "evidence": "aaja tiedustelee myös kuljettajan tilannetta ja vaihdemies kertoo juuri jututta- vansa häntä. ## 2.10.6Muut tallenteet Oulun tavararatapihalla oli onnettomuushetkellä yksi tallentava valvontakamera suunnattuna onnettomuuspaikan suuntaan. Valvontakameran kellonai"
+        },
+        {
+          "surface": "Oulussa",
+          "char_start": 33704,
+          "char_end": 33711,
+          "heading": "2.11.3Finrail Oy:n turvallisuusjohtamisjärjestelmä",
+          "page": 27,
+          "evidence": "jotka Liikennevirasto ostaa Finrail Oy:ltä, hoidetaan kauko-ohjauksella mutta myös vaihdemiesja asetinlaitetoimintana. Oulussa Finrail Oy ostaa nämä alihankinnan kautta VR Transpointilta. Onnettomuushetkellä VR Transpointin vaihdemies toimi siten"
+        },
+        {
+          "surface": "Oulussa",
+          "char_start": 38718,
+          "char_end": 38725,
+          "heading": "2.12 Määräykset ja ohjeet",
+          "page": 29,
+          "evidence": "mukaan niiden ratapihojen osalta, joilla ei ole otettu voimaan rajoitetun liikenteenohjauksen menettelyitä, esimerkiksi Oulussa, noudatetaan kuitenkin työnjaon osalta kumottua Liikenneviraston ohjetta ratapihojen liikenteenohjauksesta (Dnro 5888/1"
+        },
+        {
+          "surface": "Oulun",
+          "char_start": 42566,
+          "char_end": 42571,
+          "heading": "2.12 Määräykset ja ohjeet",
+          "page": 30,
+          "evidence": "turimiehistön, työkoneenkuljettajan sekä palokunnan tai pelastusyksikköön kuuluvan henkilön velvollisuus. VR Transpoint Oulun työohjeet mukaan Alustan vaihdepiirissä Lyötyn puoleisen pään jäädessä miehittämättömäksi, on Lyötyn vaihdemiehen ennen"
+        },
+        {
+          "surface": "Oulun",
+          "char_start": 45590,
+          "char_end": 45595,
+          "heading": "3.1.1 Junan kulku ja pysähtymispaikasta päättäminen",
+          "page": 34,
+          "evidence": ". ## 3.1.1 Junan kulku ja pysähtymispaikasta päättäminen Tyhjä tavarajuna oli matkalla suunnitelman mukaisesti Kemistä Oulun kautta Kontiomäelle. Kuljettajien työvuorojärjestelyjen vuoksi Ouluun oli suunniteltu kuljettajan vaihto. Junan kuljett"
+        },
+        {
+          "surface": "Ouluun",
+          "char_start": 45659,
+          "char_end": 45665,
+          "heading": "3.1.1 Junan kulku ja pysähtymispaikasta päättäminen",
+          "page": 34,
+          "evidence": "ajuna oli matkalla suunnitelman mukaisesti Kemistä Oulun kautta Kontiomäelle. Kuljettajien työvuorojärjestelyjen vuoksi Ouluun oli suunniteltu kuljettajan vaihto. Junan kuljettaja otti radiolla yhteyttä liikenteenohjaajaan ja kertoi kuljettajanva"
+        },
+        {
+          "surface": "Oulun",
+          "char_start": 46169,
+          "char_end": 46174,
+          "heading": "3.1.1 Junan kulku ja pysähtymispaikasta päättäminen",
+          "page": 34,
+          "evidence": ", joka hyväksyi ehdotuksen. Juna oli pituudeltaan 525 metriä. Suuren pituutensa vuoksi juna ei mahtunut pysäytettäväksi Oulun henkilöasemalle. Vaikka juna olisi mahtunut pysähtymään henkilöasemalle, olisi kahden tunnin seisonta-aika häirinnyt me"
+        },
+        {
+          "surface": "Oulun henkilöasemalle",
+          "char_start": 46169,
+          "char_end": 46190,
+          "heading": "3.1.1 Junan kulku ja pysähtymispaikasta päättäminen",
+          "page": 34,
+          "evidence": ", joka hyväksyi ehdotuksen. Juna oli pituudeltaan 525 metriä. Suuren pituutensa vuoksi juna ei mahtunut pysäytettäväksi Oulun henkilöasemalle. Vaikka juna olisi mahtunut pysähtymään henkilöasemalle, olisi kahden tunnin seisonta-aika häirinnyt merkittävästi muut"
+        },
+        {
+          "surface": "Oulun",
+          "char_start": 46408,
+          "char_end": 46413,
+          "heading": "3.1.2 Kulkutien valinta",
+          "page": 34,
+          "evidence": "nyt merkittävästi muuta liikennettä. ## 3.1.2 Kulkutien valinta Junalle 5316 oli haettu ja myönnetty kapasiteetti ajaa Oulun tavararatapihalle junana. Liikenteenohjaaja toteutti myönnettyä kapasiteettia ja määräsi vaihdemiehen turvaamaan junaku"
+        },
+        {
+          "surface": "Oulussa",
+          "char_start": 49476,
+          "char_end": 49483,
+          "heading": "3.1.2 Kulkutien valinta",
+          "page": 35,
+          "evidence": "tiedon vaihteiden asennoista Lyötyssä. Tätä ei ole ohjeistettu, mutta se on muodostunut vakiintuneeksi toimintatavaksi Oulussa. Tieto tavararatapihan raiteiden varaustilanteesta oli myös ratapihatyönohjaajalla, koska hänen tehtäviinsä kuului muun"
+        },
+        {
+          "surface": "Oulun",
+          "char_start": 51331,
+          "char_end": 51336,
+          "heading": "3.1.3 Kulkutien turvaaminen",
+          "page": 35,
+          "evidence": "yksittäisen vaihdemiehen harkinnan varaan. Ohjeistus kulkutien vapaanaolon varmistamisesta on ylimalkainen ja menettely Oulun tavararatapihalla on muotoutunut käytännön työssä. Vakiintuneen käytännön mukaisesti vaihemies siirtyi ensin junatoimis"
+        },
+        {
+          "surface": "Oulun tavararatapihalla",
+          "char_start": 51331,
+          "char_end": 51354,
+          "heading": "3.1.3 Kulkutien turvaaminen",
+          "page": 35,
+          "evidence": "yksittäisen vaihdemiehen harkinnan varaan. Ohjeistus kulkutien vapaanaolon varmistamisesta on ylimalkainen ja menettely Oulun tavararatapihalla on muotoutunut käytännön työssä. Vakiintuneen käytännön mukaisesti vaihemies siirtyi ensin junatoimistorakennuksesta kä"
+        },
+        {
+          "surface": "Oulun",
+          "char_start": 58814,
+          "char_end": 58819,
+          "heading": "4.1 Toteamukset",
+          "page": 43,
+          "evidence": "kuljettajien taukotilaa ja junan seisonta-aika oli kaksi tuntia eikä sitä voitu junan suuren pituuden vuoksi toteuttaa Oulun henkilöasemalla. 3. Raiteen 185 jälkeen ratapihalla on käsikäyttöiset vaihteet. Vaihteissa ei ole asennonvalvontaa eikä"
+        }
+      ]
+    },
+    {
+      "name": "Alusta",
+      "surfaces": [
+        "Alustassa",
+        "Alustan",
+        "Alusta"
+      ],
+      "category": "shunting yard",
+      "relation": "site",
+      "relation_detail": "yard area of accident",
+      "confidence": 1.0,
+      "mentions": [
+        {
+          "surface": "Alustassa",
+          "char_start": 653,
+          "char_end": 662,
+          "heading": "1.2 Tapahtumien kulku",
+          "page": 5,
+          "evidence": "nvaihdos oli suunniteltu toteutettavaksi Oulun Nokelassa sijaitsevalle raiteelle 208. Oulun tavararatapihalla Lyötyssä, Alustassa sekä Nokelassa 1 on käsikäyttöiset vaihteet, joten vaihdemiehen on turvattava kulkutie. Liikenteenohjaus otti yhteyttä"
+        },
+        {
+          "surface": "Alustan",
+          "char_start": 782,
+          "char_end": 789,
+          "heading": "1.2 Tapahtumien kulku",
+          "page": 5,
+          "evidence": "sekä Nokelassa 1 on käsikäyttöiset vaihteet, joten vaihdemiehen on turvattava kulkutie. Liikenteenohjaus otti yhteyttä Alustan vaihdemieheen kello 16.15 ja määräsi häntä turvaamaan kulkutien junalle raiteelle 208. Vaihdemiehenä työskennellyt rata"
+        },
+        {
+          "surface": "Alusta",
+          "char_start": 1174,
+          "char_end": 1180,
+          "heading": "1.2 Tapahtumien kulku",
+          "page": 5,
+          "evidence": "jaus välitti viestin edelleen veturinkuljettajalle. 1 Oulun tavara -ratapiha koostuu kahdesta liikenteenohjausalueesta: Alusta ja Nokela . Olemme tässä tutkintaselostuksessa käyttäneet Alustan pohjoispään vaihdealueesta nimitystä Lyötty pohjoisja"
+        },
+        {
+          "surface": "Alustan",
+          "char_start": 1239,
+          "char_end": 1246,
+          "heading": "1.2 Tapahtumien kulku",
+          "page": 5,
+          "evidence": "a -ratapiha koostuu kahdesta liikenteenohjausalueesta: Alusta ja Nokela . Olemme tässä tutkintaselostuksessa käyttäneet Alustan pohjoispään vaihdealueesta nimitystä Lyötty pohjoisja eteläpään erottamiseksi toisistaan ja koska paikallisesti sitä ku"
+        },
+        {
+          "surface": "Alusta",
+          "char_start": 9318,
+          "char_end": 9324,
+          "heading": "2.1 Paikkatutkinta",
+          "page": 11,
+          "evidence": "pahtumapaikkatutkintaa seuraavana aamuna. Oulun tavararatapiha on jaettu pohjoisesta päin lueteltuna kahteen alueeseen: Alusta ja Nokela . Ratapiha sijaitsee tiheästi asutun alueen keskellä. Alustan alueella osa raiteista kaartaa pohjoisen suunna"
+        },
+        {
+          "surface": "Alustan",
+          "char_start": 9389,
+          "char_end": 9396,
+          "heading": "2.1 Paikkatutkinta",
+          "page": 11,
+          "evidence": "u pohjoisesta päin lueteltuna kahteen alueeseen: Alusta ja Nokela . Ratapiha sijaitsee tiheästi asutun alueen keskellä. Alustan alueella osa raiteista kaartaa pohjoisen suunnasta tultaessa vasemmalle. Alustan alueella on 21 raidetta, joista 19 on"
+        },
+        {
+          "surface": "Alustan",
+          "char_start": 9470,
+          "char_end": 9477,
+          "heading": "2.1 Paikkatutkinta",
+          "page": 11,
+          "evidence": "itsee tiheästi asutun alueen keskellä. Alustan alueella osa raiteista kaartaa pohjoisen suunnasta tultaessa vasemmalle. Alustan alueella on 21 raidetta, joista 19 on läpiajettavia. Onnettomuus tapahtui raiteella 118. Junan kulkusuunnassa oikealla"
+        },
+        {
+          "surface": "Alustan",
+          "char_start": 12885,
+          "char_end": 12892,
+          "heading": "2.2.1 Ratapihatyönohjaajan toiminta",
+          "page": 15,
+          "evidence": "aa tarkempia ohjeita vaihdemiehelle turvattavasta tiestä, mutta tällä kertaa hän ei katsonut sitä tarpeelliseksi, koska Alustan alueella oli käytössä neljä vapaata raidetta. Ratapihatyönohjaaja oli törmäyksen sattuessa palannut taukohuoneesta työp"
+        },
+        {
+          "surface": "Alustan",
+          "char_start": 13576,
+          "char_end": 13583,
+          "heading": "2.2.3 Vaihdemiehen toiminta",
+          "page": 16,
+          "evidence": "un muassa puhallutti vaihdemiehen. Puhallutuksen tulos oli 0,0 ‰. ## 2.2.3 Vaihdemiehen toiminta Oulun tavararatapihan Alustan vaihdemies aloitti lauantain työvuoronsa kello 12.45 oltuaan edeltävät päivät torstain ja perjantain vapaalla. Perjanta"
+        },
+        {
+          "surface": "Alustan",
+          "char_start": 15676,
+          "char_end": 15683,
+          "heading": "2.2.3 Vaihdemiehen toiminta",
+          "page": 17,
+          "evidence": ", että raide 118 on vapaa, vaihdemies palasi junatoimistolle ja tarkisti ulkona ollessaan silmämääräisesti vielä kerran Alustan eteläpään vaihteet. Lopulta hän kello 16.36 ilmoitti Nokelan vaihdemiehelle, että kulkutie junalle 5316 on turvattu rai"
+        },
+        {
+          "surface": "Alusta",
+          "char_start": 26812,
+          "char_end": 26818,
+          "heading": "2.10.3Liikenteenohjauksen puhetallenteet",
+          "page": 23,
+          "evidence": "too, että suunnitelmia on jo tehty ja ilmoittaa lähempänä Oulua tarkemmin. 16.36.41, liikenteen- ohjaaja = vaihdemies, Alusta. 16.36.41, vaihdemies, Alusta = vaihdemies, Nokela. 16.36.41, Liikenteenohjaaja määrää vaihdemiehen turvaamaan kulkutie"
+        },
+        {
+          "surface": "Alusta",
+          "char_start": 26842,
+          "char_end": 26848,
+          "heading": "2.10.3Liikenteenohjauksen puhetallenteet",
+          "page": 23,
+          "evidence": "ehty ja ilmoittaa lähempänä Oulua tarkemmin. 16.36.41, liikenteen- ohjaaja = vaihdemies, Alusta. 16.36.41, vaihdemies, Alusta = vaihdemies, Nokela. 16.36.41, Liikenteenohjaaja määrää vaihdemiehen turvaamaan kulkutien junalle 5316 raiteelle 208."
+        },
+        {
+          "surface": "Alustan",
+          "char_start": 27164,
+          "char_end": 27171,
+          "heading": "2.10.3Liikenteenohjauksen puhetallenteet",
+          "page": 23,
+          "evidence": "vaille. Vaihdemies kertoo keskustelevansa asiasta ratapihaohjauksen kanssa ja kertoo alkavansa turvaamaan kulkutietä. = Alustan vaihdemies ilmoittaa Nokelan vaihdemiehelle turvaa- vansa junalle 5316 kulkutien raiteelle 208.. 16.37.01, liikenteen-"
+        },
+        {
+          "surface": "Alusta",
+          "char_start": 27313,
+          "char_end": 27319,
+          "heading": "2.10.3Liikenteenohjauksen puhetallenteet",
+          "page": 23,
+          "evidence": "Nokelan vaihdemiehelle turvaa- vansa junalle 5316 kulkutien raiteelle 208.. 16.37.01, liikenteen- ohjaaja = vaihdemies, Alusta. 16.37.01, vaihdemies, Alusta = liikenteen- ohjaaja. 16.37.01, Liikenteenohjaaja määrää vaihdemiehen turvaamaan kulku"
+        },
+        {
+          "surface": "Alusta",
+          "char_start": 27343,
+          "char_end": 27349,
+          "heading": "2.10.3Liikenteenohjauksen puhetallenteet",
+          "page": 23,
+          "evidence": "vansa junalle 5316 kulkutien raiteelle 208.. 16.37.01, liikenteen- ohjaaja = vaihdemies, Alusta. 16.37.01, vaihdemies, Alusta = liikenteen- ohjaaja. 16.37.01, Liikenteenohjaaja määrää vaihdemiehen turvaamaan kulkutien junalle 5316 raiteelle 20"
+        },
+        {
+          "surface": "Alustan",
+          "char_start": 27668,
+          "char_end": 27675,
+          "heading": "2.10.3Liikenteenohjauksen puhetallenteet",
+          "page": 23,
+          "evidence": "vaille. Vaihdemies kertoo keskustelevansa asiasta ratapihaohjauksen kanssa ja kertoo alkavansa turvaamaan kulkutietä. = Alustan vaihdemies ilmoittaa turvanneensa 5316:n 185 kautta, 118 ja 208:lle. Liikenteenohjaaja toistaa turvatun kulkutien ja ke"
+        },
+        {
+          "surface": "Alusta",
+          "char_start": 27909,
+          "char_end": 27915,
+          "heading": "2.10.3Liikenteenohjauksen puhetallenteet",
+          "page": 23,
+          "evidence": "ja kertoo laittavansa 5316:n junana sinne.. 16.43.19, liikenteen- ohjaaja = liikenteen- ohjaaja. 16.43.19, vaihdemies, Alusta = veturinkul- jettaja. 16.43.19, Liikenteenohjaaja määrää vaihdemiehen turvaamaan kulkutien junalle 5316 raiteelle 20"
+        },
+        {
+          "surface": "Alusta",
+          "char_start": 28559,
+          "char_end": 28565,
+          "heading": "2.10.3Liikenteenohjauksen puhetallenteet",
+          "page": 23,
+          "evidence": "Kuljettaja toistaa annetun ilmoituksen.. 16.57.26, liikenteen- ohjaaja = hätäkeskus- päivystäjä. 16.57.26, vaihdemies, Alusta = liikenteen- ohjaaja. 16.57.26, Liikenteenohjaaja määrää vaihdemiehen turvaamaan kulkutien junalle 5316 raiteelle 20"
+        },
+        {
+          "surface": "Alusta",
+          "char_start": 29569,
+          "char_end": 29575,
+          "heading": "2.10.3Liikenteenohjauksen puhetallenteet",
+          "page": 23,
+          "evidence": "ella on sähköt, mutta tavararatapihalla ei.. 17.00.02, liikenteen- ohjaaja = liikenteen- ohjaaja. 17.00.02, vaihdemies, Alusta = vaihdemies, Alusta. 17.00.02, Liikenteenohjaaja määrää vaihdemiehen turvaamaan kulkutien junalle 5316 raiteelle 208."
+        },
+        {
+          "surface": "Alusta",
+          "char_start": 29590,
+          "char_end": 29596,
+          "heading": "2.10.3Liikenteenohjauksen puhetallenteet",
+          "page": 23,
+          "evidence": "tavararatapihalla ei.. 17.00.02, liikenteen- ohjaaja = liikenteen- ohjaaja. 17.00.02, vaihdemies, Alusta = vaihdemies, Alusta. 17.00.02, Liikenteenohjaaja määrää vaihdemiehen turvaamaan kulkutien junalle 5316 raiteelle 208. Liikenteenohjaaja san"
+        },
+        {
+          "surface": "Alustan",
+          "char_start": 42589,
+          "char_end": 42596,
+          "heading": "2.12 Määräykset ja ohjeet",
+          "page": 30,
+          "evidence": "nkuljettajan sekä palokunnan tai pelastusyksikköön kuuluvan henkilön velvollisuus. VR Transpoint Oulun työohjeet mukaan Alustan vaihdepiirissä Lyötyn puoleisen pään jäädessä miehittämättömäksi, on Lyötyn vaihdemiehen ennen poistumistaan turvattava"
+        },
+        {
+          "surface": "Alustan",
+          "char_start": 42872,
+          "char_end": 42879,
+          "heading": "2.12 Määräykset ja ohjeet",
+          "page": 30,
+          "evidence": "V141 suoralle raiteelle ja vaihde V115 poikkeavalle raiteelle. Turvaaminen ja vaihdemiehen poistuminen on ilmoitettava Alustan ratapihan liikenteenohjaukselle. VR Transpointin vaihdemiesten vuoronvaihdon tarkastuslistan mukaan vuoronvaihdon yhtey"
+        },
+        {
+          "surface": "Alustan",
+          "char_start": 47474,
+          "char_end": 47481,
+          "heading": "3.1.2 Kulkutien valinta",
+          "page": 34,
+          "evidence": "määräsi vaihdemiehen turvaamaan junakulkutien raiteelle 208, koska vaihteet eivät ole liikenteenohjaajan ohjattavissa. Alustan alueella oli tapahtumahetkellä käytössä neljä tyhjää läpiajettavaa raidetta. Vaihdemies päätti turvata kulkutien raitee"
+        }
+      ]
+    },
+    {
+      "name": "raide 118",
+      "surfaces": [
+        "raiteella 118",
+        "raiteelle 118",
+        "raide 118",
+        "raiteen 118",
+        "118"
+      ],
+      "category": "track",
+      "relation": "site",
+      "relation_detail": "track of collision",
+      "confidence": 1.0,
+      "mentions": [
+        {
+          "surface": "raiteella 118",
+          "char_start": 109,
+          "char_end": 122,
+          "heading": "1.1 Tapahtuma-aika ja -paikka",
+          "page": 5,
+          "evidence": "## 1.1 Tapahtuma-aika ja -paikka Onnettomuus tapahtui lauantaina 13.8.2016 kello 16.49 Oulun tavararatapihan raiteella 118. Kuva 1. Onnettomuus tapahtui Oulun tavararatapihalla. (Kuva: OTKES) ## 1.2 Tapahtumien kulku Tavarajuna 5316 lähti Ke"
+        },
+        {
+          "surface": "118",
+          "char_start": 119,
+          "char_end": 122,
+          "heading": "1.1 Tapahtuma-aika ja -paikka",
+          "page": 5,
+          "evidence": "## 1.1 Tapahtuma-aika ja -paikka Onnettomuus tapahtui lauantaina 13.8.2016 kello 16.49 Oulun tavararatapihan raiteella 118. Kuva 1. Onnettomuus tapahtui Oulun tavararatapihalla. (Kuva: OTKES) ## 1.2 Tapahtumien kulku Tavarajuna 5316 lähti Ke"
+        },
+        {
+          "surface": "118",
+          "char_start": 1030,
+          "char_end": 1033,
+          "heading": "1.2 Tapahtumien kulku",
+          "page": 5,
+          "evidence": "ihatyöntekijä ilmoitti kello 16.37 liikenteenohjaukselle turvanneensa junalle kulkutien raiteelle 208, raiteiden 185 ja 118 kautta. Liikenteenohjaus välitti viestin edelleen veturinkuljettajalle. 1 Oulun tavara -ratapiha koostuu kahdesta liike"
+        },
+        {
+          "surface": "raiteella 118",
+          "char_start": 1806,
+          "char_end": 1819,
+          "heading": "1.2 Tapahtumien kulku",
+          "page": 8,
+          "evidence": "suunnitellusta matkasta katkoviivalla. Kulkutie kulki 15 vaihteen kautta. (Kuva: OTKES) Junan kulkiessa tavararatapihan raiteella 118 veturinkuljettaja huomasi edessään noin 50 metrin päässä samalla raiteella seisovat vaunut. Veturinkuljettaja ei ehtiny"
+        },
+        {
+          "surface": "118",
+          "char_start": 1816,
+          "char_end": 1819,
+          "heading": "1.2 Tapahtumien kulku",
+          "page": 8,
+          "evidence": "usta matkasta katkoviivalla. Kulkutie kulki 15 vaihteen kautta. (Kuva: OTKES) Junan kulkiessa tavararatapihan raiteella 118 veturinkuljettaja huomasi edessään noin 50 metrin päässä samalla raiteella seisovat vaunut. Veturinkuljettaja ei ehtiny"
+        },
+        {
+          "surface": "raiteella 118",
+          "char_start": 7987,
+          "char_end": 8000,
+          "heading": "2.1 Paikkatutkinta",
+          "page": 11,
+          "evidence": "tutkijaa hieman myöhemmin. Tapahtumapaikalla selvisi , että ratapihalle saapumassa ollut tyhjä tavarajuna oli törmännyt raiteella 118 olleisiin tyhjiin Vok-vaunuihin. Törmäyksen voimasta kaksi ensimmäistä vaunua olivat nousseet pystyyn ja kaatuneet vier"
+        },
+        {
+          "surface": "118",
+          "char_start": 7997,
+          "char_end": 8000,
+          "heading": "2.1 Paikkatutkinta",
+          "page": 11,
+          "evidence": "ieman myöhemmin. Tapahtumapaikalla selvisi , että ratapihalle saapumassa ollut tyhjä tavarajuna oli törmännyt raiteella 118 olleisiin tyhjiin Vok-vaunuihin. Törmäyksen voimasta kaksi ensimmäistä vaunua olivat nousseet pystyyn ja kaatuneet vier"
+        },
+        {
+          "surface": "raiteella 118",
+          "char_start": 9552,
+          "char_end": 9565,
+          "heading": "2.1 Paikkatutkinta",
+          "page": 11,
+          "evidence": "oisen suunnasta tultaessa vasemmalle. Alustan alueella on 21 raidetta, joista 19 on läpiajettavia. Onnettomuus tapahtui raiteella 118. Junan kulkusuunnassa oikealla puolella raiteella 117 olleet vaunut olivat puutavarakuormassa. Vasemmalla puolella olev"
+        },
+        {
+          "surface": "118",
+          "char_start": 9562,
+          "char_end": 9565,
+          "heading": "2.1 Paikkatutkinta",
+          "page": 11,
+          "evidence": "nasta tultaessa vasemmalle. Alustan alueella on 21 raidetta, joista 19 on läpiajettavia. Onnettomuus tapahtui raiteella 118. Junan kulkusuunnassa oikealla puolella raiteella 117 olleet vaunut olivat puutavarakuormassa. Vasemmalla puolella olev"
+        },
+        {
+          "surface": "raiteella 118",
+          "char_start": 9988,
+          "char_end": 10001,
+          "heading": "2.1 Paikkatutkinta",
+          "page": 11,
+          "evidence": "nnassa alaspäin. Raiteiden sisäkaarteessa oli pienehköä puustoa ja pensaikkoa. Täysi näkymä veturinkuljettajan kannalta raiteella 118 olleisiin vaunuihin avautui noin 300 metriä ennen törmäyskohtaa. Ulkokaarteen puoleisella raiteella 117 seisseet mäntyk"
+        },
+        {
+          "surface": "118",
+          "char_start": 9998,
+          "char_end": 10001,
+          "heading": "2.1 Paikkatutkinta",
+          "page": 11,
+          "evidence": "späin. Raiteiden sisäkaarteessa oli pienehköä puustoa ja pensaikkoa. Täysi näkymä veturinkuljettajan kannalta raiteella 118 olleisiin vaunuihin avautui noin 300 metriä ennen törmäyskohtaa. Ulkokaarteen puoleisella raiteella 117 seisseet mäntyk"
+        },
+        {
+          "surface": "118",
+          "char_start": 10212,
+          "char_end": 10215,
+          "heading": "2.1 Paikkatutkinta",
+          "page": 11,
+          "evidence": "raiteella 117 seisseet mäntykuitupuukuormassa olleet vaunujen pankot olivat väriltään vihreitä ja turkooseja. Raiteella 118 seisseet Vok-vaunut olivat väriltään vihreitä tai sinertävän vihreitä. Kuva 4. Näkymä junan lähestymissuunnasta 350 met"
+        },
+        {
+          "surface": "118",
+          "char_start": 10376,
+          "char_end": 10379,
+          "heading": "2.1 Paikkatutkinta",
+          "page": 12,
+          "evidence": "reitä tai sinertävän vihreitä. Kuva 4. Näkymä junan lähestymissuunnasta 350 metriä ennen törmäyskohtaa raiteiden 119 ja 118 välistä kuvattuna. (Kuva: Poliisi) Kuva 5. Näkymä junan lähestymissuunnasta 250 metriä ennen törmäyskohtaa raiteiden 11"
+        },
+        {
+          "surface": "118",
+          "char_start": 10504,
+          "char_end": 10507,
+          "heading": "2.1 Paikkatutkinta",
+          "page": 12,
+          "evidence": "stä kuvattuna. (Kuva: Poliisi) Kuva 5. Näkymä junan lähestymissuunnasta 250 metriä ennen törmäyskohtaa raiteiden 119 ja 118 välistä kuvattuna. (Kuva: Poliisi) Kuva 6. Näkymä junan lähestymissuunnasta 150 metriä ennen törmäyskohtaa raiteiden 11"
+        },
+        {
+          "surface": "118",
+          "char_start": 10632,
+          "char_end": 10635,
+          "heading": "2.1 Paikkatutkinta",
+          "page": 12,
+          "evidence": "stä kuvattuna. (Kuva: Poliisi) Kuva 6. Näkymä junan lähestymissuunnasta 150 metriä ennen törmäyskohtaa raiteiden 119 ja 118 välistä kuvattuna. (Kuva: Poliisi) Tutkintaryhmä kävi uudelleen onnettomuuspaikalla ja tutki Oulun varikolla vaurioitun"
+        },
+        {
+          "surface": "raiteen 118",
+          "char_start": 11090,
+          "char_end": 11101,
+          "heading": "2.1 Paikkatutkinta",
+          "page": 13,
+          "evidence": "että junan tulosuunnasta vielä vaihteelta V111 katsottuna kaarteen sisäpuoleinen puusto ja pensaikko estivät näkemästä raiteen 118 kohdan, jossa vaunut olivat olleet. Puusto ja pensaikko oli raivattu pois 1.9.2016. Kuva 7. Näkymä junan tulosuunnasta"
+        },
+        {
+          "surface": "118",
+          "char_start": 11098,
+          "char_end": 11101,
+          "heading": "2.1 Paikkatutkinta",
+          "page": 13,
+          "evidence": "nan tulosuunnasta vielä vaihteelta V111 katsottuna kaarteen sisäpuoleinen puusto ja pensaikko estivät näkemästä raiteen 118 kohdan, jossa vaunut olivat olleet. Puusto ja pensaikko oli raivattu pois 1.9.2016. Kuva 7. Näkymä junan tulosuunnasta"
+        },
+        {
+          "surface": "raiteen 118",
+          "char_start": 11491,
+          "char_end": 11502,
+          "heading": "2.1 Paikkatutkinta",
+          "page": 14,
+          "evidence": ". Näkymä junan tulosuunnasta kohti onnettomuuspaikkaa vaihteen V111 kohdalta, jossa vaihdemies pysäytti auton ja katsoi raiteen 118 suuntaan. (Kuva: OTKES) Oulun varikolla veturia tutkittaessa selvisi, että ajopöytä oli työntynyt lähes kuljettajan ist"
+        },
+        {
+          "surface": "118",
+          "char_start": 11499,
+          "char_end": 11502,
+          "heading": "2.1 Paikkatutkinta",
+          "page": 14,
+          "evidence": "junan tulosuunnasta kohti onnettomuuspaikkaa vaihteen V111 kohdalta, jossa vaihdemies pysäytti auton ja katsoi raiteen 118 suuntaan. (Kuva: OTKES) Oulun varikolla veturia tutkittaessa selvisi, että ajopöytä oli työntynyt lähes kuljettajan ist"
+        },
+        {
+          "surface": "raiteelle 118",
+          "char_start": 12615,
+          "char_end": 12628,
+          "heading": "2.2.1 Ratapihatyönohjaajan toiminta",
+          "page": 15,
+          "evidence": "teli asiasta myös vaihdemiehen kanssa, mutta keskustelu koski ainoastaan kohderaidetta. Ratapihatyönohjaaja tiesi, että raiteelle 118 oli aamulla ja päivän aikana tullut puutavaravaunuja. Tätä tietoa hän ei kertonut vaihdemiehelle. Ratapihatyönohjaaja s"
+        },
+        {
+          "surface": "118",
+          "char_start": 12625,
+          "char_end": 12628,
+          "heading": "2.2.1 Ratapihatyönohjaajan toiminta",
+          "page": 15,
+          "evidence": "ta myös vaihdemiehen kanssa, mutta keskustelu koski ainoastaan kohderaidetta. Ratapihatyönohjaaja tiesi, että raiteelle 118 oli aamulla ja päivän aikana tullut puutavaravaunuja. Tätä tietoa hän ei kertonut vaihdemiehelle. Ratapihatyönohjaaja s"
+        },
+        {
+          "surface": "raiteelle 118",
+          "char_start": 13956,
+          "char_end": 13969,
+          "heading": "2.2.3 Vaihdemiehen toiminta",
+          "page": 16,
+          "evidence": "esti ratapihan tilannetiedon, johon kuului muun muassa vaihteiden asennot ratapihan pohjoispäässä eli Lyötyssä ja, että raiteelle 118 oli aamun ja päivän aikana tullut vaunuja. Vaihdemies ei muista saaneensa tietoa raiteen 118 vaunuista. Päivä oli rauha"
+        },
+        {
+          "surface": "118",
+          "char_start": 13966,
+          "char_end": 13969,
+          "heading": "2.2.3 Vaihdemiehen toiminta",
+          "page": 16,
+          "evidence": "ihan tilannetiedon, johon kuului muun muassa vaihteiden asennot ratapihan pohjoispäässä eli Lyötyssä ja, että raiteelle 118 oli aamun ja päivän aikana tullut vaunuja. Vaihdemies ei muista saaneensa tietoa raiteen 118 vaunuista. Päivä oli rauha"
+        },
+        {
+          "surface": "raiteen 118",
+          "char_start": 14051,
+          "char_end": 14062,
+          "heading": "2.2.3 Vaihdemiehen toiminta",
+          "page": 16,
+          "evidence": "sä eli Lyötyssä ja, että raiteelle 118 oli aamun ja päivän aikana tullut vaunuja. Vaihdemies ei muista saaneensa tietoa raiteen 118 vaunuista. Päivä oli rauhallinen ja kului valmiudessa. Kello 16.15 liikenteenohjaus otti yhteyttä vaihdemieheen ja määr"
+        },
+        {
+          "surface": "118",
+          "char_start": 14059,
+          "char_end": 14062,
+          "heading": "2.2.3 Vaihdemiehen toiminta",
+          "page": 16,
+          "evidence": "yötyssä ja, että raiteelle 118 oli aamun ja päivän aikana tullut vaunuja. Vaihdemies ei muista saaneensa tietoa raiteen 118 vaunuista. Päivä oli rauhallinen ja kului valmiudessa. Kello 16.15 liikenteenohjaus otti yhteyttä vaihdemieheen ja määr"
+        },
+        {
+          "surface": "raide 118",
+          "char_start": 15508,
+          "char_end": 15517,
+          "heading": "2.2.3 Vaihdemiehen toiminta",
+          "page": 17,
+          "evidence": "vuttuaan vaihteiden V122 -V123 kohdalle vaihdemies hidasti ajonopeuttaan ja katsoi etelän suuntaan varmistaakseen, että raide 118 on tyhjä. Ollessaan siinä käsityksessä, että raide 118 on vapaa, vaihdemies palasi junatoimistolle ja tarkisti ulkona o"
+        },
+        {
+          "surface": "118",
+          "char_start": 15514,
+          "char_end": 15517,
+          "heading": "2.2.3 Vaihdemiehen toiminta",
+          "page": 17,
+          "evidence": "an vaihteiden V122 -V123 kohdalle vaihdemies hidasti ajonopeuttaan ja katsoi etelän suuntaan varmistaakseen, että raide 118 on tyhjä. Ollessaan siinä käsityksessä, että raide 118 on vapaa, vaihdemies palasi junatoimistolle ja tarkisti ulkona o"
+        },
+        {
+          "surface": "raide 118",
+          "char_start": 15563,
+          "char_end": 15572,
+          "heading": "2.2.3 Vaihdemiehen toiminta",
+          "page": 17,
+          "evidence": "sti ajonopeuttaan ja katsoi etelän suuntaan varmistaakseen, että raide 118 on tyhjä. Ollessaan siinä käsityksessä, että raide 118 on vapaa, vaihdemies palasi junatoimistolle ja tarkisti ulkona ollessaan silmämääräisesti vielä kerran Alustan eteläpää"
+        },
+        {
+          "surface": "118",
+          "char_start": 15569,
+          "char_end": 15572,
+          "heading": "2.2.3 Vaihdemiehen toiminta",
+          "page": 17,
+          "evidence": "onopeuttaan ja katsoi etelän suuntaan varmistaakseen, että raide 118 on tyhjä. Ollessaan siinä käsityksessä, että raide 118 on vapaa, vaihdemies palasi junatoimistolle ja tarkisti ulkona ollessaan silmämääräisesti vielä kerran Alustan eteläpää"
+        },
+        {
+          "surface": "118",
+          "char_start": 15937,
+          "char_end": 15940,
+          "heading": "2.2.3 Vaihdemiehen toiminta",
+          "page": 17,
+          "evidence": "llo 16.37 vaihdemies ilmoitti liikenteenohjaajalle, että junan 5316 kulkutie on turvattu raiteelle 208 raiteiden 185 ja 118 kautta. Onnettomuushetkellä vaihdemies oli taukohuoneessa ja odotteli junan tuloa junanseurantajärjestelmää seuraten. H"
+        },
+        {
+          "surface": "118",
+          "char_start": 17729,
+          "char_end": 17732,
+          "heading": "2.2.4 Veturinkuljettajan toiminta",
+          "page": 17,
+          "evidence": "moitti veturinkuljettajalle, että junan on pysähdyttävä Nokelassa raiteelle 208 ja että kulkureitti on raiteiden 185 ja 118 kautta. Veturinkuljettaja toisti ilmoituksen. Saapuminen Lyöttyyn ja kulkeminen vaihteiden läpi sujui normaalisti. Saap"
+        },
+        {
+          "surface": "raiteelle 118",
+          "char_start": 17860,
+          "char_end": 17873,
+          "heading": "2.2.4 Veturinkuljettajan toiminta",
+          "page": 17,
+          "evidence": "Veturinkuljettaja toisti ilmoituksen. Saapuminen Lyöttyyn ja kulkeminen vaihteiden läpi sujui normaalisti. Saapuessaan raiteelle 118 veturinkuljettaja oletti, että reitti on selvä. Hän alkoi kertomansa mukaan valmistella pian tapahtuvaa pysähtymistä mu"
+        },
+        {
+          "surface": "118",
+          "char_start": 17870,
+          "char_end": 17873,
+          "heading": "2.2.4 Veturinkuljettajan toiminta",
+          "page": 17,
+          "evidence": "ljettaja toisti ilmoituksen. Saapuminen Lyöttyyn ja kulkeminen vaihteiden läpi sujui normaalisti. Saapuessaan raiteelle 118 veturinkuljettaja oletti, että reitti on selvä. Hän alkoi kertomansa mukaan valmistella pian tapahtuvaa pysähtymistä mu"
+        },
+        {
+          "surface": "118",
+          "char_start": 19215,
+          "char_end": 19218,
+          "heading": "2.3 Kalusto",
+          "page": 18,
+          "evidence": "li pituudeltaan 535 metriä ja painoltaan 703 tonnia. Jarrupaino oli 649 tonnia ja jarrupainoprosentti oli 92. Raiteella 118 oli yhteensä 26 vaunua. Vaunuista 15 ensimmäistä oli tyhjiä venäläisiä rautamalmipelletin kuljetukseen tarkoitettuja ko"
+        },
+        {
+          "surface": "118",
+          "char_start": 27729,
+          "char_end": 27732,
+          "heading": "2.10.3Liikenteenohjauksen puhetallenteet",
+          "page": 23,
+          "evidence": "auksen kanssa ja kertoo alkavansa turvaamaan kulkutietä. = Alustan vaihdemies ilmoittaa turvanneensa 5316:n 185 kautta, 118 ja 208:lle. Liikenteenohjaaja toistaa turvatun kulkutien ja kertoo laittavansa 5316:n junana sinne.. 16.43.19, liikente"
+        },
+        {
+          "surface": "118",
+          "char_start": 28418,
+          "char_end": 28421,
+          "heading": "2.10.3Liikenteenohjauksen puhetallenteet",
+          "page": 23,
+          "evidence": "teenohjaajan ilmoituksen: \"Junan pysähdyttävä Nokelan rai- teella 208.\" Liikenteenohjaaja kertoo kulkureitiksi 185:n ja 118:n kautta 208:lle. Kuljettaja toistaa annetun ilmoituksen.. 16.57.26, liikenteen- ohjaaja = hätäkeskus- päivystäjä. 16.5"
+        },
+        {
+          "surface": "raiteelle 118",
+          "char_start": 30053,
+          "char_end": 30066,
+          "heading": "2.10.3Liikenteenohjauksen puhetallenteet",
+          "page": 23,
+          "evidence": "ltä mitä on tapahtu- nut. Vaihdemies kertoo, että juna oli tullut varatulle raiteelle ja että oli turvannut junan sille raiteelle 118. Liikenteenohjaaja tiedustelee, oliko raiteelle jäänyt vaunuja ja oliko VAK-vaunuja. Vaihdemies vastaa, että vaunuja ol"
+        },
+        {
+          "surface": "118",
+          "char_start": 30063,
+          "char_end": 30066,
+          "heading": "2.10.3Liikenteenohjauksen puhetallenteet",
+          "page": 23,
+          "evidence": "n tapahtu- nut. Vaihdemies kertoo, että juna oli tullut varatulle raiteelle ja että oli turvannut junan sille raiteelle 118. Liikenteenohjaaja tiedustelee, oliko raiteelle jäänyt vaunuja ja oliko VAK-vaunuja. Vaihdemies vastaa, että vaunuja ol"
+        },
+        {
+          "surface": "raiteelle 118",
+          "char_start": 30638,
+          "char_end": 30651,
+          "heading": "2.10.6Muut tallenteet",
+          "page": 24,
+          "evidence": "naika poikkesi junan kulunrekisteröintilaitteen tietoihin + 1 min 34 s. Tallenteiden mukaan tyhjät Vok-vaunut saapuivat raiteelle 118 kello 5.16 ja lisää tyhjiä vaunuja raiteelle 118 työnnettiin etelän suunnasta kello 10.24. Tallenteiden mukaan vaihdemi"
+        },
+        {
+          "surface": "118",
+          "char_start": 30648,
+          "char_end": 30651,
+          "heading": "2.10.6Muut tallenteet",
+          "page": 24,
+          "evidence": "kesi junan kulunrekisteröintilaitteen tietoihin + 1 min 34 s. Tallenteiden mukaan tyhjät Vok-vaunut saapuivat raiteelle 118 kello 5.16 ja lisää tyhjiä vaunuja raiteelle 118 työnnettiin etelän suunnasta kello 10.24. Tallenteiden mukaan vaihdemi"
+        },
+        {
+          "surface": "raiteelle 118",
+          "char_start": 30687,
+          "char_end": 30700,
+          "heading": "2.10.6Muut tallenteet",
+          "page": 24,
+          "evidence": "ietoihin + 1 min 34 s. Tallenteiden mukaan tyhjät Vok-vaunut saapuivat raiteelle 118 kello 5.16 ja lisää tyhjiä vaunuja raiteelle 118 työnnettiin etelän suunnasta kello 10.24. Tallenteiden mukaan vaihdemies kävi autolla ratapihan pohjoispäässä ja palasi"
+        },
+        {
+          "surface": "118",
+          "char_start": 30697,
+          "char_end": 30700,
+          "heading": "2.10.6Muut tallenteet",
+          "page": 24,
+          "evidence": "1 min 34 s. Tallenteiden mukaan tyhjät Vok-vaunut saapuivat raiteelle 118 kello 5.16 ja lisää tyhjiä vaunuja raiteelle 118 työnnettiin etelän suunnasta kello 10.24. Tallenteiden mukaan vaihdemies kävi autolla ratapihan pohjoispäässä ja palasi"
+        },
+        {
+          "surface": "raiteen 118",
+          "char_start": 47595,
+          "char_end": 47606,
+          "heading": "3.1.2 Kulkutien valinta",
+          "page": 34,
+          "evidence": "lustan alueella oli tapahtumahetkellä käytössä neljä tyhjää läpiajettavaa raidetta. Vaihdemies päätti turvata kulkutien raiteen 118 kautta. Vaihdemiehellä oli turvaamispyynnöstä 30 minuuttia aikaa tehdä turvaaminen. Hän päätti todennäköisesti heti alk"
+        },
+        {
+          "surface": "118",
+          "char_start": 47603,
+          "char_end": 47606,
+          "heading": "3.1.2 Kulkutien valinta",
+          "page": 34,
+          "evidence": "lueella oli tapahtumahetkellä käytössä neljä tyhjää läpiajettavaa raidetta. Vaihdemies päätti turvata kulkutien raiteen 118 kautta. Vaihdemiehellä oli turvaamispyynnöstä 30 minuuttia aikaa tehdä turvaaminen. Hän päätti todennäköisesti heti alk"
+        },
+        {
+          "surface": "raide 118",
+          "char_start": 47742,
+          "char_end": 47751,
+          "heading": "3.1.2 Kulkutien valinta",
+          "page": 34,
+          "evidence": "iehellä oli turvaamispyynnöstä 30 minuuttia aikaa tehdä turvaaminen. Hän päätti todennäköisesti heti alkajaisiksi, että raide 118 10 Onnettomuus kuvataan Accimap-kaavion alaosassa tapahtumaketjuna. Tunnistetut päätöksentekijätahot ja muut toimintaa"
+        },
+        {
+          "surface": "118",
+          "char_start": 47748,
+          "char_end": 47751,
+          "heading": "3.1.2 Kulkutien valinta",
+          "page": 34,
+          "evidence": "ä oli turvaamispyynnöstä 30 minuuttia aikaa tehdä turvaaminen. Hän päätti todennäköisesti heti alkajaisiksi, että raide 118 10 Onnettomuus kuvataan Accimap-kaavion alaosassa tapahtumaketjuna. Tunnistetut päätöksentekijätahot ja muut toimintaa"
+        },
+        {
+          "surface": "raiteelle 118",
+          "char_start": 48606,
+          "char_end": 48619,
+          "heading": "3.1.2 Kulkutien valinta",
+          "page": 35,
+          "evidence": "isesta. Raiteen valintaan saattoi vaikuttaa se, että Lyötyssä olevat vaihteet olivat jo valmiiksi käännettynä johtamaan raiteelle 118. Junatoimiston edestä hän pystyi jo näkemään raiteen 118 eteläpäässä olevien vaihteiden V211 ja V212 asennot, joten hän"
+        },
+        {
+          "surface": "118",
+          "char_start": 48616,
+          "char_end": 48619,
+          "heading": "3.1.2 Kulkutien valinta",
+          "page": 35,
+          "evidence": "iteen valintaan saattoi vaikuttaa se, että Lyötyssä olevat vaihteet olivat jo valmiiksi käännettynä johtamaan raiteelle 118. Junatoimiston edestä hän pystyi jo näkemään raiteen 118 eteläpäässä olevien vaihteiden V211 ja V212 asennot, joten hän"
+        },
+        {
+          "surface": "raiteen 118",
+          "char_start": 48665,
+          "char_end": 48676,
+          "heading": "3.1.2 Kulkutien valinta",
+          "page": 35,
+          "evidence": "sä olevat vaihteet olivat jo valmiiksi käännettynä johtamaan raiteelle 118. Junatoimiston edestä hän pystyi jo näkemään raiteen 118 eteläpäässä olevien vaihteiden V211 ja V212 asennot, joten hänen tarvitsi käydä tarkistamassa ja kääntämässä ainoastaan"
+        },
+        {
+          "surface": "118",
+          "char_start": 48673,
+          "char_end": 48676,
+          "heading": "3.1.2 Kulkutien valinta",
+          "page": 35,
+          "evidence": "t vaihteet olivat jo valmiiksi käännettynä johtamaan raiteelle 118. Junatoimiston edestä hän pystyi jo näkemään raiteen 118 eteläpäässä olevien vaihteiden V211 ja V212 asennot, joten hänen tarvitsi käydä tarkistamassa ja kääntämässä ainoastaan"
+        },
+        {
+          "surface": "raiteelle 118",
+          "char_start": 49011,
+          "char_end": 49024,
+          "heading": "3.1.2 Kulkutien valinta",
+          "page": 35,
+          "evidence": "vaihteiden asennot hän pystyi tarkistamaan autosta käsin käymättä erikseen vaihteiden luona. Edellisten vuorojen aikana raiteelle 118 oli tuotu tyhjiä tavaravaunuja. Työvuoron vaihtuessa vaihdemies sai edellisen vuoron ratapihatyöntekijältä tiedon ratap"
+        },
+        {
+          "surface": "118",
+          "char_start": 49021,
+          "char_end": 49024,
+          "heading": "3.1.2 Kulkutien valinta",
+          "page": 35,
+          "evidence": "asennot hän pystyi tarkistamaan autosta käsin käymättä erikseen vaihteiden luona. Edellisten vuorojen aikana raiteelle 118 oli tuotu tyhjiä tavaravaunuja. Työvuoron vaihtuessa vaihdemies sai edellisen vuoron ratapihatyöntekijältä tiedon ratap"
+        },
+        {
+          "surface": "raiteen 118",
+          "char_start": 49200,
+          "char_end": 49211,
+          "heading": "3.1.2 Kulkutien valinta",
+          "page": 35,
+          "evidence": "ihdemies sai edellisen vuoron ratapihatyöntekijältä tiedon ratapihan tilanteesta. Vaihdemies ei muista saaneensa tietoa raiteen 118 vaunuista. Ennakkoon saatu tieto vaunuista ei poista turvattavan kulkutien raiteiden vapaanaolon tarkastusvelvollisuutt"
+        },
+        {
+          "surface": "118",
+          "char_start": 49208,
+          "char_end": 49211,
+          "heading": "3.1.2 Kulkutien valinta",
+          "page": 35,
+          "evidence": "sai edellisen vuoron ratapihatyöntekijältä tiedon ratapihan tilanteesta. Vaihdemies ei muista saaneensa tietoa raiteen 118 vaunuista. Ennakkoon saatu tieto vaunuista ei poista turvattavan kulkutien raiteiden vapaanaolon tarkastusvelvollisuutt"
+        },
+        {
+          "surface": "raiteen 118",
+          "char_start": 51651,
+          "char_end": 51662,
+          "heading": "3.1.3 Kulkutien turvaaminen",
+          "page": 35,
+          "evidence": "sijaitsevien vaihteiden asennot etelän suuntaan kohti raidetta 208. Tässä vaiheessa hän ei vielä pyrkinyt varmistamaan raiteen 118 vapaanaoloa, vaikka kyseisiltä vaihteilta oli vapaa ja lähes suora näkyvyys kyseiselle raiteelle. Siirryttyään autolle"
+        },
+        {
+          "surface": "118",
+          "char_start": 51659,
+          "char_end": 51662,
+          "heading": "3.1.3 Kulkutien turvaaminen",
+          "page": 35,
+          "evidence": "evien vaihteiden asennot etelän suuntaan kohti raidetta 208. Tässä vaiheessa hän ei vielä pyrkinyt varmistamaan raiteen 118 vapaanaoloa, vaikka kyseisiltä vaihteilta oli vapaa ja lähes suora näkyvyys kyseiselle raiteelle. Siirryttyään autolle"
+        },
+        {
+          "surface": "raide 118",
+          "char_start": 52189,
+          "char_end": 52198,
+          "heading": "3.1.3 Kulkutien turvaaminen",
+          "page": 35,
+          "evidence": "vuttuaan vaihteiden V122 -V123 kohdalle vaihdemies hidasti ajonopeuttaan ja katsoi etelän suuntaan varmistaakseen, että raide 118 on tyhjä. Ajotieltä tehtynä tämä olikin viimeinen tilaisuus tehdä niin, koska sen jälkeen raiteella 117 olleet puutavar"
+        },
+        {
+          "surface": "118",
+          "char_start": 52195,
+          "char_end": 52198,
+          "heading": "3.1.3 Kulkutien turvaaminen",
+          "page": 35,
+          "evidence": "an vaihteiden V122 -V123 kohdalle vaihdemies hidasti ajonopeuttaan ja katsoi etelän suuntaan varmistaakseen, että raide 118 on tyhjä. Ajotieltä tehtynä tämä olikin viimeinen tilaisuus tehdä niin, koska sen jälkeen raiteella 117 olleet puutavar"
+        },
+        {
+          "surface": "raiteelle 118",
+          "char_start": 52345,
+          "char_end": 52358,
+          "heading": "3.1.3 Kulkutien turvaaminen",
+          "page": 35,
+          "evidence": "ä tämä olikin viimeinen tilaisuus tehdä niin, koska sen jälkeen raiteella 117 olleet puutavaravaunut estivät näkyvyyden raiteelle 118. Vaihteiden ja kulkutien tarkastaminen autosta käsin vastasi vakiintunutta käytäntöä. Autosta käsin tehtyyn menettelyyn"
+        },
+        {
+          "surface": "118",
+          "char_start": 52355,
+          "char_end": 52358,
+          "heading": "3.1.3 Kulkutien turvaaminen",
+          "page": 35,
+          "evidence": "kin viimeinen tilaisuus tehdä niin, koska sen jälkeen raiteella 117 olleet puutavaravaunut estivät näkyvyyden raiteelle 118. Vaihteiden ja kulkutien tarkastaminen autosta käsin vastasi vakiintunutta käytäntöä. Autosta käsin tehtyyn menettelyyn"
+        },
+        {
+          "surface": "118",
+          "char_start": 52797,
+          "char_end": 52800,
+          "heading": "3.1.3 Kulkutien turvaaminen",
+          "page": 35,
+          "evidence": "vat nopeat ja kestivät noin minuutin. Tutkinnassa selvisi, että vaihdemiehen oli mahdollista tarkistaa raiteiden 185 ja 118 vaihteiden asennot etäältä, eikä vaihteilla käyminen ollut välttämätöntä. Raiteiden vapaanaolon varmistamisen suhteen a"
+        },
+        {
+          "surface": "118",
+          "char_start": 53168,
+          "char_end": 53171,
+          "heading": "3.1.3 Kulkutien turvaaminen",
+          "page": 36,
+          "evidence": "puolella kasvoi pensaikkoa ja puita, jotka paluumatkan alussa haittasivat näkyvyyttä ajotieltä siihen kohtaan raidetta 118, jossa Vok-vaunut seisoivat. Viereisellä raiteella olleet puutavaravaunut estivät puolestaan näkyvyyden vaihteiden V122"
+        },
+        {
+          "surface": "raiteelle 118",
+          "char_start": 53440,
+          "char_end": 53453,
+          "heading": "3.1.3 Kulkutien turvaaminen",
+          "page": 36,
+          "evidence": "in ainoa kohta, jossa Vok-vaunut olivat ainakin periaatteessa havaittavissa. Tässä kohtaa vaihdemies pyrkikin katsomaan raiteelle 118, mutta koska raiteiden numerot eivät ole näkyvissä pohjoisen suunnasta katsoessa, hän haki raidetta laskemalla ja tiett"
+        },
+        {
+          "surface": "118",
+          "char_start": 53450,
+          "char_end": 53453,
+          "heading": "3.1.3 Kulkutien turvaaminen",
+          "page": 36,
+          "evidence": "ohta, jossa Vok-vaunut olivat ainakin periaatteessa havaittavissa. Tässä kohtaa vaihdemies pyrkikin katsomaan raiteelle 118, mutta koska raiteiden numerot eivät ole näkyvissä pohjoisen suunnasta katsoessa, hän haki raidetta laskemalla ja tiett"
+        },
+        {
+          "surface": "raiteella 118",
+          "char_start": 54092,
+          "char_end": 54105,
+          "heading": "3.1.3 Kulkutien turvaaminen",
+          "page": 36,
+          "evidence": "jä ja raiteella 117 oli puolestaan puutavaravaunuja. Puutavaravaunujen pankot olivat väritykseltään saman sävyiset kuin raiteella 118 olevat Vok-vaunut. Pohjoisen suunnasta takaviistosta katsoen ne saattoivat sulautua toisiinsa vaihdemiehen näkökentässä"
+        },
+        {
+          "surface": "118",
+          "char_start": 54102,
+          "char_end": 54105,
+          "heading": "3.1.3 Kulkutien turvaaminen",
+          "page": 36,
+          "evidence": "eella 117 oli puolestaan puutavaravaunuja. Puutavaravaunujen pankot olivat väritykseltään saman sävyiset kuin raiteella 118 olevat Vok-vaunut. Pohjoisen suunnasta takaviistosta katsoen ne saattoivat sulautua toisiinsa vaihdemiehen näkökentässä"
+        },
+        {
+          "surface": "raiteella 118",
+          "char_start": 54328,
+          "char_end": 54341,
+          "heading": "3.1.3 Kulkutien turvaaminen",
+          "page": 36,
+          "evidence": "ehen näkökentässä niin, että ne muodostivat yhtenevän pinnan. Tällöin syntyi mahdollisuus, että vaihdemies ei erottanut raiteella 118 olleita vaunuja puutavaravaunuista, jolloin hän tulkitsi raiteen 118 vapaaksi. Toinen mahdollinen vaihtoehto on, että r"
+        },
+        {
+          "surface": "118",
+          "char_start": 54338,
+          "char_end": 54341,
+          "heading": "3.1.3 Kulkutien turvaaminen",
+          "page": 36,
+          "evidence": "entässä niin, että ne muodostivat yhtenevän pinnan. Tällöin syntyi mahdollisuus, että vaihdemies ei erottanut raiteella 118 olleita vaunuja puutavaravaunuista, jolloin hän tulkitsi raiteen 118 vapaaksi. Toinen mahdollinen vaihtoehto on, että r"
+        },
+        {
+          "surface": "raiteen 118",
+          "char_start": 54399,
+          "char_end": 54410,
+          "heading": "3.1.3 Kulkutien turvaaminen",
+          "page": 36,
+          "evidence": "yntyi mahdollisuus, että vaihdemies ei erottanut raiteella 118 olleita vaunuja puutavaravaunuista, jolloin hän tulkitsi raiteen 118 vapaaksi. Toinen mahdollinen vaihtoehto on, että raiteet 117 ja 118 ovat vaihdemiehen näkökentässä saattaneet etäisyyde"
+        },
+        {
+          "surface": "118",
+          "char_start": 54407,
+          "char_end": 54410,
+          "heading": "3.1.3 Kulkutien turvaaminen",
+          "page": 36,
+          "evidence": "hdollisuus, että vaihdemies ei erottanut raiteella 118 olleita vaunuja puutavaravaunuista, jolloin hän tulkitsi raiteen 118 vapaaksi. Toinen mahdollinen vaihtoehto on, että raiteet 117 ja 118 ovat vaihdemiehen näkökentässä saattaneet etäisyyde"
+        },
+        {
+          "surface": "118",
+          "char_start": 54475,
+          "char_end": 54478,
+          "heading": "3.1.3 Kulkutien turvaaminen",
+          "page": 36,
+          "evidence": "ja puutavaravaunuista, jolloin hän tulkitsi raiteen 118 vapaaksi. Toinen mahdollinen vaihtoehto on, että raiteet 117 ja 118 ovat vaihdemiehen näkökentässä saattaneet etäisyydestä, tarkastelukorkeudesta, vaunujen samansävyisyydestä ja erityises"
+        },
+        {
+          "surface": "118",
+          "char_start": 54742,
+          "char_end": 54745,
+          "heading": "3.1.3 Kulkutien turvaaminen",
+          "page": 36,
+          "evidence": "ta johtuen sekoittua Vok-vaunujen kohdalla niin, että hän tulkitsi viereisen tyhjän raiteen 119 erheellisesti raiteeksi 118. Kuva 10. Ratapiha kuvattuna onnettomuutta seuranneena päivänä. Onnettomuusjuna on edelleen raiteella 118. Osa raiteell"
+        },
+        {
+          "surface": "raiteella 118",
+          "char_start": 54838,
+          "char_end": 54851,
+          "heading": "3.1.3 Kulkutien turvaaminen",
+          "page": 36,
+          "evidence": "erheellisesti raiteeksi 118. Kuva 10. Ratapiha kuvattuna onnettomuutta seuranneena päivänä. Onnettomuusjuna on edelleen raiteella 118. Osa raiteella seisseistä vaunuista on siirretty pois. (Kuva: OTKES poliisin valokuvaan) ## 3.1.4 Junan saapuminen tav"
+        },
+        {
+          "surface": "118",
+          "char_start": 54848,
+          "char_end": 54851,
+          "heading": "3.1.3 Kulkutien turvaaminen",
+          "page": 36,
+          "evidence": "sti raiteeksi 118. Kuva 10. Ratapiha kuvattuna onnettomuutta seuranneena päivänä. Onnettomuusjuna on edelleen raiteella 118. Osa raiteella seisseistä vaunuista on siirretty pois. (Kuva: OTKES poliisin valokuvaan) ## 3.1.4 Junan saapuminen tav"
+        },
+        {
+          "surface": "raiteella 118",
+          "char_start": 56666,
+          "char_end": 56679,
+          "heading": "3.1.4 Junan saapuminen tavararatapihalle ja törmäys",
+          "page": 38,
+          "evidence": "ja pensaikkoa, jotka haittasivat veturinkuljettajan käyttämälleen raiteelle kauempaa tehtyä havainnointia. Täysi näkymä raiteella 118 olleisiin vaunuihin avautui noin 300 metriä ennen törmäyskohtaa. Onnettomuuden jälkeen kyseinen puusto ja pensaikko oli"
+        },
+        {
+          "surface": "118",
+          "char_start": 56676,
+          "char_end": 56679,
+          "heading": "3.1.4 Junan saapuminen tavararatapihalle ja törmäys",
+          "page": 38,
+          "evidence": "koa, jotka haittasivat veturinkuljettajan käyttämälleen raiteelle kauempaa tehtyä havainnointia. Täysi näkymä raiteella 118 olleisiin vaunuihin avautui noin 300 metriä ennen törmäyskohtaa. Onnettomuuden jälkeen kyseinen puusto ja pensaikko oli"
+        },
+        {
+          "surface": "raiteella 118",
+          "char_start": 56944,
+          "char_end": 56957,
+          "heading": "3.1.4 Junan saapuminen tavararatapihalle ja törmäys",
+          "page": 38,
+          "evidence": "een puoleisella raiteella 117 olleiden vaunujen pankot muodostivat väritykseltään saman sävyisen yhtenäisen pinnan kuin raiteella 118 olleet vaunut, minkä vuoksi veturinkuljettaja ei niitä välttämättä edes kauempaa erottanut toisistaan. Viereinen raide"
+        },
+        {
+          "surface": "118",
+          "char_start": 56954,
+          "char_end": 56957,
+          "heading": "3.1.4 Junan saapuminen tavararatapihalle ja törmäys",
+          "page": 38,
+          "evidence": "sella raiteella 117 olleiden vaunujen pankot muodostivat väritykseltään saman sävyisen yhtenäisen pinnan kuin raiteella 118 olleet vaunut, minkä vuoksi veturinkuljettaja ei niitä välttämättä edes kauempaa erottanut toisistaan. Viereinen raide"
+        },
+        {
+          "surface": "raiteen 118",
+          "char_start": 59087,
+          "char_end": 59098,
+          "heading": "4.1 Toteamukset",
+          "page": 43,
+          "evidence": ". Liikenteenohjaaja määräsi vaihdemiehen turvaamaan junakulkutien raiteelle 208. 5. Vaihdemies päätti turvata kulkutien raiteen 118 kautta. 6. Vaihdemies pystyi jo junatoimiston edestä näkemään raiteen 118 eteläpäässä olevien vaihteiden asennot, joten"
+        },
+        {
+          "surface": "118",
+          "char_start": 59095,
+          "char_end": 59098,
+          "heading": "4.1 Toteamukset",
+          "page": 43,
+          "evidence": "teenohjaaja määräsi vaihdemiehen turvaamaan junakulkutien raiteelle 208. 5. Vaihdemies päätti turvata kulkutien raiteen 118 kautta. 6. Vaihdemies pystyi jo junatoimiston edestä näkemään raiteen 118 eteläpäässä olevien vaihteiden asennot, joten"
+        },
+        {
+          "surface": "raiteen 118",
+          "char_start": 59161,
+          "char_end": 59172,
+          "heading": "4.1 Toteamukset",
+          "page": 43,
+          "evidence": "e 208. 5. Vaihdemies päätti turvata kulkutien raiteen 118 kautta. 6. Vaihdemies pystyi jo junatoimiston edestä näkemään raiteen 118 eteläpäässä olevien vaihteiden asennot, joten hänen tarvitsi käydä tarkistamassa ainoastaan vaihteet etelän suuntaan No"
+        },
+        {
+          "surface": "118",
+          "char_start": 59169,
+          "char_end": 59172,
+          "heading": "4.1 Toteamukset",
+          "page": 43,
+          "evidence": ". Vaihdemies päätti turvata kulkutien raiteen 118 kautta. 6. Vaihdemies pystyi jo junatoimiston edestä näkemään raiteen 118 eteläpäässä olevien vaihteiden asennot, joten hänen tarvitsi käydä tarkistamassa ainoastaan vaihteet etelän suuntaan No"
+        },
+        {
+          "surface": "raide 118",
+          "char_start": 59706,
+          "char_end": 59715,
+          "heading": "4.1 Toteamukset",
+          "page": 43,
+          "evidence": "a jatkoi matkaa. Vaihteiden V122-V123 kohdalle hän hidasti ajonopeuttaan ja katsoi etelän suuntaan varmistaakseen, että raide 118 on tyhjä. 8. Vaihdemies ei havainnut raiteella 118 olleita vaunuja. 9. Raiteita ei ollut numeroitu näkyvästi. 10. Työvu"
+        },
+        {
+          "surface": "118",
+          "char_start": 59712,
+          "char_end": 59715,
+          "heading": "4.1 Toteamukset",
+          "page": 43,
+          "evidence": "oi matkaa. Vaihteiden V122-V123 kohdalle hän hidasti ajonopeuttaan ja katsoi etelän suuntaan varmistaakseen, että raide 118 on tyhjä. 8. Vaihdemies ei havainnut raiteella 118 olleita vaunuja. 9. Raiteita ei ollut numeroitu näkyvästi. 10. Työvu"
+        },
+        {
+          "surface": "raiteella 118",
+          "char_start": 59753,
+          "char_end": 59766,
+          "heading": "4.1 Toteamukset",
+          "page": 43,
+          "evidence": "hän hidasti ajonopeuttaan ja katsoi etelän suuntaan varmistaakseen, että raide 118 on tyhjä. 8. Vaihdemies ei havainnut raiteella 118 olleita vaunuja. 9. Raiteita ei ollut numeroitu näkyvästi. 10. Työvuoron vaihtuessa vaihdemies sai edellisen vuoron rat"
+        },
+        {
+          "surface": "118",
+          "char_start": 59763,
+          "char_end": 59766,
+          "heading": "4.1 Toteamukset",
+          "page": 43,
+          "evidence": "i ajonopeuttaan ja katsoi etelän suuntaan varmistaakseen, että raide 118 on tyhjä. 8. Vaihdemies ei havainnut raiteella 118 olleita vaunuja. 9. Raiteita ei ollut numeroitu näkyvästi. 10. Työvuoron vaihtuessa vaihdemies sai edellisen vuoron rat"
+        },
+        {
+          "surface": "raiteella 118",
+          "char_start": 60940,
+          "char_end": 60953,
+          "heading": "4.1 Toteamukset",
+          "page": 43,
+          "evidence": "een puoleisella raiteella 117 olleiden vaunujen pankot muodostivat väritykseltään saman sävyisen yhtenäisen pinnan kuin raiteella 118 olleet vaunut, jonka vuoksi veturinkuljettaja tai vaihdemies eivät niitä välttämättä kauempaa erottaneet toisistaan. 17"
+        },
+        {
+          "surface": "118",
+          "char_start": 60950,
+          "char_end": 60953,
+          "heading": "4.1 Toteamukset",
+          "page": 43,
+          "evidence": "sella raiteella 117 olleiden vaunujen pankot muodostivat väritykseltään saman sävyisen yhtenäisen pinnan kuin raiteella 118 olleet vaunut, jonka vuoksi veturinkuljettaja tai vaihdemies eivät niitä välttämättä kauempaa erottaneet toisistaan. 17"
+        }
+      ]
+    },
+    {
+      "name": "raide 117",
+      "surfaces": [
+        "raiteella 117",
+        "raiteilla 117",
+        "raiteet 117"
+      ],
+      "category": "track",
+      "relation": "site",
+      "relation_detail": "adjacent track with struck wagons",
+      "confidence": 1.0,
+      "mentions": [
+        {
+          "surface": "raiteella 117",
+          "char_start": 9606,
+          "char_end": 9619,
+          "heading": "2.1 Paikkatutkinta",
+          "page": 11,
+          "evidence": "on 21 raidetta, joista 19 on läpiajettavia. Onnettomuus tapahtui raiteella 118. Junan kulkusuunnassa oikealla puolella raiteella 117 olleet vaunut olivat puutavarakuormassa. Vasemmalla puolella oleva raide 119 oli tyhjä. Myös raiteet 113, 116 ja 120 ol"
+        },
+        {
+          "surface": "raiteella 117",
+          "char_start": 10092,
+          "char_end": 10105,
+          "heading": "2.1 Paikkatutkinta",
+          "page": 11,
+          "evidence": "ttajan kannalta raiteella 118 olleisiin vaunuihin avautui noin 300 metriä ennen törmäyskohtaa. Ulkokaarteen puoleisella raiteella 117 seisseet mäntykuitupuukuormassa olleet vaunujen pankot olivat väriltään vihreitä ja turkooseja. Raiteella 118 seisseet"
+        },
+        {
+          "surface": "raiteella 117",
+          "char_start": 18197,
+          "char_end": 18210,
+          "heading": "2.2.4 Veturinkuljettajan toiminta",
+          "page": 17,
+          "evidence": "una eteenpäin, joskin loivasti vasemmalle johtavassa kaarteessa se on kuitenkin saattanut osittain suuntautua oikealle, raiteella 117 seisseisiin puutavarajunan vaunuihin. Sade oli kastellut veturin tuulilasin ja pyyhkimet olivat kytkettynä toimintaan."
+        },
+        {
+          "surface": "raiteella 117",
+          "char_start": 52289,
+          "char_end": 52302,
+          "heading": "3.1.3 Kulkutien turvaaminen",
+          "page": 35,
+          "evidence": "armistaakseen, että raide 118 on tyhjä. Ajotieltä tehtynä tämä olikin viimeinen tilaisuus tehdä niin, koska sen jälkeen raiteella 117 olleet puutavaravaunut estivät näkyvyyden raiteelle 118. Vaihteiden ja kulkutien tarkastaminen autosta käsin vastasi va"
+        },
+        {
+          "surface": "raiteella 117",
+          "char_start": 53978,
+          "char_end": 53991,
+          "heading": "3.1.3 Kulkutien turvaaminen",
+          "page": 36,
+          "evidence": "ja etäältä, kuten tässä tapauksessa ajotieltä. Tällä kertaa tilanne oli lisäksi sellainen, että raide 119 oli tyhjä ja raiteella 117 oli puolestaan puutavaravaunuja. Puutavaravaunujen pankot olivat väritykseltään saman sävyiset kuin raiteella 118 oleva"
+        },
+        {
+          "surface": "raiteet 117",
+          "char_start": 54460,
+          "char_end": 54471,
+          "heading": "3.1.3 Kulkutien turvaaminen",
+          "page": 36,
+          "evidence": "8 olleita vaunuja puutavaravaunuista, jolloin hän tulkitsi raiteen 118 vapaaksi. Toinen mahdollinen vaihtoehto on, että raiteet 117 ja 118 ovat vaihdemiehen näkökentässä saattaneet etäisyydestä, tarkastelukorkeudesta, vaunujen samansävyisyydestä ja er"
+        },
+        {
+          "surface": "raiteella 117",
+          "char_start": 56840,
+          "char_end": 56853,
+          "heading": "3.1.4 Junan saapuminen tavararatapihalle ja törmäys",
+          "page": 38,
+          "evidence": "riä ennen törmäyskohtaa. Onnettomuuden jälkeen kyseinen puusto ja pensaikko oli raivattu pois. Ulkokaarteen puoleisella raiteella 117 olleiden vaunujen pankot muodostivat väritykseltään saman sävyisen yhtenäisen pinnan kuin raiteella 118 olleet vaunut,"
+        },
+        {
+          "surface": "raiteella 117",
+          "char_start": 60836,
+          "char_end": 60849,
+          "heading": "4.1 Toteamukset",
+          "page": 43,
+          "evidence": "ratapiha kaartaa vasemmalle. Sisäkaarteessa oli onnettomuushetkellä puustoa ja pensaikkoa. 16. Ulkokaarteen puoleisella raiteella 117 olleiden vaunujen pankot muodostivat väritykseltään saman sävyisen yhtenäisen pinnan kuin raiteella 118 olleet vaunut,"
+        }
+      ]
+    },
+    {
+      "name": "Kemi",
+      "surfaces": [
+        "Kemistä",
+        "Kemi",
+        "Kemiin"
+      ],
+      "category": "station",
+      "relation": "route_point",
+      "relation_detail": "origin of train 5316",
+      "confidence": 1.0,
+      "mentions": [
+        {
+          "surface": "Kemistä",
+          "char_start": 240,
+          "char_end": 247,
+          "heading": "1.2 Tapahtumien kulku",
+          "page": 5,
+          "evidence": "18. Kuva 1. Onnettomuus tapahtui Oulun tavararatapihalla. (Kuva: OTKES) ## 1.2 Tapahtumien kulku Tavarajuna 5316 lähti Kemistä kello 15.00 kohti Kontiomäkeä. Juna koostui kahdesta veturista ja 24 tyhjästä puutavaravaunusta. Junalle oli aikataulun"
+        },
+        {
+          "surface": "Kemistä",
+          "char_start": 5561,
+          "char_end": 5568,
+          "heading": "1.4 Viestintä",
+          "page": 10,
+          "evidence": "e.fi verkkosivuilla välitettiin tietoa keskisuuresta raideliikenneonnettomuudesta kello 17.36. Ilmoituksessa kerrottiin Kemistä tulleen tavarajunan törmänneen kello 16.51.56 rajusti ratapihalla seisseisiin venäläisiin malmivaunuihin ja kolmen juna"
+        },
+        {
+          "surface": "Kemistä",
+          "char_start": 7316,
+          "char_end": 7323,
+          "heading": "1.4 Viestintä",
+          "page": 10,
+          "evidence": "törmäyksen syitä. Edellä olevasta poiketen paikallinen päivälehti Kaleva uutisoi verkkosivuillaan jo kello 17.23, että Kemistä tullut ja Kontiomäelle matkalla ollut tyhjä tavarajuna törmäsi rajusti ratapihalla tyhjillään seisseisiin venäläisiin m"
+        },
+        {
+          "surface": "Kemiin",
+          "char_start": 17382,
+          "char_end": 17388,
+          "heading": "2.2.4 Veturinkuljettajan toiminta",
+          "page": 17,
+          "evidence": "17.09. Kuljettajanvaihdon jälkeen veturinkuljettajan oli määrä palata kaksi tuntia myöhemmin lähtevällä junalla Oulusta Kemiin. Veturinkuljettaja tiedusteli kello 16.09 liikenteenohjaajalta tulevasta kuljettajanvaihdosta, saaden vastauksena, että"
+        },
+        {
+          "surface": "Kemistä",
+          "char_start": 22974,
+          "char_end": 22981,
+          "heading": "2.8.2 Henkilöt",
+          "page": 20,
+          "evidence": "nrail Oy:n Oulun ohjauspalvelukeskuksessa työskentelevä 58vuotias mies. Hän ohjasi junan liikennettä 5316 lähtöpaikasta Kemistä lähtien. Hän oli toiminut rautatiealan tehtävissä noin 35 vuotta. ## 2.10.1Kulunrekisteröintilaitteet Junan 5316 johto"
+        },
+        {
+          "surface": "Kemi",
+          "char_start": 23363,
+          "char_end": 23367,
+          "heading": "2.10.1Kulunrekisteröintilaitteet",
+          "page": 21,
+          "evidence": "jarrupaino 649 t. Jarrupainoprosentti oli 92. Taulukko 1. Tavarajunan 5316 johtoveturin kulkutiedot 13.8.2016 välillä Kemi-törmäys. 15.00.24, Tapahtuma = Liikkeelle Kemistä.. 15.00.24, Nopeus [km/h] = 0. 15.00.24, Matka [km] = 0. 15.38.57, Ta"
+        },
+        {
+          "surface": "Kemistä",
+          "char_start": 23410,
+          "char_end": 23417,
+          "heading": "2.10.1Kulunrekisteröintilaitteet",
+          "page": 21,
+          "evidence": "Taulukko 1. Tavarajunan 5316 johtoveturin kulkutiedot 13.8.2016 välillä Kemi-törmäys. 15.00.24, Tapahtuma = Liikkeelle Kemistä.. 15.00.24, Nopeus [km/h] = 0. 15.00.24, Matka [km] = 0. 15.38.57, Tapahtuma = Pysähtyi Myllykankaalla.. 15.38.57, Nope"
+        },
+        {
+          "surface": "Kemistä",
+          "char_start": 45582,
+          "char_end": 45589,
+          "heading": "3.1.1 Junan kulku ja pysähtymispaikasta päättäminen",
+          "page": 34,
+          "evidence": "8.4.2001. ## 3.1.1 Junan kulku ja pysähtymispaikasta päättäminen Tyhjä tavarajuna oli matkalla suunnitelman mukaisesti Kemistä Oulun kautta Kontiomäelle. Kuljettajien työvuorojärjestelyjen vuoksi Ouluun oli suunniteltu kuljettajan vaihto. Junan k"
+        },
+        {
+          "surface": "Kemi",
+          "char_start": 58576,
+          "char_end": 58580,
+          "heading": "4.1 Toteamukset",
+          "page": 43,
+          "evidence": "mattavasti syntyneitä vaurioita. ## 4.1 Toteamukset 1. Junalle oli haettu ja myönnetty ratakapasiteetti junana välille Kemi -Kontiomäki. 2. Kuljettajan vaihto suunniteltiin toteutettavaksi Nokelan raiteelle 208, koska se sijaitsi lähellä kulje"
+        }
+      ]
+    },
+    {
+      "name": "Kontiomäki",
+      "surfaces": [
+        "Kontiomäkeä",
+        "Kontiomäelle",
+        "Kontiomäki"
+      ],
+      "category": "station",
+      "relation": "route_point",
+      "relation_detail": "destination of train 5316",
+      "confidence": 1.0,
+      "mentions": [
+        {
+          "surface": "Kontiomäkeä",
+          "char_start": 266,
+          "char_end": 277,
+          "heading": "1.2 Tapahtumien kulku",
+          "page": 5,
+          "evidence": "pahtui Oulun tavararatapihalla. (Kuva: OTKES) ## 1.2 Tapahtumien kulku Tavarajuna 5316 lähti Kemistä kello 15.00 kohti Kontiomäkeä. Juna koostui kahdesta veturista ja 24 tyhjästä puutavaravaunusta. Junalle oli aikataulun mukainen pysähdys kuljettajan"
+        },
+        {
+          "surface": "Kontiomäelle",
+          "char_start": 7334,
+          "char_end": 7346,
+          "heading": "1.4 Viestintä",
+          "page": 10,
+          "evidence": "Edellä olevasta poiketen paikallinen päivälehti Kaleva uutisoi verkkosivuillaan jo kello 17.23, että Kemistä tullut ja Kontiomäelle matkalla ollut tyhjä tavarajuna törmäsi rajusti ratapihalla tyhjillään seisseisiin venäläisiin malmivaunuihin, ja että"
+        },
+        {
+          "surface": "Kontiomäelle",
+          "char_start": 45603,
+          "char_end": 45615,
+          "heading": "3.1.1 Junan kulku ja pysähtymispaikasta päättäminen",
+          "page": 34,
+          "evidence": "unan kulku ja pysähtymispaikasta päättäminen Tyhjä tavarajuna oli matkalla suunnitelman mukaisesti Kemistä Oulun kautta Kontiomäelle. Kuljettajien työvuorojärjestelyjen vuoksi Ouluun oli suunniteltu kuljettajan vaihto. Junan kuljettaja otti radiolla yh"
+        },
+        {
+          "surface": "Kontiomäki",
+          "char_start": 58582,
+          "char_end": 58592,
+          "heading": "4.1 Toteamukset",
+          "page": 43,
+          "evidence": "asti syntyneitä vaurioita. ## 4.1 Toteamukset 1. Junalle oli haettu ja myönnetty ratakapasiteetti junana välille Kemi -Kontiomäki. 2. Kuljettajan vaihto suunniteltiin toteutettavaksi Nokelan raiteelle 208, koska se sijaitsi lähellä kuljettajien tauk"
+        }
+      ]
+    },
+    {
+      "name": "Nokela",
+      "surfaces": [
+        "Nokelassa",
+        "Nokela",
+        "Nokelan",
+        "Nokelaan"
+      ],
+      "category": "shunting yard",
+      "relation": "route_point",
+      "relation_detail": "planned destination yard of train",
+      "confidence": 1.0,
+      "mentions": [
+        {
+          "surface": "Nokelassa",
+          "char_start": 580,
+          "char_end": 589,
+          "heading": "1.2 Tapahtumien kulku",
+          "page": 5,
+          "evidence": "n yhteydessä olevan kahden tunnin mittaisen pysähdyksen vuoksi kuljettajanvaihdos oli suunniteltu toteutettavaksi Oulun Nokelassa sijaitsevalle raiteelle 208. Oulun tavararatapihalla Lyötyssä, Alustassa sekä Nokelassa 1 on käsikäyttöiset vaihteet, j"
+        },
+        {
+          "surface": "Nokelassa",
+          "char_start": 668,
+          "char_end": 677,
+          "heading": "1.2 Tapahtumien kulku",
+          "page": 5,
+          "evidence": "unniteltu toteutettavaksi Oulun Nokelassa sijaitsevalle raiteelle 208. Oulun tavararatapihalla Lyötyssä, Alustassa sekä Nokelassa 1 on käsikäyttöiset vaihteet, joten vaihdemiehen on turvattava kulkutie. Liikenteenohjaus otti yhteyttä Alustan vaihdem"
+        },
+        {
+          "surface": "Nokela",
+          "char_start": 1184,
+          "char_end": 1190,
+          "heading": "1.2 Tapahtumien kulku",
+          "page": 5,
+          "evidence": "ti viestin edelleen veturinkuljettajalle. 1 Oulun tavara -ratapiha koostuu kahdesta liikenteenohjausalueesta: Alusta ja Nokela . Olemme tässä tutkintaselostuksessa käyttäneet Alustan pohjoispään vaihdealueesta nimitystä Lyötty pohjoisja eteläpään"
+        },
+        {
+          "surface": "Nokelan",
+          "char_start": 1593,
+          "char_end": 1600,
+          "heading": "1.2 Tapahtumien kulku",
+          "page": 7,
+          "evidence": "nen vaihdekoppi. Kuva 2. Liikenteenohjaaja määräsi vaihdemiehen turvaamaan junalle kulkutien Oulun aseman raiteelta 185 Nokelan raiteelle 208. Junan kulkema matka esitetty vihreällä yhtenäisellä viivalla ja loput suunnitellusta matkasta katkoviiva"
+        },
+        {
+          "surface": "Nokelan",
+          "char_start": 7656,
+          "char_end": 7663,
+          "heading": "2.1 Paikkatutkinta",
+          "page": 11,
+          "evidence": "tkinta Onnettomuustutkintakeskuksen päivystäjä sai kello 16.55 ilmoituksen, jonka mukaan kaksi tavarajunaa on törmännyt Nokelan ratapihalla. Raideliikennetutkinnasta vastannut erikoistutkija hälytti paikkatutkijat tapahtumapaikalle kello 17.10. On"
+        },
+        {
+          "surface": "Nokela",
+          "char_start": 9328,
+          "char_end": 9334,
+          "heading": "2.1 Paikkatutkinta",
+          "page": 11,
+          "evidence": "kkatutkintaa seuraavana aamuna. Oulun tavararatapiha on jaettu pohjoisesta päin lueteltuna kahteen alueeseen: Alusta ja Nokela . Ratapiha sijaitsee tiheästi asutun alueen keskellä. Alustan alueella osa raiteista kaartaa pohjoisen suunnasta tultae"
+        },
+        {
+          "surface": "Nokelaan",
+          "char_start": 14860,
+          "char_end": 14868,
+          "heading": "2.2.3 Vaihdemiehen toiminta",
+          "page": 16,
+          "evidence": "1, V212, V209, V207 sekä V205 asennot ja siirtyi kävellen raiteiden yli varmistamaan vaihteiden asennot etelän suuntaan Nokelaan kohti raidetta 208. Tässä vaiheessa vaihdemies ei tarkistanut raiteiden varaustilannetta pohjoisen suuntaan. Sen jälkee"
+        },
+        {
+          "surface": "Nokelan",
+          "char_start": 15737,
+          "char_end": 15744,
+          "heading": "2.2.3 Vaihdemiehen toiminta",
+          "page": 17,
+          "evidence": "ja tarkisti ulkona ollessaan silmämääräisesti vielä kerran Alustan eteläpään vaihteet. Lopulta hän kello 16.36 ilmoitti Nokelan vaihdemiehelle, että kulkutie junalle 5316 on turvattu raiteelle 208. Kello 16.37 vaihdemies ilmoitti liikenteenohjaaja"
+        },
+        {
+          "surface": "Nokelassa",
+          "char_start": 17665,
+          "char_end": 17674,
+          "heading": "2.2.4 Veturinkuljettajan toiminta",
+          "page": 17,
+          "evidence": "vaihtopaikasta lähempänä Oulua. Kello 16.43 liikenteenohjaaja ilmoitti veturinkuljettajalle, että junan on pysähdyttävä Nokelassa raiteelle 208 ja että kulkureitti on raiteiden 185 ja 118 kautta. Veturinkuljettaja toisti ilmoituksen. Saapuminen Lyöt"
+        },
+        {
+          "surface": "Nokela",
+          "char_start": 26863,
+          "char_end": 26869,
+          "heading": "2.10.3Liikenteenohjauksen puhetallenteet",
+          "page": 23,
+          "evidence": "empänä Oulua tarkemmin. 16.36.41, liikenteen- ohjaaja = vaihdemies, Alusta. 16.36.41, vaihdemies, Alusta = vaihdemies, Nokela. 16.36.41, Liikenteenohjaaja määrää vaihdemiehen turvaamaan kulkutien junalle 5316 raiteelle 208. Liikenteenohjaaja san"
+        },
+        {
+          "surface": "Nokelan",
+          "char_start": 27193,
+          "char_end": 27200,
+          "heading": "2.10.3Liikenteenohjauksen puhetallenteet",
+          "page": 23,
+          "evidence": "kustelevansa asiasta ratapihaohjauksen kanssa ja kertoo alkavansa turvaamaan kulkutietä. = Alustan vaihdemies ilmoittaa Nokelan vaihdemiehelle turvaa- vansa junalle 5316 kulkutien raiteelle 208.. 16.37.01, liikenteen- ohjaaja = vaihdemies, Alusta."
+        },
+        {
+          "surface": "Nokelan",
+          "char_start": 28344,
+          "char_end": 28351,
+          "heading": "2.10.3Liikenteenohjauksen puhetallenteet",
+          "page": 23,
+          "evidence": "utietä. = Liikenteenohjaaja antaa junan 5316 veturinkuljettajalle liiken- teenohjaajan ilmoituksen: \"Junan pysähdyttävä Nokelan rai- teella 208.\" Liikenteenohjaaja kertoo kulkureitiksi 185:n ja 118:n kautta 208:lle. Kuljettaja toistaa annetun ilmo"
+        },
+        {
+          "surface": "Nokelan",
+          "char_start": 45920,
+          "char_end": 45927,
+          "heading": "3.1.1 Junan kulku ja pysähtymispaikasta päättäminen",
+          "page": 34,
+          "evidence": "kenteenohjaajalla oli asia jo tiedossa. Tallipäivystäjä oli ehdottanut ratapihatyönohjaajalle kuljettajanvaihtopaikaksi Nokelan raidetta 208, koska se sijaitsi lähellä kuljettajien taukotilaa. Ratapihatyönohjaaja välitti pyynnön liikenteenohjaajal"
+        },
+        {
+          "surface": "Nokelaan",
+          "char_start": 48841,
+          "char_end": 48849,
+          "heading": "3.1.2 Kulkutien valinta",
+          "page": 35,
+          "evidence": "asennot, joten hänen tarvitsi käydä tarkistamassa ja kääntämässä ainoastaan vaihteet V209, V207 ja V205 etelän suuntaan Nokelaan kohti raidetta 208. Lyötyssä pohjoispään vaihteiden asennot hän pystyi tarkistamaan autosta käsin käymättä erikseen vai"
+        },
+        {
+          "surface": "Nokelan",
+          "char_start": 58646,
+          "char_end": 58653,
+          "heading": "4.1 Toteamukset",
+          "page": 43,
+          "evidence": "ettu ja myönnetty ratakapasiteetti junana välille Kemi -Kontiomäki. 2. Kuljettajan vaihto suunniteltiin toteutettavaksi Nokelan raiteelle 208, koska se sijaitsi lähellä kuljettajien taukotilaa ja junan seisonta-aika oli kaksi tuntia eikä sitä voit"
+        },
+        {
+          "surface": "Nokelaan",
+          "char_start": 59290,
+          "char_end": 59298,
+          "heading": "4.1 Toteamukset",
+          "page": 43,
+          "evidence": "18 eteläpäässä olevien vaihteiden asennot, joten hänen tarvitsi käydä tarkistamassa ainoastaan vaihteet etelän suuntaan Nokelaan kohti raidetta 208. 7. Vaihdemies ajoi autolla Lyötyssä sijaitsevalle kääntöpaikalle ja katsoi auton ikkunasta vaihteen"
+        }
+      ]
+    },
+    {
+      "name": "Lyötty",
+      "surfaces": [
+        "Lyötyssä",
+        "Lyötty",
+        "Lyöttyyn",
+        "Lyötyn"
+      ],
+      "category": "shunting yard",
+      "relation": "route_point",
+      "relation_detail": "yard area passed by train",
+      "confidence": 1.0,
+      "mentions": [
+        {
+          "surface": "Lyötyssä",
+          "char_start": 643,
+          "char_end": 651,
+          "heading": "1.2 Tapahtumien kulku",
+          "page": 5,
+          "evidence": "kuljettajanvaihdos oli suunniteltu toteutettavaksi Oulun Nokelassa sijaitsevalle raiteelle 208. Oulun tavararatapihalla Lyötyssä, Alustassa sekä Nokelassa 1 on käsikäyttöiset vaihteet, joten vaihdemiehen on turvattava kulkutie. Liikenteenohjaus ott"
+        },
+        {
+          "surface": "Lyötty",
+          "char_start": 1284,
+          "char_end": 1290,
+          "heading": "1.2 Tapahtumien kulku",
+          "page": 5,
+          "evidence": "alueesta: Alusta ja Nokela . Olemme tässä tutkintaselostuksessa käyttäneet Alustan pohjoispään vaihdealueesta nimitystä Lyötty pohjoisja eteläpään erottamiseksi toisistaan ja koska paikallisesti sitä kutsutaan sillä nimellä ja kyseisellä vaihdeal"
+        },
+        {
+          "surface": "Lyötyssä",
+          "char_start": 13938,
+          "char_end": 13946,
+          "heading": "2.2.3 Vaihdemiehen toiminta",
+          "page": 16,
+          "evidence": "ntekijältä suullisesti ratapihan tilannetiedon, johon kuului muun muassa vaihteiden asennot ratapihan pohjoispäässä eli Lyötyssä ja, että raiteelle 118 oli aamun ja päivän aikana tullut vaunuja. Vaihdemies ei muista saaneensa tietoa raiteen 118 vau"
+        },
+        {
+          "surface": "Lyöttyyn",
+          "char_start": 15089,
+          "char_end": 15097,
+          "heading": "2.2.3 Vaihdemiehen toiminta",
+          "page": 16,
+          "evidence": "uuntaan. Sen jälkeen vaihdemies siirtyi autolleen ja ajoi radan vieressä kulkevaa huoltotietä pitkin pohjoisen suuntaan Lyöttyyn . Saavuttuaan noin 1 300 metrin ajon jälkeen kääntöpaikalle, hän katsoi auton ikkunasta vaihteen V101 asennon, minkä jä"
+        },
+        {
+          "surface": "Lyöttyyn",
+          "char_start": 17790,
+          "char_end": 17798,
+          "heading": "2.2.4 Veturinkuljettajan toiminta",
+          "page": 17,
+          "evidence": "assa raiteelle 208 ja että kulkureitti on raiteiden 185 ja 118 kautta. Veturinkuljettaja toisti ilmoituksen. Saapuminen Lyöttyyn ja kulkeminen vaihteiden läpi sujui normaalisti. Saapuessaan raiteelle 118 veturinkuljettaja oletti, että reitti on sel"
+        },
+        {
+          "surface": "Lyötyn",
+          "char_start": 42612,
+          "char_end": 42618,
+          "heading": "2.12 Määräykset ja ohjeet",
+          "page": 30,
+          "evidence": "unnan tai pelastusyksikköön kuuluvan henkilön velvollisuus. VR Transpoint Oulun työohjeet mukaan Alustan vaihdepiirissä Lyötyn puoleisen pään jäädessä miehittämättömäksi, on Lyötyn vaihdemiehen ennen poistumistaan turvattava kulkutie 121-2b lukit"
+        },
+        {
+          "surface": "Lyötyn",
+          "char_start": 42666,
+          "char_end": 42672,
+          "heading": "2.12 Määräykset ja ohjeet",
+          "page": 30,
+          "evidence": "suus. VR Transpoint Oulun työohjeet mukaan Alustan vaihdepiirissä Lyötyn puoleisen pään jäädessä miehittämättömäksi, on Lyötyn vaihdemiehen ennen poistumistaan turvattava kulkutie 121-2b lukitsemalla vaihde V141 suoralle raiteelle ja vaihde V115"
+        },
+        {
+          "surface": "Lyötyssä",
+          "char_start": 48539,
+          "char_end": 48547,
+          "heading": "3.1.2 Kulkutien valinta",
+          "page": 35,
+          "evidence": "raide käytettävissä. Hän siis lähti liikkeelle vaihteiden tarkistamisesta. Raiteen valintaan saattoi vaikuttaa se, että Lyötyssä olevat vaihteet olivat jo valmiiksi käännettynä johtamaan raiteelle 118. Junatoimiston edestä hän pystyi jo näkemään ra"
+        },
+        {
+          "surface": "Lyötyssä",
+          "char_start": 48870,
+          "char_end": 48878,
+          "heading": "3.1.2 Kulkutien valinta",
+          "page": 35,
+          "evidence": "käydä tarkistamassa ja kääntämässä ainoastaan vaihteet V209, V207 ja V205 etelän suuntaan Nokelaan kohti raidetta 208. Lyötyssä pohjoispään vaihteiden asennot hän pystyi tarkistamaan autosta käsin käymättä erikseen vaihteiden luona. Edellisten vuo"
+        },
+        {
+          "surface": "Lyötyssä",
+          "char_start": 49386,
+          "char_end": 49394,
+          "heading": "3.1.2 Kulkutien valinta",
+          "page": 35,
+          "evidence": "urvattavan kulkutien raiteiden vapaanaolon tarkastusvelvollisuutta. Lisäksi vaihdemies sai tiedon vaihteiden asennoista Lyötyssä. Tätä ei ole ohjeistettu, mutta se on muodostunut vakiintuneeksi toimintatavaksi Oulussa. Tieto tavararatapihan raiteid"
+        },
+        {
+          "surface": "Lyötyssä",
+          "char_start": 51795,
+          "char_end": 51803,
+          "heading": "3.1.3 Kulkutien turvaaminen",
+          "page": 35,
+          "evidence": "vaikka kyseisiltä vaihteilta oli vapaa ja lähes suora näkyvyys kyseiselle raiteelle. Siirryttyään autolle ja ajettuaan Lyötyssä sijaitsevalle auton kääntöpaikalle vaihdemies katsoi auton ikkunasta vaihteen V101 asennon, minkä jälkeen lähti heti aj"
+        },
+        {
+          "surface": "Lyötyssä",
+          "char_start": 52665,
+          "char_end": 52673,
+          "heading": "3.1.3 Kulkutien turvaaminen",
+          "page": 35,
+          "evidence": "saapuminen ja poistuminen olivat tallentuneet radan valvontakameraan. Valvontakameratallenteiden mukaan tarkistustoimet Lyötyssä olivat nopeat ja kestivät noin minuutin. Tutkinnassa selvisi, että vaihdemiehen oli mahdollista tarkistaa raiteiden 185"
+        },
+        {
+          "surface": "Lyötyn",
+          "char_start": 52978,
+          "char_end": 52984,
+          "heading": "3.1.3 Kulkutien turvaaminen",
+          "page": 36,
+          "evidence": "t välttämätöntä. Raiteiden vapaanaolon varmistamisen suhteen asia ei kuitenkaan ollut ihan yksiselitteistä. Pohjoisen ( Lyötyn ) suunnasta katsoen raiteet kaartoivat vasemmalle. Sisäkaarteen puolella kasvoi pensaikkoa ja puita, jotka paluumatkan"
+        },
+        {
+          "surface": "Lyötyssä",
+          "char_start": 59346,
+          "char_end": 59354,
+          "heading": "4.1 Toteamukset",
+          "page": 43,
+          "evidence": "arvitsi käydä tarkistamassa ainoastaan vaihteet etelän suuntaan Nokelaan kohti raidetta 208. 7. Vaihdemies ajoi autolla Lyötyssä sijaitsevalle kääntöpaikalle ja katsoi auton ikkunasta vaihteen V101 asennon, minkä jälkeen lähti heti ajamaan takaisin"
+        }
+      ]
+    },
+    {
+      "name": "raide 208",
+      "surfaces": [
+        "raiteelle 208",
+        "raiteen 208",
+        "208:lla",
+        "208:lle",
+        "208"
+      ],
+      "category": "track",
+      "relation": "route_point",
+      "relation_detail": "planned stopping track",
+      "confidence": 1.0,
+      "mentions": [
+        {
+          "surface": "raiteelle 208",
+          "char_start": 604,
+          "char_end": 617,
+          "heading": "1.2 Tapahtumien kulku",
+          "page": 5,
+          "evidence": "en tunnin mittaisen pysähdyksen vuoksi kuljettajanvaihdos oli suunniteltu toteutettavaksi Oulun Nokelassa sijaitsevalle raiteelle 208. Oulun tavararatapihalla Lyötyssä, Alustassa sekä Nokelassa 1 on käsikäyttöiset vaihteet, joten vaihdemiehen on turvatt"
+        },
+        {
+          "surface": "208",
+          "char_start": 614,
+          "char_end": 617,
+          "heading": "1.2 Tapahtumien kulku",
+          "page": 5,
+          "evidence": "mittaisen pysähdyksen vuoksi kuljettajanvaihdos oli suunniteltu toteutettavaksi Oulun Nokelassa sijaitsevalle raiteelle 208. Oulun tavararatapihalla Lyötyssä, Alustassa sekä Nokelassa 1 on käsikäyttöiset vaihteet, joten vaihdemiehen on turvatt"
+        },
+        {
+          "surface": "raiteelle 208",
+          "char_start": 862,
+          "char_end": 875,
+          "heading": "1.2 Tapahtumien kulku",
+          "page": 5,
+          "evidence": "ulkutie. Liikenteenohjaus otti yhteyttä Alustan vaihdemieheen kello 16.15 ja määräsi häntä turvaamaan kulkutien junalle raiteelle 208. Vaihdemiehenä työskennellyt ratapihatyöntekijä ilmoitti kello 16.37 liikenteenohjaukselle turvanneensa junalle kulkuti"
+        },
+        {
+          "surface": "208",
+          "char_start": 872,
+          "char_end": 875,
+          "heading": "1.2 Tapahtumien kulku",
+          "page": 5,
+          "evidence": "iikenteenohjaus otti yhteyttä Alustan vaihdemieheen kello 16.15 ja määräsi häntä turvaamaan kulkutien junalle raiteelle 208. Vaihdemiehenä työskennellyt ratapihatyöntekijä ilmoitti kello 16.37 liikenteenohjaukselle turvanneensa junalle kulkuti"
+        },
+        {
+          "surface": "raiteelle 208",
+          "char_start": 998,
+          "char_end": 1011,
+          "heading": "1.2 Tapahtumien kulku",
+          "page": 5,
+          "evidence": "aihdemiehenä työskennellyt ratapihatyöntekijä ilmoitti kello 16.37 liikenteenohjaukselle turvanneensa junalle kulkutien raiteelle 208, raiteiden 185 ja 118 kautta. Liikenteenohjaus välitti viestin edelleen veturinkuljettajalle. 1 Oulun tavara -ratapiha"
+        },
+        {
+          "surface": "208",
+          "char_start": 1008,
+          "char_end": 1011,
+          "heading": "1.2 Tapahtumien kulku",
+          "page": 5,
+          "evidence": "nä työskennellyt ratapihatyöntekijä ilmoitti kello 16.37 liikenteenohjaukselle turvanneensa junalle kulkutien raiteelle 208, raiteiden 185 ja 118 kautta. Liikenteenohjaus välitti viestin edelleen veturinkuljettajalle. 1 Oulun tavara -ratapiha"
+        },
+        {
+          "surface": "raiteelle 208",
+          "char_start": 1601,
+          "char_end": 1614,
+          "heading": "1.2 Tapahtumien kulku",
+          "page": 7,
+          "evidence": "dekoppi. Kuva 2. Liikenteenohjaaja määräsi vaihdemiehen turvaamaan junalle kulkutien Oulun aseman raiteelta 185 Nokelan raiteelle 208. Junan kulkema matka esitetty vihreällä yhtenäisellä viivalla ja loput suunnitellusta matkasta katkoviivalla. Kulkutie"
+        },
+        {
+          "surface": "208",
+          "char_start": 1611,
+          "char_end": 1614,
+          "heading": "1.2 Tapahtumien kulku",
+          "page": 7,
+          "evidence": "uva 2. Liikenteenohjaaja määräsi vaihdemiehen turvaamaan junalle kulkutien Oulun aseman raiteelta 185 Nokelan raiteelle 208. Junan kulkema matka esitetty vihreällä yhtenäisellä viivalla ja loput suunnitellusta matkasta katkoviivalla. Kulkutie"
+        },
+        {
+          "surface": "raiteelle 208",
+          "char_start": 12325,
+          "char_end": 12338,
+          "heading": "2.2.1 Ratapihatyönohjaajan toiminta",
+          "page": 15,
+          "evidence": "nnettomuuspäivänä noudatti vakiintunutta käytäntöä siten, että hän sai VR:n tallipäivystäjältä pyynnön ohjata juna 5316 raiteelle 208 kuljettajanvaihtoa varten. Hän välitti pyynnön liikenteenohjaukseen, josta pyyntö meni eteenpäin vaihdemiehelle. Hieman"
+        },
+        {
+          "surface": "208",
+          "char_start": 12335,
+          "char_end": 12338,
+          "heading": "2.2.1 Ratapihatyönohjaajan toiminta",
+          "page": 15,
+          "evidence": "päivänä noudatti vakiintunutta käytäntöä siten, että hän sai VR:n tallipäivystäjältä pyynnön ohjata juna 5316 raiteelle 208 kuljettajanvaihtoa varten. Hän välitti pyynnön liikenteenohjaukseen, josta pyyntö meni eteenpäin vaihdemiehelle. Hieman"
+        },
+        {
+          "surface": "raiteelle 208",
+          "char_start": 14226,
+          "char_end": 14239,
+          "heading": "2.2.3 Vaihdemiehen toiminta",
+          "page": 16,
+          "evidence": "almiudessa. Kello 16.15 liikenteenohjaus otti yhteyttä vaihdemieheen ja määräsi hänet turvaamaan junalle 5316 kulkutien raiteelle 208. Liikenteenohjaaja ilmoitti, että kiirettä ei ollut ja että juna saapuisi kello 16.45. Kyseessä oli vaihdemiehelle työv"
+        },
+        {
+          "surface": "208",
+          "char_start": 14236,
+          "char_end": 14239,
+          "heading": "2.2.3 Vaihdemiehen toiminta",
+          "page": 16,
+          "evidence": ". Kello 16.15 liikenteenohjaus otti yhteyttä vaihdemieheen ja määräsi hänet turvaamaan junalle 5316 kulkutien raiteelle 208. Liikenteenohjaaja ilmoitti, että kiirettä ei ollut ja että juna saapuisi kello 16.45. Kyseessä oli vaihdemiehelle työv"
+        },
+        {
+          "surface": "208",
+          "char_start": 14884,
+          "char_end": 14887,
+          "heading": "2.2.3 Vaihdemiehen toiminta",
+          "page": 16,
+          "evidence": "V205 asennot ja siirtyi kävellen raiteiden yli varmistamaan vaihteiden asennot etelän suuntaan Nokelaan kohti raidetta 208. Tässä vaiheessa vaihdemies ei tarkistanut raiteiden varaustilannetta pohjoisen suuntaan. Sen jälkeen vaihdemies siirty"
+        },
+        {
+          "surface": "raiteelle 208",
+          "char_start": 15800,
+          "char_end": 15813,
+          "heading": "2.2.3 Vaihdemiehen toiminta",
+          "page": 17,
+          "evidence": "tan eteläpään vaihteet. Lopulta hän kello 16.36 ilmoitti Nokelan vaihdemiehelle, että kulkutie junalle 5316 on turvattu raiteelle 208. Kello 16.37 vaihdemies ilmoitti liikenteenohjaajalle, että junan 5316 kulkutie on turvattu raiteelle 208 raiteiden 185"
+        },
+        {
+          "surface": "208",
+          "char_start": 15810,
+          "char_end": 15813,
+          "heading": "2.2.3 Vaihdemiehen toiminta",
+          "page": 17,
+          "evidence": "ään vaihteet. Lopulta hän kello 16.36 ilmoitti Nokelan vaihdemiehelle, että kulkutie junalle 5316 on turvattu raiteelle 208. Kello 16.37 vaihdemies ilmoitti liikenteenohjaajalle, että junan 5316 kulkutie on turvattu raiteelle 208 raiteiden 185"
+        },
+        {
+          "surface": "raiteelle 208",
+          "char_start": 15906,
+          "char_end": 15919,
+          "heading": "2.2.3 Vaihdemiehen toiminta",
+          "page": 17,
+          "evidence": "6 on turvattu raiteelle 208. Kello 16.37 vaihdemies ilmoitti liikenteenohjaajalle, että junan 5316 kulkutie on turvattu raiteelle 208 raiteiden 185 ja 118 kautta. Onnettomuushetkellä vaihdemies oli taukohuoneessa ja odotteli junan tuloa junanseurantajär"
+        },
+        {
+          "surface": "208",
+          "char_start": 15916,
+          "char_end": 15919,
+          "heading": "2.2.3 Vaihdemiehen toiminta",
+          "page": 17,
+          "evidence": "ttu raiteelle 208. Kello 16.37 vaihdemies ilmoitti liikenteenohjaajalle, että junan 5316 kulkutie on turvattu raiteelle 208 raiteiden 185 ja 118 kautta. Onnettomuushetkellä vaihdemies oli taukohuoneessa ja odotteli junan tuloa junanseurantajär"
+        },
+        {
+          "surface": "raiteelle 208",
+          "char_start": 17675,
+          "char_end": 17688,
+          "heading": "2.2.4 Veturinkuljettajan toiminta",
+          "page": 17,
+          "evidence": "asta lähempänä Oulua. Kello 16.43 liikenteenohjaaja ilmoitti veturinkuljettajalle, että junan on pysähdyttävä Nokelassa raiteelle 208 ja että kulkureitti on raiteiden 185 ja 118 kautta. Veturinkuljettaja toisti ilmoituksen. Saapuminen Lyöttyyn ja kulkem"
+        },
+        {
+          "surface": "208",
+          "char_start": 17685,
+          "char_end": 17688,
+          "heading": "2.2.4 Veturinkuljettajan toiminta",
+          "page": 17,
+          "evidence": "pänä Oulua. Kello 16.43 liikenteenohjaaja ilmoitti veturinkuljettajalle, että junan on pysähdyttävä Nokelassa raiteelle 208 ja että kulkureitti on raiteiden 185 ja 118 kautta. Veturinkuljettaja toisti ilmoituksen. Saapuminen Lyöttyyn ja kulkem"
+        },
+        {
+          "surface": "208:lla",
+          "char_start": 26359,
+          "char_end": 26366,
+          "heading": "2.10.3Liikenteenohjauksen puhetallenteet",
+          "page": 22,
+          "evidence": "sekä minne hän voisi ohjata junan. Ratapihatyönohjaajan mu- kaan muutoksia ei ole tullut, ainoastaan kuljettaja vaihtuu 208:lla. Ratapihatyönohjaaja kertoo laittaneensa suunnitelman suorittajan sähköpostiin. Liikenteenohjaaja sanoo sopivansa asias"
+        },
+        {
+          "surface": "208",
+          "char_start": 26359,
+          "char_end": 26362,
+          "heading": "2.10.3Liikenteenohjauksen puhetallenteet",
+          "page": 22,
+          "evidence": "sekä minne hän voisi ohjata junan. Ratapihatyönohjaajan mu- kaan muutoksia ei ole tullut, ainoastaan kuljettaja vaihtuu 208:lla. Ratapihatyönohjaaja kertoo laittaneensa suunnitelman suorittajan sähköpostiin. Liikenteenohjaaja sanoo sopivansa a"
+        },
+        {
+          "surface": "raiteelle 208",
+          "char_start": 26953,
+          "char_end": 26966,
+          "heading": "2.10.3Liikenteenohjauksen puhetallenteet",
+          "page": 23,
+          "evidence": "hdemies, Alusta = vaihdemies, Nokela. 16.36.41, Liikenteenohjaaja määrää vaihdemiehen turvaamaan kulkutien junalle 5316 raiteelle 208. Liikenteenohjaaja sanoo, että kiiret- tä ei ole ja juna saapuu noin varttia vaille. Vaihdemies kertoo keskustelevansa"
+        },
+        {
+          "surface": "208",
+          "char_start": 26963,
+          "char_end": 26966,
+          "heading": "2.10.3Liikenteenohjauksen puhetallenteet",
+          "page": 23,
+          "evidence": "lusta = vaihdemies, Nokela. 16.36.41, Liikenteenohjaaja määrää vaihdemiehen turvaamaan kulkutien junalle 5316 raiteelle 208. Liikenteenohjaaja sanoo, että kiiret- tä ei ole ja juna saapuu noin varttia vaille. Vaihdemies kertoo keskustelevansa"
+        },
+        {
+          "surface": "raiteelle 208",
+          "char_start": 27253,
+          "char_end": 27266,
+          "heading": "2.10.3Liikenteenohjauksen puhetallenteet",
+          "page": 23,
+          "evidence": "vansa turvaamaan kulkutietä. = Alustan vaihdemies ilmoittaa Nokelan vaihdemiehelle turvaa- vansa junalle 5316 kulkutien raiteelle 208.. 16.37.01, liikenteen- ohjaaja = vaihdemies, Alusta. 16.37.01, vaihdemies, Alusta = liikenteen- ohjaaja. 16.37.01, L"
+        },
+        {
+          "surface": "208",
+          "char_start": 27263,
+          "char_end": 27266,
+          "heading": "2.10.3Liikenteenohjauksen puhetallenteet",
+          "page": 23,
+          "evidence": "aamaan kulkutietä. = Alustan vaihdemies ilmoittaa Nokelan vaihdemiehelle turvaa- vansa junalle 5316 kulkutien raiteelle 208.. 16.37.01, liikenteen- ohjaaja = vaihdemies, Alusta. 16.37.01, vaihdemies, Alusta = liikenteen- ohjaaja. 16.37.01, L"
+        },
+        {
+          "surface": "raiteelle 208",
+          "char_start": 27457,
+          "char_end": 27470,
+          "heading": "2.10.3Liikenteenohjauksen puhetallenteet",
+          "page": 23,
+          "evidence": "mies, Alusta = liikenteen- ohjaaja. 16.37.01, Liikenteenohjaaja määrää vaihdemiehen turvaamaan kulkutien junalle 5316 raiteelle 208. Liikenteenohjaaja sanoo, että kiiret- tä ei ole ja juna saapuu noin varttia vaille. Vaihdemies kertoo keskustelevansa"
+        },
+        {
+          "surface": "208",
+          "char_start": 27467,
+          "char_end": 27470,
+          "heading": "2.10.3Liikenteenohjauksen puhetallenteet",
+          "page": 23,
+          "evidence": "ta = liikenteen- ohjaaja. 16.37.01, Liikenteenohjaaja määrää vaihdemiehen turvaamaan kulkutien junalle 5316 raiteelle 208. Liikenteenohjaaja sanoo, että kiiret- tä ei ole ja juna saapuu noin varttia vaille. Vaihdemies kertoo keskustelevansa"
+        },
+        {
+          "surface": "208:lle",
+          "char_start": 27736,
+          "char_end": 27743,
+          "heading": "2.10.3Liikenteenohjauksen puhetallenteet",
+          "page": 23,
+          "evidence": "kanssa ja kertoo alkavansa turvaamaan kulkutietä. = Alustan vaihdemies ilmoittaa turvanneensa 5316:n 185 kautta, 118 ja 208:lle. Liikenteenohjaaja toistaa turvatun kulkutien ja kertoo laittavansa 5316:n junana sinne.. 16.43.19, liikenteen- ohjaaja"
+        },
+        {
+          "surface": "208",
+          "char_start": 27736,
+          "char_end": 27739,
+          "heading": "2.10.3Liikenteenohjauksen puhetallenteet",
+          "page": 23,
+          "evidence": "kanssa ja kertoo alkavansa turvaamaan kulkutietä. = Alustan vaihdemies ilmoittaa turvanneensa 5316:n 185 kautta, 118 ja 208:lle. Liikenteenohjaaja toistaa turvatun kulkutien ja kertoo laittavansa 5316:n junana sinne.. 16.43.19, liikenteen- ohj"
+        },
+        {
+          "surface": "raiteelle 208",
+          "char_start": 28023,
+          "char_end": 28036,
+          "heading": "2.10.3Liikenteenohjauksen puhetallenteet",
+          "page": 23,
+          "evidence": "mies, Alusta = veturinkul- jettaja. 16.43.19, Liikenteenohjaaja määrää vaihdemiehen turvaamaan kulkutien junalle 5316 raiteelle 208. Liikenteenohjaaja sanoo, että kiiret- tä ei ole ja juna saapuu noin varttia vaille. Vaihdemies kertoo keskustelevansa"
+        },
+        {
+          "surface": "208",
+          "char_start": 28033,
+          "char_end": 28036,
+          "heading": "2.10.3Liikenteenohjauksen puhetallenteet",
+          "page": 23,
+          "evidence": "ta = veturinkul- jettaja. 16.43.19, Liikenteenohjaaja määrää vaihdemiehen turvaamaan kulkutien junalle 5316 raiteelle 208. Liikenteenohjaaja sanoo, että kiiret- tä ei ole ja juna saapuu noin varttia vaille. Vaihdemies kertoo keskustelevansa"
+        },
+        {
+          "surface": "208",
+          "char_start": 28364,
+          "char_end": 28367,
+          "heading": "2.10.3Liikenteenohjauksen puhetallenteet",
+          "page": 23,
+          "evidence": "ohjaaja antaa junan 5316 veturinkuljettajalle liiken- teenohjaajan ilmoituksen: \"Junan pysähdyttävä Nokelan rai- teella 208.\" Liikenteenohjaaja kertoo kulkureitiksi 185:n ja 118:n kautta 208:lle. Kuljettaja toistaa annetun ilmoituksen.. 16.57."
+        },
+        {
+          "surface": "208:lle",
+          "char_start": 28431,
+          "char_end": 28438,
+          "heading": "2.10.3Liikenteenohjauksen puhetallenteet",
+          "page": 23,
+          "evidence": "ilmoituksen: \"Junan pysähdyttävä Nokelan rai- teella 208.\" Liikenteenohjaaja kertoo kulkureitiksi 185:n ja 118:n kautta 208:lle. Kuljettaja toistaa annetun ilmoituksen.. 16.57.26, liikenteen- ohjaaja = hätäkeskus- päivystäjä. 16.57.26, vaihdemies,"
+        },
+        {
+          "surface": "208",
+          "char_start": 28431,
+          "char_end": 28434,
+          "heading": "2.10.3Liikenteenohjauksen puhetallenteet",
+          "page": 23,
+          "evidence": "ilmoituksen: \"Junan pysähdyttävä Nokelan rai- teella 208.\" Liikenteenohjaaja kertoo kulkureitiksi 185:n ja 118:n kautta 208:lle. Kuljettaja toistaa annetun ilmoituksen.. 16.57.26, liikenteen- ohjaaja = hätäkeskus- päivystäjä. 16.57.26, vaihdem"
+        },
+        {
+          "surface": "raiteelle 208",
+          "char_start": 28673,
+          "char_end": 28686,
+          "heading": "2.10.3Liikenteenohjauksen puhetallenteet",
+          "page": 23,
+          "evidence": "mies, Alusta = liikenteen- ohjaaja. 16.57.26, Liikenteenohjaaja määrää vaihdemiehen turvaamaan kulkutien junalle 5316 raiteelle 208. Liikenteenohjaaja sanoo, että kiiret- tä ei ole ja juna saapuu noin varttia vaille. Vaihdemies kertoo keskustelevansa"
+        },
+        {
+          "surface": "208",
+          "char_start": 28683,
+          "char_end": 28686,
+          "heading": "2.10.3Liikenteenohjauksen puhetallenteet",
+          "page": 23,
+          "evidence": "ta = liikenteen- ohjaaja. 16.57.26, Liikenteenohjaaja määrää vaihdemiehen turvaamaan kulkutien junalle 5316 raiteelle 208. Liikenteenohjaaja sanoo, että kiiret- tä ei ole ja juna saapuu noin varttia vaille. Vaihdemies kertoo keskustelevansa"
+        },
+        {
+          "surface": "raiteelle 208",
+          "char_start": 29680,
+          "char_end": 29693,
+          "heading": "2.10.3Liikenteenohjauksen puhetallenteet",
+          "page": 23,
+          "evidence": "hdemies, Alusta = vaihdemies, Alusta. 17.00.02, Liikenteenohjaaja määrää vaihdemiehen turvaamaan kulkutien junalle 5316 raiteelle 208. Liikenteenohjaaja sanoo, että kiiret- tä ei ole ja juna saapuu noin varttia vaille. Vaihdemies kertoo keskustelevansa"
+        },
+        {
+          "surface": "208",
+          "char_start": 29690,
+          "char_end": 29693,
+          "heading": "2.10.3Liikenteenohjauksen puhetallenteet",
+          "page": 23,
+          "evidence": "lusta = vaihdemies, Alusta. 17.00.02, Liikenteenohjaaja määrää vaihdemiehen turvaamaan kulkutien junalle 5316 raiteelle 208. Liikenteenohjaaja sanoo, että kiiret- tä ei ole ja juna saapuu noin varttia vaille. Vaihdemies kertoo keskustelevansa"
+        },
+        {
+          "surface": "208",
+          "char_start": 45937,
+          "char_end": 45940,
+          "heading": "3.1.1 Junan kulku ja pysähtymispaikasta päättäminen",
+          "page": 34,
+          "evidence": "oli asia jo tiedossa. Tallipäivystäjä oli ehdottanut ratapihatyönohjaajalle kuljettajanvaihtopaikaksi Nokelan raidetta 208, koska se sijaitsi lähellä kuljettajien taukotilaa. Ratapihatyönohjaaja välitti pyynnön liikenteenohjaajalle, joka hyvä"
+        },
+        {
+          "surface": "raiteelle 208",
+          "char_start": 47401,
+          "char_end": 47414,
+          "heading": "3.1.2 Kulkutien valinta",
+          "page": 34,
+          "evidence": "öskään asennonvalvontaa tai varatun raiteen ilmaisimia. Liikenteenohjaaja määräsi vaihdemiehen turvaamaan junakulkutien raiteelle 208, koska vaihteet eivät ole liikenteenohjaajan ohjattavissa. Alustan alueella oli tapahtumahetkellä käytössä neljä tyhjää"
+        },
+        {
+          "surface": "208",
+          "char_start": 47411,
+          "char_end": 47414,
+          "heading": "3.1.2 Kulkutien valinta",
+          "page": 34,
+          "evidence": "nnonvalvontaa tai varatun raiteen ilmaisimia. Liikenteenohjaaja määräsi vaihdemiehen turvaamaan junakulkutien raiteelle 208, koska vaihteet eivät ole liikenteenohjaajan ohjattavissa. Alustan alueella oli tapahtumahetkellä käytössä neljä tyhjää"
+        },
+        {
+          "surface": "208",
+          "char_start": 48865,
+          "char_end": 48868,
+          "heading": "3.1.2 Kulkutien valinta",
+          "page": 35,
+          "evidence": "vitsi käydä tarkistamassa ja kääntämässä ainoastaan vaihteet V209, V207 ja V205 etelän suuntaan Nokelaan kohti raidetta 208. Lyötyssä pohjoispään vaihteiden asennot hän pystyi tarkistamaan autosta käsin käymättä erikseen vaihteiden luona. Edel"
+        },
+        {
+          "surface": "208",
+          "char_start": 51595,
+          "char_end": 51598,
+          "heading": "3.1.3 Kulkutien turvaaminen",
+          "page": 35,
+          "evidence": "ellen raiteiden yli varmistamaan junatoimiston edustalla sijaitsevien vaihteiden asennot etelän suuntaan kohti raidetta 208. Tässä vaiheessa hän ei vielä pyrkinyt varmistamaan raiteen 118 vapaanaoloa, vaikka kyseisiltä vaihteilta oli vapaa ja"
+        },
+        {
+          "surface": "raiteelle 208",
+          "char_start": 58654,
+          "char_end": 58667,
+          "heading": "4.1 Toteamukset",
+          "page": 43,
+          "evidence": "myönnetty ratakapasiteetti junana välille Kemi -Kontiomäki. 2. Kuljettajan vaihto suunniteltiin toteutettavaksi Nokelan raiteelle 208, koska se sijaitsi lähellä kuljettajien taukotilaa ja junan seisonta-aika oli kaksi tuntia eikä sitä voitu junan suuren"
+        },
+        {
+          "surface": "208",
+          "char_start": 58664,
+          "char_end": 58667,
+          "heading": "4.1 Toteamukset",
+          "page": 43,
+          "evidence": "ratakapasiteetti junana välille Kemi -Kontiomäki. 2. Kuljettajan vaihto suunniteltiin toteutettavaksi Nokelan raiteelle 208, koska se sijaitsi lähellä kuljettajien taukotilaa ja junan seisonta-aika oli kaksi tuntia eikä sitä voitu junan suuren"
+        },
+        {
+          "surface": "raiteelle 208",
+          "char_start": 59033,
+          "char_end": 59046,
+          "heading": "4.1 Toteamukset",
+          "page": 43,
+          "evidence": "ole asennonvalvontaa eikä varatun raiteen ilmaisua. 4. Liikenteenohjaaja määräsi vaihdemiehen turvaamaan junakulkutien raiteelle 208. 5. Vaihdemies päätti turvata kulkutien raiteen 118 kautta. 6. Vaihdemies pystyi jo junatoimiston edestä näkemään raite"
+        },
+        {
+          "surface": "208",
+          "char_start": 59043,
+          "char_end": 59046,
+          "heading": "4.1 Toteamukset",
+          "page": 43,
+          "evidence": "onvalvontaa eikä varatun raiteen ilmaisua. 4. Liikenteenohjaaja määräsi vaihdemiehen turvaamaan junakulkutien raiteelle 208. 5. Vaihdemies päätti turvata kulkutien raiteen 118 kautta. 6. Vaihdemies pystyi jo junatoimiston edestä näkemään raite"
+        },
+        {
+          "surface": "208",
+          "char_start": 59314,
+          "char_end": 59317,
+          "heading": "4.1 Toteamukset",
+          "page": 43,
+          "evidence": "aihteiden asennot, joten hänen tarvitsi käydä tarkistamassa ainoastaan vaihteet etelän suuntaan Nokelaan kohti raidetta 208. 7. Vaihdemies ajoi autolla Lyötyssä sijaitsevalle kääntöpaikalle ja katsoi auton ikkunasta vaihteen V101 asennon, mink"
+        }
+      ]
+    },
+    {
+      "name": "raide 185",
+      "surfaces": [
+        "raiteelta 185",
+        "raiteiden 185",
+        "Raide 185",
+        "raiteen 185",
+        "185:n",
+        "185",
+        "raide 185"
+      ],
+      "category": "track",
+      "relation": "route_point",
+      "relation_detail": "track passed by train",
+      "confidence": 1.0,
+      "mentions": [
+        {
+          "surface": "raiteiden 185",
+          "char_start": 1013,
+          "char_end": 1026,
+          "heading": "1.2 Tapahtumien kulku",
+          "page": 5,
+          "evidence": "öskennellyt ratapihatyöntekijä ilmoitti kello 16.37 liikenteenohjaukselle turvanneensa junalle kulkutien raiteelle 208, raiteiden 185 ja 118 kautta. Liikenteenohjaus välitti viestin edelleen veturinkuljettajalle. 1 Oulun tavara -ratapiha koostuu kahdest"
+        },
+        {
+          "surface": "185",
+          "char_start": 1023,
+          "char_end": 1026,
+          "heading": "1.2 Tapahtumien kulku",
+          "page": 5,
+          "evidence": "t ratapihatyöntekijä ilmoitti kello 16.37 liikenteenohjaukselle turvanneensa junalle kulkutien raiteelle 208, raiteiden 185 ja 118 kautta. Liikenteenohjaus välitti viestin edelleen veturinkuljettajalle. 1 Oulun tavara -ratapiha koostuu kahdest"
+        },
+        {
+          "surface": "raiteelta 185",
+          "char_start": 1579,
+          "char_end": 1592,
+          "heading": "1.2 Tapahtumien kulku",
+          "page": 7,
+          "evidence": "itsee sen niminen vaihdekoppi. Kuva 2. Liikenteenohjaaja määräsi vaihdemiehen turvaamaan junalle kulkutien Oulun aseman raiteelta 185 Nokelan raiteelle 208. Junan kulkema matka esitetty vihreällä yhtenäisellä viivalla ja loput suunnitellusta matkasta ka"
+        },
+        {
+          "surface": "185",
+          "char_start": 1589,
+          "char_end": 1592,
+          "heading": "1.2 Tapahtumien kulku",
+          "page": 7,
+          "evidence": "niminen vaihdekoppi. Kuva 2. Liikenteenohjaaja määräsi vaihdemiehen turvaamaan junalle kulkutien Oulun aseman raiteelta 185 Nokelan raiteelle 208. Junan kulkema matka esitetty vihreällä yhtenäisellä viivalla ja loput suunnitellusta matkasta ka"
+        },
+        {
+          "surface": "raiteiden 185",
+          "char_start": 15920,
+          "char_end": 15933,
+          "heading": "2.2.3 Vaihdemiehen toiminta",
+          "page": 17,
+          "evidence": "raiteelle 208. Kello 16.37 vaihdemies ilmoitti liikenteenohjaajalle, että junan 5316 kulkutie on turvattu raiteelle 208 raiteiden 185 ja 118 kautta. Onnettomuushetkellä vaihdemies oli taukohuoneessa ja odotteli junan tuloa junanseurantajärjestelmää seur"
+        },
+        {
+          "surface": "185",
+          "char_start": 15930,
+          "char_end": 15933,
+          "heading": "2.2.3 Vaihdemiehen toiminta",
+          "page": 17,
+          "evidence": "208. Kello 16.37 vaihdemies ilmoitti liikenteenohjaajalle, että junan 5316 kulkutie on turvattu raiteelle 208 raiteiden 185 ja 118 kautta. Onnettomuushetkellä vaihdemies oli taukohuoneessa ja odotteli junan tuloa junanseurantajärjestelmää seur"
+        },
+        {
+          "surface": "raiteiden 185",
+          "char_start": 17712,
+          "char_end": 17725,
+          "heading": "2.2.4 Veturinkuljettajan toiminta",
+          "page": 17,
+          "evidence": "kenteenohjaaja ilmoitti veturinkuljettajalle, että junan on pysähdyttävä Nokelassa raiteelle 208 ja että kulkureitti on raiteiden 185 ja 118 kautta. Veturinkuljettaja toisti ilmoituksen. Saapuminen Lyöttyyn ja kulkeminen vaihteiden läpi sujui normaalist"
+        },
+        {
+          "surface": "185",
+          "char_start": 17722,
+          "char_end": 17725,
+          "heading": "2.2.4 Veturinkuljettajan toiminta",
+          "page": 17,
+          "evidence": "aaja ilmoitti veturinkuljettajalle, että junan on pysähdyttävä Nokelassa raiteelle 208 ja että kulkureitti on raiteiden 185 ja 118 kautta. Veturinkuljettaja toisti ilmoituksen. Saapuminen Lyöttyyn ja kulkeminen vaihteiden läpi sujui normaalist"
+        },
+        {
+          "surface": "185",
+          "char_start": 19936,
+          "char_end": 19939,
+          "heading": "2.5 Turvalaitteet",
+          "page": 18,
+          "evidence": "apihan kautta viimeinen junan kulkutiellä ollut vaihde, joka on liikenteenohjaajan ohjattavissa, on V070 ennen raidetta 185. Raiteen 185 jälkeen junan kulkutiellä olevissa tavararatapihan vaihteissa ei ole sähkökääntölaitteita eikä asennonvalv"
+        },
+        {
+          "surface": "185",
+          "char_start": 19949,
+          "char_end": 19952,
+          "heading": "2.5 Turvalaitteet",
+          "page": 18,
+          "evidence": "viimeinen junan kulkutiellä ollut vaihde, joka on liikenteenohjaajan ohjattavissa, on V070 ennen raidetta 185. Raiteen 185 jälkeen junan kulkutiellä olevissa tavararatapihan vaihteissa ei ole sähkökääntölaitteita eikä asennonvalvontaa. Vaihte"
+        },
+        {
+          "surface": "raiteelta 185",
+          "char_start": 20292,
+          "char_end": 20305,
+          "heading": "2.5 Turvalaitteet",
+          "page": 18,
+          "evidence": "ään kääntymisen, kun vaihde on käännetty haluttuun asentoon. Liikenteenohjaaja pyytää vaihdemiestä turvaamaan kulkutien raiteelta 185 eteenpäin. Vaihdemies kääntää vaihteet käsin kulkutien vaatimaan asentoon ja varmistaa, että raide on vapaa. Sen jälkee"
+        },
+        {
+          "surface": "185",
+          "char_start": 20302,
+          "char_end": 20305,
+          "heading": "2.5 Turvalaitteet",
+          "page": 18,
+          "evidence": "misen, kun vaihde on käännetty haluttuun asentoon. Liikenteenohjaaja pyytää vaihdemiestä turvaamaan kulkutien raiteelta 185 eteenpäin. Vaihdemies kääntää vaihteet käsin kulkutien vaatimaan asentoon ja varmistaa, että raide on vapaa. Sen jälkee"
+        },
+        {
+          "surface": "Raide 185",
+          "char_start": 25381,
+          "char_end": 25390,
+          "heading": "2.10.2Asetinlaiteja turvalaitetallenteet",
+          "page": 22,
+          "evidence": "varautui. 16.48.09, Tapahtuma = Vaihde V071 varautui. 16.48.25, Tapahtuma = Vaihde V070 varautui. 16.48.35, Tapahtuma = Raide 185 varautui. 16.48.38, Tapahtuma = Raide 2 vapautui. 16.48.51, Tapahtuma = Vaihde V084 varautui. 16.49.17, Tapahtuma = Rai"
+        },
+        {
+          "surface": "185",
+          "char_start": 25387,
+          "char_end": 25390,
+          "heading": "2.10.2Asetinlaiteja turvalaitetallenteet",
+          "page": 22,
+          "evidence": "ui. 16.48.09, Tapahtuma = Vaihde V071 varautui. 16.48.25, Tapahtuma = Vaihde V070 varautui. 16.48.35, Tapahtuma = Raide 185 varautui. 16.48.38, Tapahtuma = Raide 2 vapautui. 16.48.51, Tapahtuma = Vaihde V084 varautui. 16.49.17, Tapahtuma = Rai"
+        },
+        {
+          "surface": "Raide 185",
+          "char_start": 25681,
+          "char_end": 25690,
+          "heading": "2.10.2Asetinlaiteja turvalaitetallenteet",
+          "page": 22,
+          "evidence": "apautui. 16.49.29, Tapahtuma = Vaihde V071 vapautui. 16.49.37, Tapahtuma = Vaihde V070 vapautui. 16.49.42, Tapahtuma = Raide 185 vapautui ## 2.10.3Liikenteenohjauksen puhetallenteet Tutkinnassa oli käytössä liikenteenohjauksen puherekisterin talle"
+        },
+        {
+          "surface": "185",
+          "char_start": 25687,
+          "char_end": 25690,
+          "heading": "2.10.2Asetinlaiteja turvalaitetallenteet",
+          "page": 22,
+          "evidence": "i. 16.49.29, Tapahtuma = Vaihde V071 vapautui. 16.49.37, Tapahtuma = Vaihde V070 vapautui. 16.49.42, Tapahtuma = Raide 185 vapautui ## 2.10.3Liikenteenohjauksen puhetallenteet Tutkinnassa oli käytössä liikenteenohjauksen puherekisterin talle"
+        },
+        {
+          "surface": "185",
+          "char_start": 27717,
+          "char_end": 27720,
+          "heading": "2.10.3Liikenteenohjauksen puhetallenteet",
+          "page": 23,
+          "evidence": "ratapihaohjauksen kanssa ja kertoo alkavansa turvaamaan kulkutietä. = Alustan vaihdemies ilmoittaa turvanneensa 5316:n 185 kautta, 118 ja 208:lle. Liikenteenohjaaja toistaa turvatun kulkutien ja kertoo laittavansa 5316:n junana sinne.. 16.43."
+        },
+        {
+          "surface": "185:n",
+          "char_start": 28409,
+          "char_end": 28414,
+          "heading": "2.10.3Liikenteenohjauksen puhetallenteet",
+          "page": 23,
+          "evidence": "liiken- teenohjaajan ilmoituksen: \"Junan pysähdyttävä Nokelan rai- teella 208.\" Liikenteenohjaaja kertoo kulkureitiksi 185:n ja 118:n kautta 208:lle. Kuljettaja toistaa annetun ilmoituksen.. 16.57.26, liikenteen- ohjaaja = hätäkeskus- päivystäj"
+        },
+        {
+          "surface": "185",
+          "char_start": 28409,
+          "char_end": 28412,
+          "heading": "2.10.3Liikenteenohjauksen puhetallenteet",
+          "page": 23,
+          "evidence": "liiken- teenohjaajan ilmoituksen: \"Junan pysähdyttävä Nokelan rai- teella 208.\" Liikenteenohjaaja kertoo kulkureitiksi 185:n ja 118:n kautta 208:lle. Kuljettaja toistaa annetun ilmoituksen.. 16.57.26, liikenteen- ohjaaja = hätäkeskus- päivyst"
+        },
+        {
+          "surface": "185",
+          "char_start": 47183,
+          "char_end": 47186,
+          "heading": "3.1.2 Kulkutien valinta",
+          "page": 34,
+          "evidence": "ussa. Hänen ei tule ohjeiden mukaan puuttua vaihdemiestoimintaan, joka tehdään liikenteenohjaajan määräyksestä. Raiteen 185 jälkeen ratapihalla on käsikäyttöiset vaihteet. Vaihteissa ei ole sähkökääntölaitteita eikä myöskään asennonvalvontaa t"
+        },
+        {
+          "surface": "raiteiden 185",
+          "char_start": 52780,
+          "char_end": 52793,
+          "heading": "3.1.3 Kulkutien turvaaminen",
+          "page": 35,
+          "evidence": "imet Lyötyssä olivat nopeat ja kestivät noin minuutin. Tutkinnassa selvisi, että vaihdemiehen oli mahdollista tarkistaa raiteiden 185 ja 118 vaihteiden asennot etäältä, eikä vaihteilla käyminen ollut välttämätöntä. Raiteiden vapaanaolon varmistamisen su"
+        },
+        {
+          "surface": "185",
+          "char_start": 52790,
+          "char_end": 52793,
+          "heading": "3.1.3 Kulkutien turvaaminen",
+          "page": 35,
+          "evidence": "ssä olivat nopeat ja kestivät noin minuutin. Tutkinnassa selvisi, että vaihdemiehen oli mahdollista tarkistaa raiteiden 185 ja 118 vaihteiden asennot etäältä, eikä vaihteilla käyminen ollut välttämätöntä. Raiteiden vapaanaolon varmistamisen su"
+        },
+        {
+          "surface": "185",
+          "char_start": 58848,
+          "char_end": 58851,
+          "heading": "4.1 Toteamukset",
+          "page": 43,
+          "evidence": "seisonta-aika oli kaksi tuntia eikä sitä voitu junan suuren pituuden vuoksi toteuttaa Oulun henkilöasemalla. 3. Raiteen 185 jälkeen ratapihalla on käsikäyttöiset vaihteet. Vaihteissa ei ole asennonvalvontaa eikä varatun raiteen ilmaisua. 4. Li"
+        }
+      ]
+    },
+    {
+      "name": "Myllykangas",
+      "surfaces": [
+        "Myllykankaalla",
+        "Myllykankaalta"
+      ],
+      "category": "small station",
+      "relation": "route_point",
+      "relation_detail": "intermediate stop of train 5316",
+      "confidence": 1.0,
+      "mentions": [
+        {
+          "surface": "Myllykankaalla",
+          "char_start": 23506,
+          "char_end": 23520,
+          "heading": "2.10.1Kulunrekisteröintilaitteet",
+          "page": 21,
+          "evidence": "Tapahtuma = Liikkeelle Kemistä.. 15.00.24, Nopeus [km/h] = 0. 15.00.24, Matka [km] = 0. 15.38.57, Tapahtuma = Pysähtyi Myllykankaalla.. 15.38.57, Nopeus [km/h] = 0. 15.38.57, Matka [km] = 41,611. 15.55.54, Tapahtuma = Liikkeelle Myllykankaalta.. 15.55.5"
+        },
+        {
+          "surface": "Myllykankaalta",
+          "char_start": 23616,
+          "char_end": 23630,
+          "heading": "2.10.1Kulunrekisteröintilaitteet",
+          "page": 21,
+          "evidence": "Pysähtyi Myllykankaalla.. 15.38.57, Nopeus [km/h] = 0. 15.38.57, Matka [km] = 41,611. 15.55.54, Tapahtuma = Liikkeelle Myllykankaalta.. 15.55.54, Nopeus [km/h] = 0. 15.55.54, Matka [km] = 41,611. 16.41.37, Tapahtuma = Baliisilla 38508 (km 757+480) tavoi"
+        }
+      ]
+    },
+    {
+      "name": "raide 2",
+      "surfaces": [
+        "Raide 2",
+        "raide 2"
+      ],
+      "category": "track",
+      "relation": "route_point",
+      "relation_detail": "track passed by train",
+      "confidence": 1.0,
+      "mentions": [
+        {
+          "surface": "Raide 2",
+          "char_start": 25124,
+          "char_end": 25131,
+          "heading": "2.10.2Asetinlaiteja turvalaitetallenteet",
+          "page": 22,
+          "evidence": "kä niiden varautumisesta ja vapautumisesta saada lokitietoja. Taulukko 2. Asetinlaitetallenteet. 16.46.31, Tapahtuma = Raide 2 varautui. 16.47.24, Tapahtuma = Vaihde V084 varautui. 16.47.37, Tapahtuma = Raide 2A varautui. 16.48.09, Tapahtuma = Va"
+        },
+        {
+          "surface": "Raide 2",
+          "char_start": 25423,
+          "char_end": 25430,
+          "heading": "2.10.2Asetinlaiteja turvalaitetallenteet",
+          "page": 22,
+          "evidence": "1 varautui. 16.48.25, Tapahtuma = Vaihde V070 varautui. 16.48.35, Tapahtuma = Raide 185 varautui. 16.48.38, Tapahtuma = Raide 2 vapautui. 16.48.51, Tapahtuma = Vaihde V084 varautui. 16.49.17, Tapahtuma = Raide 2A vapautui. 16.49.29, Tapahtuma = Va"
+        }
+      ]
+    },
+    {
+      "name": "raide 2A",
+      "surfaces": [
+        "Raide 2A",
+        "raide 2A"
+      ],
+      "category": "track",
+      "relation": "route_point",
+      "relation_detail": "track passed by train",
+      "confidence": 1.0,
+      "mentions": [
+        {
+          "surface": "Raide 2A",
+          "char_start": 25208,
+          "char_end": 25216,
+          "heading": "2.10.2Asetinlaiteja turvalaitetallenteet",
+          "page": 22,
+          "evidence": "tetallenteet. 16.46.31, Tapahtuma = Raide 2 varautui. 16.47.24, Tapahtuma = Vaihde V084 varautui. 16.47.37, Tapahtuma = Raide 2A varautui. 16.48.09, Tapahtuma = Vaihde V072 varautui. 16.48.09, Tapahtuma = Vaihde V071 varautui. 16.48.25, Tapahtuma ="
+        },
+        {
+          "surface": "Raide 2A",
+          "char_start": 25507,
+          "char_end": 25515,
+          "heading": "2.10.2Asetinlaiteja turvalaitetallenteet",
+          "page": 22,
+          "evidence": "185 varautui. 16.48.38, Tapahtuma = Raide 2 vapautui. 16.48.51, Tapahtuma = Vaihde V084 varautui. 16.49.17, Tapahtuma = Raide 2A vapautui. 16.49.29, Tapahtuma = Vaihde V072 vapautui. 16.49.29, Tapahtuma = Vaihde V071 vapautui. 16.49.37, Tapahtuma"
+        }
+      ]
+    },
+    {
+      "name": "V084",
+      "surfaces": [
+        "Vaihde V084",
+        "V084"
+      ],
+      "category": "switch",
+      "relation": "route_point",
+      "relation_detail": "switch passed by train",
+      "confidence": 1.0,
+      "mentions": [
+        {
+          "surface": "Vaihde V084",
+          "char_start": 25164,
+          "char_end": 25175,
+          "heading": "2.10.2Asetinlaiteja turvalaitetallenteet",
+          "page": 22,
+          "evidence": "ta saada lokitietoja. Taulukko 2. Asetinlaitetallenteet. 16.46.31, Tapahtuma = Raide 2 varautui. 16.47.24, Tapahtuma = Vaihde V084 varautui. 16.47.37, Tapahtuma = Raide 2A varautui. 16.48.09, Tapahtuma = Vaihde V072 varautui. 16.48.09, Tapahtuma = Va"
+        },
+        {
+          "surface": "V084",
+          "char_start": 25171,
+          "char_end": 25175,
+          "heading": "2.10.2Asetinlaiteja turvalaitetallenteet",
+          "page": 22,
+          "evidence": "a lokitietoja. Taulukko 2. Asetinlaitetallenteet. 16.46.31, Tapahtuma = Raide 2 varautui. 16.47.24, Tapahtuma = Vaihde V084 varautui. 16.47.37, Tapahtuma = Raide 2A varautui. 16.48.09, Tapahtuma = Vaihde V072 varautui. 16.48.09, Tapahtuma = Va"
+        },
+        {
+          "surface": "Vaihde V084",
+          "char_start": 25463,
+          "char_end": 25474,
+          "heading": "2.10.2Asetinlaiteja turvalaitetallenteet",
+          "page": 22,
+          "evidence": "V070 varautui. 16.48.35, Tapahtuma = Raide 185 varautui. 16.48.38, Tapahtuma = Raide 2 vapautui. 16.48.51, Tapahtuma = Vaihde V084 varautui. 16.49.17, Tapahtuma = Raide 2A vapautui. 16.49.29, Tapahtuma = Vaihde V072 vapautui. 16.49.29, Tapahtuma = V"
+        },
+        {
+          "surface": "V084",
+          "char_start": 25470,
+          "char_end": 25474,
+          "heading": "2.10.2Asetinlaiteja turvalaitetallenteet",
+          "page": 22,
+          "evidence": "arautui. 16.48.35, Tapahtuma = Raide 185 varautui. 16.48.38, Tapahtuma = Raide 2 vapautui. 16.48.51, Tapahtuma = Vaihde V084 varautui. 16.49.17, Tapahtuma = Raide 2A vapautui. 16.49.29, Tapahtuma = Vaihde V072 vapautui. 16.49.29, Tapahtuma = V"
+        }
+      ]
+    },
+    {
+      "name": "V072",
+      "surfaces": [
+        "Vaihde V072",
+        "V072"
+      ],
+      "category": "switch",
+      "relation": "route_point",
+      "relation_detail": "switch passed by train",
+      "confidence": 1.0,
+      "mentions": [
+        {
+          "surface": "Vaihde V072",
+          "char_start": 25249,
+          "char_end": 25260,
+          "heading": "2.10.2Asetinlaiteja turvalaitetallenteet",
+          "page": 22,
+          "evidence": "2 varautui. 16.47.24, Tapahtuma = Vaihde V084 varautui. 16.47.37, Tapahtuma = Raide 2A varautui. 16.48.09, Tapahtuma = Vaihde V072 varautui. 16.48.09, Tapahtuma = Vaihde V071 varautui. 16.48.25, Tapahtuma = Vaihde V070 varautui. 16.48.35, Tapahtuma ="
+        },
+        {
+          "surface": "V072",
+          "char_start": 25256,
+          "char_end": 25260,
+          "heading": "2.10.2Asetinlaiteja turvalaitetallenteet",
+          "page": 22,
+          "evidence": "utui. 16.47.24, Tapahtuma = Vaihde V084 varautui. 16.47.37, Tapahtuma = Raide 2A varautui. 16.48.09, Tapahtuma = Vaihde V072 varautui. 16.48.09, Tapahtuma = Vaihde V071 varautui. 16.48.25, Tapahtuma = Vaihde V070 varautui. 16.48.35, Tapahtuma ="
+        },
+        {
+          "surface": "Vaihde V072",
+          "char_start": 25548,
+          "char_end": 25559,
+          "heading": "2.10.2Asetinlaiteja turvalaitetallenteet",
+          "page": 22,
+          "evidence": "2 vapautui. 16.48.51, Tapahtuma = Vaihde V084 varautui. 16.49.17, Tapahtuma = Raide 2A vapautui. 16.49.29, Tapahtuma = Vaihde V072 vapautui. 16.49.29, Tapahtuma = Vaihde V071 vapautui. 16.49.37, Tapahtuma = Vaihde V070 vapautui. 16.49.42, Tapahtuma"
+        },
+        {
+          "surface": "V072",
+          "char_start": 25555,
+          "char_end": 25559,
+          "heading": "2.10.2Asetinlaiteja turvalaitetallenteet",
+          "page": 22,
+          "evidence": "utui. 16.48.51, Tapahtuma = Vaihde V084 varautui. 16.49.17, Tapahtuma = Raide 2A vapautui. 16.49.29, Tapahtuma = Vaihde V072 vapautui. 16.49.29, Tapahtuma = Vaihde V071 vapautui. 16.49.37, Tapahtuma = Vaihde V070 vapautui. 16.49.42, Tapahtuma"
+        }
+      ]
+    },
+    {
+      "name": "V071",
+      "surfaces": [
+        "Vaihde V071",
+        "V071"
+      ],
+      "category": "switch",
+      "relation": "route_point",
+      "relation_detail": "switch passed by train",
+      "confidence": 1.0,
+      "mentions": [
+        {
+          "surface": "Vaihde V071",
+          "char_start": 25293,
+          "char_end": 25304,
+          "heading": "2.10.2Asetinlaiteja turvalaitetallenteet",
+          "page": 22,
+          "evidence": "84 varautui. 16.47.37, Tapahtuma = Raide 2A varautui. 16.48.09, Tapahtuma = Vaihde V072 varautui. 16.48.09, Tapahtuma = Vaihde V071 varautui. 16.48.25, Tapahtuma = Vaihde V070 varautui. 16.48.35, Tapahtuma = Raide 185 varautui. 16.48.38, Tapahtuma = R"
+        },
+        {
+          "surface": "V071",
+          "char_start": 25300,
+          "char_end": 25304,
+          "heading": "2.10.2Asetinlaiteja turvalaitetallenteet",
+          "page": 22,
+          "evidence": "utui. 16.47.37, Tapahtuma = Raide 2A varautui. 16.48.09, Tapahtuma = Vaihde V072 varautui. 16.48.09, Tapahtuma = Vaihde V071 varautui. 16.48.25, Tapahtuma = Vaihde V070 varautui. 16.48.35, Tapahtuma = Raide 185 varautui. 16.48.38, Tapahtuma = R"
+        },
+        {
+          "surface": "Vaihde V071",
+          "char_start": 25593,
+          "char_end": 25604,
+          "heading": "2.10.2Asetinlaiteja turvalaitetallenteet",
+          "page": 22,
+          "evidence": "4 varautui. 16.49.17, Tapahtuma = Raide 2A vapautui. 16.49.29, Tapahtuma = Vaihde V072 vapautui. 16.49.29, Tapahtuma = Vaihde V071 vapautui. 16.49.37, Tapahtuma = Vaihde V070 vapautui. 16.49.42, Tapahtuma = Raide 185 vapautui ## 2.10.3Liikenteenohja"
+        },
+        {
+          "surface": "V071",
+          "char_start": 25600,
+          "char_end": 25604,
+          "heading": "2.10.2Asetinlaiteja turvalaitetallenteet",
+          "page": 22,
+          "evidence": "tui. 16.49.17, Tapahtuma = Raide 2A vapautui. 16.49.29, Tapahtuma = Vaihde V072 vapautui. 16.49.29, Tapahtuma = Vaihde V071 vapautui. 16.49.37, Tapahtuma = Vaihde V070 vapautui. 16.49.42, Tapahtuma = Raide 185 vapautui ## 2.10.3Liikenteenohja"
+        }
+      ]
+    },
+    {
+      "name": "V070",
+      "surfaces": [
+        "V070",
+        "Vaihde V070"
+      ],
+      "category": "switch",
+      "relation": "route_point",
+      "relation_detail": "switch passed by train",
+      "confidence": 1.0,
+      "mentions": [
+        {
+          "surface": "V070",
+          "char_start": 19916,
+          "char_end": 19920,
+          "heading": "2.5 Turvalaitteet",
+          "page": 18,
+          "evidence": "kulkiessa henkilöratapihan kautta viimeinen junan kulkutiellä ollut vaihde, joka on liikenteenohjaajan ohjattavissa, on V070 ennen raidetta 185. Raiteen 185 jälkeen junan kulkutiellä olevissa tavararatapihan vaihteissa ei ole sähkökääntölaittei"
+        },
+        {
+          "surface": "Vaihde V070",
+          "char_start": 25337,
+          "char_end": 25348,
+          "heading": "2.10.2Asetinlaiteja turvalaitetallenteet",
+          "page": 22,
+          "evidence": "varautui. 16.48.09, Tapahtuma = Vaihde V072 varautui. 16.48.09, Tapahtuma = Vaihde V071 varautui. 16.48.25, Tapahtuma = Vaihde V070 varautui. 16.48.35, Tapahtuma = Raide 185 varautui. 16.48.38, Tapahtuma = Raide 2 vapautui. 16.48.51, Tapahtuma = Vaihd"
+        },
+        {
+          "surface": "V070",
+          "char_start": 25344,
+          "char_end": 25348,
+          "heading": "2.10.2Asetinlaiteja turvalaitetallenteet",
+          "page": 22,
+          "evidence": "i. 16.48.09, Tapahtuma = Vaihde V072 varautui. 16.48.09, Tapahtuma = Vaihde V071 varautui. 16.48.25, Tapahtuma = Vaihde V070 varautui. 16.48.35, Tapahtuma = Raide 185 varautui. 16.48.38, Tapahtuma = Raide 2 vapautui. 16.48.51, Tapahtuma = Vaihd"
+        },
+        {
+          "surface": "Vaihde V070",
+          "char_start": 25637,
+          "char_end": 25648,
+          "heading": "2.10.2Asetinlaiteja turvalaitetallenteet",
+          "page": 22,
+          "evidence": "apautui. 16.49.29, Tapahtuma = Vaihde V072 vapautui. 16.49.29, Tapahtuma = Vaihde V071 vapautui. 16.49.37, Tapahtuma = Vaihde V070 vapautui. 16.49.42, Tapahtuma = Raide 185 vapautui ## 2.10.3Liikenteenohjauksen puhetallenteet Tutkinnassa oli käytöss"
+        },
+        {
+          "surface": "V070",
+          "char_start": 25644,
+          "char_end": 25648,
+          "heading": "2.10.2Asetinlaiteja turvalaitetallenteet",
+          "page": 22,
+          "evidence": ". 16.49.29, Tapahtuma = Vaihde V072 vapautui. 16.49.29, Tapahtuma = Vaihde V071 vapautui. 16.49.37, Tapahtuma = Vaihde V070 vapautui. 16.49.42, Tapahtuma = Raide 185 vapautui ## 2.10.3Liikenteenohjauksen puhetallenteet Tutkinnassa oli käytöss"
+        }
+      ]
+    },
+    {
+      "name": "V101",
+      "surfaces": [
+        "vaihteen V101",
+        "V101"
+      ],
+      "category": "switch",
+      "relation": "route_point",
+      "relation_detail": "switch passed by train",
+      "confidence": 1.0,
+      "mentions": [
+        {
+          "surface": "vaihteen V101",
+          "char_start": 11328,
+          "char_end": 11341,
+          "heading": "2.1 Paikkatutkinta",
+          "page": 13,
+          "evidence": "ulosuunnasta kohti onnettomuuspaikkaa. Kuvassa oikealla auton kääntöpaikka, jossa vaihdemies käänsi autonsa ja tarkisti vaihteen V101 asennon. (Kuva: OTKES) Kuva 8. Näkymä junan tulosuunnasta kohti onnettomuuspaikkaa vaihteen V111 kohdalta, jossa vaihde"
+        },
+        {
+          "surface": "V101",
+          "char_start": 11337,
+          "char_end": 11341,
+          "heading": "2.1 Paikkatutkinta",
+          "page": 13,
+          "evidence": "sta kohti onnettomuuspaikkaa. Kuvassa oikealla auton kääntöpaikka, jossa vaihdemies käänsi autonsa ja tarkisti vaihteen V101 asennon. (Kuva: OTKES) Kuva 8. Näkymä junan tulosuunnasta kohti onnettomuuspaikkaa vaihteen V111 kohdalta, jossa vaihde"
+        },
+        {
+          "surface": "vaihteen V101",
+          "char_start": 15186,
+          "char_end": 15199,
+          "heading": "2.2.3 Vaihdemiehen toiminta",
+          "page": 17,
+          "evidence": "kin pohjoisen suuntaan Lyöttyyn . Saavuttuaan noin 1 300 metrin ajon jälkeen kääntöpaikalle, hän katsoi auton ikkunasta vaihteen V101 asennon, minkä jälkeen lähti heti ajamaan takaisin junatoimistolle. Matkalla vaihdemies pysäytti auton, nousi katsomaan"
+        },
+        {
+          "surface": "V101",
+          "char_start": 15195,
+          "char_end": 15199,
+          "heading": "2.2.3 Vaihdemiehen toiminta",
+          "page": 17,
+          "evidence": "isen suuntaan Lyöttyyn . Saavuttuaan noin 1 300 metrin ajon jälkeen kääntöpaikalle, hän katsoi auton ikkunasta vaihteen V101 asennon, minkä jälkeen lähti heti ajamaan takaisin junatoimistolle. Matkalla vaihdemies pysäytti auton, nousi katsomaan"
+        },
+        {
+          "surface": "vaihteen V101",
+          "char_start": 51873,
+          "char_end": 51886,
+          "heading": "3.1.3 Kulkutien turvaaminen",
+          "page": 35,
+          "evidence": "teelle. Siirryttyään autolle ja ajettuaan Lyötyssä sijaitsevalle auton kääntöpaikalle vaihdemies katsoi auton ikkunasta vaihteen V101 asennon, minkä jälkeen lähti heti ajamaan takaisin junatoimistolle. Matkalla hän pysäytti auton ja katsoi auton vierell"
+        },
+        {
+          "surface": "V101",
+          "char_start": 51882,
+          "char_end": 51886,
+          "heading": "3.1.3 Kulkutien turvaaminen",
+          "page": 35,
+          "evidence": "iirryttyään autolle ja ajettuaan Lyötyssä sijaitsevalle auton kääntöpaikalle vaihdemies katsoi auton ikkunasta vaihteen V101 asennon, minkä jälkeen lähti heti ajamaan takaisin junatoimistolle. Matkalla hän pysäytti auton ja katsoi auton vierell"
+        },
+        {
+          "surface": "vaihteen V101",
+          "char_start": 59410,
+          "char_end": 59423,
+          "heading": "4.1 Toteamukset",
+          "page": 43,
+          "evidence": "Nokelaan kohti raidetta 208. 7. Vaihdemies ajoi autolla Lyötyssä sijaitsevalle kääntöpaikalle ja katsoi auton ikkunasta vaihteen V101 asennon, minkä jälkeen lähti heti ajamaan takaisin junatoimistolle. Matkalla hän pysäytti auton ja katsoi auton vierell"
+        },
+        {
+          "surface": "V101",
+          "char_start": 59419,
+          "char_end": 59423,
+          "heading": "4.1 Toteamukset",
+          "page": 43,
+          "evidence": "kohti raidetta 208. 7. Vaihdemies ajoi autolla Lyötyssä sijaitsevalle kääntöpaikalle ja katsoi auton ikkunasta vaihteen V101 asennon, minkä jälkeen lähti heti ajamaan takaisin junatoimistolle. Matkalla hän pysäytti auton ja katsoi auton vierell"
+        }
+      ]
+    },
+    {
+      "name": "V111",
+      "surfaces": [
+        "vaihteelta V111",
+        "vaihteiden V111",
+        "vaihteen V111",
+        "V111"
+      ],
+      "category": "switch",
+      "relation": "route_point",
+      "relation_detail": "switch passed by train",
+      "confidence": 1.0,
+      "mentions": [
+        {
+          "surface": "vaihteelta V111",
+          "char_start": 11002,
+          "char_end": 11017,
+          "heading": "2.1 Paikkatutkinta",
+          "page": 13,
+          "evidence": "ollut käännettynä jarrutusasentoon. Ratapiha-alueen olosuhteita tutkittaessa havaittiin, että junan tulosuunnasta vielä vaihteelta V111 katsottuna kaarteen sisäpuoleinen puusto ja pensaikko estivät näkemästä raiteen 118 kohdan, jossa vaunut olivat olleet."
+        },
+        {
+          "surface": "V111",
+          "char_start": 11013,
+          "char_end": 11017,
+          "heading": "2.1 Paikkatutkinta",
+          "page": 13,
+          "evidence": "ettynä jarrutusasentoon. Ratapiha-alueen olosuhteita tutkittaessa havaittiin, että junan tulosuunnasta vielä vaihteelta V111 katsottuna kaarteen sisäpuoleinen puusto ja pensaikko estivät näkemästä raiteen 118 kohdan, jossa vaunut olivat olleet."
+        },
+        {
+          "surface": "vaihteen V111",
+          "char_start": 11425,
+          "char_end": 11438,
+          "heading": "2.1 Paikkatutkinta",
+          "page": 14,
+          "evidence": "si autonsa ja tarkisti vaihteen V101 asennon. (Kuva: OTKES) Kuva 8. Näkymä junan tulosuunnasta kohti onnettomuuspaikkaa vaihteen V111 kohdalta, jossa vaihdemies pysäytti auton ja katsoi raiteen 118 suuntaan. (Kuva: OTKES) Oulun varikolla veturia tutkitt"
+        },
+        {
+          "surface": "V111",
+          "char_start": 11434,
+          "char_end": 11438,
+          "heading": "2.1 Paikkatutkinta",
+          "page": 14,
+          "evidence": "a ja tarkisti vaihteen V101 asennon. (Kuva: OTKES) Kuva 8. Näkymä junan tulosuunnasta kohti onnettomuuspaikkaa vaihteen V111 kohdalta, jossa vaihdemies pysäytti auton ja katsoi raiteen 118 suuntaan. (Kuva: OTKES) Oulun varikolla veturia tutkitt"
+        },
+        {
+          "surface": "vaihteiden V111",
+          "char_start": 15335,
+          "char_end": 15350,
+          "heading": "2.2.3 Vaihdemiehen toiminta",
+          "page": 17,
+          "evidence": "jälkeen lähti heti ajamaan takaisin junatoimistolle. Matkalla vaihdemies pysäytti auton, nousi katsomaan auton vierelle vaihteiden V111 ja V113 asennon ja jatkoi matkaa. Saavuttuaan vaihteiden V122 -V123 kohdalle vaihdemies hidasti ajonopeuttaan ja katsoi"
+        },
+        {
+          "surface": "V111",
+          "char_start": 15346,
+          "char_end": 15350,
+          "heading": "2.2.3 Vaihdemiehen toiminta",
+          "page": 17,
+          "evidence": "ti heti ajamaan takaisin junatoimistolle. Matkalla vaihdemies pysäytti auton, nousi katsomaan auton vierelle vaihteiden V111 ja V113 asennon ja jatkoi matkaa. Saavuttuaan vaihteiden V122 -V123 kohdalle vaihdemies hidasti ajonopeuttaan ja katsoi"
+        },
+        {
+          "surface": "vaihteiden V111",
+          "char_start": 52016,
+          "char_end": 52031,
+          "heading": "3.1.3 Kulkutien turvaaminen",
+          "page": 35,
+          "evidence": "minkä jälkeen lähti heti ajamaan takaisin junatoimistolle. Matkalla hän pysäytti auton ja katsoi auton vierellä seisten vaihteiden V111 ja V113 asennon ja jatkoi matkaa. Saavuttuaan vaihteiden V122 -V123 kohdalle vaihdemies hidasti ajonopeuttaan ja katsoi"
+        },
+        {
+          "surface": "V111",
+          "char_start": 52027,
+          "char_end": 52031,
+          "heading": "3.1.3 Kulkutien turvaaminen",
+          "page": 35,
+          "evidence": "en lähti heti ajamaan takaisin junatoimistolle. Matkalla hän pysäytti auton ja katsoi auton vierellä seisten vaihteiden V111 ja V113 asennon ja jatkoi matkaa. Saavuttuaan vaihteiden V122 -V123 kohdalle vaihdemies hidasti ajonopeuttaan ja katsoi"
+        },
+        {
+          "surface": "vaihteiden V111",
+          "char_start": 59553,
+          "char_end": 59568,
+          "heading": "4.1 Toteamukset",
+          "page": 43,
+          "evidence": "minkä jälkeen lähti heti ajamaan takaisin junatoimistolle. Matkalla hän pysäytti auton ja katsoi auton vierellä seisten vaihteiden V111 ja V113 asennon ja jatkoi matkaa. Vaihteiden V122-V123 kohdalle hän hidasti ajonopeuttaan ja katsoi etelän suuntaan var"
+        },
+        {
+          "surface": "V111",
+          "char_start": 59564,
+          "char_end": 59568,
+          "heading": "4.1 Toteamukset",
+          "page": 43,
+          "evidence": "en lähti heti ajamaan takaisin junatoimistolle. Matkalla hän pysäytti auton ja katsoi auton vierellä seisten vaihteiden V111 ja V113 asennon ja jatkoi matkaa. Vaihteiden V122-V123 kohdalle hän hidasti ajonopeuttaan ja katsoi etelän suuntaan var"
+        }
+      ]
+    },
+    {
+      "name": "V113",
+      "surfaces": [
+        "vaihteiden V113",
+        "V113"
+      ],
+      "category": "switch",
+      "relation": "route_point",
+      "relation_detail": "switch passed by train",
+      "confidence": 1.0,
+      "mentions": [
+        {
+          "surface": "V113",
+          "char_start": 15354,
+          "char_end": 15358,
+          "heading": "2.2.3 Vaihdemiehen toiminta",
+          "page": 17,
+          "evidence": "ajamaan takaisin junatoimistolle. Matkalla vaihdemies pysäytti auton, nousi katsomaan auton vierelle vaihteiden V111 ja V113 asennon ja jatkoi matkaa. Saavuttuaan vaihteiden V122 -V123 kohdalle vaihdemies hidasti ajonopeuttaan ja katsoi etelän"
+        },
+        {
+          "surface": "V113",
+          "char_start": 52035,
+          "char_end": 52039,
+          "heading": "3.1.3 Kulkutien turvaaminen",
+          "page": 35,
+          "evidence": "heti ajamaan takaisin junatoimistolle. Matkalla hän pysäytti auton ja katsoi auton vierellä seisten vaihteiden V111 ja V113 asennon ja jatkoi matkaa. Saavuttuaan vaihteiden V122 -V123 kohdalle vaihdemies hidasti ajonopeuttaan ja katsoi etelän"
+        },
+        {
+          "surface": "V113",
+          "char_start": 59572,
+          "char_end": 59576,
+          "heading": "4.1 Toteamukset",
+          "page": 43,
+          "evidence": "heti ajamaan takaisin junatoimistolle. Matkalla hän pysäytti auton ja katsoi auton vierellä seisten vaihteiden V111 ja V113 asennon ja jatkoi matkaa. Vaihteiden V122-V123 kohdalle hän hidasti ajonopeuttaan ja katsoi etelän suuntaan varmistaaks"
+        }
+      ]
+    },
+    {
+      "name": "E741",
+      "surfaces": [
+        "opastimella E741",
+        "E741"
+      ],
+      "category": "signal",
+      "relation": "route_point",
+      "relation_detail": "signal passed by train",
+      "confidence": 1.0,
+      "mentions": [
+        {
+          "surface": "opastimella E741",
+          "char_start": 24028,
+          "char_end": 24044,
+          "heading": "2.10.1Kulunrekisteröintilaitteet",
+          "page": 21,
+          "evidence": "etotilan pois.. 16.42.08, Nopeus [km/h] = 78. 16.42.08, Matka [km] = 99,110. 16.42.11, Tapahtuma = Ennen Oulua olevalla opastimella E741 olevalla baliisilla 38060 (km 756+560).. 16.42.11, Nopeus [km/h] = 78. 16.42.11, Matka [km] = 99,196. 16.45.31, Tapahtu"
+        },
+        {
+          "surface": "E741",
+          "char_start": 24040,
+          "char_end": 24044,
+          "heading": "2.10.1Kulunrekisteröintilaitteet",
+          "page": 21,
+          "evidence": "s.. 16.42.08, Nopeus [km/h] = 78. 16.42.08, Matka [km] = 99,110. 16.42.11, Tapahtuma = Ennen Oulua olevalla opastimella E741 olevalla baliisilla 38060 (km 756+560).. 16.42.11, Nopeus [km/h] = 78. 16.42.11, Matka [km] = 99,196. 16.45.31, Tapahtu"
+        }
+      ]
+    },
+    {
+      "name": "km 757+480",
+      "surfaces": [
+        "km 757+480"
+      ],
+      "category": "kilometre post",
+      "relation": "route_point",
+      "relation_detail": "passed by train",
+      "confidence": 1.0,
+      "mentions": [
+        {
+          "surface": "km 757+480",
+          "char_start": 23733,
+          "char_end": 23743,
+          "heading": "2.10.1Kulunrekisteröintilaitteet",
+          "page": 21,
+          "evidence": "le Myllykankaalta.. 15.55.54, Nopeus [km/h] = 0. 15.55.54, Matka [km] = 41,611. 16.41.37, Tapahtuma = Baliisilla 38508 (km 757+480) tavoitenopeudeksi tulee 70 km/h, sallittu nopeus 80 km/h.. 16.41.37, Nopeus [km/h] = 79. 16.41.37, Matka [km] = 98,4"
+        }
+      ]
+    },
+    {
+      "name": "km 756+560",
+      "surfaces": [
+        "km 756+560"
+      ],
+      "category": "kilometre post",
+      "relation": "route_point",
+      "relation_detail": "location of signal E741",
+      "confidence": 1.0,
+      "mentions": [
+        {
+          "surface": "km 756+560",
+          "char_start": 24072,
+          "char_end": 24082,
+          "heading": "2.10.1Kulunrekisteröintilaitteet",
+          "page": 21,
+          "evidence": ". 16.42.08, Matka [km] = 99,110. 16.42.11, Tapahtuma = Ennen Oulua olevalla opastimella E741 olevalla baliisilla 38060 (km 756+560).. 16.42.11, Nopeus [km/h] = 78. 16.42.11, Matka [km] = 99,196. 16.45.31, Tapahtuma = Kuljettaja aloittaa sähköjarrulla"
+        }
+      ]
+    },
+    {
+      "name": "km 751+800",
+      "surfaces": [
+        "km 751+800"
+      ],
+      "category": "kilometre post",
+      "relation": "route_point",
+      "relation_detail": "passed by train",
+      "confidence": 1.0,
+      "mentions": [
+        {
+          "surface": "km 751+800",
+          "char_start": 24531,
+          "char_end": 24541,
+          "heading": "2.10.1Kulunrekisteröintilaitteet",
+          "page": 21,
+          "evidence": ".46.28, Nopeus [km/h] = 28. 16.46.28, Matka [km] = 102,870 16.48.31, 1 = Viimeisen baliisin 38011 ennen törmäyspaikkaa (km 751+800) nopeus alkaa nousta.. 16.48.31, 2 = 26. 16.48.31, 3 = 103,750. 16.49.31, 1 = Junan nopeus laskee 33 km/h:sta 32 km/h:i"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,875 @@
+{
+  "doc_id": "HR-5089",
+  "model_version": "gemini-3.7-flash",
+  "entities": [
+    {
+      "name": "Vinkovci Putnički",
+      "surfaces": [
+        "Vinkovci",
+        "Vinkovce",
+        "Vinkovci Putnički"
+      ],
+      "category": "station",
+      "relation": "site",
+      "relation_detail": "incident location",
+      "confidence": 1.0,
+      "mentions": [
+        {
+          "surface": "Vinkovci",
+          "char_start": 2420,
+          "char_end": 2428,
+          "heading": "Predgovor",
+          "page": 5,
+          "evidence": "događaju, - ID2 - Zapisnik o očevidu, ID3 - Istražno izvješće zajedničkog istražnog povjerenstva, L 208 - oznaka pruge Vinkovci - Osijek, M 601 - oznaka pruge Vinkovci - Vukovar NSA - National Safety Authority (ASŽ), Pe-20 -knjiga neispravnosti te"
+        },
+        {
+          "surface": "Vinkovci",
+          "char_start": 2460,
+          "char_end": 2468,
+          "heading": "Predgovor",
+          "page": 5,
+          "evidence": "D3 - Istražno izvješće zajedničkog istražnog povjerenstva, L 208 - oznaka pruge Vinkovci - Osijek, M 601 - oznaka pruge Vinkovci - Vukovar NSA - National Safety Authority (ASŽ), Pe-20 -knjiga neispravnosti telekomunikacijskih uređaja, R 230 - obraz"
+        },
+        {
+          "surface": "Vinkovci",
+          "char_start": 2839,
+          "char_end": 2847,
+          "heading": "1 SAŽETAK",
+          "page": 6,
+          "evidence": "ukture, - V-10 - knjiga radova, - V-11 - knjiga smetnji. ## 1 SAŽETAK Dana 12. svibnja 2016. u 21:06 sati, u kolodvoru Vinkovci, na ŽCP-u 'Slavija', dogodio se incident, prelazak vlaka preko nezaštićenog ŽCP-a. Navedeni incident se manifest"
+        },
+        {
+          "surface": "Vinkovce",
+          "char_start": 3060,
+          "char_end": 3068,
+          "heading": "1 SAŽETAK",
+          "page": 6,
+          "evidence": "eni incident se manifestirao na način da je u navedeno vrijeme putnički vlak broj 2611 ušao u kolodvor Vinkovce prošavši prethodno preko ŽCP-a 'Slavija' na kojem su polubranici zaštitnog uređaja ostali u podignutome položaju."
+        },
+        {
+          "surface": "Vinkovce",
+          "char_start": 3585,
+          "char_end": 3593,
+          "heading": "2.1 Događaj",
+          "page": 7,
+          "evidence": "## 2.1 Događaj Dana 12.05.2016. godine u 21:06 sati vlak broj 2611, koji je prometovao prugom L208 iz pravca Osijeka u Vinkovce, od prometnika kolodvora Vinkovci dobio je ulaz na četvrti kolosijek kolodvora Vinkovci. Kod dolaska do"
+        },
+        {
+          "surface": "Vinkovci",
+          "char_start": 3623,
+          "char_end": 3631,
+          "heading": "2.1 Događaj",
+          "page": 7,
+          "evidence": "e u 21:06 sati vlak broj 2611, koji je prometovao prugom L208 iz pravca Osijeka u Vinkovce, od prometnika kolodvora Vinkovci dobio je ulaz na četvrti kolosijek kolodvora Vinkovci. Kod dolaska do željezničko - cestovnog prijelaza"
+        },
+        {
+          "surface": "Vinkovci",
+          "char_start": 3685,
+          "char_end": 3693,
+          "heading": "2.1 Događaj",
+          "page": 7,
+          "evidence": "iz pravca Osijeka u Vinkovce, od prometnika kolodvora Vinkovci dobio je ulaz na četvrti kolosijek kolodvora Vinkovci. Kod dolaska do željezničko - cestovnog prijelaza 'Slavija' strojovođa je utvrdio da polubranici na ŽCP-u"
+        },
+        {
+          "surface": "Vinkovci",
+          "char_start": 4832,
+          "char_end": 4840,
+          "heading": "2.2.3 Opis infrastrukture i signalno-sigurnosnog sustava",
+          "page": 9,
+          "evidence": "2.2.3 Opis infrastrukture i signalno-sigurnosnog sustava Pruga L208 je pruga od lokalnog značaja koja povezuje gradove Vinkovci i Osijek. Pruga je jednokolosiječna i neelektrificirana. U kilometru pruge 000+919 (početak pruge se nalazi u kolodvoru"
+        },
+        {
+          "surface": "Vinkovci",
+          "char_start": 4961,
+          "char_end": 4969,
+          "heading": "2.2.3 Opis infrastrukture i signalno-sigurnosnog sustava",
+          "page": 9,
+          "evidence": "i Osijek. Pruga je jednokolosiječna i neelektrificirana. U kilometru pruge 000+919 (početak pruge se nalazi u kolodvoru Vinkovci) nalazi se ŽCP naziva Osijek-Subotica, odnosno drugog naziva Slavija. Isti je osiguran automatskim zaštitnim"
+        },
+        {
+          "surface": "Vinkovci",
+          "char_start": 5169,
+          "char_end": 5177,
+          "heading": "2.2.3 Opis infrastrukture i signalno-sigurnosnog sustava",
+          "page": 9,
+          "evidence": "i je osiguran automatskim zaštitnim uređajem. Predmetni uređaj osigurava i promet cestovnih vozila preko pruge M601 Vinkovci -Vukovar. U kolodvoru Vinkovci nalazi se signalno - sigurnosni uređaj marke Lorenz, model SpDrl 30. Radi se o elektro-r"
+        },
+        {
+          "surface": "Vinkovci",
+          "char_start": 5200,
+          "char_end": 5208,
+          "heading": "2.2.3 Opis infrastrukture i signalno-sigurnosnog sustava",
+          "page": 9,
+          "evidence": "aštitnim uređajem. Predmetni uređaj osigurava i promet cestovnih vozila preko pruge M601 Vinkovci -Vukovar. U kolodvoru Vinkovci nalazi se signalno - sigurnosni uređaj marke Lorenz, model SpDrl 30. Radi se o elektro-relejnom uređaju koji naredbom z"
+        },
+        {
+          "surface": "Vinkovci Putnički",
+          "char_start": 5859,
+          "char_end": 5877,
+          "heading": "OPĆI OPIS SIGNALNO - SIGURNOSNOG UREĐAJA KOLODVORA VINKOVCI",
+          "page": 9,
+          "evidence": "je tvrtka Siemens, model uređaja je Fü 60. ## OPĆI OPIS SIGNALNO - SIGURNOSNOG UREĐAJA KOLODVORA VINKOVCI Kolodvor Vinkovci Putnički osiguran je signalno-sigurnosnim uređajem Sp Dr L 30 'Lorenz'. Signalnosigurnosni uređaj je ugrađen u zg"
+        },
+        {
+          "surface": "Vinkovci",
+          "char_start": 5859,
+          "char_end": 5867,
+          "heading": "OPĆI OPIS SIGNALNO - SIGURNOSNOG UREĐAJA KOLODVORA VINKOVCI",
+          "page": 9,
+          "evidence": "je tvrtka Siemens, model uređaja je Fü 60. ## OPĆI OPIS SIGNALNO - SIGURNOSNOG UREĐAJA KOLODVORA VINKOVCI Kolodvor Vinkovci Putnički osiguran je signalno-sigurnosnim uređajem Sp Dr L 30 'Lorenz'. Signalnosigurnosni uređaj je ugra"
+        },
+        {
+          "surface": "Vinkovci Putnički",
+          "char_start": 6285,
+          "char_end": 6303,
+          "heading": "OPĆI OPIS SIGNALNO - SIGURNOSNOG UREĐAJA KOLODVORA VINKOVCI",
+          "page": 9,
+          "evidence": "da se sa svim vanjskim elementima uređaja za vozne putove vlakova rukuje sa centralnog komandnog stola. Kolodvor Vinkovci Putnički je osiguran svjetlosnim glavnim signalima koji pokazuju dvoznačne signalne znakove. Funkciju predsignala od st"
+        },
+        {
+          "surface": "Vinkovci",
+          "char_start": 6285,
+          "char_end": 6293,
+          "heading": "OPĆI OPIS SIGNALNO - SIGURNOSNOG UREĐAJA KOLODVORA VINKOVCI",
+          "page": 9,
+          "evidence": "da se sa svim vanjskim elementima uređaja za vozne putove vlakova rukuje sa centralnog komandnog stola. Kolodvor Vinkovci Putnički je osiguran svjetlosnim glavnim signalima koji pokazuju dvoznačne signalne znakove. Funkciju predsig"
+        },
+        {
+          "surface": "Vinkovci",
+          "char_start": 8176,
+          "char_end": 8184,
+          "heading": "OPĆI OPIS SIGNALNO - SIGURNOSNOG UREĐAJA KOLODVORA VINKOVCI",
+          "page": 10,
+          "evidence": "dručju kolodvora u signalno-sigurnosni uređaj su uključena dva putna prijelaza i to: - -putni prijelaz u km 1+450 pruge Vinkovci - Županja, i - -putni prijelaz u km 0+842 pruge Vinkovci - Osijek ,odnosno u km 0+796 pruge Vinkovci - Vukovar. Uređaji"
+        },
+        {
+          "surface": "Vinkovci",
+          "char_start": 8233,
+          "char_end": 8241,
+          "heading": "OPĆI OPIS SIGNALNO - SIGURNOSNOG UREĐAJA KOLODVORA VINKOVCI",
+          "page": 10,
+          "evidence": "a dva putna prijelaza i to: - -putni prijelaz u km 1+450 pruge Vinkovci - Županja, i - -putni prijelaz u km 0+842 pruge Vinkovci - Osijek ,odnosno u km 0+796 pruge Vinkovci - Vukovar. Uređaji putnih prijelaza su automatski u zavisnosti s voznim put"
+        },
+        {
+          "surface": "Vinkovci",
+          "char_start": 8277,
+          "char_end": 8285,
+          "heading": "OPĆI OPIS SIGNALNO - SIGURNOSNOG UREĐAJA KOLODVORA VINKOVCI",
+          "page": 10,
+          "evidence": "z u km 1+450 pruge Vinkovci - Županja, i - -putni prijelaz u km 0+842 pruge Vinkovci - Osijek ,odnosno u km 0+796 pruge Vinkovci - Vukovar. Uređaji putnih prijelaza su automatski u zavisnosti s voznim putovima. Putni prijelaz u km 0+842 odnosno 0+7"
+        },
+        {
+          "surface": "Vinkovci",
+          "char_start": 9062,
+          "char_end": 9070,
+          "heading": "3.1 Očevid",
+          "page": 12,
+          "evidence": "odlična. Djelatnik AIN-a prvo je obavio očevid na samom ŽCP-u 'Slavija' koji se nalazi na pruzi oznake L208 Vinkovci-Osijek u km 000+846. Prvo je napravljen pregled svjetlosne i zvučne sinalizacije samog prijelaza, te preg"
+        },
+        {
+          "surface": "Vinkovci",
+          "char_start": 9479,
+          "char_end": 9487,
+          "heading": "3.1 Očevid",
+          "page": 12,
+          "evidence": "ŽCP-a, te dokumentacije u njoj (V-10 Knjiga radova i Mjerne liste SS uređaja). U priručnom skladištu SS i TK kolodvora Vinkovci se nalazi demontiran kabelski razdjelnik koji se za vrijeme incidenta nalazio na električnoj instalaciji zaštitnog"
+        },
+        {
+          "surface": "Vinkovci",
+          "char_start": 10022,
+          "char_end": 10030,
+          "heading": "3.1 Očevid",
+          "page": 12,
+          "evidence": "obavljen pregled i prikupljena dokumentacija u svezi rada komandnog stola postavnice za područje kolodvora Vinkovci (slika 6.). Pregledom kabelskog razdjelnika i sheme spajanja električne instalacije razdjelnika utvrđeno je da"
+        },
+        {
+          "surface": "Vinkovci",
+          "char_start": 10423,
+          "char_end": 10431,
+          "heading": "3.1 Očevid",
+          "page": 13,
+          "evidence": "AIN) Slika 5. - ŽCP 'Slavija' - kućica sa opremom (izvor slike: AIN) Slika 6. - Komandni stol postavnice u kolodvoru Vinkovci (izvor slike: AIN) ## 3.2.1 Sudionika Strojovođa je izjavio : Nakon što je na signalu dobio dozvolu za ulazak u kolodv"
+        },
+        {
+          "surface": "Vinkovci",
+          "char_start": 11198,
+          "char_end": 11206,
+          "heading": "3.2.1 Sudionika",
+          "page": 14,
+          "evidence": "i je obavijestio prometnog dispečera i dežurnog SS dispečera te pomoćnika šefa kolodvora. Voditelj dionice SS i uređaja Vinkovci nakon pregleda uređaja deblokirao je kvar uređaja za postavljanje ŽCP-a. Obavljen je pregled uključnih i isključnih toč"
+        },
+        {
+          "surface": "Vinkovci",
+          "char_start": 13117,
+          "char_end": 13125,
+          "heading": "3.3.4 Promet preko ŽCP-a 'Slavija'",
+          "page": 17,
+          "evidence": "i vremenski rok za otklanjanje. ## 3.3.4 Promet preko ŽCP-a 'Slavija' Voznim redom koji je važio za prugu L208 Vinkovci Osijek radnim danom je predviđen promet od dvadesetjednog vlaka u oba smjera. Subotom, nedjeljom i blagdanom na"
+        },
+        {
+          "surface": "Vinkovci",
+          "char_start": 13414,
+          "char_end": 13422,
+          "heading": "3.3.4 Promet preko ŽCP-a 'Slavija'",
+          "page": 17,
+          "evidence": "tovanje 12 vlakova u oba smjera. Analizom grafikona stvarnog kretanja vlakova u prometnom uredu kolodvora Vinkovci utvrđeno je da je stvarni broj vlakova radnim danom 18 u oba smjera, a subotom, nedjeljom i blagdanom prosj"
+        },
+        {
+          "surface": "Vinkovci",
+          "char_start": 13609,
+          "char_end": 13617,
+          "heading": "3.3.4 Promet preko ŽCP-a 'Slavija'",
+          "page": 17,
+          "evidence": "u oba smjera, a subotom, nedjeljom i blagdanom prosječno 14 vlakova. Predmetni ŽCP osigurava promet i preko pruge M601 Vinkovci - Vukovar. Za prugu M601 voznim redom je previđeno 14 vlakova dnevno radnim danom. Subotom, nedjeljom i praznikom predv"
+        },
+        {
+          "surface": "Vinkovci",
+          "char_start": 13841,
+          "char_end": 13849,
+          "heading": "3.3.4 Promet preko ŽCP-a 'Slavija'",
+          "page": 17,
+          "evidence": "praznikom predviđeno je 4 vlaka u oba smjera. Analizom grafikona stvarnog kretanja vlakova u prometnom uredu kolodvora Vinkovci utvrđeno je da je stvarni broj vlakova na pruzi M601 radnim danom 12 vlakova u oba smjera, a subotom, nedjeljom i blagd"
+        },
+        {
+          "surface": "Vinkovci",
+          "char_start": 14266,
+          "char_end": 14274,
+          "heading": "3.3.4 Promet preko ŽCP-a 'Slavija'",
+          "page": 17,
+          "evidence": "a 30 km/h. Zbog mjesnih prilika kolodvora i kolosiječne situacije, svi vlakovi iz smjera Osijeka i Vukovara, u kolodvor Vinkovci ulaze 'u skretanje'. ŽCP 'Slavija' se nalazi unutar kolodvorskog područja stoga je brzina vlakova preko njega ograničen"
+        },
+        {
+          "surface": "Vinkovci",
+          "char_start": 20233,
+          "char_end": 20241,
+          "heading": "3.5.1 Promet vlakova nakon incidenta",
+          "page": 26,
+          "evidence": ".05.2016. godine promet, nakon otklanjanja kvara zaštitnog uređaja, ponovo je uspostavljen promet vlakova. Iz kolodvora Vinkovci uredno su otpremljeni vlakovi br. 2600 (u 5:36 sati), 2602 (u 6:40 sati), 2606 (u 12:01 sati), a u kolodvor Vinkovci ur"
+        },
+        {
+          "surface": "Vinkovci",
+          "char_start": 20350,
+          "char_end": 20358,
+          "heading": "3.5.1 Promet vlakova nakon incidenta",
+          "page": 26,
+          "evidence": "ra Vinkovci uredno su otpremljeni vlakovi br. 2600 (u 5:36 sati), 2602 (u 6:40 sati), 2606 (u 12:01 sati), a u kolodvor Vinkovci uredno su pristigli iz smjera Osijeka vlak br. 2601 (u 8:29 sati) i vlak br. 2603 (u 11:30 sati). ## 3.6 Dokumentacija"
+        },
+        {
+          "surface": "Vinkovci",
+          "char_start": 22152,
+          "char_end": 22160,
+          "heading": "4.2 Završni slijed događaja",
+          "page": 30,
+          "evidence": "'Slavija' ( izvor HŽ Infrastruktura ) ## 4.2 Završni slijed događaja Dana 12.5.2016. godine u 21:06 sati na pruzi L208 Vinkovci - Osijek iz smjera Osijeka prometovao je vlak broj 2611, te je dobio ulaz na četvrti (4) kolosijek kolodvora Vinkovci."
+        },
+        {
+          "surface": "Vinkovci",
+          "char_start": 22270,
+          "char_end": 22278,
+          "heading": "4.2 Završni slijed događaja",
+          "page": 30,
+          "evidence": "8 Vinkovci - Osijek iz smjera Osijeka prometovao je vlak broj 2611, te je dobio ulaz na četvrti (4) kolosijek kolodvora Vinkovci. Prilikom prolaska preko ŽCP \"Slavija\", koji se nalazi u 000+846 km pruge L208, prošao je preko neosiguranog"
+        },
+        {
+          "surface": "Vinkovci",
+          "char_start": 22800,
+          "char_end": 22808,
+          "heading": "4.2 Završni slijed događaja",
+          "page": 30,
+          "evidence": "vno, isto je evidentirano u 23:08 sati. Uzrok kvara uređaja nije utvrđen. Narednoga dana 13.5.2016. godine iz kolodvora Vinkovci uredno su otpremljeni vlakovi br. 2600 (u 5:36 sati), 2602 (u 6:40 sati), 2606 (u 12:01 sati), a u kolodvor Vinkovci ur"
+        },
+        {
+          "surface": "Vinkovci",
+          "char_start": 22917,
+          "char_end": 22925,
+          "heading": "4.2 Završni slijed događaja",
+          "page": 30,
+          "evidence": "ra Vinkovci uredno su otpremljeni vlakovi br. 2600 (u 5:36 sati), 2602 (u 6:40 sati), 2606 (u 12:01 sati), a u kolodvor Vinkovci uredno su pristigli iz smjera Osijeka vlak br. 2601 (u 8:29 sati) i vlak br. 2603 (u 11:30 sati). Također 13.05.2016."
+        },
+        {
+          "surface": "Vinkovci",
+          "char_start": 23402,
+          "char_end": 23410,
+          "heading": "4.2 Završni slijed događaja",
+          "page": 30,
+          "evidence": "komotive na način da je ista obavljala različite vožnje od strane kolodvora Osijek s ulaskom u kolodvor Vinkovci te prelazila preko uključnih točaka K2/K12 i deaktivirajućih točaka K4/K14, međutim prilikom vožnje nije se uklj"
+        }
+      ]
+    },
+    {
+      "name": "Slavija",
+      "surfaces": [
+        "Slavija",
+        "Osijek-Subotica"
+      ],
+      "category": "level crossing",
+      "relation": "site",
+      "relation_detail": "unprotected level crossing traversed by train",
+      "confidence": 1.0,
+      "mentions": [
+        {
+          "surface": "Slavija",
+          "char_start": 2859,
+          "char_end": 2866,
+          "heading": "1 SAŽETAK",
+          "page": 6,
+          "evidence": "iga radova, - V-11 - knjiga smetnji. ## 1 SAŽETAK Dana 12. svibnja 2016. u 21:06 sati, u kolodvoru Vinkovci, na ŽCP-u 'Slavija', dogodio se incident, prelazak vlaka preko nezaštićenog ŽCP-a. Navedeni incident se manifestirao na način da"
+        },
+        {
+          "surface": "Slavija",
+          "char_start": 3105,
+          "char_end": 3112,
+          "heading": "1 SAŽETAK",
+          "page": 6,
+          "evidence": "a je u navedeno vrijeme putnički vlak broj 2611 ušao u kolodvor Vinkovce prošavši prethodno preko ŽCP-a 'Slavija' na kojem su polubranici zaštitnog uređaja ostali u podignutome položaju. U vlaku se nalazilo 70 putnika. U ovom inci"
+        },
+        {
+          "surface": "Slavija",
+          "char_start": 3752,
+          "char_end": 3759,
+          "heading": "2.1 Događaj",
+          "page": 7,
+          "evidence": "dobio je ulaz na četvrti kolosijek kolodvora Vinkovci. Kod dolaska do željezničko - cestovnog prijelaza 'Slavija' strojovođa je utvrdio da polubranici na ŽCP-u nisu spušteni. Prometnik vlakova je registrirao na upravljačkom"
+        },
+        {
+          "surface": "Osijek-Subotica",
+          "char_start": 4993,
+          "char_end": 5008,
+          "heading": "2.2.3 Opis infrastrukture i signalno-sigurnosnog sustava",
+          "page": 9,
+          "evidence": "čna i neelektrificirana. U kilometru pruge 000+919 (početak pruge se nalazi u kolodvoru Vinkovci) nalazi se ŽCP naziva Osijek-Subotica, odnosno drugog naziva Slavija. Isti je osiguran automatskim zaštitnim uređajem. Predmetni uređaj osigurava i"
+        },
+        {
+          "surface": "Slavija",
+          "char_start": 5036,
+          "char_end": 5043,
+          "heading": "2.2.3 Opis infrastrukture i signalno-sigurnosnog sustava",
+          "page": 9,
+          "evidence": "000+919 (početak pruge se nalazi u kolodvoru Vinkovci) nalazi se ŽCP naziva Osijek-Subotica, odnosno drugog naziva Slavija. Isti je osiguran automatskim zaštitnim uređajem. Predmetni uređaj osigurava i promet cestovnih vozila preko pruge"
+        },
+        {
+          "surface": "Slavija",
+          "char_start": 5503,
+          "char_end": 5510,
+          "heading": "2.2.3 Opis infrastrukture i signalno-sigurnosnog sustava",
+          "page": 9,
+          "evidence": "ve skretnice u put vožnje, ostale skretnice postavlja u bočnoj zaštiti te uključuje zaštitni uređaj za osiguranje ŽCP-a Slavija, ako je vlak u trenutku postavljanja vlakovne vožnje prešao uključnu točku, te postavlja signalni pojam na"
+        },
+        {
+          "surface": "Slavija",
+          "char_start": 9009,
+          "char_end": 9016,
+          "heading": "3.1 Očevid",
+          "page": 12,
+          "evidence": "en po danu tijekom jutarnjih sati, vidljivost je bila odlična. Djelatnik AIN-a prvo je obavio očevid na samom ŽCP-u 'Slavija' koji se nalazi na pruzi oznake L208 Vinkovci-Osijek u km 000+846. Prvo je napravljen pregled svjetlosne"
+        },
+        {
+          "surface": "Slavija",
+          "char_start": 10262,
+          "char_end": 10269,
+          "heading": "3.1 Očevid",
+          "page": 13,
+          "evidence": "je da zaštitni kapa kabelskog razdjelnika nije električki spojena na instalaciju zaštitnog uređaja. Slika 4. - ŽCP 'Slavija' - mjesto incidenta (izvor slike: AIN) Slika 5. - ŽCP 'Slavija' - kućica sa opremom (izvor slike: AIN) Slika 6. - Kom"
+        },
+        {
+          "surface": "Slavija",
+          "char_start": 10326,
+          "char_end": 10333,
+          "heading": "3.1 Očevid",
+          "page": 13,
+          "evidence": "jena na instalaciju zaštitnog uređaja. Slika 4. - ŽCP 'Slavija' - mjesto incidenta (izvor slike: AIN) Slika 5. - ŽCP 'Slavija' - kućica sa opremom (izvor slike: AIN) Slika 6. - Komandni stol postavnice u kolodvoru Vinkovci (izvor slike: AIN) #"
+        },
+        {
+          "surface": "Slavija",
+          "char_start": 10598,
+          "char_end": 10605,
+          "heading": "3.2.1 Sudionika",
+          "page": 14,
+          "evidence": "ođa je izjavio : Nakon što je na signalu dobio dozvolu za ulazak u kolodvor pokrenuo je vlak i kada je naišao na ŽCP Slavija uočio je da su polubranici podignuti, tj. da je prijelaz neosiguran. Čim je to uočio smanjio je brzinu v"
+        },
+        {
+          "surface": "Slavija",
+          "char_start": 10808,
+          "char_end": 10815,
+          "heading": "3.2.1 Sudionika",
+          "page": 14,
+          "evidence": "im je to uočio smanjio je brzinu vlaka. Prometnik vlakova postavljač: kad je na uređaju dobio informaciju da je ŽCP 'Slavija' u kvaru (nije došlo do spuštanja polubranika nailaskom vlaka), ručno je pokušao spustiti polubranike ali nije uspio. P"
+        },
+        {
+          "surface": "Slavija",
+          "char_start": 13059,
+          "char_end": 13066,
+          "heading": "3.3.4 Promet preko ŽCP-a 'Slavija'",
+          "page": 17,
+          "evidence": "ljenim nepravilnostima, te osobe odgovorne za otklanjanje i vremenski rok za otklanjanje. ## 3.3.4 Promet preko ŽCP-a 'Slavija' Voznim redom koji je važio za prugu L208 Vinkovci Osijek radnim danom je predviđen promet od dvadesetje"
+        },
+        {
+          "surface": "Slavija",
+          "char_start": 14301,
+          "char_end": 14308,
+          "heading": "3.3.4 Promet preko ŽCP-a 'Slavija'",
+          "page": 17,
+          "evidence": "odvora i kolosiječne situacije, svi vlakovi iz smjera Osijeka i Vukovara, u kolodvor Vinkovci ulaze 'u skretanje'. ŽCP 'Slavija' se nalazi unutar kolodvorskog područja stoga je brzina vlakova preko njega ograničena na 30 km/h. ## ZAJEDNIČKI SIGUR"
+        },
+        {
+          "surface": "Slavija",
+          "char_start": 20780,
+          "char_end": 20787,
+          "heading": "3.6 Dokumentacija o načinu rada infrastrukture",
+          "page": 27,
+          "evidence": "U' i R-230 obrazac (evidencija radnog vremena). Govorni zapisi nisu preslušavani. Dozvoljena brzina vlakova preko ŽCP-a Slavija je 50 km/h. Ukupan broj vlakova preko ŽCP-a Slavija radnim danom iznosi 30 vlakova/dan, a vikendom 16 vlakova/dan. ##"
+        },
+        {
+          "surface": "Slavija",
+          "char_start": 20832,
+          "char_end": 20839,
+          "heading": "3.6 Dokumentacija o načinu rada infrastrukture",
+          "page": 27,
+          "evidence": "rni zapisi nisu preslušavani. Dozvoljena brzina vlakova preko ŽCP-a Slavija je 50 km/h. Ukupan broj vlakova preko ŽCP-a Slavija radnim danom iznosi 30 vlakova/dan, a vikendom 16 vlakova/dan. ## 3.9 Prethodni slični događaji U razdoblju od 01.0"
+        },
+        {
+          "surface": "Slavija",
+          "char_start": 22033,
+          "char_end": 22040,
+          "heading": "3.9 Prethodni slični događaji",
+          "page": 29,
+          "evidence": "pravnosti uređaja ŽCP-a, ista su bila pravilna sukladno projektiranom stanju. Slika 8. Shema položaja SS uređaja ŽCP-a 'Slavija' ( izvor HŽ Infrastruktura ) ## 4.2 Završni slijed događaja Dana 12.5.2016. godine u 21:06 sati na pruzi L208 Vinkovci"
+        },
+        {
+          "surface": "Slavija",
+          "char_start": 22309,
+          "char_end": 22316,
+          "heading": "4.2 Završni slijed događaja",
+          "page": 30,
+          "evidence": "rometovao je vlak broj 2611, te je dobio ulaz na četvrti (4) kolosijek kolodvora Vinkovci. Prilikom prolaska preko ŽCP \"Slavija\", koji se nalazi u 000+846 km pruge L208, prošao je preko neosiguranog ŽCP-a. Dežurni prometnik vlakova n"
+        },
+        {
+          "surface": "Slavija",
+          "char_start": 22554,
+          "char_end": 22561,
+          "heading": "4.2 Završni slijed događaja",
+          "page": 30,
+          "evidence": "na postavnici pokušao je ručno spustiti polubranike međutim uređaj nije prihvatio, te izbacuje kvar ŽCP-a \"Slavija\". Odmah po saznanju o kvaru radnici UI-e iz Sektora SS i TK deblokirali su i ispitali uređaj koji je dalje radio isprav"
+        },
+        {
+          "surface": "Slavija",
+          "char_start": 23064,
+          "char_end": 23071,
+          "heading": "4.2 Završni slijed događaja",
+          "page": 30,
+          "evidence": "i iz smjera Osijeka vlak br. 2601 (u 8:29 sati) i vlak br. 2603 (u 11:30 sati). Također 13.05.2016. godine na ŽCP \"Slavija\" od strane UI-a upućeno je povjerenstvo s ciljem ispitivanja funkcionalnosti opreme na ŽCP-u, a koje je u 11:3"
+        },
+        {
+          "surface": "Slavija",
+          "char_start": 23542,
+          "char_end": 23549,
+          "heading": "4.2 Završni slijed događaja",
+          "page": 31,
+          "evidence": "ila preko uključnih točaka K2/K12 i deaktivirajućih točaka K4/K14, međutim prilikom vožnje nije se uključivao ŽCP \"Slavija\". Obzirom da ŽCP nije radio ispravno povjerenstvo isti u 13:00 sati proglašava neosiguranim (neispravnim/nepouzdanim za"
+        }
+      ]
+    },
+    {
+      "name": "L208",
+      "surfaces": [
+        "L 208",
+        "L208",
+        "Vinkovci - Osijek",
+        "Vinkovci-Osijek",
+        "Vinkovci Osijek"
+      ],
+      "category": "line",
+      "relation": "site",
+      "relation_detail": "line of occurrence",
+      "confidence": 1.0,
+      "mentions": [
+        {
+          "surface": "L 208",
+          "char_start": 2399,
+          "char_end": 2404,
+          "heading": "Predgovor",
+          "page": 5,
+          "evidence": "Prijava o izvanrednom događaju, - ID2 - Zapisnik o očevidu, ID3 - Istražno izvješće zajedničkog istražnog povjerenstva, L 208 - oznaka pruge Vinkovci - Osijek, M 601 - oznaka pruge Vinkovci - Vukovar NSA - National Safety Authority (ASŽ), Pe-20"
+        },
+        {
+          "surface": "Vinkovci - Osijek",
+          "char_start": 2420,
+          "char_end": 2437,
+          "heading": "Predgovor",
+          "page": 5,
+          "evidence": "događaju, - ID2 - Zapisnik o očevidu, ID3 - Istražno izvješće zajedničkog istražnog povjerenstva, L 208 - oznaka pruge Vinkovci - Osijek, M 601 - oznaka pruge Vinkovci - Vukovar NSA - National Safety Authority (ASŽ), Pe-20 -knjiga neispravnosti telekomunik"
+        },
+        {
+          "surface": "L208",
+          "char_start": 3560,
+          "char_end": 3564,
+          "heading": "2.1 Događaj",
+          "page": 7,
+          "evidence": "/14 (poglavlje 4.3.1.). ## 2.1 Događaj Dana 12.05.2016. godine u 21:06 sati vlak broj 2611, koji je prometovao prugom L208 iz pravca Osijeka u Vinkovce, od prometnika kolodvora Vinkovci dobio je ulaz na četvrti kolosijek kolodvora"
+        },
+        {
+          "surface": "L208",
+          "char_start": 4776,
+          "char_end": 4780,
+          "heading": "2.2.3 Opis infrastrukture i signalno-sigurnosnog sustava",
+          "page": 9,
+          "evidence": "vlakova postavljač, - -unutarnji prometnik vlakova. ## 2.2.3 Opis infrastrukture i signalno-sigurnosnog sustava Pruga L208 je pruga od lokalnog značaja koja povezuje gradove Vinkovci i Osijek. Pruga je jednokolosiječna i neelektrificirana. U"
+        },
+        {
+          "surface": "Vinkovci - Osijek",
+          "char_start": 8233,
+          "char_end": 8250,
+          "heading": "OPĆI OPIS SIGNALNO - SIGURNOSNOG UREĐAJA KOLODVORA VINKOVCI",
+          "page": 10,
+          "evidence": "a dva putna prijelaza i to: - -putni prijelaz u km 1+450 pruge Vinkovci - Županja, i - -putni prijelaz u km 0+842 pruge Vinkovci - Osijek ,odnosno u km 0+796 pruge Vinkovci - Vukovar. Uređaji putnih prijelaza su automatski u zavisnosti s voznim putovima. Pu"
+        },
+        {
+          "surface": "L208",
+          "char_start": 9056,
+          "char_end": 9060,
+          "heading": "3.1 Očevid",
+          "page": 12,
+          "evidence": "e bila odlična. Djelatnik AIN-a prvo je obavio očevid na samom ŽCP-u 'Slavija' koji se nalazi na pruzi oznake L208 Vinkovci-Osijek u km 000+846. Prvo je napravljen pregled svjetlosne i zvučne sinalizacije samog prijelaza,"
+        },
+        {
+          "surface": "Vinkovci-Osijek",
+          "char_start": 9062,
+          "char_end": 9077,
+          "heading": "3.1 Očevid",
+          "page": 12,
+          "evidence": "odlična. Djelatnik AIN-a prvo je obavio očevid na samom ŽCP-u 'Slavija' koji se nalazi na pruzi oznake L208 Vinkovci-Osijek u km 000+846. Prvo je napravljen pregled svjetlosne i zvučne sinalizacije samog prijelaza, te pregled po"
+        },
+        {
+          "surface": "L208",
+          "char_start": 13111,
+          "char_end": 13115,
+          "heading": "3.3.4 Promet preko ŽCP-a 'Slavija'",
+          "page": 17,
+          "evidence": "janje i vremenski rok za otklanjanje. ## 3.3.4 Promet preko ŽCP-a 'Slavija' Voznim redom koji je važio za prugu L208 Vinkovci Osijek radnim danom je predviđen promet od dvadesetjednog vlaka u oba smjera. Subotom, nedjeljom i bla"
+        },
+        {
+          "surface": "Vinkovci Osijek",
+          "char_start": 13117,
+          "char_end": 13133,
+          "heading": "3.3.4 Promet preko ŽCP-a 'Slavija'",
+          "page": 17,
+          "evidence": "i vremenski rok za otklanjanje. ## 3.3.4 Promet preko ŽCP-a 'Slavija' Voznim redom koji je važio za prugu L208 Vinkovci Osijek radnim danom je predviđen promet od dvadesetjednog vlaka u oba smjera. Subotom, nedjeljom i blagdanom na navedeno"
+        },
+        {
+          "surface": "L208",
+          "char_start": 14019,
+          "char_end": 14023,
+          "heading": "3.3.4 Promet preko ŽCP-a 'Slavija'",
+          "page": 17,
+          "evidence": "601 radnim danom 12 vlakova u oba smjera, a subotom, nedjeljom i blagdanom prosječno 2 vlaka. Brzina vlakova na prugama L208 i M601 je ograničena na 50 km/h za vožnju u pravac, dok je brzina vožnje preko skretnica u položaju skretanje ograničen"
+        },
+        {
+          "surface": "L208",
+          "char_start": 22147,
+          "char_end": 22151,
+          "heading": "4.2 Završni slijed događaja",
+          "page": 30,
+          "evidence": "CP-a 'Slavija' ( izvor HŽ Infrastruktura ) ## 4.2 Završni slijed događaja Dana 12.5.2016. godine u 21:06 sati na pruzi L208 Vinkovci - Osijek iz smjera Osijeka prometovao je vlak broj 2611, te je dobio ulaz na četvrti (4) kolosijek kolodvora V"
+        },
+        {
+          "surface": "Vinkovci - Osijek",
+          "char_start": 22152,
+          "char_end": 22169,
+          "heading": "4.2 Završni slijed događaja",
+          "page": 30,
+          "evidence": "'Slavija' ( izvor HŽ Infrastruktura ) ## 4.2 Završni slijed događaja Dana 12.5.2016. godine u 21:06 sati na pruzi L208 Vinkovci - Osijek iz smjera Osijeka prometovao je vlak broj 2611, te je dobio ulaz na četvrti (4) kolosijek kolodvora Vinkovci. Prilikom"
+        },
+        {
+          "surface": "L208",
+          "char_start": 22358,
+          "char_end": 22362,
+          "heading": "4.2 Završni slijed događaja",
+          "page": 30,
+          "evidence": "četvrti (4) kolosijek kolodvora Vinkovci. Prilikom prolaska preko ŽCP \"Slavija\", koji se nalazi u 000+846 km pruge L208, prošao je preko neosiguranog ŽCP-a. Dežurni prometnik vlakova na postavnici pokušao je ručno spustiti po"
+        }
+      ]
+    },
+    {
+      "name": "000+846",
+      "surfaces": [
+        "000+846",
+        "km 000+846",
+        "000+846 km"
+      ],
+      "category": "kilometre post",
+      "relation": "site",
+      "relation_detail": "incident location",
+      "confidence": 1.0,
+      "mentions": [
+        {
+          "surface": "km 000+846",
+          "char_start": 9082,
+          "char_end": 9093,
+          "heading": "3.1 Očevid",
+          "page": 12,
+          "evidence": "AIN-a prvo je obavio očevid na samom ŽCP-u 'Slavija' koji se nalazi na pruzi oznake L208 Vinkovci-Osijek u km 000+846. Prvo je napravljen pregled svjetlosne i zvučne sinalizacije samog prijelaza, te pregled postavljene promet"
+        },
+        {
+          "surface": "000+846",
+          "char_start": 9086,
+          "char_end": 9093,
+          "heading": "3.1 Očevid",
+          "page": 12,
+          "evidence": "a prvo je obavio očevid na samom ŽCP-u 'Slavija' koji se nalazi na pruzi oznake L208 Vinkovci-Osijek u km 000+846. Prvo je napravljen pregled svjetlosne i zvučne sinalizacije samog prijelaza, te pregled postavljene promet"
+        },
+        {
+          "surface": "000+846",
+          "char_start": 22338,
+          "char_end": 22345,
+          "heading": "4.2 Završni slijed događaja",
+          "page": 30,
+          "evidence": "te je dobio ulaz na četvrti (4) kolosijek kolodvora Vinkovci. Prilikom prolaska preko ŽCP \"Slavija\", koji se nalazi u 000+846 km pruge L208, prošao je preko neosiguranog ŽCP-a. Dežurni prometnik vlakova na postavnici pokušao je ru"
+        },
+        {
+          "surface": "000+846 km",
+          "char_start": 22338,
+          "char_end": 22349,
+          "heading": "4.2 Završni slijed događaja",
+          "page": 30,
+          "evidence": "te je dobio ulaz na četvrti (4) kolosijek kolodvora Vinkovci. Prilikom prolaska preko ŽCP \"Slavija\", koji se nalazi u 000+846 km pruge L208, prošao je preko neosiguranog ŽCP-a. Dežurni prometnik vlakova na postavnici pokušao je ručno"
+        }
+      ]
+    },
+    {
+      "name": "000+919",
+      "surfaces": [
+        "000+919",
+        "kilometru pruge 000+919"
+      ],
+      "category": "kilometre post",
+      "relation": "site",
+      "relation_detail": "level crossing location",
+      "confidence": 0.95,
+      "mentions": [
+        {
+          "surface": "kilometru pruge 000+919",
+          "char_start": 4900,
+          "char_end": 4923,
+          "heading": "2.2.3 Opis infrastrukture i signalno-sigurnosnog sustava",
+          "page": 9,
+          "evidence": "je pruga od lokalnog značaja koja povezuje gradove Vinkovci i Osijek. Pruga je jednokolosiječna i neelektrificirana. U kilometru pruge 000+919 (početak pruge se nalazi u kolodvoru Vinkovci) nalazi se ŽCP naziva Osijek-Subotica, odnosno drugog naziva Slavija"
+        },
+        {
+          "surface": "000+919",
+          "char_start": 4916,
+          "char_end": 4923,
+          "heading": "2.2.3 Opis infrastrukture i signalno-sigurnosnog sustava",
+          "page": 9,
+          "evidence": "alnog značaja koja povezuje gradove Vinkovci i Osijek. Pruga je jednokolosiječna i neelektrificirana. U kilometru pruge 000+919 (početak pruge se nalazi u kolodvoru Vinkovci) nalazi se ŽCP naziva Osijek-Subotica, odnosno drugog naziva Slavija"
+        }
+      ]
+    },
+    {
+      "name": "0+842",
+      "surfaces": [
+        "0+842",
+        "km 0+842"
+      ],
+      "category": "kilometre post",
+      "relation": "site",
+      "relation_detail": "level crossing location",
+      "confidence": 0.9,
+      "mentions": [
+        {
+          "surface": "km 0+842",
+          "char_start": 8218,
+          "char_end": 8226,
+          "heading": "OPĆI OPIS SIGNALNO - SIGURNOSNOG UREĐAJA KOLODVORA VINKOVCI",
+          "page": 10,
+          "evidence": "đaj su uključena dva putna prijelaza i to: - -putni prijelaz u km 1+450 pruge Vinkovci - Županja, i - -putni prijelaz u km 0+842 pruge Vinkovci - Osijek ,odnosno u km 0+796 pruge Vinkovci - Vukovar. Uređaji putnih prijelaza su automatski u zavisnos"
+        },
+        {
+          "surface": "0+842",
+          "char_start": 8221,
+          "char_end": 8226,
+          "heading": "OPĆI OPIS SIGNALNO - SIGURNOSNOG UREĐAJA KOLODVORA VINKOVCI",
+          "page": 10,
+          "evidence": "su uključena dva putna prijelaza i to: - -putni prijelaz u km 1+450 pruge Vinkovci - Županja, i - -putni prijelaz u km 0+842 pruge Vinkovci - Osijek ,odnosno u km 0+796 pruge Vinkovci - Vukovar. Uređaji putnih prijelaza su automatski u zavisnos"
+        },
+        {
+          "surface": "km 0+842",
+          "char_start": 8385,
+          "char_end": 8393,
+          "heading": "OPĆI OPIS SIGNALNO - SIGURNOSNOG UREĐAJA KOLODVORA VINKOVCI",
+          "page": 10,
+          "evidence": "0+796 pruge Vinkovci - Vukovar. Uređaji putnih prijelaza su automatski u zavisnosti s voznim putovima. Putni prijelaz u km 0+842 odnosno 0+796 je u zavisnosti s manevarskim voznim putovima po desnom odnosno lijevom industrijskom matičnj"
+        },
+        {
+          "surface": "0+842",
+          "char_start": 8388,
+          "char_end": 8393,
+          "heading": "OPĆI OPIS SIGNALNO - SIGURNOSNOG UREĐAJA KOLODVORA VINKOVCI",
+          "page": 10,
+          "evidence": "96 pruge Vinkovci - Vukovar. Uređaji putnih prijelaza su automatski u zavisnosti s voznim putovima. Putni prijelaz u km 0+842 odnosno 0+796 je u zavisnosti s manevarskim voznim putovima po desnom odnosno lijevom industrijskom matičnj"
+        }
+      ]
+    },
+    {
+      "name": "Osijek",
+      "surfaces": [
+        "Osijeka",
+        "Osijek"
+      ],
+      "category": "station",
+      "relation": "route_point",
+      "relation_detail": "origin of train 2611",
+      "confidence": 1.0,
+      "mentions": [
+        {
+          "surface": "Osijek",
+          "char_start": 2431,
+          "char_end": 2437,
+          "heading": "Predgovor",
+          "page": 5,
+          "evidence": "- ID2 - Zapisnik o očevidu, ID3 - Istražno izvješće zajedničkog istražnog povjerenstva, L 208 - oznaka pruge Vinkovci - Osijek, M 601 - oznaka pruge Vinkovci - Vukovar NSA - National Safety Authority (ASŽ), Pe-20 -knjiga neispravnosti telekomunik"
+        },
+        {
+          "surface": "Osijeka",
+          "char_start": 3575,
+          "char_end": 3582,
+          "heading": "2.1 Događaj",
+          "page": 7,
+          "evidence": "4.3.1.). ## 2.1 Događaj Dana 12.05.2016. godine u 21:06 sati vlak broj 2611, koji je prometovao prugom L208 iz pravca Osijeka u Vinkovce, od prometnika kolodvora Vinkovci dobio je ulaz na četvrti kolosijek kolodvora Vinkovci. Kod do"
+        },
+        {
+          "surface": "Osijek",
+          "char_start": 4843,
+          "char_end": 4849,
+          "heading": "2.2.3 Opis infrastrukture i signalno-sigurnosnog sustava",
+          "page": 9,
+          "evidence": "infrastrukture i signalno-sigurnosnog sustava Pruga L208 je pruga od lokalnog značaja koja povezuje gradove Vinkovci i Osijek. Pruga je jednokolosiječna i neelektrificirana. U kilometru pruge 000+919 (početak pruge se nalazi u kolodvoru Vinkovci"
+        },
+        {
+          "surface": "Osijek",
+          "char_start": 4993,
+          "char_end": 4999,
+          "heading": "2.2.3 Opis infrastrukture i signalno-sigurnosnog sustava",
+          "page": 9,
+          "evidence": "čna i neelektrificirana. U kilometru pruge 000+919 (početak pruge se nalazi u kolodvoru Vinkovci) nalazi se ŽCP naziva Osijek-Subotica, odnosno drugog naziva Slavija. Isti je osiguran automatskim zaštitnim uređajem. Predmetni uređaj osi"
+        },
+        {
+          "surface": "Osijek",
+          "char_start": 8244,
+          "char_end": 8250,
+          "heading": "OPĆI OPIS SIGNALNO - SIGURNOSNOG UREĐAJA KOLODVORA VINKOVCI",
+          "page": 10,
+          "evidence": "prijelaza i to: - -putni prijelaz u km 1+450 pruge Vinkovci - Županja, i - -putni prijelaz u km 0+842 pruge Vinkovci - Osijek ,odnosno u km 0+796 pruge Vinkovci - Vukovar. Uređaji putnih prijelaza su automatski u zavisnosti s voznim putovima. Pu"
+        },
+        {
+          "surface": "Osijek",
+          "char_start": 9071,
+          "char_end": 9077,
+          "heading": "3.1 Očevid",
+          "page": 12,
+          "evidence": "Djelatnik AIN-a prvo je obavio očevid na samom ŽCP-u 'Slavija' koji se nalazi na pruzi oznake L208 Vinkovci-Osijek u km 000+846. Prvo je napravljen pregled svjetlosne i zvučne sinalizacije samog prijelaza, te pregled po"
+        },
+        {
+          "surface": "Osijek",
+          "char_start": 11393,
+          "char_end": 11399,
+          "heading": "3.2.1 Sudionika",
+          "page": 14,
+          "evidence": "ŽCP-a. Obavljen je pregled uključnih i isključnih točaka uređaja. Uređaj je radio ispravno te su ispratili vlak 2614 za Osijek i dočekali vlak 2163 iz Osijeka koji je prispio u 23:07 sati. ## 3.3.2 Nadzor rada Društvo HŽ Infrastruktura d.o.o."
+        },
+        {
+          "surface": "Osijeka",
+          "char_start": 11424,
+          "char_end": 11431,
+          "heading": "3.2.1 Sudionika",
+          "page": 14,
+          "evidence": "učnih i isključnih točaka uređaja. Uređaj je radio ispravno te su ispratili vlak 2614 za Osijek i dočekali vlak 2163 iz Osijeka koji je prispio u 23:07 sati. ## 3.3.2 Nadzor rada Društvo HŽ Infrastruktura d.o.o. koje je upravitelj infrastr"
+        },
+        {
+          "surface": "Osijek",
+          "char_start": 13127,
+          "char_end": 13133,
+          "heading": "3.3.4 Promet preko ŽCP-a 'Slavija'",
+          "page": 17,
+          "evidence": "i rok za otklanjanje. ## 3.3.4 Promet preko ŽCP-a 'Slavija' Voznim redom koji je važio za prugu L208 Vinkovci Osijek radnim danom je predviđen promet od dvadesetjednog vlaka u oba smjera. Subotom, nedjeljom i blagdanom na navedeno"
+        },
+        {
+          "surface": "Osijeka",
+          "char_start": 14235,
+          "char_end": 14242,
+          "heading": "3.3.4 Promet preko ŽCP-a 'Slavija'",
+          "page": 17,
+          "evidence": "položaju skretanje ograničena na 30 km/h. Zbog mjesnih prilika kolodvora i kolosiječne situacije, svi vlakovi iz smjera Osijeka i Vukovara, u kolodvor Vinkovci ulaze 'u skretanje'. ŽCP 'Slavija' se nalazi unutar kolodvorskog područja stoga je brzi"
+        },
+        {
+          "surface": "Osijeka",
+          "char_start": 20389,
+          "char_end": 20396,
+          "heading": "3.5.1 Promet vlakova nakon incidenta",
+          "page": 26,
+          "evidence": "vi br. 2600 (u 5:36 sati), 2602 (u 6:40 sati), 2606 (u 12:01 sati), a u kolodvor Vinkovci uredno su pristigli iz smjera Osijeka vlak br. 2601 (u 8:29 sati) i vlak br. 2603 (u 11:30 sati). ## 3.6 Dokumentacija o načinu rada infrastrukture Pregleda"
+        },
+        {
+          "surface": "Osijek",
+          "char_start": 22163,
+          "char_end": 22169,
+          "heading": "4.2 Završni slijed događaja",
+          "page": 30,
+          "evidence": "izvor HŽ Infrastruktura ) ## 4.2 Završni slijed događaja Dana 12.5.2016. godine u 21:06 sati na pruzi L208 Vinkovci - Osijek iz smjera Osijeka prometovao je vlak broj 2611, te je dobio ulaz na četvrti (4) kolosijek kolodvora Vinkovci. Prilikom"
+        },
+        {
+          "surface": "Osijeka",
+          "char_start": 22180,
+          "char_end": 22187,
+          "heading": "4.2 Završni slijed događaja",
+          "page": 30,
+          "evidence": "ruktura ) ## 4.2 Završni slijed događaja Dana 12.5.2016. godine u 21:06 sati na pruzi L208 Vinkovci - Osijek iz smjera Osijeka prometovao je vlak broj 2611, te je dobio ulaz na četvrti (4) kolosijek kolodvora Vinkovci. Prilikom prolaska preko ŽCP"
+        },
+        {
+          "surface": "Osijeka",
+          "char_start": 22956,
+          "char_end": 22963,
+          "heading": "4.2 Završni slijed događaja",
+          "page": 30,
+          "evidence": "vi br. 2600 (u 5:36 sati), 2602 (u 6:40 sati), 2606 (u 12:01 sati), a u kolodvor Vinkovci uredno su pristigli iz smjera Osijeka vlak br. 2601 (u 8:29 sati) i vlak br. 2603 (u 11:30 sati). Također 13.05.2016. godine na ŽCP \"Slavija\" od stran"
+        },
+        {
+          "surface": "Osijek",
+          "char_start": 23369,
+          "char_end": 23375,
+          "heading": "4.2 Završni slijed događaja",
+          "page": 30,
+          "evidence": "obavljano pomoću manevarske lokomotive na način da je ista obavljala različite vožnje od strane kolodvora Osijek s ulaskom u kolodvor Vinkovci te prelazila preko uključnih točaka K2/K12 i deaktivirajućih točaka K4/K14, m"
+        }
+      ]
+    },
+    {
+      "name": "četvrti kolosijek",
+      "surfaces": [
+        "četvrti kolosijek",
+        "četvrti (4) kolosijek"
+      ],
+      "category": "track",
+      "relation": "route_point",
+      "relation_detail": "assigned entry track",
+      "confidence": 0.95,
+      "mentions": [
+        {
+          "surface": "četvrti kolosijek",
+          "char_start": 3654,
+          "char_end": 3672,
+          "heading": "2.1 Događaj",
+          "page": 7,
+          "evidence": "koji je prometovao prugom L208 iz pravca Osijeka u Vinkovce, od prometnika kolodvora Vinkovci dobio je ulaz na četvrti kolosijek kolodvora Vinkovci. Kod dolaska do željezničko - cestovnog prijelaza 'Slavija' strojovođa je utvrdio da p"
+        },
+        {
+          "surface": "četvrti (4) kolosijek",
+          "char_start": 22238,
+          "char_end": 22259,
+          "heading": "4.2 Završni slijed događaja",
+          "page": 30,
+          "evidence": "godine u 21:06 sati na pruzi L208 Vinkovci - Osijek iz smjera Osijeka prometovao je vlak broj 2611, te je dobio ulaz na četvrti (4) kolosijek kolodvora Vinkovci. Prilikom prolaska preko ŽCP \"Slavija\", koji se nalazi u 000+846 km pruge L208, prošao je pr"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,74 @@
+{
+  "doc_id": "FR-5146",
+  "model_version": "gemini-3.7-flash",
+  "entities": [
+    {
+      "name": "Saint-Aunès",
+      "surfaces": [
+        "Saint-Aunès"
+      ],
+      "category": "settlement",
+      "relation": "site",
+      "relation_detail": "accident site",
+      "confidence": 1.0,
+      "mentions": [
+        {
+          "surface": "Saint-Aunès",
+          "char_start": 74,
+          "char_end": 85,
+          "heading": "Fiche de synthèse sur l'accident ferroviaire survenu le 17 août 2016 à Saint-Aunès (34)",
+          "page": 1,
+          "evidence": "## Fiche de synthèse sur l'accident ferroviaire survenu le 17 août 2016 à Saint-Aunès (34) Par décision en date du 18 août 2016, une enquête technique de sécurité a été ouverte sur la collision survenue le"
+        },
+        {
+          "surface": "Saint-Aunès",
+          "char_start": 232,
+          "char_end": 243,
+          "heading": "Fiche de synthèse sur l'accident ferroviaire survenu le 17 août 2016 à Saint-Aunès (34)",
+          "page": 1,
+          "evidence": "du 18 août 2016, une enquête technique de sécurité a été ouverte sur la collision survenue le 17 août 2016 vers 15h22 à Saint-Aunès, à proximité de Montpellier, dans l'Hérault, entre le Train Express Régional n° 876 418 circulant entre Cerbère et Avig"
+        }
+      ]
+    },
+    {
+      "name": "Cerbère",
+      "surfaces": [
+        "Cerbère"
+      ],
+      "category": "station",
+      "relation": "route_point",
+      "relation_detail": "train origin",
+      "confidence": 1.0,
+      "mentions": [
+        {
+          "surface": "Cerbère",
+          "char_start": 348,
+          "char_end": 355,
+          "heading": "Fiche de synthèse sur l'accident ferroviaire survenu le 17 août 2016 à Saint-Aunès (34)",
+          "page": 1,
+          "evidence": "2 à Saint-Aunès, à proximité de Montpellier, dans l'Hérault, entre le Train Express Régional n° 876 418 circulant entre Cerbère et Avignon, transportant 219 passagers et un arbre se trouvant sur la voie. L'accident a fait dix blessés, dont"
+        }
+      ]
+    },
+    {
+      "name": "Avignon",
+      "surfaces": [
+        "Avignon"
+      ],
+      "category": "station",
+      "relation": "route_point",
+      "relation_detail": "train destination",
+      "confidence": 1.0,
+      "mentions": [
+        {
+          "surface": "Avignon",
+          "char_start": 359,
+          "char_end": 366,
+          "heading": "Fiche de synthèse sur l'accident ferroviaire survenu le 17 août 2016 à Saint-Aunès (34)",
+          "page": 1,
+          "evidence": "unès, à proximité de Montpellier, dans l'Hérault, entre le Train Express Régional n° 876 418 circulant entre Cerbère et Avignon, transportant 219 passagers et un arbre se trouvant sur la voie. L'accident a fait dix blessés, dont deux g"
+        }
+      ]
+    }
+  ]
+}

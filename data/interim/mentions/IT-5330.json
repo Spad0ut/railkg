@@ -1,0 +1,1229 @@
+{
+  "doc_id": "IT-5330",
+  "model_version": "gemini-3.7-flash",
+  "entities": [
+    {
+      "name": "42",
+      "surfaces": [
+        "linea Verona-Brennero",
+        "linea Verona -Brennero",
+        "Linea 42",
+        "linea del Brennero"
+      ],
+      "category": "line",
+      "relation": "site",
+      "relation_detail": "line where the accident occurred",
+      "confidence": 1.0,
+      "mentions": [
+        {
+          "surface": "linea Verona-Brennero",
+          "char_start": 180,
+          "char_end": 201,
+          "heading": "1.1. Breve descrizione dell'evento",
+          "page": 3,
+          "evidence": "erano in corso lavori di rinnovamento con risanamento del binario pari sulla tratta Fortezza-Verona della linea Verona-Brennero. Dopo il 'taglio' del convoglio risanatore dal rinnovatore e l'avvio di quest'ultimo, il macchinista si rendeva subito"
+        },
+        {
+          "surface": "linea Verona -Brennero",
+          "char_start": 1954,
+          "char_end": 1976,
+          "heading": "2.1.1. Descrizione degli eventi e del sito dell'incidente",
+          "page": 3,
+          "evidence": "5 aprile erano in corso lavori di rinnovamento con risanamento del binario pari sulla tratta Fortezza-Bressanone della linea Verona -Brennero, tratta che presenta una pendenza del 22,5‰ ( Figura 1 ). Alle ore 22.43 il convoglio cantiere usciva, in regime di in"
+        },
+        {
+          "surface": "42",
+          "char_start": 3621,
+          "char_end": 3623,
+          "heading": "2.1.1. Descrizione degli eventi e del sito dell'incidente",
+          "page": 4,
+          "evidence": "UNG. = . 1, ASSI = . 2, DESCRIZIONE MEZZO = SALDATRICE. 2, CODICE = IT-RFI 200004-4. 2, MASSA F. = 45,00. 2, MASSA T. = 42,00. 2, LUNG. = 16,30. 2, ASSI = 4. 3, DESCRIZIONE MEZZO = LOCOMOTORE. 3, CODICE = IT-RFI 270015-7. 3, MASSA F. = 60,00."
+        },
+        {
+          "surface": "42",
+          "char_start": 6733,
+          "char_end": 6735,
+          "heading": "2.1.1. Descrizione degli eventi e del sito dell'incidente",
+          "page": 6,
+          "evidence": "re fase 2 = isolata. 2, DESCRIZIONE MEZZO = SALDATRICE. 2, CODICE = IT-RFI 200004-4. 2, MASSA F. = 45,00. 2, MASSA T. = 42,00. 2, LUNG. = 16,30. 2, ASSI = 4. 2, uscita Bressanone fase 1 = isolata. 2, cantiere fase 2 = isolata. 3, DESCRIZIONE"
+        },
+        {
+          "surface": "42",
+          "char_start": 15662,
+          "char_end": 15664,
+          "heading": "2.1.1. Descrizione degli eventi e del sito dell'incidente",
+          "page": 6,
+          "evidence": "3,00. 41, MASSA T. = 23,00. 41, LUNG. = 14,50. 41, ASSI = 4. 41, uscita Bressanone fase 1 = . 41, cantiere fase 2 = . 42 43, DESCRIZIONE MEZZO = RISANATRICE POZ OFFICINA RISANATRICE. 42 43, CODICE = IT-RFI 190006-3 IT-RFI 170223-7. 42 43, M"
+        },
+        {
+          "surface": "42",
+          "char_start": 15727,
+          "char_end": 15729,
+          "heading": "2.1.1. Descrizione degli eventi e del sito dell'incidente",
+          "page": 6,
+          "evidence": "uscita Bressanone fase 1 = . 41, cantiere fase 2 = . 42 43, DESCRIZIONE MEZZO = RISANATRICE POZ OFFICINA RISANATRICE. 42 43, CODICE = IT-RFI 190006-3 IT-RFI 170223-7. 42 43, MASSA F. = 76,00 26,00. 42 43, MASSA T. = 127,00 24,60. 42 43, LUN"
+        },
+        {
+          "surface": "42",
+          "char_start": 15776,
+          "char_end": 15778,
+          "heading": "2.1.1. Descrizione degli eventi e del sito dell'incidente",
+          "page": 6,
+          "evidence": "2 = . 42 43, DESCRIZIONE MEZZO = RISANATRICE POZ OFFICINA RISANATRICE. 42 43, CODICE = IT-RFI 190006-3 IT-RFI 170223-7. 42 43, MASSA F. = 76,00 26,00. 42 43, MASSA T. = 127,00 24,60. 42 43, LUNG. = 38,30 19,90. 42 43, ASSI = 8 4. 42 43, uscit"
+        },
+        {
+          "surface": "42",
+          "char_start": 15807,
+          "char_end": 15809,
+          "heading": "2.1.1. Descrizione degli eventi e del sito dell'incidente",
+          "page": 6,
+          "evidence": "= RISANATRICE POZ OFFICINA RISANATRICE. 42 43, CODICE = IT-RFI 190006-3 IT-RFI 170223-7. 42 43, MASSA F. = 76,00 26,00. 42 43, MASSA T. = 127,00 24,60. 42 43, LUNG. = 38,30 19,90. 42 43, ASSI = 8 4. 42 43, uscita Bressanone fase 1 = . 42 43,"
+        },
+        {
+          "surface": "42",
+          "char_start": 15839,
+          "char_end": 15841,
+          "heading": "2.1.1. Descrizione degli eventi e del sito dell'incidente",
+          "page": 6,
+          "evidence": "ATRICE. 42 43, CODICE = IT-RFI 190006-3 IT-RFI 170223-7. 42 43, MASSA F. = 76,00 26,00. 42 43, MASSA T. = 127,00 24,60. 42 43, LUNG. = 38,30 19,90. 42 43, ASSI = 8 4. 42 43, uscita Bressanone fase 1 = . 42 43, cantiere fase 2 = . 44, DESCRIZI"
+        },
+        {
+          "surface": "42",
+          "char_start": 15867,
+          "char_end": 15869,
+          "heading": "2.1.1. Descrizione degli eventi e del sito dell'incidente",
+          "page": 6,
+          "evidence": "FI 190006-3 IT-RFI 170223-7. 42 43, MASSA F. = 76,00 26,00. 42 43, MASSA T. = 127,00 24,60. 42 43, LUNG. = 38,30 19,90. 42 43, ASSI = 8 4. 42 43, uscita Bressanone fase 1 = . 42 43, cantiere fase 2 = . 44, DESCRIZIONE MEZZO = . 44, CODICE = ."
+        },
+        {
+          "surface": "42",
+          "char_start": 15886,
+          "char_end": 15888,
+          "heading": "2.1.1. Descrizione degli eventi e del sito dell'incidente",
+          "page": 6,
+          "evidence": "170223-7. 42 43, MASSA F. = 76,00 26,00. 42 43, MASSA T. = 127,00 24,60. 42 43, LUNG. = 38,30 19,90. 42 43, ASSI = 8 4. 42 43, uscita Bressanone fase 1 = . 42 43, cantiere fase 2 = . 44, DESCRIZIONE MEZZO = . 44, CODICE = . 44, MASSA F. = 48,"
+        },
+        {
+          "surface": "42",
+          "char_start": 15922,
+          "char_end": 15924,
+          "heading": "2.1.1. Descrizione degli eventi e del sito dell'incidente",
+          "page": 6,
+          "evidence": ",00. 42 43, MASSA T. = 127,00 24,60. 42 43, LUNG. = 38,30 19,90. 42 43, ASSI = 8 4. 42 43, uscita Bressanone fase 1 = . 42 43, cantiere fase 2 = . 44, DESCRIZIONE MEZZO = . 44, CODICE = . 44, MASSA F. = 48,00. 44, MASSA T. = . 44, LUNG. = . 4"
+        },
+        {
+          "surface": "42",
+          "char_start": 17089,
+          "char_end": 17091,
+          "heading": "2.1.1. Descrizione degli eventi e del sito dell'incidente",
+          "page": 6,
+          "evidence": "Isolata. 49, DESCRIZIONE MEZZO = PROFILATRICE R 780. 49, CODICE = IT-RFI 060004-4. 49, MASSA F. = 27,00. 49, MASSA T. = 42,50. 49, LUNG. = 16,19. 49, ASSI = 4. 49, uscita Bressanone fase 1 = . 49, cantiere fase 2 = . 50, DESCRIZIONE MEZZO = ."
+        },
+        {
+          "surface": "Linea 42",
+          "char_start": 20053,
+          "char_end": 20061,
+          "heading": "2.2.3. Infrastruttura e sistema di segnalamento",
+          "page": 11,
+          "evidence": "alizzato ed Esercizio con Dirigente Centrale Operativo con sede a Verona ( Figura 9 e Figura 10 ). Figura 9 - Fascicolo Linea 42 - Fiancata Figura 10 - Fascicolo Linea 42- Fiancata Principale ## 2.2.4. Lavori svolti presso il sito dell'evento Sull"
+        },
+        {
+          "surface": "42",
+          "char_start": 20059,
+          "char_end": 20061,
+          "heading": "2.2.3. Infrastruttura e sistema di segnalamento",
+          "page": 11,
+          "evidence": "to ed Esercizio con Dirigente Centrale Operativo con sede a Verona ( Figura 9 e Figura 10 ). Figura 9 - Fascicolo Linea 42 - Fiancata Figura 10 - Fascicolo Linea 42- Fiancata Principale ## 2.2.4. Lavori svolti presso il sito dell'evento Sull"
+        },
+        {
+          "surface": "Linea 42",
+          "char_start": 20095,
+          "char_end": 20103,
+          "heading": "2.2.3. Infrastruttura e sistema di segnalamento",
+          "page": 11,
+          "evidence": "le Operativo con sede a Verona ( Figura 9 e Figura 10 ). Figura 9 - Fascicolo Linea 42 - Fiancata Figura 10 - Fascicolo Linea 42- Fiancata Principale ## 2.2.4. Lavori svolti presso il sito dell'evento Sulla tratta era in corso il rinnovamento con"
+        },
+        {
+          "surface": "42",
+          "char_start": 20101,
+          "char_end": 20103,
+          "heading": "2.2.3. Infrastruttura e sistema di segnalamento",
+          "page": 11,
+          "evidence": "rativo con sede a Verona ( Figura 9 e Figura 10 ). Figura 9 - Fascicolo Linea 42 - Fiancata Figura 10 - Fascicolo Linea 42- Fiancata Principale ## 2.2.4. Lavori svolti presso il sito dell'evento Sulla tratta era in corso il rinnovamento con"
+        },
+        {
+          "surface": "linea del Brennero",
+          "char_start": 32820,
+          "char_end": 32838,
+          "heading": "3.4.1. Registrazione da parte di apparecchi automatici di registrazione",
+          "page": 18,
+          "evidence": "ha dichiarato di aver letto sul tachimetro nell'imminenza della collisione una velocità di 70-75 km/h. La linea del Brennero è esercitata col sistema SCC (Sistema di Controllo della Circolazione) e dalla lettura delle registrazioni dei tempi di"
+        },
+        {
+          "surface": "42",
+          "char_start": 33270,
+          "char_end": 33272,
+          "heading": "3.4.2. Infrastruttura",
+          "page": 19,
+          "evidence": "rastruttura Dalla 'Certificazione dello stato dell'infrastruttura al momento dello svio' di RFI (Mod SV1 Disposizione 42 del 24 giugno 2005) risulta 'esclusa la causa infrastrutturale'. ## 3.4.4.2. Controlli sul materiale rotabile a seguit"
+        }
+      ]
+    },
+    {
+      "name": "Fortezza",
+      "surfaces": [
+        "Fortezza"
+      ],
+      "category": "station",
+      "relation": "section_endpoint",
+      "relation_detail": "endpoint of the accident section",
+      "confidence": 1.0,
+      "mentions": [
+        {
+          "surface": "Fortezza",
+          "char_start": 158,
+          "char_end": 166,
+          "heading": "1.1. Breve descrizione dell'evento",
+          "page": 3,
+          "evidence": "Il 25 aprile 2017 erano in corso lavori di rinnovamento con risanamento del binario pari sulla tratta Fortezza-Verona della linea Verona-Brennero. Dopo il 'taglio' del convoglio risanatore dal rinnovatore e l'avvio di quest'ultimo"
+        },
+        {
+          "surface": "Fortezza",
+          "char_start": 1927,
+          "char_end": 1935,
+          "heading": "2.1.1. Descrizione degli eventi e del sito dell'incidente",
+          "page": 3,
+          "evidence": "dente Come detto sopra il 25 aprile erano in corso lavori di rinnovamento con risanamento del binario pari sulla tratta Fortezza-Bressanone della linea Verona -Brennero, tratta che presenta una pendenza del 22,5‰ ( Figura 1 ). Alle ore 22.43 il c"
+        },
+        {
+          "surface": "Fortezza",
+          "char_start": 2291,
+          "char_end": 2299,
+          "heading": "2.1.1. Descrizione degli eventi e del sito dell'incidente",
+          "page": 3,
+          "evidence": "di corsa pari della stazione di Bressanone. Alle ore 22.45 veniva concessa l'interruzione del binario pari da Fortezza a Bressanone per trasferire il convoglio cantiere verso le zone di lavorazione. La composizione normale di questo"
+        },
+        {
+          "surface": "Fortezza",
+          "char_start": 2462,
+          "char_end": 2470,
+          "heading": "2.1.1. Descrizione degli eventi e del sito dell'incidente",
+          "page": 3,
+          "evidence": "lio cantiere verso le zone di lavorazione. La composizione normale di questo convoglio, in partenza da Bressanone verso Fortezza era generalmente costituita da 49 'pezzi' (in testa, lato Fortezza, una profilatrice ed in coda un locomotore - Tab. 2)"
+        },
+        {
+          "surface": "Fortezza",
+          "char_start": 2529,
+          "char_end": 2537,
+          "heading": "2.1.1. Descrizione degli eventi e del sito dell'incidente",
+          "page": 3,
+          "evidence": "di questo convoglio, in partenza da Bressanone verso Fortezza era generalmente costituita da 49 'pezzi' (in testa, lato Fortezza, una profilatrice ed in coda un locomotore - Tab. 2). Questa composizione saliva verso Fortezza fino al punto di inizi"
+        },
+        {
+          "surface": "Fortezza",
+          "char_start": 2626,
+          "char_end": 2634,
+          "heading": "2.1.1. Descrizione degli eventi e del sito dell'incidente",
+          "page": 3,
+          "evidence": "pezzi' (in testa, lato Fortezza, una profilatrice ed in coda un locomotore - Tab. 2). Questa composizione saliva verso Fortezza fino al punto di inizio del cantiere e quindi ridiscendeva suddividendosi in varie sezioni in corrispondenza delle vari"
+        },
+        {
+          "surface": "Fortezza",
+          "char_start": 20583,
+          "char_end": 20591,
+          "heading": "2.2.5. Attivazione del piano di emergenza ferroviaria",
+          "page": 14,
+          "evidence": "DCO (Dirigente Centrale Operativo) adottavano i primi provvedimenti di sospensione della circolazione tra Fortezza e Bressanone. Treni merci soppressi fino al ripristino della regolare circolazione. Treni viaggiatori a l"
+        },
+        {
+          "surface": "Fortezza",
+          "char_start": 24365,
+          "char_end": 24373,
+          "heading": "3.1. Sintesi delle testimonianze",
+          "page": 15,
+          "evidence": "he esiste un modulo M40 MdO firmato dall'agente di scorta RFI, che ha dichiarato di trovarsi in testa al convoglio lato Fortezza, e da un macchinista, lato Bressanone, che attesta l'avvenuta effettuazione con esito regolare di una prova del freno d"
+        },
+        {
+          "surface": "Fortezza",
+          "char_start": 28059,
+          "char_end": 28067,
+          "heading": "3.1. Sintesi delle testimonianze",
+          "page": 16,
+          "evidence": "ssi, sia pure con qualche imprecisione, che due macchine operatrici ubicate all'estremità del convoglio risanatore lato Fortezza erano isolate dall'azione frenante; un terzo ha dichiarato che lo erano anche due carri-terra del risanatore, per probl"
+        },
+        {
+          "surface": "Fortezza",
+          "char_start": 36515,
+          "char_end": 36523,
+          "heading": "3.5.1. Provvedimenti adottati dal personale per il controllo del traffico ed il segnalamento",
+          "page": 32,
+          "evidence": "traffico sono descritti al precedente par. 2.2.5 e consistono sostanzialmente nella sospensione della circolazione tra Fortezza e Bressanone, soppressione dei treni merci, sostituzione con autobus di quelli a lunga percorrenza tra Bolzano e Brenne"
+        },
+        {
+          "surface": "Fortezza",
+          "char_start": 37807,
+          "char_end": 37815,
+          "heading": "25 aprile 2017",
+          "page": 32,
+          "evidence": "a pari della stazione di Bressanone. Ore 22.45 Viene concessa l'interruzione del binario pari nella tratta Fortezza-Bressanone per trasferire il convoglio cantiere verso le aree di lavorazione. Dopo il posizionamento del convoglio ris"
+        },
+        {
+          "surface": "Fortezza",
+          "char_start": 38607,
+          "char_end": 38615,
+          "heading": "25 aprile 2017",
+          "page": 33,
+          "evidence": "e Centrale Operativo), avvisati dell'incidente, adottano i primi provvedimenti di sospensione della circolazione tra Fortezza e Bressanone. Treni merci soppressi fino al ripristino della regolare circolazione, treni viaggiatori a lungo"
+        },
+        {
+          "surface": "Fortezza",
+          "char_start": 44448,
+          "char_end": 44456,
+          "heading": "4.2.1. Analisi riguardanti la causa diretta dell'evento",
+          "page": 34,
+          "evidence": "frenato e la frenatura era stata azionata da uno dei locomotori che si trovavano in composizione lato Fortezza e che, avuto l'OK, aveva sfrenato portando il rubinetto in prima posizione, sfrenatura impossibile se la condo"
+        }
+      ]
+    },
+    {
+      "name": "Bressanone",
+      "surfaces": [
+        "Bressanone",
+        "stazione di Bressanone"
+      ],
+      "category": "station",
+      "relation": "section_endpoint",
+      "relation_detail": "endpoint of the accident section",
+      "confidence": 1.0,
+      "mentions": [
+        {
+          "surface": "Bressanone",
+          "char_start": 1936,
+          "char_end": 1946,
+          "heading": "2.1.1. Descrizione degli eventi e del sito dell'incidente",
+          "page": 3,
+          "evidence": "e detto sopra il 25 aprile erano in corso lavori di rinnovamento con risanamento del binario pari sulla tratta Fortezza-Bressanone della linea Verona -Brennero, tratta che presenta una pendenza del 22,5‰ ( Figura 1 ). Alle ore 22.43 il convoglio ca"
+        },
+        {
+          "surface": "Bressanone",
+          "char_start": 2111,
+          "char_end": 2121,
+          "heading": "2.1.1. Descrizione degli eventi e del sito dell'incidente",
+          "page": 3,
+          "evidence": "esenta una pendenza del 22,5‰ ( Figura 1 ). Alle ore 22.43 il convoglio cantiere usciva, in regime di interruzione, da Bressanone verso Ponte Gardena per posizionarsi sul binario di corsa pari della stazione di Bressanone. Alle ore 22.45 veniva"
+        },
+        {
+          "surface": "stazione di Bressanone",
+          "char_start": 2191,
+          "char_end": 2213,
+          "heading": "2.1.1. Descrizione degli eventi e del sito dell'incidente",
+          "page": 3,
+          "evidence": "e usciva, in regime di interruzione, da Bressanone verso Ponte Gardena per posizionarsi sul binario di corsa pari della stazione di Bressanone. Alle ore 22.45 veniva concessa l'interruzione del binario pari da Fortezza a Bressanone per trasferire"
+        },
+        {
+          "surface": "Bressanone",
+          "char_start": 2203,
+          "char_end": 2213,
+          "heading": "2.1.1. Descrizione degli eventi e del sito dell'incidente",
+          "page": 3,
+          "evidence": "regime di interruzione, da Bressanone verso Ponte Gardena per posizionarsi sul binario di corsa pari della stazione di Bressanone. Alle ore 22.45 veniva concessa l'interruzione del binario pari da Fortezza a Bressanone per trasferire"
+        },
+        {
+          "surface": "Bressanone",
+          "char_start": 2304,
+          "char_end": 2314,
+          "heading": "2.1.1. Descrizione degli eventi e del sito dell'incidente",
+          "page": 3,
+          "evidence": "della stazione di Bressanone. Alle ore 22.45 veniva concessa l'interruzione del binario pari da Fortezza a Bressanone per trasferire il convoglio cantiere verso le zone di lavorazione. La composizione normale di questo convoglio, in p"
+        },
+        {
+          "surface": "Bressanone",
+          "char_start": 2445,
+          "char_end": 2455,
+          "heading": "2.1.1. Descrizione degli eventi e del sito dell'incidente",
+          "page": 3,
+          "evidence": "ferire il convoglio cantiere verso le zone di lavorazione. La composizione normale di questo convoglio, in partenza da Bressanone verso Fortezza era generalmente costituita da 49 'pezzi' (in testa, lato Fortezza, una profilatrice ed in coda un locom"
+        },
+        {
+          "surface": "Bressanone",
+          "char_start": 3321,
+          "char_end": 3331,
+          "heading": "2.1.1. Descrizione degli eventi e del sito dell'incidente",
+          "page": 4,
+          "evidence": "tainer, 1 mezzo d'opera - rinnovatore - ed un carro POZ), veniva sganciato per andare ad operare al km 192+696 (verso Bressanone). Tabella 1 - Composizione del convoglio rinnovatore 1, DESCRIZIONE MEZZO = CARICATORE COLMAR T 10000. 1, CODICE = IT"
+        },
+        {
+          "surface": "Bressanone",
+          "char_start": 6533,
+          "char_end": 6543,
+          "heading": "2.1.1. Descrizione degli eventi e del sito dell'incidente",
+          "page": 6,
+          "evidence": "RFI 010901-2, ASSI = 1 CARICATORE COLMAR T 10000 IT RFI 010901-2. 1 CARICATORE COLMAR T 10000 IT RFI 010901-2, uscita Bressanone fase 1 = isolata. 1 CARICATORE COLMAR T 10000 IT RFI 010901-2, cantiere fase 2 = isolata. 2, DESCRIZIONE MEZZO = SALDAT"
+        },
+        {
+          "surface": "Bressanone",
+          "char_start": 6781,
+          "char_end": 6791,
+          "heading": "2.1.1. Descrizione degli eventi e del sito dell'incidente",
+          "page": 6,
+          "evidence": "ATRICE. 2, CODICE = IT-RFI 200004-4. 2, MASSA F. = 45,00. 2, MASSA T. = 42,00. 2, LUNG. = 16,30. 2, ASSI = 4. 2, uscita Bressanone fase 1 = isolata. 2, cantiere fase 2 = isolata. 3, DESCRIZIONE MEZZO = LOCOMOTORE. 3, CODICE = IT-RFI 270015-7. 3, MASS"
+        },
+        {
+          "surface": "Bressanone",
+          "char_start": 6989,
+          "char_end": 6999,
+          "heading": "2.1.1. Descrizione degli eventi e del sito dell'incidente",
+          "page": 6,
+          "evidence": "TORE. 3, CODICE = IT-RFI 270015-7. 3, MASSA F. = 60,00. 3, MASSA T. = 74,00. 3, LUNG. = 12,10. 3, ASSI = 4 4. 3, uscita Bressanone fase 1 = . 3, cantiere fase 2 = . 4, DESCRIZIONE MEZZO = CARRO TRASP.TRAVERSE. 4, CODICE = IT-RFI 170078-6. 4, MASSA"
+        },
+        {
+          "surface": "Bressanone",
+          "char_start": 7197,
+          "char_end": 7207,
+          "heading": "2.1.1. Descrizione degli eventi e del sito dell'incidente",
+          "page": 6,
+          "evidence": "SE. 4, CODICE = IT-RFI 170078-6. 4, MASSA F. = 36,00. 4, MASSA T. = 19,00. 4, LUNG. = 14,03. 4, ASSI = 4 4 4. 4, uscita Bressanone fase 1 = . 4, cantiere fase 2 = . 5, DESCRIZIONE MEZZO = CARRO TRASP.TRAVERSE. 5, CODICE = IT-RFI 170076-0. 5, MASSA F."
+        },
+        {
+          "surface": "Bressanone",
+          "char_start": 7399,
+          "char_end": 7409,
+          "heading": "2.1.1. Descrizione degli eventi e del sito dell'incidente",
+          "page": 6,
+          "evidence": "AVERSE. 5, CODICE = IT-RFI 170076-0. 5, MASSA F. = 36,00. 5, MASSA T. = 19,00. 5, LUNG. = 14,03. 5, ASSI = 4. 5, uscita Bressanone fase 1 = . 5, cantiere fase 2 = . 6, DESCRIZIONE MEZZO = CARRO TRASP.TRAVERSE. 6, CODICE = IT-RFI 170079-4. 6, MASSA F."
+        },
+        {
+          "surface": "Bressanone",
+          "char_start": 7603,
+          "char_end": 7613,
+          "heading": "2.1.1. Descrizione degli eventi e del sito dell'incidente",
+          "page": 6,
+          "evidence": "ERSE. 6, CODICE = IT-RFI 170079-4. 6, MASSA F. = 23,00. 6, MASSA T. = 19,00. 6, LUNG. = 14,00. 6, ASSI = 4. 6, uscita Bressanone fase 1 = . 6, cantiere fase 2 = . 7, DESCRIZIONE MEZZO = CARRO TRASP.TRAVERSE. 7, CODICE = IT-RFI 170387-1. 7, MASSA F."
+        },
+        {
+          "surface": "Bressanone",
+          "char_start": 7805,
+          "char_end": 7815,
+          "heading": "2.1.1. Descrizione degli eventi e del sito dell'incidente",
+          "page": 6,
+          "evidence": "AVERSE. 7, CODICE = IT-RFI 170387-1. 7, MASSA F. = 19,00. 7, MASSA T. = 19,00. 7, LUNG. = 14,00. 7, ASSI = 4. 7, uscita Bressanone fase 1 = . 7, cantiere fase 2 = . 8, DESCRIZIONE MEZZO = CARRO TRASP.TRAVERSE. 8, CODICE = IT-RFI 170080-1. 8, MASSA F."
+        },
+        {
+          "surface": "Bressanone",
+          "char_start": 8007,
+          "char_end": 8017,
+          "heading": "2.1.1. Descrizione degli eventi e del sito dell'incidente",
+          "page": 6,
+          "evidence": "AVERSE. 8, CODICE = IT-RFI 170080-1. 8, MASSA F. = 36,00. 8, MASSA T. = 19,00. 8, LUNG. = 14,03. 8, ASSI = 4. 8, uscita Bressanone fase 1 = . 8, cantiere fase 2 = . 9, DESCRIZIONE MEZZO = CARRO TRASP.TRAVERSE. 9, CODICE = IT-RFI 170087-7. 9, MASSA F."
+        },
+        {
+          "surface": "Bressanone",
+          "char_start": 8211,
+          "char_end": 8221,
+          "heading": "2.1.1. Descrizione degli eventi e del sito dell'incidente",
+          "page": 6,
+          "evidence": "ERSE. 9, CODICE = IT-RFI 170087-7. 9, MASSA F. = 36,00. 9, MASSA T. = 19,00. 9, LUNG. = 14,03. 9, ASSI = 4. 9, uscita Bressanone fase 1 = . 9, cantiere fase 2 = . 10, DESCRIZIONE MEZZO = CARRO TRASP.TRAVERSE. 10, CODICE = IT-RFI 17OO86-9. 10, MASSA"
+        },
+        {
+          "surface": "Bressanone",
+          "char_start": 8419,
+          "char_end": 8429,
+          "heading": "2.1.1. Descrizione degli eventi e del sito dell'incidente",
+          "page": 6,
+          "evidence": "E. 10, CODICE = IT-RFI 17OO86-9. 10, MASSA F. = 36,00. 10, MASSA T. = 19,00. 10, LUNG. = 14,03. 10, ASSI = . 10, uscita Bressanone fase 1 = . 10, cantiere fase 2 = . 11, DESCRIZIONE MEZZO = CARRO TRASP.TRAVERSE. 11, CODICE = IT-RFI 170083-5. 11, MASS"
+        },
+        {
+          "surface": "Bressanone",
+          "char_start": 8628,
+          "char_end": 8638,
+          "heading": "2.1.1. Descrizione degli eventi e del sito dell'incidente",
+          "page": 6,
+          "evidence": "E. 11, CODICE = IT-RFI 170083-5. 11, MASSA F. = 36,00. 11, MASSA T. = 19,00. 11, LUNG. = 14,03. 11, ASSI = . 11, uscita Bressanone fase 1 = . 11, cantiere fase 2 = . 12, DESCRIZIONE MEZZO = CARRO TRASP.TRAVERSE. 12, CODICE = IT-RFI 170084-3. 12, MA"
+        },
+        {
+          "surface": "Bressanone",
+          "char_start": 8839,
+          "char_end": 8849,
+          "heading": "2.1.1. Descrizione degli eventi e del sito dell'incidente",
+          "page": 6,
+          "evidence": "E. 12, CODICE = IT-RFI 170084-3. 12, MASSA F. = 36,00. 12, MASSA T. = 19,00. 12, LUNG. = 14,03. 12, ASSI = . 12, uscita Bressanone fase 1 = . 12, cantiere fase 2 = . 13, DESCRIZIONE MEZZO = CARRO TRASP.TRAVERSE. 13, CODICE = IT-RFI 170085-1. 13, MASS"
+        },
+        {
+          "surface": "Bressanone",
+          "char_start": 9049,
+          "char_end": 9059,
+          "heading": "2.1.1. Descrizione degli eventi e del sito dell'incidente",
+          "page": 6,
+          "evidence": ". 13, CODICE = IT-RFI 170085-1. 13, MASSA F. = 36,00. 13, MASSA T. = 19,00. 13, LUNG. = 14,03. 13, ASSI = 4. 13, uscita Bressanone fase 1 = . 13, cantiere fase 2 = . 14, DESCRIZIONE MEZZO = CARRO FORZA TRENO. 14, CODICE = IT-RFI 170262-5. 14, MASSA F"
+        },
+        {
+          "surface": "Bressanone",
+          "char_start": 9256,
+          "char_end": 9266,
+          "heading": "2.1.1. Descrizione degli eventi e del sito dell'incidente",
+          "page": 6,
+          "evidence": ". 14, CODICE = IT-RFI 170262-5. 14, MASSA F. = 18,00. 14, MASSA T. = 18,00. 14, LUNG. = 12,80. 14, ASSI = 4. 14, uscita Bressanone fase 1 = . 14, cantiere fase 2 = . 15, DESCRIZIONE MEZZO = TRENO RINNOVATORE P 90. 15, CODICE = IT-RFI 290009-6. 15,"
+        },
+        {
+          "surface": "Bressanone",
+          "char_start": 9471,
+          "char_end": 9481,
+          "heading": "2.1.1. Descrizione degli eventi e del sito dell'incidente",
+          "page": 6,
+          "evidence": "15, CODICE = IT-RFI 290009-6. 15, MASSA F. = 85,00. 15, MASSA T. = 108,50. 15, LUNG. = 44,60. 15, ASSI = 6. 15, uscita Bressanone fase 1 = . 15, cantiere fase 2 = . 16, DESCRIZIONE MEZZO = POZ OFFICINA TRENO. 16, CODICE = IT-RFI 171613-9. 16, MASSA"
+        },
+        {
+          "surface": "Bressanone",
+          "char_start": 9679,
+          "char_end": 9689,
+          "heading": "2.1.1. Descrizione degli eventi e del sito dell'incidente",
+          "page": 6,
+          "evidence": ". 16, CODICE = IT-RFI 171613-9. 16, MASSA F. = 26,00. 16, MASSA T. = 24,60. 16, LUNG. = 19,90. 16, ASSI = 4. 16, uscita Bressanone fase 1 = . 16, cantiere fase 2 = 1 convoglio. 17 CALAMITA LA MECCANICA IT-RFI 151132-3 20,00 26,00 12,00 2, DESCRIZIONE"
+        },
+        {
+          "surface": "Bressanone",
+          "char_start": 10619,
+          "char_end": 10629,
+          "heading": "2.1.1. Descrizione degli eventi e del sito dell'incidente",
+          "page": 6,
+          "evidence": "LA MECCANICA IT-RFI 151132-3 20,00 26,00 12,00 2. 17 CALAMITA LA MECCANICA IT-RFI 151132-3 20,00 26,00 12,00 2, uscita Bressanone fase 1 = . 17 CALAMITA LA MECCANICA IT-RFI 151132-3 20,00 26,00 12,00 2, cantiere fase 2 = . 18, DESCRIZIONE MEZZO = LO"
+        },
+        {
+          "surface": "Bressanone",
+          "char_start": 10877,
+          "char_end": 10887,
+          "heading": "2.1.1. Descrizione degli eventi e del sito dell'incidente",
+          "page": 6,
+          "evidence": ". 18, CODICE = IT-RFI 270057-9. 18, MASSA F. = 67,00. 18, MASSA T. = 72,00. 18, LUNG. = 12,10. 18, ASSI = 4. 18, uscita Bressanone fase 1 = . 18, cantiere fase 2 = . 19, DESCRIZIONE MEZZO = GRUETTE. 19, CODICE = IT-RFI 171507-4. 19, MASSA F. = 23,00."
+        },
+        {
+          "surface": "Bressanone",
+          "char_start": 11076,
+          "char_end": 11086,
+          "heading": "2.1.1. Descrizione degli eventi e del sito dell'incidente",
+          "page": 6,
+          "evidence": "19, CODICE = IT-RFI 171507-4. 19, MASSA F. = 23,00. 19, MASSA T. = 20,00. 19, LUNG. = 20,00. 19, ASSI = 4. 19, uscita Bressanone fase 1 = . 19, cantiere fase 2 = . 20, DESCRIZIONE MEZZO = GRUETTE. 20, CODICE = IT-RFI 171509-0. 20, MASSA F. = 23,00."
+        },
+        {
+          "surface": "Bressanone",
+          "char_start": 11273,
+          "char_end": 11283,
+          "heading": "2.1.1. Descrizione degli eventi e del sito dell'incidente",
+          "page": 6,
+          "evidence": ". 20, CODICE = IT-RFI 171509-0. 20, MASSA F. = 23,00. 20, MASSA T. = 20,00. 20, LUNG. = 20,10. 20, ASSI = 4. 20, uscita Bressanone fase 1 = . 20, cantiere fase 2 = . 21, DESCRIZIONE MEZZO = LOCOMOTORE. 21, CODICE = IT-RFI 270119-7. 21, MASSA F. = 48,"
+        },
+        {
+          "surface": "Bressanone",
+          "char_start": 11472,
+          "char_end": 11482,
+          "heading": "2.1.1. Descrizione degli eventi e del sito dell'incidente",
+          "page": 6,
+          "evidence": "E. 21, CODICE = IT-RFI 270119-7. 21, MASSA F. = 48,00. 21, MASSA T. = 60,00. 21, LUNG. = 9,62. 21, ASSI = 3. 21, uscita Bressanone fase 1 = . 21, cantiere fase 2 = . 22, DESCRIZIONE MEZZO = CARRI TRAMOGGIA. 22, CODICE = IT-RFI 170203-9. 22, MASSA F"
+        },
+        {
+          "surface": "Bressanone",
+          "char_start": 11679,
+          "char_end": 11689,
+          "heading": "2.1.1. Descrizione degli eventi e del sito dell'incidente",
+          "page": 6,
+          "evidence": "22, CODICE = IT-RFI 170203-9. 22, MASSA F. = 23,00. 22, MASSA T. = 23,00. 22, LUNG. = 12,74. 22, ASSI = 4. 22, uscita Bressanone fase 1 = . 22, cantiere fase 2 = 2 convoglio. 23, DESCRIZIONE MEZZO = CARRO TRAMOGGIA. 23, CODICE = IT-RFI 170225-3. 23"
+        },
+        {
+          "surface": "Bressanone",
+          "char_start": 11895,
+          "char_end": 11905,
+          "heading": "2.1.1. Descrizione degli eventi e del sito dell'incidente",
+          "page": 6,
+          "evidence": ". 23, CODICE = IT-RFI 170225-3. 23, MASSA F. = 22,00. 23, MASSA T. = 22,50. 23, LUNG. = 12,24. 23, ASSI = 4. 23, uscita Bressanone fase 1 = uscita. 23, cantiere fase 2 = . 24, DESCRIZIONE MEZZO = CARRI TRAMOGGIA. 24, CODICE = IT-RFI 170185-9. 24, MAS"
+        },
+        {
+          "surface": "Bressanone",
+          "char_start": 12106,
+          "char_end": 12116,
+          "heading": "2.1.1. Descrizione degli eventi e del sito dell'incidente",
+          "page": 6,
+          "evidence": ". 24, CODICE = IT-RFI 170185-9. 24, MASSA F. = 23,00. 24, MASSA T. = 23,00. 24, LUNG. = 12,74. 24, ASSI = 4. 24, uscita Bressanone fase 1 = in. 24, cantiere fase 2 = . 25, DESCRIZIONE MEZZO = CARRI TRAMOGGIA. 25, CODICE = IT-RFI 170205-5. 25, MASSA"
+        },
+        {
+          "surface": "Bressanone",
+          "char_start": 12315,
+          "char_end": 12325,
+          "heading": "2.1.1. Descrizione degli eventi e del sito dell'incidente",
+          "page": 6,
+          "evidence": ". 25, CODICE = IT-RFI 170205-5. 25, MASSA F. = 23,00. 25, MASSA T. = 23,00. 25, LUNG. = 12,74. 25, ASSI = 4. 25, uscita Bressanone fase 1 = . 25, cantiere fase 2 = . 26, DESCRIZIONE MEZZO = CARRI TRAMOGGIA. 26, CODICE = IT-RFI 170206-3. 26, MASSA F."
+        },
+        {
+          "surface": "Bressanone",
+          "char_start": 12520,
+          "char_end": 12530,
+          "heading": "2.1.1. Descrizione degli eventi e del sito dell'incidente",
+          "page": 6,
+          "evidence": ". 26, CODICE = IT-RFI 170206-3. 26, MASSA F. = 23,00. 26, MASSA T. = 23,00. 26, LUNG. = 12,74. 26, ASSI = 4. 26, uscita Bressanone fase 1 = convoglio. 26, cantiere fase 2 = . 27, DESCRIZIONE MEZZO = PROFILATRICE R 789. 27, CODICE = IT-RFI 060013-5. 2"
+        },
+        {
+          "surface": "Bressanone",
+          "char_start": 12739,
+          "char_end": 12749,
+          "heading": "2.1.1. Descrizione degli eventi e del sito dell'incidente",
+          "page": 6,
+          "evidence": "27, CODICE = IT-RFI 060013-5. 27, MASSA F. = 24,00. 27, MASSA T. = 24,00. 27, LUNG. = 13,04. 27, ASSI = 2. 27, uscita Bressanone fase 1 = . 27, cantiere fase 2 = Isolata. 28, DESCRIZIONE MEZZO = RINCALZATRICE B 40. 28, CODICE = IT-RFI 030010-7. 28,"
+        },
+        {
+          "surface": "Bressanone",
+          "char_start": 12954,
+          "char_end": 12964,
+          "heading": "2.1.1. Descrizione degli eventi e del sito dell'incidente",
+          "page": 6,
+          "evidence": ". 28, CODICE = IT-RFI 030010-7. 28, MASSA F. = 40,00. 28, MASSA T. = 44,00. 28, LUNG. = 18,24. 28, ASSI = 4. 28, uscita Bressanone fase 1 = fino. 28, cantiere fase 2 = Isolata. 29, DESCRIZIONE MEZZO = LOCOMOTORE. 29, CODICE = IT-RFI 270199-9. 29, MAS"
+        },
+        {
+          "surface": "Bressanone",
+          "char_start": 13165,
+          "char_end": 13175,
+          "heading": "2.1.1. Descrizione degli eventi e del sito dell'incidente",
+          "page": 6,
+          "evidence": ". 29, CODICE = IT-RFI 270199-9. 29, MASSA F. = 62,00. 29, MASSA T. = 78,00. 29, LUNG. = 15,16. 29, ASSI = 4. 29, uscita Bressanone fase 1 = . 29, cantiere fase 2 = . 30, DESCRIZIONE MEZZO = LOCOMOTORE. 30, CODICE = IT-RFI 270450-5. 30, MASSA F. = 50,"
+        },
+        {
+          "surface": "Bressanone",
+          "char_start": 13367,
+          "char_end": 13377,
+          "heading": "2.1.1. Descrizione degli eventi e del sito dell'incidente",
+          "page": 6,
+          "evidence": "30, CODICE = IT-RFI 270450-5. 30, MASSA F. = 50,00. 30, MASSA T. = 64,00. 30, LUNG. = 12,30. 30, ASSI = 4. 30, uscita Bressanone fase 1 = . 30, cantiere fase 2 = . 31, DESCRIZIONE MEZZO = LOCOMOTORE. 31, CODICE = IT RFI 270208-8. 31, MASSA F. = 50,"
+        },
+        {
+          "surface": "Bressanone",
+          "char_start": 13567,
+          "char_end": 13577,
+          "heading": "2.1.1. Descrizione degli eventi e del sito dell'incidente",
+          "page": 6,
+          "evidence": ". 31, CODICE = IT RFI 270208-8. 31, MASSA F. = 50,00. 31, MASSA T. = 64,00. 31, LUNG. = 12,30. 31, ASSI = 4. 31, uscita Bressanone fase 1 = 194+015. 31, cantiere fase 2 = . 32, DESCRIZIONE MEZZO = LOCOMOTORE. 32, CODICE = IT-RFI 270056-1. 32, MASSA F"
+        },
+        {
+          "surface": "Bressanone",
+          "char_start": 13774,
+          "char_end": 13784,
+          "heading": "2.1.1. Descrizione degli eventi e del sito dell'incidente",
+          "page": 6,
+          "evidence": ". 32, CODICE = IT-RFI 270056-1. 32, MASSA F. = 50,00. 32, MASSA T. = 62,00. 32, LUNG. = 12,10. 32, ASSI = 4. 32, uscita Bressanone fase 1 = . 32, cantiere fase 2 = . 33, DESCRIZIONE MEZZO = CARRO TERRA. 33, CODICE = IT-RFI 170215-4. 33, MASSA F. ="
+        },
+        {
+          "surface": "Bressanone",
+          "char_start": 13977,
+          "char_end": 13987,
+          "heading": "2.1.1. Descrizione degli eventi e del sito dell'incidente",
+          "page": 6,
+          "evidence": "33, CODICE = IT-RFI 170215-4. 33, MASSA F. = 23,00. 33, MASSA T. = 23,00. 33, LUNG. = 14,50. 33, ASSI = 4. 33, uscita Bressanone fase 1 = . 33, cantiere fase 2 = . 34, DESCRIZIONE MEZZO = CARRO TERRA. 34, CODICE = IT-RFI 170209-7. 34, MASSA F. = 25"
+        },
+        {
+          "surface": "Bressanone",
+          "char_start": 14178,
+          "char_end": 14188,
+          "heading": "2.1.1. Descrizione degli eventi e del sito dell'incidente",
+          "page": 6,
+          "evidence": ". 34, CODICE = IT-RFI 170209-7. 34, MASSA F. = 25,00. 34, MASSA T. = 25,00. 34, LUNG. = 16,00. 34, ASSI = 4. 34, uscita Bressanone fase 1 = . 34, cantiere fase 2 = . 35, DESCRIZIONE MEZZO = CARRO TERRA. 35, CODICE = IT-RFI 170221-1. 35, MASSA F. = 25"
+        },
+        {
+          "surface": "Bressanone",
+          "char_start": 14379,
+          "char_end": 14389,
+          "heading": "2.1.1. Descrizione degli eventi e del sito dell'incidente",
+          "page": 6,
+          "evidence": ". 35, CODICE = IT-RFI 170221-1. 35, MASSA F. = 25,00. 35, MASSA T. = 25,00. 35, LUNG. = 16,00. 35, ASSI = 4. 35, uscita Bressanone fase 1 = . 35, cantiere fase 2 = . 36 37, DESCRIZIONE MEZZO = CARRO TERRA CARRO TERRA. 36 37, CODICE = IT-RFI 170222-"
+        },
+        {
+          "surface": "Bressanone",
+          "char_start": 14651,
+          "char_end": 14661,
+          "heading": "2.1.1. Descrizione degli eventi e del sito dell'incidente",
+          "page": 6,
+          "evidence": "37, MASSA F. = 25,00 25,00. 36 37, MASSA T. = 25,00 25,00. 36 37, LUNG. = 16,00 16,00. 36 37, ASSI = 4 4. 36 37, uscita Bressanone fase 1 = . 36 37, cantiere fase 2 = . 38, DESCRIZIONE MEZZO = CARRO TERRA. 38, CODICE = IT-RFI 170211-2. 38, MASSA F. ="
+        },
+        {
+          "surface": "Bressanone",
+          "char_start": 14855,
+          "char_end": 14865,
+          "heading": "2.1.1. Descrizione degli eventi e del sito dell'incidente",
+          "page": 6,
+          "evidence": ". 38, CODICE = IT-RFI 170211-2. 38, MASSA F. = 23,00. 38, MASSA T. = 23,00. 38, LUNG. = 14,50. 38, ASSI = 4. 38, uscita Bressanone fase 1 = . 38, cantiere fase 2 = 3 convoglio. 40, DESCRIZIONE MEZZO = . 40, CODICE = . 40, MASSA F. = . 40, MASSA T. ="
+        },
+        {
+          "surface": "Bressanone",
+          "char_start": 15025,
+          "char_end": 15035,
+          "heading": "2.1.1. Descrizione degli eventi e del sito dell'incidente",
+          "page": 6,
+          "evidence": "oglio. 40, DESCRIZIONE MEZZO = . 40, CODICE = . 40, MASSA F. = . 40, MASSA T. = . 40, LUNG. = . 40, ASSI = . 40, uscita Bressanone fase 1 = . 40, cantiere fase 2 = . 39, DESCRIZIONE MEZZO = CARRO TERRA. 39, CODICE = IT-RFI 170212-0. 39, MASSA F. ="
+        },
+        {
+          "surface": "Bressanone",
+          "char_start": 15228,
+          "char_end": 15238,
+          "heading": "2.1.1. Descrizione degli eventi e del sito dell'incidente",
+          "page": 6,
+          "evidence": ". 39, CODICE = IT-RFI 170212-0. 39, MASSA F. = 23,00. 39, MASSA T. = 23,00. 39, LUNG. = 14,50. 39, ASSI = 4. 39, uscita Bressanone fase 1 = . 39, cantiere fase 2 = . , DESCRIZIONE MEZZO = CARRO TERRA. , CODICE = IT-RFI 170214-6. , MASSA F. = 23,00. ,"
+        },
+        {
+          "surface": "Bressanone",
+          "char_start": 15415,
+          "char_end": 15425,
+          "heading": "2.1.1. Descrizione degli eventi e del sito dell'incidente",
+          "page": 6,
+          "evidence": "CARRO TERRA. , CODICE = IT-RFI 170214-6. , MASSA F. = 23,00. , MASSA T. = 23,00. , LUNG. = 14,50. , ASSI = 4. , uscita Bressanone fase 1 = . , cantiere fase 2 = . 41, DESCRIZIONE MEZZO = CARRO TERRA. 41, CODICE = IT RFI 170213-8. 41, MASSA F. = 23,0"
+        },
+        {
+          "surface": "Bressanone",
+          "char_start": 15614,
+          "char_end": 15624,
+          "heading": "2.1.1. Descrizione degli eventi e del sito dell'incidente",
+          "page": 6,
+          "evidence": ". 41, CODICE = IT RFI 170213-8. 41, MASSA F. = 23,00. 41, MASSA T. = 23,00. 41, LUNG. = 14,50. 41, ASSI = 4. 41, uscita Bressanone fase 1 = . 41, cantiere fase 2 = . 42 43, DESCRIZIONE MEZZO = RISANATRICE POZ OFFICINA RISANATRICE. 42 43, CODICE = I"
+        },
+        {
+          "surface": "Bressanone",
+          "char_start": 15900,
+          "char_end": 15910,
+          "heading": "2.1.1. Descrizione degli eventi e del sito dell'incidente",
+          "page": 6,
+          "evidence": "3, MASSA F. = 76,00 26,00. 42 43, MASSA T. = 127,00 24,60. 42 43, LUNG. = 38,30 19,90. 42 43, ASSI = 8 4. 42 43, uscita Bressanone fase 1 = . 42 43, cantiere fase 2 = . 44, DESCRIZIONE MEZZO = . 44, CODICE = . 44, MASSA F. = 48,00. 44, MASSA T. = . 4"
+        },
+        {
+          "surface": "Bressanone",
+          "char_start": 16068,
+          "char_end": 16078,
+          "heading": "2.1.1. Descrizione degli eventi e del sito dell'incidente",
+          "page": 6,
+          "evidence": "44, DESCRIZIONE MEZZO = . 44, CODICE = . 44, MASSA F. = 48,00. 44, MASSA T. = . 44, LUNG. = . 44, ASSI = 4. 44, uscita Bressanone fase 1 = . 44, cantiere fase 2 = . , DESCRIZIONE MEZZO = LOCOMOTORE. , CODICE = IT-RFI 270055-3. , MASSA F. = 22,00. ,"
+        },
+        {
+          "surface": "Bressanone",
+          "char_start": 16255,
+          "char_end": 16265,
+          "heading": "2.1.1. Descrizione degli eventi e del sito dell'incidente",
+          "page": 6,
+          "evidence": "LOCOMOTORE. , CODICE = IT-RFI 270055-3. , MASSA F. = 22,00. , MASSA T. = 80,00. , LUNG. = 14,32. , ASSI = . , uscita Bressanone fase 1 = . , cantiere fase 2 = . 45, DESCRIZIONE MEZZO = CARRO TRAMOGGIA. 45, CODICE = IT-RFI 170220-3. 45, MASSA F. ="
+        },
+        {
+          "surface": "Bressanone",
+          "char_start": 16448,
+          "char_end": 16458,
+          "heading": "2.1.1. Descrizione degli eventi e del sito dell'incidente",
+          "page": 6,
+          "evidence": "TRAMOGGIA. 45, CODICE = IT-RFI 170220-3. 45, MASSA F. = . 45, MASSA T. = 22,50. 45, LUNG. = . 45, ASSI = 4. 45, uscita Bressanone fase 1 = . 45, cantiere fase 2 = . 46 48, DESCRIZIONE MEZZO = CARRO TRAMOGGIA RINCALZATRICE B 242. 46 48, CODICE = IT-R"
+        },
+        {
+          "surface": "Bressanone",
+          "char_start": 16715,
+          "char_end": 16725,
+          "heading": "2.1.1. Descrizione degli eventi e del sito dell'incidente",
+          "page": 6,
+          "evidence": "I 030034-7. 46 48, MASSA F. = 22,00 1,00. 46 48, MASSA T. = 22,50. 46 48, LUNG. = 12,24. 46 48, ASSI = 4. 46 48, uscita Bressanone fase 1 = . 46 48, cantiere fase 2 = . 47, DESCRIZIONE MEZZO = CARRO TRAMOGGIA. 47, CODICE = IT-RFI 170395-4. 47, MASS"
+        },
+        {
+          "surface": "Bressanone",
+          "char_start": 16925,
+          "char_end": 16935,
+          "heading": "2.1.1. Descrizione degli eventi e del sito dell'incidente",
+          "page": 6,
+          "evidence": ". 47, CODICE = IT-RFI 170395-4. 47, MASSA F. = 22,00. 47, MASSA T. = 22,50. 47, LUNG. = 12,24. 47, ASSI = 4. 47, uscita Bressanone fase 1 = . 47, cantiere fase 2 = Isolata. 49, DESCRIZIONE MEZZO = PROFILATRICE R 780. 49, CODICE = IT-RFI 060004-4. 49,"
+        },
+        {
+          "surface": "Bressanone",
+          "char_start": 17140,
+          "char_end": 17150,
+          "heading": "2.1.1. Descrizione degli eventi e del sito dell'incidente",
+          "page": 6,
+          "evidence": ". 49, CODICE = IT-RFI 060004-4. 49, MASSA F. = 27,00. 49, MASSA T. = 42,50. 49, LUNG. = 16,19. 49, ASSI = 4. 49, uscita Bressanone fase 1 = . 49, cantiere fase 2 = . 50, DESCRIZIONE MEZZO = . 50, CODICE = . 50, MASSA F. = . 50, MASSA T. = 27,00. 50,"
+        },
+        {
+          "surface": "Bressanone",
+          "char_start": 17310,
+          "char_end": 17320,
+          "heading": "2.1.1. Descrizione degli eventi e del sito dell'incidente",
+          "page": 6,
+          "evidence": "DESCRIZIONE MEZZO = . 50, CODICE = . 50, MASSA F. = . 50, MASSA T. = 27,00. 50, LUNG. = 13,05. 50, ASSI = 2. 50, uscita Bressanone fase 1 = . 50, cantiere fase 2 = Isolata. , DESCRIZIONE MEZZO = RINCALZATRICE 09. , CODICE = IT-RFI 030435-7. , MASSA"
+        },
+        {
+          "surface": "Bressanone",
+          "char_start": 17512,
+          "char_end": 17522,
+          "heading": "2.1.1. Descrizione degli eventi e del sito dell'incidente",
+          "page": 6,
+          "evidence": "ZATRICE 09. , CODICE = IT-RFI 030435-7. , MASSA F. = 108,00. , MASSA T. = 130,10. , LUNG. = 33,14. , ASSI = 8. , uscita Bressanone fase 1 = . , cantiere fase 2 = Isolata. 51, DESCRIZIONE MEZZO = PROFILATRICE R 21. 51, CODICE = IT-RFI 060014-3. 51, MA"
+        },
+        {
+          "surface": "Bressanone",
+          "char_start": 17724,
+          "char_end": 17734,
+          "heading": "2.1.1. Descrizione degli eventi e del sito dell'incidente",
+          "page": 6,
+          "evidence": ". 51, CODICE = IT-RFI 060014-3. 51, MASSA F. = 34,00. 51, MASSA T. = 37,00. 51, LUNG. = 16,66. 51, ASSI = 2. 51, uscita Bressanone fase 1 = . 51, cantiere fase 2 = Isolata Avuto l'OK dell'avvenuto 'taglio', il macchinista del convoglio rinnov"
+        },
+        {
+          "surface": "Bressanone",
+          "char_start": 20596,
+          "char_end": 20606,
+          "heading": "2.2.5. Attivazione del piano di emergenza ferroviaria",
+          "page": 14,
+          "evidence": "ente Centrale Operativo) adottavano i primi provvedimenti di sospensione della circolazione tra Fortezza e Bressanone. Treni merci soppressi fino al ripristino della regolare circolazione. Treni viaggiatori a lunga percorren"
+        },
+        {
+          "surface": "Bressanone",
+          "char_start": 20830,
+          "char_end": 20840,
+          "heading": "2.2.5. Attivazione del piano di emergenza ferroviaria",
+          "page": 14,
+          "evidence": "lunga percorrenza attestati a Bolzano ed a Brennero e sostituiti con autobus. Treni Regionali limitati a Bressanone e sostituiti con autobus da Bressanone a Brennero. Intervenuto Carro Soccorso di Bolzano ed allertato qu"
+        },
+        {
+          "surface": "Bressanone",
+          "char_start": 20875,
+          "char_end": 20885,
+          "heading": "2.2.5. Attivazione del piano di emergenza ferroviaria",
+          "page": 14,
+          "evidence": "a Brennero e sostituiti con autobus. Treni Regionali limitati a Bressanone e sostituiti con autobus da Bressanone a Brennero. Intervenuto Carro Soccorso di Bolzano ed allertato quello di Venezia. Venivano altresì avvisa"
+        },
+        {
+          "surface": "Bressanone",
+          "char_start": 21759,
+          "char_end": 21769,
+          "heading": "2.3.1. Passeggeri e terzi, personale",
+          "page": 14,
+          "evidence": "perso la vita e che altri 3, sempre dipendenti della medesima, rimasti feriti, erano stati trasportati all'Ospedale di Bressanone in 'codice rosso' poi divenuto 'giallo'. Questi ultimi sono stati dimessi entro 24 ore dal ricovero: so"
+        },
+        {
+          "surface": "stazione di Bressanone",
+          "char_start": 24200,
+          "char_end": 24224,
+          "heading": "3.1. Sintesi delle testimonianze",
+          "page": 15,
+          "evidence": "a del freno effettuata al momento del ricongiungimento del convoglio risanatore con quello rinnovatore in stazione di Bressanone, tenendo presente che esiste un modulo M40 MdO firmato dall'agente di scorta RFI, che ha dichiarato di trovarsi in tes"
+        },
+        {
+          "surface": "Bressanone",
+          "char_start": 24214,
+          "char_end": 24224,
+          "heading": "3.1. Sintesi delle testimonianze",
+          "page": 15,
+          "evidence": "effettuata al momento del ricongiungimento del convoglio risanatore con quello rinnovatore in stazione di Bressanone, tenendo presente che esiste un modulo M40 MdO firmato dall'agente di scorta RFI, che ha dichiarato di trovarsi in tes"
+        },
+        {
+          "surface": "Bressanone",
+          "char_start": 24401,
+          "char_end": 24411,
+          "heading": "3.1. Sintesi delle testimonianze",
+          "page": 15,
+          "evidence": "dall'agente di scorta RFI, che ha dichiarato di trovarsi in testa al convoglio lato Fortezza, e da un macchinista, lato Bressanone, che attesta l'avvenuta effettuazione con esito regolare di una prova del freno di tipo A. La prova di tipo A, che è st"
+        },
+        {
+          "surface": "Bressanone",
+          "char_start": 24613,
+          "char_end": 24623,
+          "heading": "3.1. Sintesi delle testimonianze",
+          "page": 15,
+          "evidence": "i tipo A. La prova di tipo A, che è stata indicata come effettuata nell' M40 MdO, avrebbe coinvolto il macchinista lato Bressanone ed un agente di scorta RFI che avrebbe dovuto, percorrendo tutto il convoglio, verificare all'andata la regolare frenat"
+        },
+        {
+          "surface": "Bressanone",
+          "char_start": 25148,
+          "char_end": 25158,
+          "heading": "3.1. Sintesi delle testimonianze",
+          "page": 15,
+          "evidence": "frenatura di tutti gli assi ed il regolare funzionamento di quanto visibile dall'esterno. Il macchinista di testa (lato Bressanone) ha dichiarato, invece, di aver eseguito una prova di 'continuità' della condotta del freno, senza la partecipazione d"
+        },
+        {
+          "surface": "Bressanone",
+          "char_start": 25740,
+          "char_end": 25750,
+          "heading": "3.1. Sintesi delle testimonianze",
+          "page": 15,
+          "evidence": "sone la 'presenza' dell'agente RFI addetto alla prova; - -uno non dichiara nulla al riguardo; - -uno non era presente a Bressanone; - -uno dichiara di aver 'visto' l'agente RFI; Personale Ditta (11 interviste): - -un agente dichiara che non è stata e"
+        },
+        {
+          "surface": "Bressanone",
+          "char_start": 27112,
+          "char_end": 27122,
+          "heading": "3.1. Sintesi delle testimonianze",
+          "page": 16,
+          "evidence": "re, l'agente (operatore della profilatrice della Ditta) che ha realmente effettuato la prova freno col macchinista lato Bressanone ha riferito: - -che il suo compito durante il periodo di lavoro a Bressanone era quello di effettuare la prova del fren"
+        },
+        {
+          "surface": "Bressanone",
+          "char_start": 27189,
+          "char_end": 27199,
+          "heading": "3.1. Sintesi delle testimonianze",
+          "page": 16,
+          "evidence": "ttuato la prova freno col macchinista lato Bressanone ha riferito: - -che il suo compito durante il periodo di lavoro a Bressanone era quello di effettuare la prova del freno ogni sera prima dell'uscita del treno-cantiere; - -di non aver visto quella"
+        },
+        {
+          "surface": "Bressanone",
+          "char_start": 36526,
+          "char_end": 36536,
+          "heading": "3.5.1. Provvedimenti adottati dal personale per il controllo del traffico ed il segnalamento",
+          "page": 32,
+          "evidence": "ono descritti al precedente par. 2.2.5 e consistono sostanzialmente nella sospensione della circolazione tra Fortezza e Bressanone, soppressione dei treni merci, sostituzione con autobus di quelli a lunga percorrenza tra Bolzano e Brennero e limitazi"
+        },
+        {
+          "surface": "Bressanone",
+          "char_start": 36679,
+          "char_end": 36689,
+          "heading": "3.5.1. Provvedimenti adottati dal personale per il controllo del traffico ed il segnalamento",
+          "page": 32,
+          "evidence": "i merci, sostituzione con autobus di quelli a lunga percorrenza tra Bolzano e Brennero e limitazione dei Regionali a Bressanone e sostituzione con autobus da Bressanone a Brennero. Non sono stati necessari provvedimenti relativi al segnalam"
+        },
+        {
+          "surface": "Bressanone",
+          "char_start": 36726,
+          "char_end": 36736,
+          "heading": "3.5.1. Provvedimenti adottati dal personale per il controllo del traffico ed il segnalamento",
+          "page": 32,
+          "evidence": "unga percorrenza tra Bolzano e Brennero e limitazione dei Regionali a Bressanone e sostituzione con autobus da Bressanone a Brennero. Non sono stati necessari provvedimenti relativi al segnalamento. ## 3.5.2. Scambio di messaggi verbali in"
+        },
+        {
+          "surface": "Bressanone",
+          "char_start": 37611,
+          "char_end": 37621,
+          "heading": "25 aprile 2017",
+          "page": 32,
+          "evidence": "io risanatore e convoglio rinnovatore e l'esecuzione della prova freno, esce in regime di interruzione da Bressanone verso Ponte Gardena per posizionarsi sul binario di corsa pari della stazione di Bressanone. Ore 22.45 Vi"
+        },
+        {
+          "surface": "stazione di Bressanone",
+          "char_start": 37703,
+          "char_end": 37726,
+          "heading": "25 aprile 2017",
+          "page": 32,
+          "evidence": "egime di interruzione da Bressanone verso Ponte Gardena per posizionarsi sul binario di corsa pari della stazione di Bressanone. Ore 22.45 Viene concessa l'interruzione del binario pari nella tratta Fortezza-Bressanone per trasferire il"
+        },
+        {
+          "surface": "Bressanone",
+          "char_start": 37716,
+          "char_end": 37726,
+          "heading": "25 aprile 2017",
+          "page": 32,
+          "evidence": "terruzione da Bressanone verso Ponte Gardena per posizionarsi sul binario di corsa pari della stazione di Bressanone. Ore 22.45 Viene concessa l'interruzione del binario pari nella tratta Fortezza-Bressanone per trasferire il"
+        },
+        {
+          "surface": "Bressanone",
+          "char_start": 37816,
+          "char_end": 37826,
+          "heading": "25 aprile 2017",
+          "page": 32,
+          "evidence": "della stazione di Bressanone. Ore 22.45 Viene concessa l'interruzione del binario pari nella tratta Fortezza-Bressanone per trasferire il convoglio cantiere verso le aree di lavorazione. Dopo il posizionamento del convoglio risanatore al"
+        },
+        {
+          "surface": "Bressanone",
+          "char_start": 38082,
+          "char_end": 38092,
+          "heading": "25 aprile 2017",
+          "page": 32,
+          "evidence": "onvoglio rinnovatore composto da un locomotore + 13 'pezzi' viene 'tagliato' per andare ad operare al km 192+696 (verso Bressanone). Ore 23.38 Transito dell'ultimo treno merci sulla tratta (43135). Ore 23.44 Collisione del convoglio rinnovatore con u"
+        },
+        {
+          "surface": "Bressanone",
+          "char_start": 38620,
+          "char_end": 38630,
+          "heading": "25 aprile 2017",
+          "page": 33,
+          "evidence": "perativo), avvisati dell'incidente, adottano i primi provvedimenti di sospensione della circolazione tra Fortezza e Bressanone. Treni merci soppressi fino al ripristino della regolare circolazione, treni viaggiatori a lungo percorso limit"
+        },
+        {
+          "surface": "Bressanone",
+          "char_start": 38827,
+          "char_end": 38837,
+          "heading": "25 aprile 2017",
+          "page": 33,
+          "evidence": "e, treni viaggiatori a lungo percorso limitati a Bolzano ed a Brennero e sostituiti con bus, treni regionali limitati a Bressanone e sostituiti con bus da Bressanone a Brennero. ## 4.2.1. Analisi riguardanti la causa diretta dell'evento Tenuto conto"
+        },
+        {
+          "surface": "Bressanone",
+          "char_start": 38862,
+          "char_end": 38872,
+          "heading": "25 aprile 2017",
+          "page": 33,
+          "evidence": "so limitati a Bolzano ed a Brennero e sostituiti con bus, treni regionali limitati a Bressanone e sostituiti con bus da Bressanone a Brennero. ## 4.2.1. Analisi riguardanti la causa diretta dell'evento Tenuto conto delle varie testimonianze e soprat"
+        },
+        {
+          "surface": "Bressanone",
+          "char_start": 39044,
+          "char_end": 39054,
+          "heading": "4.2.1. Analisi riguardanti la causa diretta dell'evento",
+          "page": 33,
+          "evidence": "diretta dell'evento Tenuto conto delle varie testimonianze e soprattutto di quelle del macchinista del locomotore lato Bressanone e dell'agente che operava sul terz'ultimo veicolo, (operatore della profilatrice, non abilitato), cioè dei"
+        }
+      ]
+    },
+    {
+      "name": "189+900",
+      "surfaces": [
+        "km 189+900",
+        "189+900"
+      ],
+      "category": "kilometre post",
+      "relation": "site",
+      "relation_detail": "collision site",
+      "confidence": 1.0,
+      "mentions": [
+        {
+          "surface": "km 189+900",
+          "char_start": 521,
+          "char_end": 531,
+          "heading": "1.1. Breve descrizione dell'evento",
+          "page": 3,
+          "evidence": "a più a controllare la velocità. Alle 23.44 avveniva la collisione con una saldatrice ed un caricatore alla progressiva km 189+900 circa. Nell'occorso si avevano due decessi e tre feriti lievi. La causa diretta è sinteticamente riconducibile a una in"
+        },
+        {
+          "surface": "189+900",
+          "char_start": 524,
+          "char_end": 531,
+          "heading": "1.1. Breve descrizione dell'evento",
+          "page": 3,
+          "evidence": "iù a controllare la velocità. Alle 23.44 avveniva la collisione con una saldatrice ed un caricatore alla progressiva km 189+900 circa. Nell'occorso si avevano due decessi e tre feriti lievi. La causa diretta è sinteticamente riconducibile a una in"
+        },
+        {
+          "surface": "189+900",
+          "char_start": 18316,
+          "char_end": 18323,
+          "heading": "2.1.1. Descrizione degli eventi e del sito dell'incidente",
+          "page": 7,
+          "evidence": ". Alle 23.44 dopo una corsa di circa 4 km avveniva la collisione con una saldatrice ed un caricatore alla progressiva 189+900 circa (da Figura 2 a Figura 8 ). La velocità al momento dell'impatto è stata valutata in circa 80 km/h, con"
+        },
+        {
+          "surface": "189+900",
+          "char_start": 22745,
+          "char_end": 22752,
+          "heading": "Stima economica:",
+          "page": 14,
+          "evidence": "del binario pari; - -da verificare lo stato geometrico del binario dispari in prossimità della progressiva 189+900, dove si è verificata la collisione. - -per pali TE e linea di contatto 1° intervento € 95.000, intervento definitivo €"
+        },
+        {
+          "surface": "189+900",
+          "char_start": 38260,
+          "char_end": 38267,
+          "heading": "25 aprile 2017",
+          "page": 33,
+          "evidence": "lla tratta (43135). Ore 23.44 Collisione del convoglio rinnovatore con una saldatrice ed un caricatore alla progressiva 189+900 circa, chiamata al 118 da parte dell'agente di scorta e successive comunicazioni per l'attivazione dell'em"
+        }
+      ]
+    },
+    {
+      "name": "binario pari",
+      "surfaces": [
+        "binario pari",
+        "binario di corsa pari"
+      ],
+      "category": "track",
+      "relation": "site",
+      "relation_detail": "track where the accident occurred",
+      "confidence": 1.0,
+      "mentions": [
+        {
+          "surface": "binario pari",
+          "char_start": 129,
+          "char_end": 142,
+          "heading": "1.1. Breve descrizione dell'evento",
+          "page": 3,
+          "evidence": "reve descrizione dell'evento Il 25 aprile 2017 erano in corso lavori di rinnovamento con risanamento del binario pari sulla tratta Fortezza-Verona della linea Verona-Brennero. Dopo il 'taglio' del convoglio risanatore dal rinnovatore e"
+        },
+        {
+          "surface": "binario pari",
+          "char_start": 1901,
+          "char_end": 1913,
+          "heading": "2.1.1. Descrizione degli eventi e del sito dell'incidente",
+          "page": 3,
+          "evidence": "venti e del sito dell'incidente Come detto sopra il 25 aprile erano in corso lavori di rinnovamento con risanamento del binario pari sulla tratta Fortezza-Bressanone della linea Verona -Brennero, tratta che presenta una pendenza del 22,5‰ ( Figura 1"
+        },
+        {
+          "surface": "binario di corsa pari",
+          "char_start": 2163,
+          "char_end": 2184,
+          "heading": "2.1.1. Descrizione degli eventi e del sito dell'incidente",
+          "page": 3,
+          "evidence": "e 22.43 il convoglio cantiere usciva, in regime di interruzione, da Bressanone verso Ponte Gardena per posizionarsi sul binario di corsa pari della stazione di Bressanone. Alle ore 22.45 veniva concessa l'interruzione del binario pari da Fortezza a"
+        },
+        {
+          "surface": "binario pari",
+          "char_start": 2272,
+          "char_end": 2285,
+          "heading": "2.1.1. Descrizione degli eventi e del sito dell'incidente",
+          "page": 3,
+          "evidence": "onarsi sul binario di corsa pari della stazione di Bressanone. Alle ore 22.45 veniva concessa l'interruzione del binario pari da Fortezza a Bressanone per trasferire il convoglio cantiere verso le zone di lavorazione. La composizione norm"
+        },
+        {
+          "surface": "binario pari",
+          "char_start": 20239,
+          "char_end": 20252,
+          "heading": "2.2.4. Lavori svolti presso il sito dell'evento",
+          "page": 13,
+          "evidence": "ipale ## 2.2.4. Lavori svolti presso il sito dell'evento Sulla tratta era in corso il rinnovamento con risanamento del binario pari da parte di una Ditta. ## 2.2.5. Attivazione del piano di emergenza ferroviaria Dopo la collisione, avvenuta alle"
+        },
+        {
+          "surface": "binario pari",
+          "char_start": 22516,
+          "char_end": 22528,
+          "heading": "Stima economica:",
+          "page": 14,
+          "evidence": "€ 350.000; - -10 carri pianali per treno € 700.000. Danni all'infrastruttura: - -da sostituire 6 pali LS sul binario pari; - -da ripristinare la continuità della linea di contatto del pari; - -da rinnovare almeno 200 m del binario pari; - -d"
+        },
+        {
+          "surface": "binario pari",
+          "char_start": 22630,
+          "char_end": 22642,
+          "heading": "Stima economica:",
+          "page": 14,
+          "evidence": "S sul binario pari; - -da ripristinare la continuità della linea di contatto del pari; - -da rinnovare almeno 200 m del binario pari; - -da verificare lo stato geometrico del binario dispari in prossimità della progressiva 189+900, dove si"
+        },
+        {
+          "surface": "binario pari",
+          "char_start": 23185,
+          "char_end": 23198,
+          "heading": "Soggezioni alla circolazione",
+          "page": 15,
+          "evidence": "onale FSI € 50.852,23. Nessun danno agli Impianti di Segnalamento e Sicurezza. ## Soggezioni alla circolazione - -il binario pari è rimasto interrotto dalle 22.45 (richiesta di interruzione per uscita del treno cantiere in linea) del gio"
+        },
+        {
+          "surface": "binario di corsa pari",
+          "char_start": 37670,
+          "char_end": 37694,
+          "heading": "25 aprile 2017",
+          "page": 32,
+          "evidence": "della prova freno, esce in regime di interruzione da Bressanone verso Ponte Gardena per posizionarsi sul binario di corsa pari della stazione di Bressanone. Ore 22.45 Viene concessa l'interruzione del binario pari nella tratta Fortezz"
+        },
+        {
+          "surface": "binario pari",
+          "char_start": 37777,
+          "char_end": 37790,
+          "heading": "25 aprile 2017",
+          "page": 32,
+          "evidence": "onarsi sul binario di corsa pari della stazione di Bressanone. Ore 22.45 Viene concessa l'interruzione del binario pari nella tratta Fortezza-Bressanone per trasferire il convoglio cantiere verso le aree di lavorazione. Dopo il posizio"
+        }
+      ]
+    },
+    {
+      "name": "194+015",
+      "surfaces": [
+        "km 194+015",
+        "194+015"
+      ],
+      "category": "kilometre post",
+      "relation": "route_point",
+      "relation_detail": "train uncoupling location",
+      "confidence": 0.95,
+      "mentions": [
+        {
+          "surface": "km 194+015",
+          "char_start": 3049,
+          "char_end": 3059,
+          "heading": "2.1.1. Descrizione degli eventi e del sito dell'incidente",
+          "page": 4,
+          "evidence": "in composizione al 'risanatore', per esigenze di cantiere. Pertanto, dopo il posizionamento del convoglio risanatore al km 194+015, il rinnovatore ( Tabella 1 ), con la sua composizione ridotta (1 locomotore, 10 carri pianali carichi di tr"
+        },
+        {
+          "surface": "194+015",
+          "char_start": 3052,
+          "char_end": 3059,
+          "heading": "2.1.1. Descrizione degli eventi e del sito dell'incidente",
+          "page": 4,
+          "evidence": "composizione al 'risanatore', per esigenze di cantiere. Pertanto, dopo il posizionamento del convoglio risanatore al km 194+015, il rinnovatore ( Tabella 1 ), con la sua composizione ridotta (1 locomotore, 10 carri pianali carichi di tr"
+        },
+        {
+          "surface": "194+015",
+          "char_start": 13587,
+          "char_end": 13594,
+          "heading": "2.1.1. Descrizione degli eventi e del sito dell'incidente",
+          "page": 6,
+          "evidence": "I 270208-8. 31, MASSA F. = 50,00. 31, MASSA T. = 64,00. 31, LUNG. = 12,30. 31, ASSI = 4. 31, uscita Bressanone fase 1 = 194+015. 31, cantiere fase 2 = . 32, DESCRIZIONE MEZZO = LOCOMOTORE. 32, CODICE = IT-RFI 270056-1. 32, MASSA F. = 50,00. 32, MA"
+        },
+        {
+          "surface": "km 194+015",
+          "char_start": 37946,
+          "char_end": 37956,
+          "heading": "25 aprile 2017",
+          "page": 32,
+          "evidence": "per trasferire il convoglio cantiere verso le aree di lavorazione. Dopo il posizionamento del convoglio risanatore al km 194+015, il convoglio rinnovatore composto da un locomotore + 13 'pezzi' viene 'tagliato' per andare ad operare al km 192+696 ("
+        },
+        {
+          "surface": "194+015",
+          "char_start": 37949,
+          "char_end": 37956,
+          "heading": "25 aprile 2017",
+          "page": 32,
+          "evidence": "er trasferire il convoglio cantiere verso le aree di lavorazione. Dopo il posizionamento del convoglio risanatore al km 194+015, il convoglio rinnovatore composto da un locomotore + 13 'pezzi' viene 'tagliato' per andare ad operare al km 192+696 ("
+        }
+      ]
+    },
+    {
+      "name": "192+696",
+      "surfaces": [
+        "km 192+696"
+      ],
+      "category": "kilometre post",
+      "relation": "route_point",
+      "relation_detail": "destination work site",
+      "confidence": 0.95,
+      "mentions": [
+        {
+          "surface": "km 192+696",
+          "char_start": 3303,
+          "char_end": 3313,
+          "heading": "2.1.1. Descrizione degli eventi e del sito dell'incidente",
+          "page": 4,
+          "evidence": "se, 1 carro container, 1 mezzo d'opera - rinnovatore - ed un carro POZ), veniva sganciato per andare ad operare al km 192+696 (verso Bressanone). Tabella 1 - Composizione del convoglio rinnovatore 1, DESCRIZIONE MEZZO = CARICATORE COLMAR T 1000"
+        },
+        {
+          "surface": "192+696",
+          "char_start": 3306,
+          "char_end": 3313,
+          "heading": "2.1.1. Descrizione degli eventi e del sito dell'incidente",
+          "page": 4,
+          "evidence": "1 carro container, 1 mezzo d'opera - rinnovatore - ed un carro POZ), veniva sganciato per andare ad operare al km 192+696 (verso Bressanone). Tabella 1 - Composizione del convoglio rinnovatore 1, DESCRIZIONE MEZZO = CARICATORE COLMAR T 1000"
+        },
+        {
+          "surface": "km 192+696",
+          "char_start": 38064,
+          "char_end": 38074,
+          "heading": "25 aprile 2017",
+          "page": 32,
+          "evidence": "l km 194+015, il convoglio rinnovatore composto da un locomotore + 13 'pezzi' viene 'tagliato' per andare ad operare al km 192+696 (verso Bressanone). Ore 23.38 Transito dell'ultimo treno merci sulla tratta (43135). Ore 23.44 Collisione del convoglio"
+        },
+        {
+          "surface": "192+696",
+          "char_start": 38067,
+          "char_end": 38074,
+          "heading": "25 aprile 2017",
+          "page": 32,
+          "evidence": "m 194+015, il convoglio rinnovatore composto da un locomotore + 13 'pezzi' viene 'tagliato' per andare ad operare al km 192+696 (verso Bressanone). Ore 23.38 Transito dell'ultimo treno merci sulla tratta (43135). Ore 23.44 Collisione del convoglio"
+        }
+      ]
+    },
+    {
+      "name": "Ponte Gardena",
+      "surfaces": [
+        "Ponte Gardena"
+      ],
+      "category": "station",
+      "relation": "route_point",
+      "relation_detail": "direction of initial shunting movement",
+      "confidence": 0.9,
+      "mentions": [
+        {
+          "surface": "Ponte Gardena",
+          "char_start": 2128,
+          "char_end": 2141,
+          "heading": "2.1.1. Descrizione degli eventi e del sito dell'incidente",
+          "page": 3,
+          "evidence": "nza del 22,5‰ ( Figura 1 ). Alle ore 22.43 il convoglio cantiere usciva, in regime di interruzione, da Bressanone verso Ponte Gardena per posizionarsi sul binario di corsa pari della stazione di Bressanone. Alle ore 22.45 veniva concessa l'interruz"
+        },
+        {
+          "surface": "Ponte Gardena",
+          "char_start": 37630,
+          "char_end": 37644,
+          "heading": "25 aprile 2017",
+          "page": 32,
+          "evidence": "onvoglio rinnovatore e l'esecuzione della prova freno, esce in regime di interruzione da Bressanone verso Ponte Gardena per posizionarsi sul binario di corsa pari della stazione di Bressanone. Ore 22.45 Viene concessa l'interr"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,353 @@
+{
+  "doc_id": "IT-10253",
+  "model_version": "gemini-3.7-flash",
+  "entities": [
+    {
+      "name": "Bari - Foggia",
+      "surfaces": [
+        "Bari - Foggia",
+        "Bari-Foggia"
+      ],
+      "category": "line",
+      "relation": "site",
+      "relation_detail": "line of occurrence",
+      "confidence": 1.0,
+      "mentions": [
+        {
+          "surface": "Bari - Foggia",
+          "char_start": 206,
+          "char_end": 219,
+          "heading": "1. Sintesi",
+          "page": 6,
+          "evidence": "dell'impresa ferroviaria GTS Rail si arrestava presso il segnale di protezione della stazione di Barletta, sulla tratta Bari - Foggia, a causa di una perdita di aria nella condotta del freno, causata dall'interruzione della medesima, avvenuta per lo spe"
+        },
+        {
+          "surface": "Bari-Foggia",
+          "char_start": 3549,
+          "char_end": 3560,
+          "heading": "3.1.2. Data, ora e luogo dell'evento",
+          "page": 8,
+          "evidence": "svio. ## 3.1.2. Data, ora e luogo dell'evento L'evento è avvenuto il 4 gennaio 2022, alle ore 23:00 circa, sulla linea Bari-Foggia, tra le progressive km 596+000 e km 595+000. ## 3.1.6. Persone e soggetti coinvolti Nell'evento sono stati coinvolti i"
+        },
+        {
+          "surface": "Bari - Foggia",
+          "char_start": 4353,
+          "char_end": 4366,
+          "heading": "3.1.8. Infrastruttura e sistema di segnalamento",
+          "page": 8,
+          "evidence": "3544962476-6. ## 3.1.8. Infrastruttura e sistema di segnalamento La tratta Trani - Barletta, facente parte della linea Bari - Foggia, gestita da RFI, è una linea a doppio binario elettrificata in c.c. 3 kV e presenta una leggera ascesa del 2 ‰. La trat"
+        }
+      ]
+    },
+    {
+      "name": "Trani",
+      "surfaces": [
+        "Trani"
+      ],
+      "category": "station",
+      "relation": "section_endpoint",
+      "relation_detail": "start of section where parting occurred",
+      "confidence": 1.0,
+      "mentions": [
+        {
+          "surface": "Trani",
+          "char_start": 2253,
+          "char_end": 2258,
+          "heading": "2.3. Portata e limiti dell'indagine",
+          "page": 6,
+          "evidence": "locomotore e 12 carri in linea (due carri in composizione trasportanti merci pericolose), presso Barletta, sulla tratta Trani - Barletta'. ## 2.6. Livello di cooperazione offerto dai soggetti coinvolti Il livello di cooperazione riscontrato è s"
+        },
+        {
+          "surface": "Trani",
+          "char_start": 4309,
+          "char_end": 4314,
+          "heading": "3.1.8. Infrastruttura e sistema di segnalamento",
+          "page": 8,
+          "evidence": "° in composizione con n. di matricola 33544962476-6. ## 3.1.8. Infrastruttura e sistema di segnalamento La tratta Trani - Barletta, facente parte della linea Bari - Foggia, gestita da RFI, è una linea a doppio binario elettrificata in c.c."
+        }
+      ]
+    },
+    {
+      "name": "Barletta",
+      "surfaces": [
+        "Barletta"
+      ],
+      "category": "station",
+      "relation": "section_endpoint",
+      "relation_detail": "end of section where parting occurred",
+      "confidence": 1.0,
+      "mentions": [
+        {
+          "surface": "Barletta",
+          "char_start": 183,
+          "char_end": 191,
+          "heading": "1. Sintesi",
+          "page": 6,
+          "evidence": "l treno merci n. 58006 dell'impresa ferroviaria GTS Rail si arrestava presso il segnale di protezione della stazione di Barletta, sulla tratta Bari - Foggia, a causa di una perdita di aria nella condotta del freno, causata dall'interruzione della m"
+        },
+        {
+          "surface": "Barletta",
+          "char_start": 2230,
+          "char_end": 2238,
+          "heading": "2.3. Portata e limiti dell'indagine",
+          "page": 6,
+          "evidence": "7 carri agganciati al locomotore e 12 carri in linea (due carri in composizione trasportanti merci pericolose), presso Barletta, sulla tratta Trani - Barletta'. ## 2.6. Livello di cooperazione offerto dai soggetti coinvolti Il livello di cooperaz"
+        },
+        {
+          "surface": "Barletta",
+          "char_start": 2261,
+          "char_end": 2269,
+          "heading": "2.3. Portata e limiti dell'indagine",
+          "page": 6,
+          "evidence": "re e 12 carri in linea (due carri in composizione trasportanti merci pericolose), presso Barletta, sulla tratta Trani - Barletta'. ## 2.6. Livello di cooperazione offerto dai soggetti coinvolti Il livello di cooperazione riscontrato è stato elevat"
+        },
+        {
+          "surface": "Barletta",
+          "char_start": 2743,
+          "char_end": 2751,
+          "heading": "3.1. Informazioni sull'evento e sul contesto",
+          "page": 7,
+          "evidence": "ennaio 2022, alle ore 23:00 circa si arrestava in prossimità del segnale di protezione della stazione di Barletta (disposto a via impedita), tra le progressive km 596+000 e km 595+000. Ad arresto quasi ultimato, il primo agente di"
+        },
+        {
+          "surface": "Barletta",
+          "char_start": 4317,
+          "char_end": 4325,
+          "heading": "3.1.8. Infrastruttura e sistema di segnalamento",
+          "page": 8,
+          "evidence": "omposizione con n. di matricola 33544962476-6. ## 3.1.8. Infrastruttura e sistema di segnalamento La tratta Trani - Barletta, facente parte della linea Bari - Foggia, gestita da RFI, è una linea a doppio binario elettrificata in c.c. 3 kV e pre"
+        },
+        {
+          "surface": "Barletta",
+          "char_start": 4867,
+          "char_end": 4875,
+          "heading": "3.2. Descrizione oggettiva degli avvenimenti",
+          "page": 8,
+          "evidence": "enimenti Il giorno 04/01/2022, alle ore 23:00 circa, il primo agente di condotta (AdC1) del treno n. 58006, in arrivo a Barletta ed in approccio al segnale di protezione, disposto a via impedita, notava una importante perdita di aria in condotta ge"
+        },
+        {
+          "surface": "Barletta",
+          "char_start": 6479,
+          "char_end": 6487,
+          "heading": "3.2.2. Catena di avvenimenti a partire dal verificarsi dell'evento",
+          "page": 9,
+          "evidence": "AdC1 del treno. Il macchinista provvedeva ad arrestare il treno in prossimità del segnale di ingresso della stazione di Barletta, tra il cippo km 596+000 e il cippo km 595+000. Una volta arrestato il treno, l'AdC1 inviava la chiamata di emerg"
+        }
+      ]
+    },
+    {
+      "name": "Bari Lamasinata",
+      "surfaces": [
+        "Bari Lamasinata"
+      ],
+      "category": "station",
+      "relation": "route_point",
+      "relation_detail": "departure station of train 58006",
+      "confidence": 1.0,
+      "mentions": [
+        {
+          "surface": "Bari Lamasinata",
+          "char_start": 2571,
+          "char_end": 2586,
+          "heading": "3.1. Informazioni sull'evento e sul contesto",
+          "page": 7,
+          "evidence": "rapidamente ed in modo esaustivo. ## 3.1. Informazioni sull'evento e sul contesto Il treno merci n. 58006, partito da Bari Lamasinata e diretto a Piacenza, il giorno 04 gennaio 2022, alle ore 23:00 circa si arrestava in prossimità del segnale"
+        },
+        {
+          "surface": "Bari Lamasinata",
+          "char_start": 4665,
+          "char_end": 4680,
+          "heading": "3.1.8. Infrastruttura e sistema di segnalamento",
+          "page": 8,
+          "evidence": "i codificate ed è dotata di SCMT. Infine, la linea è esercitata con il regime di circolazione SCC con DCO avente sede a Bari Lamasinata. 3.1.9. Altro Per memoria ## 3.2. Descrizione oggettiva degli avvenimenti Il giorno 04/01/2022, alle ore 23:00 circa,"
+        },
+        {
+          "surface": "Bari Lamasinata",
+          "char_start": 9512,
+          "char_end": 9527,
+          "heading": "4.1.1 Impresa ferroviaria",
+          "page": 10,
+          "evidence": "reparatore dei treni ha effettuato correttamente la verifica del materiale rotabile prima della partenza da Bari Lamasinata: nelle sue mansioni non rientra la verifica dei sistemi di ritenuta del perno di trazione dei carri, che peraltro alla"
+        }
+      ]
+    },
+    {
+      "name": "Piacenza",
+      "surfaces": [
+        "Piacenza"
+      ],
+      "category": "station",
+      "relation": "route_point",
+      "relation_detail": "destination of train 58006",
+      "confidence": 1.0,
+      "mentions": [
+        {
+          "surface": "Piacenza",
+          "char_start": 2599,
+          "char_end": 2607,
+          "heading": "3.1. Informazioni sull'evento e sul contesto",
+          "page": 7,
+          "evidence": "stivo. ## 3.1. Informazioni sull'evento e sul contesto Il treno merci n. 58006, partito da Bari Lamasinata e diretto a Piacenza, il giorno 04 gennaio 2022, alle ore 23:00 circa si arrestava in prossimità del segnale di protezione della"
+        },
+        {
+          "surface": "Piacenza",
+          "char_start": 6126,
+          "char_end": 6134,
+          "heading": "3.2. Descrizione oggettiva degli avvenimenti",
+          "page": 8,
+          "evidence": "prendere la marcia con la locomotiva E483-026 e la quota parte del materiale rotabile del treno 58006, con destinazione Piacenza. ## 3.2.2. Catena di avvenimenti a partire dal verificarsi dell'evento Una volta avvenuto lo spezzamento del treno, la"
+        }
+      ]
+    },
+    {
+      "name": "segnale di protezione della stazione di Barletta",
+      "surfaces": [
+        "segnale di protezione della stazione di Barletta",
+        "segnale di protezione",
+        "segnale di ingresso della stazione di Barletta"
+      ],
+      "category": "signal",
+      "relation": "site",
+      "relation_detail": "signal where train stopped",
+      "confidence": 0.95,
+      "mentions": [
+        {
+          "surface": "segnale di protezione della stazione di Barletta",
+          "char_start": 143,
+          "char_end": 191,
+          "heading": "1. Sintesi",
+          "page": 6,
+          "evidence": "4 gennaio 2022, alle ore 23:00 circa, il treno merci n. 58006 dell'impresa ferroviaria GTS Rail si arrestava presso il segnale di protezione della stazione di Barletta, sulla tratta Bari - Foggia, a causa di una perdita di aria nella condotta del freno, causata dall'interruzione della m"
+        },
+        {
+          "surface": "segnale di protezione",
+          "char_start": 143,
+          "char_end": 164,
+          "heading": "1. Sintesi",
+          "page": 6,
+          "evidence": "4 gennaio 2022, alle ore 23:00 circa, il treno merci n. 58006 dell'impresa ferroviaria GTS Rail si arrestava presso il segnale di protezione della stazione di Barletta, sulla tratta Bari - Foggia, a causa di una perdita di aria nella condotta del freno, causat"
+        },
+        {
+          "surface": "segnale di protezione della stazione di Barletta",
+          "char_start": 2697,
+          "char_end": 2751,
+          "heading": "3.1. Informazioni sull'evento e sul contesto",
+          "page": 7,
+          "evidence": "amasinata e diretto a Piacenza, il giorno 04 gennaio 2022, alle ore 23:00 circa si arrestava in prossimità del segnale di protezione della stazione di Barletta (disposto a via impedita), tra le progressive km 596+000 e km 595+000. Ad arresto quasi ultimato, il primo agente di"
+        },
+        {
+          "surface": "segnale di protezione",
+          "char_start": 2697,
+          "char_end": 2720,
+          "heading": "3.1. Informazioni sull'evento e sul contesto",
+          "page": 7,
+          "evidence": "amasinata e diretto a Piacenza, il giorno 04 gennaio 2022, alle ore 23:00 circa si arrestava in prossimità del segnale di protezione della stazione di Barletta (disposto a via impedita), tra le progressive km 596+000 e km 595+000. Ad arresto quasi"
+        },
+        {
+          "surface": "segnale di protezione",
+          "char_start": 4895,
+          "char_end": 4916,
+          "heading": "3.2. Descrizione oggettiva degli avvenimenti",
+          "page": 8,
+          "evidence": "2, alle ore 23:00 circa, il primo agente di condotta (AdC1) del treno n. 58006, in arrivo a Barletta ed in approccio al segnale di protezione, disposto a via impedita, notava una importante perdita di aria in condotta generale, non attribuibile al SCMT. Il tren"
+        },
+        {
+          "surface": "segnale di ingresso della stazione di Barletta",
+          "char_start": 6441,
+          "char_end": 6487,
+          "heading": "3.2.2. Catena di avvenimenti a partire dal verificarsi dell'evento",
+          "page": 9,
+          "evidence": "spicua perdita di aria, rilevata dall'AdC1 del treno. Il macchinista provvedeva ad arrestare il treno in prossimità del segnale di ingresso della stazione di Barletta, tra il cippo km 596+000 e il cippo km 595+000. Una volta arrestato il treno, l'AdC1 inviava la chiamata di emerg"
+        }
+      ]
+    },
+    {
+      "name": "km 596+000",
+      "surfaces": [
+        "km 596+000"
+      ],
+      "category": "kilometre post",
+      "relation": "site",
+      "relation_detail": "location of train stop",
+      "confidence": 1.0,
+      "mentions": [
+        {
+          "surface": "km 596+000",
+          "char_start": 2798,
+          "char_end": 2808,
+          "heading": "3.1. Informazioni sull'evento e sul contesto",
+          "page": 7,
+          "evidence": "prossimità del segnale di protezione della stazione di Barletta (disposto a via impedita), tra le progressive km 596+000 e km 595+000. Ad arresto quasi ultimato, il primo agente di condotta nota una perdita di aria compressa dalla"
+        },
+        {
+          "surface": "km 596+000",
+          "char_start": 3581,
+          "char_end": 3591,
+          "heading": "3.1.2. Data, ora e luogo dell'evento",
+          "page": 8,
+          "evidence": "go dell'evento L'evento è avvenuto il 4 gennaio 2022, alle ore 23:00 circa, sulla linea Bari-Foggia, tra le progressive km 596+000 e km 595+000. ## 3.1.6. Persone e soggetti coinvolti Nell'evento sono stati coinvolti il personale di condotta del tre"
+        },
+        {
+          "surface": "km 596+000",
+          "char_start": 5083,
+          "char_end": 5093,
+          "heading": "3.2. Descrizione oggettiva degli avvenimenti",
+          "page": 8,
+          "evidence": "e perdita di aria in condotta generale, non attribuibile al SCMT. Il treno veniva arrestato immediatamente tra il cippo km 596+000 e il cippo km 595+000. Inviata la chiamata d'emergenza, il PdC informava il DCO del probabile spezzamento del treno con"
+        },
+        {
+          "surface": "km 596+000",
+          "char_start": 6502,
+          "char_end": 6512,
+          "heading": "3.2.2. Catena di avvenimenti a partire dal verificarsi dell'evento",
+          "page": 9,
+          "evidence": "hinista provvedeva ad arrestare il treno in prossimità del segnale di ingresso della stazione di Barletta, tra il cippo km 596+000 e il cippo km 595+000. Una volta arrestato il treno, l'AdC1 inviava la chiamata di emergenza ed informava il DC"
+        }
+      ]
+    },
+    {
+      "name": "km 595+000",
+      "surfaces": [
+        "km 595+000"
+      ],
+      "category": "kilometre post",
+      "relation": "site",
+      "relation_detail": "location of train stop",
+      "confidence": 1.0,
+      "mentions": [
+        {
+          "surface": "km 595+000",
+          "char_start": 2811,
+          "char_end": 2821,
+          "heading": "3.1. Informazioni sull'evento e sul contesto",
+          "page": 7,
+          "evidence": "del segnale di protezione della stazione di Barletta (disposto a via impedita), tra le progressive km 596+000 e km 595+000. Ad arresto quasi ultimato, il primo agente di condotta nota una perdita di aria compressa dalla condotta g"
+        },
+        {
+          "surface": "km 595+000",
+          "char_start": 3594,
+          "char_end": 3604,
+          "heading": "3.1.2. Data, ora e luogo dell'evento",
+          "page": 8,
+          "evidence": "o L'evento è avvenuto il 4 gennaio 2022, alle ore 23:00 circa, sulla linea Bari-Foggia, tra le progressive km 596+000 e km 595+000. ## 3.1.6. Persone e soggetti coinvolti Nell'evento sono stati coinvolti il personale di condotta del treno 58006, cos"
+        },
+        {
+          "surface": "km 595+000",
+          "char_start": 5105,
+          "char_end": 5115,
+          "heading": "3.2. Descrizione oggettiva degli avvenimenti",
+          "page": 8,
+          "evidence": "ondotta generale, non attribuibile al SCMT. Il treno veniva arrestato immediatamente tra il cippo km 596+000 e il cippo km 595+000. Inviata la chiamata d'emergenza, il PdC informava il DCO del probabile spezzamento del treno con eventuale svio, richi"
+        },
+        {
+          "surface": "km 595+000",
+          "char_start": 6524,
+          "char_end": 6534,
+          "heading": "3.2.2. Catena di avvenimenti a partire dal verificarsi dell'evento",
+          "page": 9,
+          "evidence": "arrestare il treno in prossimità del segnale di ingresso della stazione di Barletta, tra il cippo km 596+000 e il cippo km 595+000. Una volta arrestato il treno, l'AdC1 inviava la chiamata di emergenza ed informava il DCO del probabile spezza"
+        }
+      ]
+    }
+  ]
+}
